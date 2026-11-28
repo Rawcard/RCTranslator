@@ -31246,4 +31246,484 @@ kedewasaan
 bertetangga
 
 
+diuraikan
+pengasuhan anak
+
+
+
+
+
+prosesor
+promosi
+para profesional
+
+psikiatris
+mengatur
+renaisans
+mencabut
+
+daging panggang
+
+
+
+geser
+natrium
+
+menelan
+sistematis
+
+dikirimkan
+disetel
+tidak sadar
+
+
+
+kecil sekali
+wuu
+ritsleting
+otot perut
+kelimpahan
+
+
+otonomi
+baptis
+
+angin sepoi-sepoi
+karnaval
+komoditas
+anggota kongres
+kontainer
+kooperatif
+korelasi
+koresponden
+
+tirai
+
+
+
+
+adonan
+digali
+terancam punah
+amplop
+dipamerkan
+persekutuan
+
+
+pinggiran
+memenuhi
+celah
+granit
+sayuran hijau
+buku pegangan
+
+
+
+naluri
+mengundang
+
+kehakiman
+
+anak-anak muda
+legiun
+
+
+logistik
+diturunkan
+
+mengawaki
+
+pola pikir
+
+
+
+moralitas
+fana
+
+
+
+terutang
+
+penjemputan
+
+
+bergengsi
+
+
+
+estafet
+
+
+
+pencarian
+
+
+
+kedaulatan
+
+aksi berbahaya
+dikenai
+terisap
+
+berselancar
+simbolis
+menyinkronkan
+pembayar pajak
+tergoda
+
+trilogi
+
+kursi roda
+menyertai
+
+
+administrator
+ditayangkan
+tunjangan
+
+sewenang-wenang
+otonom
+dirata-rata
+
+
+
+
+
+persaudaraan
+Buddha
+pembangun
+
+kereta kuda
+
+penyensoran
+mengklarifikasi
+memanjat
+kompilasi
+komposer
+
+merupakan
+korespondensi
+
+para terdakwa
+
+
+
+
+
+lebih jauh
+
+feminisme
+cacat
+forum
+dibebaskan
+galeri
+bensin
+
+diperintah
+
+cucu laki-laki
+
+pegangan
+lebih berat
+
+tidak lengkap
+
+
+panjang lebar
+pungutan
+manipulasi
+
+mengejek
+ceruk
+tidak dikenal
+beranda
+digambarkan
+kerasukan
+
+jalur kereta api
+bacaan
+pelek
+
+
+
+
+
+
+meludah
+cipratan
+
+
+terapeutik
+benang
+
+bak mandi
+mahasiswa sarjana
+
+
+mengucapkan
+Vietnam
+kawat
+
+
+atmosfer
+
+tanda kurung
+bermerek
+
+umat Katolik
+
+menegaskan
+dihadapkan
+menabrak
+
+
+
+
+eksploitasi
+kontrak berjangka
+
+genetika
+angsa
+
+membenci
+
+gubuk
+narapidana
+diperintahkan
+
+Malaysia
+margin
+tikar
+monopoli
+secara nasional
+
+
+
+rasa sakit
+
+
+
+
+
+
+memulihkan diri
+
+mengulangi
+
+penguasa
+jeritan
+
+
+seluncur es
+penjagalan
+
+tumpahan
+terus
+
+penyalur
+angsa putih
+sakelar
+sintesis
+
+bersaksi
+menoleransi
+
+pelancong
+pengkhianatan
+wali amanat
+urin
+vanila
+
+Afghanistan
+sesudahnya
+
+dialokasikan
+mengajukan banding
+tepuk tangan
+botak
+
+terobosan
+badan amal
+bersorak
+menentukan pilihan
+
+
+
+
+menyampaikan
+
+meremukkan
+melengkung
+
+
+tujuan wisata
+diagnostik
+diferensial
+wacana
+
+para donor
+diunduh
+secara ekonomi
+
+dievaluasi
+diterbangkan
+
+
+kelembapan udara
+humor
+citra
+
+
+melekat
+ke pedalaman
+babak
+ketidakbersalahan
+penyelidik
+
+pembenaran
+
+
+
+sopan santun
+riang
+misionaris
+nasionalisme
+nakal
+diberi tahu
+terkenal buruk
+menaati
+
+
+terang-terangan
+
+
+Persia
+
+
+
+meletup
+
+prototipe
+labu
+
+ditinju
+tanjakan
+reaktor
+terumbu
+
+menyegarkan
+keengganan
+
+obat
+
+bercukur
+
+lebih sederhana
+
+slot
+diurutkan
+dipentaskan
+undang-undang
+
+lugas
+
+
+bintang besar
+telekomunikasi
+pencuri
+bijaksana
+
+balita
+dimanfaatkan
+ganas
+
+
+perbesar
+tidak disengaja
+
+
+
+uskup agung
+dasar-dasar
+
+bibliografi
+
+kalsium
+lilin batang
+per kapita
+kepastian
+
+
+
+
+secara kolektif
+iklan TV
+
+kompresi
+terdiri atas
+terkurung
+jemaat
+terkonsolidasi
+
+kubus
+
+dekorasi
+dekret
+
+disengaja
+
+dividen
+
+hanyut
+pewarna
+pendidik
+elektron
+enzim
+evolusioner
+
+
+
+fragmen
+
+geologis
+secara global
+gram
+
+diretas
+menetas
+bahasa Hindi
+para sejarawan
+hormon
+tidak memadai
+ketakterhinggaan
+
+sendi
+kilometer
+
+renda
+
+lebih keras
+
+berbaris
+
+membran
+mengotak-atik
+
+metodologi
+modifikasi
+monitor
+si pembunuh
+tidur siang
+nikel
+
+bernomor
+sesajen
+terabaikan
+
+membujuk
+
+dituangkan
+dilatih
+pendahulu
+premis
 ]==])

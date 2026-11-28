@@ -31246,4 +31246,484 @@ sự trưởng thành
 lân cận
 
 
+được phác thảo
+nuôi dạy con
+đỉnh núi
+
+sự chuẩn bị
+có vấn đề
+
+bộ xử lý
+
+dân chuyên nghiệp
+
+tâm thần
+điều tiết
+thời Phục Hưng
+bãi bỏ
+
+thịt quay
+câu chuyện dài
+tiệm làm đẹp
+
+
+natri
+thặng dư
+nuốt
+có hệ thống
+
+được truyền
+
+không biết
+
+
+không ổn định
+bé tí
+u hu
+khóa kéo
+cơ bụng
+sự phong phú
+
+cổ
+quyền tự chủ
+tín đồ Báp-tít
+thuộc hành vi
+làn gió nhẹ
+lễ hội hóa trang
+
+nghị sĩ
+
+
+mối tương quan
+
+thánh giá
+rèm
+
+
+
+
+bột nhào
+
+có nguy cơ tuyệt chủng
+phong bì
+được trưng bày
+tình bằng hữu
+
+mong manh
+rìa
+
+
+đá granit
+rau xanh
+sổ tay
+cứng cáp
+
+hiểu biết sâu sắc
+bản năng
+mời gọi
+sự phán xét
+ngành tư pháp
+
+
+
+
+sôi nổi
+hậu cần
+hạ thấp
+người hầu gái
+bố trí nhân sự
+cây phong
+tư duy
+tình nhân
+
+
+
+phàm nhân
+gia tăng
+dầu
+tác chiến
+
+miếng vá
+đón
+
+
+danh giá
+
+
+bán kính
+chạy tiếp sức
+giàn khoan
+trỗi dậy
+
+
+đã mỉm cười
+
+
+chủ quyền
+
+pha nguy hiểm
+bị đặt vào
+bị hút
+
+lướt sóng
+mang tính biểu tượng
+đồng bộ
+người nộp thuế
+bị cám dỗ
+lực đẩy
+
+tạ
+xe lăn
+
+
+
+
+đã phát sóng
+trợ cấp
+
+tùy tiện
+tự trị
+lấy trung bình
+mồi
+
+
+
+áo ngực
+tình huynh đệ
+Phật giáo
+thợ xây
+bánh ngọt
+
+
+kiểm duyệt
+làm rõ
+đã leo
+tuyển tập
+nhà soạn nhạc
+gồm
+cấu thành
+thư từ
+
+các bị cáo
+đáng mong muốn
+tàn khốc
+
+ấn bản
+được dựng lên
+
+thuận lợi
+
+khuyết điểm
+
+được giải thoát
+phòng trưng bày
+xăng
+
+được cai trị
+thuộc chính phủ
+cháu trai
+
+
+nặng hơn
+
+chưa hoàn chỉnh
+đưa vào
+bị gián đoạn
+dài dòng
+tiền thuế
+thao túng
+
+chế giễu
+thị trường ngách
+ít người biết
+hiên nhà
+được miêu tả
+bị ám
+
+
+
+vành
+
+thứ hai là
+
+
+thuộc cột sống
+xoắn ốc
+khạc nhổ
+tiếng té nước
+
+
+trị liệu
+sợi chỉ
+kịp thời
+
+sinh viên đại học
+
+urani
+thốt ra
+tiếng Việt
+dây điện
+
+
+khí quyển
+đánh bóng
+dấu ngoặc
+có thương hiệu
+tim mạch
+người Công giáo
+
+
+
+đâm sầm
+ánh sáng ban ngày
+
+
+
+sự bóc lột
+hợp đồng tương lai
+
+di truyền học
+ngỗng
+bị cấm túc
+
+gót chân
+túp lều
+
+được hướng dẫn
+
+Malaysia
+biên lợi nhuận
+tấm thảm
+
+trên toàn quốc
+giải Nobel
+sự phẫn nộ
+
+cơn đau
+
+
+các nhà thơ
+ngộ độc
+
+những cơn mưa
+đang hồi phục
+sự đổi mới
+
+
+người cai trị
+tiếng hét
+
+cảnh đẹp
+trượt băng
+
+đập vỡ
+tràn
+đều đặn
+bị lột
+nhà cung ứng
+thiên nga
+công tắc
+
+
+làm chứng
+
+các giải đấu
+du khách
+tội phản quốc
+người được ủy thác
+nước tiểu
+vani
+cân
+Afghanistan
+
+
+được phân bổ
+
+tràng pháo tay
+hói
+
+bước đột phá
+tổ chức từ thiện
+hoan hô
+
+tổ hợp
+
+
+
+truyền đạt
+bài phê bình
+
+cong
+đang giảm
+đáng buồn
+
+
+vi sai
+diễn ngôn
+
+người quyên góp
+đã tải về
+về mặt kinh tế
+làm vui
+được thẩm định
+
+
+bảo lãnh
+độ ẩm không khí
+sự hài hước
+
+
+chỉ báo
+vốn có
+vào nội địa
+hiệp
+sự vô tội
+
+hòn đảo
+sự biện minh
+
+
+
+
+
+nhà truyền giáo
+chủ nghĩa dân tộc
+hư
+
+khét tiếng
+vâng lời
+thuộc tổ chức
+bộ quần áo
+
+
+
+Ba Tư
+
+các nhiếp ảnh gia
+
+nổ lốp bốp
+
+nguyên mẫu
+bí ngô
+
+bị đấm
+đường dốc
+lò phản ứng
+rạn san hô
+tinh chế
+sảng khoái
+sự khước từ
+được gia cố
+phương thuốc
+cây xô thơm
+cạo râu
+
+đơn giản hơn
+đang chìm
+
+đã sắp xếp
+được dàn dựng
+
+
+thẳng thắn
+điểm mạnh
+chịu khổ
+siêu sao
+viễn thông
+kẻ trộm
+
+khăn giấy
+trẻ mới biết đi
+được tận dụng
+hung ác
+
+trọn vẹn
+phóng to
+
+được hạch toán
+nghiện ngập
+sự điều chỉnh
+tổng giám mục
+kiến thức cơ bản
+
+thư mục tham khảo
+
+canxi
+
+bình quân đầu người
+sự chắc chắn
+
+
+
+
+
+quảng cáo truyền hình
+
+
+được cấu thành
+bị giam hãm
+giáo đoàn
+
+tọa độ
+khối lập phương
+
+trang trí
+sắc lệnh
+các định nghĩa
+có chủ ý
+
+cổ tức
+lê bước
+trôi dạt
+thuốc nhuộm
+nhà giáo dục
+
+
+tiến hóa
+hiện vật trưng bày
+
+nghiên cứu sinh
+mảnh vỡ
+
+địa chất
+toàn cầu
+gam
+đạo sư
+bị hack
+
+tiếng Hindi
+các nhà sử học
+
+không đầy đủ
+vô cực
+
+khớp
+ki-lô-mét
+
+ren
+
+
+thiếu nữ
+diễu hành
+chợ
+màng
+nghịch ngợm
+bằng kim loại
+phương pháp luận
+
+
+kẻ sát nhân
+giấc ngủ ngắn
+niken
+
+được đánh số
+lễ vật
+bị bỏ qua
+
+
+
+được đổ
+đã luyện tập
+người tiền nhiệm
+tiền đề
 ]==])

@@ -31246,4 +31246,484 @@ kahinugan
 kalapit
 
 
+
+pagiging magulang
+mga tuktok
+mga pool
+mga paghahanda
+may problema
+
+
+pang-promosyon
+
+magiging
+saykayatriko
+
+
+pawalang-bisa
+mga kaguluhan
+inihaw
+
+
+mga kalasag
+dumudulas
+
+
+lunukin
+sistematiko
+mga teatro
+
+tinono
+walang kamalay-malay
+isinasagawa
+pinag-isa
+hindi matatag
+maliit na maliit
+wuu
+zipper
+
+kasaganahan
+sumusulong
+antigo
+awtonomiya
+
+pang-asal
+simoy
+karnabal
+kalakal
+kongresista
+mga lalagyan
+kooperatiba
+korelasyon
+koresponsal
+mga krus
+kurtina
+mga kurba
+
+
+
+
+hinukay
+
+sobre
+itinanghal
+pagsasamahan
+kathang-isip
+
+
+tuparin
+mga puwang
+
+mga gulay
+
+matibay
+
+mga kaalaman
+
+nakakaakit
+paghuhusga
+hudikatura
+mga talon
+
+lehiyon
+
+masigla
+lohistika
+ibinaba
+
+
+
+pag-iisip
+kalaguyo
+mga nanay
+mga unggoy
+moralidad
+
+
+mga langis
+
+inutang
+mga tagpi
+
+mga portrait
+nagbubuhos
+prestihiyoso
+
+mga dami
+
+
+
+
+
+mga paghahanap
+ngumiti
+mga meryenda
+mga ahas
+soberanya
+
+
+isinailalim
+sinipsip
+
+mag-surf
+simboliko
+i-sync
+nagbabayad ng buwis
+natukso
+
+trilohiya
+mga pabigat
+
+
+
+mga asido
+mga administrador
+ipinalabas
+
+mga paumanhin
+arbitraryo
+awtonomo
+inaverage
+
+balat ng puno
+
+
+
+kapatiran
+Budista
+tagapagtayo
+mga keyk
+karwahe
+mga pagdiriwang
+sensura
+linawin
+
+kompilasyon
+kompositor
+
+
+korespondensiya
+koboy
+mga nasasakdal
+kanais-nais
+mapangwasak
+
+mga edisyon
+
+mas malayo
+paborable
+peminismo
+mga depekto
+mga forum
+pinalaya
+mga galeriya
+
+heograpiko
+pinamamahalaan
+pampamahalaan
+apo
+mga bulwagan
+mga hawakan
+mas mabigat
+mga pahiwatig
+hindi kumpleto
+
+
+
+singil
+manipulasyon
+
+kutyain
+
+
+balkonahe
+
+sinasapian
+
+mga riles
+mga pagbasa
+
+
+
+mga pagkakasunod-sunod
+nanirahan
+panggulugod
+ispiral
+dumura
+tilamsik
+sunud-sunod
+
+panterapiya
+mga sinulid
+napapanahon
+batya
+
+
+
+bigkasin
+
+mga kawad
+
+mga analista
+atmosperiko
+pagpalo
+
+may tatak
+pampuso
+mga Katoliko
+namumuno
+kinukumpirma
+
+
+liwanag ng araw
+
+hinihikayat
+mga establisyimento
+pagsasamantala
+
+
+henetika
+gansa
+
+kinamumuhian
+sakong
+
+
+inutusan
+mga kutsilyo
+
+mga margin
+banig
+monopolyo
+
+
+
+
+
+papeles
+
+mga makata
+pagkalason
+
+mga ulan
+nagpapagaling
+pagpapanibago
+inuulit
+mga riple
+
+mga sigaw
+mga nagbebenta
+mga tanawin
+
+pagkakatay
+
+tapon
+tuluy-tuloy
+hinubaran
+tagapagtustos
+sisne
+mga switch
+sintesis
+mga tattoo
+tumestigo
+tiisin
+mga paligsahan
+mga manlalakbay
+pagtataksil
+mga katiwala
+ihi
+banilya
+tinitimbang
+
+
+
+inilaan
+umapela
+palakpakan
+kalbo
+
+pambihirang tagumpay
+mga kawanggawa
+nagsasaya
+
+mga kombinasyon
+nagkokomento
+mga kompetisyon
+nagkokonekta
+iparating
+
+dumudurog
+kurbado
+bumababa
+nakapanlulumo
+mga destinasyon
+diyagnostiko
+diperensyal
+diskurso
+mga distansya
+mga nag-ambag
+na-download
+ekonomiko
+aliwin
+na-evaluate
+
+mga tagapagtatag
+mga garantiya
+halumigmig ng hangin
+
+
+ipahiwatig
+mga indikasyon
+likas
+sa looban
+
+kawalang-kasalanan
+imbestigador
+pulo
+katwiran
+mga lisensya
+
+
+
+
+misyonero
+nasyonalismo
+pilyo
+naabisuhan
+kilalang-kilala
+
+pang-organisasyon
+mga damit
+
+labis-labis
+
+
+
+mga potograpo
+botohan
+
+mga bilangguan
+prototipo
+kalabasa
+mga bomba
+sinuntok
+rampa
+reaktor
+bahura
+
+nakakapresko
+pag-ayaw
+pinatibay
+mga lunas
+
+mag-ahit
+
+mas simple
+lumulubog
+mga slot
+
+isinadula
+
+mga tangkay
+tuwiran
+mga lakas
+nagdurusa
+
+telekomunikasyon
+mga magnanakaw
+maalalahanin
+mga tisyu
+paslit
+
+
+mga tagumpay
+
+
+di-sinasadya
+
+lulong
+mga pag-aangkop
+arsobispo
+mga batayan
+mga paniki
+bibliograpiya
+sa malawak na paraan
+
+mga kandila
+bawat tao
+katiyakan
+mga pisngi
+mga manok
+
+
+sama-sama
+mga komersyal
+mga komisyon
+kompresyon
+nabuo mula
+
+kongregasyon
+
+mga koordinado
+kubiko
+nagdedeklara
+dekorasyon
+dekreto
+mga kahulugan
+sinadya
+natutuklasan
+dibidendo
+kinakaladkad
+anod
+tina
+mga tagapagturo
+
+
+ebolusyonaryo
+mga eksibit
+mga ekstensyon
+mga fellow
+mga pira-piraso
+mga panggatong
+heolohiko
+
+gramo
+
+na-hack
+mapisa
+
+mga mananalaysay
+
+
+kawalang-hanggan
+sadyang
+mga kasukasuan
+kilometro
+mga laboratoryo
+puntas
+mga talunan
+mas malakas
+dalaga
+nagmamartsa
+pamilihan
+lamad
+nangangalikot
+
+metodolohiya
+
+mga monitor
+
+idlip
+nikel
+mga nominasyon
+may numero
+mga alay
+hindi napansin
+mga pakikipagsosyo
+
+pantalan
+ibinuhos
+
+hinalinhan
+premisa
 ]==])
