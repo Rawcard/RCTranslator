@@ -30766,4 +30766,484 @@ pintor
 pistola
 
 madaling kapitan
+mga mandarambong
+
+nagmumuni-muni
+rehimyento
+muling pagkikita
+santuwaryo
+satanas
+mga dagat
+
+mga sensor
+mga kabibe
+pagkubkob
+manggas
+sonik
+
+mga talumpati
+gulugod
+pagmamaneho
+
+
+panunungkulan
+tekstura
+
+tatsulok
+hindi malinaw
+nasipsip
+pagmamahal
+altitud
+
+inihurno
+pagbe-bake
+
+biblikal
+buu
+
+
+
+
+bumibitak
+tagak
+delegasyon
+demograpiko
+mga paglalarawan
+
+pinakamadali
+turuan
+
+nakatala
+pagpapatala
+lumampas
+hindi kasama
+mga ekspresyon
+nakakalimot
+pasasalamat
+
+adik
+ilustrasyon
+ipataw
+tagapagpahiwatig
+binigyang-kahulugan
+mga dyornal
+paglilibang
+mga haba
+
+manuskrito
+mga marine
+
+mga molekula
+
+mga produksyon
+mga propesor
+mas mabilis
+
+pagiging maaasahan
+mananaliksik
+mga tindero
+
+
+eskultura
+mga pandama
+detektor
+pagtatanghal
+pinausukan
+
+teolohiya
+nanguna
+mga daanan
+ilalim ng tubig
+na-upload
+
+
+
+yehey
+
+alkoholiko
+namangha
+ambisyon
+
+mga arkitekto
+
+
+hiniram
+katalogo
+
+mapagkawanggawa
+nagki-click
+kolektor
+
+
+
+koordinador
+nakapipinsala
+Danes
+pagpapakalat
+binalangkas
+eksotiko
+
+pambabae
+
+
+henosidyo
+sulyap
+
+
+mga headline
+Hebreo
+bayang sinilangan
+makatao
+imyunidad
+ipinapatupad
+minana
+mga mamamatay-tao
+may label
+pagpapalaya
+
+
+masaker
+nasyonalista
+
+pangangailangan
+palayaw
+tagamasid
+malayo sa pampang
+opsyonal
+
+nakaparada
+i-paste
+tagapanguna
+
+inireseta
+mga presyon
+kasaganaan
+panlibangan
+kanlungan
+mga relihiyon
+nababago
+
+sako
+mga pamayanan
+
+mga kalangitan
+mas matalino
+mga ngiti
+
+mga sponsor
+mga selyo
+tumitig
+
+inawit
+mga supplier
+
+napakasama
+teritoryal
+ikatlong bahagi
+hagis
+nababagabag
+berbal
+nilabag
+
+lana
+may pananagutan
+adbokasiya
+
+
+mga anggulo
+
+mga hukbo
+tinasa
+mga atraksyon
+
+mga serbesa
+mga kampana
+sinisi
+
+brigada
+
+
+kardinal
+
+
+
+
+kalinawan
+mga klasiko
+panlinis
+pinagsasama
+
+kumpidensyal
+koordinasyon
+mga bitak
+mga mananayaw
+nagdidirekta
+pagpapasya
+
+simboryo
+tagtuyot
+mga pato
+
+elebasyon
+mga negosyante
+
+ginalugad
+
+mga pagtatapos
+naka-frame
+
+mananalaysay
+pahalang
+pagkamapagpatuloy
+bihag
+pinakamainit
+
+
+tumatagal
+mga liga
+
+literasiya
+mga kasal
+mga migrante
+nakaliligaw
+halumigmig
+pagkamatay
+mga paunawa
+pagkahumaling
+
+partikulo
+
+matiyaga
+mga personalidad
+petrolyo
+parmasyutiko
+patungan
+muling itayo
+mga recording
+
+imbakan ng tubig
+
+
+sensasyon
+
+pastol
+
+dalisdis
+tumutunog
+mga espesyalista
+
+sinaksak
+
+
+
+kinasuhan
+
+nanumpa
+mga kamatis
+
+
+trinidad
+walang trabaho
+magkaisa
+i-unlock
+
+binawi
+na-access
+
+nakatutok
+mga alumni
+
+mga pag-uugali
+mga bisikleta
+
+
+ilibing
+
+
+bakalaw
+
+kumokonsumo
+kinontrata
+mga kasuotan
+
+mga tripulante
+mga anak ng hayop
+
+nagdidisenyo
+mapanira
+nagpapaunlad
+dinoble
+
+mga ekonomiya
+naka-embed
+hindi isinama
+
+nagpapakain
+kamao
+mahilig
+may talento
+pag-hack
+mga lawin
+tagapagmana
+naka-highlight
+
+pagkakulong
+
+
+kasero
+mga paglulunsad
+nakasandal
+mananagot
+
+
+
+mga museo
+
+
+mga parirala
+
+mga kapatagan
+positibo
+pinipigilan
+mga profile
+hinabol
+mga pagsalakay
+
+nakaupo
+
+mga shower
+taos-puso
+
+
+espesyalidad
+
+mga sorpresa
+sampu-sampu
+
+naglilibot
+mga bakas
+
+gupitin
+payong
+mga utilidad
+
+mga ani
+abadiya
+
+
+mga takdang-aralin
+kalakip
+
+bla
+sinisisi
+inukit
+niyog
+
+
+pasilyo
+kredibilidad
+
+
+mga dolphin
+
+mga filter
+mga hangal
+heometriya
+
+tsismis
+mga lolo at lola
+hakutin
+
+mga highway
+
+mga import
+mga insentibo
+makialam
+mga imbestigador
+
+kumakatok
+mga tagas
+
+
+
+pagmamapa
+mga maskara
+metriko
+milisya
+pagpapangalan
+
+
+pambukas
+nalulula
+mga tagapagtanghal
+walang saysay
+mga polo
+mga kagustuhan
+nag-udyok
+kalapitan
+kwalipikasyon
+mga kwalipikasyon
+
+na-render
+inupahan
+binaligtad
+ninakawan
+kalungkutan
+mga senaryo
+mapili
+mga nakatatanda
+sosyalismo
+nakaka-stress
+binatak
+sumisipsip
+mga nangungupahan
+terasa
+
+
+walang duda
+mga uniporme
+i-verify
+
+mga workshop
+
+mapang-abuso
+
+gana
+
+mga bid
+
+
+mga kable
+mga kalkulasyon
+mga sisiw
+ipinaglihi
+kumonsulta
+mga banggaan
+mga pulutong
+sumpain
+natunaw
+
+dinastiya
+ekonomista
+inendorso
+mga Europeo
+
+mga pista
+noo
+mga dayuhan
+mga puntod
+pinagmumultuhan
+ilegal
+
+hilig
+impormal
+natuto
+pagpapahiram
+
+latian
+marsiyal
+kahinugan
+kalapit
+
+
 ]==])

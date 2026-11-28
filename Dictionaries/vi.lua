@@ -30766,4 +30766,484 @@ họa sĩ
 súng lục
 máy in
 dễ bị
+kẻ cướp
+
+suy ngẫm
+trung đoàn
+đoàn tụ
+thánh địa
+quỷ satan
+biển cả
+
+cảm biến
+vỏ sò
+cuộc vây hãm
+tay áo
+
+nhạc phim
+
+cột sống
+
+
+
+nhiệm kỳ
+kết cấu
+thủ quỹ
+tam giác
+không rõ ràng
+
+
+
+
+
+làm bánh
+đẹp đẽ
+thuộc kinh thánh
+la ó
+
+
+có năng lực
+
+
+sếu
+phái đoàn
+nhân khẩu học
+
+người hiến tặng
+dễ nhất
+
+
+đã ghi danh
+ghi danh
+vượt quá
+ngoại trừ
+
+
+lòng biết ơn
+
+
+minh họa
+
+
+được diễn giải
+
+
+độ dài
+phòng chờ
+bản thảo
+lính thủy đánh bộ
+bạc hà
+
+dàn ý
+tác phẩm
+các giáo sư
+nhanh hơn
+
+độ tin cậy
+
+nhà bán lẻ
+xem xét
+đường băng
+tác phẩm điêu khắc
+giác quan
+bộ dò
+trưng bày
+hun khói
+công ty con
+thần học
+đứng đầu
+
+dưới nước
+đã tải lên
+vận tốc
+
+sáp
+yeah
+trách nhiệm giải trình
+người nghiện rượu
+kinh ngạc
+tham vọng
+
+
+
+lô
+
+
+
+
+nhấp chuột
+nhà sưu tập
+
+
+
+điều phối viên
+gây hại
+Đan Mạch
+
+soạn thảo
+
+
+nữ tính
+súng ống
+đài phun nước
+diệt chủng
+cái liếc
+ánh sáng rực
+cỏ khô
+
+tiếng Do Thái
+
+nhân đạo
+miễn dịch
+thực hiện
+thừa kế
+
+được dán nhãn
+giải phóng
+
+cô độc
+thảm sát
+dân tộc chủ nghĩa
+
+sự cần thiết
+biệt danh
+người quan sát
+ngoài khơi
+
+
+đã đỗ
+dán
+người tiên phong
+quảng trường
+được kê đơn
+
+thịnh vượng
+tiêu khiển
+
+
+tái tạo
+
+bao tải
+
+thiếu hụt
+
+thông minh hơn
+nụ cười
+quả cầu
+
+
+
+
+được hát
+
+
+
+
+một phần ba
+
+
+bằng lời
+bị vi phạm
+giọng hát
+len
+chịu trách nhiệm
+vận động
+sự hung hăng
+được phân tích
+
+có thể nói
+
+
+điểm tham quan
+bóng bay
+
+
+bị đổ lỗi
+
+lữ đoàn
+chôn cất
+bị hủy
+hồng y
+
+sâm panh
+
+crôm
+sự rõ ràng
+
+chất tẩy rửa
+
+
+
+
+
+
+chỉ đạo
+quyền quyết định
+mương
+mái vòm
+hạn hán
+
+bị vứt bỏ
+độ nâng
+
+lòng kính trọng
+được khám phá
+
+lớp hoàn thiện
+đóng khung
+cử chỉ
+nhà sử học
+nằm ngang
+lòng hiếu khách
+con tin
+nóng nhất
+riêng lẻ
+
+
+
+
+biết chữ
+
+người di cư
+gây hiểu lầm
+độ ẩm
+tỷ lệ tử vong
+
+nỗi ám ảnh
+
+
+đậu phộng
+dai dẳng
+
+dầu mỏ
+dược phẩm
+giá đỡ
+xây dựng lại
+bản ghi âm
+sự từ chối
+hồ chứa
+
+phế liệu
+
+
+người chăn cừu
+tàu con thoi
+
+nghe như
+
+ánh đèn sân khấu
+bị đâm
+nghiêm khắc
+cứng
+tiền đạo
+bị kiện
+khoản tiền
+tuyên thệ
+cà chua
+buôn bán người
+minh bạch
+chúa ba ngôi
+người thất nghiệp
+
+mở khóa
+hầm
+
+được truy cập
+bất lợi
+
+cựu sinh viên
+một lúc
+
+
+người môi giới
+trình duyệt
+chôn
+
+
+cá tuyết
+điều hòa
+
+ký hợp đồng
+
+
+
+thú con
+mối nguy hiểm
+
+
+
+tăng gấp đôi
+đánh đôi
+các nền kinh tế
+
+bị loại trừ
+
+
+nắm đấm
+
+có năng khiếu
+tấn công mạng
+
+người thừa kế
+được làm nổi bật
+
+sự giam cầm
+Indonesia
+
+
+vụ phóng
+nghiêng người
+chịu trách nhiệm pháp lý
+
+
+mô-đun
+viện bảo tàng
+nhà trẻ
+
+
+bệnh dịch
+
+
+
+
+
+cuộc đột kích
+
+
+mạnh mẽ
+vòi sen
+chân thành
+hát
+tình đoàn kết
+đặc sản
+siêu nhiên
+
+
+lăng mộ
+lưu diễn
+
+
+tỉa
+cái ô
+
+chuyến đi biển
+lợi suất
+tu viện
+
+
+bài tập
+tệp đính kèm
+nam tước
+bla bla
+
+chạm khắc
+dừa
+phạm
+gồm có
+hành lang
+uy tín
+được ghi nhận
+một cách phê phán
+
+điền trang
+bộ lọc
+
+hình học
+ma quỷ
+
+ông bà
+
+tiêu đề trang
+đường cao tốc
+
+
+
+
+điều tra viên
+vị thành niên
+
+
+đòn bẩy
+lớp lót
+
+lập bản đồ
+
+hệ mét
+dân quân
+đặt tên
+
+
+cái mở
+choáng ngợp
+người biểu diễn
+
+cực
+
+
+sự gần gũi
+bằng cấp
+trình độ
+kiểm lâm
+kết xuất
+
+
+bị cướp
+nỗi buồn
+
+chọn lọc
+
+chủ nghĩa xã hội
+
+kéo căng
+mút
+người thuê nhà
+sân thượng
+
+
+
+
+xác minh
+còi
+
+
+ngược đãi
+
+sự thèm ăn
+sân sau
+
+bảng quảng cáo
+kẻ bắt nạt
+dây cáp
+
+
+
+
+vụ tai nạn
+
+
+hòa tan
+phân biệt
+
+nhà kinh tế học
+được tán thành
+người châu Âu
+
+
+trán
+người nước ngoài
+mồ mả
+bị ma ám
+
+hình minh họa
+có khuynh hướng
+không chính thức
+
+cho vay
+bút đánh dấu
+đầm lầy
+thống chế
+sự trưởng thành
+lân cận
+
+
 ]==])
