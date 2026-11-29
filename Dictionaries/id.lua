@@ -33166,4 +33166,484 @@ sangat buruk
 tenggelam di air
 penabuh drum
 
+kemanjuran
+dilebih-lebihkan
+
+
+dieksploitasi
+diekstraksi
+
+orang Filipina
+berkedip
+
+
+para pacar
+memberikan
+
+orang Hawaii
+sakit kepala
+pengapian
+
+
+investigatif
+permata berharga
+
+
+bernavigasi
+
+penjangkauan
+
+pandemi
+
+
+
+ikan tombak
+pengkhotbah
+didahului
+pengadaan
+
+bubur kertas
+kelinci
+tebusan
+rekrutan
+gladi resik
+
+
+berdering terus
+syal
+pemandangan alam
+
+sensorik
+tempat penampungan
+trotoar
+skeptis
+mengantuk
+dengan lancar
+ngebut
+bahan pokok
+stereotip
+
+helai
+
+
+menangguhkan
+pembengkakan
+
+terminologi
+teatrikal
+pengatur waktu
+
+
+jumlah pemilih
+
+bulat
+mendesak agar
+validasi
+
+secara visual
+
+berbobot rata
+aktivisme
+
+di udara
+aduhai
+toko roti
+barak
+kamar-kamar mandi
+pemandian
+orang beriman
+diuntungkan
+
+ditanggung
+makelar
+
+kafein
+dibatasi
+
+pengisi daya
+mengutip sumber
+
+pengulas
+secara komersial
+
+
+para kontributor
+kosmetika
+penyok
+
+
+
+
+
+
+merpati
+
+merangkul erat
+
+
+
+
+
+
+
+berkebun
+garnisun
+roda gigi
+
+dengan senang hati
+niat baik
+
+bertahap
+
+tali kekang
+detak jantung
+
+terhormat sekali
+
+segera terjadi
+perdana
+insulasi
+pemagang
+tidak bertanggung jawab
+bertelur
+pemberi pinjaman
+lokalitas
+
+
+kasur
+digabung
+
+
+tahi lalat
+
+monarki
+berotot
+netralitas
+
+sekat
+
+penguin
+
+
+mengusulkan secara resmi
+hak milik
+prostat
+meninju
+
+omelan
+ruam
+
+mengenang
+
+
+
+
+replika
+
+bermukim
+matang
+ritual
+dikorbankan
+waras
+juru selamat
+indah dipandang
+menyesap
+menampar
+siput
+berputar cepat
+secara statistik
+merangsang
+disurvei
+
+paha-paha
+memberi tip
+toilet
+menerjemahkan
+penerjemah
+
+trofi
+penyetelan
+ambang
+
+
+ragi
+jerawat
+mengiklankan
+meminta maaf
+aspirasi
+pembunuh bayaran
+menugaskan
+
+umat
+pabrik bir
+bohlam
+kardus
+
+carteran
+mengunyah
+
+
+
+kemacetan
+ditaklukkan
+kreditur
+
+
+persilangan
+kriuk
+
+pengantaran
+
+
+diktator
+pola makan
+
+
+koin sepuluh sen
+mengerikan sekali
+ketidaksepakatan
+
+
+
+
+penyusunan
+menyeramkan
+
+sungguh-sungguh
+
+dievakuasi
+punah
+
+dimaafkan
+lemari pembeku
+secara genetik
+
+terwelu
+di sini
+
+
+tidak efektif
+
+merajut
+
+
+bersalin
+makna
+pelanggaran etik
+pagi hari
+
+kutu buku
+
+notifikasi
+kebaruan
+optimisme
+optimasi
+oksida
+
+
+paprika
+periferal
+disematkan
+
+
+menyiapkan
+prevalensi
+
+melafalkan
+
+
+
+burung gagak
+
+membayar kembali
+
+perona pipi
+
+jenuh
+menakut-nakuti
+disaring
+dicukur
+
+mendorong kasar
+melewatkan
+
+jepretan
+
+sofbol
+
+
+menu spesial
+
+pemacu
+tersandung
+kebodohan
+menekan
+
+nyata wujudnya
+buku-buku pelajaran
+lebih tangguh
+remeh
+tidak resmi
+cadar
+serbaguna
+menikah
+
+antropologi
+arteri
+bambu
+kemangi
+
+berdengung
+kaliber
+telepon seluler
+akord
+konsesi
+mengontrak
+juru masak
+halaman dalam
+lambang
+dimahkotai
+
+dekorasi interior
+mengalahkan
+turunan
+ketidaknyamanan fisik
+secara drastis
+jalan masuk
+secara merata
+
+modis
+nelayan
+
+
+berperabot
+kabur
+gotik
+grafiti
+granat
+
+dusun
+dataran-dataran tinggi
+
+
+
+kemunafikan
+membayangkan
+tidak akurat
+permulaan
+tidak kompeten
+tanpa batas waktu
+kaus tim
+
+legislator
+
+tercatat
+
+
+
+naskah kuno
+bertopeng
+labirin
+
+moral
+mutasi
+
+kelalaian
+penghubung
+
+klub malam
+numerik
+pelanggaran pidana
+
+
+macan kumbang
+kacang polong
+postur
+pramusim
+
+
+resonansi
+
+penyelamatan barang
+
+
+makanan laut
+
+pensinyalan
+paling sederhana
+spageti
+
+memata-matai
+pementasan
+sudut pandang
+
+bergoyang lembut
+mencicip
+menggoda
+mengakhiri
+torsi
+
+cuplikan film
+
+inkonstitusional
+
+menjalani perawatan
+
+
+
+kejuruan
+menahan
+hutan kecil
+seng
+terbiasa
+secara memadai
+luar biasa sekali
+
+
+merakit
+
+
+tawar-menawar
+tongkat estafet
+awal-awal
+
+putus hubungan
+katering
+pengisi baterai
+
+kronik-kronik
+bongkahan
+
+kakao
+kompartemen
+
+terkondisi
+kontestan
+korpus
+
+teluk kecil
+
+secara budaya
+arus
+
+dideportasi
+disetorkan
+derivatif
+sepi
+tidak sopan
+rasa takut
+sulih suara
+
+meningkatkan kualitas
+terhibur
+erosi
+
+ekspo
+
+serat-serat
+sayap pasukan
+melarikan diri dari
+menggoda lawan jenis
+galon-galon
+generator
 ]==])

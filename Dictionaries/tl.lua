@@ -33166,4 +33166,484 @@ depekto
 malunod
 
 
+
+
+pagbubukod
+mga eksibisyon
+pinagsamantalahan
+
+mga mali
+Pilipino
+kumikislap
+
+
+mga kasintahan
+pagbibigay
+
+
+mga sakit ng ulo
+ignisyon
+may kapansanan
+
+imbestigatibo
+
+
+kapwa
+mag-navigate
+napakataba
+
+tinatanaw
+pandemya
+mga sipi
+
+perimetro
+isdang pike
+mangangaral
+nauna sa
+pagbili ng gobyerno
+
+
+mga kuneho
+pantubos
+mga rekrut
+ensayo
+
+mahigpit na mahigpit
+
+bandana
+tanawin ng kalikasan
+
+pandama
+mga silungan
+bangketa
+mapag-alinlangan
+inaantok
+
+nagpapatulin
+pangunahing pagkain
+mga stereotype
+hinahalo
+
+pagsupil
+
+suspindihin
+pamamaga ng balat
+mga buntot
+terminolohiya
+pandulaan
+
+
+katiwala
+bilang ng bumoto
+tinatali
+
+
+
+paghihiganti
+
+nagigising
+
+aktibismo
+
+nasa himpapawid
+
+panaderya
+kuwartel
+mga banyo
+mga paliguan
+mananampalataya
+nakinabang
+
+
+mga broker
+
+
+nilimitahan
+magulo
+mga charger
+
+mga silid-aralan
+komentarista
+pangkomersiyo
+
+
+
+mga kosmetiko
+yupi
+
+winawasak
+mga detektib
+
+nawawala
+biguin
+kalapati
+
+niyayakap
+nagtatagal
+hibla ng pagkain
+
+
+mga pagkakaibigan
+
+
+paghahalaman
+garison
+mga gear
+
+buong galak
+mabuting kalooban
+pamahalaan
+
+mga grocery
+
+tibok ng puso
+itinatampok
+
+
+nalalapit
+pasinaya
+insulasyon
+
+iresponsable
+nangingitlog
+mga nagpapautang
+lokalidad
+
+malisyoso
+kutson
+
+mga merito
+ambon
+nunal
+molekula
+monarkiya
+maskulado
+neutralidad
+parsela
+partisyon
+
+mga penguin
+nanalangin
+mas gusto
+nagmumungkahi ng
+
+
+sumusuntok
+mga tuta
+pagngangawa
+pantal
+mga realidad
+naaalala
+mga receiver
+
+mga repleksyon
+
+replika
+mga representasyon
+
+hinog
+mga ritwal
+isinakripisyo
+matino
+tagapagligtas
+magandang tanawin
+higop
+sinampal
+
+umikot
+sa estadistika
+pasiglahin
+sinurbey
+madaling tamaan
+mga hita
+tumagilid
+mga palikuran
+isinasalin
+tagasalin
+
+mga tropeo
+pag-tune
+bingit
+
+gumala
+lebadura
+tagihawat
+mag-anunsyo
+humingi ng tawad
+
+
+italaga
+
+mga mananampalataya
+serbeserya
+bombilya
+karton
+kaswal
+
+ngumuya
+
+mga bangin
+kolateral
+pagsisikip
+nasakop
+mga pinagkakautangan
+pinuna
+
+
+lagutok
+mga kurtina
+mga paghahatid
+pagbagsak
+
+diktador
+mga diyeta
+nagkakaiba
+mga digit
+sampung sentimo
+
+hindi pagkakasundo
+mga alagad
+pagwawalang-bahala
+
+pababang lugar
+pagbalangkas
+nakasisindak
+
+taimtim
+
+inilikas
+naubos na lahi
+ipagbawal
+pinatawad
+
+sa henetika
+binati na
+liebre
+
+
+
+hindi epektibo
+nakikipag-ugnayan
+maggantsilyo
+mga ikot
+panlalaking-panlalaki
+panganganak
+
+maling asal
+mga umaga
+
+
+mga nominado
+mga notification
+bagong bagay
+optimismo
+optimisasyon
+oksido
+mga pintura
+
+mga sili
+periperal
+naka-pin
+
+nagmakaawa
+
+paglaganap
+
+
+mga proporsyon
+
+
+mga uwak
+
+
+mga lubid
+pamula
+mga sabi-sabi
+puspos
+tinatakot
+sinala
+inahitan
+mga mamamaril
+
+nilaktawan
+
+mga kuha
+basang-basa
+
+
+mga sibat
+mga espesyal
+mga manonood ng laro
+udyok ng
+natisod
+katangahan
+sugpuin
+mga duyan
+nahahawakan
+mga aklat-aralin
+mas matigas
+walang kuwenta
+hindi opisyal
+belo
+maraming gamit
+ikinasal
+kinikilala na
+antropolohiya
+arterya
+kawayan
+balanoy
+
+humuhugong
+kalibre
+
+kuwerdas
+mga konsesyon
+kumokontrata
+mga kusinero
+patyo
+taluktok
+kinoronahan
+panlilinlang
+dekorasyon sa bahay
+tinatalo
+
+hindi komportable
+
+daanan ng kotse
+pantay-pantay
+eksempsiyon
+naka-uso
+mga mangingisda
+
+kakila-kilabot na lakas
+may kagamitan
+
+
+
+granada
+mga gitara
+nayon
+mga kabundukan
+
+mga kawit
+
+pagkukunwari
+
+hindi tumpak
+pasimula
+walang kakayahang
+walang katiyakan
+mga jersey
+kamag-anak
+mga mambabatas
+ulang
+naka-log
+mga loop
+malarya
+manipesto
+mga manuskrito
+nakamaskara
+
+monasteryo
+mga moralidad
+mga mutasyon
+
+
+
+mas maganda
+
+numerikal
+
+optiko
+
+pantera
+gisantes
+
+
+mga receptor
+i-refresh
+resonansya
+walang awa
+
+
+satira
+pagkaing-dagat
+inuuga
+pagsenyas
+pinakasimple
+
+
+pang-eespiya
+
+
+mga estatwa
+ugoy
+pagtikim
+nakakatukso
+wakasan
+
+mga tuwalya
+mga trailer
+
+labag sa konstitusyon
+
+
+
+beto
+mga kontrabida
+bokasyonal
+
+
+sink
+sanay
+sapat na sapat
+
+mga ambisyon
+tinatayang
+buuin
+mga average
+mga balota
+pakikipagtawaran
+
+mga simula
+mga kapanganakan
+hiwalayan
+
+charger ng telepono
+mga chef
+mga salaysay
+
+mga kaklase
+kakaw
+kompartamento
+mga komposisyon
+nakakondisyon
+
+korpus
+mga kupon
+
+maaliwalas
+sa kultura
+mga agos
+
+
+idineposito
+mga derivative
+
+walang galang
+pangamba
+pag-dub
+mga botante ng bansa
+pagpapahusay
+naaliw
+erosyon
+
+
+
+mga hibla
+tagiliran
+
+nanliligaw
+mga galon
+mga generator
 ]==])

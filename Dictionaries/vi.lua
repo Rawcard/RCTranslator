@@ -33166,4 +33166,484 @@ hiển thị
 chết chìm
 tay trống
 bền
+hiệu quả điều trị
+phóng đại
+sự loại trừ
+
+bị bóc lột
+
+lỗi lầm
+người Philippines
+nhấp nháy
+
+rượu gin
+bạn gái
+cấp
+
+người Hawaii
+đau đầu
+đánh lửa
+bị suy giảm
+
+
+viên ngọc
+biểu hiện
+
+
+
+tiếp cận cộng đồng
+nhìn ra
+đại dịch
+
+nhận thức chung
+chu vi
+cá chó
+người thuyết giáo
+đi trước
+mua sắm công
+người bảo vệ
+bột giấy
+thỏ
+tiền chuộc
+
+buổi diễn tập
+củng cố thêm
+
+tiếng chuông
+khăn quàng cổ
+cảnh sắc
+tuyển chọn
+
+
+vỉa hè
+hoài nghi
+buồn ngủ
+trơn tru
+chạy quá tốc độ
+lương thực chính
+định kiến
+
+
+
+
+đình chỉ
+sưng tấy
+
+
+
+bộ hẹn giờ
+lữ khách
+
+tỷ lệ cử tri
+buộc
+nhất trí
+thúc giục ai
+
+
+
+
+có trọng số
+chủ nghĩa hoạt động
+sự ra đời
+
+than ôi
+tiệm bánh
+doanh trại
+
+
+tín đồ
+được hưởng lợi
+
+gánh chịu
+
+boong-ke
+
+có giới hạn
+
+bộ sạc
+trích
+
+bình luận viên thể thao
+về mặt thương mại
+xác nhận lại
+làm bối rối
+những người đóng góp
+mỹ phẩm các loại
+vết lõm
+khởi hành
+
+
+giảm sút
+biến mất đi
+làm thất vọng
+chim bồ câu
+bán phá giá
+đón nhận
+bền bỉ
+chất xơ
+đồ gá
+tiêu điểm
+
+
+dạ tiệc
+làm vườn
+đồn binh
+bánh răng
+
+
+thiện chí
+cai quản
+
+hàng tạp hóa
+dây nịt
+nhịp tim
+
+đáng tôn kính
+
+sắp xảy ra
+
+vật liệu cách nhiệt
+thực tập sinh
+vô trách nhiệm
+đẻ
+người cho vay
+địa phương
+
+
+nệm
+
+
+
+nốt ruồi
+
+chế độ quân chủ
+
+tính trung lập
+
+vách ngăn
+
+chim cánh cụt
+đã cầu nguyện
+
+
+
+tuyến tiền liệt
+đấm
+
+lời than phiền
+phát ban
+
+
+máy thu
+được tham chiếu
+
+
+
+
+cư trú
+
+nghi thức
+đã hy sinh
+
+vị cứu tinh
+đẹp như tranh
+nhấm nháp
+tát
+ốc sên
+quay tròn
+về mặt thống kê
+
+
+
+đùi non
+
+
+dịch sang
+người phiên dịch
+truyền
+cúp
+điều chỉnh âm
+bờ vực
+sôi động
+
+men
+mụn trứng cá
+
+
+khát vọng
+
+giao
+
+các tín đồ
+nhà máy bia
+bóng đèn
+bìa các-tông
+
+
+
+
+vách đá
+tài sản thế chấp
+tắc nghẽn
+
+chủ nợ
+
+những lời chỉ trích
+giao thoa
+tiếng giòn
+rèm cửa
+
+sự sụp đổ
+
+nhà độc tài
+
+
+
+đồng mười xu
+thảm khốc tột cùng
+bất đồng
+môn đồ
+coi thường
+nhà phân phối
+xuống dốc
+
+khủng khiếp
+say rượu
+
+
+được sơ tán
+tuyệt chủng
+cấm đoán
+được tha thứ
+tủ đông
+về mặt di truyền
+chào hỏi
+thỏ rừng
+ở đây
+
+
+không hiệu quả
+
+đan
+vòng chạy
+nam tính mạnh mẽ
+thai sản
+
+hành vi sai trái
+
+
+mọt sách
+
+thông báo đẩy
+sự mới lạ
+lạc quan
+tối ưu hóa
+oxit
+
+
+ớt chuông
+ngoại vi
+
+panh
+
+
+sự phổ biến
+
+phát âm
+
+
+
+
+
+trả nợ
+
+phấn hồng
+tin đồn thất thiệt
+bão hòa
+
+được sàng lọc
+cạo
+
+xô đẩy
+bỏ qua bước
+
+chụp nhanh
+ướt sũng
+bóng mềm
+
+
+món đặc biệt
+
+
+vấp ngã
+sự ngu ngốc
+đè nén
+
+hữu hình
+sách giáo khoa các loại
+khó khăn hơn
+tầm thường
+
+mạng che mặt
+đa năng
+cưới
+
+nhân học
+động mạch
+tre
+húng quế
+
+vo ve
+cỡ nòng
+điện thoại di động
+hợp âm
+nhượng bộ
+
+
+sân trong
+
+đăng quang
+sự lừa dối
+trang trí nội thất
+
+phái sinh
+sự khó chịu
+quyết liệt
+đường lái xe vào nhà
+đồng đều
+miễn trừ
+hợp thời trang
+ngư dân
+
+đáng gờm
+được trang bị nội thất
+
+kiểu gô-tích
+hình vẽ graffiti
+lựu đạn
+đàn ghi-ta
+thôn xóm
+vùng cao
+vinh dự lớn
+
+vô cùng
+đạo đức giả
+
+
+
+bất tài
+vô thời hạn
+áo đấu
+
+nhà lập pháp
+tôm hùm
+đã đăng nhập
+
+sốt rét
+
+
+đeo mặt nạ
+mê cung
+
+luân lý
+đột biến
+suýt soát
+sơ suất
+mối liên hệ
+đẹp hơn
+hộp đêm
+số học
+tội phạm nhẹ
+
+gấu trúc
+báo đen
+đậu Hà Lan
+
+tiền mùa giải
+
+làm mới
+cộng hưởng
+
+trục vớt
+võ sĩ đạo
+châm biếm
+hải sản
+
+báo hiệu
+đơn giản nhất
+mì Ý
+
+do thám
+dàn dựng
+
+tượng
+lắc lư
+nếm thử
+hấp dẫn đầy cám dỗ
+
+mô-men xoắn
+
+đoạn giới thiệu
+
+vi hiến
+
+đã trải qua
+vị trí trống
+quyền phủ quyết
+
+dạy nghề
+
+rừng cây
+kẽm
+quen thuộc
+
+thật đáng kinh ngạc
+
+
+lắp ráp
+mức trung bình
+
+mặc cả
+
+sự khởi đầu
+ca sinh
+chia tay
+phục vụ ăn uống
+củ sạc
+các đầu bếp
+ký sự
+khúc
+
+ca cao
+ngăn
+sáng tác
+được điều hòa
+thí sinh
+ngữ liệu
+
+vịnh nhỏ
+ấm cúng
+về mặt văn hóa
+dòng hải lưu
+sự thiếu hụt
+bị trục xuất khỏi nước
+
+các phái sinh
+hoang vắng
+vô lễ
+nỗi sợ hãi
+
+đơn vị bầu cử
+
+được giải trí
+xói mòn
+khám phá ra
+hội chợ
+món yêu thích
+sợi tổng hợp
+sườn
+
+tán tỉnh
+ga-lông
+
 ]==])
