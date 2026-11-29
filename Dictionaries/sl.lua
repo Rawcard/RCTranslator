@@ -561,7 +561,7 @@ pritrditi
 affixes to teden
 trpljenje črnoknjižnik
 privoščiti si
-
+stran od tipkovnice
 afk preveri
 afk nabiranje
 
@@ -5311,7 +5311,7 @@ brazie's pospeševanje gryphon
 žerjavnica dim
 Brazilija
 brazilski
-
+takoj nazaj
 brb dva minute
 preboj oklep
 preboj vrata
@@ -5741,7 +5741,7 @@ zverina udar
 
 brutusk veriga strela
 brutusk prikliči aura
-
+mimogrede
 mehurček
 mehurček in abscess prikliči - mojster
 mehurček žarek
@@ -15555,7 +15555,7 @@ oči of the grom kralj
 oči of somrak
 oči videti ti
 eyesore blaster
-
+lahko
 ez ploskanje
 ez-thro dinamit
 ez-thro dinamit povratni ogenj
@@ -18913,7 +18913,7 @@ gizlock's lutka draženje
 gizlock's lutka draženje učinek
 
 gjalerbron jetnik duša relay
-
+srečno
 
 ledeniški torba
 ledeniški eksplozija
@@ -19822,7 +19822,7 @@ rasti od to
 rasti gor
 grudging spoštovanje
 
-
+moram iti
 straža
 varuh druid
 varuh of starodaven kralji
@@ -19867,7 +19867,7 @@ fantje
 fantje mi lahko narediti to
 telovadnica
 gimnastika
-
+čestitke
 
 
 habitat
@@ -20146,7 +20146,7 @@ hej fantje
 hej tam
 hej y'all
 hej2
-
+zabavaj se
 Hej
 živjo prijatelj
 
@@ -20742,7 +20742,7 @@ ideja
 identify the težava
 
 idiot
-
+ne vem
 če
 če ti vprašaj mene
 če ti insist
@@ -20761,20 +20761,20 @@ ill narediti to jutri
 nezakonit
 nelogičen
 
-
+sem
 im umirajoč
 im dobro z da
 im ne utrujen
 im brez besed
 
-
+po mojem skromnem mnenju
 nezrel
 takoj
 priseljevanje
 
 nesmrten
 imun
-
+po mojem
 
 impending zmaga
 cesarski vizier
@@ -21356,8 +21356,8 @@ stopnja meja
 stopnja gor
 leveling a poklic
 lebdeti
-
-
+iščem skupino
+iščem člane
 knjižnica
 library knjiga
 
@@ -21436,9 +21436,9 @@ lived gor na the hype
 živ soba
 živ pod a skala
 kuščar
+haha
 
-
-
+hahaha
 naložiti
 nalaganje
 nalaganje v
@@ -22136,7 +22136,7 @@ naslednji tema
 naslednji teden
 naslednji vikend
 
-
+ne bom lagal
 Lepo
 lep chat
 lep skupnost
@@ -22340,7 +22340,7 @@ zdaj ali nikoli
 zdaj da ti mention to
 zdaj2
 nikjer
-
+ni problema
 
 
 nuclear energija
@@ -22350,7 +22350,7 @@ nuke jih
 število crunching
 število ena
 število dva
-
+nič ne de
 ugovor
 cilj
 cilj achieved
@@ -22425,7 +22425,7 @@ star2
 oliva
 
 
-
+o bog
 
 na
 na a drugačen stopnja
@@ -22867,18 +22867,18 @@ pleased na srečaj ti
 obilje
 plenty of čas
 zarota zasuk
-
+prosim
 plus petnajst ključ
 plus deset ključ
 plus dvajset ključ
 plus dva ključ
-
+prosim te
 pm mene
 žep izberi
 pesem
+noro
 
-
-
+noro
 točka
 točka of ne vrni
 strup
@@ -23452,7 +23452,7 @@ tvegan
 reka
 
 rl klic
-
+ravno zdaj
 
 rng blagoslovljen mene
 rng hates mene
@@ -24014,7 +24014,7 @@ pameten
 pameten ass
 pameten2
 razbij
-
+ojoj
 nasmeh
 udariti
 dim
@@ -24634,7 +24634,7 @@ krčma
 davek
 taksi
 
-
+iskreno
 čaj
 učiti
 učitelj
@@ -25337,7 +25337,7 @@ dva kos bonus
 dva secs
 dva thirds
 dva-handed
-
+hvala ti
 vrsta
 vrsta v chat
 tajfun
@@ -26152,7 +26152,7 @@ ne bi hotel
 rana
 vau
 wow žeton
-
+dobro odigrano
 wrap a darilo
 wrap tvoj glava okoli to
 wrapping gor
@@ -26170,10 +26170,10 @@ napačen prevod
 napačen2
 napisal
 wrote the napačen stvar
-
-
-
-
+kupim
+kaj za vraga
+prodam
+zamenjam
 
 wyvern želo
 x marks the tarča
@@ -26388,7 +26388,7 @@ zoned ven
 
 
 ne
-
+ne
 sem
 to je
 to je
@@ -26400,8 +26400,8 @@ navada
 gospod
 fant
 
-
-
+ne ne
+jap
 klic
 vrtnica
 dobljen
@@ -26884,7 +26884,7 @@ shranjeno
 testiram
 vrednosti
 hodil
-
+ja
 
 razvijajoč
 puške
@@ -34493,6 +34493,7 @@ voditelj
 
 
 
+matsi
 
 
 
@@ -35167,8 +35168,7 @@ voditelj
 
 
 
-
-
+jezdne živali
 
 
 

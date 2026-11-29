@@ -5741,7 +5741,7 @@ zver udar
 
 brutusk lanac munja
 brutusk prizovi aura
-
+usput
 mehur
 mehur i abscess prizovi - majstor
 mehur zrak
@@ -18913,7 +18913,7 @@ gizlock's lutka izazivanje
 gizlock's lutka izazivanje efekat
 
 gjalerbron zatvorenik duša relay
-
+sretno
 
 ledenički torba
 ledenički eksplozija
@@ -19822,7 +19822,7 @@ rasti od to
 rasti gore
 grudging poštovanje
 
-
+moram ići
 straža
 čuvar druid
 čuvar of drevni kraljevi
@@ -20146,7 +20146,7 @@ hej momci
 hej tamo
 hej y'all
 hej2
-
+zabavi se
 Ćao
 zdravo prijatelj
 
@@ -20742,7 +20742,7 @@ ideja
 identify the problem
 
 idiot
-
+ne znam
 ako
 ako ti pitaj mene
 ako ti insist
@@ -20767,14 +20767,14 @@ im dobro sa da
 im ne umoran
 im govormanje
 
-
+po mom skromnom mišljenju
 nezreo
 odmah
 useljavanje
 
 besmrtan
 imun
-
+po meni
 
 impending pobeda
 imperijalni vizier
@@ -21356,8 +21356,8 @@ nivo granica
 nivo gore
 leveling a zanimanje
 lebdeti
-
-
+tražim grupu
+tražim članove
 knjižnica
 library knjiga
 
@@ -21436,9 +21436,9 @@ lived gore na the hype
 živi soba
 živi ispod a stena
 gušter
+haha
 
-
-
+hahaha
 učitati
 učitavanje
 učitavanje u
@@ -22136,7 +22136,7 @@ sledeći tema
 sledeći nedelja
 sledeći vikend
 
-
+neću lagati
 Lepo
 lep chat
 lep zajednica
@@ -22232,12 +22232,12 @@ bučan
 nijedan
 publicistika
 neprofitan
-
+početnik
 
 
 rezanci
 podne
-
+ne ne
 
 normalan
 normal tamnica
@@ -22872,13 +22872,13 @@ plus petnaest ključ
 plus deset ključ
 plus dvadeset ključ
 plus dva ključ
-
+molim te
 pm mene
 džep izaberi
 pjesma
+brutalno
 
-
-
+brutalno
 tačka
 tačka of ne vrati
 otrov
@@ -23452,7 +23452,7 @@ rizičan
 reka
 
 rl poziv
-
+upravo sad
 
 rng blagosloven mene
 rng hates mene
@@ -24014,7 +24014,7 @@ pametan
 pametan ass
 pametan2
 razbij
-
+joj
 osmeh
 udariti
 dim
@@ -24634,7 +24634,7 @@ krčma
 porez
 taksi
 
-
+iskreno
 čaj
 podučavati
 učitelj
@@ -26170,10 +26170,10 @@ pogrešan prevod
 pogrešan2
 napisao
 wrote the pogrešan stvar
+kupujem
 
-
-
-
+prodajem
+mijenjam
 
 wyvern žaoka
 x marks the meta
@@ -26400,8 +26400,8 @@ ne mogu
 gospodine
 momak
 
-
-
+ma ne
+aha da
 poziv
 ruža
 dobiven
@@ -26409,8 +26409,8 @@ dobiven
 ću
 želim
 daj mi
-
-
+nemam pojma
+nekako
 nekako
 
 više ne
@@ -26884,7 +26884,7 @@ sačuvano
 testiram
 vrednosti
 hodao
-
+da
 
 razvijajući
 puške
@@ -34493,6 +34493,7 @@ kritizirati
 
 
 
+matsi
 
 
 
@@ -35167,8 +35168,7 @@ kritizirati
 
 
 
-
-
+jahaće životinje
 
 
 

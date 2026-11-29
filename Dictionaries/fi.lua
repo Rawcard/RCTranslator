@@ -5741,7 +5741,7 @@ raakalainen iske
 brutusk jousilaukaus
 brutusk ketju salama
 brutusk kutsu aura
-
+muuten
 kupla
 kupla ja abscess kutsu - mestari
 kupla säde
@@ -18913,7 +18913,7 @@ gizlock's nukke pilkka
 gizlock's nukke pilkka vaikutus
 hyvä työ
 gjalerbron vanki sielu relay
-
+onnea
 
 jäätikkö laukku
 jäätikkö räjähdys
@@ -19822,7 +19822,7 @@ kasva -sta se
 kasva ylös
 grudging kunnioitus
 
-
+pakko mennä
 vartija
 vartija druidi
 vartija muinainen kuninkaat
@@ -20146,7 +20146,7 @@ hei kaverit
 hei siellä
 hei y'all
 hei2
-
+pidä hauskaa
 moi
 moi ystävä
 
@@ -20767,14 +20767,14 @@ minä hyvä kanssa että
 minä ei väsynyt
 minä speechless
 
-
+nöyrän mielipiteeni mukaan
 Kypsymätön
 Välittömästi
 maahanmuutto
 
 kuolematon
 immuuni
-
+mielestäni
 
 impending voitto
 keisarillinen vizier
@@ -21356,8 +21356,8 @@ taso raja
 taso ylös
 leveling ammatti
 leijua
-
-
+etsin ryhmää
+etsin jäseniä
 kirjasto
 kirjasto kirja
 
@@ -21436,9 +21436,9 @@ elävä rent vapaa
 Olohuone
 elävä alla kivi
 lisko
+haha
 
-
-
+hahaha
 ladata
 lataa
 Ladataan sisään
@@ -22136,7 +22136,7 @@ Seuraava aihe
 seuraava viikko
 Ensi viikonloppuna
 
-
+en valehtele
 kiva
 kiva chatti
 Mukava yhteisö
@@ -22872,13 +22872,13 @@ plus viisitoista avain
 plus kymmenen avain
 plus kaksikymmentä avain
 plus kaksi avain
-
+pliis
 Laita mulle PM
 tasku valitse
 runo
+siistiä
 
-
-
+siistiä
 piste
 piste ei palaa
 myrkky
@@ -23452,7 +23452,7 @@ Riskialtista
 joki
 
 rl kutsu
-
+just nyt
 rng
 rng siunattu minua
 rng hates minua
@@ -24014,7 +24014,7 @@ pienempi
 älykäs perse
 älykäs2
 murskaa
-
+huoh
 hymy
 iskeä
 savu
@@ -24634,7 +24634,7 @@ taverna
 vero
 taksi
 
-
+rehellisesti sanottuna
 tee
 opeta
 opettaja
@@ -26170,10 +26170,10 @@ väärä käännös
 väärä2
 kirjoitti
 wrote väärä asia
-
+ostetaan
 mitä helvettiä
-
-
+myydään
+vaihdetaan
 wyvern
 wyvern pisto
 x marks kohde
@@ -26358,7 +26358,7 @@ sinun hautajaiset
 sinun posti
 sinun savior on täällä
 youre liian kiltti
-
+sinun omasi
 itsesi
 
 
@@ -26400,15 +26400,15 @@ en aio
 herra
 nuorukainen
 
-
-
+ei
+jep
 kutsu
 ruusu
 saatu
 
 aio
 haluta
-
+anna mulle
 en tiiä
 vähän
 vähän
@@ -34493,6 +34493,7 @@ kielto
 
 
 
+matskut
 
 
 
@@ -35167,8 +35168,7 @@ kielto
 
 
 
-
-
+ratsut
 
 
 

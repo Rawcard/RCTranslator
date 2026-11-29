@@ -5741,7 +5741,7 @@ halimaw bagsak
 brutusk putok ng pana
 brutusk kadena kidlat
 brutusk tawagin aura
-
+siya nga pala
 bula
 bula at abscess tawagin - amo
 bula sinag
@@ -6115,7 +6115,7 @@ bilhin2
 
 buying isang takbo
 
-
+bilhin agad
 buzzard kagat
 buzzer sapilitang paggawa
 lagari
@@ -15555,7 +15555,7 @@ mga mata ng ang kulog hari
 mga mata ng takipsilim
 mga mata tingnan ikaw
 eyesore blaster
-
+madali
 ez palakpak
 ez-thro dinamita
 ez-thro dinamita sumabog
@@ -18913,7 +18913,7 @@ gizlock's manika panunukso
 gizlock's manika panunukso epekto
 magandang trabaho
 gjalerbron bilanggo kaluluwa relay
-
+goodluck
 
 glasyal bag
 glasyal pagsabog
@@ -20146,7 +20146,7 @@ uy mga tsong
 uy doon
 uy y'all
 uy
-
+enjoy
 hi
 hi kaibigan
 
@@ -20767,14 +20767,14 @@ ako ayos kasama na
 ako hindi pagod
 ako speechless
 
-
+sa aking hamak na opinyon
 Immature
 Kaagad
 
 
 
 
-
+sa tingin ko
 
 impending tagumpay
 imperyal vizier
@@ -21356,8 +21356,8 @@ antas limitasyon
 antas pataas
 leveling isang propesyon
 
-
-
+naghahanap ng grupo
+naghahanap ng kasama
 aklatan
 aklatan aklat
 
@@ -21438,7 +21438,7 @@ buhay ilalim isang bato
 
 hahahaha
 
-
+hahahaha
 
 naglo-load
 Naglo-load
@@ -21731,7 +21731,7 @@ Meeting stone
 
 
 
-
+okay lang
 
 malapitan
 malapitan dps
@@ -22136,7 +22136,7 @@ Susunod na topic
 susunod linggo
 Sa susunod na weekend
 
-
+di ako magsisinungaling
 maganda
 maganda chat
 Magandang komunidad
@@ -22232,12 +22232,12 @@ node parating
 
 
 
-
+baguhan
 
 
 
 Tanghali
-
+hindi
 
 
 normal piitan
@@ -22872,13 +22872,13 @@ plus labinlima susi
 plus sampu susi
 plus dalawampu susi
 plus dalawa susi
-
+pakiusap naman
 I-PM mo ako
 bulsa piliin
 
+astig
 
-
-
+astig
 puntos
 puntos ng hindi balik
 lason
@@ -23452,7 +23452,7 @@ Delikado
 ilog
 
 rl tawag
-
+ngayon na
 rng
 rng pinagpala ako
 rng hates ako
@@ -24014,7 +24014,7 @@ matalino
 matalino pwet
 matalino2
 durugin
-
+hay naku
 
 
 usok
@@ -25346,7 +25346,7 @@ Typical
 
 tyrannical linggo
 u-lumingon
-
+hay
 pangit
 
 
@@ -26170,10 +26170,10 @@ mali pagsasalin
 mali2
 
 wrote ang mali bagay
-
+bibili
 anong nangyari
-
-
+nagbebenta
+palit
 wyvern
 wyvern kagat
 x marks ang target
@@ -26187,7 +26187,7 @@ x marks ang target
 
 
 
-
+oo nga
 
 taon
 taon2
@@ -26358,7 +26358,7 @@ iyong libing
 iyong koreo
 iyong savior ay dito
 youre masyado mabait
-
+sa iyo
 ikaw mismo
 
 
@@ -26400,18 +26400,18 @@ ayaw
 
 
 
-
-
+di na
+yup
 tawag
 
 
 
-
-
-
-
-
-
+gagawin
+gusto
+bigay mo
+ewan
+medyo
+parang
 
 
 bawatkatawan
@@ -26884,7 +26884,7 @@ na-save
 
 mga halaga
 naglakad
-
+oo
 
 umuunlad
 mga baril
@@ -35168,7 +35168,7 @@ maghabi
 
 
 
-
+mga sasakyan
 
 
 

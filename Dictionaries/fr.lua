@@ -5741,7 +5741,7 @@ Heurtoir de brute
 Tir d'arc de Brutusk
 Chaîne d'éclairs de Brutusk
 Aura d'invocation de Brutusk
-
+au fait
 Bulle
 bulle et abcès invoquer - maître
 Faisceau de bulles
@@ -20767,7 +20767,7 @@ je suis bien avec que
 je suis pas fatigué
 je suis sans voix
 
-
+à mon humble avis
 Immature
 Immédiatement
 
@@ -22876,9 +22876,9 @@ svp
 Envoie-moi un MP
 poche choisir
 
+trop bien
 
-
-
+trop bien
 point
 point de non retour
 poison
@@ -26173,7 +26173,7 @@ wrote le faux chose
 cherche à acheter
 c'est quoi ce bordel
 cherche à vendre
-
+échange
 
 
 x marks le Cible
@@ -26396,22 +26396,22 @@ tu es
 
 
 peux pas
+ne va pas
 
 
 
-
-
+nan
 
 appelant
 
 
 
-
-
-
-
-
-
+vais
+veux
+donne-moi
+sais pas
+un peu
+genre
 
 
 chaquecorps
@@ -26606,7 +26606,7 @@ inclut
 convenir
 généralement
 objectifs
-
+dois
 intéressé
 juge
 lignes
@@ -26884,7 +26884,7 @@ sauvegardé
 tester
 valeurs
 
-
+ouais
 inquiétude
 
 armes à feu
@@ -34493,6 +34493,7 @@ critiquer
 
 
 
+compos
 
 
 
@@ -35167,8 +35168,7 @@ critiquer
 
 
 
-
-
+montures
 
 
 

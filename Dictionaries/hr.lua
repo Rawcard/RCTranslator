@@ -5741,7 +5741,7 @@ grubijan tresni
 brutusk hitac iz luka
 brutusk lanac munja
 brutusk prizovi aura
-
+usput
 mjehur
 mjehur i abscess prizovi - gospodar
 mjehur zraka
@@ -18913,7 +18913,7 @@ gizlock's lutka provokacija
 gizlock's lutka provokacija učinak
 dobar posao
 gjalerbron zatvorenik duša relay
-
+sretno
 
 ledenjački torba
 ledenjački eksplozija
@@ -19822,7 +19822,7 @@ rasti od to
 rasti gore
 grudging poštovanje
 
-
+moram ići
 stražar
 čuvar druid
 čuvar od drevni kraljevi
@@ -20146,7 +20146,7 @@ hej ljudi
 hej tamo
 hej y'all
 hej2
-
+zabavi se
 ćao
 bok prijatelj
 
@@ -20742,7 +20742,7 @@ ideja
 identify problem
 
 idiot
-
+ne znam
 ako
 ako ti pitaj mene
 Ako inzistiraš
@@ -20767,14 +20767,14 @@ ja dobro s da
 ja ne umoran
 ja speechless
 
-
+po mom skromnom mišljenju
 Nezreo
 Odmah
 useljavanje
 
 besmrtan
 imun
-
+po meni
 
 impending pobjeda
 carski vizier
@@ -21356,8 +21356,8 @@ razina granica
 razina gore
 leveling zanimanje
 lebdjeti
-
-
+tražim grupu
+tražim članove
 knjižnica
 library knjiga
 
@@ -21436,9 +21436,9 @@ lived gore do hype
 Dnevni boravak
 živ ispod kamen
 gušter
+haha
 
-
-
+hahaha
 učitati
 učitavanje
 Učitavam
@@ -22136,7 +22136,7 @@ Sljedeća tema
 sljedeći tjedan
 Sljedeći vikend
 
-
+neću lagati
 lijepo
 lijepo chat
 Draga zajednica
@@ -22232,12 +22232,12 @@ bučan
 nijedan
 publicistika
 neprofitan
-
+početnik
 
 
 rezanci
 Podne
-
+ne ne
 
 normalan
 normal tamnica
@@ -22872,13 +22872,13 @@ plus petnaest ključ
 plus deset ključ
 plus dvadeset ključ
 plus dva ključ
-
+molim te
 Pošalji mi PM
 džep odaberi
 pjesma
+brutalno
 
-
-
+brutalno
 bod
 bod od ne povratak
 otrov
@@ -23452,7 +23452,7 @@ Riskantno
 rijeka
 
 rl zov
-
+upravo sad
 rng
 rng blagoslovljen mene
 rng hates mene
@@ -24014,7 +24014,7 @@ pametan
 pametan guzica
 pametan2
 razbij
-
+joj
 osmijeh
 udariti
 dim
@@ -24634,7 +24634,7 @@ krčma
 porez
 taksi
 
-
+iskreno
 čaj
 poduči
 učitelj
@@ -26170,10 +26170,10 @@ pogrešan prijevod
 pogrešan2
 napisao
 wrote pogrešan stvar
-
+kupujem
 što po vragu
-
-
+prodajem
+mijenjam
 wyvern
 wyvern žalac
 x marks meta
@@ -26358,7 +26358,7 @@ tvoj pogreb
 tvoj pošta
 tvoj savior je ovdje
 youre previše ljubazan
-
+tvoj vlastiti
 sebe
 
 
@@ -26400,8 +26400,8 @@ neću
 gospodine
 momak
 
-
-
+ma ne
+aha da
 zov
 ruža
 dobiven
@@ -26409,9 +26409,9 @@ dobiven
 ću
 želim
 daj mi
-
-
-
+nemam pojma
+nekako
+otprilike
 
 više ne
 svakitijelo
@@ -26884,7 +26884,7 @@ spremljeno
 testiram
 vrijednosti
 hodao
-
+da
 
 razvijajući
 puške
@@ -34493,6 +34493,7 @@ kritizirati
 
 
 
+matsi
 
 
 
@@ -35167,8 +35168,7 @@ kritizirati
 
 
 
-
-
+jahaće životinje
 
 
 

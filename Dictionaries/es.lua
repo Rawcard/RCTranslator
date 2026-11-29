@@ -5741,7 +5741,7 @@ Embate brutal
 Tiro con arco de Brutusk
 Cadena de relámpagos de Brutusk
 Aura de invocación de Brutusk
-
+por cierto
 burbuja
 burbuja y absceso invocar - maestro
 Haz de burbujas
@@ -20767,7 +20767,7 @@ soy bien con que
 soy no cansado
 soy sin palabras
 
-
+en mi humilde opinión
 Inmaduro
 Inmediatamente
 
@@ -21438,7 +21438,7 @@ vivo bajo a roca
 
 jajajaja
 
-
+jajaja
 
 Cargando
 Cargando
@@ -22136,7 +22136,7 @@ Siguiente tema
 siguiente semana
 El finde que viene
 
-
+no voy a mentir
 bonito
 agradable chat
 Buena comunidad
@@ -22237,7 +22237,7 @@ novato2
 novatos
 
 Mediodía
-
+nop
 ni
 Normal
 normal mazmorra
@@ -22876,9 +22876,9 @@ por favor
 Mándame un privado
 bolsillo elegir
 
+brutal
 
-
-
+brutal
 punto
 punto de no regresar
 veneno
@@ -23442,7 +23442,7 @@ derecha turno
 bien2
 
 Anillo
-
+QEPD
 rip apagado
 rip el bandaid off
 
@@ -23452,7 +23452,7 @@ Arriesgado
 río
 
 rl llamada
-
+ahora mismo
 suerte
 suerte bendito me
 suerte hates Yo
@@ -26173,7 +26173,7 @@ wrote el mal cosa
 quiero comprar
 qué coño
 quiero vender
-
+cambio
 
 
 x marks el Objetivo
@@ -26358,7 +26358,7 @@ tu funeral
 tu correo
 tu savior es aquí
 eres también tipo
-
+tuyo
 tú mismo
 
 
@@ -26388,30 +26388,30 @@ zoned Fuera
 Generación Z
 
 no
-
+no
 soy
 es
 eso es
 eres
 somos
 no es
-
-
+no puedo
+no va a
 señor
 
 
 
-
+sip
 llamada
 
 
 
 voy a
 quiero
-
-
-
-
+dame
+ni idea
+como que
+más o menos
 
 ya no
 cadacuerpo
@@ -26884,7 +26884,7 @@ guardado
 probando
 valores
 caminó
-
+sí
 preocupación
 desarrollando
 
@@ -34493,6 +34493,7 @@ colesterol
 
 
 
+materiales
 
 
 
@@ -35167,8 +35168,7 @@ colesterol
 
 
 
-
-
+monturas
 
 
 

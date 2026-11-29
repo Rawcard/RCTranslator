@@ -5741,7 +5741,7 @@ Rohlingsschlag
 brutusk Bogenschuss
 brutusk Kette Blitz
 brutusk beschwören aura
-
+übrigens
 Blase
 Blase und Abszess beschwören - Meister
 Blasenstrahl
@@ -20767,7 +20767,7 @@ ich bin gut mit dass
 ich bin nicht müde
 ich bin sprachlos
 
-
+meiner bescheidenen Meinung nach
 Unreif
 Sofort
 
@@ -21436,9 +21436,9 @@ lebend Miete frei
 Wohnzimmer
 lebend unter a Fels
 
+lol
 
-
-
+lol
 
 Lade
 Lädt
@@ -22876,9 +22876,9 @@ bitte
 Schreib mir 'ne PN
 Tasche wählen
 
+geil
 
-
-
+geil
 Punkt
 Punkt von nein zurückkehren
 Gift
@@ -23452,7 +23452,7 @@ Riskant
 Fluss
 
 rl ruf
-
+gerade
 Zufall
 Zufall gesegnet mich
 Zufall hates mich
@@ -26173,7 +26173,7 @@ wrote der falsch Ding
 suche zu kaufen
 was zum Teufel
 biete an
-
+tausche
 
 
 x marks der Ziel
@@ -26358,7 +26358,7 @@ dein funeral
 dein Post
 dein savior ist hier
 du bist auch Art
-
+deins
 dich
 
 
@@ -26388,30 +26388,30 @@ zoned Nicht dabei
 Gen Z
 
 nicht
-
+nicht
 ich bin
 es ist
 das ist
 du bist
 wir sind
 ist nicht
-
-
+kann nicht
+wird nicht
 Herr
 
 
-
-
+nö
+jep
 ruf
 
 
 
 werde
 will
-
-
-
-
+gib mir
+keine Ahnung
+irgendwie
+irgendwie so
 
 nicht mehr
 jedeKörper
@@ -26884,7 +26884,7 @@ gespeichert
 testen
 Werte
 gelaufen
-
+ja
 
 
 
@@ -35168,7 +35168,7 @@ langlebig
 
 
 
-
+Reittiere
 
 
 

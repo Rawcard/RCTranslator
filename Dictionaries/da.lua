@@ -3531,7 +3531,7 @@ bg forstærkninger - ondeath proc aura
 
 bias
 cykel
-
+bud
 bidding guld
 stor
 stor baby
@@ -5741,7 +5741,7 @@ brutal smæk
 brutusk bueskud
 brutusk kæde lyn
 brutusk tilkald aura
-
+forresten
 boble
 boble og abscess tilkald - mester
 boble stråle
@@ -18913,7 +18913,7 @@ gizlock's dukke hån
 gizlock's dukke hån effekt
 godt arbejde
 gjalerbron fange sjæl relay
-
+held og lykke
 
 gletsjer taske
 gletsjer eksplosion
@@ -19822,7 +19822,7 @@ växa fra det
 växa op
 grudging respekt
 
-
+skal gå
 vagt
 vogter druide
 vogter af ældgammel konger
@@ -20146,7 +20146,7 @@ hej venner
 hej der
 hej y'all
 hej2
-
+hav det sjovt
 hej
 hej ven
 
@@ -20767,14 +20767,14 @@ jeg fin med at
 jeg ikke træt
 jeg speechless
 
-
+efter min ydmyge mening
 Umoden
 Med det samme
 indvandring
 
 odödlig
 immun
-
+efter min mening
 
 impending sejr
 kejserlig vizier
@@ -21356,8 +21356,8 @@ niveau grænse
 niveau op
 leveling en erhverv
 svæv
-
-
+søger gruppe
+søger medlemmer
 bibliotek
 bibliotek bog
 
@@ -21436,9 +21436,9 @@ levende rent fri
 Stue
 levende under en sten
 firben
+hahaha
 
-
-
+haha
 last
 indlæser
 Indlæser
@@ -22136,7 +22136,7 @@ Næste emne
 næste uge
 Næste weekend
 
-
+skal ikke lyve
 fint
 flot chat
 Rart fællesskab
@@ -22232,7 +22232,7 @@ støjende
 ingen
 faglitteratur
 nonprofit
-
+nybegynder
 
 
 nudler
@@ -22872,13 +22872,13 @@ plus femten nøgle
 plus ti nøgle
 plus tyve nøgle
 plus to nøgle
-
+please
 Send mig en PM
 lomme vælg
 digt
+fedt
 
-
-
+fedt
 point
 point af nej återvända
 gift
@@ -23452,7 +23452,7 @@ Risikabelt
 flod
 
 rl kalder
-
+lige nu
 rng
 rng velsignet mig
 rng hates mig
@@ -24014,7 +24014,7 @@ smart
 smart røv
 smart2
 knus
-
+suk
 
 
 røg
@@ -24634,7 +24634,7 @@ taunting nu
 skat
 taxa
 
-
+ærligt talt
 te
 undervis
 lærer
@@ -26170,10 +26170,10 @@ forkert oversættelse
 forkert2
 skrev
 wrote forkert ting
-
+køber
 hvad i helvede
-
-
+sælger
+bytter
 wyvern
 wyvern stik
 x marks mål
@@ -26358,7 +26358,7 @@ din begravelse
 din post
 din savior er her
 youre for venlig
-
+din egen
 dig selv
 
 
@@ -26400,18 +26400,18 @@ vil ikke
 hr.
 
 
-
-
+næ
+jep
 kalder
 
 
 
 skal
 vil
-
-
+giv mig
+ved ikke
 lidt
-
+agtigt
 
 længere
 hverkropp
@@ -26884,7 +26884,7 @@ gemt
 tester
 værdier
 
-
+ja
 
 udviklende
 
@@ -29634,7 +29634,7 @@ partikler
 
 straffe
 permanent
-
+kæledyr
 lommer
 forudsige
 præsenterende
@@ -35168,7 +35168,7 @@ holdbar
 
 
 
-
+ridedyr
 
 
 

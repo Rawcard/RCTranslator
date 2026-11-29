@@ -2500,7 +2500,7 @@ hòa hợp đến thiên nhiên 25 dose giảm
 hòa hợp đến lõi
 đang hòa hợp
 Tạm biệt
-
+đấu giá
 auction nhà
 sách nói
 ặc
@@ -8811,7 +8811,7 @@ coordinate tốt hơn
 đương đầu
 cope và seethe
 
-
+đồng
 copper rìu
 copper trận chiến rìu
 copper bọc tay
@@ -13081,7 +13081,7 @@ driving nhà
 máy bay không người lái dọn dẹp
 máy bay không người lái hover
 máy bay không người lái khiêu khích
-
+rơi
 drop một thích
 drop tất cả remaining bắn cung mục tiêu
 drop cổ đại cipher
@@ -18913,7 +18913,7 @@ gizlock's dummy khiêu khích
 gizlock's dummy khiêu khích hiệu ứng
 làm tốt lắm
 gjalerbron tù nhân linh hồn relay
-
+chúc may mắn
 
 băng giá túi
 băng giá vụ nổ
@@ -19822,7 +19822,7 @@ lớn lên từ nó
 lớn lên lên
 grudging tôn trọng
 
-
+phải đi
 lính canh
 người bảo vệ druid
 người bảo vệ của cổ đại vua
@@ -20146,7 +20146,7 @@ này các bạn
 này đó
 này y'all
 này2
-
+chơi vui nhé
 chào
 chào bạn
 
@@ -20198,7 +20198,7 @@ hit của bạn ceiling
 hits đóng đến nhà
 hits khác
 
-
+hừm
 
 
 
@@ -20742,7 +20742,7 @@ Tôi không muốn lắm
 identify vấn đề
 
 đồ ngu
-
+không biết
 nếu
 nếu bạn hỏi tôi
 Nếu bạn khăng khăng vậy
@@ -20767,14 +20767,14 @@ tôi ổn với rằng
 tôi không mệt
 tôi speechless
 
-
+theo ý kiến khiêm tốn của tôi
 Trẻ con
 Ngay lập tức
 
 
 
 
-
+theo mình
 
 impending chiến thắng
 đế quốc vizier
@@ -20923,7 +20923,7 @@ invites going ra
 
 
 
-
+ngoài đời
 irl bạn
 irl vấn đề
 irl đồ đạc
@@ -21356,8 +21356,8 @@ cấp độ giới hạn
 cấp độ lên
 leveling một nghề
 
-
-
+tìm nhóm
+tìm thêm người
 
 library sách
 
@@ -21436,9 +21436,9 @@ sống rent tự do
 Phòng khách
 sống dưới một đá
 
+haha
 
-
-
+=))
 
 đang tải
 Đang vào game
@@ -21731,7 +21731,7 @@ cuộc họp
 
 
 
-
+bình thường
 
 
 
@@ -22136,7 +22136,7 @@ Chủ đề tiếp theo
 tiếp theo tuần
 Cuối tuần sau
 
-
+không nói dối
 hay
 đẹp trò chuyện
 Cộng đồng thân thiện
@@ -22237,7 +22237,7 @@ gà2
 
 
 Buổi trưa
-
+không đâu
 
 
 normal hầm ngục
@@ -22872,13 +22872,13 @@ cộng mười lăm chìa khóa
 cộng mười chìa khóa
 cộng hai mươi chìa khóa
 cộng hai chìa khóa
-
+làm ơn đi
 Nhắn riêng cho tôi
 túi chọn
 
+đỉnh
 
-
-
+đỉnh
 điểm
 điểm của không trở về
 
@@ -23452,7 +23452,7 @@ Mạo hiểm
 sông
 
 rl tiếng gọi
-
+ngay bây giờ
 
 rng ban phước tôi
 rng hates tôi
@@ -24014,7 +24014,7 @@ thông minh
 thông minh mông
 thông minh2
 đập
-
+chán thật
 
 
 khói
@@ -24634,7 +24634,7 @@ taunting bây giờ
 
 
 
-
+nói thật
 trà
 dạy
 
@@ -25346,7 +25346,7 @@ loại trong trò chuyện
 
 tyrannical tuần
 u-quay
-
+ôi trời
 
 
 
@@ -26170,10 +26170,10 @@ sai bản dịch
 sai2
 
 wrote sai thứ
-
+mua
 cái quái gì vậy
-
-
+bán
+đổi
 phi long
 phi long chích
 x marks mục tiêu
@@ -26187,7 +26187,7 @@ x marks mục tiêu
 
 
 
-
+ừ đúng
 
 năm
 năm2
@@ -26358,7 +26358,7 @@ của bạn tang lễ
 của bạn thư
 của bạn savior là đây
 youre quá tử tế
-
+của bạn đó
 chính bạn
 
 
@@ -26400,18 +26400,18 @@ sẽ không
 
 
 
-
-
+thôi
+yup
 tiếng gọi
 
 
 
-
-
-
-
-
-
+sẽ
+muốn
+đưa đây
+chả biết
+hơi hơi
+kiểu như
 
 
 mỗicơ thể
@@ -26606,7 +26606,7 @@ nhất là
 vừa
 
 
-
+phải
 quan tâm
 thẩm phán
 
@@ -26884,7 +26884,7 @@ tuyến đường
 đang thử
 
 đã đi bộ
-
+ừ
 lo lắng
 
 
@@ -29634,7 +29634,7 @@ bị ám ảnh
 mục sư
 
 
-
+thú cưng
 
 dự đoán
 trình bày
@@ -35168,7 +35168,7 @@ tiếng Quan Thoại
 cột buồm
 tầm thường kém cỏi
 trộn lẫn
-
+thú cưỡi
 tử tế nhất
 
 Bắc Âu

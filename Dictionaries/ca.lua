@@ -561,7 +561,7 @@ afegir
 affixes aquest setmana
 aflicció bruixot
 permetre's
-
+absent
 afk comprovar
 afk recol·lectant
 
@@ -5311,7 +5311,7 @@ braser de ballant flames
 braser fum
 Brasil
 
-
+ara torno
 brb dos minuts
 bretxa armadura
 bretxa porta
@@ -5741,7 +5741,7 @@ brutal cop
 brutusk tret d'arc
 brutusk cadena llamp
 brutusk invocar aura
-
+per cert
 bombolla
 bombolla i abscess invocar - mestre
 bombolla raig
@@ -15555,7 +15555,7 @@ ulls de el tro rei
 ulls de crepuscle
 ulls veure tu
 eyesore blàster
-
+fàcil
 ez aplaudir
 ez-thro dinamita
 ez-thro dinamita contraproduent
@@ -18913,7 +18913,7 @@ gizlock's maniquí provocar
 gizlock's maniquí provocar efecte
 
 gjalerbron presoner ànima relay
-
+sort
 
 glacial bossa
 glacial explosió
@@ -19822,7 +19822,7 @@ créixer de ho
 créixer amunt
 grudging respecte
 
-
+me n'he d'anar
 guàrdia
 guardià druida
 guardià de antic reis
@@ -19867,7 +19867,7 @@ nois
 nois nosaltres poder fer aquest
 gimnàs
 gimnàstica
-
+enhorabona
 
 
 hàbitat
@@ -20146,7 +20146,7 @@ ei nois
 ei allà
 ei y'all
 ei2
-
+diverteix-te
 Hola
 hola amic
 
@@ -20742,7 +20742,7 @@ idea
 identify el problema
 
 idiota
-
+no ho sé
 si
 si tu preguntar em
 si tu insist
@@ -20761,20 +20761,20 @@ ill fer ho demà
 il·legal
 il·lògic
 
-
+sóc
 im morint
 im bé amb que
 im no cansat
 im sense paraules
 
-
+en la meva humil opinió
 immadur
 immediatament
 immigració
 
 immortal
 immune
-
+per mi
 
 impending victòria
 imperial vizier
@@ -20923,7 +20923,7 @@ invites anant fora
 invocació
 factura
 invocar xuen
-
+a la vida real
 irl amic
 irl problema
 irl coses
@@ -21356,8 +21356,8 @@ nivell límit
 nivell amunt
 leveling a professió
 levitar
-
-
+busco grup
+busco membres
 biblioteca
 library llibre
 
@@ -21436,9 +21436,9 @@ vivent rent lliure
 vivent habitació
 vivent sota a roca
 llangardaix
+haha
 
-
-
+hahaha
 carregar
 carregant
 carregant en
@@ -21467,7 +21467,7 @@ lògic
 inici de sessió
 
 registres
-
+jaja
 
 
 
@@ -22136,7 +22136,7 @@ següent tema
 següent setmana
 següent cap de setmana
 
-
+no mentiré
 Genial
 agradable chat
 agradable comunitat
@@ -22232,12 +22232,12 @@ sorollós
 cap
 no-ficció
 sense ànim de lucre
-
+novell
 
 
 fideus
 migdia
-
+nop
 
 normal
 normal masmorra
@@ -22340,7 +22340,7 @@ ara o mai
 ara que tu mention ho
 ara2
 enlloc
-
+de res
 
 
 nuclear energia
@@ -22350,7 +22350,7 @@ número
 número crunching
 número un
 número dos
-
+és igual
 objecció
 objectiu
 objectiu achieved
@@ -22425,7 +22425,7 @@ vell2
 oliva
 
 
-
+mare meva
 
 a
 a a diferent nivell
@@ -22867,18 +22867,18 @@ pleased a trobar tu
 abundància
 plenty de temps
 trama torçar
-
+si us plau
 més quinze clau
 més deu clau
 més vint clau
 més dos clau
-
+sisplau
 pm em
 butxaca triar
 poema
+brutal
 
-
-
+brutal
 punt
 punt de no tornar
 verí
@@ -23452,7 +23452,7 @@ arriscat
 riu
 
 rl crida
-
+ara mateix
 
 rng beneït em
 rng hates em
@@ -24014,7 +24014,7 @@ intel·ligent
 intel·ligent ass
 intel·ligent2
 esclafar
-
+quin pal
 somriure
 colpejar
 fum
@@ -24634,7 +24634,7 @@ taverna
 impost
 taxi
 
-
+sincerament
 te
 ensenyar
 professor
@@ -25337,7 +25337,7 @@ dos peça bonus
 dos secs
 dos thirds
 dos-handed
-
+gràcies
 tipus
 tipus en chat
 tifó
@@ -26152,7 +26152,7 @@ no voldria
 ferida
 wow
 wow testimoni
-
+ben jugat
 wrap a regal
 wrap teu cap al voltant ho
 wrapping amunt
@@ -26170,10 +26170,10 @@ incorrecte traducció
 incorrecte2
 va escriure
 wrote el incorrecte cosa
-
-
-
-
+compro
+què collons
+venc
+canvio
 
 wyvern picada
 x marks el objectiu
@@ -26388,7 +26388,7 @@ zoned fora
 
 
 no
-
+no
 soc
 és
 això és
@@ -26396,21 +26396,21 @@ ets
 som
 no és
 no puc
-
+no farà
 senyor
 noi
 
-
-
+que no
+sip
 crida
 rosa
 obtingut
 
 vaig a
 vull
-
-
-
+dona'm
+ni idea
+una mica
 una mica
 
 més
@@ -26884,7 +26884,7 @@ desat
 provant
 valors
 ha caminat
-
+sí
 
 desenvolupant
 armes de foc
@@ -34493,6 +34493,7 @@ colesterol
 
 
 
+materials
 
 
 
@@ -35167,8 +35168,7 @@ colesterol
 
 
 
-
-
+muntures
 
 
 

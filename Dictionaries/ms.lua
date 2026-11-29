@@ -3531,7 +3531,7 @@ bg bala bantuan - ondeath proc aura
 
 bias
 sepeda
-
+tawaran
 lelang emas
 besar
 besar bayi
@@ -18913,7 +18913,7 @@ gizlock's boneka ejek
 gizlock's boneka ejek efek
 kerja bagus
 gjalerbron tahanan jiwa relay
-
+semoga beruntung
 
 glasial tas
 glasial ledakan
@@ -19822,7 +19822,7 @@ tumbuh dari itu
 tumbuh atas
 grudging hormat
 
-
+harus pergi
 pengawal
 penjaga druid
 penjaga dari kuno raja
@@ -20146,7 +20146,7 @@ hei kawan
 hei sana
 hei y'all
 hei2
-
+selamat bersenang-senang
 hai
 hai teman
 
@@ -20742,7 +20742,7 @@ ide
 identify masalah
 
 bodoh
-
+nggak tahu
 jika
 jika kamu tanya aku
 Kalau awak berkeras
@@ -20767,14 +20767,14 @@ aku baik dengan itu
 aku tidak lelah
 aku tanpa kata
 
-
+menurut pendapat saya
 Tak matang
 Serta-merta
 
 
 
 kebal
-
+menurutku
 
 impending kemenangan
 kekaisaran vizier
@@ -20923,7 +20923,7 @@ invites pergi keluar
 
 
 
-
+di dunia nyata
 irl teman
 irl masalah
 irl barang
@@ -21356,8 +21356,8 @@ level batas
 level atas
 naik level a profesi
 
-
-
+cari grup
+cari anggota
 
 library buku
 
@@ -21436,9 +21436,9 @@ hidup sewa bebas
 Ruang tamu
 hidup bawah a batu
 
+wkwk
 
-
-
+wkwkwk
 
 memuat
 Sedang memuatkan
@@ -21731,7 +21731,7 @@ Batu pertemuan
 
 
 
-
+biasa aja
 
 jarak dekat
 jarak dekat dps
@@ -22136,7 +22136,7 @@ Topik seterusnya
 berikutnya minggu
 Hujung minggu depan
 
-
+nggak bohong
 bagus
 bagus obrolan
 Komuniti yang baik
@@ -22237,7 +22237,7 @@ pemula2
 
 
 Tengah hari
-
+nggak
 
 
 normal penjara bawah tanah
@@ -22872,13 +22872,13 @@ plus lima belas kunci
 plus sepuluh kunci
 plus dua puluh kunci
 plus dua kunci
-
+tolong dong
 PM saya
 saku pilih
 
+mantap
 
-
-
+mantap
 titik
 titik dari tidak kembali
 racun
@@ -23452,7 +23452,7 @@ Berisiko
 sungai
 
 rl memanggil
-
+sekarang
 acak
 acak diberkati aku
 acak hates saya
@@ -24014,7 +24014,7 @@ pintar
 pintar pantat
 pintar2
 hancurkan
-
+ya ampun
 
 
 asap
@@ -24634,7 +24634,7 @@ tauren
 pajak
 taksi
 
-
+jujur
 teh
 ajar
 
@@ -25346,7 +25346,7 @@ Memang biasa
 
 tyrannical minggu
 u-putar
-
+duh
 
 
 
@@ -26170,10 +26170,10 @@ salah terjemahan
 salah2
 
 wrote salah benda
-
+beli
 apa benda
-
-
+jual
+tukar
 wyvern
 wyvern sengat
 x marks sasaran
@@ -26358,7 +26358,7 @@ kamu pemakaman
 milikmu surat
 kamu savior adalah sini
 kamu juga jenis
-
+punyamu
 dirimu
 
 
@@ -26400,18 +26400,18 @@ tidak akan
 
 
 
-
-
+enggak
+yoi
 memanggil
 
 
 
-
-
-
-
-
-
+bakal
+mau
+kasih aku
+entah
+agak
+semacam
 
 
 setiaptubuh
@@ -26884,7 +26884,7 @@ disimpan
 menguji
 
 
-
+iya
 kebimbangan
 berkembang
 senapang
@@ -34493,7 +34493,7 @@ garis lintang
 
 
 menguasai
-
+bahan
 
 mumi
 mencalonkan

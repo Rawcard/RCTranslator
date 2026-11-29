@@ -5741,7 +5741,7 @@ vadállat csapás
 brutusk nyíllövés
 brutusk lánc villám
 brutusk idézés aura
-
+amúgy
 buborék
 buborék és abscess idézés - mester
 buborék sugár
@@ -18913,7 +18913,7 @@ gizlock's báb gúny
 gizlock's báb gúny hatás
 jó munka
 gjalerbron fogoly lélek relay
-
+sok sikert
 
 jeges táska
 jeges robbanás
@@ -19822,7 +19822,7 @@ nő -tól az
 nő fel
 grudging tisztelet
 
-
+mennem kell
 őr
 őrző druida
 őrző ősi királyok
@@ -20146,7 +20146,7 @@ hé srácok
 hé ott
 hé y'all
 hé2
-
+jó szórakozást
 szia
 szia barát
 
@@ -20767,14 +20767,14 @@ logikátlan
 én nem fáradt
 én speechless
 
-
+szerény véleményem szerint
 Éretlen
 Azonnal
 bevándorlás
 
 halhatatlan
 immunis
-
+szerintem
 
 impending győzelem
 birodalmi vizier
@@ -21356,8 +21356,8 @@ szint határ
 szint fel
 leveling egy szakma
 lebeg
-
-
+csapatot keresek
+tagokat keresek
 könyvtár
 library könyv
 
@@ -21436,9 +21436,9 @@ lived fel a hype
 Nappali
 élő alatt egy kő
 gyík
+haha
 
-
-
+hahaha
 betölt
 betöltés
 Betöltés
@@ -22136,7 +22136,7 @@ Következő téma
 következő hét
 Jövő hétvégén
 
-
+nem hazudok
 szép
 szép csevegés
 Kedves közösség
@@ -22876,9 +22876,9 @@ légyszi
 Írj priviben
 zseb választ
 vers
+király
 
-
-
+király
 pont
 pont nem visszatérés
 méreg
@@ -23452,7 +23452,7 @@ Kockázatos
 folyó
 valóság
 rl hívás
-
+most éppen
 rng
 rng áldott engem
 rng hates engem
@@ -24014,7 +24014,7 @@ okos
 okos segg
 okos2
 zúz
-
+jaj
 mosoly
 lesújt
 füst
@@ -24634,7 +24634,7 @@ kocsma
 adó
 taxi
 
-
+őszintén
 tea
 tanít
 tanár
@@ -26170,10 +26170,10 @@ rossz fordítás
 rossz2
 írt
 wrote a rossz dolog
-
+vennék
 mi a fene
-
-
+eladó
+cserélnék
 wyvern
 wyvern csípés
 x marks a célpont
@@ -26358,7 +26358,7 @@ tiéd temetés
 tiéd posta
 tiéd savior van itt
 youre túl kedves
-
+a tiéd
 magad
 
 
@@ -26400,15 +26400,15 @@ nem fogok
 uram
 fiú
 
-
-
+á nem
+aha igen
 hívás
 rózsa
 kapott
 
 fog
 akarok
-
+add ide
 nemtom
 amolyan
 amolyan
@@ -26884,7 +26884,7 @@ mentve
 tesztelek
 értékek
 sétált
-
+ja
 
 fejlődő
 
@@ -34493,6 +34493,7 @@ tilalom
 
 
 
+matsok
 
 
 
@@ -35167,8 +35168,7 @@ tilalom
 
 
 
-
-
+hátasok
 
 
 

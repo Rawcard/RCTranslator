@@ -5741,7 +5741,7 @@ kaba kuvvet çarp
 brutusk ok atışı
 brutusk zincir şimşek
 brutusk çağır aura
-
+bu arada
 kabarcık
 kabarcık ve abscess çağır - usta
 kabarcık ışın
@@ -18913,7 +18913,7 @@ gizlock's dummy alay
 gizlock's dummy alay etki
 iyi iş
 gjalerbron tutsak ruh relay
-
+bol şans
 
 buzul çanta
 buzul patlama
@@ -19822,7 +19822,7 @@ büyü -den o
 büyü yukarı
 grudging saygı
 defol
-
+gitmem lazım
 muhafız
 koruyucu druid
 koruyucu kadim krallar
@@ -20146,7 +20146,7 @@ hey arkadaşlar
 hey orada
 hey y'all
 hey2
-
+iyi eğlenceler
 selam
 selam arkadaş
 
@@ -20767,14 +20767,14 @@ ben iyi ile o
 ben değil yorgun
 ben speechless
 
-
+naçizane fikrimce
 Olgunlaşmamış
 Hemen
 göç
 
 ölümsüz
 bağışık
-
+bence
 imo ama
 impending zafer
 imparatorluk vizier
@@ -21356,8 +21356,8 @@ seviye sınır
 seviye yukarı
 leveling meslek
 havada süzülmek
-
-
+grup arıyorum
+üye arıyorum
 kütüphane
 kütüphane kitap
 
@@ -21436,9 +21436,9 @@ yaşayan rent özgür
 Oturma odası
 yaşayan altında kaya
 kertenkele
+haha
 
-
-
+ahahaha
 yüklemek
 yükleme
 Yükleniyor
@@ -22136,7 +22136,7 @@ Sıradaki konu
 sonraki hafta
 Gelecek hafta sonu
 
-
+yalan yok
 güzel
 güzel sohbet
 Güzel topluluk
@@ -22878,7 +22878,7 @@ cep seç
 şiir
 pog
 
-
+efsane
 puan
 puan hayır dönüş
 zehir
@@ -23452,7 +23452,7 @@ Riskli
 nehir
 
 rl çağrı
-
+şu an
 
 rng kutsanmış beni
 rng hates beni
@@ -24014,7 +24014,7 @@ akıllı
 akıllı kıç
 akıllı2
 parçala
-
+offf
 gülümseme
 vurmak
 duman
@@ -24634,7 +24634,7 @@ meyhane
 vergi
 taksi
 
-
+açıkçası
 çay
 öğret
 öğretmen
@@ -26170,10 +26170,10 @@ yanlış çeviri
 yanlış2
 yazdı
 wrote yanlış şey
-
+alıyorum
 ne halt
-
-
+satılık
+takaslık
 vivern
 vivern iğne
 x marks hedef
@@ -26401,7 +26401,7 @@ efendim
 delikanlı
 
 yok
-
+hı hı evet
 çağrı
 gül
 alınmış
@@ -26884,7 +26884,7 @@ kaydedildi
 test ediyorum
 değerler
 yürüdü
-
+evet
 
 gelişen
 
@@ -34493,6 +34493,7 @@ olay örgüleri
 
 
 
+malzemeler
 
 
 
@@ -35167,8 +35168,7 @@ olay örgüleri
 
 
 
-
-
+binekler
 
 
 

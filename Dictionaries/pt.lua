@@ -5741,7 +5741,7 @@ Batida de Bruto
 Tiro com Arco do Brucutu
 Cadeia de Raios do Brucutu
 Aura de Evocação do Brucutu
-
+aliás
 Bolha
 Bolha e Abcesso Evocar - Mestre
 Raio de Bolha
@@ -18913,7 +18913,7 @@ gizlock's Boneco Provocação
 gizlock's Boneco Provocação efeito
 bom trabalho
 gjalerbron prisoner alma relay
-
+boa sorte
 
 Bolsa Glacial
 glacial explosão
@@ -20146,7 +20146,7 @@ ei pessoal
 ei lá
 ei y'all
 ei2
-
+divirta-se
 oi
 oi amigo
 
@@ -20767,7 +20767,7 @@ estou bem com que
 estou não cansado
 estou sem palavras
 
-
+na minha humilde opinião
 Imaturo
 Imediatamente
 
@@ -21356,8 +21356,8 @@ nível limite
 Passar de nível
 upando a profissão
 
-
-
+procurando grupo
+procurando membros
 biblioteca
 biblioteca livro
 
@@ -21438,7 +21438,7 @@ vivo sob a rocha
 
 kkkkk
 
-
+kkkkk
 
 Carregando
 Carregando
@@ -22136,7 +22136,7 @@ Próximo assunto
 próximo semana
 No próximo fim de semana
 
-
+não vou mentir
 legal
 legal
 Comunidade legal
@@ -22876,9 +22876,9 @@ por favor
 Me manda PM
 bolso escolher
 
+brabo
 
-
-
+brabo
 ponto
 ponto de não retornar
 veneno
@@ -23452,7 +23452,7 @@ Arriscado
 rio
 
 rl chamado
-
+agora
 sorte
 sorte abençoado mim
 sorte hates Eu
@@ -26170,10 +26170,10 @@ errado tradução
 errado2
 escreveu
 wrote el errado coisa
-
+compro
 que porra é essa
-
-
+vendo
+troco
 
 
 x marks el Alvo
@@ -26358,7 +26358,7 @@ seu funeral
 seu correio
 seu savior é aqui
 você é também tipo
-
+seu
 tú mismo
 
 
@@ -26388,30 +26388,30 @@ zoned Saída
 Geração Z
 
 não faz
-
+não
 eu sou
 é
 isso é
 você é
 nós somos
 não é
-
-
+não posso
+não vai
 senhor
 
 
-
-
+não não
+aham
 chamado
 
 
 
 vou
 quero
-
-
-
-
+me dá
+sei lá
+meio que
+mais ou menos
 
 mais agora
 cadacorpo
@@ -26884,7 +26884,7 @@ guardado
 a testar
 valores
 andou
-
+sim
 preocupação
 a desenvolver
 armas de fogo
@@ -34493,6 +34493,7 @@ colesterol
 
 
 
+materiais
 
 
 
@@ -35167,8 +35168,7 @@ colesterol
 
 
 
-
-
+montarias
 
 
 

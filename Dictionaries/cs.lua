@@ -3531,7 +3531,7 @@ bg posily - ondeath proc aura
 
 zaujatost
 kolo
-
+nabídka
 bidding zlato
 velký
 velký dítě
@@ -5741,7 +5741,7 @@ surovec úder
 brutusk výstřel z luku
 brutusk řetěz blesk
 brutusk přivolej aura
-
+mimochodem
 bublina
 bublina a abscess přivolej - mistr
 bublina paprsek
@@ -18913,7 +18913,7 @@ gizlock's figurína posměch
 gizlock's figurína posměch efekt
 dobrá práce
 gjalerbron vězeň duše relay
-
+hodně štěstí
 
 ledovcový taška
 ledovcový výbuch
@@ -19822,7 +19822,7 @@ rosť od to
 rosť nahoru
 grudging respekt
 
-
+musím jít
 stráž
 strážce druid
 strážce z prastarý králové
@@ -20146,7 +20146,7 @@ hej lidi
 hej tam
 hej y'all
 hej2
-
+bav se
 čau
 ahoj přítel
 
@@ -20742,7 +20742,7 @@ nápad
 identify problém
 
 idiot
-
+nevím
 pokud
 pokud ty ptát mě
 Když trváš
@@ -20767,14 +20767,14 @@ jsem dobrý s že
 jsem ne unavený
 jsem speechless
 
-
+podle mého skromného názoru
 Nezralý
 Okamžitě
 imigrace
 
 nesmrtelný
 imunní
-
+podle mě
 
 impending vítězství
 císařský vizier
@@ -21356,8 +21356,8 @@ dopis
 úroveň nahoru
 leveling povolání
 levitovat
-
-
+hledám skupinu
+hledám členy
 knihovna
 library kniha
 
@@ -21436,9 +21436,9 @@ lived nahoru k hype
 Obývák
 živý pod kámen
 ještěrka
+haha
 
-
-
+hahaha
 náklad
 načítání
 Načítám
@@ -22136,7 +22136,7 @@ Další téma
 další týden
 Příští víkend
 
-
+nebudu lhát
 pěkné
 pěkné chat
 Příjemná komunita
@@ -22232,7 +22232,7 @@ hlučný
 žádný
 literatura faktu
 neziskový
-
+nováček
 
 
 nudle
@@ -22872,13 +22872,13 @@ plus patnáct klíč
 plus deset klíč
 plus dvacet klíč
 plus dva klíč
-
+prosím tě
 Napiš mi PM
 kapsa vyber
 báseň
+bomba
 
-
-
+bomba
 bod
 bod z ne návrat
 jed
@@ -23452,7 +23452,7 @@ Riskantní
 řeka
 
 rl volání
-
+právě teď
 rng
 rng požehnaný mě
 rng hates mě
@@ -24014,7 +24014,7 @@ chytrý
 chytrý zadek
 chytrý2
 rozdrť
-
+bože
 
 
 kouř
@@ -24634,7 +24634,7 @@ taunting teď
 daň
 taxi
 
-
+upřímně
 čaj
 učit
 učitel
@@ -26170,10 +26170,10 @@ napsaný
 špatný2
 napsal
 wrote špatný věc
-
+koupím
 co to je
-
-
+prodám
+vyměním
 wyverna
 wyverna žihadlo
 x marks cíl
@@ -26358,7 +26358,7 @@ tvůj pohřeb
 tvůj pošta
 tvůj savior je zde
 youre příliš laskavý
-
+tvůj vlastní
 sebe
 
 
@@ -26400,18 +26400,18 @@ nebudu
 pane
 
 
-
-
+ne ne
+jop
 volání
 
 
 
 budu
 chci
-
-
+dej mi
+nevím vůbec
 trochu
-
+tak nějak
 
 už ne
 každýtělo
@@ -26884,7 +26884,7 @@ uloženo
 testuji
 hodnoty
 
-
+jo
 obava
 rozvíjející
 
@@ -34493,6 +34493,7 @@ dusit se
 
 
 
+matsy
 
 
 
@@ -35167,8 +35168,7 @@ dusit se
 
 
 
-
-
+jezdecká zvířata
 
 
 

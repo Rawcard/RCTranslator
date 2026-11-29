@@ -5741,7 +5741,7 @@ brutal walnij
 brutusk strzał z łuku
 brutusk łańcuch błyskawica
 brutusk przyzwij aura
-
+przy okazji
 bańka
 bańka i abscess przyzwij - mistrz
 bańka promień
@@ -15555,7 +15555,7 @@ oczy z grzmot król
 oczy z zmierzch
 oczy widzieć ty
 eyesore miotacz
-
+łatwo
 łatwizna
 ez-thro dynamit
 ez-thro dynamite odwrotny skutek
@@ -18913,7 +18913,7 @@ gizlock's manekin prowokacja
 gizlock's manekin prowokacja efekt
 dobra robota
 gjalerbron więzień dusza relay
-
+powodzenia
 
 lodowcowy torba
 lodowcowy wybuch
@@ -19822,7 +19822,7 @@ rośnij od to
 rośnij w górę
 grudging szacunek
 
-
+muszę lecieć
 strażnik
 strażnik druid
 strażnik z starożytny królowie
@@ -20146,7 +20146,7 @@ hej ludzie
 hej tam
 hej y'all
 hej2
-
+baw się dobrze
 cześć
 cześć przyjaciel
 
@@ -20742,7 +20742,7 @@ pomysł
 identify problem
 
 idiota
-
+nie wiem
 jeśli
 jeśli ty zapytaj mnie
 Skoro nalegasz
@@ -20767,14 +20767,14 @@ jestem dobry z że
 jestem nie zmęczony
 jestem speechless
 
-
+moim skromnym zdaniem
 Niedojrzały
 Natychmiast
 imigracja
 
 nieśmiertelny
 odporny
-
+moim zdaniem
 
 impending zwycięstwo
 cesarski vizier
@@ -21356,8 +21356,8 @@ poziom limit
 poziom w górę
 leveling profesja
 lewitować
-
-
+szukam grupy
+szukam ludzi
 biblioteka
 biblioteka książka
 
@@ -21436,9 +21436,9 @@ lived w górę do hype
 żywy pokój
 żywy pod skała
 jaszczurka
+haha
 
-
-
+hahaha
 ładować
 ładowanie
 Ładuję się
@@ -22136,7 +22136,7 @@ Następny temat
 następny tydzień
 W następny weekend
 
-
+nie będę kłamał
 fajnie
 miło chat
 Miła społeczność
@@ -22872,13 +22872,13 @@ plus piętnaście klucz
 plus dziesięć klucz
 plus dwadzieścia klucz
 plus dwa klucz
-
+proszę cię
 Napisz priv
 kieszeń wybierz
 wiersz
+sztos
 
-
-
+sztos
 punkt
 punkt z nie powrót
 trucizna
@@ -23452,7 +23452,7 @@ Ryzykowne
 rzeka
 
 rl wołanie
-
+teraz
 
 rng błogosławiony mnie
 rng hates mnie
@@ -24014,7 +24014,7 @@ mądry
 mądry dupa
 mądry2
 roztrzaskaj
-
+eh
 uśmiech
 uderzyć
 dym
@@ -24634,7 +24634,7 @@ tawerna
 podatek
 taksówka
 
-
+szczerze
 herbata
 naucz
 nauczyciel
@@ -26152,7 +26152,7 @@ nie zrobiłby
 rana
 wow
 wow żeton
-
+dobrze zagrane
 Zapakować prezent
 wrap twój głowa wokół to
 Kończę
@@ -26170,10 +26170,10 @@ zły tłumaczenie
 zły2
 napisał
 wrote zły rzecz
-
+kupię
 co do diabła
-
-
+sprzedam
+wymienię
 wiwerna
 wiwerna żądło
 x marks cel
@@ -26358,7 +26358,7 @@ twój pogrzeb
 twój poczta
 twój savior jest tutaj
 youre też miły
-
+twój własny
 siebie
 
 
@@ -26400,15 +26400,15 @@ nie będę
 panie
 chłopak
 
-
-
+nie no
+jup
 wołanie
 róża
 otrzymany
 
 zamierzam
 chcę
-
+daj mi
 nie wiem
 trochę
 trochę
@@ -26884,7 +26884,7 @@ zapisany
 testuję
 wartości
 szedł
-
+no
 troska
 rozwijający
 pistolety
@@ -34493,6 +34493,7 @@ prohibicja
 
 
 
+matsy
 
 
 
@@ -35167,8 +35168,7 @@ prohibicja
 
 
 
-
-
+wierzchowce
 
 
 

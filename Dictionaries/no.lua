@@ -3531,7 +3531,7 @@ bg forsterkninger - ondeath proc aura
 
 skjevhet
 sykkel
-
+bud
 bidding gull
 stor
 stor baby
@@ -5741,7 +5741,7 @@ brutal smell
 brutusk bueskudd
 brutusk lenke lyn
 brutusk tilkall aura
-
+forresten
 boble
 boble og abscess tilkall - mester
 boble stråle
@@ -15555,7 +15555,7 @@ extremely viktig
 øyne av skumring
 øyne se du
 eyesore blaster
-
+lett
 ez klapp
 ez-thro dynamitt
 ez-thro dynamitt slå tilbake
@@ -18913,7 +18913,7 @@ gizlock's dukke hån
 gizlock's dukke hån effekt
 bra jobbet
 gjalerbron fange sjel relay
-
+lykke til
 
 isbre veske
 isbre eksplosjon
@@ -19822,7 +19822,7 @@ växa fra det
 växa opp
 grudging respekt
 
-
+må stikke
 vakt
 vokter druide
 vokter av eldgammel konger
@@ -20146,7 +20146,7 @@ hei folkens
 hei der
 hei y'all
 hei2
-
+ha det gøy
 hei
 hei venn
 
@@ -20767,14 +20767,14 @@ jeg fin med at
 jeg ikke trøtt
 jeg speechless
 
-
+etter min ydmyke mening
 Umoden
 Umiddelbart
 innvandring
 
 odödlig
 immun
-
+etter min mening
 
 impending seier
 keiserlig vizier
@@ -21356,8 +21356,8 @@ nivå grense
 nivå opp
 leveling en yrke
 sveve
-
-
+søker gruppe
+søker medlemmer
 bibliotek
 bibliotek bok
 
@@ -21436,9 +21436,9 @@ levende rent fri
 Stue
 levende under en stein
 øgle
+hahaha
 
-
-
+haha
 last
 laster
 Laster inn
@@ -22136,7 +22136,7 @@ Neste tema
 neste uke
 Neste helg
 
-
+skal ikke lyve
 fint
 fin chat
 Hyggelig fellesskap
@@ -22232,7 +22232,7 @@ støyende
 ingen
 sakprosa
 ideell
-
+nybegynner
 
 
 nudler
@@ -22872,13 +22872,13 @@ pluss femten nøkkel
 pluss ti nøkkel
 pluss tjue nøkkel
 pluss to nøkkel
-
+vær så snill
 Send meg PM
 lomme velg
 dikt
+råtøft
 
-
-
+råtøft
 poeng
 poeng av nei återvända
 gift
@@ -23452,7 +23452,7 @@ Risikabelt
 elv
 
 rl kaller
-
+akkurat nå
 rng
 rng velsignet meg
 rng hates meg
@@ -24014,7 +24014,7 @@ smart
 smart ræv
 smart2
 knus
-
+sukk
 
 
 røyk
@@ -24634,7 +24634,7 @@ taunting nå
 skatt
 taxi
 
-
+ærlig talt
 te
 lær bort
 lærer
@@ -26170,10 +26170,10 @@ feil oversettelse
 feil2
 skrev
 wrote feil ting
-
+kjøper
 hva i helvete
-
-
+selger
+bytter
 wyvern
 wyvern stikk
 x marks mål
@@ -26358,7 +26358,7 @@ din begravelse
 din post
 din savior er her
 youre for snill
-
+din egen
 deg selv
 
 
@@ -26400,18 +26400,18 @@ vil ikke
 herr
 
 
-
-
+næh
+jepp
 kaller
 
 
 
 skal
 vil
-
-
+gi meg
+vet ikke
 litt
-
+liksom
 
 lenger
 hverkropp
@@ -26884,7 +26884,7 @@ lagret
 tester
 verdier
 
-
+ja
 
 utviklende
 
@@ -29634,7 +29634,7 @@ partikler
 
 straffer
 permanent
-
+kjæledyr
 lommer
 forutsi
 presenterende
@@ -35168,7 +35168,7 @@ slitesterk
 
 
 
-
+ridedyr
 
 
 

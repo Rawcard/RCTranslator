@@ -3531,7 +3531,7 @@ bg förstärkningar - ondeath proc aura
 
 partiskhet
 cykel
-
+bud
 bidding guld
 stor
 stor baby
@@ -5741,7 +5741,7 @@ brutal smäll
 brutusk bågskott
 brutusk kedja blixt
 brutusk åkalla aura
-
+förresten
 bubbla
 bubbla och abscess åkalla - mästare
 bubbla stråle
@@ -18913,7 +18913,7 @@ gizlock's docka håna
 gizlock's docka håna effekt
 bra jobbat
 gjalerbron fånge själ relay
-
+lycka till
 
 glacial väska
 glacial explosion
@@ -19822,7 +19822,7 @@ växa från det
 växa upp
 grudging respekt
 
-
+måste dra
 vakt
 väktare druid
 väktare av forntida kungar
@@ -20146,7 +20146,7 @@ hej gubbar
 hej där
 hej y'all
 hej2
-
+ha kul
 hej
 hej vän
 
@@ -20767,14 +20767,14 @@ jag fin med att
 jag inte trött
 jag speechless
 
-
+enligt min ödmjuka åsikt
 Omogen
 Omedelbart
 invandring
 
 odödlig
 immun
-
+enligt mig
 
 impending seger
 kejserlig vizier
@@ -21356,8 +21356,8 @@ nivå gräns
 nivå upp
 leveling en yrke
 strävande
-
-
+söker grupp
+söker medlemmar
 bibliotek
 bibliotek bok
 
@@ -21436,9 +21436,9 @@ levande rent fri
 Vardagsrum
 levande under en sten
 ödla
+hahaha
 
-
-
+haha
 last
 laddar
 Laddar in
@@ -22136,7 +22136,7 @@ Nästa ämne
 nästa vecka
 Nästa helg
 
-
+ska inte ljuga
 trevlig
 trevlig chatt
 Trevlig gemenskap
@@ -22232,7 +22232,7 @@ bullrig
 ingen
 facklitteratur
 ideell
-
+nybörjare
 
 
 nudlar
@@ -22872,13 +22872,13 @@ plus femton nyckel
 plus tio nyckel
 plus tjugo nyckel
 plus två nyckel
-
+snälla
 PM:a mig
 ficka välj
 dikt
+grymt
 
-
-
+grymt
 poäng
 poäng av nej återvända
 gift
@@ -23452,7 +23452,7 @@ Riskabelt
 flod
 
 rl kallar
-
+just nu
 rng
 rng välsignad mig
 rng hates mig
@@ -24014,7 +24014,7 @@ smart
 smart röv
 smart2
 krossa
-
+suck
 
 
 rök
@@ -24634,7 +24634,7 @@ taunting nu
 skatt
 taxi
 
-
+ärligt talat
 te
 lär ut
 lärare
@@ -26152,7 +26152,7 @@ skulle inte vilja
 sår
 
 wow pollett
-
+bra spelat
 Slå in en present
 wrap din huvud omkring det
 Avrundar
@@ -26170,10 +26170,10 @@ fel översättning
 fel2
 skrev
 wrote fel sak
-
+köper
 vad i helvete
-
-
+säljer
+byter
 wyvern
 wyvern sting
 x marks mål
@@ -26358,7 +26358,7 @@ din begravning
 din post
 din savior är här
 youre för snäll
-
+din egen
 dig själv
 
 
@@ -26400,18 +26400,18 @@ ska inte
 herrn
 
 
-
-
+nä
+japp
 kallar
 
 
 
 ska
 vill
-
-
+ge mig
+vet inte
 lite
-
+typ
 
 längre
 varjekropp
@@ -26884,7 +26884,7 @@ sparad
 testar
 värden
 
-
+ja
 
 utvecklande
 
@@ -29634,7 +29634,7 @@ partiklar
 
 
 permanent
-
+husdjur
 fickor
 förutsäga
 presenterande
@@ -35168,7 +35168,7 @@ trummis
 
 
 
-
+riddjur
 
 
 

@@ -5741,7 +5741,7 @@ Embate brutal
 Tiro con arco de Brutusk
 Brutusk Chain fulmine
 brutusk evocare aura
-
+a proposito
 Bulle
 Bulle e abscess evocare - Maestro
 Bubble raggio
@@ -20767,7 +20767,7 @@ sono bene con che
 sono non stanco
 sono senza parole
 
-
+a mio modesto parere
 Immaturo
 Immediatamente
 
@@ -22136,7 +22136,7 @@ Prossimo argomento
 prossimo settimana
 Il prossimo weekend
 
-
+non mento
 simpatico
 bello
 Bella comunità
@@ -22876,9 +22876,9 @@ por favor
 Scrivimi in privato
 tasca scegli
 
+fortissimo
 
-
-
+fortissimo
 punto
 punto di no ritorna
 veleno
@@ -23452,7 +23452,7 @@ Rischioso
 fiume
 
 rl chiamata
-
+adesso
 fortuna
 fortuna benedetto me
 fortuna déteste Me
@@ -26173,7 +26173,7 @@ wrote el sbagliato cosa
 cerco acquistare
 ma che cazzo
 cerco vendere
-
+scambio
 
 puntura della viverna
 x marks el Bersaglio
@@ -26388,30 +26388,30 @@ zoned dehors
 Generazione Z
 
 non
-
+non
 sono
 è
 cioè
 sei
 siamo
 non è
-
-
+non posso
+non vuole
 signore
 
 
 
-
+sì sì
 chiamata
 
 
 
 sto per
 voglio
-
-
-
-
+dammi
+boh
+tipo
+più o meno
 
 più ormai
 cadacorpo
@@ -26884,7 +26884,7 @@ percorso
 testando
 valori
 camminato
-
+sì
 preoccupazione
 sviluppando
 pistole
@@ -34493,6 +34493,7 @@ colesterolo
 
 
 
+materiali
 
 
 
@@ -35167,8 +35168,7 @@ colesterolo
 
 
 
-
-
+cavalcature
 
 
 

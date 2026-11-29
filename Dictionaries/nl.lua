@@ -5741,7 +5741,7 @@ bruut ram
 brutusk boogschot
 brutusk ketting bliksem
 brutusk oproepen aura
-
+trouwens
 bel
 bel en abscess oproepen - meester
 bel straal
@@ -18913,7 +18913,7 @@ gizlock's dummy honende
 gizlock's dummy honende effect
 goed werk
 gjalerbron gevangene ziel relay
-
+succes
 
 ijzig tas
 ijzig explosie
@@ -19822,7 +19822,7 @@ groei van het
 groei omhoog
 grudging respect
 
-
+moet gaan
 wacht
 bewaker druïde
 bewaker van oud koningen
@@ -20146,7 +20146,7 @@ hey jongens
 hey daar
 hey y'all
 hey2
-
+veel plezier
 hoi
 hoi vriend
 
@@ -20742,7 +20742,7 @@ idee
 identify de probleem
 
 idioot
-
+weet ik niet
 als
 als jij vraag mij
 Als je erop staat
@@ -20767,14 +20767,14 @@ ik prima met dat
 ik niet moe
 ik speechless
 
-
+naar mijn bescheiden mening
 Onvolwassen
 Onmiddellijk
 immigratie
 
 onsterfelijk
 immuun
-
+volgens mij
 
 impending overwinning
 keizerlijk vizier
@@ -20923,7 +20923,7 @@ invites going uit
 aanroeping
 factuur
 aanroepen xuen
-
+in het echt
 irl vriend
 irl probleem
 irl spullen
@@ -21356,8 +21356,8 @@ niveau limiet
 niveau omhoog
 leveling een beroep
 zweven
-
-
+zoek groep
+zoek leden
 bibliotheek
 bibliotheek boek
 
@@ -21436,9 +21436,9 @@ levend rent vrij
 Woonkamer
 levend onder een rots
 hagedis
+lol
 
-
-
+lol
 laden
 laden
 Aan het laden
@@ -22136,7 +22136,7 @@ Volgend onderwerp
 volgende week
 Volgend weekend
 
-
+eerlijk is eerlijk
 leuk
 leuk chat
 Fijne community
@@ -22872,13 +22872,13 @@ plus vijftien sleutel
 plus tien sleutel
 plus twintig sleutel
 plus twee sleutel
-
+alsjeblieft
 Stuur me een PM
 zak kies
 gedicht
+vet
 
-
-
+vet
 punt
 punt van nee terugkeer
 gif
@@ -23452,7 +23452,7 @@ riskant
 rivier
 
 rl roep
-
+nu
 
 rng gezegend mij
 rng hates mij
@@ -24014,7 +24014,7 @@ slim
 slim kont
 slim2
 verpletter
-
+zucht
 glimlach
 slaan
 rook
@@ -24634,7 +24634,7 @@ herberg
 belasting
 taxi
 
-
+eerlijk gezegd
 thee
 onderwijs
 leraar
@@ -26170,10 +26170,10 @@ fout vertaling
 fout2
 schreef
 wrote de fout ding
-
+koop
 wat de hel
-
-
+verkoop
+ruil
 wyvern
 wyvern steek
 x marks de doel
@@ -26400,16 +26400,16 @@ zal niet
 meneer
 knaap
 
-
-
+nee joh
+jep
 roep
 roos
 gekregen
 
 ga
 wil
-
-
+geef me
+geen idee
 soort van
 soort van
 
@@ -35168,7 +35168,7 @@ stijlvol
 
 
 
-
+rijdieren
 
 
 

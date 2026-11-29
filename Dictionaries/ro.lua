@@ -561,7 +561,7 @@ afix
 affixes acesta săptămână
 suferință vrăjitor
 permite
-
+plecat
 afk verifică
 afk farming
 
@@ -5741,7 +5741,7 @@ brută izbește
 brutusk tras cu arcul
 brutusk lanț fulger
 brutusk invocă aură
-
+apropo
 bulă
 bulă și abscess invocă - maestru
 bulă rază
@@ -18913,7 +18913,7 @@ gizlock's manechin batjocură
 gizlock's manechin batjocură efect
 bună treabă
 gjalerbron prizonier suflet relay
-
+baftă
 
 glaciar geantă
 glaciar explozie
@@ -19822,7 +19822,7 @@ crește din acesta
 crește sus
 grudging respect
 
-
+trebuie să plec
 gardă
 gardian druid
 gardian de străvechi regi
@@ -20146,7 +20146,7 @@ hei băieți
 hei acolo
 hei y'all
 hei2
-
+distracție plăcută
 salut
 salut prieten
 
@@ -20742,7 +20742,7 @@ idee
 identify problemă
 
 idiot
-
+nu știu
 dacă
 dacă tu întreabă mine
 Dacă insiști
@@ -20767,14 +20767,14 @@ eu bine cu că
 eu nu obosit
 eu speechless
 
-
+după umila mea părere
 Imatur
 Imediat
 imigrare
 
 nemuritor
 imun
-
+după mine
 
 impending victorie
 imperial vizier
@@ -21356,8 +21356,8 @@ nivel limită
 nivel sus
 leveling un profesie
 levita
-
-
+caut grup
+caut membri
 bibliotecă
 library carte
 
@@ -21436,9 +21436,9 @@ viu rent liber
 Sufragerie
 viu sub un stâncă
 șopârlă
+haha
 
-
-
+hahaha
 încărca
 încărcând
 Se încarcă
@@ -22136,7 +22136,7 @@ Următorul subiect
 următorul săptămână
 Weekendul viitor
 
-
+nu mint
 frumos
 frumos chat
 Comunitate plăcută
@@ -22232,12 +22232,12 @@ zgomotos
 niciunul
 non-ficțiune
 nonprofit
-
+începător
 
 
 tăiței
 Amiază
-
+ba nu
 
 normal
 normal temniță
@@ -22872,13 +22872,13 @@ plus cincisprezece cheie
 plus zece cheie
 plus douăzeci cheie
 plus doi cheie
-
+te rog
 Dă-mi PM
 buzunar alege
 poezie
+tare
 
-
-
+tare
 punct
 punct de nu întoarcere
 otravă
@@ -23452,7 +23452,7 @@ Riscant
 râu
 
 rl chemare
-
+acum
 rng
 rng binecuvântat mine
 rng hates mine
@@ -24014,7 +24014,7 @@ deștept
 deștept fund
 deștept2
 zdrobește
-
+of
 zâmbet
 lovi
 fum
@@ -24634,7 +24634,7 @@ tavernă
 taxă
 taxi
 
-
+sincer
 ceai
 predă
 profesor
@@ -26170,10 +26170,10 @@ greșit traducere
 greșit2
 a scris
 wrote greșit lucru
-
+cumpăr
 ce dracu
-
-
+vând
+schimb
 viveră
 viveră înțepătură
 x marks țintă
@@ -26358,7 +26358,7 @@ tău înmormântare
 tău poștă
 tău savior este aici
 youre prea amabil
-
+al tău
 tu însuți
 
 
@@ -26400,18 +26400,18 @@ nu voi
 domnule
 flăcău
 
-
-
+nu nu
+da da
 chemare
 trandafir
 obținut
 gif
 o să
 vreau
-
-
-
-
+dă-mi
+habar n-am
+cam
+oarecum
 
 mai
 fiecarecorp
@@ -26884,7 +26884,7 @@ salvat
 testez
 valori
 
-
+da
 
 în dezvoltare
 arme de foc
@@ -34493,6 +34493,7 @@ colesterol
 
 
 
+materiale
 
 
 
@@ -35167,8 +35168,7 @@ colesterol
 
 
 
-
-
+călării
 
 
 

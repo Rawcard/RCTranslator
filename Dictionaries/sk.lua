@@ -561,7 +561,7 @@ pripevniť
 affixes toto týždeň
 trápenie černokňažník
 dovoliť si
-
+preč od klávesnice
 afk skontrolovať
 afk farmenie
 
@@ -5311,7 +5311,7 @@ ohnisko of tancujúci plamene
 ohnisko dym
 Brazília
 brazílsky
-
+hneď som späť
 brb dva minúty
 prielom brnenie
 prielom dvere
@@ -5741,7 +5741,7 @@ beštia úder
 
 brutusk reťaz blesk
 brutusk privolať aura
-
+mimochodom
 bublina
 bublina a abscess privolať - majster
 bublina lúč
@@ -15555,7 +15555,7 @@ oči of the hrom kráľ
 oči of súmrak
 oči vidieť ty
 eyesore blaster
-
+ľahké
 ez tlieskať
 ez-thro dynamit
 ez-thro dynamit spätný výbuch
@@ -18913,7 +18913,7 @@ gizlock's figurína posmech
 gizlock's figurína posmech efekt
 
 gjalerbron väzeň duša relay
-
+veľa šťastia
 
 ľadovcový vak
 ľadovcový výbuch
@@ -19822,7 +19822,7 @@ rásť od to
 rásť hore
 grudging rešpekt
 
-
+musím ísť
 stráž
 strážca druid
 strážca of starodávny králi
@@ -19867,7 +19867,7 @@ chlapci
 chlapci my môcť robiť toto
 posilňovňa
 gymnastika
-
+gratulujem
 
 
 biotop
@@ -20146,7 +20146,7 @@ hej chlapci
 hej tam
 hej y'all
 hej2
-
+bav sa
 Ahoj
 ahoj priateľ
 
@@ -20742,7 +20742,7 @@ nápad
 identify the problém
 
 idiot
-
+neviem
 ak
 ak ty spýtať sa mňa
 ak ty insist
@@ -20761,20 +20761,20 @@ ill robiť to zajtra
 nelegálny
 nelogický
 
-
+som
 im umierajúci
 im dobre s že
 im nie unavený
 im onemený
 
-
+podľa môjho skromného názoru
 nezrelý
 okamžite
 imigrácia
 
 nesmrteľný
 imúnny
-
+podľa mňa
 
 impending víťazstvo
 cisársky vizier
@@ -21356,8 +21356,8 @@ list
 úroveň hore
 leveling a povolanie
 levitovať
-
-
+hľadám skupinu
+hľadám členov
 knižnica
 library kniha
 
@@ -21436,9 +21436,9 @@ lived hore na the hype
 živý miestnosť
 živý pod a skala
 jašterica
+haha
 
-
-
+hahaha
 načítať
 načítavanie
 načítavanie v
@@ -22136,7 +22136,7 @@ Nabudúce
 ďalší týždeň
 ďalší víkend
 
-
+nebudem klamať
 Pekné
 pekný chat
 pekný komunita
@@ -22340,7 +22340,7 @@ teraz alebo nikdy
 teraz že ty mention to
 teraz2
 nikde
-
+v pohode
 
 
 nuclear energia
@@ -22350,7 +22350,7 @@ nuke ich
 číslo crunching
 číslo jeden
 číslo dva
-
+nevadí
 námietka
 cieľ
 cieľ achieved
@@ -22425,7 +22425,7 @@ starý2
 oliva
 
 
-
+ó bože
 
 na
 na a iný úroveň
@@ -22867,18 +22867,18 @@ pleased na stretnúť ty
 hojnosť
 plenty of čas
 sprisahanie zvrat
-
+prosím
 plus pätnásť kľúč
 plus desať kľúč
 plus dvadsať kľúč
 plus dva kľúč
-
+prosím ťa
 pm mňa
 vrecko vybrať
 báseň
+bomba
 
-
-
+bomba
 bod
 bod of nie vrátiť
 jed
@@ -23452,7 +23452,7 @@ riskantný
 rieka
 
 rl volanie
-
+práve teraz
 
 rng požehnaný mňa
 rng hates mňa
@@ -24014,7 +24014,7 @@ chytrý
 chytrý ass
 chytrý2
 rozdrviť
-
+bože môj
 úsmev
 zraziť
 dym
@@ -24634,7 +24634,7 @@ krčma
 daň
 taxík
 
-
+úprimne
 čaj
 učiť
 učiteľ
@@ -25337,7 +25337,7 @@ dva kus bonus
 dva secs
 dva thirds
 dva-handed
-
+vďaka
 typ
 typ v chat
 tajfún
@@ -26152,7 +26152,7 @@ nechcel by
 rana
 wau
 wow žetón
-
+dobre zahrané
 wrap a dar
 wrap tvoj hlava okolo to
 wrapping hore
@@ -26170,10 +26170,10 @@ zlý preklad
 zlý2
 napísal
 wrote the zlý vec
-
-
-
-
+kúpim
+čo kurva
+predám
+vymením
 
 wyvern žihadlo
 x marks the cieľ
@@ -26388,7 +26388,7 @@ zoned von
 
 
 nie
-
+nie
 som
 je to
 to je
@@ -26400,8 +26400,8 @@ zvyk
 pane
 chlapík
 
-
-
+ne ne
+jop
 volanie
 ruža
 získaný
@@ -26884,7 +26884,7 @@ uložené
 testujem
 hodnoty
 išiel
-
+jo
 obava
 rozvíjajúci
 
@@ -34493,6 +34493,7 @@ prohibícia
 
 
 
+matsy
 
 
 
@@ -35167,8 +35168,7 @@ prohibícia
 
 
 
-
-
+jazdecké zvieratá
 
 
 
