@@ -32206,4 +32206,484 @@ quả đào
 
 
 lệnh cấm
+đạo cụ
+
+
+cơ quan đăng ký
+xoa dịu
+
+đã sửa chữa
+
+
+
+
+kinh thánh
+
+
+
+sự đơn giản
+
+
+mẫu vật
+âm thanh nổi
+thực phẩm bổ sung
+bản giao hưởng
+sách giáo khoa
+
+
+
+thảm thực vật
+tĩnh mạch
+nhung
+người bán hàng
+
+niềm nở
+cá voi
+thây ma
+
+tuyển sinh
+vui nhộn
+
+kìa
+bị phản bội
+
+tỷ phú
+người viết blog
+
+sự hủy bỏ
+
+chất xúc tác
+cây tuyết tùng
+
+nồng độ
+
+
+xác chết
+đồ trang trí
+
+sự chỉ định
+xúc xắc
+bằng tốt nghiệp
+
+xuất viện
+
+
+nữ công tước
+các nhà kinh tế
+
+
+lời giải thích
+sự tuyệt chủng
+phe phái
+giấy bạc
+
+địa chất học
+tốt nghiệp
+
+
+nội tiết tố
+kinh hoàng
+
+mống mắt
+
+
+khóa lại
+khai thác gỗ
+
+
+
+phép màu
+
+
+thứ mười chín
+nitơ
+chuẩn mực
+
+ồ
+bảng lương
+phi thường
+
+nhúm
+bóng loáng
+
+
+
+
+
+
+bắt bóng bật bảng
+cho rằng
+sự hạn chế
+
+xe tự hành
+vết sẹo
+
+
+lô hàng
+
+
+thép không gỉ
+theo luật định
+thuộc về sao
+sọc
+được triệu tập
+những thanh kiếm
+xi-rô
+pha tắc bóng
+gõ nhẹ
+lời dạy
+
+âm sắc
+cấy ghép
+cạm bẫy
+
+đã mở khóa
+bất thường
+
+
+mạch máu
+
+khách VIP
+khải tượng
+lên tiếng
+ấm hơn
+đám cưới
+
+
+được quảng cáo
+
+con tàu
+
+
+
+
+đang chờ
+
+sôi
+vay mượn
+kẻ lang thang
+người bán thịt
+rẻ nhất
+người cộng sản
+
+sự thụ thai
+
+
+chứng thư
+
+mơ thấy
+tính đủ điều kiện
+
+
+sự tán thành
+nhập ngũ
+lông mày
+hữu hạn
+
+pháp y
+
+
+
+
+
+lý tưởng nhất
+
+
+
+
+
+
+cho mượn
+suốt đời
+đá vôi
+tàu biển
+chuyên ngành
+
+kết hôn
+toán
+meme
+
+
+
+
+được giám sát
+súng cối
+
+tiếng động
+
+
+
+bút
+
+ném bóng
+dễ chịu
+phí bảo hiểm
+
+
+kim tự tháp
+nhận ra rằng
+sự liên quan
+từ xa
+
+
+cứng nhắc
+
+lấy mẫu
+người định cư
+vỡ tan
+
+tàu vũ trụ
+
+
+lộng lẫy
+đột quỵ
+
+những mùa hè
+chủ nhật
+
+kính thiên văn
+
+bị chấm dứt
+dệt may
+độ dày
+
+
+không chắc
+hướng lên
+tận dụng
+
+thú y
+dân làng
+
+vẫy tay
+buộc tội
+
+phân bổ
+châu Mỹ
+
+thuốc kháng sinh
+
+vụ bắt giữ
+
+ủy quyền
+phụ trợ
+hành lý
+đèn hiệu
+thắt lưng
+
+võ sĩ quyền anh
+buổi họp báo
+
+
+gốm sứ
+
+bị truy đuổi
+giới tăng lữ
+
+
+hôn mê
+
+
+những cân nhắc
+
+sự khinh miệt
+
+thông tin xác thực
+đã chữa khỏi
+
+sự biến mất
+
+phơi khô
+nơi ở
+
+bằng
+khiêu dâm
+sơ tán
+
+
+
+chim ưng
+
+
+
+
+hàng rào cây
+đồng tính
+
+
+được chèn
+
+bị xâm lược
+
+
+nụ hôn
+chất đầy
+tứ chi
+gật đầu
+
+thừa cân
+bảng màu
+các hiện tượng
+viêm phổi
+
+hoãn lại
+
+
+kẻ săn mồi
+kẻ tâm thần
+cừu đực
+nhận diện
+cải tạo
+
+bổ ích
+gỉ sét
+sự giám sát kỹ
+cơn co giật
+huyết thanh
+số ít
+trượt ván
+
+đi lạc
+ngựa giống
+
+bị chìm
+
+
+toàn thân
+
+
+chuyển giao
+không thay đổi
+dễ hiểu
+
+cuộc nổi dậy
+kiêu căng
+sự phù phiếm
+vĩ cầm
+đáng giá
+hàng không vũ trụ
+
+
+
+
+khu trò chơi
+nảy sinh
+cực quang
+tính trung bình
+
+
+sáng hơn
+
+ớt
+rõ ràng hơn
+cuộn dây
+
+
+
+
+sự tranh cãi
+
+giao ước
+đồ thủ công
+
+tình thế khó xử
+
+ô nhục
+sử dụng
+
+
+sắc tộc
+
+
+
+trước hết
+
+
+băng đảng
+
+chi
+găng tay
+
+nho
+chào đón
+vòi
+
+
+viêm
+
+
+
+nam châm
+ẩn dụ
+triệu phú
+
+
+
+
+
+phương Đông
+
+hiệp ước
+tối quan trọng
+hoang tưởng
+người yêu nước
+người bảo trợ
+bỏng ngô
+
+
+ủy nhiệm
+định lượng
+lấy lại
+
+
+
+cuộc khởi nghĩa
+đúng đắn
+rang
+
+
+
+việc học
+đền thờ
+lính bắn tỉa
+
+
+hình vuông
+
+
+sự chấm dứt
+đùi
+phát triển mạnh
+
+đảm nhận
+chưa thanh toán
+không thành công
+áo gi-lê
+cây nho
+vi phạm luật
+vi-rút
+
+
+yên
+
+
+
+toàn năng
+
+kiến
+
+
+phát sinh
+hiện vật
+
+sự thức tỉnh
+
+song phương
+nẹp
+bánh burger
+chú thích
+
+
+
+
 ]==])

@@ -32206,4 +32206,484 @@ mga banghay
 tagapagpakilala
 
 pagbabawal
+
+kinikilala
+nagrerekomenda
+rehistro
+ibsan
+
+
+
+mga sandwich
+mga satelayt
+mga iskawt
+kasulatan
+
+
+mga baybayin
+kasimplehan
+kahit kaunti
+
+mga ispesimen
+
+mga suplemento
+simponya
+aklat-aralin
+teolohikal
+mangangalakal
+
+
+
+pelus
+
+
+magiliw
+mga balyena
+mga zombie
+akawntant
+
+
+mga biga
+masdan
+ipinagkanulo
+kiling
+bilyonaryo
+mga blogger
+lampasan
+pagkansela
+baston
+katalista
+sedro
+
+mga konsentrasyon
+
+
+bangkay
+mga dekorasyon
+nagpapakita
+pagtatalaga
+dais
+
+mga sakuna
+pinalabas
+
+mga tuldok
+dukesa
+mga ekonomista
+
+
+mga paliwanag
+
+mga paksyon
+palara
+mga format
+heolohiya
+nagtatapos ng pag-aaral
+
+
+mga hormone
+
+
+
+
+mga elebeytor
+nagkakandado
+pagtotroso
+
+kaisipan
+metro
+mga himala
+
+
+ikalabinsiyam
+nitroheno
+mga pamantayan
+mga karagatan
+
+
+
+potograpiko
+kurot
+pinakintab
+mga palayok
+mga pribilehiyo
+propesyonal na paraan
+nagpoprotesta
+mga protokol
+tinutulak
+mga rebound
+palagay ko
+paghihigpit
+ipinagpatuloy
+
+mga peklat
+mga iskolarsip
+mga istante
+
+mga kislap
+pang-espasyo
+di-kinakalawang
+ayon sa batas
+pambituin
+
+ipinatawag
+mga espada
+arnibal
+mga tackle
+tumatapik
+mga aral
+
+mga tono
+paglilipat ng organ
+mga bitag
+
+na-unlock
+di-pangkaraniwan
+inilantad
+mga bakuna
+
+
+
+mga pangitain
+
+mas mainit
+
+
+
+inianunsyo
+mga patalastas
+arka
+
+sinalakay
+mga atomo
+ilakip
+
+mga pagpapala
+kumukulo
+nanghihiram
+palaboy
+magkakatay
+pinakamura
+mga komunista
+ikinukumpara
+paglilihi
+mga katapat
+hudyat
+kasulatan ng pag-aari
+pandisiplina
+nangarap
+pagiging karapat-dapat
+niyakap
+isinabatas
+pag-endorso
+nagpatala
+mga kilay
+may hangganan
+pangunahing barko
+
+
+galon
+mga hiyas
+glukosa
+
+sa perpektong paraan
+kinikilala ang
+pinapabuti
+kilalang masama
+
+
+panggilid
+ipinahiram
+panghabambuhay
+apog
+barkong pampasahero
+mga medyor
+nagmartsa
+nagpapakasal
+math
+mga meme
+binabanggit
+
+
+migrante
+binantayan
+
+
+mga ingay
+kapansin-pansing
+nagmamasid
+
+mga panulat
+
+
+
+mga premium
+prestihiyo
+
+piramide
+
+kaugnayan
+
+mga resort
+
+
+mga mandaragat
+pagsa-sample
+
+nabasag
+mga pirma
+sasakyang pangkalawakan
+espesipikasyon
+mga gagamba
+
+mga stroke
+mga tagumpay na nakamit
+mga tag-init
+mga Linggo
+nagsusuplay
+teleskopyo
+inalagaan
+tinapos
+
+kapal
+
+
+hindi sigurado
+
+
+
+beterinaryo
+mga taganayon
+labagin
+kumakaway
+nag-aakusa
+
+alokasyon
+mga Amerika
+
+mga antibiotiko
+nang naaangkop
+mga pag-aresto
+tinatasa
+awtorisasyon
+pantulong
+bagahe
+parola
+mga sinturon
+pabuya
+boksingero
+
+mga badyet
+mga kartun
+seramiko
+
+
+klero
+mga amerikana
+
+koma
+nang komportable
+mga kumander
+mga konsiderasyon
+mga konsultant
+
+
+mga kredensyal
+
+
+
+nalunod
+nagpapatuyo
+
+nakapaloob
+
+erotiko
+paglikas
+
+
+gastusin
+palkon
+mga pabor
+polder
+mga dalas
+
+bakod na halaman
+homoseksuwalidad
+mga icon
+
+ipinasok
+mga interbensyon
+sinakop
+
+
+mga halik
+puno ng
+mga paa't kamay
+tumango
+kuwaderno
+sobra sa timbang
+paleta
+mga penomena
+pulmonya
+
+ipinagpaliban
+
+
+mga mandaragit
+
+mga lalaking tupa
+nakikilala
+
+reberendo
+
+
+masusing pagsusuri
+
+
+isahan
+mag-skate
+
+
+kabayong lalaki
+mga subsidiya
+lumubog
+
+
+
+
+niyon
+
+hindi nagbago
+naiintindihan
+
+pag-aalsa
+mapagmataas
+
+biyolin
+
+
+
+
+analitikal
+
+
+
+
+nagkukuwenta ng average
+bakteryal
+bangkarote
+mas maliwanag
+mga seremonya
+sili
+mas malinaw
+likaw
+
+
+umamin
+
+
+nagko-convert
+
+mga gawaing-kamay
+itinatanggi
+dilema
+mga tuklas
+kahihiyan
+
+nag-eempleyo
+tumatakas
+etnisidad
+kalaunan
+mangibabaw
+nag-eehersisyo
+una sa lahat
+
+mga likido
+mga gang
+mga gas
+
+
+
+mga ubas
+batiin
+
+naapektuhan
+nagpapataw
+
+mga inobasyon
+mga lampara
+matagal na
+
+metapora
+milyonaryo
+mga motibo
+mga misteryo
+mga bangungot
+
+
+
+
+
+pinakamahalaga
+
+
+
+
+pagpoposisyon
+
+
+kuwantitatibo
+mabawi
+
+kahawig
+
+pag-aalsa ng bayan
+nang tama
+
+
+
+sinibak
+
+dambana
+
+
+pighati
+mga parisukat
+mga pampagana
+mas matangkad
+pagwawakas
+hita
+
+
+isagawa
+hindi bayad
+hindi matagumpay
+tsaleko
+baging
+lumalabag
+mga virus
+nagbababala
+
+
+hinangaan
+
+
+makapangyarihan sa lahat
+
+mga langgam
+
+arbitrasyon
+lumilitaw
+mga artifact
+atomo
+paggising
+mga silid-tulugan
+
+
+mga burger
+
+
+mabulunan
+kolesterol
+klasi
 ]==])

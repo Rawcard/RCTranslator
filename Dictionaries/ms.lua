@@ -32206,4 +32206,484 @@ plot
 
 memproklamasikan
 larangan
+properti panggung
+
+
+registri
+meringankan
+
+diperbaiki
+
+roti lapis
+
+
+kitab suci
+tempat duduk
+
+
+kesederhanaan
+sedikit pun
+
+spesimen
+
+suplemen
+simfoni
+buku pelajaran
+teologis
+
+
+vegetasi
+pembuluh vena
+beludru
+
+
+
+ikan paus
+
+akuntan
+
+
+balok
+lihatlah
+dikhianati
+
+miliarder
+narablog
+memotong jalan
+pembatalan
+
+
+pohon aras
+
+
+
+kontra
+mayat
+
+
+penunjukan
+dadu
+ijazah
+
+dipulangkan
+dipersengketakan
+titik-titik
+bangsawan wanita
+
+para tetua
+melampaui
+
+kepunahan
+
+kertas timah
+format
+geologi
+
+
+
+
+mengerikan
+bayi-bayi
+
+
+
+mengunci
+penebangan
+
+mentalitas
+
+mukjizat
+
+
+kesembilan belas
+
+norma
+samudra
+oh
+daftar gaji
+fenomenal
+fotografis
+sejumput
+dipoles
+
+
+secara profesional
+memprotes
+
+
+pantulan
+kira
+
+dilanjutkan
+kendaraan penjelajah
+bekas luka
+beasiswa
+
+
+
+spasial
+baja tahan karat
+menurut undang-undang
+
+garis-garis
+
+
+sirup
+tekel
+
+ajaran
+erat
+
+transplantasi
+perangkap
+rumput
+terbuka kuncinya
+tidak biasa
+
+
+urat
+
+
+penglihatan
+disuarakan
+lebih hangat
+
+
+
+diiklankan
+
+bahtera
+
+
+
+melampirkan
+
+
+mendidih
+meminjam
+gelandangan
+tukang daging
+termurah
+
+
+pembuahan
+rekan sejawat
+
+akta
+disipliner
+
+kelayakan
+
+
+
+mendaftar militer
+alis
+
+unggulan
+forensik
+
+galon
+
+glukosa
+
+idealnya
+
+
+
+inspiratif
+secara internal
+
+meminjamkan
+
+batu kapur
+
+jurusan
+
+menikahi
+
+meme
+
+
+
+
+dipantau
+mortir
+
+
+kentara
+
+
+pena
+
+
+
+premi
+prestise
+
+piramida
+
+relevansi
+dari jarak jauh
+
+
+
+
+pengambilan sampel
+pemukim
+
+
+wahana antariksa
+
+
+indah sekali
+stroke
+kesuksesan
+
+hari Minggu
+memasok
+teleskop
+
+
+tekstil
+ketebalan
+
+
+tidak yakin
+ke atas
+memanfaatkan
+valuasi
+kedokteran hewan
+penduduk desa
+melanggar
+melambai
+menuduh
+
+alokasi
+benua Amerika
+
+
+dengan tepat
+penangkapan
+
+otorisasi
+
+
+
+
+hadiah buruan
+petinju
+pengarahan
+
+
+keramik
+sereal
+
+rohaniwan
+
+
+koma
+dengan nyaman
+
+
+
+
+
+kredensial
+disembuhkan
+
+hilangnya
+
+
+
+
+sama dengan
+erotis
+evakuasi
+
+ditukar
+
+
+
+map
+
+alur
+pagar tanaman
+homoseksualitas
+
+
+dimasukkan
+
+diserbu
+
+
+ciuman
+sarat
+anggota tubuh
+mengangguk
+buku catatan
+kelebihan berat badan
+palet
+
+radang paru-paru
+
+ditunda
+ampuh
+
+predator
+psikopat
+domba jantan
+
+renovasi
+
+
+karat
+pengawasan ketat
+kejang
+
+
+bermain seluncur
+jalan cerita
+
+pejantan
+subsidi
+tenggelam ke dasar
+
+
+sistemik
+
+daripadanya
+memindahkan
+tidak berubah
+dapat dimengerti
+tegak
+
+
+
+biola
+sepadan
+kedirgantaraan
+
+
+analitis
+mengantisipasi
+arkade
+
+
+merata-ratakan
+
+bangkrut
+lebih cerah
+
+cabai
+lebih jelas
+kumparan
+
+
+
+konstituen
+
+mengonversi
+
+kerajinan
+
+dilema
+
+aib
+
+memperkerjakan
+
+etnisitas
+
+
+berolahraga
+
+cita rasa
+
+geng
+
+
+
+
+
+menyapa
+selang
+
+memberlakukan
+peradangan
+
+
+lama
+
+metafora
+jutawan
+
+
+
+
+
+
+
+pakta
+terpenting
+
+
+
+berondong jagung
+
+
+perantara
+kuantitatif
+mendapatkan kembali
+
+menyerupai
+
+pemberontakan rakyat
+sepantasnya
+
+
+desas-desus
+
+
+
+
+menyendiri
+
+kotak-kotak
+
+
+pemutusan
+paha
+berkembang pesat
+
+
+tidak dibayar
+tidak berhasil
+rompi
+tanaman merambat
+melanggar aturan
+virus
+
+garansi
+
+dikagumi
+
+
+mahakuasa
+
+
+
+arbitrase
+timbul
+
+
+
+
+
+kawat gigi
+
+keterangan foto
+
+tersedak
+kolesterol
+berkelas
 ]==])
