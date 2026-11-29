@@ -5230,7 +5230,7 @@ petit ami
 les gars
 
 Bracelet à sequins en jade
-
+brassards
 Brassards de force destructrice
 Brassards de sérénité fluide
 Brassards de Sans-quartier
@@ -21802,7 +21802,7 @@ esprit sear
 esprit pointe
 espritjeux
 le mien
-
+mineur
 Minimal
 Minimiser
 Niveau d’objet minimum
@@ -22703,7 +22703,7 @@ La patience paie
 patrouille
 patrouille ici
 
-
+patron
 Pause
 pawn score
 payer
@@ -24533,7 +24533,7 @@ Tabard
 
 
 
-
+tailleur
 Couture
 prendre
 prendre un hike
@@ -26567,7 +26567,7 @@ dépensé
 regardant
 ajout
 différence
-
+plans de forge
 pression
 texte
 féminin
@@ -26897,7 +26897,7 @@ lettres
 meute
 enregistré
 relativement
-
+partage
 engagé
 
 coups
@@ -27239,7 +27239,7 @@ prouvé
 représente
 sauvetage
 résultant
-
+précipitation
 fournitures
 testé
 
@@ -27295,7 +27295,7 @@ tonnes
 acide
 à côté de
 bébés
-
+lingots
 
 contenu
 couvrant
@@ -27409,7 +27409,7 @@ familles
 opération
 organisation
 analyse
-
+pourboire
 mariage
 
 établi
@@ -27504,7 +27504,7 @@ formulaires
 émis
 médecine
 nucléaire
-
+portail
 présence
 citoyens
 électrique
@@ -28041,7 +28041,7 @@ immigrés
 
 présenter
 terres
-
+héritage
 
 prisonniers
 programmation
@@ -28599,7 +28599,7 @@ récupéré
 fait référence
 
 abri
-
+signature de guilde
 
 grèves
 suggérant
@@ -29089,7 +29089,7 @@ acceptation
 affecte
 annuellement
 s'excuser
-
+apprécié
 s'approcha
 arrivant
 acheteurs
@@ -29488,7 +29488,7 @@ citron
 soulevé
 poumon
 assorti
-
+puissant
 monétaire
 romans
 
@@ -30308,7 +30308,7 @@ interdit
 projeté
 proposer
 trimestriel
-
+recettes
 refusant
 rééducation
 résistant
@@ -32237,7 +32237,7 @@ veine
 velours
 vendeurs ambulants
 spectateur
-
+accueillant
 baleines
 
 comptable
@@ -32431,7 +32431,7 @@ marins
 échantillonnage
 colons
 brisé
-
+signatures de guilde
 vaisseau spatial
 spécification
 araignées
@@ -33109,7 +33109,7 @@ récupérer
 
 
 séparant
-
+couture
 schiste
 tibia
 fusillades
@@ -34214,6 +34214,7 @@ critiquer
 
 
 
+parcourir
 
 
 
@@ -34465,8 +34466,7 @@ critiquer
 
 
 
-
-
+ardent
 
 
 
@@ -35037,7 +35037,7 @@ compos
 
 
 
-
+métiers
 
 
 
@@ -35669,4 +35669,26 @@ piégé
 pleurnichard
 joueurs occasionnels
 pinailler
+schéma
+élixirs
+
+
+brassard
+enchantements
+montée de niveau
+montée de niveau
+
+
+endu
+
+force
+puissance des sorts
+paladin sacré
+message
+éperons
+canadien
+élitisme
+immaculé
+croisé
+Prison
 ]==])

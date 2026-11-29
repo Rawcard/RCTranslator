@@ -20110,7 +20110,7 @@ stąd
 
 jej
 zioło
-
+zielarstwo
 Zielarz
 zioła
 stado
@@ -21033,7 +21033,7 @@ zazdrość
 
 palant
 jerk wyłącz
-
+jubilerstwo
 jubiler
 jubiler online
 
@@ -27239,7 +27239,7 @@ niezależnie
 reprezentuje
 ratunek
 wynikający
-
+pośpiech
 
 przetestowany
 sztuczka
@@ -27504,7 +27504,7 @@ formularze
 
 medycyna
 jądrowy
-
+portal
 obecność
 obywatele
 elektryczny
@@ -29308,7 +29308,7 @@ helikopter
 gospodarstwa domowe
 zarażony
 zapalony
-
+pomniejszy
 liberałowie
 obowiązkowy
 
@@ -29488,7 +29488,7 @@ cytryna
 
 płuco
 pasujący
-
+potężny
 monetarny
 powieści
 odżywianie
@@ -30537,7 +30537,7 @@ dążąc
 łamigłówka
 odbudowa
 słynny
-
+objawienie
 uczony
 rekiny
 strzela
@@ -32237,6 +32237,7 @@ prohibicja
 
 
 
+gościnny
 
 
 
@@ -32382,6 +32383,7 @@ prohibicja
 
 
 
+klejnoty
 
 
 
@@ -32429,6 +32431,7 @@ prohibicja
 
 
 
+podpisy
 
 
 
@@ -33106,6 +33109,7 @@ prohibicja
 
 
 
+szycie
 
 
 
@@ -34210,6 +34214,7 @@ prohibicja
 
 
 
+przeglądać
 
 
 
@@ -34461,12 +34466,7 @@ prohibicja
 
 
 
-
-
-
-
-
-
+ognisty
 
 
 
@@ -35037,7 +35037,7 @@ matsy
 
 
 
-
+profesje
 
 
 
@@ -35669,4 +35669,26 @@ oszukany
 marudny
 gracze casualowi
 czepiać się
+schemat
+eliksiry
+tor
+
+naramiennik
+zaklęcia
+levelowanie
+levelowanie
+magowie
+statystyki
+wytrzymałość
+zręczność
+siła
+moc zaklęć
+holy paladyn
+wiadomość
+ostrogi
+kanadyjski
+elitaryzm
+nieskazitelny
+krzyżowiec
+Loch
 ]==])

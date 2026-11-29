@@ -3837,7 +3837,7 @@ blackrock preobleka
 blackrock ork preobleka
 kovač
 kovač nakovalo
-
+kovaštvo
 blacksmithing predloga
 blackstorm hlačnice
 blackstrike zapestnice
@@ -20110,7 +20110,7 @@ zato
 
 njen
 zelišče
-
+zeliščarstvo
 
 zelišča
 čreda
@@ -21033,7 +21033,7 @@ ljubosumje
 
 kreten
 jerk izklopljeno
-
+draguljarstvo
 draguljar
 draguljar na spletu
 
@@ -26949,7 +26949,7 @@ dovoljujoč
 kriza
 dostavljen
 ocenjen
-
+manjši
 trenutki
 nasproti
 
@@ -27239,7 +27239,7 @@ ne glede na
 predstavlja
 reševanje
 posledičen
-
+naglica
 zaloge
 preizkušeno
 trik
@@ -27504,7 +27504,7 @@ obrazci
 
 medicina
 jedrski
-
+portal
 prisotnost
 državljani
 električni
@@ -28206,7 +28206,7 @@ flota
 rejniški
 temeljen
 genij
-
+močno
 vodenje
 bolnišnice
 
@@ -29308,7 +29308,7 @@ helikopter
 gospodinjstva
 okužen
 
-
+šibkejši
 liberalci
 obvezen
 
@@ -31107,7 +31107,7 @@ pozitivno
 preprečuje
 profili
 zasledovan
-
+raidi
 
 sedeč
 ostro
@@ -32237,6 +32237,7 @@ voditelj
 
 
 
+gostoljuben
 
 
 
@@ -32382,6 +32383,7 @@ voditelj
 
 
 
+dragulji
 
 
 
@@ -32429,6 +32431,7 @@ voditelj
 
 
 
+podpisi
 
 
 
@@ -33106,6 +33109,7 @@ voditelj
 
 
 
+šivanje
 
 
 
@@ -34210,6 +34214,7 @@ voditelj
 
 
 
+brskati
 
 
 
@@ -34461,12 +34466,7 @@ voditelj
 
 
 
-
-
-
-
-
-
+ognjen
 
 
 
@@ -35037,7 +35037,7 @@ matsi
 
 
 
-
+poklici
 
 
 
@@ -35669,4 +35669,26 @@ prevaran
 cmerav
 priložnostni igralci
 dlakocepiti
+načrt
+eliksirji
+torij
+mitril
+zapestnica
+začaranja
+levelanje
+levelanje
+čarovniki
+statistike
+vzdržljivost
+okretnost
+moč
+moč urokov
+sveti paladin
+sporočilo
+ostroge
+kanadski
+elitizem
+neokrnjen
+križar
+Ječa
 ]==])

@@ -5230,7 +5230,7 @@ freund
 jungs
 
 Jadearmband mit Münzen
-
+Armschienen
 Armschienen der zerstörerischen Stärke
 Armschienen der fließenden Ruhe
 Armschienen der Verwüstung
@@ -21802,7 +21802,7 @@ Geist sear
 Geist Stachel
 GeistSpiele
 Mine
-
+Bergarbeiter
 Minimal
 Ausblenden
 Minimalgegenstandsstufe
@@ -22703,7 +22703,7 @@ geduldig
 Patrouille
 Patrouille hier
 
-
+Muster
 PAUSE
 pawn Punktzahl
 bezahlen
@@ -24467,7 +24467,7 @@ sonnig
 was geht
 super leicht
 
-
+überlegen
 Supermarkt
 
 supply und demand
@@ -24533,7 +24533,7 @@ Wappenrock
 Tisch
 
 
-
+Schneider
 Schneiderei
 nehmen
 nehmen a hike
@@ -26897,7 +26897,7 @@ Briefe
 Rudel
 aufgenommen
 relativ
-
+teilen
 
 
 Treffer
@@ -27504,7 +27504,7 @@ Formen
 ausgestellt
 Medizin
 nuklear
-
+Portal
 Anwesenheit
 Bürger
 elektrisch
@@ -27704,7 +27704,7 @@ berechtigt
 
 Kredite
 Plastik
-
+halb
 gealtert
 Konvention
 Dokument
@@ -28008,7 +28008,7 @@ Listen
 gepflegt
 Mühle
 Anlass
-
+Tempo
 Passagier
 Besitztum
 
@@ -28198,7 +28198,7 @@ verfassungsmäßig
 Überquerung
 Dichte
 
-
+Beute
 
 ethnisch
 Ausgaben
@@ -28206,7 +28206,7 @@ Flotte
 
 
 Genie
-
+sehr
 Anleitung
 Krankenhäuser
 Absicht
@@ -29089,7 +29089,7 @@ Unfälle
 betrifft
 
 entschuldigen
-
+geschätzt
 näherte sich
 ankommend
 Käufer
@@ -29488,7 +29488,7 @@ Zitrone
 gehoben
 Lunge
 übereinstimmend
-
+mächtig
 monetär
 Romane
 Ernährung
@@ -30537,7 +30537,7 @@ verfolgend
 
 Wiederaufbau
 renommiert
-
+Offenbarung
 Gelehrter
 Haie
 schießt
@@ -34214,6 +34214,7 @@ langlebig
 
 
 
+durchsuchen
 
 
 
@@ -34465,6 +34466,7 @@ langlebig
 
 
 
+feurig
 
 
 
@@ -34491,6 +34493,7 @@ langlebig
 
 
 
+Materialien
 
 
 
@@ -35034,10 +35037,7 @@ langlebig
 
 
 
-
-
-
-
+Berufe
 
 
 
@@ -35669,4 +35669,26 @@ ausgetrickst
 weinerlich
 Gelegenheitsspieler
 Haarspalterei
+Bauplan
+Elixiere
+
+
+Armschiene
+Verzauberungen
+Leveln
+Leveln
+Magier
+Werte
+Ausdauer
+Beweglichkeit
+Stärke
+Zaubermacht
+Heilig-Paladin
+Nachricht
+Sporen
+kanadisch
+Elitedenken
+makellos
+Kreuzfahrer
+Verlies
 ]==])

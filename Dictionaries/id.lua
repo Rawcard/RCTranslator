@@ -13259,7 +13259,7 @@ penjara bawah tanah pembelot
 dungeon pencari
 penjara bawah tanah2
 dungeoneering pemandu
-
+dungeon
 dunk asmara rooster
 
 durak pemicu
@@ -17201,7 +17201,7 @@ botol dari angin
 botol dari titanic kekuatan
 botol dari winter's gigit
 labu atas
-
+termos
 
 flat kerusakan pengurangan
 flat putar keadaan
@@ -20110,9 +20110,9 @@ membantu
 
 nya
 herba
-
+meramu herbal
 Ahli herbal
-
+tanaman obat
 
 sini
 sini ke bantuan
@@ -21033,7 +21033,7 @@ kecemburuan
 
 
 jerk mati
-
+kerajinan perhiasan
 penjual perhiasan
 penjual perhiasan online
 
@@ -22025,7 +22025,7 @@ hampir
 hampir lupa
 hampir spat saya minuman
 perlu
-
+leher
 kalung
 
 necrotic wabah
@@ -22703,7 +22703,7 @@ pasien
 patroli
 patroli sini
 
-
+pola
 
 pawn skor
 bayar
@@ -23957,7 +23957,7 @@ Terampil
 keahlian
 kulit
 
-
+menguliti
 
 lewati
 lewati semuanya
@@ -24533,8 +24533,8 @@ jubah
 meja
 
 
-
-
+penjahit
+penjahitan
 ambil
 ambil hike
 Istirahat dulu
@@ -26949,7 +26949,7 @@ dimulai
 krisis
 
 
-
+kecil
 momen
 seberang
 
@@ -27032,7 +27032,7 @@ ulasan
 
 mencari-cari
 kalimat
-
+tip
 terlatih
 sekumpulan
 
@@ -27090,7 +27090,7 @@ perlawanan
 agak
 
 
-
+tips
 diperbarui
 diperiksa
 konstan
@@ -27148,7 +27148,7 @@ fantasi
 pengenalan
 mengenali
 dikenali
-
+terdaftar
 secara rutin
 
 
@@ -27295,7 +27295,7 @@ ton
 asam
 
 
-
+batangan
 klien
 
 menutupi
@@ -27807,7 +27807,7 @@ berkunjung
 upah
 
 jalan raya
-
+tas
 pemukulan
 blok
 memeriksa
@@ -28008,7 +28008,7 @@ jurnalis
 dipelihara
 penggilingan
 
-
+kecepatan
 penumpang
 kepemilikan barang
 
@@ -28144,7 +28144,7 @@ agraris
 atlet
 
 
-
+kotak
 banteng
 
 berkontribusi pada
@@ -28206,7 +28206,7 @@ armada
 asuh
 
 jenius
-
+sangat
 bimbingan
 rumah sakit
 niat
@@ -28609,7 +28609,7 @@ pelacakan
 penghormatan
 bervariasi
 tempat acara
-
+upah
 sumur
 
 aborsi
@@ -29308,7 +29308,7 @@ helikopter
 
 terinfeksi
 bersemangat
-
+lebih rendah
 kaum liberal
 wajib
 
@@ -30308,7 +30308,7 @@ wahana penjelajah
 diproyeksikan
 mengusulkan
 triwulanan
-
+resep
 menolak dengan
 rehabilitasi
 
@@ -31107,7 +31107,7 @@ secara positif
 
 
 dikejar
-
+raid
 gaji
 
 
@@ -32237,7 +32237,7 @@ pembuluh vena
 beludru
 
 
-
+ramah
 ikan paus
 
 akuntan
@@ -32383,7 +32383,7 @@ unggulan
 forensik
 
 galon
-
+permata
 glukosa
 
 idealnya
@@ -32431,7 +32431,7 @@ dari jarak jauh
 pengambilan sampel
 pemukim
 
-
+tanda tangan
 wahana antariksa
 
 
@@ -35037,7 +35037,7 @@ agenda
 plester
 suka bermain
 memohon sangat
-
+profesi-profesi
 unik nyeleneh
 kuota
 alasan dasar
@@ -35669,4 +35669,26 @@ tertipu
 cengeng
 pemain santai
 cari-cari kesalahan
+skema
+eliksir
+torium
+mitril
+pelindung pergelangan
+enchant-enchant
+
+leveling
+para penyihir
+statistik
+stamina
+kelincahan
+kekuatan
+kekuatan sihir
+paladin suci
+pesan
+taji
+Kanada
+elitisme
+murni
+tentara salib
+Penjara
 ]==])

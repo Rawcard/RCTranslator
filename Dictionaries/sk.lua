@@ -3837,7 +3837,7 @@ blackrock prevlek
 blackrock ork prevlek
 kováč
 kováč nákova
-
+kováčstvo
 blacksmithing šablóna
 blackstorm nohavice
 blackstrike náramky
@@ -20110,7 +20110,7 @@ preto
 
 jej
 bylina
-
+bylinkárstvo
 
 bylinky
 stádo
@@ -21033,7 +21033,7 @@ jazz
 
 kretén
 jerk vypnuté
-
+klenotníctvo
 klenotník
 klenotník online
 
@@ -26949,7 +26949,7 @@ umožňujúci
 kríza
 doručený
 odhadovaný
-
+menší
 chvíle
 oproti
 stránky
@@ -27239,7 +27239,7 @@ bez ohľadu
 predstavuje
 záchrana
 výsledný
-
+zhon
 zásoby
 otestované
 trik
@@ -27504,7 +27504,7 @@ formuláre
 
 medicína
 jadrový
-
+portál
 prítomnosť
 občania
 elektrický
@@ -28041,7 +28041,7 @@ zlepšujúci
 
 predstaviť
 
-
+odkaz
 iba
 väzni
 programovanie
@@ -28206,7 +28206,7 @@ flotila
 pestúnsky
 zásadný
 génius
-
+veľmi
 
 nemocnice
 zámer
@@ -29089,7 +29089,7 @@ nehody
 ovplyvňuje
 ročne
 ospravedlniť sa
-
+oceňovaný
 priblížil sa
 
 kupci
@@ -29308,7 +29308,7 @@ vrtuľník
 domácnosti
 nakazený
 
-
+nižší
 liberáli
 povinný
 
@@ -29488,7 +29488,7 @@ citrón
 zdvihnutý
 
 
-
+mocný
 menový
 romány
 výživa
@@ -30537,7 +30537,7 @@ usilujúci
 hlavolam
 rekonštrukcia
 preslávený
-
+zjavenie
 učenec
 žraloky
 strieľa
@@ -30945,7 +30945,7 @@ tretiny
 slovný
 porušený
 spev
-
+vlna
 
 obhajoba
 agresia
@@ -32237,6 +32237,7 @@ prohibícia
 
 
 
+priateľský
 
 
 
@@ -32382,6 +32383,7 @@ prohibícia
 
 
 
+drahokamy
 
 
 
@@ -32429,6 +32431,7 @@ prohibícia
 
 
 
+podpisy
 
 
 
@@ -33106,6 +33109,7 @@ prohibícia
 
 
 
+šitie
 
 
 
@@ -34210,6 +34214,7 @@ prohibícia
 
 
 
+prehliadať
 
 
 
@@ -34461,12 +34466,7 @@ prohibícia
 
 
 
-
-
-
-
-
-
+ohnivý
 
 
 
@@ -35037,7 +35037,7 @@ matsy
 
 
 
-
+profesie
 
 
 
@@ -35669,4 +35669,26 @@ oklamaný
 ufňukaný
 príležitostní hráči
 puntičkárstvo
+schéma
+elixíry
+tórium
+
+náramok
+začarovania
+levelovanie
+levelovanie
+mágovia
+štatistiky
+výdrž
+obratnosť
+sila
+sila kúziel
+holy paladin
+správa
+ostrohy
+kanadský
+elitárstvo
+nedotknutý
+križiak
+Žalár
 ]==])

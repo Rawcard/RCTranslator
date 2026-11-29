@@ -23719,7 +23719,7 @@ selv-conscious
 selge
 selg pris
 selg2
-
+selger
 selling på auksjon
 selling løper
 
@@ -24467,7 +24467,7 @@ solrik
 
 super lett
 
-
+overlegen
 Supermarked
 
 supply og demand
@@ -26793,7 +26793,7 @@ behandle
 variasjon
 
 
-
+tilbud
 bestilte
 forberedt
 referanse
@@ -26897,7 +26897,7 @@ maks
 
 tatt opp
 relativt
-
+deling
 engasjert
 selvtillit
 
@@ -26949,7 +26949,7 @@ visjon
 krise
 levert
 anslått
-
+mindre
 
 motsatt
 
@@ -27504,7 +27504,7 @@ skjemaer
 utstedt
 
 kjernefysisk
-
+havn
 tilstedeværelse
 borgere
 elektrisk
@@ -29308,7 +29308,7 @@ helikopter
 husholdninger
 infisert
 
-
+mindre verdig
 liberale
 obligatorisk
 
@@ -30537,7 +30537,7 @@ forfølgende
 puslespill
 gjenoppbygging
 
-
+åpenbaring
 lærd
 haier
 
@@ -31107,7 +31107,7 @@ positivt
 forhindrer
 profiler
 forfulgt
-
+raid
 
 sittende
 skarpt
@@ -34214,6 +34214,7 @@ slitesterk
 
 
 
+bla gjennom
 
 
 
@@ -34465,6 +34466,7 @@ slitesterk
 
 
 
+brennende
 
 
 
@@ -34491,6 +34493,7 @@ slitesterk
 
 
 
+materialer
 
 
 
@@ -35034,10 +35037,7 @@ slitesterk
 
 
 
-
-
-
-
+yrker
 
 
 
@@ -35669,4 +35669,26 @@ lurt
 sutrete
 uformelle spillere
 pirke
+skjema
+eliksirer
+
+
+armbeskytter
+fortryllelser
+levle
+levle
+magikere
+
+utholdenhet
+smidighet
+styrke
+trylleevne
+holy paladin
+melding
+sporer
+kanadisk
+elitisme
+uberørt
+korsfarer
+Fengselet
 ]==])

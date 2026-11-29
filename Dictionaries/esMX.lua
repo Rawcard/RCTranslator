@@ -5230,7 +5230,7 @@ novio
 chicos
 
 Pulsera de jade y monedas
-
+brazales
 Brazales de fuerza destructiva
 Brazales de serenidad fluida
 Brazales del caos
@@ -22703,7 +22703,7 @@ paciente
 patrulla
 patrulla aquí
 
-
+patrón
 Pausa
 pawn puntaje
 pagar
@@ -27504,7 +27504,7 @@ formularios
 emitido
 medicina
 
-
+portal
 presencia
 ciudadanos
 eléctrico
@@ -28599,7 +28599,7 @@ recuperado
 se refiere
 tornillo
 
-
+firma
 
 huelgas
 sugiriendo
@@ -29308,7 +29308,7 @@ helicóptero
 
 infectado
 
-
+menor
 liberales
 obligatorio
 
@@ -32431,7 +32431,7 @@ marineros
 muestreo
 colonos
 
-
+firmas
 nave espacial
 especificación
 arañas
@@ -33109,6 +33109,7 @@ colesterol
 
 
 
+costura
 
 
 
@@ -34213,6 +34214,7 @@ colesterol
 
 
 
+explorar
 
 
 
@@ -34464,9 +34466,7 @@ colesterol
 
 
 
-
-
-
+ardiente
 
 
 
@@ -35037,7 +35037,7 @@ materiales
 
 
 
-
+profesiones
 
 
 
@@ -35669,4 +35669,26 @@ engañado
 llorón
 jugadores casuales
 ser quisquilloso
+esquema
+elixires
+torio
+mitril
+brazal
+encantamientos
+subir de nivel
+subir de nivel
+magos
+estadísticas
+aguante
+agilidad
+fuerza
+poder con hechizos
+paladín sagrado
+mensaje
+espuelas
+canadiense
+elitismo
+prístino
+cruzado
+Mazmorras
 ]==])

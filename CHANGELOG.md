@@ -2,6 +2,7 @@
 
 - **Real trade chat translates much better.** Checked against a live trade chat log: everyday words like *yeah, kids, ones, else, lot, gonna, usually* were empty in many languages because another word already used the same translation. About 6,000 of these gaps in the 1,500 most common English words are filled, so 81–90% of the words in that log now translate in every language (it was 68–80%).
 - **Chat shorthand and contractions** in every language: *didn't, i've, they're, there's, havent, thats, u, ur, thx, ppl, lf, LFW, lvl, inv, profs, alts, BoE, BoP, pst, PuG, omw, grats*, and filled-in *LFG, WTS, WTB, mats, rn, idk, btw, tbh, gl hf*.
+- **Trade and crafting words**: professions, recipes, patterns, crafting, fiery, browse, signatures, tips, dungeons and more filled in, plus new words *bracer, enchants, leveling, stats, agi, str, stam, sp, hpal, msg, mages, thorium, mithril, elixirs, schematic*.
 - About 2,900 more words for Vietnamese, Arabic, Hebrew, Thai, Hindi, Farsi, Indonesian, Malay and Tagalog. **Every language now knows over 30,000 words.**
 
 ## RC-Translator 3.4.64

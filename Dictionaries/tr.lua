@@ -3837,7 +3837,7 @@ blackrock kılık
 blackrock ork kılık
 demirci
 demirci örs
-
+demircilik
 blacksmithing şablon
 blackstorm pantolon
 blackstrike bileklik
@@ -20110,7 +20110,7 @@ dolayısıyla
 
 onun
 ot
-
+şifalı bitki toplama
 Ot toplayıcı
 otlar
 sürü
@@ -21033,7 +21033,7 @@ kıskançlık
 
 pislik
 jerk kapalı
-
+kuyumculuk
 kuyumcu
 kuyumcu çevrimiçi
 
@@ -26949,7 +26949,7 @@ başlıyor
 kriz
 teslim edildi
 tahmini
-
+küçük
 
 
 sayfalar
@@ -27032,7 +27032,7 @@ incelemeler
 sahneler
 arayan
 cümle
-
+bahşişler
 eğitimli
 
 
@@ -27239,7 +27239,7 @@ ne olursa olsun
 temsil ediyor
 
 sonuçlanan
-
+acele
 malzemeler
 test edildi
 numara
@@ -27504,7 +27504,7 @@ formlar
 düzenlendi
 tıp
 nükleer
-
+ışınlama
 
 vatandaşlar
 
@@ -28206,7 +28206,7 @@ filo
 koruyucu
 esaslı
 dahi
-
+büyük ölçüde
 rehberlik
 hastaneler
 niyet
@@ -28609,7 +28609,7 @@ takip
 anma
 değişmek
 mekan
-
+ücretler
 kuyular
 tekerlekler
 kürtaj
@@ -29308,7 +29308,7 @@ helikopter
 haneler
 enfekte
 
-
+daha az
 liberaller
 
 
@@ -32237,6 +32237,7 @@ olay örgüleri
 
 
 
+misafirperver
 
 
 
@@ -32382,6 +32383,7 @@ olay örgüleri
 
 
 
+mücevherler
 
 
 
@@ -32429,6 +32431,7 @@ olay örgüleri
 
 
 
+imzalar
 
 
 
@@ -33106,6 +33109,7 @@ olay örgüleri
 
 
 
+dikiş
 
 
 
@@ -34210,6 +34214,7 @@ olay örgüleri
 
 
 
+göz atmak
 
 
 
@@ -34461,12 +34466,7 @@ olay örgüleri
 
 
 
-
-
-
-
-
-
+ateşli
 
 
 
@@ -35037,7 +35037,7 @@ malzemeler
 
 
 
-
+meslekler
 
 
 
@@ -35669,4 +35669,26 @@ kandırılmış
 mızmız
 sıradan oyuncular
 kılı kırk yarmak
+şema
+iksirler
+toryum
+
+bileklik
+efsunlar
+seviye atlama
+seviye atlama
+büyücüler
+statlar
+dayanıklılık
+çeviklik
+güç
+büyü gücü
+kutsal paladin
+mesaj
+mahmuzlar
+Kanadalı
+elitizm
+bozulmamış
+haçlı
+Zindan
 ]==])

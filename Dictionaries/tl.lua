@@ -5143,7 +5143,7 @@ boss anino portal kalagayan
 boss bulong sa tapik listahan
 boss2
 boss3
-
+mga boss
 
 pareho
 pareho at
@@ -6112,7 +6112,7 @@ bilhin
 bilhin damit
 bilhin presyo
 bilhin2
-
+bumibili
 buying isang takbo
 
 bilhin agad
@@ -9379,7 +9379,7 @@ ginawa masama ng gladiator koreo helmet
 ginawa masama ng gladiator redoubt
 ginawa masama ng gladiator sutla talukbong
 ginawa masama ng gladiator sutla balabal
-
+paggawa
 crafting kagamitan
 
 tuso
@@ -13259,7 +13259,7 @@ piitan tumakas
 piitan tagahanap
 piitan2
 dungeoneering gabay
-
+mga dungeon
 dunk maibigin rooster
 
 durak pumutok
@@ -17201,7 +17201,7 @@ prasko ng ang hangin
 prasko ng titanic lakas
 prasko ng winter's kagat
 prasko pataas
-
+mga prasko
 
 flat pinsala pagbawas
 flat umikot kalagayan
@@ -20110,9 +20110,9 @@ Matulungin gaya ng dati
 
 kanya
 halaman
-
+pangangalap ng halamang gamot
 Herbolaryo
-
+mga halamang gamot
 
 dito
 dito sa tulong
@@ -21033,7 +21033,7 @@ Naiinggit
 
 kupal
 kupal sarado
-
+paggawa ng alahas
 
 
 
@@ -21595,7 +21595,7 @@ mahika kaligtasan
 Kamangha-mangha
 koreo
 koreo ako
-
+hulugan ng sulat
 pangunahing
 pangunahing account
 pangunahing pagtatalo
@@ -22025,7 +22025,7 @@ halos
 nearly nakalimutan
 nearly spat aking inumin
 kailangan
-
+leeg
 kuwintas
 
 necrotic salot
@@ -22703,7 +22703,7 @@ May bunga ang pasensya
 patrol
 patrol dito
 
-
+padron
 
 pawn iskor
 bayaran
@@ -23719,7 +23719,7 @@ sarili-conscious
 ibenta
 ibenta presyo
 ibenta2
-
+nagbebenta
 selling sa subasta
 selling tumatakbo
 
@@ -23957,7 +23957,7 @@ Magaling
 kasanayan
 balat
 tagatalop
-
+pagbabalat
 
 laktawan
 laktawan lahat
@@ -24467,7 +24467,7 @@ sunk halaga
 musta
 super madali
 
-
+nakatataas
 Supermarket
 
 supply at demand
@@ -24534,7 +24534,7 @@ mesa
 
 
 mananahi
-
+pananahi
 kunin
 kunin isang hike
 Magpahinga ka
@@ -26760,7 +26760,7 @@ impluwensya
 
 pagbaril
 
-
+likuran
 mga klase
 
 
@@ -26949,7 +26949,7 @@ pinapahintulutan
 krisis
 naihatid
 tinantya
-
+maliit
 mga sandali
 kabila
 mga pahina
@@ -27239,7 +27239,7 @@ anuman
 kumakatawan
 pagsagip
 nagresulta
-
+pagmamadali
 mga supply
 nasubok
 
@@ -27704,7 +27704,7 @@ may karapatan
 tara
 mga pautang
 plastik
-
+kalahati
 luma na
 kombensyon
 dokumento
@@ -28008,7 +28008,7 @@ mga listahan
 pinananatili
 gilingan
 okasyon
-
+bilis
 pasahero
 pag-aari
 mga karera
@@ -28926,7 +28926,7 @@ paggalugad
 pagkuha ng pelikula
 
 katatawanan
-
+kaunawaan
 namuhunan
 
 
@@ -29308,7 +29308,7 @@ helikopter
 mga sambahayan
 nahawahan
 masigasig
-
+mas mababa
 mga liberal
 sapilitan
 
@@ -35037,7 +35037,7 @@ mga sikologo
 
 
 
-
+mga propesyon
 
 
 
@@ -35669,4 +35669,26 @@ naloko
 reklamador
 mga kaswal na manlalaro
 pamimintas
+eskematiko
+mga eliksir
+
+
+pulsera
+mga enchant
+pag-level
+pag-level
+mga salamangkero
+
+tibay
+liksi
+lakas
+kapangyarihan ng spell
+banal na paladin
+mensahe
+espuwela
+
+elitismo
+malinis
+krusada
+Kulungan
 ]==])

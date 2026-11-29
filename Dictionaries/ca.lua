@@ -3837,7 +3837,7 @@ blackrock disfressa
 blackrock orc disfressa
 ferrer
 ferrer enclusa
-
+forja
 blacksmithing plantilla
 blackstorm camals
 blackstrike braçals
@@ -20110,7 +20110,7 @@ per tant
 
 seu
 herba
-
+herboristeria
 
 herbes
 ramat
@@ -21033,7 +21033,7 @@ gelosia
 
 imbècil
 jerk apagat
-
+joieria
 joier
 joier en línia
 
@@ -26567,7 +26567,7 @@ gastat
 mirant
 addició
 diferència
-
+plànols
 pressió
 
 femení
@@ -26760,7 +26760,7 @@ influència
 produir
 
 
-
+fons
 
 completat
 
@@ -27239,7 +27239,7 @@ independentment
 representa
 rescat
 resultant
-
+pressa
 subministraments
 provat
 truc
@@ -27504,7 +27504,7 @@ formularis
 emès
 medicina
 
-
+portal
 presència
 ciutadans
 elèctric
@@ -29308,7 +29308,7 @@ helicòpter
 
 infectat
 
-
+menor
 
 obligatori
 fabricat
@@ -29488,7 +29488,7 @@ llimona
 
 pulmó
 a joc
-
+poderós
 monetari
 novel·les
 nutrició
@@ -32237,7 +32237,7 @@ vena
 vellut
 
 espectador
-
+acollidor
 balenes
 zombis
 comptable
@@ -33109,6 +33109,7 @@ colesterol
 
 
 
+costura
 
 
 
@@ -34213,6 +34214,7 @@ colesterol
 
 
 
+navegar
 
 
 
@@ -34464,9 +34466,7 @@ colesterol
 
 
 
-
-
-
+ardent
 
 
 
@@ -35037,7 +35037,7 @@ materials
 
 
 
-
+oficis
 
 
 
@@ -35669,4 +35669,26 @@ enganyat
 ploraner
 jugadors ocasionals
 ser primmirat
+esquema
+
+tori
+mitril
+braçal
+encanteris
+pujar de nivell
+pujar de nivell
+mags
+estadístiques
+aguant
+agilitat
+força
+poder màgic
+paladí sagrat
+missatge
+esperons
+canadenc
+elitisme
+immaculat
+croat
+Masmorra
 ]==])

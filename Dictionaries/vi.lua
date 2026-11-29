@@ -3837,7 +3837,7 @@ blackrock ngụy trang
 blackrock thú nhân ngụy trang
 thợ rèn
 thợ rèn đe
-
+rèn
 
 blackstorm quần
 blackstrike bọc tay
@@ -4941,7 +4941,7 @@ boosting dịch vụ
 ủng đến đầu
 ủng ném
 
-
+giày
 boots của nổ
 boots của bóng tối
 boots của kingly upheaval
@@ -5143,7 +5143,7 @@ trùm bóng tối cổng trạng thái
 trùm thì thầm đến chạm danh sách
 trùm2
 trùm3
-
+trùm
 
 cả hai
 cả hai và
@@ -5797,7 +5797,7 @@ buddied lên
 bạn thân
 Ngân sách
 Ngân sách pc
-
+tăng cường
 buff thức ăn
 buff bản thân
 buff cái gì đó
@@ -6112,7 +6112,7 @@ mua
 mua clothes
 mua giá
 mua2
-
+đang mua
 buying một chạy
 
 mua đứt
@@ -7973,7 +7973,7 @@ clintar khiêu khích nhịp
 clip nó
 clip rằng
 clip rằng phải bây giờ
-
+áo choàng
 cloak và dao găm
 cloak clasp với antlers
 
@@ -9379,7 +9379,7 @@ chế tạo độc ác gladiator's thư mũ giáp
 chế tạo độc ác gladiator's redoubt
 chế tạo độc ác gladiator's lụa mũ trùm
 chế tạo độc ác gladiator's lụa áo choàng
-
+chế tạo
 crafting trang bị
 
 xảo quyệt
@@ -13259,7 +13259,7 @@ hầm ngục kẻ đào ngũ
 hầm ngục kẻ tìm
 hầm ngục2
 dungeoneering hướng dẫn
-
+hầm ngục
 dunk đa tình rooster
 
 durak kích hoạt
@@ -14215,7 +14215,7 @@ encase trong amber
 encased trong resin
 encasing bóng tối
 encasing mạng nhện
-
+phù phép vũ khí
 enchant 2h vũ khí - nhanh nhẹn
 enchant 2h vũ khí - lớn hơn tác động
 enchant 2h vũ khí - lớn hơn savagery
@@ -17201,7 +17201,7 @@ lọ của gió
 lọ của titanic sức mạnh
 lọ của winter's cắn
 lọ lên
-
+bình thuốc
 
 flat sát thương giảm
 flat quay trạng thái
@@ -18988,7 +18988,7 @@ vinh quang của jouster
 vinh quang của zandalari
 vinh quang shot
 glove quân tiếp viện
-
+găng tay
 gloves của sáng tạo
 gloves của đất hài hòa
 gloves của immortal chạng vạng
@@ -20110,9 +20110,9 @@ Nhiệt tình như mọi khi
 
 của cô ấy
 thảo mộc
-
+hái thảo dược
 Người hái thảo dược
-
+thảo dược
 
 đây
 đây đến giúp đỡ
@@ -21033,7 +21033,7 @@ Ghen tị ghê
 
 
 jerk tắt
-
+chế tác trang sức
 
 
 
@@ -21595,7 +21595,7 @@ phép thuật miễn nhiễm
 Tráng lệ
 thư
 thư tôi
-
+hộp thư
 chính
 chính tài khoản
 chính tranh cãi
@@ -22025,7 +22025,7 @@ suýt
 nearly quên
 nearly spat của tôi đồ uống
 cần thiết
-
+cổ
 vòng cổ
 
 necrotic bệnh dịch
@@ -22703,7 +22703,7 @@ Kiên nhẫn sẽ được đền đáp
 tuần tra
 tuần tra đây
 
-
+mẫu may
 
 pawn điểm số
 trả
@@ -23719,7 +23719,7 @@ bản thân-conscious
 bán
 bán giá
 bán2
-
+đang bán
 selling trên auction
 selling chạy
 
@@ -23957,7 +23957,7 @@ Có kỹ năng
 kỹ năng
 da
 thợ lột da
-
+lột da
 
 bỏ qua
 bỏ qua mọi thứ
@@ -24467,7 +24467,7 @@ sunk chi phí
 
 super dễ
 
-
+vượt trội
 Siêu thị
 
 supply và demand
@@ -24534,7 +24534,7 @@ cái bàn
 
 
 thợ may
-
+may vá nghề
 lấy
 lấy một hike
 Nghỉ chút đi
@@ -26949,7 +26949,7 @@ bắt đầu rồi
 khủng hoảng
 đã giao
 
-
+nhỏ
 
 đối diện
 trang
@@ -27239,7 +27239,7 @@ bất kể
 đại diện cho
 giải cứu
 dẫn đến
-
+vội vàng
 tiếp tế
 đã thử nghiệm
 mánh khóe
@@ -27295,7 +27295,7 @@ tấn
 axit
 bên cạnh
 
-
+thỏi
 khách hàng dịch vụ
 đã chứa
 che phủ
@@ -27305,7 +27305,7 @@ khuyến khích
 có sự góp mặt
 chung kết
 trang trọng
-
+công thức
 
 được thông báo
 vô tội
@@ -27704,7 +27704,7 @@ quốc phòng
 chúng ta hãy
 khoản vay
 nhựa
-
+bán
 lâu năm
 công ước
 văn kiện
@@ -27900,7 +27900,7 @@ thấp nhất
 đài tưởng niệm
 thiểu số
 
-
+các mẫu
 quà tặng
 đường ray
 độc giả
@@ -28144,7 +28144,7 @@ thuộc nông nghiệp
 vận động viên
 
 nhạc blues
-
+hộp
 bò đực
 máy ảnh
 đóng góp
@@ -28206,7 +28206,7 @@ hạm đội
 nuôi dưỡng
 
 thiên tài
-
+rất nhiều
 chỉ dẫn
 bệnh viện
 ý định
@@ -32383,7 +32383,7 @@ hữu hạn
 pháp y
 
 
-
+đá quý
 
 
 lý tưởng nhất
@@ -32431,7 +32431,7 @@ cứng nhắc
 lấy mẫu
 người định cư
 vỡ tan
-
+chữ ký
 tàu vũ trụ
 
 
@@ -35037,7 +35037,7 @@ sổ kế hoạch
 thạch cao
 tinh nghịch
 khẩn khoản
-
+các nghề nghiệp
 độc lạ
 hạn ngạch
 lý do căn bản
@@ -35669,4 +35669,26 @@ bị lừa
 hay than vãn
 người chơi bình thường
 bắt bẻ
+bản thiết kế
+thuốc tiên
+thori
+
+giáp tay
+phù phép các loại
+lên cấp
+lên cấp
+pháp sư
+chỉ số
+thể lực
+nhanh nhẹn
+sức mạnh
+sức mạnh phép
+thánh kỵ sĩ thánh
+tin nhắn
+cựa
+người Canada
+chủ nghĩa tinh hoa
+nguyên sơ
+thập tự quân
+Nhà tù
 ]==])

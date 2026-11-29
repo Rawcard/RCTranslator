@@ -20110,7 +20110,7 @@ siten
 
 hänet
 yrtti
-
+yrttien keruu
 Yrttiläinen
 yrtit
 lauma
@@ -21033,7 +21033,7 @@ mustasukkaisuus
 
 mulkku
 jerk pois
-
+jalokiviseppä
 jalokivaseppä
 jalokivaseppä online
 
@@ -26949,7 +26949,7 @@ salliessa
 kriisi
 toimitettu
 arvioitu
-
+pieni
 hetket
 
 sivut
@@ -27239,7 +27239,7 @@ riippumatta
 
 
 tuloksena oleva
-
+kiire
 
 testattu
 temppu
@@ -27504,7 +27504,7 @@ lomakkeet
 
 lääketiede
 
-
+portti
 läsnäolo
 kansalaiset
 sähköinen
@@ -27704,7 +27704,7 @@ seurat
 
 lainat
 muovi
-
+puoli
 ikääntynyt
 sopimuskokous
 
@@ -28926,7 +28926,7 @@ tutkimusmatka
 
 
 huumori
-
+oivallus
 
 
 ateriat
@@ -29488,7 +29488,7 @@ sitruuna
 
 keuhko
 yhteensopiva
-
+mahtava
 rahallinen
 romaanit
 ravitsemus
@@ -32237,6 +32237,7 @@ kielto
 
 
 
+vieraanvarainen
 
 
 
@@ -32382,6 +32383,7 @@ kielto
 
 
 
+jalokivet
 
 
 
@@ -32429,6 +32431,7 @@ kielto
 
 
 
+allekirjoitukset
 
 
 
@@ -33106,6 +33109,7 @@ kielto
 
 
 
+ompelu
 
 
 
@@ -34210,6 +34214,7 @@ kielto
 
 
 
+selata
 
 
 
@@ -34461,12 +34466,7 @@ kielto
 
 
 
-
-
-
-
-
-
+tulinen
 
 
 
@@ -35037,7 +35037,7 @@ matskut
 
 
 
-
+ammatit
 
 
 
@@ -35669,4 +35669,26 @@ huijattu
 valittava
 satunnaispelaajat
 saivarrella
+piirustus
+eliksiirit
+torium
+
+rannesuoja
+lumoukset
+tasojen nosto
+tasojen nosto
+velhot
+statsit
+kestävyys
+ketteryys
+voima
+loitsuvoima
+pyhä paladiini
+viesti
+kannukset
+kanadalainen
+elitismi
+koskematon
+ristiretkeläinen
+Vankila
 ]==])

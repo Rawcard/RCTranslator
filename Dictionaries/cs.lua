@@ -20110,7 +20110,7 @@ tudíž
 
 ji
 bylina
-
+bylinkářství
 Bylinkář
 byliny
 stádo
@@ -21033,7 +21033,7 @@ Závidím
 
 blbec
 jerk vypnout
-
+klenotnictví
 klenotník
 klenotník online
 
@@ -23719,7 +23719,7 @@ já-conscious
 prodat
 prodej cena
 prodat2
-
+prodávám
 selling na aukce
 selling běží
 
@@ -23957,7 +23957,7 @@ Zručný
 dovednosti
 kůže
 kožešník
-
+stahování kůží
 
 přeskoč
 přeskoč všechno
@@ -24467,7 +24467,7 @@ slunečný
 
 super snadný
 
-
+vynikající
 Supermarket
 
 supply a demand
@@ -24534,7 +24534,7 @@ stůl
 
 
 krejčí
-
+krejčovství
 vzít
 vezmi hike
 Odpočiň si
@@ -27239,7 +27239,7 @@ bez ohledu
 představuje
 záchrana
 výsledný
-
+spěch
 zásoby
 otestováno
 trik
@@ -27504,7 +27504,7 @@ formuláře
 vydaný
 medicína
 jaderný
-
+portál
 přítomnost
 občané
 elektrický
@@ -28041,7 +28041,7 @@ zlepšující
 
 představit
 
-
+odkaz
 pouze
 vězni
 programování
@@ -28144,7 +28144,7 @@ zemědělský
 sportovci
 medvědi
 
-
+krabice
 býk
 kamery
 přispět
@@ -28206,7 +28206,7 @@ flotila
 pěstounský
 
 génius
-
+velmi
 
 
 záměr
@@ -29089,7 +29089,7 @@ nehody
 ovlivňuje
 ročně
 omluvit se
-
+oceňovaný
 přiblížil se
 
 kupci
@@ -29308,7 +29308,7 @@ vrtulník
 domácnosti
 nakažený
 
-
+menší
 liberálové
 povinný
 
@@ -29488,7 +29488,7 @@ citron
 zvednutý
 
 
-
+mocný
 měnový
 romány
 výživa
@@ -30537,7 +30537,7 @@ usilující
 hlavolam
 rekonstrukce
 proslulý
-
+zjevení
 učenec
 žraloci
 střílí
@@ -30945,7 +30945,7 @@ hod
 slovní
 porušený
 zpěv
-
+vlna
 zodpovědný
 obhajoba
 agrese
@@ -33109,6 +33109,7 @@ dusit se
 
 
 
+šití
 
 
 
@@ -34213,6 +34214,7 @@ dusit se
 
 
 
+procházet
 
 
 
@@ -34464,9 +34466,7 @@ dusit se
 
 
 
-
-
-
+ohnivý
 
 
 
@@ -35037,7 +35037,7 @@ matsy
 
 
 
-
+profese
 
 
 
@@ -35669,4 +35669,26 @@ oklamaný
 ufňukaný
 příležitostní hráči
 puntičkářství
+schéma
+elixíry
+
+
+náramek
+očarování
+levelování
+levelování
+mágové
+staty
+výdrž
+obratnost
+síla
+síla kouzel
+holy paladin
+zpráva
+ostruhy
+kanadský
+elitářství
+nedotčený
+křižák
+Žalář
 ]==])

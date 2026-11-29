@@ -3006,7 +3006,7 @@ Lamento da Banshee
 Espelho Mágico da Banshee
 Escudo da Banshee
 Provocação
-
+barra
 Poção de Cura de Baradin
 baradin segurar closure warning
 Poção de Mana de Baradin
@@ -5230,7 +5230,7 @@ namorado
 chicos
 
 Bracelete de Jade e Moedas
-
+braçadeiras
 Braçadeiras da Força Destrutiva
 Braçadeiras da Serenidade Fluida
 Braçadeiras da Tormenta
@@ -21802,7 +21802,7 @@ mente sear
 mente espinho
 menteJogos
 minar
-
+mineiro
 Mínimo
 Minimizar
 Nível de Item mínimo
@@ -22703,7 +22703,7 @@ paciente
 patrulha
 patrulha aqui
 
-
+molde
 Pause
 pawn pontuação
 pagar
@@ -24533,7 +24533,7 @@ Tabardo
 mesa
 
 
-
+alfaiate
 Alfaiataria
 pegar
 pegar un hike
@@ -27504,7 +27504,7 @@ formulários
 emitido
 medicina
 
-
+portal
 presença
 cidadãos
 elétrico
@@ -28599,7 +28599,7 @@ recuperado
 se refere
 parafuso
 abrigo
-
+assinatura
 
 greves
 sugerindo
@@ -29308,7 +29308,7 @@ helicóptero
 
 infectado
 entusiasta
-
+menor
 liberais
 obrigatório
 
@@ -29488,7 +29488,7 @@ limão
 
 pulmão
 condizendo
-
+poderoso
 monetário
 romances
 nutrição
@@ -33109,6 +33109,7 @@ colesterol
 
 
 
+costura
 
 
 
@@ -34213,6 +34214,7 @@ colesterol
 
 
 
+navegar
 
 
 
@@ -34464,9 +34466,7 @@ colesterol
 
 
 
-
-
-
+flamejante
 
 
 
@@ -35037,7 +35037,7 @@ materiais
 
 
 
-
+profissões
 
 
 
@@ -35669,4 +35669,26 @@ enganado
 chorão
 jogadores casuais
 implicar
+esquema
+elixires
+tório
+
+braçadeira
+encantamentos
+upar
+upar
+magos
+atributos
+vigor
+agilidade
+força
+poder mágico
+paladino sagrado
+mensagem
+esporas
+canadense
+elitismo
+imaculado
+cruzado
+Cárcere
 ]==])

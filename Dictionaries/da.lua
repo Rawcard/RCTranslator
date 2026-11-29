@@ -23719,7 +23719,7 @@ selv-conscious
 selge
 sælg pris
 sælg2
-
+sælger
 selling på auktion
 selling løber
 
@@ -24467,7 +24467,7 @@ solrig
 
 super let
 
-
+overlegen
 Supermarked
 
 supply og demand
@@ -26793,7 +26793,7 @@ behandle
 variation
 
 
-
+tilbud
 bestilte
 forberedt
 
@@ -26949,7 +26949,7 @@ scorede
 krise
 leveret
 anslået
-
+mindre
 øjeblikke
 modsat
 
@@ -27032,7 +27032,7 @@ anmeldelser
 scener
 søgende
 sætning
-
+drikkepenge
 trænet
 
 
@@ -27305,7 +27305,7 @@ opmuntre
 
 finaler
 formel
-
+formel
 heste
 informeret
 uskyldig
@@ -27504,7 +27504,7 @@ formularer
 udstedt
 
 nuklear
-
+havn
 tilstedeværelse
 borgere
 elektrisk
@@ -29308,7 +29308,7 @@ helikopter
 husstande
 inficeret
 
-
+ringere
 liberale
 obligatorisk
 fremstillet
@@ -30537,7 +30537,7 @@ forfølgende
 puslespil
 genopbygning
 
-
+åbenbaring
 lærd
 hajer
 
@@ -34214,6 +34214,7 @@ holdbar
 
 
 
+gennemse
 
 
 
@@ -34465,6 +34466,7 @@ holdbar
 
 
 
+brændende
 
 
 
@@ -34491,6 +34493,7 @@ holdbar
 
 
 
+materialer
 
 
 
@@ -35034,10 +35037,7 @@ holdbar
 
 
 
-
-
-
-
+fag
 
 
 
@@ -35669,4 +35669,26 @@ narret
 klynkende
 afslappede spillere
 pindehuggeri
+skema
+eliksirer
+
+
+armskinne
+fortryllelser
+levle
+levle
+magikere
+
+udholdenhed
+smidighed
+styrke
+trylleevne
+holy paladin
+besked
+sporer
+canadisk
+elitisme
+uberørt
+korsfarer
+Fængslet
 ]==])

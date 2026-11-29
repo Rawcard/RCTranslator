@@ -20110,7 +20110,7 @@ prin urmare
 
 ei
 iarbă
-
+botanică
 Culegător de plante
 ierburi
 turmă
@@ -21033,7 +21033,7 @@ gelozie
 
 nemernic
 jerk oprit
-
+bijuterii
 bijutier
 bijutier online
 
@@ -27148,7 +27148,7 @@ fantezie
 introducere
 
 recunoscut
-
+înregistrat
 regulat
 
 sezoane
@@ -27239,7 +27239,7 @@ indiferent
 reprezintă
 salvare
 
-
+grabă
 
 testat
 truc
@@ -27504,7 +27504,7 @@ formulare
 emis
 medicină
 
-
+portal
 prezență
 cetățeni
 
@@ -27900,7 +27900,7 @@ cel mai jos
 
 minoritate
 opinii
-
+modele
 cadouri
 șină
 cititori
@@ -28041,7 +28041,7 @@ imigranți
 instrucțiuni
 
 
-
+moștenire
 
 prizonieri
 
@@ -29308,7 +29308,7 @@ elicopter
 gospodării
 infectat
 dornic
-
+mai mic
 liberali
 obligatoriu prin lege
 
@@ -29488,7 +29488,7 @@ lămâie
 
 plămân
 asortat
-
+puternic
 monetar
 romane
 nutriție
@@ -30537,7 +30537,7 @@ urmărind
 
 reconstrucție
 renumit
-
+revelație
 savant
 rechini
 
@@ -32237,7 +32237,7 @@ venă
 catifea
 
 privitor
-
+primitor
 balene
 
 contabil
@@ -33109,6 +33109,7 @@ colesterol
 
 
 
+cusut
 
 
 
@@ -34213,6 +34214,7 @@ colesterol
 
 
 
+a răsfoi
 
 
 
@@ -34464,9 +34466,7 @@ colesterol
 
 
 
-
-
-
+înflăcărat
 
 
 
@@ -35037,7 +35037,7 @@ materiale
 
 
 
-
+profesii
 
 
 
@@ -35669,4 +35669,26 @@ păcălit
 plângăcios
 jucători ocazionali
 a cârcoti
+schemă
+elixire
+toriu
+
+brățară
+vrăji
+nivelare
+nivelare
+magi
+statistici
+rezistență
+agilitate
+forță
+putere magică
+paladin sfânt
+mesaj
+pinteni
+
+
+imaculat
+cruciat
+Temnița
 ]==])

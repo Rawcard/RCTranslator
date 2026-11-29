@@ -20110,7 +20110,7 @@ stoga
 
 nju
 biljka
-
+travarstvo
 Travar
 bilje
 stado
@@ -21033,7 +21033,7 @@ ljubomora
 
 kreten
 jerk isključi
-
+draguljarstvo
 draguljar
 draguljar online
 
@@ -26949,7 +26949,7 @@ dopuštajući
 kriza
 isporučen
 procijenjen
-
+manji
 trenuci
 
 stranice
@@ -27239,7 +27239,7 @@ bez obzira
 predstavlja
 spašavanje
 rezultirajući
-
+žurba
 zalihe
 testirano
 trik
@@ -27504,7 +27504,7 @@ obrasci
 
 medicina
 nuklearni
-
+portal
 prisutnost
 građani
 električni
@@ -28206,7 +28206,7 @@ flota
 udomiteljski
 temeljni
 genij
-
+uvelike
 smjernice
 bolnice
 namjera
@@ -29308,7 +29308,7 @@ helikopter
 kućanstva
 
 
-
+slabiji
 liberali
 obvezan
 
@@ -29488,7 +29488,7 @@ limun
 
 
 
-
+moćan
 monetarni
 romani
 prehrana
@@ -31107,7 +31107,7 @@ pozitivno
 sprječava
 profili
 progonjen
-
+raidovi
 
 sjedeći
 oštro
@@ -32237,6 +32237,7 @@ zabrana
 
 
 
+gostoljubiv
 
 
 
@@ -32382,6 +32383,7 @@ zabrana
 
 
 
+dragulji
 
 
 
@@ -32429,6 +32431,7 @@ zabrana
 
 
 
+potpisi
 
 
 
@@ -33106,10 +33109,7 @@ zabrana
 
 
 
-
-
-
-
+šivanje
 
 
 
@@ -34214,6 +34214,7 @@ kritizirati
 
 
 
+pregledavati
 
 
 
@@ -34465,8 +34466,7 @@ kritizirati
 
 
 
-
-
+vatren
 
 
 
@@ -35037,7 +35037,7 @@ matsi
 
 
 
-
+zanimanja
 
 
 
@@ -35669,4 +35669,26 @@ prevaren
 cmizdrav
 povremeni igrači
 cjepidlačiti
+shema
+eliksiri
+torij
+mitril
+narukvica
+čaranja
+levelanje
+levelanje
+čarobnjaci
+statistike
+izdržljivost
+okretnost
+snaga
+snaga čarolija
+sveti paladin
+poruka
+ostruge
+kanadski
+elitizam
+netaknut
+križar
+Tamnica
 ]==])

@@ -20110,7 +20110,7 @@ ezért
 
 őt
 gyógynövény
-
+gyógynövénygyűjtés
 Gyűjtögető
 gyógynövények
 csorda
@@ -21033,7 +21033,7 @@ féltékenység
 
 bunkó
 jerk ki
-
+ékszerkészítés
 ékszerész
 ékszerész online
 
@@ -26949,7 +26949,7 @@ engedve
 válság
 kiszállított
 becsült
-
+kisebb
 pillanatok
 
 
@@ -27504,7 +27504,7 @@ számadatok
 kiadott
 orvostudomány
 nukleáris
-
+portál
 jelenlét
 polgárok
 elektromos
@@ -27704,7 +27704,7 @@ jogosult
 
 kölcsönök
 műanyag
-
+fél
 érlelt
 egyezmény
 dokumentum
@@ -28041,7 +28041,7 @@ javítva
 utasítások
 bemutat
 földek
-
+örökség
 csupán
 foglyok
 programozás
@@ -29089,7 +29089,7 @@ balesetek
 érinti
 évente
 bocsánatot kér
-
+nagyra értékelt
 közeledett
 
 vevők
@@ -29308,7 +29308,7 @@ helikopter
 háztartások
 
 
-
+kisebbik
 liberálisok
 kötelező
 
@@ -29488,7 +29488,7 @@ citrom
 felemelt
 
 egyező
-
+hatalmas
 monetáris
 regények
 táplálkozás
@@ -32237,6 +32237,7 @@ tilalom
 
 
 
+barátságos
 
 
 
@@ -32382,6 +32383,7 @@ tilalom
 
 
 
+drágakövek
 
 
 
@@ -32429,6 +32431,7 @@ tilalom
 
 
 
+aláírások
 
 
 
@@ -33106,6 +33109,7 @@ tilalom
 
 
 
+varrás
 
 
 
@@ -34210,6 +34214,7 @@ tilalom
 
 
 
+böngészni
 
 
 
@@ -34461,12 +34466,7 @@ tilalom
 
 
 
-
-
-
-
-
-
+tüzes
 
 
 
@@ -35037,7 +35037,7 @@ matsok
 
 
 
-
+szakmák
 
 
 
@@ -35669,4 +35669,26 @@ becsapva
 nyafogós
 alkalmi játékosok
 szőrszálhasogatás
+tervrajz
+elixírek
+tórium
+
+karvédő
+bűvölések
+szintlépés
+szintlépés
+mágusok
+statok
+állóképesség
+ügyesség
+erő
+varázserő
+szent paladin
+üzenet
+sarkantyúk
+kanadai
+elitizmus
+érintetlen
+keresztes
+Börtön
 ]==])

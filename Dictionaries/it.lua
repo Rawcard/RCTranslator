@@ -9360,7 +9360,7 @@ Crear estandarte de la Luna Negra
 Crear premio de la Luna Negra
 creare Me uno
 Craft scintillante 'gemstone'
-
+creato
 
 Armatura Inanellata Artigianale del Gladiatore Truce
 Elmo Inanellato Artigianale del Gladiatore Truce
@@ -21802,7 +21802,7 @@ combustione mentale
 punta mentale
 mentejeux
 minar
-
+minatore
 Minimo
 Minimizza
 Livello oggetti minimo
@@ -22703,7 +22703,7 @@ La pazienza paga
 pattuglia
 pattuglia qui
 
-
+modello
 Pausa
 pawn punteggio
 pagare
@@ -24467,7 +24467,7 @@ soleggiato
 come butta
 super facile
 
-
+superiore
 Supermercato
 
 supply e demand
@@ -24533,7 +24533,7 @@ tabardo
 tavolo
 
 
-
+sarto
 Sartoria
 prendere
 prendere un hike
@@ -27148,7 +27148,7 @@ immediato
 introduzione
 riconoscere
 riconosciuto
-
+registrato
 regolarmente
 in aumento
 stagioni
@@ -27504,7 +27504,7 @@ moduli
 emesso
 medicina
 nucleare
-
+porto
 presenza
 cittadini
 elettrico
@@ -29308,7 +29308,7 @@ elicottero
 
 infetto
 appassionato
-
+minore
 liberali
 obbligatorio
 fabbricato
@@ -29488,7 +29488,7 @@ limone
 
 polmone
 abbinato
-
+possente
 monetario
 romanzi
 nutrizione
@@ -33109,6 +33109,7 @@ colesterolo
 
 
 
+cucito
 
 
 
@@ -34213,6 +34214,7 @@ colesterolo
 
 
 
+sfogliare
 
 
 
@@ -34464,9 +34466,7 @@ colesterolo
 
 
 
-
-
-
+infuocato
 
 
 
@@ -35037,7 +35037,7 @@ materiali
 
 
 
-
+professioni
 
 
 
@@ -35669,4 +35669,26 @@ ingannato
 piagnucoloso
 giocatori casual
 cavillare
+schema
+elisir
+torio
+
+bracciale
+incantamenti
+livellare
+livellare
+maghi
+statistiche
+tempra
+agilità
+forza
+potere magico
+paladino sacro
+messaggio
+speroni
+canadese
+elitarismo
+immacolato
+crociato
+Segrete
 ]==])
