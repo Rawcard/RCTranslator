@@ -33646,4 +33646,484 @@ melarikan diri dari
 menggoda lawan jenis
 galon-galon
 generator
+buatan tangan
+
+
+insidensi
+keintiman
+anak kucing
+kreditor pinjaman
+tuas
+dipasarkan
+jarak tempuh
+kota-kota
+mutan
+mutasi gen
+mitologi
+
+
+
+biarawati
+gizi
+
+
+hama
+pilar
+
+
+
+polimer
+
+
+
+anak anjing laut
+karantina
+kueri
+unjuk rasa
+jeram
+bereaksi
+pengekangan
+beristirahat
+
+dihidupkan kembali
+keretakan
+wiraniaga
+
+penginderaan
+saluran pembuangan
+kiriman barang
+
+
+diampuni
+
+penguntitan
+terstandardisasi
+jahitan
+substrat
+
+supremasi
+
+membengkak
+
+berterima kasih
+secara teoretis
+rasa haus
+transisi
+
+tidak terpakai
+
+sudut pandang pribadi
+cuka
+
+
+
+
+
+mengadvokasi
+
+secara agresif
+
+amnesti
+
+pernyataan tegas
+astronomi
+
+loteng
+
+menanti
+
+penyiar
+agama Buddha
+
+tembolok
+
+mengunyah makanan
+koheren
+empuk
+kawan seperjuangan
+mengalah
+kondominium
+saling bertentangan
+
+mengkritik
+
+menurun terus
+ting
+dihentikan
+tidak hormat
+terdistorsi
+penyelam
+
+unduhan
+drastis
+dapat dimakan
+mendukung penuh
+
+malam-malam
+faks
+pemadam kebakaran
+jentikan
+asyik
+guyonan
+wah
+raksasa sekali
+insang
+mempelai pria
+dijaga
+gitaris
+jeda babak
+
+
+tidak aktif
+
+
+
+
+
+
+simpul-simpul
+daun salam
+
+
+legitimasi
+
+secara moral
+cendawan
+
+panitia
+paradoks
+secara damai
+berkala
+memohon dengan sangat
+
+memerankan
+
+berkembang maju
+keping hoki
+
+mempertimbangkan kembali
+
+menahan diri
+menggantikan
+bereproduksi
+meneliti
+ritus
+
+pencetak gol
+jarang
+
+membanting keras
+
+kedelai
+tumpah
+
+bertumpuk
+seluruh negara bagian
+
+ditata
+subdivisi
+menggantikan posisi
+menyerah
+
+
+
+pelacak
+turbin
+tidak tersedia
+secara universal
+memanfaatkan sepenuhnya
+menjadi sukarelawan
+
+
+
+rahim
+yoghurt
+dihapuskan
+menyalahgunakan
+alpen
+
+akuatik
+
+ateis
+saldo
+lebar pita
+barbekyu
+
+
+kandung kemih
+baut
+dibom
+berkampanye
+kalengan
+
+karavan
+melantunkan
+dikompresi
+
+komputasional
+konseptual
+paling keren
+
+lembap sekali
+basis data
+
+pembongkaran
+merinci
+
+patah semangat
+
+keledai
+hilir
+anting-anting
+gempa bumi
+elite
+empiris
+diperbesar
+
+
+
+subur
+pembuat film
+formasi
+
+kebebasan-kebebasan
+tungku
+kerewelan
+
+kemurahan hati
+
+dipanen
+kelas berat
+manusiawi
+humaniora
+ditimpakan
+mewawancarai
+
+
+
+anggota parlemen
+disewakan
+secara longgar
+teratai
+surat-surat
+mantel bumi
+maskot
+metabolik
+lini tengah
+militan
+
+sampul lunak
+beraspal
+paviliun
+
+para filsuf
+pilar-pilar
+penunjuk
+pemolisian
+
+menduga
+
+
+bereaksi terhadap
+dibangun ulang
+persegi panjang
+
+
+restrukturisasi
+ditunggangi
+sabotase
+dikenai sanksi
+sarkasme
+hasil pindai
+pencari
+penjatuhan hukuman
+seksis
+
+
+dibanting
+
+
+manisan
+penghitungan
+disebut
+berkembang subur
+diatur waktunya
+sedang tren
+
+diselipkan
+tumor
+dengan suara bulat
+tak terkalahkan
+
+meningkatkan versi
+
+keji
+dengan kekerasan
+baji
+dengan bijak
+
+adiktif
+afinitas
+paduan logam
+
+timbul dari
+radang sendi
+
+bal
+berang-berang
+membanggakan
+penelepon
+
+rongga
+
+mengutip dari
+
+gedung pengadilan
+engkol
+
+geladak
+
+berbeda-beda
+
+pembubaran
+
+penggandaan
+
+
+evangelis
+
+
+
+sangat indah
+faktual
+secara keliru
+
+tarif angkutan
+
+rasa-rasa
+
+jalan bebas hambatan
+
+lembaran berita
+
+nenek
+cacat fisik
+
+permusuhan
+himne
+hipotetis
+informatif
+pelanggaran hak
+magang
+menginvasi
+kalah KO
+lentera
+
+pos pengamatan
+cahaya bulan
+rusa besar
+nyamuk
+
+
+kata benda
+novelis
+pohon ek
+
+penggulingan
+paradigma
+perkerasan jalan
+hari gajian
+abadi selamanya
+fisiologi
+burung dara
+dataran tinggi luas
+
+sedang memiliki
+kantor polisi distrik
+liga utama
+presentasi
+proliferasi
+dituntut
+semu
+puding
+direformasi
+
+regenerasi
+
+mengingatkan pada
+
+
+
+
+
+berkarat
+langka
+
+
+licin sekali
+selip
+
+pengurutan
+tontonan
+masa tugas
+ingin bunuh diri
+
+simposium
+tab
+terminal
+mendebarkan
+paling tangguh
+lintasan
+
+tak dikenal
+
+
+
+letih
+surat wasiat
+penyihir wanita
+kaum muda
+
+adaptor
+dapat disetel
+masa dewasa
+para penasihat
+menganjurkan
+afiliasi perusahaan
+
+
+
+
+keaslian
+di balik panggung
+spanduk
+tolok ukur
+minuman-minuman
+pesta makan
+biskuit
+
+
+
+pemutus
+
+menjelajah
+kebrutalan
+benjolan-benjolan
+kalkulus
+
+
+kasta
+gudang bawah tanah
+
+
+nyanyian
+sinematik
+klimaks
+kokpit
+
+usus besar
+konsul
+
+dibudidayakan
+keriting
 ]==])

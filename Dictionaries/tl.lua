@@ -33646,4 +33646,484 @@ tagiliran
 nanliligaw
 mga galon
 mga generator
+gawang-kamay
+
+mga bihag
+insidensya
+pagkamalapit
+
+nagpapautang
+pingga
+ibinenta
+
+mga munisipyo
+
+mutasyon
+mitolohiya
+
+
+
+madre
+nutrisyonal
+
+
+peste
+haligi
+mga pitch
+
+
+polimer
+pag-ulan
+mga piskal
+mga proteksyon
+tuta ng hayop
+kuwarentenas
+
+mga rali
+mga agos ng ilog
+
+pagpipigil
+nagpapahinga
+
+binuhay muli
+lamat
+tindero
+mga turnilyo
+pagdama
+imburnal
+mga padala
+
+
+pinaligtas
+
+pang-i-stalk
+istandardisado
+tahi
+substrato
+
+
+nilunok
+pamamaga ng tiyan
+sintomas
+nagpasalamat
+sa teorya
+
+transisyonal
+
+hindi nagamit
+mga lambak
+punto de bista
+suka
+mga ward
+mga warrant
+peluka
+aksesorya
+mga tagapayo
+
+kaugnayan sa grupo
+
+ihanay
+amnestiya
+
+paninindigan
+astronomiya
+
+atiko
+umaakit ng
+
+nang-iistorbo
+
+Budismo
+mga usbong
+
+mga karot
+pagnguya
+magkakaugnay
+
+
+pumayag
+
+nagkakasalungat
+kinonsulta
+punahin
+baluktot na
+bumababa ang
+
+itinigil
+kawalang-galang
+baluktot ang anyo
+mga maninisid
+hinahati
+mga download
+matindi
+nakakain
+i-endorso
+pagpapaganda
+
+
+mga bumbero
+
+
+
+
+napakalaki ng
+hasang
+
+binabantayan
+gitarista
+
+
+inilalarawan
+hindi aktibo
+mga input
+siyasatin
+mga inspeksyon
+mga inspektor
+mga likas na hilig
+mga interpretasyon
+mga buhol
+
+
+makakaliwa
+lehitimidad
+liriko
+sa moralidad
+kabute ng kagubatan
+sumasakop
+mga organisador
+
+mapayapa
+
+magsumamo
+podyum
+ilarawan ang
+praktisyoner
+umusad
+
+mga ratio
+muling pag-isipan
+mga pagbawas
+umiwas
+
+magparami
+nagsasaliksik
+
+
+tagapuntos
+bihira
+
+ibinabagsak
+mga hiwa
+toyo
+natapon
+
+nakasalansan
+buong estado
+nakatigil
+inayos ang istilo
+subdibisyon
+humahalili
+sumuko
+alkitran
+mga taripa
+
+
+turbina
+hindi available
+pangkalahatan
+ginagamit
+nagboluntaryo
+kiwal
+wiski
+mga taglamig
+sinapupunan
+
+inalis
+inaabuso
+alpino
+nakapaligid
+pantubig
+
+ateista
+mga balanse
+
+ihaw-ihaw
+bago pa
+
+pantog
+mga perno
+
+nangangampanya
+de-lata
+mga kapitan
+karaban
+umaawit nang paulit-ulit
+siniksik
+
+pangkompyuter
+konseptwal
+pinakaastig
+mga pera
+basa-basa
+mga database
+
+demolisyon
+pagdedetalye
+ibahin
+pinanghinaan ng loob
+
+asno
+pababa ng ilog
+mga hikaw
+mga lindol
+mga elitista
+empirikal
+pinalaki ang
+mga enzyme
+mga pantasya
+
+mataba ang lupa
+
+mga pormasyon
+mga kapalaran
+mga kalayaang sibil
+pugon
+abala ng gulo
+
+pagkabukas-palad
+
+inani
+
+
+humanidades
+
+nag-iinterbyu
+
+
+naaayon sa batas
+mga gumagawa ng batas
+inupahan na
+maluwag na
+
+
+
+maskot
+metaboliko
+
+militante
+mga misyonero
+
+sementado
+pabilyon
+
+mga pilosopo
+mga haligi
+
+pagpupulis
+hinuhulaan
+
+ipinagpalagay
+mga printer
+tumutugon sa
+muling itinayo
+parihaba
+tagapag-regula
+
+restrukturasyon
+sinakyan
+sabotahe
+
+sarkasmo
+mga scan
+mga naghahanap
+pagsentensiya
+seksista
+pag-aahit
+
+ibinagsak
+mga stress
+nalampasan
+mga matamis
+
+
+
+naka-time
+nauuso
+mga troll
+isiniksik
+mga tumor
+nagkakaisang boto
+hindi natatalo
+hindi pamilyar
+nag-a-upgrade
+lubhang
+kasuklam-suklam
+marahas na
+kalang
+
+mga salamangkero
+nakakaadik
+pagkakahilig
+haluang metal
+
+nagmumula
+artritis
+
+bigkis
+
+ipinagmamalaki
+tumatawag
+nasawi
+lukab
+
+binabanggit ang
+
+bulwagan ng hukuman
+pihitan
+hay naku
+mga kubyerta
+mga talaarawan
+nagkakaibang
+ipinadala na
+pagbuwag
+
+pagdodoble
+lumilitaw na
+
+ebanghelikal
+mga eksaminasyon
+lumalampas
+
+napakaganda ng
+
+nang mali
+taggutom
+mga pamasahe
+mga peminista
+mga lasa
+mapanlinlang
+haywey
+sariwang-sariwa
+gaseta
+
+lola
+
+pagpupugay
+
+
+
+nagbibigay-kaalaman
+paglabag sa karapatan
+
+lusubin
+
+
+lino
+bantayan
+liwanag ng buwan
+
+lamok
+
+mga salaysay na kuwento
+pangngalan
+nobelista
+mga roble
+
+pagpapatalsik
+paradigma
+simento
+araw ng sweldo
+
+pisyolohiya
+kalapating bahay
+talampas
+nagtataglay
+nagtataglay ng
+presinto
+
+mga presentasyon
+paglaganap nang mabilis
+inusig
+huwad
+puding
+nireporma
+repridyereytor
+pagbabagong-buhay
+paggunita
+nagpapaalala sa
+mga kinatawan ng benta
+hinanakit
+dagta
+
+umiikot na makina
+kalawangin
+kakaunti
+kapatid
+
+madulas na madulas
+mga pagkadulas
+
+pag-uuri
+panoorin
+
+nagbabalak magpakamatay
+
+simposyum
+mga tab
+mga terminal
+nakakapanabik
+pinakamatigas
+
+mga trigger
+
+kaguluhang sibil
+hindi nakikita
+
+
+mga testamento
+mga mangkukulam
+
+paratang
+
+naaayos
+pagkamaygulang
+mga adbiser
+itinaguyod
+mga kaanib
+alerhiya
+
+
+tagapag-asikaso
+pagiging tunay
+likod ng entablado
+mga banner
+pamantayang sukat
+mga inumin
+labis na pagkain
+
+bloke
+tumatalbog
+
+
+nakamamanghang
+pag-browse
+
+mga umbok
+
+mga kanser
+mga kabisera
+kasta
+
+serebral
+
+
+sinematiko
+kasukdulan
+
+mga cocktail
+kolon
+konsul
+
+nilinang
+kulot
 ]==])

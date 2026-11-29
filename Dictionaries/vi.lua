@@ -33646,4 +33646,484 @@ sườn
 tán tỉnh
 ga-lông
 
+
+
+
+tỷ lệ mắc
+sự thân mật
+
+bên cho vay
+
+được tiếp thị
+số dặm
+các đô thị
+dị nhân
+đột biến gen
+thần thoại học
+đèn neon
+
+
+nữ tu
+
+lộ trình
+bàn đạp
+sâu bệnh
+cây cột
+cú ném
+
+
+polyme
+
+
+biện pháp bảo vệ
+chó sói con
+cách ly
+truy vấn
+
+ghềnh
+
+sự kiềm chế
+nghỉ ngơi
+
+
+rạn nứt
+người bán hàng rong
+
+cảm nhận
+cống
+các lô hàng
+đánh đét
+
+tha cho
+
+rình rập
+tiêu chuẩn hóa
+mũi khâu
+chất nền
+vua Hồi giáo
+quyền tối cao
+
+phình ra
+
+đã cảm ơn
+về mặt lý thuyết
+cơn khát
+chuyển tiếp
+cá ngừ
+chưa sử dụng
+
+
+giấm
+phường
+
+tóc giả
+
+
+
+sự liên kết
+
+căn chỉnh
+ân xá
+đã xin lỗi
+sự khẳng định
+thiên văn học
+trên đỉnh
+gác mái
+thu hút được
+
+
+đài truyền hình
+
+chồi
+bộ nhớ đệm
+
+nhai nhóp nhép
+mạch lạc
+êm ái
+đồng chí
+thừa nhận thua
+căn hộ chung cư
+mâu thuẫn
+đã tham khảo
+chỉ trích
+quanh co gian dối
+
+đinh
+ngừng sản xuất
+thiếu tôn trọng
+méo mó
+thợ lặn
+chia rẽ
+lượt tải xuống
+mạnh tay
+ăn được
+tán thành
+sự nâng cấp
+
+máy fax
+lính cứu hỏa
+búng
+
+bịt miệng
+chà
+
+mang cá
+chú rể
+được canh gác
+nghệ sĩ ghi-ta
+giờ nghỉ giữa hiệp
+băm
+minh họa cho
+không hoạt động
+
+kiểm tra kỹ
+các cuộc thanh tra
+thanh tra viên
+
+cách diễn giải
+những nút thắt
+vòng nguyệt quế
+
+cánh tả
+tính chính danh
+
+về mặt đạo đức
+cây nấm
+
+ban tổ chức
+nghịch lý
+
+định kỳ tuần hoàn
+biện hộ
+bục
+khắc họa
+
+
+bóng khúc côn cầu
+tỷ số
+xem xét lại
+
+
+
+
+
+lễ nghi
+rượu rum
+cầu thủ ghi bàn
+hiếm khi
+
+đóng sầm
+lát cắt
+đậu nành
+
+bí
+xếp chồng
+toàn tiểu bang
+đứng yên
+tạo kiểu
+phân khu
+kế nhiệm
+
+nhựa đường
+thuế quan
+thời gian tính
+bộ theo dõi
+tua-bin
+không có sẵn
+phổ biến khắp nơi
+sử dụng triệt để
+
+bẻ cong
+
+
+tử cung
+sữa chua
+
+
+vùng núi cao
+
+
+khẳng định
+người vô thần
+số dư
+băng thông
+tiệc nướng
+trước đó rồi
+lưỡng cực
+bàng quang
+bu lông
+bị đánh bom
+vận động tranh cử
+đóng hộp
+đội trưởng
+đoàn lữ hành
+tụng
+
+
+
+
+ngầu nhất
+
+ẩm ướt
+
+ghi nợ
+phá dỡ
+chi tiết hóa
+
+nản lòng
+khám phá thấy
+con lừa
+hạ lưu
+bông tai
+
+giới tinh hoa
+thực nghiệm
+
+enzym
+tưởng tượng viển vông
+bị lỗi
+màu mỡ
+nhà làm phim
+
+
+các quyền tự do
+lò sưởi
+ồn ào
+game thủ
+sự hào phóng
+
+
+hạng nặng
+
+khoa học nhân văn
+
+
+hành trình
+
+
+nhà làm luật
+
+
+hoa sen
+
+
+linh vật
+trao đổi chất
+tuyến giữa
+
+
+sách bìa mềm
+lát đá
+
+đặc quyền phụ
+các triết gia
+trụ cột
+con trỏ
+công tác trị an
+dự đoán trước
+cho là
+
+
+phản ứng lại
+xây dựng lại xong
+hình chữ nhật
+cơ quan quản lý
+thuê nhà
+tái cấu trúc
+
+phá hoại
+
+
+bản quét
+người tìm kiếm
+tuyên án
+phân biệt giới tính
+
+đóng cửa hoàn toàn
+đóng sầm lại
+
+vượt qua
+kẹo
+kiểm đếm
+được gọi là
+
+hẹn giờ
+thịnh hành
+kẻ troll
+nhét
+
+nhất trí hoàn toàn
+bất bại
+xa lạ
+
+
+đê hèn
+
+cái nêm
+
+
+gây nghiện
+mối quan hệ gắn bó
+hợp kim
+chế độ phân biệt chủng tộc
+phát sinh ra
+viêm khớp
+
+kiện
+hải ly
+tự hào có
+người gọi
+
+khoang
+
+trích dẫn ra
+an ủi
+
+tay quay
+
+boong tàu
+
+
+cử đi
+giải thể
+sự xáo trộn
+nhân đôi
+
+
+truyền giáo
+các kỳ thi
+vượt mức
+
+tinh xảo
+thực tế khách quan
+một cách sai lệch
+nạn đói
+
+nhà nữ quyền
+hương liệu
+
+
+tươi mới
+công báo
+người đam mê công nghệ
+bà
+cản trở
+sự tôn kính
+sự thù địch
+thánh ca
+
+nhiều thông tin
+vi phạm bản quyền
+kỳ thực tập
+xâm chiếm
+hạ đo ván
+đèn lồng
+vải lanh
+trạm canh
+ánh trăng
+nai sừng tấm
+muỗi
+
+
+danh từ
+tiểu thuyết gia
+
+trở đi
+lật đổ
+mô hình tư duy
+mặt đường
+ngày lĩnh lương
+
+sinh lý học
+bồ câu
+
+
+đang sở hữu
+khu vực cảnh sát
+giải ngoại hạng
+bài thuyết trình
+sự gia tăng nhanh
+bị truy tố
+
+bánh pudding
+được cải cách
+
+
+tưởng niệm
+gợi nhớ
+đại diện bán hàng
+sự oán giận
+
+
+
+gỉ
+khan hiếm
+anh chị em ruột
+trình mô phỏng
+trơn
+tờ phiếu
+
+
+
+thời gian ngắn
+muốn tự tử
+xe thể thao đa dụng
+hội nghị chuyên đề
+thẻ tab
+
+ly kỳ
+
+quỹ đạo
+
+chưa xác định
+bất ổn
+không nhìn thấy
+tột độ
+
+
+phù thủy nữ
+
+lời buộc tội
+bộ chuyển đổi
+điều chỉnh được
+tuổi trưởng thành
+các cố vấn
+đã ủng hộ
+công ty liên kết
+
+phi hành gia
+
+tiếp viên
+tính xác thực
+hậu trường
+biểu ngữ
+điểm chuẩn
+đồ uống các loại
+ăn uống vô độ
+
+khối liên minh
+
+rượu bourbon
+cầu dao
+
+duyệt web
+sự tàn bạo
+vết sưng
+giải tích
+bệnh ung thư
+
+đẳng cấp
+hầm rượu
+
+
+
+điện ảnh
+cao trào
+buồng lái
+cocktail
+đại tràng
+lãnh sự
+ứng cử viên nặng ký
+được trồng trọt
+xoăn
 ]==])
