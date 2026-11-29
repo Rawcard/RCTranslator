@@ -31726,4 +31726,484 @@ ibinuhos
 
 hinalinhan
 premisa
+
+dami ng ulan
+mga tatanggap
+
+
+
+
+rebisyon
+bango
+pisara
+pampasigla
+
+nakaayos
+pagdagsa
+na-tag
+mga tag
+mga teyp
+
+nagpatotoo
+mga himig
+mga lagusan
+
+mga talata
+bokabularyo
+pagpayag
+makahoy
+yate
+
+
+
+mga algorithm
+mamamana
+pagtitiyak
+barbero
+batalyon
+pag-bid
+boykot
+mga ladrilyo
+mga barkada
+
+karpintero
+
+pag-code
+kakumpitensya
+mga lumikha
+lutuin
+ikinulong
+
+mga manika
+dinub
+mga elepante
+
+tambutso
+nag-expire
+mga forward
+french fries
+pangangalap ng pondo
+
+silip
+mas malusog
+lutong-bahay
+nakakahawa
+
+kawalang-katarungan
+
+
+bigyang-kahulugan
+
+mga dyaket
+pag-alabin
+takip
+mansiyon
+obra maestra
+
+mga salamin
+tagapagsalaysay
+mga lambat
+labis na katabaan
+partisano
+pagtatanim
+
+nag-pose
+mga pag-aari
+may pribilehiyo
+matagal
+Protestante
+pagbomba
+mag-aaral
+na-recruit
+pagdepende
+
+umaasa sa
+panghinga
+pagpapanatili
+ginantimpalaan
+laso
+kasama sa kuwarto
+bulok
+mga buhangin
+mga iskedyul
+humihirang
+
+mga mang-aawit
+nagbulyaw
+
+
+layaw
+submarino
+labas ng lungsod
+mga siruhano
+nakikiramay
+pagbubuwis
+init ng ulo
+sumailalim
+
+tinimbang
+
+mga karagdagan
+
+nakahanay
+mga palaso
+
+pagkamangha
+binabalanse
+
+mga obispo
+mga tagabuo
+mga lata
+kabalyerya
+kabaong
+mga kolektor
+komunismo
+konduktor
+
+
+mapagpasya
+pandekorasyon
+
+isiniwalat
+nawalan ng tirahan
+nabagabag
+epidemya
+
+umunlad
+
+
+
+
+pandikit
+mabalbon
+
+mga sungay
+
+
+kabalintunaan
+nagkulang
+
+natutunaw
+pagmemensahe
+
+mga organismo
+nagmula
+onsa
+balatan
+mga pensiyon
+tagapagtanghal
+piknik
+mga aspile
+mga practitioner
+
+probidensiya
+saykiko
+sikologo
+papet
+reproduktibo
+humihiling
+
+higpitan
+nagreretiro
+
+mga tadyang
+matuwid
+
+
+longganisa
+
+malagkit
+kagat ng insekto
+
+salamat na lang
+mga trono
+tsek
+natunton
+mga trust
+tutoryal
+ikadalawampu
+hindi kanais-nais
+
+bakante
+bentilasyon
+
+gumagala
+
+
+mga kahinaan
+mga alak
+naka-wire
+mga susog
+mga pagsusuri
+mga pagtatasa
+tumutulong
+
+mga kagat
+mga bomber
+mga bonus
+pinalaki
+
+
+kapitalista
+mga klinika
+
+
+mga paghahambing
+
+makipagtulungan
+naka-coordinate
+kinopya
+
+
+mga sayaw
+
+itinakda
+
+
+mga diskwento
+ipamahagi
+mahusay
+
+
+mga pampasabog
+pasista
+mga balahibo
+mga kagamitan
+binaha
+mas puno
+
+
+mga apo
+mga tagapag-alaga
+hindi nakakapinsala
+mga pagdinig
+mag-atubili
+itinago
+mga balakang
+
+kalinisan
+
+nabilanggo
+hindi pare-pareho
+
+
+kapabayaan
+
+mga nagkasala
+pang-aapi
+makabayan
+nasa larawan
+
+palaruan
+may nakatira
+
+nakaposisyon
+pagtatangi
+malamang
+probasyon
+
+nagtataguyod
+binomba
+
+
+pag-render
+
+mga reserbasyon
+hipon
+pagkakatulad
+mga balat
+mga dalisdis
+binaybay
+tagapagsalita
+may mantsa
+puwesto
+nagugutom
+
+subhetibo
+palibutan
+
+nagwawalis
+umiindayog
+pinupunit
+nakaka-trauma
+trilyon
+
+mga akademiko
+umaampon
+pagkakahanay
+alerdyik
+
+aparato
+ipinapalagay
+balkon
+bangkero
+pangkatawan
+
+tinadtad
+kolaboratibo
+
+
+nakompromiso
+nakabubuti
+mga kumbensiyon
+kosmiko
+mga kristal
+tahas
+mga demonstrasyon
+
+kalaliman
+pangkaunlaran
+
+mga dosis
+
+mga drone
+ekolohikal
+euro
+ibukod
+eksento
+inilalantad
+pagkamayabong
+mga multa
+mga baha
+
+nakatiklop
+
+
+nakakarinig
+hirarkiya
+mga mithiin
+mga pagkakakilanlan
+mga instalasyon
+hindi wasto
+
+magkasamang
+mga kit
+magaan
+binababa
+
+metabolismo
+napabayaan
+napag-usapan
+nakikipag-ayos
+negosasyon
+mga node
+bingaw
+
+mga sibuyas
+ipinares
+pang-magulang
+parodya
+parol
+kalahok
+aparisyon
+
+
+
+mga promosyon
+sawa
+
+pinagsisisihan
+i-render
+mga respondent
+
+marino
+
+mga slide
+
+paghahati
+
+umuupa
+mga tensiyon
+pinahirapan
+traksyon
+traktora
+
+
+
+mga upgrade
+
+mga babala
+mga uod
+sagana
+mga Aprikano
+alhebra
+antena
+iugnay
+
+mga bangkero
+nangangagat
+
+
+mga kardinal
+mga sertipiko
+nakikipagkuwentuhan
+mga circuit
+nag-utos
+mga komisyoner
+nakikipag-usap
+pahambing
+kumpletuhin
+lupigin
+pananakop
+pinagtatalunan
+pagpapatuloy
+gumapang
+kapani-paniwala
+pinakamalalim
+mga sira
+isinalarawan
+
+
+dinosauro
+tiyak na mapapahamak
+
+mga equation
+
+
+pagiging patas
+
+mga flat
+batong-pingkian
+mabulaklak
+natupad
+sa panimula
+dinadakma
+lakas ng loob
+mga buhok
+iniaabot
+mga asawang lalaki
+ideolohikal
+nanunungkulan
+tagaloob
+
+
+
+pagkidnap
+
+mga lente
+dilaan
+
+panlunar
+pang-ina
+mga gamot
+
+modipikasyon
+amag
+ipinako
+
+obligado
+mga tagamasid
+pangyayari
+supling
+
+mga pad
+mga patente
+
+milokoton
+nahikayat
+mga banghay
+
+tagapagpakilala
+
+pagbabawal
 ]==])

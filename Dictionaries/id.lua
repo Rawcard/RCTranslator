@@ -31726,4 +31726,484 @@ dituangkan
 dilatih
 pendahulu
 premis
+kuis
+curah hujan
+
+
+
+penawar
+tayangan ulang
+revisi
+aroma
+batu tulis
+
+
+terstruktur
+
+
+tag
+kaset
+
+
+
+
+
+
+kosakata
+kesediaan
+berhutan
+kapal pesiar
+menemani
+
+
+algoritme
+pemanah
+penjaminan
+tukang cukur
+batalion
+
+boikot
+batu bata
+
+Bulgaria
+tukang kayu
+
+pengodean
+
+kreator
+masakan
+ditahan
+dioksida
+
+disulihsuarakan
+
+kenikmatan
+knalpot
+kedaluwarsa
+pemain depan
+kentang goreng
+penggalangan dana
+cewek
+kilasan
+lebih sehat
+buatan sendiri
+menular
+
+ketidakadilan
+
+
+menafsirkan
+pengantar
+jaket
+menyulut
+
+rumah bangsawan
+mahakarya
+
+
+narator
+
+obesitas
+
+penanaman
+kuda poni
+
+harta benda
+
+berkepanjangan
+Protestan
+memompa
+
+direkrut
+ketergantungan
+
+dengan mengandalkan
+
+retensi
+diberi hadiah
+
+teman sekamar
+busuk
+
+jadwal
+menyeleksi
+senapan patah
+
+membentak
+
+membusukkan
+manja
+kapal selam
+daerah pinggiran
+
+bersimpati
+perpajakan
+watak
+menjalani
+
+ditimbang
+
+
+
+sejajar
+
+
+kekaguman
+menyeimbangkan
+melarang
+uskup-uskup
+para pembangun
+kaleng
+kavaleri
+peti mati
+para kolektor
+komunisme
+konduktor
+
+kendala
+
+dekoratif
+definitif
+diungkapkan
+terlantar
+
+epidemi
+keabadian
+
+ekstraksi
+berlemak
+fon
+gaya bebas
+lem
+berbulu
+
+
+
+
+ironis
+kurang memiliki
+
+
+perpesanan
+
+organisme
+
+ons
+mengupas
+
+penampil
+piknik
+peniti
+praktisi
+
+takdir ilahi
+paranormal
+psikolog
+boneka tangan
+reproduksi
+meminta
+
+
+akan pensiun
+
+tulang rusuk
+saleh
+persaingan
+royalti
+sosis
+merebut
+lengket
+sengatan
+
+untungnya
+
+tanda centang
+
+perwalian
+
+kedua puluh
+tidak menyenangkan
+tidak berhubungan
+
+ventilasi
+
+mengembara
+lemari pakaian
+kehangatan
+
+anggur
+berkabel
+
+
+asesmen
+
+
+gigitan
+
+
+dibiakkan
+
+buletin
+kapitalis
+
+
+teman seperjalanan
+
+
+bekerja sama
+terkoordinasi
+disalin
+konselor
+mengekang
+tarian
+perbuatan
+ditakdirkan
+terlepas
+
+
+mendistribusikan
+secara efisien
+
+ditegakkan
+bahan peledak
+fasis
+
+
+kebanjiran
+lebih penuh
+judi
+
+cucu-cucu
+
+tidak berbahaya
+dengar pendapat
+
+menyembunyikan
+
+Hungaria
+kebersihan
+khayalan
+dipenjara
+tidak konsisten
+taman kanak-kanak
+dengan keras
+pengabaian
+
+pelanggar
+penindasan
+patriotik
+tergambar
+pelempar
+taman bermain
+berpenduduk
+menimbulkan
+diposisikan
+prasangka
+
+masa percobaan
+proyeksi
+
+dipompa
+
+reseptor
+perenderan
+perkembangbiakan
+reservasi
+udang
+kesamaan
+
+lereng-lereng
+dieja
+juru bicara
+bernoda
+kios
+
+
+subjektif
+mengelilingi
+
+
+berayun
+
+traumatis
+triliun
+aborigin
+akademisi
+
+penyelarasan
+
+diamandemen
+aparatus
+mengasumsikan
+balkon
+bankir
+jasmani
+penyangga
+dicincang
+kolaboratif
+
+
+disusupi
+konstruktif
+
+kosmik
+
+
+
+berangkat
+
+
+disko
+
+laci
+drone
+ekologis
+euro
+mengecualikan
+bebas dari
+mengekspos
+kesuburan
+denda
+
+busa
+dilipat
+terdepan
+rumah kaca
+mendengar
+hierarki
+cita-cita
+
+instalasi
+tidak valid
+giok
+secara bersama
+kit
+ringan
+menurunkan
+cair
+metabolisme
+
+dirundingkan
+
+
+node
+takik
+
+bawang
+berpasangan
+keorangtuaan
+parodi
+pembebasan bersyarat
+
+bayangan hantu
+preseden
+lazim
+pesta dansa sekolah
+kenaikan jabatan
+ular piton
+meragukan
+menyesali
+merender
+responden
+
+pelaut
+
+slide
+
+
+sweter
+
+
+disiksa
+traksi
+traktor
+ikan trout
+omzet
+tidak diinginkan
+
+
+
+
+melimpah
+orang Afrika
+aljabar
+antena
+
+audisi
+para bankir
+menggigit
+pencitraan merek
+
+para kardinal
+
+mengobrol
+
+memerintahkan
+
+
+komparatif
+melengkapi
+menaklukkan
+penaklukan
+diperebutkan
+kontinuitas
+merangkak
+kredibel
+terdalam
+
+
+
+
+dinosaurus
+malang
+drainase
+
+
+
+
+kejahatan berat
+flat
+batu api
+bunga-bunga
+terpenuhi
+
+
+nyali
+
+
+suami-suami
+ideologis
+petahana
+orang dalam
+
+
+jeli
+penculikan
+
+
+menjilat
+harfiah
+
+keibuan
+obat-obatan
+memoar
+
+jamur
+dipaku
+berdekatan
+
+
+kejadian
+keturunan
+
+
+
+
+persik
+terbujuk
+plot
+
+
+memproklamasikan
+larangan
 ]==])

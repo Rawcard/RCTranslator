@@ -31726,4 +31726,484 @@ bị bỏ qua
 đã luyện tập
 người tiền nhiệm
 tiền đề
+
+lượng mưa
+
+
+đã dựa vào
+biện pháp khắc phục
+phát lại
+bản sửa đổi
+mùi hương
+đá phiến
+kích thích
+
+có cấu trúc
+sự tăng vọt
+được gắn thẻ
+
+băng
+
+đã làm chứng
+
+
+
+câu thơ
+từ vựng
+sự sẵn lòng
+nhiều cây cối
+
+đi cùng
+hiệp định
+sự thăng tiến
+
+cung thủ
+sự đảm bảo
+thợ cắt tóc
+tiểu đoàn
+đấu thầu
+tẩy chay
+
+
+Bulgaria
+thợ mộc
+đã ngừng
+
+
+
+ẩm thực
+bị giam giữ
+điôxít
+
+lồng tiếng
+voi
+sự thích thú
+ống xả
+hết hạn
+hàng công
+
+gây quỹ
+cô gái
+cái nhìn thoáng qua
+lành mạnh hơn
+tự làm
+truyền nhiễm
+
+bất công
+thắc mắc
+
+
+phần mở đầu
+
+nhóm lửa
+nắp
+trang viên
+kiệt tác
+bản ghi nhớ
+
+người kể chuyện
+
+béo phì
+
+trồng cây
+ngựa con
+
+
+
+kéo dài lâu
+Tin Lành
+bơm
+
+được tuyển mộ
+sự phụ thuộc
+
+đang dựa vào
+hô hấp
+sự giữ lại
+được thưởng
+ruy băng
+bạn cùng phòng
+thối rữa
+
+lịch trình
+đang lựa chọn
+súng săn
+
+cáu kỉnh
+ghế sofa
+
+
+tàu ngầm
+vùng ngoại ô
+
+thông cảm
+đánh thuế
+tính khí
+trải qua
+sao Kim
+đã cân
+
+
+
+thẳng hàng
+
+tập bản đồ
+sự kính sợ
+
+cấm
+
+người xây dựng
+lon
+kỵ binh
+quan tài
+người sưu tập
+chủ nghĩa cộng sản
+nhạc trưởng
+đối đầu
+
+
+mang tính trang trí
+dứt khoát
+được tiết lộ
+di dời
+bị quấy rầy
+
+
+phát triển dần
+
+
+phông chữ
+bơi tự do
+keo
+nhiều lông
+
+
+quyền thừa kế
+
+mỉa mai
+đã thiếu
+
+đang tan chảy
+nhắn tin
+lò vi sóng
+
+
+aoxơ
+gọt vỏ
+
+
+dã ngoại
+
+người hành nghề
+
+thiên ý
+nhà ngoại cảm
+nhà tâm lý học
+con rối
+sinh sản
+
+
+
+sắp nghỉ hưu
+được lấy lại
+xương sườn
+
+sự kình địch
+tiền bản quyền
+xúc xích
+chiếm giữ
+
+vết đốt
+
+may mắn thay
+
+dấu tích
+được truy vết
+quỹ tín thác
+bài hướng dẫn
+thứ hai mươi
+
+
+
+lỗ thông hơi
+vùng lân cận
+lang thang
+
+sự ấm áp
+
+rượu vang
+có dây
+sửa đổi bổ sung
+các phân tích
+các đánh giá
+
+lý lịch
+vết cắn
+
+tiền thưởng
+được nhân giống
+Đức Phật
+bản tin
+tư bản
+
+
+bạn đồng hành
+
+cảnh sát viên
+
+được phối hợp
+đã sao chép
+
+kiềm chế
+các điệu nhảy
+
+
+
+
+
+
+
+
+được thi hành
+
+phát xít
+lông vũ
+đồ đạc cố định
+bị ngập
+đầy đặn hơn
+đánh bạc
+
+các cháu
+
+vô hại
+phiên điều trần
+
+đã giấu
+
+Hungary
+vệ sinh
+
+bị bỏ tù
+không nhất quán
+mẫu giáo
+ầm ĩ
+sự bỏ bê
+
+người phạm tội
+áp bức
+yêu nước
+trong ảnh
+người ném bóng
+sân chơi
+có dân cư
+đặt ra
+được định vị
+thành kiến
+
+quản chế
+phép chiếu
+xúc tiến
+được bơm
+
+thụ thể
+sự kết xuất
+sự sinh sản
+
+tôm
+điểm tương đồng
+
+sườn dốc
+được đánh vần
+người phát ngôn
+bị vấy bẩn
+quầy hàng
+chết đói
+dây đeo
+chủ quan
+bao quanh
+môi trường xung quanh
+quét sạch
+đung đưa
+
+gây chấn thương
+nghìn tỷ
+thổ dân
+giới học thuật
+
+sự căn chỉnh
+
+được sửa đổi
+bộ máy
+
+ban công
+chủ ngân hàng
+thuộc thân thể
+bộ đệm
+thái nhỏ
+mang tính hợp tác
+
+
+bị xâm phạm
+mang tính xây dựng
+
+vũ trụ
+tinh thể
+
+
+đã ra đi
+chiều sâu
+thuộc phát triển
+
+
+ngăn kéo
+
+sinh thái
+
+
+được miễn
+phơi bày
+khả năng sinh sản
+tiền phạt
+
+bọt
+gấp lại
+
+nhà kính
+nghe thấy
+thứ bậc
+
+bản sắc
+các cài đặt
+không hợp lệ
+ngọc bích
+
+
+
+
+
+sự trao đổi chất
+bị bỏ bê
+đã đàm phán
+đang đàm phán
+cuộc đàm phán
+các nút
+vết khía
+
+hành tây
+ghép đôi
+thuộc cha mẹ
+nhại
+tạm tha
+
+
+tiền lệ
+
+dạ hội
+khuyến mãi
+trăn
+đáng ngờ
+
+dựng hình
+người trả lời
+
+thủy thủ
+đã hét lên
+trang trình chiếu
+chỉ rõ
+tách
+áo len
+khách thuê
+những căng thẳng
+bị tra tấn
+lực kéo
+máy kéo
+cá hồi suối
+
+không mong muốn
+
+
+
+
+dồi dào
+người châu Phi
+đại số
+ăng-ten
+quy cho
+buổi thử giọng
+các chủ ngân hàng
+
+xây dựng thương hiệu
+
+
+
+tán gẫu
+
+đã chỉ huy
+
+
+mang tính so sánh
+bổ trợ
+chinh phục
+cuộc chinh phạt
+
+tính liên tục
+
+đáng tin
+sâu nhất
+khiếm khuyết
+được khắc họa
+định đoạt
+chữ số
+khủng long
+tiêu vong
+thoát nước
+
+đang tiến hóa
+phát nổ
+sự công bằng
+trọng tội
+
+đá lửa
+hoa văn hoa
+được đáp ứng
+
+chộp lấy
+gan dạ
+sợi tóc
+trao
+các ông chồng
+thuộc hệ tư tưởng
+đương nhiệm
+người trong cuộc
+không đủ
+khoảng thời gian
+thạch
+bắt cóc
+
+thấu kính
+liếm
+nghĩa đen
+
+thuộc mẹ
+thuốc men
+hồi ký
+sự sửa đổi
+nấm mốc
+đóng đinh
+kế cận
+có nghĩa vụ
+các quan sát viên
+
+
+gói tin
+
+
+
+quả đào
+
+
+
+
+
+lệnh cấm
 ]==])
