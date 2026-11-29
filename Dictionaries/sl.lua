@@ -1019,7 +1019,7 @@ alysrazor kozmetičen jajce xplosion
 alysrazor energija poln
 alysrazor teci zanka
 alysrazor začni urok
-
+sem
 am jaz mrtev
 amakkar's kidney strel
 amakkar's žep napoj
@@ -2176,7 +2176,7 @@ vidik faza urok
 vidiki
 
 zadušitev
-
+rit
 ass klovn
 napadalec bowshot
 napadalec periodičen bowshot
@@ -10527,7 +10527,7 @@ poškodovan potapljanje čelada
 poškodovan grožnja kopija
 poškodovan tonk
 damaging tunnel dolgočasi kost pasiven
-
+prekleto
 damn to
 dampen škodovati
 dampen škodovati kozmetičen
@@ -18567,7 +18567,7 @@ rokavice of unbound predanost
 dal
 gavis greyshield kredit
 
-
+gej
 gazban voda oblika
 pogled
 pogled of occu'thar
@@ -23011,7 +23011,7 @@ prednost
 prednost tarča
 ječa
 nagrada
-
+profesionalec
 pro igralec
 
 verjetno
@@ -26091,7 +26091,7 @@ woke gor pozno
 volk
 ženska
 zmagal
-
+ne bo
 won't zgodi se ponovno
 čudovit
 les
@@ -26148,7 +26148,7 @@ bi imeti
 bi ne
 bi ti všeč
 bi ti um
-
+ne bi hotel
 rana
 vau
 wow žeton
@@ -26187,7 +26187,7 @@ x marks the tarča
 
 
 
-
+ja ja
 
 leto
 leto2
@@ -26391,10 +26391,10 @@ ne
 
 sem
 to je
-
+to je
 si
-
-
+smo
+ni to
 ne morem
 navada
 gospod
@@ -26431,58 +26431,58 @@ gospa
 izklopljeno
 uporabljen
 kdaj
-
-
+stran
+veliko
 javen
 ženske
-
+primer
 vključno z
-
+moški
 služba
 storitev
 uporabljam
-
+na
 tečaj
 najmanj
 pomeni
 novice
-
+sposoben
 drugi
 družaben
 dejstvo
 en sam
 drugače
 zadeva
-
+malo
 preteklost
 zaradi
 prihodnost
-
-
-
+ali
+nadaljnji
+glavni
 umetnost
 na voljo
 nekdanji
-
-
+otroci
+seznam
 trenuten
 slišal
 študirati
-
+sebe
 študenti
 besede
 deska
-
+strošek
 zdi se
 problem
 točke
 rezultati
 izraz
 datum
-
+stran
 vključiti
 starši
-
+skupaj
 se je zgodilo
 oseben
 varnost
@@ -26493,7 +26493,7 @@ zaseben
 težave
 pravice
 smisel
-
+pogled
 oblikovanje
 menda
 zanimanje
@@ -26504,23 +26504,23 @@ postal
 knjige
 zagotoviti
 vprašanja
-
+razmerje
 vir
 vrednost
 uraden
-
+stopnja
 
 slika
 skupine
-
+na
 različni
 vodil
 nižji
 kakovost
 vpleten
-
-
-
+jezik
+gospod
+povezan
 pogoji
 rojen
 odločil
@@ -26532,13 +26532,13 @@ rasa
 zdeti se
 preprosto
 
-
+začel
 figura
-
+tisti
 deli
 pravila
 uspeh
-
+proti
 načini
 ustvarjen
 sledil
@@ -26557,40 +26557,40 @@ dovoljeno
 oboževalci
 rast
 vključeno
-
+odgovor
 specifičen
 standarden
 omejen
-
+potreben
 porabil
 preko
 gledam
-
+dodatek
 razlika
 načrti
 pritisk
-
+besedilo
 ženski
 individualen
 vodilni
 milje
-
+določen
 regija
 razdelek
-
+vrsta
 povsod
 turneja
 onkraj
-
+pogoji
 sile
 številke
-
+pomemben
 najljubši
 stopnje
 menedžer
 fotografija
 objavil
-
+varnost
 se sliši
 ekipe
 napovedal
@@ -26604,11 +26604,11 @@ se zgodi
 vključuje
 posebej
 ustrezati
-
+na splošno
 cilji
 moram
 zainteresiran
-
+sodnik
 črte
 
 imenovan
@@ -26619,13 +26619,13 @@ enota
 delavci
 funkcije
 rastoč
-
+slika
 večina
 mislil
 odprtje
 mnenje
 fizičen
-
+doseči
 največji
 razlogi
 vikend
@@ -26633,29 +26633,29 @@ sprašujem se
 v primerjavi
 trud
 končal
-
+navijač
 predstavljati si
-
+vpliv
 pomanjkanje
 najnovejši
-
-
+večkraten
+starejši
 opravil
 slike
 dejavnosti
 tekmovanje
 neposreden
-
+velik
 povečan
-
+sreča
 imena
 viri
 naj bi
-
+ujet
 neposredno
 vožnja
-
-
+večji
+največji
 stroj
 opaziti
 načrtovanje
@@ -26663,14 +26663,14 @@ prikazan
 osnoven
 avtomobili
 učinki
-
-
+popolnoma
+zelo
 držim
-
+moški spol
 resničnost
-
+mesto
 liki
-
+veliko stvari
 cene
 namen
 kažem
@@ -26682,7 +26682,7 @@ dejavnost
 aplikacija
 trdi
 stanje
-
+toplota
 najvišji
 nahaja se
 ponudil
@@ -27323,7 +27323,7 @@ trpeti
 skladbe
 steza
 
-
+država
 države
 nacionalen
 združen
@@ -27333,7 +27333,7 @@ mednaroden
 razvoj
 storitve
 mediji
-
+ne
 političen
 izobraževanje
 kolidž
@@ -27343,14 +27343,14 @@ seks
 vojaški
 okrožje
 industrija
-
+težave
 podjetja
 višji
-
-
+politika
+družba
 dodano
 medicinski
-
+račun
 proizvodnja
 dežele
 zvezni
@@ -27362,7 +27362,7 @@ gospodarski
 članek
 tehnologija
 spletna stran
-
+svet
 finančni
 unija
 kariera
@@ -27376,7 +27376,7 @@ kultura
 stoletje
 omrežje
 zagotovljeno
-
+prodaja
 
 združenje
 prestolnica
@@ -27385,13 +27385,13 @@ konferenca
 prebivalstvo
 
 postaja
-
+zdravljenje
 zahodni
 kampanja
 opisan
 delovna mesta
 študije
-
+gradnja
 dohodek
 izjava
 center
@@ -27399,30 +27399,30 @@ razvit
 tajnik
 zgodbe
 letni
-
+pogodba
 družine
 uprava
-
+rak
 civilni
-
+zaloga
 komercialen
-
+operacija
 organizacija
 analiza
 komisija
-
+zakon
 pacienti
-
+ustanovljen
 programi
 evidence
 poročila
-
+povezan z
 zakoni
-
+stranke
 rastlina
 sporazum
 narod
-
+stopnje
 agencija
 celica
 obala
@@ -27434,7 +27434,7 @@ masa
 operacije
 
 proizveden
-
+aplikacija
 intervju
 umor
 severni

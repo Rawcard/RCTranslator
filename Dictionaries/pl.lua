@@ -18567,7 +18567,7 @@ rękawice z unbound oddanie
 dał
 gavis greyshield zaliczenie
 
-
+gej
 gazban woda forma
 spojrzenie
 spojrzenie z occu'thar
@@ -22393,7 +22393,7 @@ spalony
 często
 często2
 og gracz
-
+och
 No weź
 O jej
 oh człowiek
@@ -23011,7 +23011,7 @@ priorytet
 priorytet cel
 więzienie
 nagroda
-
+zawodowiec
 pro gracz
 
 prawdopodobnie
@@ -23881,7 +23881,7 @@ westchnienie
 zwiedzanie
 
 
-
+znak
 sign w górę
 sign w górę dla rajd
 sygnał
@@ -26148,7 +26148,7 @@ by mieć
 by nie
 by ty lubić
 by ty umysł
-
+nie zrobiłby
 rana
 wow
 wow żeton
@@ -26187,7 +26187,7 @@ x marks cel
 
 
 
-
+no
 
 rok
 rok2
@@ -26406,7 +26406,7 @@ wołanie
 róża
 otrzymany
 
-
+zamierzam
 chcę
 
 nie wiem
@@ -26428,11 +26428,11 @@ nadchodzi
 
 pani
 
-
+wyłączony
 używany
 kiedykolwiek
-
-
+daleko
+dużo
 publiczny
 kobiety
 przypadek
@@ -26441,48 +26441,48 @@ mężczyźni
 praca
 usługa
 używając
-
+na
 kurs
 najmniej
 znaczy
 wiadomości
-
+w stanie
 inni
 społeczny
 fakt
 pojedynczy
-
+jeszcze
 sprawa
-
+trochę
 przeszłość
 z powodu
-
+przyszłość
 czy
 dalej
-
+główny
 sztuka
 dostępny
 były
-
+dzieci
 lista
-
-
-
-
+obecny
+słyszał
+badanie
+siebie
 studenci
 słowa
 tablica
 koszt
 wydaje się
-
+problem
 punkty
 wyniki
 termin
 data
-
+strona
 zawierać
 rodzice
-
+całkowity
 stało się
 osobisty
 bezpieczeństwo
@@ -26494,7 +26494,7 @@ problemy
 prawa
 sens
 widok
-
+projekt
 chyba
 zainteresowanie
 dłużej
@@ -26512,14 +26512,14 @@ stawka
 
 obrazek
 grupy
-
+na
 różne
 prowadził
 niższy
 jakość
 zaangażowany
-
-
+język
+pan
 powiązany
 warunki
 urodzony
@@ -26532,9 +26532,9 @@ rasa
 wydawać się
 po prostu
 
-
-
-
+zaczął
+postać
+te
 części
 zasady
 sukces
@@ -26551,21 +26551,21 @@ przypadki
 notatka
 procent
 niedawny
-
+prosto
 odwiedzić
 dozwolone
 fani
 wzrost
 zawarty
-
+odpowiedź
 konkretny
 standardowy
 ograniczony
 wymagany
-
-
+spędzony
+przez
 oglądam
-
+dodatek
 różnica
 plany
 presja
@@ -26581,16 +26581,16 @@ rodzaj
 wszędzie
 trasa
 poza
-
+warunki
 siły
 liczby
-
+znaczący
 ulubiony
 poziomy
 menedżer
 zdjęcie
 opublikowany
-
+bezpieczeństwo
 brzmi
 drużyny
 ogłoszony
@@ -26604,17 +26604,17 @@ dzieje się
 zawiera
 szczególnie
 pasować
-
+ogólnie
 cele
 muszę
 zainteresowany
-
+sędzia
 linie
 materiał
 nazwany
 
 produkt
-
+zwykły
 jednostka
 pracownicy
 funkcje
@@ -26638,7 +26638,7 @@ wyobrazić
 wpływ
 brak
 najnowszy
-
+wiele
 starszy
 zdał
 zdjęcia
@@ -26650,29 +26650,29 @@ zwiększony
 szczęście
 imiona
 zasoby
-
-
+rzekomy
+złapany
 bezpośrednio
-
-
-
+jazda
+większy
+największy
 maszyna
 zauważyć
 planowanie
 pokazany
-
+podstawowy
 samochody
 efekty
-
-
+całkowicie
+wysoce
 trzymam
 męski
 rzeczywistość
-
+miejsce
 postacie
-
+mnóstwo
 ceny
-
+cel
 pokazuję
 używa
 komentarze
@@ -26691,7 +26691,7 @@ sekundy
 gwiazdy
 chodzę
 wymiana
-
+odkrycie
 umieszczony
 ochrona
 osiągnął
@@ -27333,7 +27333,7 @@ międzynarodowy
 rozwój
 usługi
 
-
+nie
 polityczny
 edukacja
 uczelnia
@@ -27346,7 +27346,7 @@ przemysł
 kwestie
 firmy
 wyższy
-
+polityka
 społeczeństwo
 dodany
 medyczny
@@ -27362,20 +27362,20 @@ ekonomiczny
 artykuł
 technologia
 strona internetowa
-
+rada
 finansowy
 unia
 kariera
-
+opublikowany
 systemy
 szkoły
 dzielnica
 
 produkty
 kultura
-
-
-
+wiek
+sieć
+dostarczony
 sprzedaż
 anty
 stowarzyszenie
@@ -27385,7 +27385,7 @@ konferencja
 ludność
 
 stacja
-
+leczenie
 zachodni
 kampania
 opisany
@@ -27404,9 +27404,9 @@ rodziny
 administracja
 rak
 cywilny
-
+zapas
 komercyjny
-
+operacja
 organizacja
 analiza
 komisja
@@ -27416,8 +27416,8 @@ ustanowiony
 programy
 rejestry
 raporty
-
-
+powiązany
+prawa
 partie
 roślina
 porozumienie
@@ -27427,14 +27427,14 @@ agencja
 komórka
 wybrzeże
 narkotyk
-
+dyrektor
 hala
 masa
 oficerowie
 operacje
 
 wyprodukowany
-
+aplikacja
 wywiad
 morderstwo
 północny

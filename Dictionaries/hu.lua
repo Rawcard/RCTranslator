@@ -18567,7 +18567,7 @@ vaskesztyű unbound odaadás
 adott
 gavis greyshield kredit
 
-
+meleg
 gazban víz forma
 pillantás
 pillantás occu'thar
@@ -23011,7 +23011,7 @@ prioritás
 prioritás célpont
 börtön
 díj
-
+profi
 pro játékos
 
 valószínűleg
@@ -26148,7 +26148,7 @@ volna van
 volna nem
 volna te tetszeni
 volna te elme
-
+nem tenné
 seb
 hűha
 wow zseton
@@ -26187,7 +26187,7 @@ x marks a célpont
 
 
 
-
+aha
 
 év
 év2
@@ -26429,10 +26429,10 @@ jön
 úrnő
 
 kikapcsolva
-
+használt
 valaha
 el
-
+sok
 nyilvános
 nők
 eset
@@ -26446,7 +26446,7 @@ tanfolyam
 legkevésbé
 jelenti
 hírek
-
+képes
 mások
 társadalmi
 tény
@@ -26458,28 +26458,28 @@ múlt
 miatt
 jövő
 vajon
-
-
+további
+fő
 művészet
 elérhető
 korábbi
-
+gyerekek
 lista
 jelenlegi
-
+hallott
 tanulni
 önmaga
 diákok
 szavak
 tábla
 költség
-
-
+úgy tűnik
+probléma
 pontok
 eredmények
 kifejezés
 dátum
-
+oldal
 tartalmaz
 szülők
 összesen
@@ -26492,33 +26492,33 @@ történik
 privát
 problémák
 jogok
-
+érzék
 nézet
 dizájn
 azt hiszem
 érdeklődés
-
+hosszabb
 megéri
 területek
 lett
 könyvek
 biztosít
 kérdések
-
+kapcsolat
 forrás
 érték
 hivatalos
-
+arány
 modell
 kép
 csoportok
-
+-on
 különféle
 vezette
 alacsonyabb
 minőség
 érintett
-
+nyelv
 úr
 kapcsolódó
 feltételek
@@ -26532,13 +26532,13 @@ faj
 tűnik
 egyszerűen
 szuper
-
+kezdett
 alak
-
+azok
 részek
 szabályok
 siker
-
+felé
 módok
 létrehozva
 követte
@@ -26550,18 +26550,18 @@ kártya
 esetek
 jegyzet
 százalék
-
+friss
 egyenesen
 meglátogat
 engedélyezett
 rajongók
 növekedés
 benne van
-
+válasz
 konkrét
 alap
 korlátozott
-
+szükséges
 elköltött
 keresztül
 nézem
@@ -26572,16 +26572,16 @@ nyomás
 szöveg
 női
 egyéni
-
+vezető
 mérföld
-
+bizonyos
 régió
 szakasz
 fajta
-
+végig
 turné
-
-
+túl
+feltételek
 erők
 számok
 jelentős
@@ -26590,7 +26590,7 @@ szintek
 menedzser
 fotó
 posztolta
-
+biztonság
 hangzik
 csapatok
 bejelentette
@@ -26600,13 +26600,13 @@ folytatta
 kerül
 tervezett
 várható
-
+történik
 tartalmazza
-
+különösen
 illik
-
+általában
 célok
-
+kell
 érdekel
 bíró
 vonalak
@@ -26619,7 +26619,7 @@ egység
 munkások
 funkciók
 növekvő
-
+kép
 többség
 úgy értette
 nyitás
@@ -26627,73 +26627,73 @@ vélemény
 fizikai
 elér
 legnagyobb
-
+okok
 hétvége
 kíváncsi vagyok
 összehasonlítva
 erőfeszítés
 véget ért
-
+rajongó
 elképzel
-
+hatás
 hiány
 legújabb
-
-
+több
+idősebb
 átment
 képek
 tevékenységek
 verseny
 közvetlen
-
+nagy
 megnövelt
 szerencse
 nevek
 erőforrások
-
-
+állítólagos
+elkapott
 közvetlenül
 vezetés
-
-
+nagyobb
+legnagyobb
 gép
 észrevesz
 tervezés
-
-
+mutatott
+alap
 autók
 hatások
-
-
+teljesen
+nagyon
 tartom
-
-
-
+férfi
+valóság
+hely
 karakterek
-
+sok minden
 árak
-
+cél
 mutatom
 használja
 kommentek
-
-
+jelentés
+küldetés
 tevékenység
 
 állítja
-
+állapot
 hőség
 legmagasabb
 található
 felajánlotta
 teszem
-
+másodpercek
 csillagok
 sétálok
-
+csere
 megtalál
 elhelyezett
-
+védelem
 elérte
 lovagol
 királyi
@@ -27333,28 +27333,28 @@ nemzetközi
 fejlesztés
 szolgáltatások
 média
-
+nem
 politikai
 oktatás
 főiskola
 
-
+osztály
 szex
 katonai
 megye
 ipar
-
+problémák
 cégek
 magasabb
-
+szabályzat
 társadalom
 hozzáadva
 orvosi
-
+számla
 gyártás
 országok
 szövetségi
-
+vezetés
 központi
 
 ingatlan
@@ -27362,7 +27362,7 @@ gazdasági
 cikk
 technológia
 weboldal
-
+tanács
 pénzügyi
 unió
 karrier
@@ -27399,12 +27399,12 @@ fejlesztett
 titkár
 történetek
 éves
-
+szerződés
 családok
 adminisztráció
-
+rák
 polgári
-
+készlet
 kereskedelmi
 művelet
 szervezet
@@ -27427,9 +27427,9 @@ díjtételek
 sejt
 part
 drog
-
+vezérigazgató
 csarnok
-
+tömeg
 tisztek
 műveletek
 
@@ -27438,7 +27438,7 @@ jelentkezés
 interjú
 gyilkosság
 északi
-
+előző
 vallásos
 
 

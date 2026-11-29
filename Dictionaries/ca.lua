@@ -1019,7 +1019,7 @@ alysrazor cosmètic ou xplosion
 alysrazor energia ple
 alysrazor córrer bucle
 alysrazor iniciar encanteri
-
+sóc
 am jo mort
 amakkar's kidney tret
 amakkar's butxaca poció
@@ -2176,7 +2176,7 @@ aspecte fase encanteri
 aspectes
 
 asfíxia
-
+cul
 ass pallasso
 agressor tret d'arc
 agressor periòdic tret d'arc
@@ -10527,7 +10527,7 @@ danyat capbussar casc
 danyat amenaça còpia
 danyat tonk
 damaging tunnel avorrir os passiu
-
+maleït
 damn ho
 dampen mal
 dampen mal cosmètic
@@ -15161,7 +15161,7 @@ tot2
 cadaon
 evict ànima
 evicted ànima
-
+prova
 evidence marcador
 evidence marcador invisible
 malvat
@@ -18232,14 +18232,14 @@ frustratingly dur
 frustració
 fregir
 frying pan cop
-
+collons
 fuck apagat
 fuck que
 fuck aquest
 fuck tu
 fotut
 fucked amunt
-
+puto
 fucking escombraries
 fucking infern
 fucking idiota
@@ -18567,7 +18567,7 @@ manyoples de unbound devoció
 va donar
 gavis greyshield crèdit
 
-
+gai
 gazban aigua forma
 mirada
 mirada de occu'thar
@@ -23011,7 +23011,7 @@ prioritat
 prioritat objectiu
 presó
 premi
-
+professional del joc
 pro jugador
 
 probablement
@@ -23790,7 +23790,7 @@ ombraforma
 ombrafúria
 shadowmoon vall
 ombrapas
-
+farà
 shall nosaltres
 superficial
 xaman
@@ -23822,7 +23822,7 @@ escut2
 brillant
 nau
 camisa
-
+merda
 shit passa
 merdós
 xoc
@@ -23881,7 +23881,7 @@ sospir
 turisme
 
 
-
+senyal
 sign amunt
 sign amunt per incursió
 senyal
@@ -25764,7 +25764,7 @@ arma2
 armes fred
 armes lliure
 armes calent
-
+portar
 wear i tear
 temps
 casament
@@ -26091,7 +26091,7 @@ woke amunt tard
 llop
 dona
 va guanyar
-
+no farà
 won't passar de nou
 meravellós
 fusta
@@ -26148,7 +26148,7 @@ faria tenir
 faria no
 faria tu agradar
 faria tu ment
-
+no voldria
 ferida
 wow
 wow testimoni
@@ -26187,7 +26187,7 @@ x marks el objectiu
 
 
 
-
+sí sí
 
 any
 any2
@@ -26391,10 +26391,10 @@ no
 
 soc
 és
-
+això és
 ets
-
-
+som
+no és
 no puc
 
 senyor
@@ -26406,7 +26406,7 @@ crida
 rosa
 obtingut
 
-
+vaig a
 vull
 
 
@@ -26430,9 +26430,9 @@ dama
 
 apagat
 usat
-
-
-
+mai
+lluny
+molt
 públic
 dones
 cas
@@ -26443,38 +26443,38 @@ servei
 utilitzant
 
 curs
-
+menys
 vol dir
 notícies
-
+capaç
 altres
 
-
-
-
+fet
+sol
+més
 assumpte
 mica
 passat
 degut
 futur
-
-
+si
+més enllà
 
 
 disponible
-
-
-
+antic
+nens
+llista
 actual
-
+sentit
 estudiar
-
+un mateix
 estudiants
 paraules
 tauler
 
-
-
+sembla
+problema
 punts
 resultats
 terme
@@ -26487,12 +26487,12 @@ ha passat
 
 seguretat
 parella
-
+passar
 en línia
 privat
 problemes
 drets
-
+sentit comú
 vista
 disseny
 suposo
@@ -26507,23 +26507,23 @@ preguntes
 relació
 font
 valor
-
+oficial
 taxa
 
 imatge
 grups
-
-
+sobre
+diversos
 va dirigir
 inferior
 qualitat
 implicat
-
-
+llengua
+senyor
 relacionat
 termes
 nascut
-
+decidit
 considerat
 actualment
 esdeveniments
@@ -26534,21 +26534,21 @@ simplement
 súper
 va començar
 figura
-
+aquells
 
 regles
 èxit
-
+cap a
 maneres
 creat
 seguit
 
-
+llançat
 risc
 pilota
-
+targeta
 casos
-
+nota
 per cent
 
 recte
@@ -26557,7 +26557,7 @@ permès
 
 creixement
 inclòs
-
+resposta
 específic
 estàndard
 limitat
@@ -26572,25 +26572,25 @@ pressió
 
 femení
 
-
+líder
 milles
 
 regió
 secció
 mena
 arreu
-
+gira
 més enllà de
 condicions
 
 nombres
-
+significatiu
 preferit
 nivells
 gerent
 foto
 publicat
-
+seguretat
 sona
 equips
 anunciat
@@ -26599,10 +26599,10 @@ col·lecció
 va continuar
 costa
 dissenyat
-
+esperat
 passa
 inclou
-
+especialment
 encaixar
 generalment
 objectius
@@ -26611,50 +26611,50 @@ interessat
 jutge
 línies
 
-
-
+anomenat
+més a més
 producte
-
+normal
 unitat
 treballadors
 funcions
 creixent
-
+imatge
 majoria
 volia dir
 obertura
 opinió
 físic
-
-
+arribar
+el més gran
 raons
 cap de setmana
 em pregunto
 comparat
 esforç
-
+acabat
 
 imaginar
-
+impacte
 manca
-
+últim
 múltiples
-
-
+més gran
+passat
 fotos
 activitats
 competició
 directe
-
+gran
 augmentat
 sort
 noms
 recursos
-
-
+suposat
+atrapat
 directament
 conduint
-
+més gran que
 el més gran
 màquina
 notar
@@ -26663,23 +26663,23 @@ mostrat
 bàsic
 cotxes
 efectes
-
-
+completament
+molt
 aguantant
 masculí
 realitat
-
+lloc
 personatges
-
+molts
 preus
 propòsit
 mostrant
 utilitza
-
+comentaris
 significat
-
+missió
 activitat
-
+aplicació
 afirma
 condició
 calor
@@ -26687,11 +26687,11 @@ més alt
 situat
 ofert
 posant
-
+segons
 estrelles
 caminant
 intercanvi
-
+descoberta
 col·locat
 protecció
 arribat
@@ -27323,7 +27323,7 @@ patir
 
 sender
 
-
+estat
 estats
 nacional
 unit
@@ -27333,7 +27333,7 @@ internacional
 desenvolupament
 serveis
 mitjans
-
+no
 polític
 educació
 col·legi
@@ -27345,12 +27345,12 @@ comtat
 indústria
 qüestions
 empreses
-
-
+més alt
+política
 societat
 afegit
 mèdic
-
+factura
 producció
 països
 
@@ -27361,12 +27361,12 @@ propietat
 econòmic
 
 tecnologia
-
-
+lloc web
+consell
 financer
 unió
 carrera
-
+publicat
 sistemes
 escoles
 districte
@@ -27374,14 +27374,14 @@ ministre
 productes
 cultura
 segle
-
+xarxa
 proporcionat
 vendes
 
 associació
 
 comitè
-
+conferència
 població
 ràdio
 estació
@@ -27414,7 +27414,7 @@ matrimoni
 pacients
 establert
 programes
-
+registres
 informes
 associat
 lleis
@@ -27422,10 +27422,10 @@ partits
 planta
 acord
 nació
-
+taxes
 agència
 cel·la
-
+costa
 droga
 executiu
 sala
@@ -27434,10 +27434,10 @@ oficials
 operacions
 
 produït
-
+sol·licitud
 entrevista
-
-
+assassinat
+del nord
 previ
 religiós
 espècie

@@ -18567,7 +18567,7 @@ rukavice of unbound odanost
 dao
 gavis greyshield kredit
 
-
+gej
 gazban voda oblik
 pogled
 pogled of occu'thar
@@ -23011,7 +23011,7 @@ prioritet
 prioritet meta
 zatvor
 nagrada
-
+profesionalac
 pro igrač
 
 verovatno
@@ -26148,7 +26148,7 @@ bi imati
 bi ne
 bi ti sviđati se
 bi ti um
-
+ne bi htio
 rana
 wow
 wow žeton
@@ -26187,7 +26187,7 @@ x marks the meta
 
 
 
-
+aha
 
 godina
 godina2
@@ -26413,7 +26413,7 @@ daj mi
 
 nekako
 
-
+više ne
 svakitelo
 pogrebnik
 
@@ -26431,14 +26431,14 @@ dama
 isključeno
 korišćen
 ikad
-
-
+daleko
+puno
 javni
 žene
 slučaj
 uključujući
 muškarci
-
+posao
 usluga
 koristeći
 po
@@ -26446,35 +26446,35 @@ kurs
 najmanje
 znači
 vesti
-
-
+sposoban
+drugi
 društveni
 činjenica
-
+jedan
 inače
-
-
+stvar
+malo
 prošlost
 zbog
 budućnost
 da li
 dalje
-
+glavni
 umetnost
 dostupno
 bivši
-
-
+djeca
+popis
 trenutni
 čuo
 učiti
-
+sebe
 studenti
 reči
 tabla
-
+cijena
 čini se
-
+problem
 poeni
 rezultati
 pojam
@@ -26493,7 +26493,7 @@ privatni
 problemi
 prava
 smisao
-
+pogled
 dizajn
 valjda
 interes
@@ -26504,7 +26504,7 @@ postao
 knjige
 obezbediti
 pitanja
-
+veza
 izvor
 vrednost
 zvanični
@@ -26512,13 +26512,13 @@ stopa
 
 slika
 grupe
-
+na
 razni
 vodio
 niži
 kvalitet
 uključen
-
+jezik
 gospodar
 povezan
 uslovi
@@ -26532,13 +26532,13 @@ rasa
 činiti se
 jednostavno
 
-
+počeo
 figura
-
+oni
 delovi
 pravila
 uspeh
-
+prema
 načini
 stvoren
 pratio
@@ -26546,7 +26546,7 @@ profesionalan
 izdat
 rizik
 lopta
-
+kartica
 slučajevi
 beleška
 odsto
@@ -26557,15 +26557,15 @@ dozvoljeno
 fanovi
 rast
 uključeno
-
+odgovor
 specifičan
 standardni
 ograničen
-
+potreban
 potrošio
-
+preko
 gledam
-
+dodatak
 razlika
 planovi
 pritisak
@@ -26574,14 +26574,14 @@ tekst
 individualni
 vodeći
 milje
-
+određen
 
 odeljak
 
 svuda
 turneja
 izvan
-
+uvjeti
 snage
 brojevi
 značajan
@@ -26590,7 +26590,7 @@ nivoi
 menadžer
 fotka
 objavio
-
+sigurnost
 zvuči
 timovi
 najavio
@@ -26602,24 +26602,24 @@ dizajniran
 očekivan
 dešava se
 uključuje
-
+posebno
 odgovarati
 uopšte
 ciljevi
 moram
 zainteresovan
-
+sudac
 linije
 materijal
 nazvan
 
 proizvod
-
+redovan
 jedinica
 radnici
 funkcije
 rastući
-
+slika
 većina
 mislio
 otvaranje
@@ -26633,13 +26633,13 @@ pitam se
 u poređenju
 trud
 završio
-
+navijač
 zamisliti
 uticaj
 nedostatak
 najnoviji
-
-
+višestruk
+stariji
 prošao
 slike
 aktivnosti
@@ -26651,11 +26651,11 @@ sreća
 imena
 resursi
 
-
+uhvaćen
 direktno
 vožnja
-
-
+veći
+najveći
 mašina
 primetiti
 planiranje
@@ -26663,18 +26663,18 @@ prikazan
 osnovni
 
 efekti
-
+potpuno
 veoma
 držim
 muški
 stvarnost
-
+mjesto
 likovi
-
+puno toga
 cene
 svrha
 pokazujem
-
+koristi
 komentari
 značenje
 misija
@@ -27327,13 +27327,13 @@ država
 države
 nacionalni
 ujedinjen
-
+sud
 univerzitet
 međunarodni
 razvoj
 usluge
 mediji
-
+ne
 politički
 obrazovanje
 koledž
@@ -27343,14 +27343,14 @@ seks
 vojni
 okrug
 industrija
-
+problemi
 kompanije
 viši
-
+politika
 
 dodano
 medicinski
-
+račun
 proizvodnja
 zemlje
 savezni
@@ -27374,9 +27374,9 @@ ministar
 proizvodi
 kultura
 vek
-
+mreža
 pruženo
-
+prodaja
 
 udruženje
 prestonica
@@ -27399,27 +27399,27 @@ razvijen
 sekretar
 priče
 godišnji
-
+ugovor
 porodice
 uprava
-
+rak
 civilni
-
+zaliha
 komercijalni
-
+operacija
 organizacija
 analiza
 komisija
 brak
 pacijenti
-
+osnovan
 programi
 zapisi
 izveštaji
-
+povezan
 zakoni
 stranke
-
+biljka
 sporazum
 nacija
 stope
@@ -27434,7 +27434,7 @@ oficiri
 operacije
 
 proizveden
-
+aplikacija
 intervju
 ubistvo
 severni

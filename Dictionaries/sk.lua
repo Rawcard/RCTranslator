@@ -1019,7 +1019,7 @@ alysrazor kozmetický vajce xplosion
 alysrazor energia plný
 alysrazor bežať slučka
 alysrazor začať kúzlo
-
+som
 am ja mŕtvy
 amakkar's kidney výstrel
 amakkar's vrecko elixír
@@ -2176,7 +2176,7 @@ aspekt fáza kúzlo
 aspekty
 
 zadusenie
-
+zadok
 ass klaun
 útočník bowshot
 útočník periodický bowshot
@@ -10527,7 +10527,7 @@ poškodený potápanie prilba
 poškodený hrozba kópia
 poškodený tonk
 damaging tunnel nudiť kosť pasívny
-
+sakra
 damn to
 dampen ublížiť
 dampen ublížiť kozmetický
@@ -18232,14 +18232,14 @@ frustratingly tvrdý
 frustrácia
 vyprážať
 frying pan úder
-
+kurva
 fuck vypnuté
 fuck že
 fuck toto
 fuck ty
 posratý
 fucked hore
-
+kurevsky
 fucking odpad
 fucking peklo
 fucking idiot
@@ -18567,7 +18567,7 @@ rukavice of unbound oddanosť
 dal
 gavis greyshield kredit
 
-
+gej
 gazban voda podoba
 pohľad
 pohľad of occu'thar
@@ -22393,7 +22393,7 @@ ofsajd
 často
 často2
 og hráč
-
+och
 oh prísť na
 oh drahý
 oh muž
@@ -23011,7 +23011,7 @@ priorita
 priorita cieľ
 väzenie
 cena
-
+profík
 pro hráč
 
 pravdepodobne
@@ -26091,7 +26091,7 @@ woke hore neskoro
 vlk
 žena
 vyhral
-
+nebude
 won't stať sa znova
 nádherný
 drevo
@@ -26148,7 +26148,7 @@ by mať
 by nie
 by ty páčiť sa
 by ty myseľ
-
+nechcel by
 rana
 wau
 wow žetón
@@ -26187,7 +26187,7 @@ x marks the cieľ
 
 
 
-
+jo jo
 
 rok
 rok2
@@ -26391,10 +26391,10 @@ nie
 
 som
 je to
-
+to je
 si
-
-
+sme
+nie je
 nemôžem
 zvyk
 pane
@@ -26406,7 +26406,7 @@ volanie
 ruža
 získaný
 
-
+idem
 chcem
 daj mi
 neviem
@@ -26431,55 +26431,55 @@ dáma
 vypnuté
 použitý
 niekedy
-
-
+preč
+veľa
 verejný
 ženy
 prípad
 vrátane
 muži
-
+práca
 služba
 používam
-
+za
 kurz
 najmenej
 znamená
 správy
-
+schopný
 ostatní
 sociálny
 fakt
 jediný
-
-
+inak
+vec
 trochu
 minulosť
 kvôli
 budúcnosť
 či
 ďalej
-
+hlavný
 umenie
 dostupný
 bývalý
-
-
+deti
+zoznam
 aktuálny
 počul
 študovať
-
+seba
 študenti
 slová
 doska
-
+cena
 zdá sa
-
+problém
 body
 výsledky
 termín
 dátum
-
+stránka
 zahrnúť
 rodičia
 celkom
@@ -26487,13 +26487,13 @@ stalo sa
 osobný
 bezpečnosť
 pár
-
+stať sa
 
 súkromný
 problémy
 práva
 zmysel
-
+pohľad
 dizajn
 asi
 záujem
@@ -26512,13 +26512,13 @@ sadzba
 
 obrázok
 skupiny
-
+na
 rôzne
 viedol
 nižší
 kvalita
 zapojený
-
+jazyk
 pán
 súvisiaci
 podmienky
@@ -26533,12 +26533,12 @@ zdať sa
 jednoducho
 
 začal
-
-
+postava
+tie
 časti
 pravidlá
-
-
+úspech
+k
 spôsoby
 vytvorený
 nasledoval
@@ -26549,7 +26549,7 @@ lopta
 karta
 prípady
 poznámka
-
+percento
 nedávny
 rovno
 navštíviť
@@ -26557,15 +26557,15 @@ povolené
 fanúšikovia
 rast
 zahrnuté
-
+odpoveď
 konkrétny
 štandardný
 obmedzený
 vyžadované
-
-
+strávil
+cez
 pozerám
-
+pridanie
 rozdiel
 plány
 tlak
@@ -26574,35 +26574,35 @@ tlak
 individuálny
 popredný
 míle
-
+konkrétny
 región
 sekcia
-
+druh
 všade
 turné
 za hranicou
-
+podmienky
 sily
 čísla
 významný
-
+obľúbený
 úrovne
 manažér
 fotka
 zverejnil
-
+bezpečnosť
 znie
 tímy
 oznámil
 pýtam sa
 zbierka
 pokračoval
-
+náklady
 navrhnutý
 očakávaný
 stáva sa
 zahŕňa
-
+najmä
 hodiť sa
 všeobecne
 ciele
@@ -26614,7 +26614,7 @@ materiál
 pomenovaný
 
 produkt
-
+bežný
 jednotka
 robotníci
 funkcie
@@ -26625,7 +26625,7 @@ myslel
 otvorenie
 názor
 fyzický
-
+dosiahnuť
 najväčší
 dôvody
 víkend
@@ -26633,29 +26633,29 @@ zaujímalo by ma
 v porovnaní
 úsilie
 skončil
-
+fanúšik
 predstaviť si
 dopad
 nedostatok
 najnovší
-
+viacnásobný
 starší
 prešiel
 obrázky
 aktivity
 súťaž
 priamy
-
+veľký
 zvýšený
 šťastie
 mená
 zdroje
-
-
+údajný
+chytený
 priamo
 šoférovanie
-
-
+väčší
+najväčší
 stroj
 všimnúť si
 plánovanie
@@ -26663,12 +26663,12 @@ ukázaný
 základný
 autá
 efekty
-
-
+úplne
+vysoko
 držím
 mužský
 realita
-
+miesto
 postavy
 kopa
 ceny
@@ -26681,7 +26681,7 @@ misia
 aktivita
 aplikácia
 tvrdí
-
+stav
 horúčava
 najvyšší
 umiestnený
@@ -26691,8 +26691,8 @@ sekundy
 hviezdy
 chodím
 výmena
-
-
+zistenie
+umiestnený
 ochrana
 dosiahol
 jazdiť
@@ -27327,7 +27327,7 @@ chodník
 štáty
 národný
 spojený
-
+súd
 univerzita
 medzinárodný
 vývoj
@@ -27346,12 +27346,12 @@ priemysel
 záležitosti
 spoločnosti
 vyšší
-
-
+politika
+spoločnosť
 pridané
 lekársky
-
-
+účet
+výroba
 krajiny
 federálny
 vedenie
@@ -27362,7 +27362,7 @@ ekonomický
 článok
 technológia
 webová stránka
-
+rada
 finančný
 únia
 kariéra
@@ -27374,9 +27374,9 @@ ministr
 produkty
 kultúra
 storočie
-
+sieť
 poskytnuté
-
+predaj
 
 združenie
 hlavné mesto
@@ -27399,26 +27399,26 @@ vyvinutý
 tajomník
 príbehy
 ročný
-
+zmluva
 rodiny
-
+administratíva
 rakovina
 civilný
-
+zásoba
 komerčný
-
+operácia
 organizácia
 analýza
 komisia
 manželstvo
 pacienti
-
+založený
 programy
-
-
+záznamy
+správy
 pridružený
 zákony
-
+strany
 rastlina
 dohoda
 národ
@@ -27433,12 +27433,12 @@ hmota
 dôstojníci
 prevádzka
 
-
+vyrobený
 prihláška
-
-
+rozhovor
+vražda
 severný
-
+predchádzajúci
 náboženský
 
 prejav

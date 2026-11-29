@@ -6126,7 +6126,7 @@ bwonsamdi kosti periodični strah
 bwonsamdi's čizma
 bwonsamdi's juriš
 bwonsamdi's ulaz učinak
-
+od
 Uglavnom
 Po pravilima
 Po utvrđenom redu
@@ -11350,7 +11350,7 @@ defile uther's grobnica
 defiled tlo
 defiling aura
 
-
+definitivno
 definitely posljednji igra
 definitely radi
 deflecting vjetrovi
@@ -11736,7 +11736,7 @@ očajan bijes
 očajan odlučnost
 očajan brzina
 očajan stoj
-
+unatoč
 dessawn vazal
 desert
 dest prašina eksplozija
@@ -13267,7 +13267,7 @@ durak štit kanal
 durak štit preobrazi pozornica2
 durak štit vizualni
 durak preobrazi
-
+tijekom
 
 durotar gotički - krella
 durotar gotički - lok'lub
@@ -17876,7 +17876,7 @@ smrzavanje voda
 smrzavanje vjetar
 smrzavanje vjetrovi
 freezya eksplozija
-
+francuski
 frenetic juriš
 pomaman napad
 pomaman žeđ za krvlju
@@ -18567,7 +18567,7 @@ rukavice od unbound predanost
 dao
 gavis greyshield kredit
 
-
+gej
 gazban voda oblik
 pogled
 pogled od occu'thar
@@ -21019,7 +21019,7 @@ njegov tie
 njegov jedan nadogradi
 njegov ne jedan nadogradi
 njegov ne raketa Znanost
-
+sam
 
 ubod
 
@@ -21413,7 +21413,7 @@ slušaj do strategija
 Slušajte
 listening do glazba
 
-
+doslovno
 književnost
 malen
 malen kuja
@@ -21861,7 +21861,7 @@ izmijeniti
 mogu runa
 
 molten jezgra
-
+mama
 trenutak
 Trenutak tišine
 trenutak od godina
@@ -22393,7 +22393,7 @@ offline za dok
 često
 često2
 og igrač
-
+o
 Ma daj
 Joj
 oh čovjek
@@ -23011,7 +23011,7 @@ prioritet
 prioritet meta
 zatvor
 nagrada
-
+profesionalac
 pro igrač
 
 vjerojatno
@@ -23790,7 +23790,7 @@ sjenaoblik
 sjenabijes
 shadowmoon dolina
 sjenakorak
-
+hoće
 Hoćemo li
 plitak
 šaman
@@ -26090,7 +26090,7 @@ probudio gore rano
 probudio gore kasno
 vuk
 žena
-
+pobijedio
 neću
 neću dogoditi opet
 divan
@@ -26148,7 +26148,7 @@ bi imati
 bi ne
 bi ti sviđati
 bi ti um
-
+ne bi htio
 rana
 wow
 wow žeton
@@ -26187,7 +26187,7 @@ x marks meta
 
 
 
-
+aha
 
 godina
 godina2
@@ -26397,7 +26397,7 @@ mi smo
 nije
 ne mogu
 neću
-
+gospodine
 momak
 
 
@@ -26413,7 +26413,7 @@ daj mi
 
 
 
-
+više ne
 svakitijelo
 pogrebnik
 
@@ -26431,14 +26431,14 @@ gospođa
 isključeno
 korišten
 ikad
-
-
+daleko
+puno
 javni
 žene
 slučaj
 uključujući
 muškarci
-
+posao
 usluga
 koristeći
 po
@@ -26446,40 +26446,40 @@ tečaj
 najmanje
 znači
 vijesti
-
-
+sposoban
+drugi
 društveni
 činjenica
-
+jedan
 inače
-
-
+stvar
+malo
 prošlost
 zbog
-
+budućnost
 da li
 dalje
-
+glavni
 umjetnost
 dostupno
 bivši
-
-
+djeca
+popis
 trenutni
 čuo
 učiti
-
+sebe
 studenti
 riječi
-
-
-
-
+ploča
+cijena
+čini se
+problem
 bodovi
 rezultati
 pojam
 datum
-
+stranica
 uključiti
 roditelji
 ukupno
@@ -26493,7 +26493,7 @@ privatni
 problemi
 prava
 smisao
-
+pogled
 dizajn
 valjda
 interes
@@ -26504,7 +26504,7 @@ postao
 knjige
 pružiti
 pitanja
-
+veza
 izvor
 vrijednost
 službeni
@@ -26512,13 +26512,13 @@ stopa
 
 slika
 grupe
-
+na
 razni
 vodio
 niži
 kvaliteta
 uključen
-
+jezik
 gospodar
 povezan
 uvjeti
@@ -26532,13 +26532,13 @@ rasa
 činiti se
 jednostavno
 
-
+počeo
 figura
-
+oni
 dijelovi
 pravila
 uspjeh
-
+prema
 načini
 stvoren
 slijedio
@@ -26546,7 +26546,7 @@ profesionalan
 izdan
 rizik
 lopta
-
+kartica
 slučajevi
 bilješka
 posto
@@ -26557,15 +26557,15 @@ dozvoljeno
 fanovi
 rast
 uključeno
-
+odgovor
 specifičan
 standardni
 ograničen
-
+potreban
 potrošio
-
+preko
 gledam
-
+dodatak
 razlika
 planovi
 pritisak
@@ -26574,14 +26574,14 @@ tekst
 individualni
 vodeći
 milje
-
+određen
 regija
 odjeljak
 vrsta
 posvuda
 turneja
 izvan
-
+uvjeti
 snage
 brojevi
 značajan
@@ -26590,7 +26590,7 @@ razine
 menadžer
 fotka
 objavio
-
+sigurnost
 zvuči
 timovi
 najavio
@@ -26600,26 +26600,26 @@ nastavio
 košta
 dizajniran
 očekivan
-
+događa se
 uključuje
-
+posebno
 pristajati
-
+općenito
 ciljevi
 moram
 zainteresiran
-
+sudac
 linije
 materijal
 nazvan
 
 proizvod
-
+redovan
 jedinica
 radnici
 značajke
 rastući
-
+slika
 većina
 mislio
 otvaranje
@@ -26633,13 +26633,13 @@ pitam se
 u usporedbi
 trud
 završio
-
+navijač
 zamisliti
 utjecaj
 nedostatak
 najnoviji
-
-
+višestruk
+stariji
 prošao
 slike
 aktivnosti
@@ -26651,11 +26651,11 @@ sreća
 imena
 resursi
 trebao bi
-
+uhvaćen
 izravno
 vožnja
-
-
+veći
+najveći
 stroj
 primijetiti
 planiranje
@@ -26663,18 +26663,18 @@ prikazan
 osnovni
 auti
 efekti
-
-
+potpuno
+vrlo
 držim
 muški
 stvarnost
-
+mjesto
 likovi
-
+puno toga
 cijene
 svrha
 pokazujem
-
+koristi
 komentari
 značenje
 misija
@@ -27327,13 +27327,13 @@ država
 države
 nacionalni
 ujedinjen
-
+sud
 sveučilište
 međunarodni
 razvoj
 usluge
 mediji
-
+ne
 politički
 obrazovanje
 koledž
@@ -27343,14 +27343,14 @@ seks
 vojni
 okrug
 industrija
-
+problemi
 tvrtke
 viši
-
+politika
 društvo
 dodano
 medicinski
-
+račun
 proizvodnja
 zemlje
 savezni
@@ -27374,9 +27374,9 @@ ministar
 proizvodi
 kultura
 stoljeće
-
+mreža
 pruženo
-
+prodaja
 
 udruga
 glavni grad
@@ -27385,7 +27385,7 @@ konferencija
 stanovništvo
 
 postaja
-
+liječenje bolesti
 zapadni
 kampanja
 opisan
@@ -27399,27 +27399,27 @@ razvijen
 tajnik
 priče
 godišnji
-
+ugovor
 obitelji
 uprava
-
+rak
 civilni
-
+zaliha
 komercijalni
-
+operacija
 organizacija
 analiza
 komisija
 brak
 pacijenti
-
+osnovan
 programi
 zapisi
 izvješća
-
+povezan
 zakoni
 stranke
-
+biljka
 sporazum
 nacija
 stope
@@ -27434,7 +27434,7 @@ masa
 operacije
 
 proizveden
-
+aplikacija
 intervju
 ubojstvo
 sjeverni

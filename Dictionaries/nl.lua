@@ -11988,7 +11988,7 @@ lul
 lulhoofd
 dicteren
 dictatuur
-
+deed
 did anyone sterf daar
 did niet
 did niet zie dat coming
@@ -18567,7 +18567,7 @@ handschoenen van unbound toewijding
 gaf
 gavis greyshield krediet
 
-
+homo
 gazban water vorm
 blik
 blik van occu'thar
@@ -19665,7 +19665,7 @@ godin
 goddelijk
 gaat
 
-
+gaan
 going AFK
 going achterwaarts
 going omlaag in history
@@ -21327,7 +21327,7 @@ laat mij trek
 laat slapend honden leugen
 laat dat werp ga
 laat de tank trek
-
+laten we
 let's eens naar disagree
 let's profiteren
 let's doen het
@@ -22393,7 +22393,7 @@ buitenspel
 vaak
 vaak2
 og speler
-
+o
 Ach kom op
 O jee
 oh man
@@ -23011,7 +23011,7 @@ prioriteit
 prioriteit doel
 gevangenis
 prijs
-
+prof
 pro speler
 
 waarschijnlijk
@@ -23790,7 +23790,7 @@ schaduwvorm
 schaduwwoede
 shadowmoon vallei
 schaduwstap
-
+zal
 Zullen we
 ondiep
 sjamaan
@@ -23881,7 +23881,7 @@ zucht
 bezichtiging
 
 
-
+teken
 sign omhoog
 sign omhoog voor raid
 signaal
@@ -25041,7 +25041,7 @@ Op tilt
 gekanteld
 
 kantelen
-
+tijd
 time en plaats
 time bloeddorst
 De tijd vliegt
@@ -26148,7 +26148,7 @@ zou hebben
 zou niet
 zou jij leuk vinden
 zou jij mind
-
+zou niet
 wond
 wow
 wow penning
@@ -26187,7 +26187,7 @@ x marks de doel
 
 
 
-
+jaja
 
 jaar
 jaar2
@@ -26406,7 +26406,7 @@ roep
 roos
 gekregen
 
-
+ga
 wil
 
 
@@ -26428,17 +26428,17 @@ komt
 kijkt
 dame
 
-
+uit
 gebruikt
 ooit
-
-
+weg
+veel
 openbaar
 vrouwen
 geval
 inclusief
 mannen
-
+baan
 dienst
 gebruikend
 
@@ -26451,40 +26451,40 @@ anderen
 sociaal
 feit
 enkel
-
+anders
 zaak
 beetje
 verleden
 vanwege
 toekomst
-
-
-
+of
+verder
+groot
 kunst
 beschikbaar
 voormalig
-
-
+kinderen
+lijst
 huidig
 gehoord
-
+studie
 zelf
 studenten
 woorden
 bord
 kosten
 lijkt
-
+probleem
 punten
 resultaten
-
+termijn
 datum
 
 bevatten
 ouders
 totaal
 gebeurd
-
+persoonlijk
 beveiliging
 stel
 gebeuren
@@ -26502,7 +26502,7 @@ waard
 gebieden
 werd
 boeken
-
+bieden
 vragen
 relatie
 bron
@@ -26512,7 +26512,7 @@ tarief
 
 plaatje
 groepen
-
+op
 verschillende
 leidde
 lager
@@ -26530,24 +26530,24 @@ evenementen
 buitenlands
 ras
 lijken
+gewoon
 
-
-
+begon
 figuur
-
-
+die
+delen
 regels
 succes
-
+naar
 manieren
-
+gemaakt
 gevolgd
 professioneel
 uitgebracht
 risico
 bal
-
-
+kaart
+gevallen
 notitie
 procent
 
@@ -26555,10 +26555,10 @@ recht
 bezoeken
 toegestaan
 
-
+groei
 inbegrepen
-
-
+antwoord
+specifiek
 standaard
 beperkt
 vereist
@@ -26568,7 +26568,7 @@ kijkend
 toevoeging
 verschil
 plannen
-
+druk
 tekst
 vrouwelijk
 individueel
@@ -26578,15 +26578,15 @@ bijzonder
 regio
 sectie
 soort
-
+door heel
 
 voorbij
 omstandigheden
 krachten
 nummers
-
+belangrijk
 favoriet
-
+niveaus
 
 foto
 gepost
@@ -26599,22 +26599,22 @@ collectie
 ging door
 kost
 ontworpen
-
+verwacht
 gebeurt
 bevat
-
+vooral
 passen
-
+over het algemeen
 doelen
-
+moet
 geïnteresseerd
 rechter
 lijnen
 materiaal
+genoemd
 
 
-
-
+gewoon soort
 eenheid
 arbeiders
 functies
@@ -26625,7 +26625,7 @@ bedoelde
 
 mening
 fysiek
-
+bereiken
 grootste
 redenen
 
@@ -26643,27 +26643,27 @@ ouder
 geslaagd
 foto's
 activiteiten
-
+competitie
 
 groots
 verhoogd
 geluk
 namen
 grondstoffen
-
-
+zogenaamd
+gevangen
 rechtstreeks
-
-
-
+rijden
+groter
+grootste
 
 merken
 
 getoond
-
+basis
 auto's
 effecten
-
+volledig
 zeer
 vasthouden
 mannelijk
@@ -26672,9 +26672,9 @@ plek
 personages
 heel veel
 prijzen
-
+doel
 tonen
-
+gebruikt
 reacties
 betekenis
 missie
@@ -26689,13 +26689,13 @@ aangeboden
 leggen
 seconden
 sterren
-
+lopen
 ruil
-
+bevinding
 geplaatst
 bescherming
 bereikt
-
+rit
 koninklijk
 getekend
 
@@ -27323,7 +27323,7 @@ lijden aan
 
 
 
-
+staat
 staten
 nationaal
 verenigd
@@ -27333,9 +27333,9 @@ internationaal
 ontwikkeling
 diensten
 
-
-
-
+niet
+politiek
+onderwijs
 hogeschool
 programma
 afdeling
@@ -27376,7 +27376,7 @@ cultuur
 eeuw
 netwerk
 verstrekt
-
+verkoop
 
 vereniging
 hoofdstad
@@ -27394,7 +27394,7 @@ banen
 bouw
 inkomen
 verklaring
-
+centrum
 ontwikkeld
 secretaris
 verhalen
@@ -27404,15 +27404,15 @@ gezinnen
 administratie
 kanker
 burgerlijk
-
+voorraad
 commercieel
-
+operatie
 organisatie
 analyse
-
+commissie
 huwelijk
 patiënten
-
+opgericht
 programma's
 archieven
 rapporten

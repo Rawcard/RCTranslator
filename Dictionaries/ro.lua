@@ -13661,7 +13661,7 @@ opt
 
 
 
-
+oricare
 either sau
 expulzează
 expulzează tot pasageri
@@ -23011,7 +23011,7 @@ prioritate
 prioritate țintă
 închisoare
 premiu
-
+profesionist
 pro jucător
 
 probabil
@@ -26148,7 +26148,7 @@ ar avea
 ar nu
 ar tu place
 ar tu minte
-
+n-ar vrea
 rană
 wow
 wow jeton
@@ -26187,7 +26187,7 @@ x marks țintă
 
 
 
-
+aha
 
 an
 an2
@@ -26406,7 +26406,7 @@ chemare
 trandafir
 obținut
 gif
-
+o să
 vreau
 
 
@@ -26428,11 +26428,11 @@ uniisubțire
 
 doamnă
 
-
+oprit
 folosit
 vreodată
-
-
+departe
+mult
 
 femei
 caz
@@ -26441,40 +26441,40 @@ bărbați
 slujbă
 serviciu
 folosind
-
+pe
 curs
 cel mai puțin
-
+înseamnă
 știri
-
+capabil
 alții
 
 fapt
-
+singur
 altceva
 chestiune
 puțin
 trecut
 din cauza
-
-
+viitor
+dacă
 mai departe
 
 artă
 disponibil
-
-
-
+fost
+copii
+listă
 actual
 auzit
 studia
 sine
 studenți
 cuvinte
+consiliu
 
-
-
-
+pare
+problemă
 puncte
 rezultate
 termen
@@ -26493,7 +26493,7 @@ privat
 probleme
 drepturi
 sens
-
+vedere
 
 presupun
 interes
@@ -26512,33 +26512,33 @@ rată
 
 poză
 grupuri
-
+pe baza
 diverse
 a condus
 mai jos
 calitate
 implicat
+limbă
 
-
-
+legat
 termeni
 născut
 a decis
 considerat
 în prezent
 evenimente
-
+străin
 rasă
 părea
 pur și simplu
 
-
+a început
 figură
-
+cele
 părți
 reguli
 succes
-
+spre
 moduri
 creat
 urmat
@@ -26548,7 +26548,7 @@ risc
 minge
 
 cazuri
-
+notă
 la sută
 
 drept
@@ -26557,13 +26557,13 @@ permis
 fani
 creștere
 inclus
-
+răspuns
 
 
 limitat
-
+necesar
 cheltuit
-
+prin
 mă uit
 adăugare
 diferență
@@ -26572,23 +26572,23 @@ presiune
 
 feminin
 
-
+principal
 mile
-
+anume
 regiune
 secțiune
 fel
 peste tot
-
+turneu
 dincolo
 condiții
 forțe
 numere
-
+semnificativ
 preferat
 niveluri
 
-
+poză
 postat
 siguranță
 sună
@@ -26600,13 +26600,13 @@ a continuat
 costă
 proiectat
 așteptat
-
+se întâmplă
 include
-
+mai ales
 potrivi
-
+în general
 obiective
-
+trebuie
 interesat
 judecător
 linii
@@ -26614,7 +26614,7 @@ linii
 numit
 
 produs
-
+obișnuit
 unitate
 muncitori
 funcții
@@ -26625,7 +26625,7 @@ voiam să spun
 deschidere
 părere
 fizic
-
+atinge
 cel mai mare
 motive
 
@@ -26636,7 +26636,7 @@ s-a terminat
 
 imagina
 
-
+lipsă
 cel mai nou
 mai multe
 mai în vârstă
@@ -26645,43 +26645,43 @@ poze
 activități
 competiție
 
-
+mare
 crescut
-
-
+noroc
+nume
 resurse
-
-
-
+presupus
+prins
+direct de
 condus
-
-
+mai mare
+cel mai mare
 mașinărie
 observa
 planificare
-
+arătat
 de bază
 mașini
 efecte
-
-
+complet
+foarte
 țin
 masculin
 realitate
-
+loc
 personaje
 o grămadă
 prețuri
 scop
 arăt
-
+folosește
 comentarii
-
-
+sens
+misiune
 activitate
 aplicație
 susține
-
+condiție
 căldură
 cel mai înalt
 situat
@@ -27323,7 +27323,7 @@ suferi
 piese
 potecă
 
-
+stat
 state
 național
 unit
@@ -27333,7 +27333,7 @@ internațional
 dezvoltare
 servicii
 
-
+ne
 politic
 educație
 colegiu
@@ -27343,14 +27343,14 @@ departament
 militar
 comitat
 industrie
-
+probleme
 companii
 mai înalt
-
+politică
 societate
 adăugat
 
-
+factură
 producție
 țări
 
@@ -27394,7 +27394,7 @@ studii
 construcție
 venit
 declarație
-
+centru
 dezvoltat
 secretar
 povești
@@ -27422,23 +27422,23 @@ partide
 plantă
 acord
 națiune
-
+rate
 agenție
 celulă
 coastă
 drog
 executiv
 sală
-
+masă
 ofițeri
 operațiuni
 
-
-
+produs
+aplicație
 interviu
-
+crimă
 nordic
-
+anterior
 religios
 specie
 discurs
