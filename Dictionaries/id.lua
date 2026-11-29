@@ -109,7 +109,7 @@ kemampuan
 kemampuan pengendali
 terbakar
 wudu
-
+bersuci
 aboard krom'gar gerobak
 abolish racun
 abom kredit
@@ -555,7 +555,7 @@ aetha bunuh kredit
 aether ledakan
 aether perisai
 aether penglihatan
-
+setahu saya
 Konfirmasi
 imbuhan
 imbuhan ini minggu
@@ -703,7 +703,7 @@ bidik
 bidik untuk
 bidik dari besi dwarves
 bidik ke luka
-
+pakai aimbot
 aimed tembakan
 udara
 udara ledakan
@@ -755,7 +755,7 @@ airy pale bir
 airy jiwa
 aiyu visual aura
 ak uji
-
+alias
 akali's kekebalan
 akali's ritual dari pemusnahan
 akali's pingsan
@@ -972,7 +972,7 @@ baiklah lalu
 juga
 juga lakukan
 juga2
-
+karakter alt
 alt akun
 alt karakter
 alt ramah
@@ -1326,7 +1326,7 @@ jawab ya benar
 jawab ya salah
 menjawab
 jawaban
-
+semut
 Antagonis
 antechamber teleportasi
 lagu kebangsaan
@@ -1402,7 +1402,7 @@ di mana saja
 
 aod khusus
 aod khusus - Vegard
-
+serangan area
 aoe batas
 aoe kerusakan
 aoe sembuh
@@ -1939,7 +1939,7 @@ lengan shado-pan paku jebakan
 lengan sapu
 lengan dirimu
 armadillo anak anjing
-
+armagedon
 armed dan berbahaya
 mempersenjatai tanah tambang
 mempersenjatai visual jingga
@@ -2503,7 +2503,7 @@ Selamat tinggal
 lelang
 auction rumah
 buku audio
-
+ugh
 tingkatkan sakit
 tingkatkan rune
 tingkatkan penglihatan
@@ -2699,7 +2699,7 @@ poros model - peti darah kembali
 aynasha's panah
 aynasha's busur
 aynasha's akar
-
+yo
 Aysa selamat pengatur waktu
 Aysa macet kapal penjaga aura
 aysa penjaga aura
@@ -2921,7 +2921,7 @@ balnazzar ubah
 balnazzar ubah pingsan
 
 bambina's balas dendam
-
+tertipu
 
 larang itu
 ban taunts mogu
@@ -3031,7 +3031,7 @@ berduri jarum
 berduri jaring
 berduri tembakan
 berduri sengat
-
+duri
 nyaris
 nyaris hidup
 Nyaris nggak sampai
@@ -3301,7 +3301,7 @@ binatang pelacakan
 beast's tanda
 beastcaller lempar
 binatang dek
-
+pembantai binatang
 kalahkan
 kalahkan a mati kuda
 kalahkan turun
@@ -3425,7 +3425,7 @@ sabuk dari raksasa
 bangku
 bangku pemain
 bangku lebih hangat
-
+dicadangkan
 
 berkat
 manfaat
@@ -3643,7 +3643,7 @@ berlebihan menonton
 bio pecah
 biografi
 biologi
-
+bioluminesensi
 
 bipsi's sarung tangan
 burung
@@ -3661,11 +3661,11 @@ ulang tahun
 ulang tahun kue
 Pesta ulang tahun
 birthing nyala
-
+perlengkapan terbaik
 bis perlengkapan
 sundal
-
-
+menggerutu
+judes
 
 gigit
 gigit knut
@@ -3819,7 +3819,7 @@ blackhorn pecah bebas
 blackhowl's amarah
 blackhowl's akan
 blackmouth minyak
-
+pemadaman listrik
 blackout minuman
 blackout mabuk
 padam instan
@@ -3919,7 +3919,7 @@ ledakan gelombang
 ledakan-brewed
 blastbarrel awak dasar
 
-
+diledakkan
 terkutuk tanah
 blasterboot lompat 01
 blasterboot lompat 02
@@ -4149,9 +4149,9 @@ buta penjaga
 buta tempat
 buta pukulan
 buta anak naga
-
+dibutakan
 blinded oleh amarah
-
+penutup mata
 blindfold gambar
 menyilaukan kotoran
 menyilaukan debu
@@ -4185,7 +4185,7 @@ melepuh racun
 melepuh busuk
 melepuh tentakel tunggang kendaraan
 melepuh luka
-
+serangan kilat
 blitz panggil
 blitz panggil pemicu
 blitzkrieg inisialisasi
@@ -4248,8 +4248,8 @@ halau nilai 93
 halau2
 blokade ledakan kelinci - api
 blokade ledakan kelinci - air
-
-
+diblokir
+memblokir
 blonde riding yak
 darah
 darah dan guntur
@@ -4362,10 +4362,10 @@ darah harimau breastplate
 darah harimau bahu
 darah cacing
 darah-soaked invitation
-
+pertumpahan darah
 bloodbath tombol
 bloodbathed bekuanakan vanquisher
-
+beri darah
 darahrebus
 darahpetir
 bloodbolt cipratan
@@ -4422,7 +4422,7 @@ berdarah wyrmhide sarung tangan
 berdarah wyrmhide helm
 berdarah wyrmhide kaki
 berdarah wyrmhide bahu
-
+pengeluaran darah
 bloodlord's aura
 nafsu darah
 nafsu darah keadaan
@@ -4461,7 +4461,7 @@ darahbatu
 bloodstone pita
 bloodstone teleportasi
 darahbadai
-
+lonjakan darah
 bloodtalon tetasan aura
 bloodtalon peluit
 
@@ -4548,7 +4548,7 @@ haus darah wyrmhide bahu
 duri darah
 duri darah withdrawal
 
-
+racun darah
 bloodvine sepatu bot
 bloodvine kacamata
 bloodvine celana
@@ -4703,7 +4703,7 @@ bluetip medali
 gertak
 gertak misi kredit
 Blak-blakan
-
+buram
 blurred kecepatan
 blurring tebas
 blushleaf sisa
@@ -4733,7 +4733,7 @@ perahu penargetan boneka
 perahu teleportasi
 bobbing untuk apples
 bodacious pintu knocker
-
+dihajar
 bodily bersihkan
 tubuh
 tubuh dan jiwa
@@ -4742,7 +4742,7 @@ tubuh dari batu
 tubuh tarik
 tubuh hantam
 tubuh ganti
-
+pukulan badan
 bog gas
 bog cambuk
 bogblossom dorongan
@@ -4779,7 +4779,7 @@ berani merah tua ruby
 berani serpent's mata
 diperkuat
 diperkuat ego
-
+memperkuat
 bolstering kehadiran
 petir
 petir serbuan semak
@@ -4871,8 +4871,8 @@ tulang-putih purba raptor
 bonechewer gigit
 bonechewer busuk
 tulangmendinginkan blizzard
-
-
+pematah tulang
+penggiling tulang
 bonereaver's tepi
 tulang dari bwonsamdi
 tulang dari bwonsamdi aura
@@ -4880,14 +4880,14 @@ tulang dari transformasi
 sabit tulang bracer
 sabit tulang zirah dada
 bonescythe peti
-
+duri tulang
 
 api unggun samaran
 api unggun superbuff
 bonfire's berkat
 bonfire's berkat batal
-
-
+jitak
+gila-gilaan
 bonus
 bonus burial trove kunci
 bonus hindar
@@ -4910,7 +4910,7 @@ buku dari glif penguasaan
 buku dari bintang
 buku dari kelangsungan hidup
 buku dari ages
-
+pemesanan
 
 bukutoko
 ledakan
@@ -4934,8 +4934,8 @@ anugerah dari Bwonsamdi - kekuatan lempar
 anugerah dari hidup
 anugerah dari loa
 dorong
-
-
+di-boost
+penguat performa
 mendorong layanan
 sepatu bot heel dengan scrollwork
 sepatu bot ke kepala
@@ -4957,7 +4957,7 @@ sepatu bot dari ucap kegelapan
 sepatu bot dari wintry daya tahan
 
 booze ludah
-
+dipukul
 
 batas layak
 bosan
@@ -5195,7 +5195,7 @@ memantul petir
 memantul petir bounced
 memantul petir pemicu
 memantul serbuan
-
+kenyal
 terikat
 terikat nyala
 terikat servant
@@ -5213,7 +5213,7 @@ bounty dari panen
 busur
 busur ke saya
 mangkuk
-
+mangkuk-mangkuk
 bowmen boneka
 bowmen serang
 bowmen melahap mantid
@@ -5226,8 +5226,8 @@ boxed ledakan ledakan
 Tinju
 anak laki-laki
 anak laki-laki2
-
-
+pacar
+cowok-cowok
 
 bracelet dari jade dan coins
 pelindung
@@ -5268,7 +5268,7 @@ braised kura-kura
 semak bunuh
 semak snatch
 bramblescar pertumbuhan panggil
-
+tongkat duri
 bramblewood sabuk
 bramblewood sepatu bot
 bramblewood helm
@@ -5281,13 +5281,13 @@ brann penerbangan fase penanda
 brann kesehatan pemeriksa
 brann sinyal ke diri
 brann ubah
-
+keberanian palsu
 berani
 brave's suar
 brave's suar efek
 bravo perusahaan siaran
 bravo perusahaan lapangan peralatan
-
+perkelahian
 brawl bos menang lawan
 petarung ledakan
 petarung bagian 00
@@ -5309,8 +5309,8 @@ anglo api
 anglo lit
 anglo dari menari nyala
 anglo asap
-
-
+Brasil
+orang Brasil
 sebentar kembali
 sebentar kembali dua menit
 pelanggaran baju besi
@@ -5391,7 +5391,7 @@ napas dari sargeras
 napas dari hitam pangeran
 napas dari naga
 napas dari y'shaarj
-
+bernapas
 breathe dalam
 bernapas latihan
 bernapas api
@@ -5493,7 +5493,7 @@ brewfest roti panggang
 brewfestive liburan tunggangan
 
 minumanhelm
-
+menyeduh
 brewing visual
 brewmaiden hilang kendali aura
 
@@ -5608,7 +5608,7 @@ bro percaya
 bro apa
 bro2
 siaran kristal pesan
-
+tembakan samping
 brogg's totem
 panggang bloodfin
 panggang naga pesta
@@ -5682,7 +5682,7 @@ broomstick transformasi
 saudara
 saudara2
 saudara3
-
+membawa serta
 cokelat
 cokelat naga kura-kura
 cokelat elekk
@@ -5703,15 +5703,15 @@ cokelat riding yak
 cokelat kerangka kuda
 cokelat ular
 cokelat serigala
-
+astaga
 bro saat
 memar
 bruiser tidur
 bruising pukulan
 brunnhildar samaran
 brunnhildar pre-pengeluaran
-
-
+sikat
+kebakaran semak
 brushfire bakar aura
 api semak terbakar area visualisasi
 api semak periksa sah lokasi
@@ -5741,7 +5741,7 @@ kejam hantam
 brutusk tembakan panah
 brutusk rantai petir
 brutusk panggil aura
-
+ngomong-ngomong
 gelembung
 gelembung dan bisul panggil - tuan
 gelembung sinar
@@ -5767,8 +5767,8 @@ gelembung perisai aura pembatal
 gelembung semprot
 gelembung jebakan kematian aura
 gelembung naik
-
-
+sinar gelembung
+bergelembung
 gelembung
 menggelegak
 menggelegak amber
@@ -5778,7 +5778,7 @@ menggelegak minuman
 menggelegak campuran
 menggelegak lendir
 menggelegak pus
-
+bersoda
 bubbly penyegaran
 rusa kiri peringatan
 rusa kanan peringatan
@@ -5787,7 +5787,7 @@ ember kepala
 ember mendarat
 ember daftar
 ember dari meaty anjing makanan
-
+menendang-nendang
 budd boneka 01
 budd dorongan
 budd nedreck - lempar botol
@@ -5850,7 +5850,7 @@ bangunan api
 bangunan kecepatan
 bangunan kecepatan efek
 bangunan kecepatan pemicu
-
+build
 
 bulging tas dari charms
 
@@ -6033,7 +6033,7 @@ terbakar luka
 terbakar murka
 
 burnt pohon visual
-
+bersendawa
 liang
 liang serangan
 liang pergi
@@ -6045,7 +6045,7 @@ liang kredit ke tuan
 liang di ke dominasi titik
 liang persiapan
 liang visual
-
+menggali liang
 ledakan
 ledakan di seams
 ledakan kerusakan
@@ -6077,10 +6077,10 @@ kubur samuel's sisa
 kubur kapak
 
 bus berhenti
+semak
 
-
-
-
+keren banget
+ketahuan
 sibuk
 sibuk sibuk
 sibuk nanti
@@ -6093,7 +6093,7 @@ butcher kuras
 butcherbot pembantaian
 butchering hewan
 
-
+mentega
 kupu-kupu
 tombol 1
 tombol 10
@@ -6115,7 +6115,7 @@ beli2
 membeli
 membeli a lari
 membeli bahan
-
+beli putus
 buzzard gigitan
 bel paksa lempar
 gergaji mesin
@@ -6144,7 +6144,7 @@ c'est la vie panjang
 c-14 gauss senapan
 caber dampak
 caber lempar
-
+terkekeh
 
 cackling lolong
 mayat collage hover
@@ -6152,11 +6152,11 @@ mayat pingsan
 mayat lempar
 mayat cacing
 
-
+kafe
 kandang tangkap padam aura
 kandang jebakan
 kandang jebakan - panggil
-
+dikurung
 
 caimas aktifkan telur
 caimas berkala
@@ -6168,10 +6168,10 @@ bencana
 calcinder api visual
 hitung
 hitung seismic readings
-
+diperhitungkan
 calculated sembuhkan
-
-
+perhitungan
+kalkulator
 caledis's samaran
 calen humanoid ubah
 calico kucing
@@ -6355,7 +6355,7 @@ panggil workers
 panggil wyrmrest vanquisher
 panggil xink's shredder
 panggil2
-
+dipanggil
 Tuh kan
 memanggil blaithe
 memanggil untuk udara dukungan
@@ -6370,7 +6370,7 @@ memanggil burung
 memanggil karavan
 memanggil Wildhammer griffin penunggang
 memanggil tumpas
-
+ketidakpedulian
 panggilan
 panggilan untuk bantuan
 tenang
@@ -6384,7 +6384,7 @@ tenang pantulan
 tenang badai
 calming turun
 calming lagu dari penyanyi
-
+kalori
 
 datang dari antah berantah
 unta patung mantra efek
@@ -6425,7 +6425,7 @@ kemah
 kemah aparaje skybox
 kemah kawanan
 kemah receives communique
-
+pekemah
 berkemah
 berkemah kuburan
 berkemah perjalanan
@@ -6479,7 +6479,7 @@ tidak bisa berhenti tertawa
 tidak bisa tipe cepat
 tidak bisa kerja
 bisa2
-
+Kanada
 batal 85149
 batal aktivasi
 batal agatha
@@ -6626,7 +6626,7 @@ lilin ledakan
 
 canh's harta
 canned panas
-
+kanibal
 cannibalize daging visual
 cannibalize visual
 meriam
@@ -6684,7 +6684,7 @@ batas bendera
 batas simpul
 batas milikmu pukul
 
-
+kapasitansi
 capacitor lepaskan
 capacitor kelebihan beban
 capacitor totem
@@ -6763,16 +6763,16 @@ karavan penjaga aura
 karavan siap
 karavan visual
 karbon jejak
-
+karbonasi
 Karbohidrat
 carcanet dari seratus magi
 cardboard pembunuh
-
+kardio
 peduli
 hati-hati
 hati-hati bidik
 hati-hati menarik
-
+dengan hati-hati
 carefully mengumpulkan
 pedulikurang
 caress dari kematian
@@ -6861,7 +6861,7 @@ kereta kendali
 kereta kontrol tangkap titik unit timur
 kereta kontrol tangkap titik unit utara
 kereta kontrol tangkap titik unit selatan
-
+kartun
 ukir beruang sisi
 ukir daging
 ukir daging
@@ -6943,7 +6943,7 @@ tangkap mereka
 Sampai nanti
 
 lele
-
+katedral
 catseye ramuan
 catseye ultra kacamata
 tertangkap plainshawk
@@ -6980,9 +6980,9 @@ kuali stir
 sebab
 sebab dan efek
 sebab insanity
-
-
-
+menyebabkan
+menyebabkannya
+sedang menyebabkan
 kaustik amber
 caustic darah
 kaustik gas
@@ -7000,7 +7000,7 @@ membakar
 membakar tuan
 membakar luka
 membakar luka
-
+luka dibakar
 cauterizing inti
 cauterizing nyala
 cauterizing nyala muatan
@@ -7016,7 +7016,7 @@ gua di
 gua dari gulungan kredit
 gua-di
 cavernous raung
-
+kaok
 Cayden sergapan misi kredit
 
 cc sini
@@ -7034,7 +7034,7 @@ celebras menunggu
 Merayakan
 perayaan
 perayaan duration
-
+kecepatan gerak
 
 surgawi kesejajaran
 surgawi sinar
@@ -7087,19 +7087,19 @@ cenarion tangkal
 Cenarius pintu masuk boneka
 Cenarius acara tuan
 censer dari abadi kesakitan
-
+kecaman
 censure dari kesakitan
 censure dari abadi kesakitan
 pusat
 pusat aoi
-
+terpusat
 central nyala perlindungan perisai
 centrifuge inti pasif
 centrifuge inti visual
 centrifuge perisai
 ceramic pemakaman urn
 pasti
-
+tentu saja
 certificate dari ownership
 bersertifikat sampah
 
@@ -7107,8 +7107,8 @@ cerulean hadiah dari bangau
 
 
 
-
-
+sekam
+kekecewaan
 rantai
 rantai petir
 rantai bakar
@@ -7140,7 +7140,7 @@ dirantai sembuhkan
 dirantai pikiran
 dirantai sparks
 dirantai ke stables
-
+senapan mesin
 merantai
 merantai memasak
 merantai delivering
@@ -7167,8 +7167,8 @@ rantai dari torture
 rantai dari woe
 chainsaw bilah
 
-
-
+memimpin rapat
+cakra
 chakra kuras
 chakra aliran
 chalice dari gunung raja
@@ -7197,7 +7197,7 @@ challenger's obor
 Menantang
 Menantang teriak
 
-
+bunglon
 juara
 juara dari hellscream
 juara dari ramkahen
@@ -7241,7 +7241,7 @@ ubah2
 ubah3
 berubah
 berubah milikku pikiran
-
+perubahan
 mengubah subjek
 saluran
 saluran udara perisai
@@ -7409,7 +7409,7 @@ pesona batu raksasa
 pesona sully
 pesona taylor
 pesona woodland makhluk
-
+terpesona
 hangus beruang kabobs
 hangus tanah
 hangus serigala daging
@@ -7419,8 +7419,8 @@ kejar
 kejar turun
 kejar mereka
 mengejar
-
-
+menegur
+ditegur
 obrolan
 obrolan gelembung
 obrolan emote aura
@@ -7436,8 +7436,8 @@ curang
 curang kematian
 curang pilih
 cheated kematian
-
-
+pencurang
+kecurangan
 cheating kematian
 periksa
 periksa tempur
@@ -7466,17 +7466,17 @@ periksa milikmu pesan
 memeriksa akun
 
 periksatitik
-
+cicit
 sorak
 sorak naik yi-mo tinggalkan
-
-
+ceria
+bersulang
 keju
 keju kepala
 keju itu
 keju strategi
 citah lari cepat
-
+koki
 chef's topi
 cheiftain pukulan
 kimia bom
@@ -7532,7 +7532,7 @@ chieftain's totem keadaan
 chieftan's panggil
 chihozen binono - kostum
 chihozen binono keg aura
-
+radang dingin
 anak
 anak dari tortolla
 anak2
@@ -7576,8 +7576,8 @@ mendinginkan sentuhan
 mendinginkan gelombang
 mendinginkan angin
 mendinginkan kata
-
-
+menggigil
+sejuk
 chimaeron kemampuan
 chimaeron jarak dekat serangan
 chimera tembakan
@@ -7593,7 +7593,7 @@ tionghoa2
 chirping kotak
 chiseling sinar
 berkitin paku
-
+kloroform
 
 cho's ledakan
 cho's kembang api
@@ -7707,7 +7707,7 @@ cinderweb kepompong
 cinderweb kepompong kerusakan
 cinderweb telur hatch
 
-
+bioskop
 sinematik - pikiran kendali
 sinematik pengatur waktu
 
@@ -7722,7 +7722,7 @@ lingkaran dari hidup persiapan
 lingkaran sasaran
 circlet dari misterius mungkin
 circular badai salju
-
+sirkus
 kutipan perlu
 cities di debu
 citizen kostum
@@ -7743,7 +7743,7 @@ clamshell pita
 klan
 tepuk
 tepuk 'em di irons
-
+bertepuk tangan
 bentrok
 kelas
 kelas kredit efek
@@ -7937,10 +7937,10 @@ belah adds
 tebasan pemicu
 golok bmrglbrm's paus dissection
 golok lempar
-
+membelah
 clefthide kaki baju besi
-
-
+grasi
+mengepal
 pintar
 pintar ashyo's penyembuhan bola
 pintar plant samaran
@@ -8017,7 +8017,7 @@ tersembunyi langkah
 penyamaran
 penyamaran ayam
 penyamaran ayam jubah
-
+menghajar
 
 
 jam kotak
@@ -8052,13 +8052,13 @@ tertutup circuit
 tutup berpikiran
 tutup perekrutan
 tertutup tesseract efek
-
-
+menutup
+penutupan
 closing portal
 kain
 
 pakaian toko
-
+pembekuan darah
 awan
 awan aura
 awan ledakan
@@ -8079,7 +8079,7 @@ clouded pikiran
 clouded pantulan
 awanserangan
 cloudstrike keluarga helm
-
+berawan
 pengaruh
 pengaruh mengejar
 badut
@@ -8088,7 +8088,7 @@ badut pesta
 badutdunia
 pentungan
 pentungan dampak
-
+dipentung
 Nggak ngerti apa-apa
 clump periksa
 clumsy tembakan
@@ -8105,8 +8105,8 @@ Clutch di akhir
 clutches dari jahat
 
 Pelatih
-
-
+menggumpal
+menyatu
 coalescing energi
 coalescing bayangan
 kasar meledakkan bubuk
@@ -8143,7 +8143,7 @@ cobalt kerangka kunci
 
 cobalt triangle perisai
 cobalt perang talbuk
-
+kobra
 cobra tetasan
 cobra tembakan
 cobra pukulan
@@ -8152,10 +8152,10 @@ cobrahide kaki baju besi
 cobrahn ular bentuk
 cobrascale sarung tangan
 cobrascale tudung
-
-
+ayam jantan
+kakatua
 kepompong
-
+dikepompong
 kode
 kopi
 Rehat kopi
@@ -8179,7 +8179,7 @@ koin dari keberuntungan
 koin dari serendipity
 koin kilau
 koin lempar
-
+kebetulan
 dingin
 dingin sucikan
 dingin mata
@@ -8245,7 +8245,7 @@ mengumpulkan hangus granite
 mengumpulkan fallout
 mengumpulkan aneh bijih
 koleksi selesai
-
+tabrakan
 collosal tabrak
 parfum
 parfum kebal
@@ -8317,7 +8317,7 @@ kombo poin
 kombo pukul
 combobulating semprot
 
-
+mudah terbakar
 pembakaran
 pembakaran dampak
 pembakaran berkala
@@ -8331,7 +8331,7 @@ datang di teman-teman let's pergi
 datang dengan aku
 kembali
 kembali raja
-
+komedi
 datang
 komet
 comet's jejak
@@ -8351,7 +8351,7 @@ perintah argent skytalon
 perintah iblis
 perintah kehadiran
 commandeered meriam efek
-
+komandan
 commander berdiri siap
 commanders' mungkin
 commanding teriak
@@ -8372,10 +8372,10 @@ komunikasi adalah kunci
 komuni
 communique - panggil lain sasaran
 komunitas
-
+komposisi tim
 compact panen pencabut
 compact panen pencabut peralatan
-
+dipadatkan
 pendamping
 pendamping obrolan mantra
 pendamping berkala sembuhkan
@@ -8383,7 +8383,7 @@ perusahaan
 Membandingkan
 Membandingkan rune
 kompas
-
+terpaksa
 compelling penglihatan
 menarik penglihatan bagian 02
 Kompetitif
@@ -8422,11 +8422,11 @@ penyelesaian periksa
 penyelesaian acara - Aliansi
 penyelesaian acara - Gerombolan
 kompleks
-
-
+komposisi
+pengomposan
 compound mata
-
-
+mengompres
+kompromi
 komputer
 komputer kepanasan
 komputer sains
@@ -8436,7 +8436,7 @@ concealing kabut
 concentrated memikat perfume tumpah
 terkonsentrasi tak tertahankan parfum tumpah
 concentrated mutasi
-
+konsentrasi
 concentration aura
 
 Konser
@@ -8457,14 +8457,14 @@ gegar pukulan
 gegar lempar
 gegar gelombang
 
-
-
+kondensasi
+memadatkan
 
 
 condesned mana bubuk
 conductive perisai
 conductive air
-
+konduktivitas
 saluran level
 saluran kelebihan beban
 saluran ke roh alam
@@ -8480,18 +8480,18 @@ mengaku
 confessor pencapaian
 confessor's murka
 confidence dari kros
-
+percaya diri
 
 configure pengepungan
 konfigurasi pengepungan - bersih atas
-
+mengonfirmasi
 konfirmasi
 konfirmasi prompt pemicu
 confirmed pembunuhan
-
+membakar habis
 conflagrate diri proc
 conflagrated senjata
-
+kebakaran besar
 conflagration ledakan
 confounding pukulan
 confounding nyala
@@ -8565,23 +8565,23 @@ penaklukan dari kuno
 penaklukan poin
 
 consecrated senjata
-
+pentahbisan
 consecration diskon
-
+akibatnya
 conservator's cengkeraman
 conservatory teleportasi
 pertimbangkan
-
+konsisten
 konsol
 constant rune
 constellation fase efek
 constellation fase pemicu
-
-
-
+sembelit
+konstitusi
+menyempitkan
 constricting rantai
 constricting koyak
-
+penyempitan
 constriction totem aura
 constrictor tentakel
 bangun barikade
@@ -8641,7 +8641,7 @@ kontak brann
 contagion dari busuk
 container dari rats
 containment sinar
-
+perenungan
 contender's pertahanan
 contender's dragonscale sabuk
 contender's dragonscale sepatu bot
@@ -8712,8 +8712,8 @@ Konten selesai
 Kreator konten
 konten kekeringan
 
-
-
+konteks
+benua
 lanjutkan
 berkontribusi tidak ada
 kontrol
@@ -8753,7 +8753,7 @@ kontroversial topik
 convalescence dari angin
 konvensional kebijaksanaan
 conversing dengan anduin
-
+konversi
 conversion sinar
 ubah
 ubah rune uji
@@ -8801,7 +8801,7 @@ jeda atur ulang
 jeda2
 
 jeda atas
-
+didinginkan
 cooling napas
 cooling turun
 cooling mati
@@ -8861,13 +8861,13 @@ corlok's tengkorak gempuran
 corlok's tengkorak gempuran knockdown
 
 sudut
-
+terpojok
 cornish rex kucing
 coronet dari verdant nyala
-
+kopral
 Korporasi
 corporeal kembali
-
+kejasmanian
 mayat ledakan
 mayat meledak
 mayat ledakan
@@ -9263,7 +9263,7 @@ kosmik hancurkan
 kosmik hancurkan visual keadaan
 kosmik pukulan
 costs sebuah lengan dan kaki
-
+batuk
 bisa
 Bisa lebih baik
 Bisa lebih parah
@@ -9295,7 +9295,7 @@ penghitungserangan
 negara
 Musik country
 coup de anugerah
-
+kupon
 keberanian
 
 jalur peta
@@ -9310,12 +9310,12 @@ sapi
 sapi innards visible
 pengecut
 coward's jalan keluar
-
-
+kepengecutan
+sifat pengecut
 pengecut warga pemicu
 cowardly penerbangan
 pengecut petani pemicu
-
+meringkuk
 cower di takut
 cowering aum
 coyote roh depawn aura
@@ -9342,7 +9342,7 @@ retak mogu runestone
 retak cangkang
 cracking pukulan
 cracking batu
-
+gemeretak
 berderak nyala
 berderak nyala
 berderak amarah
@@ -9388,7 +9388,7 @@ licik lava coral
 licik mantra
 licik harimau opal
 licik vermilion onyx
-
+sistem kebut semalam
 cranberry chutney
 cranberry helpings
 cranberry server
@@ -9429,7 +9429,7 @@ peti keadaan
 peti visual
 crates dibawa
 crates bunuh kredit
-
+penakut
 perayap tambang
 perayap tambang ledakan
 perayap tambang pengontrol berkala
@@ -9452,7 +9452,7 @@ gila kacamata
 gila mana regen
 gila pikiran
 gila2
-
+krim
 buat
 buat aberration
 buat kekejian
@@ -9945,8 +9945,8 @@ seram peti cari sasaran
 seram peti raih
 seram peti pasif
 seram hop
-
-
+mengkremasi
+kremasi
 
 crescendo dari penderitaan
 puncak dari pembalasan
@@ -10029,7 +10029,7 @@ makhluk-killer
 makhluk-killer serangan
 
 croc camilan
-
+buaya
 
 
 crocolisk gumbo
@@ -10046,7 +10046,7 @@ salib server
 salib itu jembatan
 salib melalui
 busur silang
-
+busur-busur silang
 crossed atas
 berjongkok
 gagak
@@ -10075,8 +10075,8 @@ kasar lingkup
 kasar senja samaran
 kasar senja samaran 2
 kejam
-
-
+kekejaman
+pelayaran
 runtuh
 runtuh busur
 runtuh ruin
@@ -10153,7 +10153,7 @@ cryomatic 16 bekukan lensa
 crypt kumbang benci
 crypt kumbang kerumunan
 
-
+mata uang kripto
 kristal
 kristal absorb saluran
 kristal barbs
@@ -10222,7 +10222,7 @@ kristal tidur
 kristal lonjakan
 kristal tangler
 kristal tali
-
+mengkristal
 crystallized udara
 crystallized tanah
 crystallized api
@@ -10274,7 +10274,7 @@ cult samaran
 pemuja tudung
 cultivate packet dari benih
 cultivated kekuatan
-
+budidaya
 alat kelamin
 cangkir
 cangkir dari kafa
@@ -10301,7 +10301,7 @@ penasaran wolvar anak anjing
 curiously lezat telur dadar
 curling hitam cord
 curling asap
-
+orang tua pemarah
 mata uang
 saat ini meta
 saat ini keadaan dari permainan
@@ -10405,7 +10405,7 @@ terkutuk swabby helm
 terkutuk ke jadi buruk
 terkutuk veil
 terkutuk penglihatan dari sargeras
-
+kutukan-kutukan
 curtain panggil
 curtain dari beku keadaan
 custodian dari waktu
@@ -10417,7 +10417,7 @@ khusus error
 khusus dampak 06
 khusus dampak 07
 khusus jalan
-
+bea cukai
 adatmantra03
 potong
 potong dan kering
@@ -10431,17 +10431,17 @@ potong scrap logam
 potong penyembuhan
 potong ke hitam
 potong ke kejar
-
-
+pengurangan waktu
+imut
 cutter laser
 cutter laser sasaran
 memotong tepi
 memotong itu tutup
 cutting laser
 
-
+sian
 cyanigosa ubah
-
+siklus
 bersepeda
 cycling Olahraga
 topan
@@ -10479,7 +10479,7 @@ belati pukulan v
 belati lempar
 belati
 
-
+tugas harian
 harian
 harian misi
 
@@ -10532,7 +10532,7 @@ sialan itu
 dampen celaka
 dampen celaka kosmetik
 dampen sihir
-
+peredaman
 dampening lapangan
 dampening gelombang
 gadis oleh shore bunuh kredit
@@ -10754,7 +10754,7 @@ darkbrand bahu
 gelapminuman lager
 darkcrest taskmaster hidup
 
-
+menggelapkan
 darken pengintai
 darken penglihatan
 
@@ -10891,12 +10891,12 @@ hari satu pemain
 hari2
 
 hari
-
+siang hari
 pusing
 pusing kekebalan
 pusing kekebalan batal
 pusing diri
-
+pusing kepala
 dazed - avenger's perisai
 dazed dan bingung
 dazing perisai
@@ -10925,7 +10925,7 @@ nonaktifkan rune
 
 deactivated muncul penangan
 nonaktif menara kematian lapor
-
+menonaktifkan
 deactivating kekuatan source
 mati
 mati dan buried
@@ -10952,8 +10952,8 @@ mati angin
 mati zona
 mati-eye's intuition
 mati2
-
-
+mematikan rasa
+penembak jitu
 matigaris
 mematikan asam
 mematikan bidik
@@ -11008,7 +11008,7 @@ deadmines dinamit
 matiberat
 deadwind jaring
 matizona
-
+tuli
 memekakkan lolong
 memekakkan aum
 memekakkan jerit
@@ -11111,7 +11111,7 @@ kematian-warmed sabuk
 deathblade roket gempuran
 deathblood bisa
 kematianmekar
-
+pukulan maut
 deathblow x11 kacamata
 kematianpetir
 
@@ -11186,16 +11186,16 @@ pelemahan diri
 pelemahan spam uji
 pelemahan uber sembuhkan atas waktu
 pelemahan2
-
+terkena debuff
 
 debug - aura keadaan kit bug
 debug - konsol tulis
 debug buat samophlange manual
-
+memenggal
 decapitating pukul
 decapitating pukulan
 decapitating sabet
-
+pemenggalan
 decapitator's silet
 pembusukan
 pembusukan daging
@@ -11206,12 +11206,12 @@ deceitful ledakan
 menipu mudah
 menipu keras
 
-
+membinasakan
 decimate keadaan
 decimating pukulan
-
+pembinasaan
 decimation bilah
-
+menguraikan
 keputusan
 dek api
 dek api kerusakan berkala
@@ -11221,16 +11221,16 @@ dek dari trades
 tolak
 tolak undang
 tolak hidupkan
-
-
-
+pendekodean
+membusuk
+membongkar
 decontaminate panggung 1
 decontaminate panggung 2
 decontaminate panggung 3
-
+dekontaminasi
 umpan
 umpan peledak
-
+penurunan
 decrease mana biaya - misterius
 decrease mana biaya - api
 decrease mana biaya - beku
@@ -11243,8 +11243,8 @@ decree dari gelap nyonya
 
 decrepit demam
 
-
-
+mendekripsi
+mampus
 Berdedikasi
 dalam
 dalam raung
@@ -11344,8 +11344,8 @@ defiant dan murka
 defias samaran
 defias menara ii
 defias menara iii
-
-
+defibrilasi
+menodai
 defile uther's makam
 defiled tanah
 defiling aura
@@ -11354,7 +11354,7 @@ pasti
 pasti terakhir permainan
 pasti berfungsi
 deflecting angin
-
+pembelokan
 deforestation kredit
 cekatan ametrine
 deft bara topaz
@@ -11364,16 +11364,16 @@ cekatan lava karang
 deft raja topaz
 deft harimau opal
 cekatan vermilion onyx
-
-
+merosot
+degenerasi
 degenerative gigit
-
-
+degradasi
+gelar
 degreelessness mode
 derajat
 derajat celsius
 derajat fahrenheit
-
+dehidrasi
 Penundaan
 Penundaan aura
 tunda pengatur waktu
@@ -11414,9 +11414,9 @@ Enak pancing
 lezat daging
 lezat roasted babi hutan
 lezat sagefish ekor
+senang sekali
 
-
-
+mengigau
 delirious tebas
 antar
 deliver mabuk rusa
@@ -11428,7 +11428,7 @@ deliver hilang hen
 deliver teratai benih
 deliver sup
 deliver stolen kuda
-
+pembebasan
 delivering keg bom
 pengiriman murid
 pengiriman kereta mulai pemicu
@@ -11439,14 +11439,14 @@ Delora teriak pengecualian 4
 banjir
 banjir aura batal
 banjir dari bayangan
-
+berkhayal
 delusions dari jin'do
 deluxe mie gerobak
 deluxe mie gerobak peralatan
 deluxe mie sup
-
+melenyapkan wujud
 dematerialize baju besi
-
+demensia
 demo teriak sensor
 Demokrasi
 hancurkan
@@ -11554,15 +11554,15 @@ iblis penangkal
 demonology tukang sihir
 iblis dek
 iblis dari masa lalu
-
+menurunkan moral
 melemahkan panji
 melemahkan mmmrrrggglll
 melemahkan aum
 melemahkan jerit
 melemahkan teriak
-
+diturunkan pangkat
 denouement arwah
-
+mencela
 padat meledakkan bubuk
 padat dynamite
 padat embersilk perban
@@ -11571,19 +11571,19 @@ padat mengasah batu
 padat batu patung
 padat weightstone
 dented perisai dari horuz killcrow
+dokter gigi
 
-
-
-
+keberangkatan
+bergantung
 dependable kerusakan
 
 
 habiskan
 habiskan kunci
-
+terkuras
 depleted totem kredit
 depleted-kyparium roket
-
+penipisan
 kerahkan bom-bot
 kerahkan ledakan kotak
 kerahkan butcherbot
@@ -11599,9 +11599,9 @@ kerahkan troop
 depositing hutan belantara melompat
 depositing cairan api
 depositing roh-kissed air
-
-
-
+kebejatan
+depresi
+kemurungan
 
 kedalaman serbuan
 kedalaman serbuan hitung mundur denyut
@@ -11609,15 +11609,15 @@ kedalaman serbuan peledakan
 deputize agen dari nozdormu
 deputy clunky kekuatan lontar
 der'izu fokus
-
+anjlok
 
 dertrok pikiran kendali
-
+mengurangi saturasi
 
 descent ke dalam kegilaan teleportasi
 
-
-
+deskripsi
+menodai kesucian
 dinodai
 dinodai panah
 dinodai tanah
@@ -11630,10 +11630,10 @@ deselect diri
 gurun
 gurun rubah interact
 pembelot
-
+mengeringkan
 designate sasaran
 
-
+menghentikan
 
 
 putus asa
@@ -11738,13 +11738,13 @@ putus asa kecepatan
 putus asa berdiri
 
 
-
+makanan penutup
 dest debu ledakan
 destabilisasi
 destabilisasi matrix
 
 destabilize biru langit dragonshrine
-
+tidak stabil
 destabilizing energi
 takdir
 takdir fulfilled
@@ -11876,13 +11876,13 @@ deteksi bisikan
 detected denyut
 deteksi
 deteksi efek
-
+memburuk
 tekad
 bertekad
 bertekad gore
 bertekad shuffle
 bertekad tikam
-
+penangkalan
 deth logam
 deth pukulan
 ledakkan
@@ -11903,9 +11903,9 @@ peledakan
 peledakan tuan
 peledakan misi kredit
 peledakan urutan
-
-
-
+detoks
+meluluhlantakkan
+hancur hati
 menghancurkan busur
 menghancurkan earthblow
 menghancurkan lompat
@@ -11916,7 +11916,7 @@ menghancurkan lempar
 menghancurkan tusuk
 kehancuran
 kehancuran pemicu
-
+mengembangkan
 devestating pukulan
 devestating hancurkan
 menyimpang pancing
@@ -11949,7 +11949,7 @@ lahap mana
 lahap murloc
 lahap air
 lahap angin
-
+dilahap
 devoured oleh nyala
 devourer's perut
 melahap merayap
@@ -11959,7 +11959,7 @@ melahap kabut
 melahap wabah
 devout iman
 dew dari abadi pagi
-
+cekatan
 dgk tali placeholder
 
 
@@ -11967,7 +11967,7 @@ diabolic obat
 diagnostic urutan
 diagonal luncur
 diagonal luncur efek
-
+dialog
 
 
 
@@ -11983,11 +11983,11 @@ berlian tanda
 berlian cincin
 berlian jiwa
 berlian-potong refractor lingkup
-
+diare
 kontol
 kontolkepala
-
-
+mendikte
+kediktatoran
 melakukan
 melakukan siapa saja mati sana
 melakukan tidak
@@ -12011,7 +12011,7 @@ diemetradon lolong
 
 
 
-
+selisih
 berbeda
 Pendekatan berbeda
 berbeda energi
@@ -12071,19 +12071,19 @@ dimensional ripper - area 52
 
 dimensional sedot
 dimensius memberi makan
-
+berkurang
 diminish kekuatan
 diminish jiwa
 diminsh kekuatan
 diminutive kepompong
 dinah boneka mantra
 dingy penyihir topi
-
+makan malam
 dinner waktu
 dino bentuk
 dino daging kredit
 dino-memperbaiki
-
+diplomasi
 diplomatic kekebalan
 parah binatang
 parah binatang fokus pengemudi
@@ -12102,7 +12102,7 @@ direbrew serbuan
 direbrew's lucuti
 direct kerusakan
 arah
-
+petunjuk arah
 Sutradara
 direhorn serbuan
 direhorn serbuan dampak
@@ -12110,7 +12110,7 @@ direhorn samaran
 direhorn pasif
 direhorn pasif efek
 direhorn runt
-
+ratapan
 
 dirk's rememberin' racun
 kotoran
@@ -12151,11 +12151,11 @@ melumpuhkan dampak
 melumpuhkan racun
 melumpuhkan transporter misi kredit
 Kekurangan
-
+tidak setuju
 disallow iblis lingkaran panggil
 
-
-
+kecewa
+mengecewakan
 lucuti
 lucuti bom bot
 lucuti duration pengurangan
@@ -12165,7 +12165,7 @@ lucuti diri
 lucuti perisai uji
 lucuti uji
 lucuti jebakan
-
+dilucuti
 disarming kobaran
 disarming amarah
 disarming amarah efek
@@ -12180,27 +12180,27 @@ disciple dari elune tak terlihat q1
 disciplinary aksi
 disciplinary tongkat
 disiplin
-
+berdisiplin
 disciplined penyihir
 disciplined kekuatan
 disciplines excluded aura
 disciplining tongkat
 disco bola
 discolored penyembuhan ramuan
-
+membingungkan
 discombobulator sinar
 Terputus
 terputus
 terputus lagi
 terputus dari server
-
+perselisihan
 discordant lonjakan visual
 diskon
 Menemukan
 
 discreet sihir
 
-
+penghinaan
 penyakit
 penyakit napas
 penyakit buffet
@@ -12219,17 +12219,17 @@ penyakit applied
 penyakit jatuh
 penyakit jatuh mati
 disembodied jormungar bunuh kredit
-
+melebur pesona
 disenchant visual
 
-
-
-
+melepaskan diri
+penguraian
+tidak puas
 disgruntled kemarahan
 samaran
 
-
-
+jijik
+merasa jijik
 menjijikkan
 menjijikkan oozeling
 menjijikkan spora
@@ -12238,19 +12238,19 @@ disheartening pukulan iii
 disheartening pukulan iv
 disheartening pukulan v
 disheartening tawa
-
-
-
+tercela
+kecewa berat
+disintegrasi
 disintegration sinar
 disintegration sinar prarapal
 disintegration laser
-
-
+pemisahan
+tidak suka
 bongkar
 dismantle baju besi
 dismantled baju besi
-
-
+memutilasi
+memotong-motong
 dismembering mayat
 bubarkan
 bubarkan gargoyle
@@ -12274,8 +12274,8 @@ dismounting ledakan
 dismounting pukulan
 dismounting tembakan
 dismounting menukik
-
-
+mendisorientasi
+kehilangan arah
 disorienting aum
 disorienting jerit
 disorienting hancurkan
@@ -12300,14 +12300,14 @@ hilangkan jebakan
 dispell darahgigi
 dispelling analisis
 
-
+membubarkan
 disperse neutralizing agen
-
+menyebar keluar
 penyebaran
 penyebaran bom visual
 penyebaran lari cepat
 penyebaran visual
-
+menggeser
 displace akar
 displaced energi
 perpindahan
@@ -12338,9 +12338,9 @@ disrupting artefak
 gangguan
 gangguan sinar
 disruptor ledakan
-
-
-
+disertasi
+menghilang perlahan
+disipasi
 dissolve baju besi
 dissolve bijih
 dissonance lapangan
@@ -12424,12 +12424,12 @@ menyelam sapu
 
 divining gulungan mantra
 divining kesurupan
+keilahian
+divisi
+perpecahan
+perceraian
 
-
-
-
-
-
+pening
 dizzying kabut
 dizzying kabut kosmetik
 
@@ -12491,7 +12491,7 @@ docks panji netral klik
 docks penjaga titik pelacak aura
 dokter
 
-
+dokumenter
 hindar
 hindar belakang
 hindar serbuan
@@ -12538,10 +12538,10 @@ melakukan harian
 dojani eel sengat
 boneka
 Lumba-lumba
-
+menjinakkan
 dominasi
 dominasi ofensif besar pujian
-
+dominan
 dominant pikiran
 kuasai
 kuasai makhluk
@@ -12549,7 +12549,7 @@ kuasai iblis
 kuasai hebat hiu - triggered
 kuasai pikiran
 kuasai pikiran perlindungan
-
+didominasi
 dominated pandaren kebebasan kredit
 dominating pukulan
 dominasi
@@ -26428,4 +26428,7702 @@ setiaptubuh
 
 nyonya
 
+
+bekas
+pernah
+
+
+
+
+kasus
+termasuk
+
+pekerjaan
+layanan
+menggunakan
+
+kursus
+paling sedikit
+berarti
+berita
+
+yang lain
+sosial
+fakta
+tunggal
+
+
+
+masa lalu
+
+
+apakah
+lebih lanjut
+
+seni
+tersedia
+mantan
+anak-anak
+
+saat ini
+
+
+diri
+siswa
+kata-kata
+papan
+biaya
+
+
+poin
+
+istilah
+tanggal
+situs
+menyertakan
+orang tua
+
+terjadi
+pribadi
+keamanan
+pasangan
+
+
+
+
+hak
+
+pemandangan
+desain
+kayaknya
+minat
+lebih lama
+layak
+
+
+
+menyediakan
+
+hubungan
+sumber
+nilai
+resmi
+
+
+gambar
+
+
+berbagai
+memimpin
+lebih rendah
+kualitas
+terlibat
+bahasa
+
+terkait
+ketentuan
+lahir
+memutuskan
+dianggap
+
+
+asing
+ras
+
+
+
+
+sosok
+
+
+
+sukses
+
+cara
+dibuat
+mengikuti
+profesional
+dirilis
+risiko
+
+kartu
+
+
+persen
+
+lurus
+mengunjungi
+diizinkan
+penggemar
+pertumbuhan
+
+tanggapan
+spesifik
+standar
+terbatas
+diperlukan
+dihabiskan
+
+menonton
+
+perbedaan
+
+tekanan
+teks
+perempuan
+individu
+terkemuka
+mil
+
+wilayah
+
+jenis
+di seluruh
+tur
+di luar
+kondisi
+pasukan
+
+signifikan
+favorit
+level
+manajer
+foto
+diposting
+keselamatan
+kedengarannya
+
+mengumumkan
+
+koleksi
+melanjutkan
+biayanya
+dirancang
+diharapkan
+
+
+terutama
+cocok
+umumnya
+
+
+tertarik
+hakim
+
+bahan
+bernama
+
+produk
+biasa
+
+pekerja
+fitur
+
+
+mayoritas
+maksudnya
+pembukaan
+pendapat
+fisik
+mencapai
+terbesar
+alasan
+akhir pekan
+
+dibandingkan
+usaha
+berakhir
+fans
+bayangkan
+dampak
+kurangnya
+terbaru
+
+lebih tua
+lulus
+foto-foto
+kegiatan
+kompetisi
+langsung
+
+meningkat
+keberuntungan
+
+sumber daya
+
+
+secara langsung
+mengemudi
+
+
+mesin
+memperhatikan
+perencanaan
+ditunjukkan
+dasar
+
+
+
+
+memegang
+laki-laki
+kenyataan
+
+
+
+
+
+menunjukkan
+
+
+arti
+
+aktivitas
+aplikasi
+
+
+
+tertinggi
+terletak
+ditawarkan
+menaruh
+detik
+
+berjalan
+pertukaran
+
+ditempatkan
+perlindungan
+
+
+kerajaan
+ditandatangani
+
+memakai
+
+
+
+menyimpan
+
+dinaikkan
+solusi
+
+
+
+
+
+disebutkan
+kebanyakan
+pemilik
+
+sebelumnya
+menyadari
+tetap
+
+
+pandangan
+bertindak
+
+generasi
+
+profil
+
+kursi
+tampaknya
+pemahaman
+agen
+otoritas
+
+memori
+
+melayani
+persediaan
+
+
+metode
+
+
+pengguna
+liar
+
+berlanjut
+terhebat
+memang
+
+mencegah
+dihapus
+sampai
+
+
+pelanggan
+
+menghasilkan
+menembak
+
+latar belakang
+
+
+salinan
+sayang
+
+upaya
+tuan rumah
+membuktikan
+ribuan
+unit
+keseimbangan
+
+mengubah
+rekan
+
+permintaan
+
+kecantikan
+percakapan
+
+yang ada
+
+
+menaikkan
+tanggung jawab
+
+menyarankan
+
+merawat
+variasi
+
+cedera
+penawaran
+memesan
+
+referensi
+
+penonton
+lebih dekat
+inti
+jujur
+kebohongan
+menyebutkan
+
+
+
+stres
+
+
+
+
+
+
+
+
+sepasang
+potongan
+sesi
+
+
+bersedia
+kecelakaan
+alternatif
+
+kapasitas
+diskusi
+
+
+
+campur
+opsi
+
+
+menghabiskan
+mendukung
+dirawat
+berbelok
+kerumunan
+elemen
+diisi
+dimaksudkan
+
+
+setelan
+perilaku
+
+
+
+
+terdaftar
+
+awalnya
+direncanakan
+set
+
+lebih muda
+
+gabungan
+berisi
+
+
+
+dipilih
+dibagikan
+terjebak
+disarankan
+didukung
+diajarkan
+menambahkan
+memungkinkan
+diterapkan
+dikonfirmasi
+
+
+berharap
+berbohong
+kolam
+di-pull
+rute
+disimpan
+menguji
+
+
+
+kekhawatiran
+berkembang
+senapan
+lubang
+
+
+
+mendengarkan
+maks
+kawanan
+direkam
+relatif
+berbagi
+berkomitmen
+kepercayaan diri
+pukulan
+identitas
+petunjuk
+mengukur
+
+para pemilik
+postingan
+terungkap
+membagi
+
+terdampak
+disetujui
+mengklaim
+mengingat
+diperpanjang
+faktor
+
+
+lampu
+jutaan
+campuran
+dengan benar
+dikurangi
+persyaratan
+mengamankan
+selain itu
+menyalahkan
+dikumpulkan
+menentukan
+tampilan
+contoh
+dipecat
+diidentifikasi
+diluncurkan
+
+
+melewati
+
+tersisa
+mencetak
+
+visi
+kapan pun
+khawatir
+mengizinkan
+dimulai
+krisis
+
+
+
+momen
+seberang
+
+tetap tinggal
+
+
+perjuangan
+tema
+biasanya
+biasa saja
+
+terpilih
+kombinasi
+
+memotong
+keinginan
+
+
+ratusan
+
+sebagian besar
+tertawa
+dengan sempurna
+merekomendasikan
+dirujuk
+
+
+tidak mampu
+
+sayap
+
+menangani
+disutradarai
+hiburan
+
+
+menggantung
+
+
+maksimum
+menawarkan
+
+pengembalian
+baris
+saham
+tiket
+ke samping
+
+pukulan keras
+ikatan
+dikendalikan
+
+pengiriman
+pantas
+perangkat
+
+menikmati
+menjelaskan
+
+pertandingan
+
+
+
+mendaftar
+menabung
+bernyanyi
+alat
+peringatan
+
+dekade
+
+bantuan kecil
+tamu
+surga
+alur cerita
+kemungkinan
+
+mewakili
+ulasan
+
+mencari-cari
+kalimat
+
+terlatih
+sekumpulan
+
+
+biasanya sih
+
+
+permanen
+kesenangan
+
+penyimpanan
+cenderung
+ketat
+pada akhirnya
+tidak seperti
+tombol
+
+menangis
+
+
+ahli
+
+anugerah
+semoga
+mengidentifikasi
+pentingnya
+meletakkan
+yang terakhir
+objek
+mitra
+tampil
+perspektif
+mempromosikan
+kamar
+parah
+mengira
+korban
+para korban
+
+menghadiri
+memilih
+kedalaman
+mendapatkan
+keberadaan
+
+ekspresi
+
+
+asal
+praktik
+kelegaan
+diganti
+perlawanan
+
+agak
+
+
+
+diperbarui
+diperiksa
+konstan
+
+
+didorong
+kekaisaran
+
+
+insiden
+
+
+cetak
+
+menolak
+melaporkan
+
+secara signifikan
+secara luas
+
+
+
+luas
+dengan cermat
+terus-menerus
+kontes
+
+tergantung pada
+digambar
+
+
+membiarkan
+secara resmi
+porsi
+mentah
+
+diwakili
+sampel
+
+
+
+tidak diketahui
+bertanya-tanya
+terlampir
+diserang
+otomatis
+singkat
+
+dekade ini
+
+para ahli
+mengungkapkan
+fantasi
+
+pengenalan
+mengenali
+dikenali
+
+secara rutin
+
+
+bertahan hidup
+
+
+masa kecil
+perbandingan
+mencakup
+terperinci
+ongkos
+terluka
+
+musikal
+
+menentang
+terorganisir
+dilindungi
+
+kutipan
+pernyataan
+tersangka
+bersumpah
+
+dasi
+tren
+yard
+persetujuan
+
+
+mengandung
+
+setara
+
+didirikan
+fungsi
+menggantung di
+
+pulau
+mengangkat
+ditandai
+kenangan
+
+mengoperasikan
+balapan
+direkomendasikan
+menyingkirkan
+mandi
+
+putra
+tradisi
+
+
+
+mengakui
+
+secara efektif
+luas sekali
+menghadapi
+memperoleh
+berburu
+peningkatan
+
+
+didapat
+berjanji
+mengulang
+
+bau
+
+
+
+nada
+topik
+sangat luas
+pengunjung
+
+
+ada
+menuju ke
+melibatkan
+rapat
+
+praktis
+terutama sekali
+
+terlepas dari
+
+penyelamatan
+yang dihasilkan
+terburu-buru
+
+diuji
+trik
+
+grafik
+rumit
+konsekuensi
+dibagi
+sehari-hari
+
+bahaya
+bergabung
+pembunuh
+pelajaran
+
+penyayang
+
+
+usulan
+pengakuan
+bergulir
+
+situasi
+air mata
+diikat
+dituduh
+
+keyakinan
+
+pilihan-pilihan
+
+kontras
+
+menggambar
+di tempat lain
+membangun
+file
+pendiri
+bukit
+memukul
+meningkatkan
+
+longgar
+
+
+paket
+menunjuk
+proses
+
+pendukung
+
+ton
+asam
+
+
+
+klien
+
+menutupi
+penemuan
+dibahas
+mendorong
+menampilkan
+final
+
+rumus
+
+
+tidak bersalah
+kerugian
+
+
+operan
+
+memproduksi
+merujuk
+dijadwalkan
+diucapkan
+
+menderita
+
+jalan setapak
+
+
+negara bagian
+nasional
+bersatu
+pengadilan
+universitas
+internasional
+pengembangan
+
+
+
+politik
+pendidikan
+perguruan tinggi
+
+departemen
+seks
+militer
+kabupaten
+industri
+isu
+
+lebih tinggi
+kebijakan
+masyarakat
+ditambahkan
+medis
+
+produksi
+negara-negara
+
+manajemen
+
+
+properti
+ekonomi
+artikel
+teknologi
+situs web
+dewan
+keuangan
+
+karier
+diterbitkan
+
+
+distrik
+menteri
+
+budaya
+abad
+jaringan
+disediakan
+penjualan
+
+asosiasi
+ibu kota
+komite
+konferensi
+populasi
+
+stasiun
+pengobatan
+
+kampanye
+dijelaskan
+lowongan
+studi
+konstruksi
+pendapatan
+
+
+dikembangkan
+sekretaris
+
+tahunan
+kontrak
+
+administrasi
+kanker
+sipil
+stok
+komersial
+operasi
+organisasi
+
+komisi
+
+
+
+program
+
+laporan
+
+
+partai
+tanaman
+perjanjian
+bangsa
+tarif
+agensi
+sel
+
+narkoba
+eksekutif
+aula
+massa
+petugas
+operasional
+
+diproduksi
+lamaran
+wawancara
+
+
+
+religius
+spesies
+pidato
+
+
+
+
+
+merek
+sen
+
+perkebunan
+mode
+dana
+seksual
+
+karyawan
+yayasan
+
+
+
+proyek
+ketua
+edisi
+institut
+
+firma
+televisi
+dolar
+
+
+pemasaran
+
+
+konsep
+narkotika
+perumahan
+jurnal
+tenaga kerja
+kepemimpinan
+perangkat lunak
+kendaraan
+
+kriminal
+
+penyelidikan
+beroperasi
+dipresentasikan
+kekerasan
+pemuda
+
+majalah
+model
+agama
+
+dinyatakan
+guru
+
+teluk
+
+
+formulir
+dikeluarkan
+kedokteran
+nuklir
+pelabuhan
+kehadiran
+warga
+listrik
+
+diperkenalkan
+
+
+mengajar
+jendela
+
+
+iklim
+
+gubernur
+
+
+
+
+diusulkan
+pembelian
+wakil
+
+kencan
+memastikan
+lingkungan
+
+buruh
+
+pengacara
+
+gedung
+utang
+domestik
+bersejarah
+rumah tangga
+peluncuran
+asli
+agung
+survei
+
+
+
+tuduhan
+komunikasi
+ekspres
+dibentuk
+pejabat
+dilakukan
+
+transportasi
+urusan
+banding
+
+
+
+hibah
+
+ahli hukum
+
+
+relasi
+membutuhkan
+ilmiah
+tes
+pelecehan
+bisnis
+pemilu
+fasilitas
+
+sektor
+
+
+
+
+sifat
+
+tindakan
+
+
+
+konflik
+korporat
+debat
+distribusi
+dokumen
+
+
+penduduk
+
+
+truk
+
+pihak berwenang
+liputan
+
+pendanaan
+kementerian
+stadion
+
+
+
+bunuh diri
+
+
+pemungutan suara
+dinding
+alkohol
+majelis
+konservatif
+pasar
+sedang
+
+
+
+edukatif
+
+koran
+lukisan
+republik
+
+
+orang dewasa
+memengaruhi
+ditunjuk
+bersenjata
+keadaan
+
+
+
+
+pedesaan
+
+definisi
+kemerdekaan
+lembaga
+akademik
+akademi
+kimia
+indeks
+oposisi
+
+perwakilan
+skema
+
+
+aset
+kandidat
+konsumen
+ciptaan
+didefinisikan
+pengemudi
+
+eksklusif
+manufaktur
+personel
+perdana menteri
+revolusi
+karbon
+menyatakan
+
+
+elektronik
+pabrik
+
+legislasi
+
+kepribadian
+ritel
+
+
+periklanan
+
+kabel
+politisi
+seluruh dunia
+kelautan
+
+pon
+reformasi
+surya
+
+eksternal
+lisensi
+kepresidenan
+
+pengapalan
+merokok
+uap
+
+teater
+diadopsi
+kampus
+klinis
+klub
+
+berhak
+
+pinjaman
+plastik
+
+berumur
+konvensi
+
+pegawai
+
+bulanan
+
+peraturan
+ilmuwan
+
+pengarang
+kabinet
+batu bara
+
+kontemporer
+kritik
+
+diajukan
+secara historis
+inci
+juri
+olimpiade
+pemukiman
+dicari
+
+gitar
+kantor
+kemitraan
+
+persentase
+saku
+
+struktur
+gejala
+
+
+sirkuit
+pakaian
+
+layanan kesehatan
+
+
+keanggotaan
+provinsi
+dibeli
+
+
+
+ekstensi
+pinggul
+infrastruktur
+pemrosesan
+kereta api
+pemilih
+administratif
+amal
+direktur
+penegakan
+
+pemerintah
+
+
+
+
+fotografi
+protes
+publikasi
+
+perairan
+penyerangan
+kesadaran
+
+komponen
+beton
+mendalam
+harapan
+paparan
+ditampilkan
+jaminan
+kebahagiaan
+hati
+
+
+letnan
+
+gairah
+memetik
+
+prosedur
+
+
+pensiun
+
+tabungan
+diselesaikan
+lajang
+
+selotip
+berkunjung
+upah
+
+jalan raya
+
+pemukulan
+blok
+memeriksa
+komisaris
+komitmen
+
+
+kejahatan
+adat
+ditolak
+meja
+
+episode
+
+lahan
+
+horor
+
+terkunci
+telanjang
+orang-orang
+
+polos
+
+
+
+
+romantis
+
+
+tahap
+strategis
+kesejahteraan
+
+
+setelahnya
+arsitektur
+dicoba
+atas nama
+pusat-pusat
+upacara
+komik
+polisi
+pemotongan
+desainer
+berpakaian
+elektrik
+dipekerjakan
+
+memasuki
+
+mengharapkan
+
+
+menyerahkan
+perburuan
+industri-industri
+
+
+
+bahasa-bahasa
+
+baru saja
+
+berpartisipasi
+prinsip
+rasis
+
+seksi
+memecahkan
+
+
+
+biro
+kolonel
+kenyamanan
+
+retakan
+dek
+tuntutan
+
+
+
+
+inspirasi
+institusi
+raja-raja
+belakangan ini
+terendah
+tugu peringatan
+minoritas
+
+pola
+
+rel
+pembaca
+santo
+mencuri
+dicuri
+
+judul
+naik turun
+
+dikubur
+
+kesimpulan
+
+yakin
+
+menggambarkan
+pusat kota
+terlupakan
+seterusnya
+dewa-dewa
+menyewa
+melompat
+terpasang
+pendaratan
+lapisan
+mengelola
+perawat
+
+organik
+kepemilikan
+peserta
+puisi
+panci
+dicetak
+mengingat kembali
+
+demi
+lembar
+menandatangani
+
+
+dilempar
+di luar negeri
+ditugaskan
+rekan kerja
+berasumsi
+mengganggu
+siaran
+warga negara
+pembersihan
+bersaing
+terdiri
+
+berkontribusi
+kriket
+kritikus
+
+
+mengetahui
+persahabatan
+penanganan
+
+
+seumur hidup
+cairan
+riasan
+narasi
+diamati
+sesekali
+wajan
+
+berpotensi
+pengurangan
+mencerminkan
+peneliti
+
+ilmu-ilmu
+
+
+konyol
+selanjutnya
+kota-kota kecil
+terjemahan
+
+amandemen
+
+uskup
+
+
+menghubungkan
+desain-desain
+
+eksperimen
+betina
+temuan
+
+
+pemberian
+semakin
+
+jurnalis
+
+
+dipelihara
+penggilingan
+
+
+penumpang
+kepemilikan barang
+
+
+regulasi
+
+batu-batu
+berbentuk
+
+gaya
+mata pelajaran
+payah
+
+sah
+pertanian
+diduga
+band
+perdagangan
+
+sungai kecil
+emosi
+pameran
+penipuan
+pemakaman
+madu
+
+kait
+imigran
+
+instruksi
+memperkenalkan
+
+warisan
+
+tahanan
+pemrograman
+penerbitan
+menyesal
+
+mengingatkan
+resor
+
+membalikkan
+rutinitas
+seram
+menetap
+dosa
+ringkasan
+kelangsungan hidup
+bangsal
+ombak
+berargumen
+tertidur
+
+
+
+
+mantel
+komprehensif
+
+
+penyakit-penyakit
+dok
+
+frekuensi
+
+
+warisan budaya
+inisiatif
+
+lanskap
+logika
+
+privasi
+
+
+mengurangi
+
+
+tempat tinggal
+
+mencetak gol
+
+
+dikelilingi
+terancam
+
+tabung
+universitas-universitas
+duta besar
+dianugerahi
+perbankan
+payudara
+menyimpulkan
+kapas
+menyeberangi
+lusin
+
+pengecualian
+memperluas
+mewah
+cantik sekali
+
+
+kesan
+
+masukan
+mengetuk
+kemewahan
+produsen
+
+dioperasikan
+dicat
+jajak pendapat
+lebih disukai
+diperingkat
+
+penghapusan
+pengulangan
+
+
+urutan
+meregangkan
+merobek
+teroris
+
+
+versi
+suara-suara
+
+ketidakhadiran
+agraris
+atlet
+
+
+
+banteng
+
+berkontribusi pada
+kontribusi
+sumbangan
+
+menyangkal
+layak mendapat
+kemudahan
+memperpanjang
+dihasilkan
+genetik
+kacamata
+terkesan
+
+investor
+
+
+menteri-menteri
+pemantauan
+
+para penumpang
+
+prinsip dasar
+produser
+progresif
+reli
+dengan cepat
+
+representasi
+restoran
+mengungkap
+
+
+toko-toko
+jumlah total
+ayunan
+ekor
+
+kembar
+mendatang
+veteran
+
+
+kolom
+
+kompensasi
+
+konservasi
+konstitusional
+penyeberangan
+kepadatan
+menjatuhkan
+tetes
+
+etnis
+pengeluaran
+armada
+asuh
+
+jenius
+
+bimbingan
+rumah sakit
+niat
+
+mekanis
+
+partisipasi
+periode
+
+mempersiapkan
+berpura-pura
+
+terbukti
+diminta
+
+
+satelit
+mengguncang
+
+bintik
+berjuang
+substansial
+remaja
+
+transmisi
+seragam
+
+iklan
+
+dor
+
+
+berabad-abad
+komunis
+keluhan
+
+
+keragaman
+
+malam sebelum
+fakultas
+petarung
+
+bersembunyi
+kemanusiaan
+inovasi
+alat musik
+berinvestasi
+legislatif
+daftar properti
+
+ibu-ibu
+dibunuh
+keperawatan
+diduduki
+sedang berlangsung
+
+
+
+rel kereta
+pendaftaran
+rilisan
+romansa
+
+
+
+ditangguhkan
+
+
+
+persidangan
+bawah tanah
+
+jalan-jalan
+
+pengumuman
+
+
+
+biologis
+
+kategori
+pemeriksaan
+cip
+mengenai
+
+
+mendefinisikan
+diskriminasi
+
+didistribusikan
+
+
+menjelajahi
+kebaikan
+lebih sedikit
+rekaman
+
+
+implementasi
+menyelidiki
+laboratorium
+sastra
+penuh sesak
+
+pujian
+
+pembatasan
+roket
+merusak
+
+budak
+stabilitas
+
+simbol
+
+
+pembaruan
+dilihat
+perselingkuhan
+
+kalender
+
+kolektif
+
+kerja sama
+lebih dalam
+
+mengedit
+ekuitas
+
+
+menyelesaikan
+kekayaan
+
+perangkat keras
+intelektual
+keterlibatan
+
+sebagian
+petisi
+frasa
+secara fisik
+melindungi
+rasial
+dinilai
+rezim
+
+ronde
+memerintah
+saus
+
+demikian pula
+perosotan
+
+KTT
+tenggorokan
+tersentuh
+kunjungan
+
+akuntansi
+
+binatang buas
+pengangkut
+selebriti
+sertifikat
+dikutip
+tanah liat
+pelatihan
+kolega
+dibangun
+bawaan
+berasal
+
+menyeret
+terdidik
+memenuhi syarat
+pernah ada
+pengikut
+orang bodoh
+
+waralaba
+didanai
+perabot
+
+dijamin
+terintegrasi
+cerdas
+
+wartawan
+gaya hidup
+pencahayaan
+
+mal
+luar negeri
+pertunjukan
+rekomendasi
+
+mengandalkan
+istimewa
+
+putusan
+pengorbanan
+satu-satunya
+
+
+kisah
+target
+
+
+relawan
+mengenakan
+penyembahan
+
+
+
+
+pernapasan
+karakteristik
+kolaborasi
+
+pertimbangan
+menghitung
+menciptakan
+krusial
+putri
+
+drive
+
+dilengkapi
+diperluas
+eksperimental
+bola dunia
+
+
+sorotan
+
+
+
+
+fotografer
+
+pencegahan
+percetakan
+
+secara publik
+pompa
+diulang
+
+
+
+
+terpeleset
+
+
+spesialis
+
+mengirimkan
+ketuk
+
+sukarelawan
+dapat diterima
+
+obligasi
+
+disusun
+korps
+
+
+sengketa
+penghasilan
+penyuntingan
+dieksekusi
+
+
+kebun
+
+diabaikan
+perbaikan
+investasi
+
+
+mekanisme
+
+paralel
+lorong
+
+psikologis
+
+radiasi
+berukuran
+
+
+
+
+bepergian
+mengobati
+melodi
+utilitas
+
+ganja
+di mana pun
+akuisisi
+ditujukan
+
+
+perbatasan
+
+
+
+klip
+
+
+
+konspirasi
+kontroversi
+meyakinkan
+menghilang
+
+
+federasi
+fiskal
+wali
+tunawisma
+instrumen
+intervensi
+kekasih
+arus utama
+
+
+saling
+
+pelanggaran
+lisan
+
+
+
+pengungsi
+menghapus
+menanggapi
+
+cakupan
+segmen
+spektrum
+teror
+
+
+usang
+ditemani
+
+membidik
+pendekatan
+
+
+kepercayaan
+
+
+bata
+
+cukup besar
+konvensional
+
+
+kaisar
+pemberi kerja
+
+memaafkan
+
+garasi
+pedoman
+ditangani
+diselenggarakan
+
+inspektur
+
+dimuat
+mempertahankan
+diukur
+namun demikian
+surat kabar
+
+oksigen
+bubuk
+bertenaga
+
+
+rasisme
+peringkat
+pulih
+
+sekrup
+tempat berlindung
+tanda tangan
+lebih cepat
+pemogokan
+
+jas
+
+pelacakan
+penghormatan
+bervariasi
+tempat acara
+
+sumur
+
+aborsi
+menerapkan
+
+
+
+luka bakar
+dirayakan
+secara konsisten
+hak cipta
+
+demokrat
+
+
+beragam
+surel
+secara eksklusif
+ekspor
+tercepat
+dahulu
+fungsional
+kebiasaan
+
+terisolasi
+
+mendarat
+
+dimodifikasi
+kotamadya
+angkatan laut
+tetangga
+mulia
+tertua
+popularitas
+
+
+berhubungan
+
+sekuritas
+
+pengeras suara
+mata air
+mata-mata
+saran
+dipasok
+suspensi
+terorisme
+kas negara
+terowongan
+serikat pekerja
+surat perintah
+lebih luas
+secara aktif
+berlaku
+
+
+
+
+beban
+
+bersertifikat
+piagam
+warga sipil
+koalisi
+mengeluh
+
+kontroversial
+
+secara berbeda
+membahas
+
+
+
+
+pembawa acara
+
+seketika
+invasi
+melompat-lompat
+pembuat
+lawan
+luar ruangan
+palem
+
+
+
+
+
+resepsi
+
+ditinjau
+
+karet
+diamankan
+
+
+gudang
+
+
+zat
+
+sindrom
+
+
+
+penggunaan
+
+tidak sengaja
+terjangkau
+amatir
+
+bantalan
+ketukan
+tempat sampah
+secara singkat
+kanal
+lebih murah
+
+hak asuh
+
+didemonstrasikan
+pengembang
+perkembangan
+
+
+majikan
+
+
+tampan
+
+hotel
+imajinasi
+integrasi
+integritas
+interpretasi
+
+muatan
+terpanjang
+
+motivasi
+
+
+izin
+piring
+potret
+produktif
+
+
+dengan aman
+kemeja
+lebih pendek
+
+sosialis
+ditargetkan
+ketegangan
+
+menyentuh
+transaksi
+liku-liku
+pengangguran
+persatuan
+pemirsa
+
+
+pembela
+
+
+dipukuli
+tertiup
+
+
+keripik
+klinik
+terdekat
+
+berkelanjutan
+dikonversi
+
+pencipta
+
+kriteria
+detektif
+kesulitan
+disabilitas
+hidangan
+bebek
+evaluasi
+kelebihan
+pagar
+pejuang
+
+memaksa
+membentuk
+secara bertahap
+
+menyoroti
+pemegang
+tudung
+digantung
+identik
+
+
+secara legal
+
+
+jantan
+pabrikan
+meter
+paku
+negosiasi
+
+
+
+babak playoff
+penyair
+
+berkaitan
+berulang kali
+berguling
+
+wastafel
+perbudakan
+patah
+
+
+
+
+transformasi
+
+kaya raya
+
+bertiup
+
+menangkap
+kronis
+berkomunikasi
+dihukum
+
+
+mendemonstrasikan
+
+
+
+diberhentikan
+
+dosis
+
+
+membalik
+dermawan
+
+tergabung
+dipengaruhi
+
+
+setia
+
+secara mental
+
+
+
+
+
+
+
+hak istimewa
+
+
+
+
+salam
+kerabat
+semata-mata
+melangkah
+mencolok
+
+
+
+tepercaya
+
+vila
+volume
+
+nirkabel
+
+membungkus
+mengadopsi
+maskapai
+
+
+sepatu bot
+
+duit
+massal
+kamp
+kargo
+sensus
+pesisir
+berwarna
+
+kongres
+
+
+
+
+
+
+
+penekanan
+etika
+kegembiraan
+penjelajahan
+syuting
+grafis
+
+wawasan
+diinvestasikan
+
+
+saraf
+operator
+dalam semalam
+
+
+pai
+
+
+
+
+melestarikan
+
+
+
+berkisar
+
+menerima
+
+
+
+
+
+
+
+
+
+mengancam
+tembakau
+jejak
+
+terbuang
+tersebar luas
+menerima dengan
+dapat diakses
+
+menasihati
+penasihat
+animasi
+
+ruang bawah tanah
+pangkalan
+
+
+membatalkan
+karpet
+langit-langit
+ceri
+klasifikasi
+
+
+senyawa
+
+berturut-turut
+
+kostum
+setia sepenuhnya
+
+tak berujung
+melarikan diri
+
+injil
+biji-bijian
+kisi
+
+pemanas
+identifikasi
+lutut
+pangkuan
+
+
+
+
+
+
+dinominasikan
+ek
+parlementer
+paten
+persepsi
+
+
+proses hukum
+
+dipesan
+memulihkan
+
+saingan
+pelari
+sayangnya
+signifikansi
+
+sabun
+semprotan
+
+
+struktural
+
+tropis
+tidak perlu
+antik
+memperingatkan
+hektar
+diadaptasi
+adopsi
+anonim
+mendekati
+artistik
+
+
+
+tercinta
+memberkati
+
+bahan kimia
+kolonial
+
+kepatuhan
+
+mengendalikan
+
+sofa
+bendungan
+saus salad
+berkembang luas
+kebakaran
+tata bahasa
+bergambar
+
+selai
+
+
+lensa
+berlisensi
+kesetiaan
+magnetis
+
+monster
+misterius
+gagasan
+parsial
+menempatkan
+
+refleksi
+
+
+revolusioner
+skandal
+bersinar
+pengawasan
+taktik
+kesaksian
+cuitan
+mendasari
+
+penerimaan
+
+
+setiap tahun
+minta maaf
+dihargai
+mendekat
+
+pembeli
+kasino
+tangga lagu
+
+
+penasihat hukum
+makhluk hidup
+mematikan
+
+diinginkan
+merangkul
+
+
+
+pria terhormat
+menjadi tuan rumah
+ikon
+dikenakan
+pribumi
+tak terbatas
+pemasangan
+
+
+
+menendang
+
+badan legislatif
+
+
+maraton
+
+
+
+dirasakan
+
+
+
+pendahuluan
+pemutaran perdana
+
+
+realistis
+
+
+berbatu
+orang suci
+kepuasan
+menggaruk
+naungan
+seprai
+
+pemalu
+kapan-kapan
+
+
+secara ketat
+sinar matahari
+
+
+
+vokal
+
+hasil panen
+berprestasi
+penerimaan masuk
+
+
+
+
+
+ternak
+ruang kelas
+
+
+
+
+lansia
+menghilangkan
+
+
+
+memberi tahu
+
+
+matematika
+berpikiran
+
+
+portofolio
+produktivitas
+protokol
+
+mengganti
+tanggung jawab tugas
+penyaringan
+tersenyum
+tenggara
+
+
+
+
+mengatasi
+
+linimasa
+penyiksaan
+diperdagangkan
+
+
+sayuran
+vertikal
+
+dompet
+lokakarya
+dibungkus
+di atas kapal
+abstrak
+aksen
+kecanduan
+
+terjaga
+
+mengikat
+
+lahan bersama
+kaum konservatif
+
+
+kurva
+
+bersantap
+
+durasi
+menggembirakan
+peternakan
+
+gen
+
+ketinggian
+tanduk
+
+inspeksi
+memasang
+
+intensitas
+inventaris
+diselidiki
+undangan
+yudisial
+membenarkan
+danau
+ramping
+perpustakaan
+rudal
+
+barat laut
+
+
+sebaya
+tumpukan
+steker
+
+merilis
+
+direvisi
+
+
+menatap
+
+
+orang asing
+
+beralih
+tato
+remaja belasan
+
+tragedi
+
+kebun binatang
+kesesuaian
+
+aktivis
+para aktivis
+
+
+
+ketersediaan
+membengkokkan
+
+pelanggaran kontrak
+kabin
+kandang
+kanselir
+
+lemari
+
+
+konsultan
+
+kesopanan
+
+menuntut
+cakram
+
+puluhan
+kedutaan
+
+mempesona
+pembiayaan
+
+memperoleh keuntungan
+tuan-tuan
+
+helikopter
+
+terinfeksi
+bersemangat
+
+kaum liberal
+wajib
+
+
+belaka
+lumpur
+pengamatan
+
+berutang
+
+fenomena
+
+prospek
+
+penyedia
+penerbit
+dilaporkan
+
+
+
+perpisahan
+secara seksual
+
+ahli bedah
+pencurian
+katup
+pencucian
+bersebelahan
+
+
+Arab
+atletis
+berwenang
+
+meniup
+Karibia
+pendakian
+koloni
+
+kue kering
+kurikulum
+
+
+
+pemilihan
+entitas
+berlebihan
+
+feminis
+
+
+perhiasan
+jurnalisme
+linier
+
+berorientasi
+
+
+diprediksi
+ditekan
+
+
+pengejaran
+tercermin
+pengingat
+dipulihkan
+
+punggung bukit
+cendekiawan
+disegel
+terdengar
+aliran sungai
+terkuat
+
+suku
+variabel
+zaman Victoria
+mengkhawatirkan
+
+kartu as
+disesuaikan
+bergantian
+
+karya seni
+
+
+kebangkrutan
+kanon
+
+
+
+
+kognitif
+pesaing
+
+
+bek
+
+diplomatik
+
+
+tajuk rencana
+
+menghibur
+mendirikan
+
+cengkeraman
+segenggam
+dengan gembira
+harmoni
+hibrida
+
+
+tahan lama
+secara lokal
+pencampuran
+molekuler
+
+zaman sekarang
+secara terbuka
+ikhtisar
+
+Palestina
+paroki
+
+
+pembuat tembikar
+preferensi
+menjanjikan
+proporsi
+
+
+dihormati
+restorasi
+egois
+sersan
+sutra
+perangko
+
+
+membuang-buang
+
+larik
+dibantu
+punggung
+
+bilik
+
+
+
+
+kewarganegaraan
+
+
+konsensus
+deklarasi
+
+
+
+
+
+
+
+
+buah ara
+
+dengan tulus
+tersulit
+Belanda
+kelaparan
+implikasi
+impor
+inovatif
+yurisdiksi
+
+
+diangkat
+paru-paru
+serasi
+perkasa
+moneter
+novel
+nutrisi
+bijih
+hasil akhir
+pinus
+
+dengan buruk
+berpose
+menuangkan
+protein
+penyedia layanan
+menerbitkan
+
+
+terselesaikan
+
+
+
+senator
+
+barat daya
+studio
+penyintas
+
+berjudul
+
+
+dicuci
+jam tangan
+
+
+
+ditantang
+rokok
+terdiri dari
+kultus
+produk susu
+sayangku
+mengantarkan
+menghancurkan
+buku harian
+paling awal
+
+entri
+
+berevolusi
+
+memperbaiki
+
+tata kelola
+dipanaskan
+yang lebih penting
+
+dalam ruangan
+berpengaruh
+berniat
+celana jin
+jet
+berlangsung
+gugatan
+kebocoran
+pemantik
+sebutan
+
+musisi
+
+
+mencegah terjadi
+penerima
+
+kerusuhan
+lebih aman
+
+dijatuhi hukuman
+pelayan
+tengkorak
+
+patung
+penyerahan
+
+
+secara menyeluruh
+perawatan
+mencuit
+vakum
+
+diakui
+
+
+
+diantisipasi
+menyetujui
+arsitek
+cekungan
+bermanfaat
+
+pembiakan
+pengantin wanita
+kuncup
+kepala pelayan
+
+
+anak ayam
+kola
+sebanding
+kontraktor
+
+
+
+
+
+
+dinamika
+
+esai
+
+
+
+para ayah
+berfokus
+melipat
+orang aneh
+perjudian
+dengan lembut
+
+pusat penghubung
+tak terelakkan
+
+label
+
+
+tata letak
+berjajar
+pondok
+para bangsawan
+jasa
+mikro
+
+terobsesi
+
+partikel
+
+
+secara permanen
+hewan peliharaan
+
+memprediksi
+menyajikan
+para presiden
+mendesak
+cetakan
+
+
+pemberontak
+
+secara terpisah
+gemetar
+
+
+dibintangi
+
+
+selera
+
+tol
+
+tragis
+
+di bawahnya
+varian
+
+
+
+
+janda
+istri-istri
+
+
+
+sama sekali
+
+menilai
+asumsi
+
+menghindari
+sedang menghindari
+keranjang
+janggut
+
+
+menawan
+
+berkomentar
+komputasi
+berkonsentrasi
+
+
+
+emisi
+etis
+keunggulan
+
+dengan bebas
+buah-buahan
+meraih
+dibayangkan
+
+tendangan
+
+
+matriks
+
+
+sepeda motor
+
+dengan baik
+nominasi
+terkenal
+kewajiban
+optik
+
+picik
+
+dilestarikan
+
+
+penerbit-penerbit
+kuantitas
+kuantum
+para pemberontak
+
+alang-alang
+pemerintahan
+
+dipertahankan
+
+menyelamatkan
+memindai
+menakuti
+
+celana pendek
+rentang
+terspesialisasi
+pengajuan
+
+wasiat
+jari kaki
+atasan
+luar biasa besar
+
+
+akomodasi
+
+konon
+ambulans
+
+surat suara
+
+
+
+sebatang rokok
+ringkas
+
+konsultasi
+pendinginan
+
+defisit
+
+demonstrasi
+terdeteksi
+disumbangkan
+
+tetua
+ditemui
+
+serat
+difilmkan
+bahan makanan
+dipandu
+
+
+lebih bahagia
+tumit
+lambung kapal
+secara mandiri
+indikasi
+bersikeras
+intensif
+interaktif
+intim
+cucian
+
+bela diri
+Nigeria
+timur laut
+mengamati
+pengemasan
+panel
+secara politik
+
+
+
+
+penuntutan
+
+denyut nadi
+pembelian barang
+
+para ratu
+rasional
+
+
+wahana
+
+
+ditentukan
+rentetan
+
+teknologis
+untuk sementara
+toleransi
+wisatawan
+secara tradisional
+
+
+tidak bahagia
+
+memadai
+
+permintaan maaf
+dikaitkan
+memohon
+rasa memiliki
+
+
+
+kuningan
+dengungan
+tanaman pangan
+
+
+didiagnosis
+
+dimensi
+mencelupkan
+meresahkan
+
+
+efektivitas
+tersingkir
+
+pengarsipan
+
+terus terang
+
+meretas
+kebencian
+
+berinteraksi
+menilai dari
+para ksatria
+keterbatasan
+baginda
+pengukuran
+ukuran-ukuran
+
+abad pertengahan
+mobilitas
+
+orientasi
+
+pil
+
+hasil penjualan
+
+
+tikus got
+
+ritme
+biadab
+
+menggoyang
+penembak
+saudara kandung
+suatu hari nanti
+canggih
+
+
+sikap tubuh
+statis
+suportif
+bedah
+
+pasang surut
+
+peperangan
+pemanasan
+
+menarik diri
+penarikan
+termuda
+penuaan
+maskapai penerbangan
+
+berpendapat
+
+otentik
+mundur ke belakang
+pirang
+
+serangga
+penggerebekan
+tanah lapang
+
+kerah
+mematuhi
+dihitung
+
+bercerai
+menyumbang
+
+dikeringkan
+gema
+editor
+secara emosional
+
+mengalami
+
+
+
+
+ketidaktahuan
+mengabaikan
+
+diinduksi
+menginspirasi
+menengah
+
+susunan pemain
+matematis
+
+kuku
+
+
+
+berlawanan
+asal-usul
+dokter-dokter
+jaringan pipa
+ditanam
+penetapan harga
+mempertanyakan
+rekreasi
+
+mengundurkan diri
+
+sketsa
+berbau
+dendam
+
+
+senar
+termal
+
+mentransformasi
+menyaksikan
+tempat kerja
+
+
+alien
+analis
+bahasa Arab
+arktik
+asis
+
+
+
+
+kapel
+
+mempertimbangkan
+wadah
+koboi
+
+dikerahkan
+
+
+
+
+esensi
+
+bulu
+panen
+judul berita
+
+
+
+rongsokan
+ginjal
+lobi
+
+
+sederhana
+motor
+navigasi
+paragraf
+semenanjung
+pil obat
+menguntungkan
+
+
+
+secara wajar
+
+sisanya
+
+
+disita
+sentimen
+pelayan-pelayan
+
+kaus kaki
+
+
+dengan demikian
+ambang batas
+ban
+kesukuan
+suku-suku
+bagasi
+ketidakpastian
+vampir
+
+vonis
+menampung
+sesuai dengan itu
+diubah
+lengkungan
+
+
+
+lencana
+
+penyiaran
+
+bus
+
+
+dibersihkan
+kompleksitas
+
+
+kontinental
+
+dengan sengaja
+
+kamus
+martabat
+dimensi ruang
+menyelam
+
+antusiasme
+
+persamaan
+mengekstrak
+
+kapal feri
+mengalir
+kulkas
+berfungsi
+pengukur
+lulusan
+usus
+
+ideologi
+
+inklusi
+
+serangga kecil
+instruktur
+isolasi
+penjaga gawang
+anak domba
+pembohong
+mesin-mesin
+rumah mewah
+merkuri
+yaitu
+
+
+
+
+rekan sebaya
+
+
+
+dipuji
+tempat usaha
+probabilitas
+diinterogasi
+menolak untuk
+pengunduran diri
+penunggang
+
+rak
+
+hidangan pembuka
+menempel
+berlangganan
+permukaan
+
+melelahkan
+
+transfer
+
+tegangan
+
+lebar
+
+aluminium
+
+
+
+
+
+
+
+rusa jantan
+
+peradaban
+
+kreativitas
+dealer
+
+sarang
+
+
+
+
+mengevaluasi
+
+
+
+
+menyisipkan
+minuman keras
+pijat
+dicocokkan
+kacau
+
+
+orkestra
+
+
+
+presisi
+pelestarian
+para pendeta
+secara pribadi
+
+
+kualifikasi
+penalaran
+
+mawar
+rumor
+berlayar
+
+
+
+semata
+giliran kerja
+terkecil
+khususnya
+
+simpati
+para remaja
+teoretis
+
+
+sisi baik
+
+
+
+sukarela
+gandum
+
+
+pergelangan tangan
+dianiaya
+akut
+laksamana
+berperilaku
+taruhan judi
+dagu
+kewargaan
+juru tulis
+
+cukup banyak
+menghubungi
+
+kudeta
+dikritik
+
+menurun
+dibela
+
+simpanan
+pengungkapan
+pembuangan
+khas
+didokumentasikan
+donasi
+diseret
+
+
+
+perusahaan-perusahaan
+
+
+dengan tegas
+tepung
+
+
+
+tidak langsung
+menginspirasi orang
+kelembagaan
+sementara waktu
+diwawancarai
+dengan ramah
+kebaikan hati
+bocor
+penduduk setempat
+lotre
+besaran
+
+mencatat
+organ
+stopkontak
+gerai
+parameter
+ikrar
+pengunjuk rasa
+
+publisitas
+
+
+kacau balau
+nuansa
+silikon
+irisan
+ejaan
+
+
+penyintas tunggal
+telegraf
+vaksin
+vinil
+
+keajaiban
+dengan akurat
+afiliasi
+suaka
+bengkok
+Brussel
+klausul
+gugus
+
+
+konsistensi
+silinder
+penari
+
+
+penyangkalan
+dermaga
+
+
+ekspedisi
+mengekspresikan
+membentang
+memfasilitasi
+
+prestasi
+fosil
+pendirian
+barang kiriman
+
+pemandu
+kejujuran
+tidak pantas
+
+
+suntikan
+
+
+gangguan sinyal
+antarnegara bagian
+
+kesukaan
+kawan-kawan
+Mediterania
+rapi
+bernegosiasi
+
+mengimbangi
+kesempurnaan
+
+bajak laut
+poster-poster
+berlatih
+berdoa
+wahana penjelajah
+
+diproyeksikan
+mengusulkan
+triwulanan
+
+menolak dengan
+rehabilitasi
+
+para penunggang
+
+rol
+berlayar dengan perahu
+
+tergelincir
+menyelinap
+
+pegal
+spekulasi
+curam
+jerami
+penerus
+menargetkan
+masalah-masalah
+vektor
+pelanggaran aturan
+menimbang
+apa pun juga
+
+akustik
+leluhur
+arsip lama
+atom
+kacang buncis
+benjolan
+
+kokain
+
+
+komplikasi
+
+
+
+perdebatan
+terdakwa
+keterlambatan
+
+dengan putus asa
+doktrin
+
+secara finansial
+manggung
+pelabuhan kecil
+
+hidrogen
+menyiratkan
+utuh
+asupan
+tidak relevan
+rahang
+kucing kecil
+halaman rumput
+
+
+keliru
+lonjong
+kasihan
+
+kuli angkut
+
+nabi
+teringat
+
+
+
+
+dibulatkan
+bergegas
+
+timbangan
+musiman
+
+
+bergeser
+
+
+berputar
+
+rekan setim
+sentuhan
+kotapraja
+telah bepergian
+terpelintir
+tulisan-tulisan
+ambar
+pergelangan kaki
+autisme
+
+
+miliaran
+
+perundungan
+kapitalisme
+kehati-hatian
+sertifikasi
+
+
+kompatibel
+
+dikecam
+konfigurasi
+
+argumen meyakinkan
+digabungkan
+rasa ingin tahu
+
+
+entitas-entitas
+
+
+beruntung
+fondasi
+
+geografis
+memahami
+
+insentif
+inklusif
+
+berciuman
+lajur
+
+kegilaan
+mandat
+berkesan
+
+kaum minoritas
+
+mengorganisir
+
+
+portabel
+
+secara acak
+peringkat-peringkat
+
+mengundurkan diri dari
+
+perampokan
+menggosok
+para pelari
+tersebar
+pramuka
+digeledah
+seksualitas
+berteriak-teriak
+tamparan
+steik
+suksesi
+pengawas
+kecurigaan
+menyapu
+taktis
+
+menyeluruh
+uang sekolah
+
+variabel-variabel
+
+grosir
+
+berafiliasi
+
+arsitektural
+artileri
+dirakit
+
+
+naik pesawat
+
+kanvas
+ngarai
+pipi
+melingkar
+sirkulasi
+
+pelawak
+
+
+terkonsentrasi
+hati nurani
+kotak pendingin
+tak terhitung
+kari
+almarhum
+dedikasi
+
+penahanan
+
+mempekerjakan
+menegakkan
+eksplisit
+secara eksplisit
+bermata
+
+terlarang
+
+infanteri
+
+
+
+diculik
+kuliah
+dengan ringan
+
+memelihara
+marmer
+maritim
+meleleh
+
+calon
+sumpah
+pelanggaran hukum
+kemasan
+patriot
+bajak laut tunggal
+kutub
+prediksi
+pratinjau
+diproses
+
+teka-teki
+rekonstruksi
+
+wahyu
+
+
+
+rok
+secara sosial
+
+lonjakan
+mengaduk
+
+secara substansial
+pinggiran kota
+kecenderungan
+jari-jari kaki
+
+
+perjalanan jauh
+
+
+pakaian dalam
+
+pinggang
+disambut
+kecerdikan
+bangkai kapal
+aksesori
+
+menarik hati
+janji-janji temu
+
+balet
+harga murah
+biner
+
+blog
+rem
+pengusaha
+
+welas asih
+dikoreksi
+koreksi
+sepupu-sepupu
+
+pemain bertahan
+
+depo
+kesusahan
+dokumentasi
+keraguan
+secara dramatis
+
+elegan
+lift
+
+alasan-alasan
+
+bentara
+
+berongga
+tanah air
+diimpor
+secara internasional
+mencium
+
+perizinan
+membatasi
+loker
+daratan utama
+penandaan
+utusan
+
+misil
+pensil
+filosofis
+pipa
+
+permohonan
+menghukum
+dompet wanita
+
+balasan
+retorika
+para rival
+bergegas-gegas
+keselamatan jiwa
+sanksi
+sekuler
+kepekaan
+berdaulat
+spesifikasi
+membelanjakan
+pasangan hidup
+penyelia
+sintetis
+
+menakutkan
+dilacak
+pedagang
+varietas
+bangun tidur
+
+
+penasihat ahli
+agregat
+anatomi
+
+pelamar-pelamar
+mobil penumpang
+semen
+catur
+mengutip
+koloni-koloni
+komposit
+
+dewan-dewan
+didekorasi
+delegasi
+bermimpi
+
+
+
+
+menebak
+permen karet
+hobi
+
+idola
+ilusi
+
+persimpangan
+
+lompatan
+menemukan lokasi
+kunci pintu
+
+
+pemodelan
+motif
+lingkungan sekitar
+berjejaring
+lebih baru
+
+
+bungkus
+
+meletus
+pos
+ramalan
+
+
+jaksa
+pemberontakan
+
+
+diselamatkan
+kokoh
+pemegang saham
+bersisi
+simulasi
+
+rempah
+memeras
+badai-badai
+
+
+tersapu
+medan
+
+bertema
+
+
+handuk
+
+
+tidak sadarkan diri
+bervariasi menurut
+kebajikan
+berharap agar
+
+ekar
+bandara-bandara
+amin
+
+otomotif
+
+mengemis
+bundel
+
+korban jiwa
+
+
+
+
+sapi-sapi
+tangisan
+
+lebih gelap
+
+
+memutar nomor
+direktori
+
+
+
+pengeboran
+eliminasi
+
+jahe
+
+penghentian
+pencitraan
+tersirat
+membuat terkesan
+ketidakmampuan
+stoples
+litigasi
+
+barang dagangan
+mineral-mineral
+
+lingkungan kota
+
+menduduki
+ortodoks
+biaya overhead
+pelukis
+
+pencetak
+
+perampok
+dengan mudah
+merenungkan
+resimen
+reuni
+tempat suci
+setan
+lautan
+
+sensor
+kerang
+pengepungan
+lengan baju
+sonik
+musik latar
+
+tulang belakang
+
+
+
+masa jabatan
+tekstur
+bendahara
+segitiga
+tidak jelas
+terserap
+kasih sayang
+
+atribut
+dipanggang
+memanggang
+dengan indah
+alkitabiah
+huu
+
+
+kompeten
+
+
+bangau
+
+demografis
+
+
+termudah
+mendidik
+
+
+
+melebihi
+tidak termasuk
+
+melupakan
+rasa syukur
+
+ketagihan
+ilustrasi
+memaksakan
+indikator
+ditafsirkan
+
+waktu luang
+
+ruang santai
+naskah
+marinir
+
+molekul
+garis besar
+
+para profesor
+
+
+keandalan
+
+pengecer
+meninjau
+landasan pacu
+
+indra
+detektor
+etalase
+diasap
+anak perusahaan
+teologi
+di puncak
+
+bawah air
+diunggah
+
+
+
+hore
+akuntabilitas
+pecandu alkohol
+takjub
+ambisi
+
+
+
+kumpulan
+dipinjam
+katalog
+
+
+mengklik
+kolektor
+
+
+
+koordinator
+
+Denmark
+penempatan
+
+eksotis
+eksterior
+feminin
+senjata api
+air mancur
+genosida
+sekilas
+
+
+tajuk utama
+Ibrani
+kampung halaman
+
+kekebalan
+
+diwariskan
+
+diberi label
+
+
+sendirian
+
+nasionalis
+
+keharusan
+julukan
+pengamat
+lepas pantai
+opsional
+
+diparkir
+tempel
+pelopor
+alun-alun
+diresepkan
+
+kemakmuran
+
+
+
+terbarukan
+
+karung
+permukiman
+
+
+lebih pintar
+senyuman
+
+sponsor
+
+
+
+dinyanyikan
+pemasok
+tablet
+
+teritorial
+sepertiga
+lemparan
+bermasalah
+
+dilanggar
+
+wol
+bertanggung jawab
+advokasi
+agresi
+dianalisis
+
+bisa dibilang
+
+
+tempat wisata
+balon
+
+
+disalahkan
+
+
+
+
+kardinal
+
+sampanye
+dicurangi
+krom
+kejelasan
+
+pembersih
+menggabungkan
+
+
+koordinasi
+
+
+menyutradarai
+
+parit
+kubah
+kekeringan
+
+dibuang
+elevasi
+
+
+dijelajahi
+
+lapisan akhir
+berbingkai
+isyarat
+sejarawan
+
+keramahan
+sandera
+terpanas
+secara individu
+
+
+
+
+literasi
+
+migran
+menyesatkan
+kelembapan
+
+pemberitahuan
+obsesi
+
+
+kacang tanah
+gigih
+
+minyak bumi
+farmasi
+
+membangun kembali
+
+penolakan
+waduk
+menghormati
+besi tua
+sensasi
+poros
+gembala
+pesawat ulang-alik
+lereng
+
+
+
+ditikam
+tegas
+kaku
+penyerang
+digugat
+
+disumpah
+tomat
+perdagangan manusia
+transparansi
+trinitas
+
+
+membuka kunci
+brankas
+ditarik
+diakses
+merugikan
+
+
+
+
+
+pialang
+peramban
+mengubur
+
+koktail
+ikan kod
+pengondisian
+mengonsumsi
+dikontrak
+
+konseling
+kru
+anak beruang
+
+merancang
+destruktif
+
+berlipat ganda
+
+perekonomian
+tertanam
+dikecualikan
+
+
+kepalan
+menyukai
+berbakat
+peretasan
+
+pewaris
+disorot
+
+pemenjaraan
+Indonesia
+
+pemilik rumah
+
+bersandar
+
+
+kesengsaraan
+modul
+museum
+kamar bayi
+
+
+
+dataran
+secara positif
+
+
+dikejar
+
+gaji
+
+
+pancuran
+
+
+solidaritas
+keistimewaan
+gaib
+
+
+makam
+sedang tur
+
+merek dagang
+merapikan
+payung
+
+
+
+biara
+
+penyesuaian
+
+lampiran
+
+bla
+
+diukir
+kelapa
+
+
+koridor
+kredibilitas
+dikreditkan
+secara kritis
+
+
+filter
+
+geometri
+
+gosip
+kakek nenek
+mengangkut
+kepala halaman
+
+sangat besar
+
+
+
+penyidik
+
+
+
+daya ungkit
+
+umat manusia
+pemetaan
+
+metrik
+milisi
+penamaan
+simpul
+
+pembuka
+kewalahan
+
+sia-sia
+
+
+terdorong
+kedekatan
+
+
+penjaga hutan
+dirender
+disewa
+terbalik
+dirampok
+kesedihan
+
+selektif
+
+sosialisme
+membuat stres
+diregangkan
+mengisap
+penyewa
+teras
+diangkut
+
+tidak diragukan lagi
+
+memverifikasi
+peluit
+
+
+
+
+nafsu makan
+halaman belakang
+
+papan reklame
+perundung
+
+
+
+dikandung
+berkonsultasi
+
+
+
+larut
+membedakan
+dinasti
+ekonom
+
+orang Eropa
+
+
+dahi
+
+
+berhantu
+secara ilegal
+gambar-gambar
+
+
+
+peminjaman
+spidol
+rawa
+marsekal
+kedewasaan
+bertetangga
+
+
+diuraikan
+pengasuhan anak
+
+
+
+
+
+prosesor
+promosi
+para profesional
+
+psikiatris
+mengatur
+renaisans
+mencabut
+
+daging panggang
+
+
+
+geser
+natrium
+
+menelan
+sistematis
+
+dikirimkan
+disetel
+tidak sadar
+
+
+
+kecil sekali
+wuu
+ritsleting
+otot perut
+kelimpahan
+
+
+otonomi
+baptis
+
+angin sepoi-sepoi
+karnaval
+komoditas
+anggota kongres
+kontainer
+kooperatif
+korelasi
+koresponden
+
+tirai
+
+
+
+
+adonan
+digali
+terancam punah
+amplop
+dipamerkan
+persekutuan
+
+
+pinggiran
+memenuhi
+celah
+granit
+sayuran hijau
+buku pegangan
+
+
+
+naluri
+mengundang
+
+kehakiman
+
+anak-anak muda
+legiun
+
+
+logistik
+diturunkan
+
+mengawaki
+
+pola pikir
+
+
+
+moralitas
+fana
+
+
+
+terutang
+
+penjemputan
+
+
+bergengsi
+
+
+
+estafet
+
+
+
+pencarian
+
+
+
+kedaulatan
+
+aksi berbahaya
+dikenai
+terisap
+
+berselancar
+simbolis
+menyinkronkan
+pembayar pajak
+tergoda
+
+trilogi
+
+kursi roda
+menyertai
+
+
+administrator
+ditayangkan
+tunjangan
+
+sewenang-wenang
+otonom
+dirata-rata
+
+
+
+
+
+persaudaraan
+Buddha
+pembangun
+
+kereta kuda
+
+penyensoran
+mengklarifikasi
+memanjat
+kompilasi
+komposer
+
+merupakan
+korespondensi
+
+para terdakwa
+
+
+
+
+
+lebih jauh
+
+feminisme
+cacat
+forum
+dibebaskan
+galeri
+bensin
+
+diperintah
+
+cucu laki-laki
+
+pegangan
+lebih berat
+
+tidak lengkap
+
+
+panjang lebar
+pungutan
+manipulasi
+
+mengejek
+ceruk
+tidak dikenal
+beranda
+digambarkan
+kerasukan
+
+jalur kereta api
+bacaan
+pelek
+
+
+
+
+
+
+meludah
+cipratan
+
+
+terapeutik
+benang
+
+bak mandi
+mahasiswa sarjana
+
+
+mengucapkan
+Vietnam
+kawat
+
+
+atmosfer
+
+tanda kurung
+bermerek
+
+umat Katolik
+
+menegaskan
+dihadapkan
+menabrak
+
+
+
+
+eksploitasi
+kontrak berjangka
+
+genetika
+angsa
+
+membenci
+
+gubuk
+narapidana
+diperintahkan
+
+Malaysia
+margin
+tikar
+monopoli
+secara nasional
+
+
+
+rasa sakit
+
+
+
+
+
+
+memulihkan diri
+
+mengulangi
+
+penguasa
+jeritan
+
+
+seluncur es
+penjagalan
+
+tumpahan
+terus
+
+penyalur
+angsa putih
+sakelar
+sintesis
+
+bersaksi
+menoleransi
+
+pelancong
+pengkhianatan
+wali amanat
+urin
+vanila
+
+Afghanistan
+sesudahnya
+
+dialokasikan
+mengajukan banding
+tepuk tangan
+botak
+
+terobosan
+badan amal
+bersorak
+menentukan pilihan
+
+
+
+
+menyampaikan
+
+meremukkan
+melengkung
+
+
+tujuan wisata
+diagnostik
+diferensial
+wacana
+
+para donor
+diunduh
+secara ekonomi
+
+dievaluasi
+diterbangkan
+
+
+kelembapan udara
+humor
+citra
+
+
+melekat
+ke pedalaman
+babak
+ketidakbersalahan
+penyelidik
+
+pembenaran
+
+
+
+sopan santun
+riang
+misionaris
+nasionalisme
+nakal
+diberi tahu
+terkenal buruk
+menaati
+
+
+terang-terangan
+
+
+Persia
+
+
+
+meletup
+
+prototipe
+labu
+
+ditinju
+tanjakan
+reaktor
+terumbu
+
+menyegarkan
+keengganan
+
+obat
+
+bercukur
+
+lebih sederhana
+
+slot
+diurutkan
+dipentaskan
+undang-undang
+
+lugas
+
+
+bintang besar
+telekomunikasi
+pencuri
+bijaksana
+
+balita
+dimanfaatkan
+ganas
+
+
+perbesar
+tidak disengaja
+
+
+
+uskup agung
+dasar-dasar
+
+bibliografi
+
+kalsium
+lilin batang
+per kapita
+kepastian
+
+
+
+
+secara kolektif
+iklan TV
+
+kompresi
+terdiri atas
+terkurung
+jemaat
+terkonsolidasi
+
+kubus
+
+dekorasi
+dekret
+
+disengaja
+
+dividen
+
+hanyut
+pewarna
+pendidik
+elektron
+enzim
+evolusioner
+
+
+
+fragmen
+
+geologis
+secara global
+gram
+
+diretas
+menetas
+bahasa Hindi
+para sejarawan
+hormon
+tidak memadai
+ketakterhinggaan
+
+sendi
+kilometer
+
+renda
+
+lebih keras
+
+berbaris
+
+membran
+mengotak-atik
+
+metodologi
+modifikasi
+monitor
+si pembunuh
+tidur siang
+nikel
+
+bernomor
+sesajen
+terabaikan
+
+membujuk
+
+dituangkan
+dilatih
+pendahulu
+premis
+kuis
+curah hujan
+
+
+
+penawar
+tayangan ulang
+revisi
+aroma
+batu tulis
+
+
+terstruktur
+
+
+tag
+kaset
+
+
+
+
+
+
+kosakata
+kesediaan
+berhutan
+kapal pesiar
+menemani
+
+
+algoritme
+pemanah
+penjaminan
+tukang cukur
+batalion
+
+boikot
+batu bata
+
+Bulgaria
+tukang kayu
+
+pengodean
+
+kreator
+masakan
+ditahan
+dioksida
+
+disulihsuarakan
+
+kenikmatan
+knalpot
+kedaluwarsa
+pemain depan
+kentang goreng
+penggalangan dana
+cewek
+kilasan
+lebih sehat
+buatan sendiri
+menular
+
+ketidakadilan
+
+
+menafsirkan
+pengantar
+jaket
+menyulut
+
+rumah bangsawan
+mahakarya
+
+
+narator
+
+obesitas
+
+penanaman
+kuda poni
+
+harta benda
+
+berkepanjangan
+Protestan
+memompa
+
+direkrut
+ketergantungan
+
+dengan mengandalkan
+
+retensi
+diberi hadiah
+
+teman sekamar
+busuk
+
+jadwal
+menyeleksi
+senapan patah
+
+membentak
+
+membusukkan
+manja
+kapal selam
+daerah pinggiran
+
+bersimpati
+perpajakan
+watak
+menjalani
+
+ditimbang
+
+
+
+sejajar
+
+
+kekaguman
+menyeimbangkan
+melarang
+uskup-uskup
+para pembangun
+kaleng
+kavaleri
+peti mati
+para kolektor
+komunisme
+konduktor
+
+kendala
+
+dekoratif
+definitif
+diungkapkan
+terlantar
+
+epidemi
+keabadian
+
+ekstraksi
+berlemak
+fon
+gaya bebas
+lem
+berbulu
+
+
+
+
+ironis
+kurang memiliki
+
+
+perpesanan
+
+organisme
+
+ons
+mengupas
+
+penampil
+piknik
+peniti
+praktisi
+
+takdir ilahi
+paranormal
+psikolog
+boneka tangan
+reproduksi
+meminta
+
+
+akan pensiun
+
+tulang rusuk
+saleh
+persaingan
+royalti
+sosis
+merebut
+lengket
+sengatan
+
+untungnya
+
+tanda centang
+
+perwalian
+
+kedua puluh
+tidak menyenangkan
+tidak berhubungan
+
+ventilasi
+
+mengembara
+lemari pakaian
+kehangatan
+
+anggur
+berkabel
+
+
+asesmen
+
+
+gigitan
+
+
+dibiakkan
+
+buletin
+kapitalis
+
+
+teman seperjalanan
+
+
+bekerja sama
+terkoordinasi
+disalin
+konselor
+mengekang
+tarian
+perbuatan
+ditakdirkan
+terlepas
+
+
+mendistribusikan
+secara efisien
+
+ditegakkan
+bahan peledak
+fasis
+
+
+kebanjiran
+lebih penuh
+judi
+
+cucu-cucu
+
+tidak berbahaya
+dengar pendapat
+
+menyembunyikan
+
+Hungaria
+kebersihan
+khayalan
+dipenjara
+tidak konsisten
+taman kanak-kanak
+dengan keras
+pengabaian
+
+pelanggar
+penindasan
+patriotik
+tergambar
+pelempar
+taman bermain
+berpenduduk
+menimbulkan
+diposisikan
+prasangka
+
+masa percobaan
+proyeksi
+
+dipompa
+
+reseptor
+perenderan
+perkembangbiakan
+reservasi
+udang
+kesamaan
+
+lereng-lereng
+dieja
+juru bicara
+bernoda
+kios
+
+
+subjektif
+mengelilingi
+
+
+berayun
+
+traumatis
+triliun
+aborigin
+akademisi
+
+penyelarasan
+
+diamandemen
+aparatus
+mengasumsikan
+balkon
+bankir
+jasmani
+penyangga
+dicincang
+kolaboratif
+
+
+disusupi
+konstruktif
+
+kosmik
+
+
+
+berangkat
+
+
+disko
+
+laci
+drone
+ekologis
+euro
+mengecualikan
+bebas dari
+mengekspos
+kesuburan
+denda
+
+busa
+dilipat
+terdepan
+rumah kaca
+mendengar
+hierarki
+cita-cita
+
+instalasi
+tidak valid
+giok
+secara bersama
+kit
+ringan
+menurunkan
+cair
+metabolisme
+
+dirundingkan
+
+
+node
+takik
+
+bawang
+berpasangan
+keorangtuaan
+parodi
+pembebasan bersyarat
+
+bayangan hantu
+preseden
+lazim
+pesta dansa sekolah
+kenaikan jabatan
+ular piton
+meragukan
+menyesali
+merender
+responden
+
+pelaut
+
+slide
+
+
+sweter
+
+
+disiksa
+traksi
+traktor
+ikan trout
+omzet
+tidak diinginkan
+
+
+
+
+melimpah
+orang Afrika
+aljabar
+antena
+
+audisi
+para bankir
+menggigit
+pencitraan merek
+
+para kardinal
+
+mengobrol
+
+memerintahkan
+
+
+komparatif
+melengkapi
+menaklukkan
+penaklukan
+diperebutkan
+kontinuitas
+merangkak
+kredibel
+terdalam
+
+
+
+
+dinosaurus
+malang
+drainase
+
+
+
+
+kejahatan berat
+flat
+batu api
+bunga-bunga
+terpenuhi
+
+
+nyali
+
+
+suami-suami
+ideologis
+petahana
+orang dalam
+
+
+jeli
+penculikan
+
+
+menjilat
+harfiah
+
+keibuan
+obat-obatan
+memoar
+
+jamur
+dipaku
+berdekatan
+
+
+kejadian
+keturunan
+
+
+
+
+persik
+terbujuk
+plot
+
+
+memproklamasikan
+larangan
+properti panggung
+
+
+registri
+meringankan
+
+diperbaiki
+
+roti lapis
+
+
+kitab suci
+tempat duduk
+
+
+kesederhanaan
+sedikit pun
+
+spesimen
+
+suplemen
+simfoni
+buku pelajaran
+teologis
+
+
+vegetasi
+pembuluh vena
+beludru
+
+
+
+ikan paus
+
+akuntan
+
+
+balok
+lihatlah
+dikhianati
+
+miliarder
+narablog
+memotong jalan
+pembatalan
+
+
+pohon aras
+
+
+
+kontra
+mayat
+
+
+penunjukan
+dadu
+ijazah
+
+dipulangkan
+dipersengketakan
+titik-titik
+bangsawan wanita
+
+para tetua
+melampaui
+
+kepunahan
+
+kertas timah
+format
+geologi
+
+
+
+
+mengerikan
+bayi-bayi
+
+
+
+mengunci
+penebangan
+
+mentalitas
+
+mukjizat
+
+
+kesembilan belas
+
+norma
+samudra
+oh
+daftar gaji
+fenomenal
+fotografis
+sejumput
+dipoles
+
+
+secara profesional
+memprotes
+
+
+pantulan
+kira
+
+dilanjutkan
+kendaraan penjelajah
+bekas luka
+
+
+
+
+spasial
+baja tahan karat
+menurut undang-undang
+
+garis-garis
+
+
+sirup
+tekel
+
+ajaran
+erat
+
+transplantasi
+perangkap
+rumput
+terbuka kuncinya
+tidak biasa
+
+
+urat
+
+
+penglihatan
+disuarakan
+lebih hangat
+
+
+
+diiklankan
+
+bahtera
+
+
+
+melampirkan
+
+
+mendidih
+meminjam
+gelandangan
+tukang daging
+termurah
+
+
+pembuahan
+rekan sejawat
+
+akta
+disipliner
+
+kelayakan
+
+disahkan
+
+mendaftar militer
+alis
+
+unggulan
+forensik
+
+galon
+
+glukosa
+
+idealnya
+
+
+
+inspiratif
+secara internal
+
+meminjamkan
+
+batu kapur
+
+jurusan
+
+menikahi
+
+meme
+
+
+
+
+dipantau
+mortir
+
+
+kentara
+
+
+pena
+
+
+
+premi
+prestise
+
+piramida
+
+relevansi
+dari jarak jauh
+
+
+
+
+pengambilan sampel
+pemukim
+
+
+wahana antariksa
+
+
+indah sekali
+stroke
+kesuksesan
+
+hari Minggu
+memasok
+teleskop
+
+
+tekstil
+ketebalan
+
+
+tidak yakin
+ke atas
+memanfaatkan
+valuasi
+kedokteran hewan
+penduduk desa
+melanggar
+melambai
+menuduh
+
+alokasi
+benua Amerika
+
+
+dengan tepat
+penangkapan
+
+otorisasi
+
+
+
+
+hadiah buruan
+petinju
+pengarahan
+
+
+keramik
+sereal
+
+rohaniwan
+
+
+koma
+dengan nyaman
+
+
+
+
+
+kredensial
+disembuhkan
+
+hilangnya
+
+
+
+
+sama dengan
+erotis
+evakuasi
+
+ditukar
+
+
+
+map
+
+alur
+pagar tanaman
+homoseksualitas
+
+
+dimasukkan
+
+diserbu
+
+
+ciuman
+sarat
+anggota tubuh
+mengangguk
+buku catatan
+kelebihan berat badan
+palet
+
+radang paru-paru
+
+ditunda
+ampuh
+
+predator
+psikopat
+domba jantan
+
+renovasi
+
+
+karat
+pengawasan ketat
+kejang
+
+
+bermain seluncur
+jalan cerita
+
+pejantan
+subsidi
+tenggelam ke dasar
+
+
+sistemik
+
+daripadanya
+memindahkan
+tidak berubah
+dapat dimengerti
+tegak
+
+
+
+biola
+sepadan
+kedirgantaraan
+
+
+analitis
+mengantisipasi
+arkade
+
+
+merata-ratakan
+
+bangkrut
+lebih cerah
+
+cabai
+lebih jelas
+kumparan
+
+
+
+konstituen
+
+mengonversi
+
+kerajinan
+
+dilema
+
+aib
+
+memperkerjakan
+
+etnisitas
+
+
+berolahraga
+
+cita rasa
+
+geng
+
+
+
+
+
+menyapa
+selang
+
+memberlakukan
+peradangan
+
+
+lama
+
+metafora
+jutawan
+
+
+
+
+
+
+
+pakta
+terpenting
+
+
+
+berondong jagung
+
+
+perantara
+kuantitatif
+mendapatkan kembali
+
+menyerupai
+
+pemberontakan rakyat
+sepantasnya
+
+
+desas-desus
+
+
+
+
+menyendiri
+
+kotak-kotak
+
+
+pemutusan
+paha
+berkembang pesat
+
+
+tidak dibayar
+tidak berhasil
+rompi
+tanaman merambat
+melanggar aturan
+virus
+
+garansi
+
+dikagumi
+
+
+mahakuasa
+
+
+
+arbitrase
+timbul
+
+
+
+
+
+kawat gigi
+
+keterangan foto
+
+tersedak
+kolesterol
+berkelas
+
+disembunyikan
+mengutuk
+konfrontasi
+
+kontributor
+
+
+pemecatan
+domain
+ansambel
+layak dilakukan
+
+ditempa
+para jenderal
+
+
+gemuk pelumas
+orang Yunani
+
+lorong rumah
+
+
+homoseksual
+hidrolik
+dorongan hati
+
+memicu peradangan
+
+
+mengintegrasikan
+
+jip
+
+
+
+dosen
+
+miniatur
+
+semboyan
+
+
+
+penduduk asli
+okupasional
+awal mula
+
+
+penganiayaan
+
+filsuf
+difoto
+
+piksel
+
+
+
+prosa
+prostitusi
+
+radioaktif
+berdering
+pisau cukur
+
+rekonsiliasi
+
+
+bersatu kembali
+bergoyang
+keluarga kerajaan
+permadani
+
+pemindaian
+menjerit
+
+
+
+
+
+mengemudikan
+galur
+berusaha keras
+kacamata hitam
+godaan
+
+ubin
+
+menderek
+
+
+memercayai
+
+tidak bersenjata
+usaha besar
+belum selesai
+tidak sehat
+melanggar hukum
+tidak populer
+
+kata kerja
+mudah menguap
+secara sukarela
+
+
+terakreditasi
+
+
+
+analogi
+menganalisis
+
+peralatan rumah tangga
+
+
+ketel uap
+anak sapi
+pelapisan
+komentator
+konsolidasi
+kelanjutan
+
+konvoi
+gabus
+kosmetik
+kubik
+
+kekalahan
+
+
+
+
+intisari
+arahan
+
+ke bawah
+menekankan
+direkayasa
+
+gesekan
+memuaskan hati
+
+kebesaran
+
+membimbing
+peretas
+
+per jam
+mengilustrasikan
+
+secara tidak langsung
+induksi
+inframerah
+
+ketidakstabilan
+
+
+batasan
+linguistik
+pendengar
+
+
+
+
+maskulin
+tonggak sejarah
+
+
+
+neuron
+
+observatorium
+bukaan
+pejalan kaki
+polong
+
+sebaiknya
+diprogram
+
+nubuat
+dengan bangga
+pembangunan kembali
+perekam
+berulang
+relaksasi
+mirip
+
+penuh hormat
+lebih kaya
+
+
+
+
+tingkat keparahan
+teduh
+
+
+kendur
+licin
+melambat
+spontan
+
+
+stiker
+kompor
+kiriman
+templat
+teorema
+genteng
+
+
+traktat
+tribun
+
+secara tak terduga
+ke arah atas
+panorama
+
+secara liar
+berliku
+
+terakumulasi
+serupa
+alfabet
+
+
+garis dasar
+
+waspadalah
+
+biseksual
+bulevar
+gelang
+kapsul
+tawanan
+kronik
+kayu manis
+memahami sepenuhnya
+
+konfederasi
+terkontaminasi
+kontaminasi
+
+
+padanan
+kredo
+renyah
+kerak
+pemotong
+
+mengerahkan
+diet
+
+
+
+diusir
+sirip
+didenda
+lipat
+fungsionalitas
+gama
+kaum gay
+genom
+
+kerikil
+potongan rambut
+berambut
+
+dataran tinggi
+sejarah
+
+pelukan
+kesibukan
+menganggur
+dakwaan
+menghina
+tidak teratur
+berair
+baju hangat
+hakim agung
+
+anggota badan
+mamalia
+secara manual
+tidak berarti
+milenium
+
+
+murung
+
+pelaku pelanggaran
+orakel
+tumpang tindih
+
+mengintip
+
+tembikar
+padang rumput
+
+prematur
+psikiater
+kuarsa
+
+residensi
+resolusi
+responsif
+terkaya
+raungan
+
+
+
+
+penulis lagu
+
+noda
+stimulasi
+terdampar
+bentangan
+bergaya
+mencicipi
+teknisi
+candi
+
+transkrip
+harta karun
+
+celana panjang
+enggan
+validitas
+
+tim universitas
+verifikasi
+
+dikocok
+
+
+penyalahgunaan
+
+ajudan
+
+
+menarik perhatian
+
+
+manik-manik
+
+pita lebar
+dirundung
+bemper
+
+
+kapur tulis
+roller coaster
+dilapisi
+daerah pemilihan
+kontingen
+
+menelan biaya
+anggota dewan
+pesepeda
+
+
+disiplin ilmu
+
+menekankan pentingnya
+keseluruhan
+eksodus
+
+
+
+mencari tahu
+
+
+perikanan
+selebaran
+pemain sepak bola
+langkah kaki
+kehutanan
+
+suram
+tak berdaya
+belahan bumi
+
+ditampung
+ketidaknyamanan
+
+disuntikkan
+diasuransikan
+bermaksud
+interval
+menarik minat
+invasif
+irigasi
+
+
+
+lipstik
+memanipulasi
+tengah jalan
+anak di bawah umur
+lembap
+
+monumen
+hipotek
+
+secara negatif
+
+keberatan
+
+plakat
+puitis
+berkhotbah
+khotbah
+para pangeran
+
+kemurnian
+realisme
+kuitansi
+mengambil kembali
+penjadwalan
+sendok
+
+memisahkan
+menjahit
+serpih
+tulang kering
+penembakan
+disederhanakan
+
+
+
+
+skuadron
+tupai
+stiker-stiker
+
+
+
+pengambilalihan
+disadap
+jempol
+
+
+pengkhianat
+
+
+meremehkan
+
+kertas dinding
+
+berbobot
+pecandu
+arkeologis
+
+membanting
+
+
+
+direbus
+
+
+
+kardiovaskular
+
+kluster
+komunal
+
+konsorsium
+pengendali
+menyalin
+kurir
+
+
+
+
+sangat buruk
+
+tenggelam di air
+penabuh drum
+
+kemanjuran
+dilebih-lebihkan
+
+
+dieksploitasi
+diekstraksi
+
+orang Filipina
+berkedip
+
+
+para pacar
+memberikan
+
+orang Hawaii
+sakit kepala
+pengapian
+
+
+investigatif
+permata berharga
+
+
+bernavigasi
+
+penjangkauan
+
+pandemi
+
+
+
+ikan tombak
+pengkhotbah
+didahului
+pengadaan
+
+bubur kertas
+kelinci
+tebusan
+rekrutan
+gladi resik
+
+
+berdering terus
+syal
+pemandangan alam
+
+sensorik
+tempat penampungan
+trotoar
+skeptis
+mengantuk
+dengan lancar
+ngebut
+bahan pokok
+stereotip
+
+helai
+
+
+menangguhkan
+pembengkakan
+
+terminologi
+teatrikal
+pengatur waktu
+
+
+jumlah pemilih
+
+bulat
+mendesak agar
+validasi
+
+secara visual
+
+berbobot rata
+aktivisme
+
+di udara
+aduhai
+toko roti
+barak
+kamar-kamar mandi
+pemandian
+orang beriman
+diuntungkan
+
+ditanggung
+makelar
+
+kafein
+dibatasi
+
+pengisi daya
+mengutip sumber
+
+pengulas
+secara komersial
+
+
+para kontributor
+kosmetika
+penyok
+
+
+
+
+
+
+merpati
+
+merangkul erat
+
+
+
+
+
+
+
+berkebun
+garnisun
+roda gigi
+
+dengan senang hati
+niat baik
+
+bertahap
+
+tali kekang
+detak jantung
+
+terhormat sekali
+
+segera terjadi
+perdana
+insulasi
+pemagang
+tidak bertanggung jawab
+bertelur
+pemberi pinjaman
+lokalitas
+
+
+kasur
+digabung
+
+
+tahi lalat
+
+monarki
+berotot
+netralitas
+
+sekat
+
+penguin
+
+
+mengusulkan secara resmi
+hak milik
+prostat
+meninju
+
+omelan
+ruam
+
+mengenang
+
+
+
+
+replika
+
+bermukim
+matang
+ritual
+dikorbankan
+waras
+juru selamat
+indah dipandang
+menyesap
+menampar
+siput
+berputar cepat
+secara statistik
+merangsang
+disurvei
+
+paha-paha
+memberi tip
+toilet
+menerjemahkan
+penerjemah
+
+trofi
+penyetelan
+ambang
+
+
+ragi
+jerawat
+mengiklankan
+meminta maaf
+aspirasi
+pembunuh bayaran
+menugaskan
+
+umat
+pabrik bir
+bohlam
+kardus
+
+carteran
+mengunyah
+
+
+
+kemacetan
+ditaklukkan
+kreditur
+
+
+persilangan
+kriuk
+
+pengantaran
+
+
+diktator
+pola makan
+
+
+koin sepuluh sen
+mengerikan sekali
+ketidaksepakatan
+
+
+
+
+penyusunan
+menyeramkan
+
+sungguh-sungguh
+
+dievakuasi
+punah
+
+dimaafkan
+lemari pembeku
+secara genetik
+
+terwelu
+di sini
+
+
+tidak efektif
+
+merajut
+
+
+bersalin
+makna
+pelanggaran etik
+pagi hari
+
+kutu buku
+
+notifikasi
+kebaruan
+optimisme
+optimasi
+oksida
+
+
+paprika
+periferal
+disematkan
+
+
+menyiapkan
+prevalensi
+
+melafalkan
+
+
+
+burung gagak
+
+membayar kembali
+
+perona pipi
+
+jenuh
+menakut-nakuti
+disaring
+dicukur
+
+mendorong kasar
+melewatkan
+
+jepretan
+
+sofbol
+
+
+menu spesial
+
+pemacu
+tersandung
+kebodohan
+menekan
+
+nyata wujudnya
+buku-buku pelajaran
+lebih tangguh
+remeh
+tidak resmi
+cadar
+serbaguna
+menikah
+
+antropologi
+arteri
+bambu
+kemangi
+
+berdengung
+kaliber
+telepon seluler
+akord
+konsesi
+mengontrak
+juru masak
+halaman dalam
+lambang
+dimahkotai
+
+dekorasi interior
+mengalahkan
+turunan
+ketidaknyamanan fisik
+secara drastis
+jalan masuk
+secara merata
+
+modis
+nelayan
+
+
+berperabot
+kabur
+gotik
+grafiti
+granat
+
+dusun
+dataran-dataran tinggi
+
+
+
+kemunafikan
+membayangkan
+tidak akurat
+permulaan
+tidak kompeten
+tanpa batas waktu
+kaus tim
+
+legislator
+
+tercatat
+
+
+
+naskah kuno
+bertopeng
+labirin
+
+moral
+mutasi
+
+kelalaian
+penghubung
+
+klub malam
+numerik
+pelanggaran pidana
+
+
+macan kumbang
+kacang polong
+postur
+pramusim
+
+
+resonansi
+
+penyelamatan barang
+
+
+makanan laut
+
+pensinyalan
+paling sederhana
+spageti
+
+memata-matai
+pementasan
+sudut pandang
+
+bergoyang lembut
+mencicip
+menggoda
+mengakhiri
+torsi
+
+cuplikan film
+
+inkonstitusional
+
+menjalani perawatan
+
+
+
+kejuruan
+menahan
+hutan kecil
+seng
+terbiasa
+secara memadai
+luar biasa sekali
+
+
+merakit
+
+
+tawar-menawar
+tongkat estafet
+awal-awal
+
+putus hubungan
+katering
+pengisi baterai
+
+kronik-kronik
+bongkahan
+
+kakao
+kompartemen
+
+terkondisi
+kontestan
+korpus
+
+teluk kecil
+
+secara budaya
+arus
+
+dideportasi
+disetorkan
+derivatif
+sepi
+tidak sopan
+rasa takut
+sulih suara
+
+meningkatkan kualitas
+terhibur
+erosi
+
+ekspo
+
+serat-serat
+sayap pasukan
+melarikan diri dari
+menggoda lawan jenis
+galon-galon
+generator
+buatan tangan
+
+
+insidensi
+keintiman
+anak kucing
+kreditor pinjaman
+tuas
+dipasarkan
+jarak tempuh
+kota-kota
+mutan
+mutasi gen
+mitologi
+
+
+
+biarawati
+gizi
+
+
+hama
+pilar
+
+
+
+polimer
+
+
+
+anak anjing laut
+karantina
+kueri
+unjuk rasa
+jeram
+bereaksi
+pengekangan
+beristirahat
+
+dihidupkan kembali
+keretakan
+wiraniaga
+
+penginderaan
+saluran pembuangan
+kiriman barang
+
+
+diampuni
+
+penguntitan
+terstandardisasi
+jahitan
+substrat
+
+supremasi
+
+membengkak
+
+berterima kasih
+secara teoretis
+rasa haus
+transisi
+
+tidak terpakai
+
+sudut pandang pribadi
+cuka
+
+
+
+
+
+mengadvokasi
+
+secara agresif
+
+amnesti
+
+pernyataan tegas
+astronomi
+
+loteng
+
+menanti
+
+penyiar
+agama Buddha
+
+tembolok
+
+mengunyah makanan
+koheren
+empuk
+kawan seperjuangan
+mengalah
+kondominium
+saling bertentangan
+
+mengkritik
+
+menurun terus
+ting
+dihentikan
+tidak hormat
+terdistorsi
+penyelam
+
+unduhan
+drastis
+dapat dimakan
+mendukung penuh
+
+malam-malam
+faks
+pemadam kebakaran
+jentikan
+asyik
+guyonan
+wah
+raksasa sekali
+insang
+mempelai pria
+dijaga
+gitaris
+jeda babak
+
+
+tidak aktif
+
+
+
+
+
+
+simpul-simpul
+daun salam
+
+
+legitimasi
+
+secara moral
+cendawan
+
+panitia
+paradoks
+secara damai
+berkala
+memohon dengan sangat
+
+memerankan
+
+berkembang maju
+keping hoki
+
+mempertimbangkan kembali
+
+menahan diri
+menggantikan
+bereproduksi
+meneliti
+ritus
+
+pencetak gol
+jarang
+
+membanting keras
+
+kedelai
+tumpah
+
+bertumpuk
+seluruh negara bagian
+
+ditata
+subdivisi
+menggantikan posisi
+menyerah
+
+
+
+pelacak
+turbin
+tidak tersedia
+secara universal
+memanfaatkan sepenuhnya
+menjadi sukarelawan
+
+
+
+rahim
+yoghurt
+dihapuskan
+menyalahgunakan
+alpen
+
+akuatik
+
+ateis
+saldo
+lebar pita
+barbekyu
+
+
+kandung kemih
+baut
+dibom
+berkampanye
+kalengan
+
+karavan
+melantunkan
+dikompresi
+
+komputasional
+konseptual
+paling keren
+
+lembap sekali
+basis data
+
+pembongkaran
+merinci
+
+patah semangat
+
+keledai
+hilir
+anting-anting
+gempa bumi
+elite
+empiris
+diperbesar
+
+
+
+subur
+pembuat film
+formasi
+
+kebebasan-kebebasan
+tungku
+kerewelan
+
+kemurahan hati
+
+dipanen
+kelas berat
+manusiawi
+humaniora
+ditimpakan
+mewawancarai
+
+
+
+anggota parlemen
+disewakan
+secara longgar
+teratai
+surat-surat
+mantel bumi
+maskot
+metabolik
+lini tengah
+militan
+
+sampul lunak
+beraspal
+paviliun
+
+para filsuf
+pilar-pilar
+penunjuk
+pemolisian
+
+menduga
+
+
+bereaksi terhadap
+dibangun ulang
+persegi panjang
+
+
+restrukturisasi
+ditunggangi
+sabotase
+dikenai sanksi
+sarkasme
+hasil pindai
+pencari
+penjatuhan hukuman
+seksis
+
+
+dibanting
+
+
+manisan
+penghitungan
+disebut
+berkembang subur
+diatur waktunya
+sedang tren
+
+diselipkan
+tumor
+dengan suara bulat
+tak terkalahkan
+
+meningkatkan versi
+
+keji
+dengan kekerasan
+baji
+dengan bijak
+
+adiktif
+afinitas
+paduan logam
+
+timbul dari
+radang sendi
+
+bal
+berang-berang
+membanggakan
+penelepon
+
+rongga
+
+mengutip dari
+
+gedung pengadilan
+engkol
+
+geladak
+
+berbeda-beda
+
+pembubaran
+
+penggandaan
+
+
+evangelis
+
+
+
+sangat indah
+faktual
+secara keliru
+
+tarif angkutan
+
+rasa-rasa
+
+jalan bebas hambatan
+
+lembaran berita
+
+nenek
+cacat fisik
+
+permusuhan
+himne
+hipotetis
+informatif
+pelanggaran hak
+magang
+menginvasi
+kalah KO
+lentera
+
+pos pengamatan
+cahaya bulan
+rusa besar
+nyamuk
+
+
+kata benda
+novelis
+pohon ek
+
+penggulingan
+paradigma
+perkerasan jalan
+hari gajian
+abadi selamanya
+fisiologi
+burung dara
+dataran tinggi luas
+
+sedang memiliki
+kantor polisi distrik
+liga utama
+presentasi
+proliferasi
+dituntut
+semu
+puding
+direformasi
+
+regenerasi
+
+mengingatkan pada
+
+
+
+
+
+berkarat
+langka
+
+
+licin sekali
+selip
+
+pengurutan
+tontonan
+masa tugas
+ingin bunuh diri
+
+simposium
+tab
+terminal
+mendebarkan
+paling tangguh
+lintasan
+
+tak dikenal
+
+
+
+letih
+surat wasiat
+penyihir wanita
+kaum muda
+
+adaptor
+dapat disetel
+masa dewasa
+para penasihat
+menganjurkan
+afiliasi perusahaan
+
+
+
+
+keaslian
+di balik panggung
+spanduk
+tolok ukur
+minuman-minuman
+pesta makan
+biskuit
+
+
+
+pemutus
+
+menjelajah
+kebrutalan
+benjolan-benjolan
+kalkulus
+
+
+kasta
+gudang bawah tanah
+
+
+nyanyian
+sinematik
+klimaks
+kokpit
+
+usus besar
+konsul
+
+dibudidayakan
+keriting
 ]==])

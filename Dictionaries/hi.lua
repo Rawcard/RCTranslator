@@ -101,15 +101,15 @@ abacus का violent odds
 त्याग परीक्षा
 त्याग वाहन
 त्याग वाहन चालू poly
-
+परित्यक्त
 abandoned bloodwash पेटी मारो श्रेय
-
+विचलन
 क्षमताएँ
 क्षमता
 क्षमता नियंत्रक
 
-
-
+स्नान शुद्धि
+प्रक्षालन
 aboard वह krom'gar wagon
 abolish विष
 abom श्रेय
@@ -150,8 +150,8 @@ absolute शून्य
 
 
 
-
-
+पाप मुक्ति
+क्षमा करना
 अवशोषित
 अवशोषित anima
 अवशोषित रक्त
@@ -183,7 +183,7 @@ absolute शून्य
 absorbed रक्त
 
 absorption ढाल
-
+बेतुका
 abuse यह
 अथाह थैला
 अथाह clam
@@ -201,14 +201,14 @@ abuse यह
 अथाह प्रहार
 अथाह उछालो
 अथाह रूपांतरण
-
-
+गति बढ़ाना
+त्वरित
 
 accelerated आकाशीय कपड़ा
 accelerated hardened magnificent छुपना
 
 
-
+त्वरण
 
 स्वीकार करना
 स्वीकार करना यह
@@ -216,20 +216,20 @@ accelerated hardened magnificent छुपना
 स्वीकार करना कतार
 स्वीकार करना मंत्र
 स्वीकार करना surrender
-
+स्वीकृत
 accepted वह आमंत्रण
 accepting पुनर्जीवित
 accepting आत्मा चिकित्सक
-
+पहुँच
 access नियंत्रण console
+अनुकूलन प्रक्रिया
 
-
-
+के अनुसार
 according को
 according को वह guide
 
 
-
+सटीकता
 
 
 
@@ -307,21 +307,21 @@ aching हड्डियाँ
 अम्लीय प्रहार
 अम्लीय sweat
 अम्लीय घाव
-
+बलूत का फल
 
 acorn उछालो
-
+अर्जित
 acquiring लक्ष्य
 acrid तूफ़ान
 
 across transborea पूर्ण
-
+अभिनय करना
 act अभी
 act चालू मेरा बुलाओ
 act आपका age
 
 acting जैसा एक clown
-
+कार्रवाई
 
 
 actions रखना consequences
@@ -393,18 +393,18 @@ activating वह प्रकाशस्तंभ
 सक्रिय बातचीत
 सक्रिय tile
 
-
-
+अभिनेत्री
+वास्तविक
 actual नुकसान
 actual हमला
 actual उपचार
-
+असल में
 
 actually पागल
 
 actually नहीं बुरा
 
-
+एक्यूपंक्चर
 
 adam परीक्षण
 adamantine खोल
@@ -423,9 +423,9 @@ adamantite कवच दस्ताने
 adamantite sharpening पत्थर
 adamantite हथियार ज़ंजीर
 
+ढलना
 
-
-
+अनुकूली
 adaptive उपकरण
 adaptive रक्षक
 adarrah बुलबुला
@@ -463,7 +463,7 @@ addicted को यह खेल
 
 ऐड-ऑन
 ऐड-ऑन शब्द
-
+ऐडऑन
 
 address वह समस्या
 सहायक
@@ -481,26 +481,26 @@ adept's रसायन
 
 adjules chow समय
 adjunct sha प्रकट दृश्य
-
+समायोजित करना
 
 adjust वह gears
 
 admiral's टोपी
-
+प्रशंसा करना
 
 
 adopt एक puppy
-
-
+प्यारा
+पूजित
 adorned sceptre बॉस emote
 adornment का shells
-
+एड्रेनालाईन
 adrenaline बम
 adrenaline झपट
 
 
 advance को step 3
-
+उन्नत
 advanced deepdive शिरस्त्राण
 
 advanced लक्ष्य पुतला
@@ -508,13 +508,13 @@ advanced लक्ष्य पुतला - आयोजन 003
 advanced लक्ष्य पुतला निष्क्रिय
 advanced लक्ष्य पुतला प्रकट प्रभाव
 
-
-
+फ़ायदे
+साहसिक कार्य
 
 adventurer's झपट
 
 
-
+सलाह
 advice prevention आभा
 ae तावीज़
 ae mirror वस्तु स्तर
@@ -540,7 +540,7 @@ aeonaxx गिरो animation
 aeonaxx whelp नुकसान कमी आभा
 aeonaxx whelp आह्वान
 aeosera मारो श्रेय
-
+हवाई
 aerial हमला auto-load
 
 aerial छलांग
@@ -550,23 +550,23 @@ aerialist's बाहर करना
 
 aery आत्मा बंदी
 aery आत्मा बंदी श्रेय
-
+सौंदर्यपरक
 aetha मारो श्रेय
 aether विस्फोट
 aether ढाल
 aether दृष्टि
-
-
-
+जहाँ तक मुझे पता है
+सकारात्मक
+प्रत्यय
 affixes यह सप्ताह
 affliction काला जादूगर
-
+खर्च उठाना
 अनुपस्थित
 अनुपस्थित जाँच
 अनुपस्थित खेती
 
 
-
+अफ़्रीका
 के बाद
 के बाद एक हज़ार tries
 के बाद सभी
@@ -578,10 +578,10 @@ affliction काला जादूगर
 के बाद तुम
 के बाद-market burners
 के बादजलाओ
-
+आफ़्टरबर्नर
 के बादज़िंदगी
 
-
+दोपहर
 के बादझटका
 
 फिर से
@@ -593,7 +593,7 @@ affliction काला जादूगर
 agamaggan's फुर्ती
 agamaggan's ताकत
 
-
+उम्र
 age का
 aged dalaran तेज़ wheel
 agent townsley श्रेय
@@ -601,7 +601,7 @@ agent townsley श्रेय
 aggra टेलीपोर्ट
 
 aggresive छलांग
-
+आक्रामक
 
 aggressive विष
 आक्रोश
@@ -624,7 +624,7 @@ aggressive विष
 आक्रोश thrall
 आक्रोश कचरा
 
-
+फुर्तीला
 
 agile एकाग्रता
 agile आदिम हीरा
@@ -650,21 +650,21 @@ agonizing प्रहार
 वेदना और anima
 वेदना और यातना
 वेदना का वह गिरा cultist
-
-
+सहमत
+सहमति हुई
 
 
 agro protectors आभा
 
-
-
+आह
+अहा
 
 
 आगे
 आगे का उसका समय
 आगे का वह curve
 आगे का आपका समय
-
+आहह
 ahh ठीक है
 ahn'kahet brazier प्रभाव
 ahn'kahet brazier मारो श्रेय
@@ -703,7 +703,7 @@ aid का वह frostwolf कैमरा
 निशाना के लिए
 निशाना का वह लोहा dwarves
 निशाना को घाव
-
+एमबॉट करना
 aimed गोली
 वायु
 वायु धमाका
@@ -732,13 +732,13 @@ aimed गोली
 वायु vent
 वायु कवच
 वायु-को-वायु rockets
-
+एयरबीएनबी
 
 airborne विष
 airdrop एक पुजारी
-
+हवाई जहाज़
 airplane त्वचा
-
+हवाई अड्डा
 airport ध्वज neutral click
 airship तोप
 
@@ -755,7 +755,7 @@ airy pale मदिरा
 airy आत्मा
 aiyu दृश्य आभा
 ak परीक्षण
-
+उर्फ़
 akali's प्रतिरक्षा
 akali's अनुष्ठान का annihilation
 akali's स्तब्ध
@@ -773,9 +773,9 @@ al'chukla श्रेय
 al'chukla बिजली गेंद
 al'chukla बिजली हाथ
 alabaster ढाल
-
+तत्परता
 alacrity का वह elements
-
+अलार्म
 alarm went बंद
 
 albatross धावा
@@ -824,11 +824,11 @@ alexstrasza's उपहार किरण
 alexstrasza's उपहार दृश्य
 
 
-
+शैवाल
 algalon आयोजन किरण
 algalon आयोजन किरण climax
 algar मारो श्रेय
-
+एल्गोरिदम
 
 align disk आक्रोश
 alignment पूर्णता
@@ -875,7 +875,7 @@ alignment skybox प्रभाव
 सभी weekend
 सभी2
 
-
+एलर्जी
 गठबंधन
 गठबंधन ambassador
 गठबंधन balloon
@@ -931,8 +931,8 @@ alignment skybox प्रभाव
 गठबंधन दृश्य
 गठबंधन wins
 मित्र
-
-
+अनुमति देना
+लुभावना
 alluring आभा
 
 alluring perfume छिड़काव
@@ -956,13 +956,13 @@ alluring perfume छिड़काव
 
 
 
-
+अल्फ़ा
 
 alpha fade बाहर
 
 alpha स्वयं
 alpha प्रहार
-
+पहले से
 already हो गया
 already invested तो बहुत
 already वहाँ
@@ -972,7 +972,7 @@ alright तो
 भी
 भी करना
 भी2
-
+दूसरा किरदार
 
 alt चरित्र
 
@@ -1000,9 +1000,9 @@ altered cauldron विष
 altered रूप
 alternate शक्ति increase
 alternating फव्वारा
+वैकल्पिक रूप से
 
-
-
+हालाँकि
 
 हमेशा
 हमेशा यहाँ
@@ -1019,11 +1019,11 @@ alysrazor सजावट अंडा xplosion
 alysrazor ऊर्जा भरा
 alysrazor दौड़ना loop
 alysrazor शुरू मंत्र
-
+हूँ
 am मैं मृत
 amakkar's kidney गोली
 amakkar's pocket औषधि
-
+मिश्रधातु
 amani लड़ाई भालू
 
 amani शक्ति
@@ -1090,35 +1090,35 @@ amberfly मूर्ति
 ambermill जादूगर रूपांतर
 amberseed मारो श्रेय
 amberstill रक्षा श्रेय
-
+दोनों हाथों की निपुणता
 ambient लाश लंगर प्रकट
 ambient लाश मकड़ी प्रकट
 
-
-
+महत्वाकांक्षी
+घात
 ambush साफ़-ऊपर गायब
 ambush आयोजन चालू
 ambush override आभा
 ambush खोज श्रेय
-
+घात में फँसा
 ambushed द्वारा thisalee
 ambushed स्थिति
-
+अमेरिका
 amethyst अतिभार
 
 amethyst कुंड
 
 ammen घाटी lashling
-
+गोला-बारूद
 ammo गाड़ी rockets
 amnennar's प्रकोप
+स्मृतिलोप
 
+प्रेमासक्त
 
-
-
-
-
-
+मात्रा
+प्रवर्धन
+एम्पलीफ़ायर
 amplify नुकसान
 amplify ज्वालाएँ
 amplify जादू
@@ -1134,8 +1134,8 @@ amulet अनुष्ठान
 anachronos दृष्टि initialize
 anachronos दृष्टि संगीत
 
-
-
+विश्लेषण करना
+अभिशाप
 anatomical पुतला
 ancestor अदृश्यता
 ancestor दृश्य
@@ -1163,7 +1163,7 @@ ancestor's प्रतिशोध
 लंगर रस्सी
 लंगर को skulls
 लंगर दृश्य
-
+लंगर डाला
 
 प्राचीन
 प्राचीन amber
@@ -1229,13 +1229,13 @@ anduin's टूटा टाँग
 
 anemone मछली संरक्षक
 anemone scent बादल
-
-
-
+निश्चेतक
+बेहोशी की दवाएँ
+फ़रिश्ता
 angel का मौत
 angelic किला
 
-
+फ़रिश्ते
 क्रोध
 क्रोध किरण
 क्रोध शिविर चाबी
@@ -1284,38 +1284,38 @@ animal स्तंभ हथियार
 animate हड्डियाँ
 
 
-
+सजीव
 
 animated प्रहार
 animation रद्द
-
+एनीमे
 
 ankle काटो
 
 anklet के साथ golden bells
-
+सर्वनाश करना
 annihilate राक्षस
+नष्ट किया गया
 
+विनाशक
 
-
-
-
+वर्षगाँठ
 
 announce akkokoz प्रकट
 announce shoxtik प्रकट
 announce आतंक प्रकट
 
 announcer नियंत्रण आभा
+झुंझलाहट
+नाराज़
+परेशान करने वाला
 
 
 
 
-
-
-
-
+विसंगति
 anomaly दृश्य
-
+एक और
 another एक
 
 anson's अनुष्ठान
@@ -1324,12 +1324,12 @@ anson's अनुष्ठान
 उत्तर नहीं incorrect
 उत्तर हां correct
 उत्तर हां incorrect
+उत्तर दिया
 
-
-
-
+चींटी
+खलनायक
 antechamber टेलीपोर्ट
-
+गान
 विरोधी जादू खोल
 विरोधी जादू क्षेत्र
 विरोधी-वायु तोप
@@ -1351,8 +1351,8 @@ antechamber टेलीपोर्ट
 विरोधी-pirate बम
 विरोधी-विष
 विरोधी-zerg cantrip
-
-
+एंटीबायोटिक
+प्रत्याशा
 anticipation का युद्ध
 antimagic स्पंदन
 antlers का malorne
@@ -1381,7 +1381,7 @@ anxious झपट
 कोई tanks
 कोई tips के लिए यह बॉस
 कोई tips के लिए यह कालकोठरी
-
+कोई भी
 कोई
 कोई एक लोहार
 कोई जीवित
@@ -1391,18 +1391,18 @@ anxious झपट
 कोई मुक्त
 कोई online
 कोई वहाँ
-
+कुछ भी
 anything सकता happen
 anything नया
+कभी भी
+वैसे भी
+
+खैर
+कहीं भी
 
 
 
-
-
-
-
-
-
+क्षेत्र प्रभाव
 aoe सीमा
 aoe नुकसान
 aoe चंगा
@@ -1416,8 +1416,8 @@ aoe आह्वान खिलाड़ी कैमरा भीड़
 aoe परीक्षण
 aoe वह सहायक
 
-
-
+अपार्टमेंट
+उदासीनता
 apexis क्रिस्टल infusion
 
 
@@ -1426,16 +1426,16 @@ apexis mob faction जाँच
 
 
 
-
+प्रलय
 
 
 apothecary's जलता जल
 apothecary's विष
 apparatus का khaz'goroth
-
+ज़ाहिर तौर पर
 apparently वे कहना
-
-
+प्रेत
+प्रकट होना
 
 appearance - भीड़ मंत्री
 appearance - भीड़ निकट
@@ -1446,7 +1446,7 @@ appearance - भीड़ टैंक
 सेब falls को भूमि
 सेब-berry hooch
 apples को oranges
-
+आवेदक
 लगाओ
 लगाओ anemone chemicals
 लगाओ argent pony
@@ -1488,9 +1488,9 @@ apples को oranges
 लगाओ seduction gland
 लगाओ को गिल्ड
 applying वह lure
+मुलाक़ात
 
-
-
+सराहना करना
 appreciate यह
 appreciate वह आमंत्रण
 
@@ -1514,7 +1514,7 @@ appreciate वह आमंत्रण
 शिष्य skinner
 शिष्य tailor
 शिष्य yufi
-
+पास जाना
 
 
 
@@ -1780,7 +1780,7 @@ arcanum का vicious बुद्धिमत्ता
 arcanum का vicious ताकत
 
 archaeology पेटी
-
+प्रधान फ़रिश्ता
 archeology साफ़
 archeology distance - ठंडा
 archeology distance - गर्म
@@ -1795,12 +1795,12 @@ archer's कृपा
 तीरंदाज़ी लक्ष्य पुतला वाहन अभिलेख
 archimonde आग
 archimonde's अँधेरा
-
+अभिलेखीय
 archivist's प्रतीक
 
 archmage altaeric रूपांतर
 archmage vargoth's अनुष्ठान
-
+मेहराब
 arcing धमाका
 arcing जलाओ
 arcing ऊर्जा
@@ -1922,13 +1922,13 @@ argent ज्ञान
 arguably बेहतर
 arguably वह सर्वश्रेष्ठ
 arguably वह सबसे बुरा
-
+बहस करना
 
 argus छाया जादूगर रूपांतर
 
 
 aria का बुरा luckydo
-
+उठना
 arlokk रूपांतर
 बाँह
 बाँह मृत नुकसान kologarn
@@ -1939,13 +1939,13 @@ arlokk रूपांतर
 बाँह बुहारना
 बाँह स्वयं
 
-
+आर्मागेडन
 armed और dangerous
 arming भूमि बारूदी
 arming दृश्य नारंगी
 arming दृश्य लाल
 arming दृश्य पीला
-
+युद्धविराम
 armoire कैमरा
 armoire अदृश्य
 कवच
@@ -1963,7 +1963,7 @@ armoire अदृश्य
 कवच मूल्य
 कवच2
 armore कैमरा
-
+बख़्तरबंद
 
 armored नीला dragonhawk
 armored नीला हवा सवार
@@ -1975,7 +1975,7 @@ armored लाल dragonhawk
 
 
 
-
+कवचकार
 बाँहें
 बाँहें पीछे पीछे
 बाँहें योद्धा
@@ -1988,15 +1988,15 @@ arngrim's दाँत
 aronus custom सवारी
 के आसपास
 के आसपास thirty
+व्यवस्था करना
+गिरफ़्तारी
 
-
-
-
+आगमन होना
 arrival का वह naaru
+पहुँचना
 
-
-
-
+अहंकार
+घमंडी
 तीर
 तीर हमला
 तीर प्रवाह शंकु परीक्षण
@@ -2096,17 +2096,17 @@ aryna टेलीपोर्ट
 रूप कुआँ
 रूप कुआँ रूप
 रूप तुम wish
-
+जल्द से जल्द
 asaq conversation श्रेय
-
+ऊपर चढ़ना
 ascend को वह heavens
-
+प्रभुत्व
 ascendant प्रहार
-
+स्वर्गारोहण
 राख
 राख तात्विक प्रकट
 राख तूफ़ान
-
+शर्मिंदा
 
 
 
@@ -2140,7 +2140,7 @@ ashtongue लहर b
 ashweb जाल
 
 
-
+एशिया
 
 asira ड्रैक बल asira को dismount
 
@@ -2152,8 +2152,8 @@ ask hakmud को छोड़ो
 ask mojodishu को छोड़ो
 ask mystic birdhat को छोड़ो
 
-
-
+पूछा
+पूछता है
 asleep चालू वह job
 पहलू
 पहलू का arlokk
@@ -2174,7 +2174,7 @@ asleep चालू वह job
 पहलू का venoxis
 पहलू चरण मंत्र
 
-
+दम घोंटना
 
 गाँड
 गाँड clown
@@ -2194,7 +2194,7 @@ assassin's आवरण
 assassin's दृष्टि
 assassin's दृष्टि सजावट
 
-
+हत्या करना
 
 
 assassination आयोजन initialize
@@ -2220,15 +2220,15 @@ assign geist मारो श्रेय को स्वामी
 assign पिशाच मारो श्रेय को स्वामी
 assign मारो श्रेय को स्वामी
 assign skeleton मारो श्रेय को स्वामी
-
+कार्यभार
 
 assist चैंपियन
 assist वह टैंक
 
 
 assuming वह
-
-
+क्षुद्रग्रह
+दमा
 
 
 astral कवच
@@ -2288,15 +2288,15 @@ atal'ai लाश खाना
 atal'ai विष
 
 atal'ai skeleton टोटम
-
+खाया
 ate और बाएं नहीं crumbs
-
+एथलेटिक्स
 atiesh दृश्य
-
-
+एटीएम
+प्रायश्चित
 atrophic प्रहार
 atrophic विष
-
+क्षय
 
 
 attach तोप गेंद 1
@@ -2468,26 +2468,26 @@ attacked खिलाड़ी
 attacker चंगा अवशोषित बग
 attacker बस बाएं
 attacker चालू मुझे
-
+हमला करते हुए
 attacking खिलाड़ी
 
 
 
-
+ध्यान
 
 
 attention span खोया हुआ
-
-
-
-
+क्षीण करने वाला
+क्षीणन
+रवैया
+आकर्षित करना
 
 attract क्रुद्ध kodo
 attract पिशाच
 attract जादू
 attract rift प्रकट
-
-
+आकर्षण
+सुर मिलाना
 
 attune को kypari vos
 
@@ -2498,18 +2498,18 @@ attuned को प्रकृति 10 dose कमी
 attuned को प्रकृति 2 dose कमी
 attuned को प्रकृति 25 dose कमी
 attunement को वह केंद्र
-
+सुर मिलाते हुए
 
 नीलामी
 नीलामी घर
-
-
+ऑडियोबुक
+उफ़
 augment पीड़ा
 augment रून
 augment दृष्टि
 
 
-
+चाची
 auntie stormstout सजावट
 आभा
 आभा किरण परीक्षण
@@ -2575,7 +2575,7 @@ aural झटका
 austere earthsiege हीरा
 austere आदिम हीरा
 austere shadowspirit हीरा
-
+ऑस्ट्रेलिया
 
 auto हमला
 auto आग
@@ -2586,14 +2586,14 @@ auto गति boost
 
 auto जादू की छड़ी
 auto-मरम्मत
-
-
-
+आत्मकथा
+स्वचालित तोप
+ऑटोकरेक्ट
 autocorrect मिला मुझे
 
 automated shredder मौत notify
 automatic मरम्मत किरण
-
+स्वचालन
 automation बनाओ friendlies नारंगी
 automation mechanic प्रतिरक्षा
 automation जकड़न मंत्र
@@ -2601,13 +2601,13 @@ automation जकड़न मंत्र
 पतझड़ फूल sapling दृश्य
 पतझड़ फूल firework
 av खोज अदृश्य type एक
-
-
+हिमस्खलन
+अवतार
 avatar का निराशा
 avatar का ज्वाला
 avatar का hakkar है summoned
 avatar का jade
-
+बदला लेना
 avenger न्याय बोनस
 avenger's ढाल
 
@@ -2616,16 +2616,16 @@ avenging क्रोध
 avenging क्रोध
 avenging आत्माएँ
 avenging प्रकोप
-
+औसत
 
 
 aviana's होगा
-
+बचना
 avoid यह
 avoid वह किरण
 avoid वह beams
 avoid वह mechanic
-
+टाला जा सकने वाला
 
 avoidance का वह साँप
 avruu's गोला
@@ -2673,16 +2673,16 @@ awakening छड़
 पुरस्कार valor 1000
 पुरस्कार valor 500
 पुरस्कार ysondre मारो श्रेय
-
+जागरूक
 दूर से
 दूर से वह बॉस
 शानदार
 शानदार दल ensemble
 शानदार औषधि
 शानदार2
+भयानक
 
-
-
+जागृत
 
 कुल्हाड़ी
 कुल्हाड़ी प्रहार
@@ -2699,12 +2699,12 @@ axis model - संदूक रक्त पीछे
 aynasha's तीर
 aynasha's धनुष
 aynasha's जकड़न
-
+यो
 aysa बधाई टाइमर
 aysa crashed ship संरक्षक आभा
 aysa संरक्षक आभा
 aysa हवा chamber संरक्षक आभा
-
+अय्य
 
 azeroth जलता
 azil दृश्य
@@ -2752,7 +2752,7 @@ baby murloc निष्क्रिय
 
 
 
-
+कुंवारे
 पीछे
 पीछे और forth
 पीछे पर वह शुरू फिर से
@@ -2789,25 +2789,25 @@ baby murloc निष्क्रिय
 पीछे को वह बिंदु
 पीछे कल
 पीछे ऊपर
-
-
-
+पीठ दर्द
+पीठ तोड़ने वाला
+पलटवार ज्वाला
 पीछेआग
 background आभा
 पीछेहाथ
 
-
-
+प्रतिक्रिया
+बस्ता
 backpack स्थिति
 backpack दृश्य
 पीछेवार
 पीछेवार targeting
+पीठ में छुरा
+बैकअप
 
+पीछे की ओर
 
-
-
-
-
+जीवाणु
 बुरा
 बुरा गाँड
 बुरा attitude
@@ -2839,13 +2839,13 @@ backpack दृश्य
 बुरा winner
 बुरा2
 बुरा3
-
+बदमाश
 बिल्ला का kypari zar
 बिल्ला का वह protector
 बिल्ला का वह swarmguard
 badger पदक
 
-
+बुरी तरह
 
 bael'gar's उग्र सार
 baelog's valhalla गोली
@@ -2862,8 +2862,8 @@ bait यह यहाँ
 
 bait वह बॉस
 bait उन्हें
-
-
+चारा डालना
+सेंकना
 bake mulgore spice रोटी
 baked manta किरण
 baked पत्थरमछली
@@ -2884,7 +2884,7 @@ baker टीम broadcast स्वामी
 संतुलन खंभा निकास मुझे आभा
 संतुलन खंभा landing टक्कर
 संतुलन खंभा दृश्य
-
+संतुलित
 
 
 
@@ -2916,17 +2916,17 @@ ballista आग - scene
 balloon गाड़ी contents
 balloon मारो श्रेय
 
-
+गेंदें
 balnazzar रूपांतर
 balnazzar रूपांतर स्तब्ध
-
+धम
 bambina's प्रतिशोध
-
+बेवकूफ़ बनाया
 प्रतिबंध
 प्रतिबंध यह
 प्रतिबंध taunts एक mogu
 ban's बम
-
+केला
 banana पट्टी
 banana पट्टी remove
 banana बौछार
@@ -2936,7 +2936,7 @@ banana बौछार
 banana उछालो
 
 
-
+केले
 Hate Dummy
 
 पट्टी
@@ -2949,11 +2949,11 @@ Hate Dummy
 पट्टी का वह शाश्वत sage
 पट्टी का valor
 
-
-
+पट्टी बंधा
+पट्टी बाँधना
 पट्टीयह guile
 bandit's चिह्न
-
+अभिशाप बना
 bane का कयामत
 bane का infinity
 bane का treachery
@@ -2974,9 +2974,9 @@ banging वह gong
 निष्कासन स्थिति बड़ा पीला
 निष्कासन स्थिति छोटा पीला
 निष्कासन thundering exile
-
+निर्वासित
 banished से shattrath शहर
-
+निर्वासन
 banishment का शल्क
 बैंक
 बैंक errand
@@ -3005,7 +3005,7 @@ banshee ख़तरा
 
 banshee's जादू mirror
 banshee's ढाल
-
+हँसी-मज़ाक
 पट्टी
 baradin उपचार औषधि
 baradin थामो closure चेतावनी
@@ -3031,15 +3031,15 @@ barbecued buzzard पंख
 barbed जाल
 barbed गोली
 
-
-
+काँटे
+मुश्किल से
 barely जीवित
 barely made यह
 
 bark का कयामत
 bark का वह walkers
 barking ऊपर वह wrong पेड़
-
+पेड़ की छाल
 Berserk Duration Increase
 
 barnacle दल गायब
@@ -3070,9 +3070,9 @@ baroque तलवार scabbard
 पीपा बंद
 पीपा targeting
 पीपा उछालो
-
+तेज़ी से निकला
 barreled नियंत्रण आभा
-
+बैरल
 barrens खिलना
 
 
@@ -3082,14 +3082,14 @@ barricade विस्फोट
 अवरोध का प्रकाश
 अवरोध stance
 barrrage का आग
-
+वस्तु विनिमय
 
 आधार
 आधार शिविर चिह्न
 आधार गुप्त
 आधार दृश्य
-
-
+बेसबॉल
+आधारित
 based और redpilled
 based चालू
 
@@ -3107,7 +3107,7 @@ basilisk त्वचा
 
 basket विस्फोट
 basket का crocs
-
+बास्केटबॉल
 
 
 हरामी
@@ -3121,12 +3121,12 @@ bat जाल
 bataari मशाल
 bathed में प्रकाश
 bathed में क्रोध
-
+बाथरूम
 bathroom तोड़ो
+घोल
 
 
-
-
+बैटरी
 लड़ाई
 लड़ाई आभा
 लड़ाई कैमरा custom सवारी
@@ -3253,7 +3253,7 @@ beak टाइमर आभा
 किरण को zelfrax
 किरण दृश्य
 beaming earthsiege हीरा
-
+फलियाँ
 भालू
 भालू animal
 भालू कवच
@@ -3301,7 +3301,7 @@ beaming earthsiege हीरा
 beast's चिह्न
 beastcaller फेंको
 
-
+पशु संहारक
 धड़कन
 धड़कन एक मृत घोड़ा
 धड़कन नीचे
@@ -3315,22 +3315,22 @@ beautiful chalcedony हार
 
 
 
-
+क्योंकि
 because का
 beckon का anachronos
 
+इशारे से बुलाया
 
-
-
+बनना
 become बॉस छाया
 become मेरा spar buddy
 
 become stormwind harbor रक्षक
 
-
-
-
-
+बिस्तर पर
+शयनकक्ष
+मधुमक्खी
+गोमांस
 beehive स्थिति
 रहा
 रहा एक while
@@ -3347,7 +3347,7 @@ beehive स्थिति
 बियर वितरण
 बियर goggles
 बियर-basted crocolisk
-
+भृंग
 beetle बिल
 
 से पहले
@@ -3356,7 +3356,7 @@ beetle बिल
 से पहले2
 befouled जल
 
-
+भ्रम
 आरंभ
 आरंभ approach एक
 आरंभ approach b
@@ -3369,21 +3369,21 @@ befouled जल
 आरंभ तुषार साँस हमला
 आरंभ korrah's tour
 
-
-
+शुरुआत
+बहकाना
 behemoth धावा
 पीछे
 पीछे चालू episodes
 पीछे वह स्तंभ
 पीछे वह बार
 पीछे तुम
-
+हल्का भूरा
 
 
 
 
 bejeweled wizard's कलाईबंद
-
+डकार
 belch धमाका
 
 believe में बेहतर दिन
@@ -3391,8 +3391,8 @@ believe में स्वयं
 believe यह या नहीं
 believe मुझे
 believe हम सकता जीत
-
-
+विश्वास किया
+मानता है
 घंटी
 घंटी प्रवाह
 घंटी shake
@@ -3422,14 +3422,14 @@ below शून्य
 बेल्ट का वह लंबा सड़क
 बेल्ट का वह रात आकाश
 बेल्ट का वह titans
-
+बेंच
 bench वह खिलाड़ी
 
+बेंच पर बैठाया
 
-
-
-
-
+आशीर्वचन
+फ़ायदा
+लाभ उठाने
 
 berserk vo चालू
 berserker आभा
@@ -3452,7 +3452,7 @@ berzerker blaze विस्फोट
 besalt खरगोश मंत्र spawner
 beseech आशीर्वाद
 
-
+घेराबंदी करना
 सर्वश्रेष्ठ
 सर्वश्रेष्ठ case scenario
 सर्वश्रेष्ठ deals anywhere
@@ -3482,7 +3482,7 @@ bestial रोना
 bestial गर्व
 bestial दहाड़
 bestial प्रकोप
-
+पक्का दोस्त
 
 bestow रक्त
 bestowal का angerforge
@@ -3493,8 +3493,8 @@ bestowal का ironstar
 bestowal का moltenfist
 bestowal का shadowforge
 bestowal का thaurissan
-
-
+शर्त
+बीटा
 
 bethekk's आशीर्वाद
 bethod's तलवार चुनौती
@@ -3529,9 +3529,9 @@ bfgc पूर्ण
 
 bg reinforcements - ondeath सक्रियण आभा
 भाई
+पूर्वाग्रह
 
-
-
+बोली
 bidding सोना
 बड़ा
 बड़ा baby
@@ -3595,7 +3595,7 @@ bilgewater cartel ध्वज
 bilgewater चैंपियन
 
 bilious काढ़ा साँस
-
+अरब
 
 billy goat धमाका
 बाँधो
@@ -3641,9 +3641,9 @@ bindings का बिजली reflexes
 bindings का submission
 
 bio तोड़ो
-
-
-
+जीवनी
+जीव विज्ञान
+जैवदीप्ति
 
 bipsi's दस्ताने
 पक्षी
@@ -3653,20 +3653,20 @@ bipsi's दस्ताने
 पक्षी आत्मा illusion
 पक्षी झपट्टा
 
-
+जन्म
 birth मंत्र
 birth मृत दृश्य
 birth पुतला मंत्र
-
+जन्मदिन
 birthday केक
 birthday दल
 birthing ज्वाला
-
+सबसे अच्छा गियर
 bis उपकरण
 कुतिया
 
-
-
+चिड़चिड़ा
+बिटकॉइन
 काटो
 काटो knut
 काटो मुझे
@@ -3675,7 +3675,7 @@ bis उपकरण
 काटो वह हाथ वह feeds तुम
 biting ठंड
 biting ठंडा
-
+कड़वा
 bitter धमाका
 bitter काढ़ा
 bitter काढ़ा आभा
@@ -3819,7 +3819,7 @@ blackhorn breaks मुक्त
 blackhowl's क्रोध
 blackhowl's होगा
 blackmouth तेल
-
+बिजली गुल
 blackout काढ़ा
 
 blackout तत्काल
@@ -3907,7 +3907,7 @@ blanche's boomer काढ़ा शक्ति पट्टी
 blanche's boomer काढ़ा शक्ति बटन
 blanche's रसायन का replenishment
 blanched needle कुकुरमुत्ता
-
+कंबल
 विस्फोट
 धमाका नोवा
 धमाका का वायु
@@ -3918,8 +3918,8 @@ blanched needle कुकुरमुत्ता
 धमाका लहर
 धमाका-brewed
 blastbarrel दल primer
-
-
+पटाखे
+उड़ा दिया
 
 blasterboot कूदना 01
 blasterboot कूदना 02
@@ -3998,7 +3998,7 @@ bleeding काटो
 bleeding दिल
 bleeding बाहर
 bleeding घाव
-
+उफ़्फ़
 धन्य
 धन्य निहाई
 धन्य कलाईबंद
@@ -4023,7 +4023,7 @@ bleeding घाव
 धन्य trillium greaves
 धन्य हथियार coating
 धन्य जादूगर तेल
-
+धन्यता
 आशीर्वाद
 आशीर्वाद का a'dal
 आशीर्वाद का aessina
@@ -4133,7 +4133,7 @@ blew मेरा expectations
 
 झुलसाखून infusion
 
-
+संक्रमित भूमि
 blighted तीर
 blighted चीख
 blighted बीजाणु
@@ -4149,9 +4149,9 @@ blightguard remove भेस
 अंधा spot
 अंधा प्रहार
 अंधा whelp
-
+अंधा किया
 blinded द्वारा क्रोध
-
+आँखों की पट्टी
 
 अंधा करने वाला dirt
 अंधा करने वाला धूल
@@ -4166,10 +4166,10 @@ blinded द्वारा क्रोध
 अंधा करने वाला विष
 अंधा करने वाला webs
 अंधाओर
-
+अचानक घिरा
 
 blingtron संगीत
-
+पलक झपकाना
 blink कूलडाउन कमी
 blink टक्कर
 blink प्रहार
@@ -4185,16 +4185,16 @@ blistering विष
 
 blistering tentacle सवारी वाहन
 blistering घाव
-
+बिजली हमला
 blitz आह्वान
 blitz आह्वान चालू
 
 blitzkrieg initialize prevent मंत्र 01
-
+बर्फ़ीला तूफ़ान
 blizzard पत्थर
 
-
-
+फूलना
+फूला हुआ
 bloated वीभत्स feign मौत
 bloating काढ़ा
 रोकना
@@ -4248,8 +4248,8 @@ bloating काढ़ा
 अवरोध2
 blockade विस्फोट खरगोश - आग
 blockade विस्फोट खरगोश - जल
-
-
+अवरुद्ध
+अवरोधन
 blonde सवारी yak
 खून
 रक्त और गर्जन
@@ -4362,10 +4362,10 @@ blonde सवारी yak
 रक्त बाघ कंधे
 रक्त worms
 रक्त-soaked invitation
-
+ख़ूनख़राबा
 bloodbath बटन
 
-
+रक्त बेरी
 खूनउबालो
 खूनबिजली
 bloodbolt छपाक
@@ -4422,9 +4422,9 @@ bloodhilt मारो श्रेय
 लहूलुहान wyrmhide शिरस्त्राण
 लहूलुहान wyrmhide टाँगें
 लहूलुहान wyrmhide कंधे
-
+रक्तस्राव कराना
 bloodlord's आभा
-
+रक्त पिपासा
 bloodlust स्थिति
 खूनकुचलना brutebane stout
 खूनकुचलना buzz
@@ -4461,7 +4461,7 @@ bloodspore विष
 bloodstone पट्टी
 bloodstone टेलीपोर्ट
 खूनतूफान
-
+रक्त उछाल
 bloodtalon शिशु आभा
 
 रक्तपिपासा
@@ -4548,7 +4548,7 @@ bloodtalon शिशु आभा
 
 
 
-
+रक्त विष
 bloodvine जूते
 
 bloodvine पायजामा
@@ -4581,7 +4581,7 @@ bloodwash पेटी दृश्य
 खूनी जल सजावट
 खिलना
 खिलना चाँद lotus
-
+खिलता हुआ
 फूल
 फूल targetting
 blossoming प्राचीन
@@ -4612,7 +4612,7 @@ blowing ऊपर legion antenna
 
 blown पोर्टल
 
-
+मुगदर
 bludgeoning प्रहार
 नीला
 नीला आभा
@@ -4700,10 +4700,10 @@ bludgeoning प्रहार
 नीला wyrmrest warden किरण
 नीला2
 bluetip पदक
-
+झाँसा
 bluff खोज श्रेय
 कुंद
-
+धुंधलापन
 blurred गति
 blurring वार
 
@@ -4727,13 +4727,13 @@ board बचाव शिल्प
 board दृश्य
 boarded बचाव शिल्प
 boarding sub मारो श्रेय
-
+नाव
 boat आग
 boat targeting पुतला
 boat टेलीपोर्ट
 bobbing के लिए apples
 bodacious दरवाज़ा knocker
-
+धो डाला
 
 शरीर
 शरीर और आत्मा
@@ -4742,7 +4742,7 @@ bodacious दरवाज़ा knocker
 शरीर खींचो
 शरीर पटक
 शरीर switch
-
+शरीर पर वार
 bog गैस
 bog कोड़ा
 bogblossom धक्का
@@ -4777,9 +4777,9 @@ bold dragon's आँख
 
 
 bold serpent's आँख
+सुदृढ़
 
-
-
+मज़बूती देना
 
 बिजली
 बिजली धावा bramble
@@ -4818,13 +4818,13 @@ bolthorn's रून का ज्वाला
 बम tick ध्वनि
 बम उछालो
 bomb's दूर
-
+बमबारी करना
 bombard सुरक्षा
 
-
+बमबारी
 bombay बिल्ली
 bombed यह
-
+बमवर्षक
 
 bomber मारा
 
@@ -4871,8 +4871,8 @@ bond का वह val'kyr
 bonechewer काटो
 
 हड्डीठिठुरन blizzard
-
-
+हड्डी तोड़
+हड्डी पीसने वाला
 bonereaver's धार
 हड्डियाँ का bwonsamdi
 हड्डियाँ का bwonsamdi आभा
@@ -4880,14 +4880,14 @@ bonereaver's धार
 bonescythe कलाईबंद
 bonescythe कवच
 bonescythe संदूक
-
+हड्डी काँटा
 
 bonfire भेस
 
 bonfire's आशीर्वाद
 bonfire's आशीर्वाद रद्द
-
-
+टपली
+पागलपन भरा
 बोनस
 बोनस burial trove चाबी
 बोनस चकमा
@@ -4910,9 +4910,9 @@ boogaloo धमाका
 पुस्तक का stars
 पुस्तक का survival
 पुस्तक का वह ages
-
-
-
+बुकिंग
+बुकमार्क किया
+किताबों की दुकान
 धमाका
 धमाका जूते
 धमाका जूते खरगोश आभा
@@ -4923,9 +4923,9 @@ boogaloo धमाका
 धमाका fuse
 धमाका गोली
 धमाका दृश्य
-
+बूमर
 boomer काढ़ा प्रहार
-
+बूमरैंग
 boomerang बिजली बिजली
 booming आवाज़
 boomshroom विस्फोट
@@ -4934,8 +4934,8 @@ boon का bwonsamdi - बल मंत्र
 boon का ज़िंदगी
 boon का वह loa
 
-
-
+बूस्ट किया गया
+बूस्टर
 
 boot heel के साथ scrollwork
 boot को वह सिर
@@ -4957,10 +4957,10 @@ boot उछालो
 जूते का wintry endurance
 
 booze थूक
+टपला गया
+सरहद
 
-
-
-
+ऊबाना
 borean कवच किट
 borean किरण टक्कर
 borean चमड़ा
@@ -4969,7 +4969,7 @@ borean चमड़ा
 बोर का खेल
 
 
-
+उधार लेना
 
 borrowed समय
 बॉस
@@ -5144,8 +5144,8 @@ borrowed समय
 बॉस
 बॉस3
 
-
-
+बॉट
+दोनों
 both और
 
 botm - बुलबुला काढ़ा - pop
@@ -5161,7 +5161,7 @@ botm - flowery काढ़ा - grow
 बोतल का विष
 बोतल का wildfire
 बोतल toad
-
+बोतलबंद
 bottled क्रोध
 नीचे
 नीचे fragging
@@ -5169,7 +5169,7 @@ bottled क्रोध
 नीचे tier
 bottomless थैला
 नीचेकम pit
-
+ख़रीदा
 bought वह account
 शिलाखंड
 शिलाखंड हमला
@@ -5195,7 +5195,7 @@ bouncing बिजली
 bouncing बिजली bounced
 bouncing बिजली चालू
 bouncing धावा
-
+उछलने वाला
 बँधा
 बँधा ज्वालाएँ
 बँधा servant
@@ -5212,23 +5212,23 @@ bountiful खाना
 bounty का वह फ़सल
 धनुष
 धनुष को मुझे
-
-
+कटोरा
+कटोरे
 bowmen पुतला
 
 bowmen निगलना mantid
 
-
+धनुष प्रहार
 bowshot टक्कर ज्वाला अपडेट
 डिब्बा
 डिब्बा का बम
 boxed धमाका धमाका
+मुक्केबाज़ी
+लड़का
 
-
-
-
-
-
+प्रेमी लड़का
+लड़के
+बेवकूफ़
 bracelet का jade और coins
 कलाईबंद
 कलाईबंद का विनाशकारी ताकत
@@ -5268,11 +5268,11 @@ braided eternium ज़ंजीर
 bramble मारो
 
 bramblescar growth आह्वान
-
+काँटेदार छड़ी
 bramblewood बेल्ट
 bramblewood जूते
 bramblewood शिरस्त्राण
-
+शाखा
 branch का nordrassil बॉस सजावट
 branch का nordrassil जीत सजावट
 
@@ -5281,13 +5281,13 @@ brann उड़ान चरण चिह्न
 brann स्वास्थ्य checker
 brann संकेत को स्वयं
 brann रूपांतर
-
+शेखी
 बहादुर
 brave's भड़क
 brave's भड़क प्रभाव
 
 bravo company क्षेत्र किट
-
+झगड़ा
 brawl बॉस जीत जवाबी
 brawler विस्फोट
 brawler भाग 00
@@ -5309,8 +5309,8 @@ brazier आग
 
 brazier का नृत्य ज्वालाएँ
 brazier धुआँ
-
-
+ब्राज़ील
+ब्राज़ीलियाई
 अभी आता हूँ
 अभी आता हूँ दो मिनट
 breach कवच
@@ -5361,13 +5361,13 @@ breadth का तुषार चालू
 तोड़ोनीचे
 तोड़ोतेज़
 breakin' सामान
-
+टूटना
 breaking और entering
 breaking पीपा
 
 breaking वह ज़ंजीरें
 breaking वह नियम
-
+ब्रेक
 breaks वह mold
 कवच का प्राचीन steel
 कवच का राजा
@@ -5391,7 +5391,7 @@ breaks वह mold
 साँस का वह काला राजकुमार
 साँस का वह ड्रैगन
 साँस का y'shaarj
-
+साँस लेना
 breathe गहरा
 
 breathing आग
@@ -5493,7 +5493,7 @@ brewfest setup दल - गोबलिन
 brewfestive holiday सवारी
 
 काढ़ाशिरस्त्राण
-
+शराब बनाना
 brewing दृश्य
 brewmaiden गायब नियंत्रण आभा
 
@@ -5512,11 +5512,11 @@ brewmoon festival टेलीपोर्ट
 
 
 brianna's experimental मंत्र
-
+रिश्वत
 पुल
 पुल आयोजन
 bridges जला
-
+लगाम
 Bridle Channe
 brief explanation कृपया
 brief स्तब्ध
@@ -5579,7 +5579,7 @@ brilliance आभा
 देदीप्यमान titansteel treads
 देदीप्यमान जादूगर तेल
 brinescale विष
-
+लाना
 bring में वह sub
 bring यह
 bring चालू वह घृणा
@@ -5587,7 +5587,7 @@ bring पीड़ा
 
 
 bringing तुम में
-
+लाता है
 brings पीछे memories
 briny cutter अदृश्य स्वयं
 
@@ -5608,13 +5608,13 @@ bro पकड़ो नहीं इस्तेमाल
 bro क्या
 
 broadcast क्रिस्टल संदेश
-
+एक साथ गोलाबारी
 brogg's टोटम
 
 broiled ड्रैगन दावत
 broiled पहाड़ trout
 broiling लावा आभा
-
+कंगाल
 broke वह अभिलेख
 टूटा
 टूटा रूप नर्क
@@ -5647,7 +5647,7 @@ broke वह अभिलेख
 टूटा wagon विस्फोट
 टूटा होगा
 टूटा प्रकोप रसायन
-
+कांस्य
 bronze कुल्हाड़ी
 bronze पट्टी का बल
 bronze लड़ाई कुल्हाड़ी
@@ -5679,10 +5679,10 @@ brood का onyxia
 brood महामारी
 brood क्रोध
 broomstick रूपांतरण
+भाई साहब
 
 
-
-
+लाया
 भूरा
 भूरा ड्रैगन turtle
 भूरा elekk
@@ -5703,15 +5703,15 @@ broomstick रूपांतरण
 भूरा skeletal घोड़ा
 भूरा साँप
 भूरा भेड़िया
-
+अरे यार
 bruh क्षण
-
+चोट का निशान
 
 bruising प्रहार
 brunnhildar भेस
 
-
-
+ब्रश
+झाड़ी की आग
 brushfire जलाओ आभा
 brushfire जला क्षेत्र visualization
 brushfire जाँच valid location
@@ -5741,7 +5741,7 @@ brute पटक
 
 brutusk ज़ंजीर बिजली
 brutusk आह्वान आभा
-
+वैसे
 बुलबुला
 बुलबुला और abscess आह्वान - स्वामी
 बुलबुला किरण
@@ -5768,7 +5768,7 @@ brutusk आह्वान आभा
 बुलबुला जाल मौत आभा
 बुलबुला ऊपर
 
-
+बुलबुले में
 बुलबुले
 
 
@@ -5778,7 +5778,7 @@ bubbling काढ़ा
 
 
 
-
+बुलबुलेदार
 
 buck बाएं चेतावनी
 buck दाएं चेतावनी
@@ -5787,7 +5787,7 @@ buck दाएं चेतावनी
 बाल्टी lands
 बाल्टी सूची
 बाल्टी का meaty कुत्ता खाना
-
+उछल-कूद
 budd पुतला 01
 budd धक्का
 budd nedreck - फेंको शीशी
@@ -5795,7 +5795,7 @@ budd nedreck - फेंको शीशी
 
 buddied ऊपर
 
-
+बजट
 
 बढ़ावा
 बढ़ावा खाना
@@ -5804,7 +5804,7 @@ buddied ऊपर
 बढ़ावा वह छापा
 बढ़ावा ऊपर
 बढ़ावा2
-
+बफ़ किया गया
 buffed ऊपर
 buffeting हवाएँ का susurrus
 बग
@@ -5850,8 +5850,8 @@ building आग
 building गति
 building गति प्रभाव
 building गति चालू
-
-
+बिल्ड
+निर्मित हुआ
 bulging थैला का charms
 
 bull झपट
@@ -5861,7 +5861,7 @@ bulldozer exorcism मारो श्रेय
 गोली नियंत्रक आवधिक
 गोली नियंत्रक आह्वान प्रभाव अंधकार
 गोली आह्वान चालू
-
+ज़िद्दी
 बकवास
 किला
 किला भेस
@@ -5878,14 +5878,14 @@ bungie कूदना 01
 खरगोश immolation
 खरगोश सवारी वाहन
 
-
+बोया
 
 burd sticker टक्कर
 burden का अनंतता
 burden का guilt
 burden का proof
 burden का वह मुकुट
-
+बर्गर
 burgy blackheart's handsome टोपी
 burgy blackheart's pirate टोपी
 burlap trail ambush खींचो
@@ -6031,9 +6031,9 @@ burninate मारो श्रेय
 जलता घाव
 जलता wounds
 जलता प्रकोप
-
+थकान
 burnt पेड़ दृश्य
-
+डकारना
 बिल
 बिल हमला
 बिल दूर
@@ -6045,7 +6045,7 @@ burnt पेड़ दृश्य
 बिल में को domination बिंदु
 बिल prep
 बिल दृश्य
-
+बिल खोदना
 विस्फोट
 विस्फोट पर वह seams
 विस्फोट नुकसान
@@ -6067,7 +6067,7 @@ burnt पेड़ दृश्य
 विस्फोट का गति
 विस्फोट का गति - permanent
 विस्फोट गोली
-
+फटना
 bursting गर्व
 bursting बीज
 buru रूपांतर
@@ -6077,11 +6077,11 @@ bury फलक
 bury वह hatchet
 
 bus रुको
+झाड़ी
 
 
-
-
-
+पकड़ा गया हुआ
+व्यस्त
 
 busy बाद में
 busy आज
@@ -6092,9 +6092,9 @@ butcher चीरो
 butcher सोखना
 
 
-
-
-
+नितंब
+मक्खन
+तितली
 बटन 1
 बटन 10
 बटन 2
@@ -6115,10 +6115,10 @@ buttress जाल
 खरीद रहा हूँ
 खरीद रहा हूँ एक दौड़ना
 खरीद रहा हूँ materials
-
+पूरी ख़रीद
 
 buzzer बलढालना
-
+गोलाकार आरी
 
 
 bwonsamdi हड्डियाँ dot
@@ -6144,7 +6144,7 @@ c'est la vie लंबा
 
 caber टक्कर
 caber उछालो
-
+ठहाका
 
 cackling चीख
 
@@ -6152,11 +6152,11 @@ cadaver स्तब्ध
 cadaver उछालो
 
 
-
+कैफ़े
 पिंजरा कब्ज़ा blackout आभा
 पिंजरा जाल
 पिंजरा जाल - आह्वान
-
+पिंजरे में बंद
 
 caimas सक्रिय अंडा
 caimas आवधिक
@@ -6166,12 +6166,12 @@ cairne pyre श्रेय
 caladis brightspear अदृश्यता
 
 calcinder आग दृश्य
+गणना करना
 
-
-
+सोचा-समझा
 calculated चंगा
-
-
+गणना
+कैलकुलेटर
 caledis's भेस
 calen humanoid रूपांतर
 calico बिल्ली
@@ -6355,7 +6355,7 @@ calico बिल्ली
 बुलाओ wyrmrest vanquisher
 बुलाओ xink's shredder
 बुलाओ2
-
+बुलाया
 called यह
 पुकार blaithe
 पुकार के लिए वायु सहायता
@@ -6370,8 +6370,8 @@ called यह
 पुकार वह कारवाँ
 पुकार wildhammer gryphon सवार
 पुकार सफाया
-
-
+निर्दयता
+कॉल
 calls के लिए aid
 शांत
 शांत से पहले वह तूफ़ान
@@ -6384,8 +6384,8 @@ calls के लिए aid
 शांत वह तूफ़ान
 calming नीचे
 calming गीत का वह singer
-
-
+कैलोरी
+आया
 came से nowhere
 camel मूर्ति मंत्र प्रभाव
 camel कुचलो
@@ -6425,7 +6425,7 @@ Camoflague Impact
 शिविर aparaje skybox
 शिविर झुंड
 शिविर receives communique
-
+कैंपर
 
 camping वह कब्रिस्तान
 
@@ -6479,7 +6479,7 @@ camping वह कब्रिस्तान
 नहीं सकता type तेज़
 नहीं सकता काम
 सकता2
-
+कनाडा
 रद्द 85149
 रद्द सक्रियण
 रद्द agatha
@@ -6616,7 +6616,7 @@ camping वह कब्रिस्तान
 रद्द wrynn आभा
 रद्द zazzo's auras
 रद्द क्षेत्र आभा
-
+रद्द किया गया
 
 
 
@@ -6626,7 +6626,7 @@ candied sweet आलू
 
 canh's खज़ाना
 canned गर्मी
-
+स्वजाति भक्षण
 cannibalize मांस दृश्य
 cannibalize दृश्य
 तोप
@@ -6664,7 +6664,7 @@ cannibalize दृश्य
 तोप का गोला spin
 cannoneer प्रकट
 cannoneer's मशाल
-
+नहीं कर सकता
 cannot handle वह खेल
 
 
@@ -6684,7 +6684,7 @@ canyon ettin प्रकट मंत्र
 सीमा वह node
 सीमा आपका मारो
 
-
+धारिता
 capacitor निर्वहन
 capacitor अतिभार
 capacitor टोटम
@@ -6742,8 +6742,8 @@ capper बॉस कूदना
 
 
 
-
-
+कार
+कठोर खोल
 carapace का सूरज और छाया
 कारवाँ आभा
 कारवाँ गाड़ी शुरू चालू
@@ -6763,18 +6763,18 @@ carapace का सूरज और छाया
 कारवाँ तैयार
 कारवाँ दृश्य
 
-
-
+कार्बोनेशन
+कार्ब्स
 carcanet का वह सौ magi
 cardboard हत्यारा
-
-
-
+कार्डियो
+देखभाल
+सावधान
 careful निशाना
 
-
+ध्यान से
 carefully संग्रह
-
+लापरवाह
 caress का मौत
 
 carinda's प्रतिशोध
@@ -6798,7 +6798,7 @@ carriage सवारी
 
 
 carrion झुंड
-
+गाजर
 carrot साँस
 carrot साँस आह्वान
 carrot खोदो
@@ -6861,7 +6861,7 @@ carrot उछालो
 गाड़ी नियंत्रण कब्ज़ा बिंदु unit पूर्व
 गाड़ी नियंत्रण कब्ज़ा बिंदु unit उत्तर
 गाड़ी नियंत्रण कब्ज़ा बिंदु unit दक्षिण
-
+कार्टून
 carve भालू flank
 carve मांस
 carve मांस
@@ -6874,7 +6874,7 @@ carving पत्थर दृश्य
 झरना का ebon petals
 झरना का petals
 झरना का roses
-
+नकद
 cash प्रवाह
 
 cask का aged dalaran लाल
@@ -6894,12 +6894,12 @@ cask का peaked dalaran लाल
 मंत्र2
 मंत्र3
 मंत्री
-
+मंत्र डालना
 
 
 किला
 किला का रेत
-
+आकस्मिक
 
 casual गिल्ड
 casual खिलाड़ी
@@ -6913,7 +6913,7 @@ casual खिलाड़ी
 बिल्ली knocked कुछ के ऊपर
 बिल्ली प्रतिमा के साथ emerald आँखें
 बिल्ली2
-
+महाप्रलय
 cataclysm साँस
 
 cataclysm बलढालना
@@ -6941,8 +6941,8 @@ catalyst एक
 पकड़ो वह जल आत्मा
 पकड़ो उन्हें
 पकड़ो तुम बाद में
-
-
+श्रेणी
+कैटफ़िश
 
 catseye रसायन
 
@@ -6955,7 +6955,7 @@ caught में 8k
 caught बंद पहरा
 caught लाल handed
 caught ऊपर
-
+कड़ाह
 cauldron deposit जाँच
 cauldron diluted प्रभाव
 cauldron आयोजन पूर्ण
@@ -6980,9 +6980,9 @@ cauldron रस्सी
 
 cause और प्रभाव
 cause उन्माद
-
-
-
+कारण बना
+कारण बनता है
+पैदा करना
 कास्टिक amber
 कास्टिक रक्त
 कास्टिक गैस
@@ -6996,11 +6996,11 @@ cause उन्माद
 कास्टिक छिड़काव
 कास्टिक tar
 कास्टिक tar साफ़ बॉस बढ़ावा
-
+दागना
 cauterize स्वामी
 cauterize वह घाव
 cauterize घाव
-
+दागा गया
 cauterizing केंद्र
 cauterizing ज्वाला
 cauterizing ज्वाला charges
@@ -7016,7 +7016,7 @@ cauterizing प्रहार
 गुफा का scrolls श्रेय
 गुफा-में
 
-
+काँव
 cayden ambush खोज श्रेय
 
 cc यहाँ
@@ -7028,7 +7028,7 @@ cc वह सहायक
 
 
 
-
+बंद करना
 cease टेलीपोर्ट
 
 
@@ -7071,7 +7071,7 @@ celebration अवधि
 आकाशीय तूफ़ान
 आकाशीय प्रतियोगिता
 आकाशीय हवाएँ
-
+दिव्य प्राणी
 celestials बोनस
 celestials बोनस लूट
 celestials धक्का लूट
@@ -7087,7 +7087,7 @@ cenarion कवच
 cenarius प्रवेश द्वार पुतला
 cenarius आयोजन स्वामी
 censer का शाश्वत वेदना
-
+निंदा
 censure का वेदना
 censure का शाश्वत वेदना
 
@@ -7098,7 +7098,7 @@ centrifuge केंद्र निष्क्रिय
 centrifuge केंद्र दृश्य
 centrifuge ढाल
 
-
+निश्चित
 
 certificate का ownership
 certified गंदगी
@@ -7107,8 +7107,8 @@ cerulean उपहार का वह सारस
 
 
 
-
-
+भूसा
+खीज
 ज़ंजीर
 ज़ंजीर बिजली
 ज़ंजीर जलाओ
@@ -7133,14 +7133,14 @@ cerulean उपहार का वह सारस
 ज़ंजीर जाल
 ज़ंजीर दृश्य
 ज़ंजीर दृश्य 2
-
+ज़ंजीर में बंधा
 chained बिजली
 chained पकड़
 chained चंगा
 chained मन
 
 chained को stables
-
+मशीनगन
 
 chaining पकाना
 
@@ -7166,9 +7166,9 @@ chaining पकाना
 ज़ंजीरें का torture
 ज़ंजीरें का woe
 chainsaw फलक
-
-
-
+कुर्सी
+अध्यक्षता की
+चक्र
 chakra सोखना
 chakra प्रवाह
 chalice का वह पहाड़ राजा
@@ -7190,14 +7190,14 @@ chalice का वह पहाड़ राजा
 चुनौती मोड शुरू - प्रवाह
 चुनौती मोड शुरू - send आयोजन
 चुनौती veraku
-
+चुनौती देने वाला
 challenger है dazed
 challenger's रास्ता
 challenger's मशाल
-
+चुनौतीपूर्ण
 challenging चिल्लाना
 चलो
-
+गिरगिट
 चैंपियन
 चैंपियन का hellscream
 चैंपियन का ramkahen
@@ -7218,9 +7218,9 @@ champion's लावा coral
 
 champion's बाघ opal
 
+चैंपियनशिप
 
-
-
+मौका
 chance को बहाल स्वास्थ्य चालू मारो
 chance को बहाल माना चालू spellcast
 बदलो
@@ -7239,9 +7239,9 @@ chance को बहाल माना चालू spellcast
 बदलो वह strat
 बदलो2
 बदलो3
-
+बदल गया
 changed मेरा मन
-
+बदलाव
 changing वह subject
 प्रसारित करना
 प्रवाह वायु ढाल
@@ -7301,7 +7301,7 @@ chao संरक्षक आभा
 अराजक temperament
 chapel श्रेय
 chapel अदृश्यता
-
+अध्याय
 chapter 1 पूर्णता आयोजन
 chapter 2 पूर्णता आयोजन
 chapter और verse
@@ -7373,7 +7373,7 @@ charbroiled बाघ स्टेक
 आवेशित stormhammer बॉस emote
 आवेशित titanium specs
 आवेशित स्पर्श
-
+चार्ज हो रहा
 
 charging ox लहर
 charging ox लहर v2
@@ -7409,7 +7409,7 @@ charging ऊपर
 तावीज़ sully
 तावीज़ taylor
 तावीज़ woodland प्राणी
-
+मोहित
 charred भालू kabobs
 charred पृथ्वी
 charred भेड़िया मांस
@@ -7418,9 +7418,9 @@ charscale टाँग कवच
 
 chase नीचे
 chase उन्हें
-
-
-
+पीछा करते हुए
+डाँटना
+डाँटा गया
 बातचीत
 बातचीत बुलबुला
 बातचीत emote आभा
@@ -7432,7 +7432,7 @@ cheap गोली
 
 cheaper संयोजन moves
 cheaper ड्रूइड shapeshifting
-
+धोखा देना
 cheat मौत
 cheat उठाओ
 cheated मौत
@@ -7464,26 +7464,26 @@ cheating मौत
 जाँच आपका mail
 जाँच आपका messages
 
-
+चेकआउट
 जाँचबिंदु
-
-
+चीं चीं
+जयकार
 cheer ऊपर yi-mo त्याग
 
-
+चियर्स
 
 cheese सिर
 cheese यह
 
 
-
+रसोइया
 chef's टोपी
 cheiftain प्रहार
 chemical बम
 chemical बादल
 chemical ज्वालाएँ
 
-
+रसायन विज्ञान
 chen carries एक पीपा
 chen's festival काढ़ा
 
@@ -7502,7 +7502,7 @@ chests invisible किरण
 chewing रक्त splatters
 chewing बाहर
 
-
+ची
 chi बौछार
 chi धमाका
 chi काढ़ा
@@ -7519,24 +7519,24 @@ chi-ji निराशा beams चालू
 
 chi-ji's चुनौती
 chi-ji's आशा
-
+मुर्गी
 chicken खाना
 chicken क्रोध
 chicken कूदना
 
 chicken जाल
 chicken अन्य
-
+मुखिया
 
 chieftain's टोटम स्थिति
 chieftan's बुलाओ
 
 chihozen binono पीपा आभा
-
+शीतदंश
 बच्चा
 बच्चा का tortolla
 बच्चा2
-
+बचकाना
 बच्चाजैसा wonder
 
 children का deathwing
@@ -7577,7 +7577,7 @@ children's सप्ताह बल स्वामी को मंत्र
 ठिठुरन हवाएँ
 ठिठुरन शब्द
 
-
+ठंडा सा
 chimaeron क्षमताएँ
 chimaeron निकट attacks
 chimera गोली
@@ -7587,25 +7587,25 @@ chimeric दस्ताने
 chimeric पायजामा
 chimeric बनियान
 
-
+चीनी
 
 
 chirping डिब्बा
 chiseling किरण
 
-
+क्लोरोफ़ॉर्म
 
 cho's धमाका
 
 cho's हाथ तोप
 cho's teapot स्वामी
 
-
+चॉकलेट
 chocolate celebration केक
 chocolate बिस्कुट
 
 विकल्प
-
+गायक मंडली
 choke 'em बाहर
 दम घुटना
 दम घुटना बादल
@@ -7643,13 +7643,13 @@ chomp chomp श्रेय - आयोजन
 चुनो taoshi
 चुनो tenwu
 चुनो yalia sagewhisper
-
+काटना
 
 chop पेड़
-
+कोरस
 chosen का elune
 chosen एक
-
+क्रिसमस
 chromatic अराजकता
 chromatic लबादा
 chromatic दस्ताने
@@ -7666,7 +7666,7 @@ chromie फुसफुसाना
 
 
 chu's खोज मंत्र
-
+फेंकना
 chuck पीपा
 chuck पीपा
 chuck मांस
@@ -7684,7 +7684,7 @@ chum वह जल
 
 churning भूमि दृश्य
 churning stomach अम्ल
-
+चाओ
 अंगारा
 अंगारा फलक
 अंगारा fangs
@@ -7700,14 +7700,14 @@ cindercloth चोगा
 cindercloth बनियान
 
 cindergut जलाओ
-
+अंगारे
 
 cinderslither आभा
 
 cinderweb cocoon नुकसान
 cinderweb अंडा hatch
 
-
+सिनेमा
 cinematic - मन नियंत्रण
 cinematic टाइमर
 
@@ -7722,7 +7722,7 @@ cinematic टाइमर
 वृत्त लक्ष्य
 circlet का गूढ़ शक्ति
 
-
+सर्कस
 
 cities में धूल
 
@@ -7740,11 +7740,11 @@ clam पट्टी
 
 
 clamshell पट्टी
-
-
+कबीला
+ताली
 clap 'em में irons
-
-
+ताली बजाई
+टकराव
 वर्ग
 वर्ग श्रेय प्रभाव
 वर्ग dismissed
@@ -7754,9 +7754,9 @@ clap 'em में irons
 वर्ग swap
 वर्ग training श्रेय प्रभाव
 वर्ग training श्रेय आवधिक
-
+क्लासिक
 classical संगीत
-
+सहपाठी
 
 पंजा
 पंजा और rake नुकसान बोनस
@@ -7916,15 +7916,15 @@ cleanup कास्टिक tar
 
 
 
-
-
+मंज़ूरी
+मुफ़्त मंत्र
 clearcasting चालू
-
+साफ़ किया
 cleared के लिए टेलीपोर्ट
 cleared यह room
 clearing सामग्री
 clearing को बॉस
-
+स्पष्ट रूप से
 clearly वह सर्वश्रेष्ठ
 clearly वह सबसे बुरा
 साफ़ करनाकार्य
@@ -7937,11 +7937,11 @@ clearquests आभा
 चीरो चालू
 
 cleaver उछालो
-
+चीरना
 clefthide टाँग कवच
-
-
-
+क्षमादान
+भींचना
+चतुर
 clever ashyo's उपचार गोला
 clever plant भेस
 cleverly disguised बग
@@ -7952,7 +7952,7 @@ click वह गोला
 click को सवारी चालू
 
 
-
+रहस्यमय अंत
 cliffwalker आग
 cliffwalker post चरण खोज 05
 cliffwalker post चरण खोज 06
@@ -8017,13 +8017,13 @@ cloaked peeps दृश्य आभा
 
 
 cloaking chicken लबादा
-
-
+पीटना
+घड़ी
 
 clockwork डिब्बा
 clockwork नोम
 clockwork रॉकेट bot
-
+क्लोन
 clone खरगोश रूपांतर
 clone जादू
 clone स्वामी स्वास्थ्य
@@ -8052,13 +8052,13 @@ clone रूपांतर prep
 बंद minded
 बंद recruitment
 बंद tesseract प्रभाव
-
-
+बंद होता है
+समापन
 closing वह पोर्टल
 कपड़ा
 
 
-
+थक्का बनना
 बादल
 बादल आभा
 बादल विस्फोट
@@ -8079,23 +8079,23 @@ clouded मन
 
 बादलप्रहार
 cloudstrike परिवार शिरस्त्राण
+बादल छाए
+दबदबा
 
 
 
 
-
-
-
+जोकर
 
 club टक्कर
-
-
+डंडे से पीटा
+अनजान
 clump जाँच
 clumsy गोली
 
 cluster रॉकेट
 cluster गोली
-
+निर्णायक
 clutch है में हमारा रक्त
 clutch क्षण
 clutch का मौत
@@ -8105,8 +8105,8 @@ clutched यह
 clutches का बुराई
 
 
-
-
+जमना
+विलय होना
 
 coalescing छायाएँ
 coarse धमाका powder
@@ -8143,7 +8143,7 @@ cobalt skeleton चाबी
 
 cobalt triangle ढाल
 cobalt युद्ध talbuk
-
+कोबरा
 cobra शिशु
 cobra गोली
 cobra प्रहार
@@ -8152,10 +8152,10 @@ cobrahide टाँग कवच
 cobrahn सर्प रूप
 cobrascale दस्ताने
 cobrascale हुड
-
-
-
-
+मुर्गा
+कॉकटेल तोता
+कोकून
+कोकून में
 
 कॉफ़ी
 कॉफ़ी तोड़ो
@@ -8179,7 +8179,7 @@ coilfang पीछा करने वाला निष्क्रिय
 सिक्का का serendipity
 सिक्का sparkle
 सिक्का उछालो
-
+संयोग से
 ठंडा
 ठंडा cleanse
 ठंडा आँख
@@ -8208,7 +8208,7 @@ coliseum 5 मंत्रीगहना
 coliseum 5 चिकित्सक गहना
 coliseum 5 निकट गहना
 coliseum 5 टैंक गहना
-
+ढहना
 collapse चालू टैंक
 collapsing गुफा
 
@@ -8245,9 +8245,9 @@ collateral नुकसान श्रेय
 संग्रह fallout
 संग्रह strange ore
 collection पूर्ण
+टक्कर
 
-
-
+कोलोन
 
 cologne आवधिक आभा
 
@@ -8255,7 +8255,7 @@ cologne आवधिक आभा
 रंग combination
 रंग मुझे impressed
 रंग-seein'
-
+रंगबिरंगा
 
 
 colossal चीरो
@@ -8264,7 +8264,7 @@ colossal क्रोध
 colossal कुचलो
 colossal प्रहार
 colossal बुहारना
-
+विशालकाय
 colossus कुचलो
 column का तुषार
 column का प्रकाश
@@ -8316,9 +8316,9 @@ combining untainted आत्माएँ
 संयोजन अंक
 संयोजन घूँसा
 combobulating छिड़काव
-
-
-
+जल उठना
+ज्वलनशील
+दहन
 combustion टक्कर
 combustion आवधिक
 आना
@@ -8331,11 +8331,11 @@ combustion आवधिक
 आना के साथ मुझे
 आनापीछे
 comeback राजा
+कॉमेडी
+आता है
+धूमकेतु
 
-
-
-
-
+आरामदायक
 
 comfortable चमड़ा टोपी
 comfy raccoonskin टोपी
@@ -8351,11 +8351,11 @@ comfy racoonskin टोपी
 आदेश राक्षस
 आदेश presence
 commandeered तोप प्रभाव
-
+सेनापति
 commander खड़े तैयार
 commanders' शक्ति
 commanding चिल्लाना
-
+टिप्पणी करना
 
 commentator's आदेश
 
@@ -8369,21 +8369,21 @@ commune के साथ वह पूर्वज
 communication तोड़ोनीचे
 communication broke नीचे
 communication है चाबी
-
+परम प्रसाद
 communique - आह्वान another लक्ष्य
 
-
+टीम संरचना
 compact फ़सल reaper
 compact फ़सल reaper किट
-
+सघन
 साथी
 साथी बातचीत मंत्र
 साथी आवधिक चंगा
+कंपनी
 
 
-
-
-
+कंपास
+मजबूर
 compelling दृष्टि
 compelling दृष्टि भाग 02
 
@@ -8422,10 +8422,10 @@ completed परीक्षा
 पूर्णता आयोजन - गठबंधन
 पूर्णता आयोजन - भीड़
 
-
-
+रचना
+खाद बनाना
 compound आँख
-
+संपीड़ित करना
 
 
 
@@ -8438,8 +8438,8 @@ concealing कोहरा
 
 
 concentration आभा
-
-
+चिंतित होना
+संगीत समारोह
 
 conclusion टाइमर आभा
 concoction टक्कर
@@ -8456,15 +8456,15 @@ concussive पदाघात
 concussive प्रहार
 concussive फेंको
 concussive लहर
-
-
-
+भर्त्सना
+संघनन
+संघनित करना
 
 
 condesned माना powder
 conductive ढाल
 conductive जल
-
+चालकता
 conduit स्तर
 conduit अतिभार
 conduit को वह आत्मा साम्राज्य
@@ -8475,23 +8475,23 @@ conduit को वह आत्मा साम्राज्य
 शंकु का बिजली
 शंकु मंत्र
 cones टूटा
-
-
+कबूल करना
+स्वीकारोक्ति
 confessor उपलब्धि
 confessor's प्रकोप
 confidence का kros
-
+आत्मविश्वासी
 
 
 configure siege - साफ़ ऊपर
-
-
+पुष्टि करना
+पुष्टि
 confirmation prompt चालू
 
-
+भड़काना
 conflagrate स्वयं सक्रियण
 conflagrated हथियार
-
+भीषण आग
 conflagration धमाका
 confounding प्रहार
 confounding ज्वालाएँ
@@ -8499,14 +8499,14 @@ confounding ज्वालाएँ
 भ्रमित cansis
 भ्रमित feeling
 भ्रमित ogre
-
+उलझन
 congeal रक्त
 congealed रक्त
 congealed निराशा
 congealed निराशा दृश्य
 congealed आतंक
 congealed आतंक दृश्य
-
+जमता हुआ
 congealing रक्त
 बधाई
 बधाई चालू
@@ -8565,28 +8565,28 @@ conquest का वह ancients
 conquest अंक
 
 consecrated हथियार
-
+अभिषेक
 
 
 conservator's पकड़
 conservatory टेलीपोर्ट
-
-
-
+विचार करना
+सुसंगत
+कंसोल
 constant रून
 constellation चरण प्रभाव
 constellation चरण चालू
-
-
-
+कब्ज़
+संविधान
+सिकोड़ना
 constricting ज़ंजीरें
 
-
+संकुचन
 constriction टोटम आभा
 
 
 
-
+निर्माण करते हुए
 construction पट्टी movement
 construction बादल
 भक्षण
@@ -8636,12 +8636,12 @@ construction बादल
 खपत
 खपत प्रभाव
 खपत आवधिक
-
+संपर्क करना
 
 contagion का rot
 container का rats
 containment किरण
-
+चिंतन
 contender's रक्षा
 contender's dragonscale बेल्ट
 contender's dragonscale जूते
@@ -8713,7 +8713,7 @@ contender's wyrmhide कंधे
 सामग्री drought
 
 
-
+महाद्वीप
 
 contributing कुछ नहीं
 नियंत्रण
@@ -8753,7 +8753,7 @@ controlled pandaren freedom श्रेय
 convalescence का हवाएँ
 conventional ज्ञान
 conversing के साथ anduin
-
+रूपांतरण क्रिया
 conversion किरण
 
 convert रून परीक्षण
@@ -8801,14 +8801,14 @@ cookie's टोपी
 प्रतीक्षा
 
 कूलडाउन ऊपर
-
+ठंडा किया
 cooling साँस
 cooling नीचे
 cooling बंद
 
-
+समन्वय करना
 coordinate बेहतर
-
+सामना करना
 cope और seethe
 
 तांबा
@@ -8860,14 +8860,14 @@ corehound जूते
 corlok's खोपड़ी बौछार
 corlok's खोपड़ी बौछार knockdown
 
-
+कोना
 
 cornish rex बिल्ली
 coronet का verdant ज्वाला
+कॉर्पोरल
+निगम संस्था
 
-
-
-
+भौतिकता
 लाश विस्फोट
 लाश विस्फोट
 लाश विस्फोट
@@ -8878,7 +8878,7 @@ coronet का verdant ज्वाला
 लाश मकड़ी जाल प्रकट
 लाश टेलीपोर्ट
 लाश worm bait
-
+सही
 correct पीना
 correct समय period
 
@@ -8888,7 +8888,7 @@ corrode मांस
 corroded मन
 corroded saronite धार
 
-
+क्षरण
 संक्षारक अम्ल
 संक्षारक अम्ल साँस
 संक्षारक अम्ल थूक
@@ -9263,7 +9263,7 @@ cosmic कुचलो
 cosmic कुचलो दृश्य स्थिति
 cosmic प्रहार
 costs एक बाँह और एक टाँग
-
+खाँसी
 
 could होना बेहतर
 could होना बदतर
@@ -9288,34 +9288,34 @@ countdown को खींचो
 जवाबी गोली
 जवाबीहमला
 जवाबीधावा
-
+जवाब दिया गया
 जवाबीउठाओ
 जवाबीमंत्र
 जवाबीप्रहार
 
 country संगीत
 coup de कृपा
-
+कूपन
 साहस
 
 course नक्शा
 court का हड्डियाँ चरण shift
 court का हड्डियाँ prep
-
+चचेरा भाई
 ओट
 ओट वह चिकित्सक
 covered में watermelon
 covering तुम
 गाय
 गाय innards visible
-
+डरपोक
 coward's रास्ता बाहर
-
-
+कायरपना
+कायरता
 cowardly citizen चालू
 cowardly उड़ान
 cowardly peasant चालू
-
+दुबकना
 cower में भय
 cowering दहाड़
 coyote आत्मा depawn आभा
@@ -9330,19 +9330,19 @@ crab भेस
 
 crab चमक
 crab जाल दृश्य
-
+केकड़े
 
 
 crack गोली
 crack वह whip
-
+फटा हुआ
 cracked क्रिस्टल शीशी
 cracked पृथ्वी दृश्य
 cracked mogu रूनपत्थर
 cracked खोल
 cracking प्रहार
 cracking पत्थर
-
+चटचटाहट
 कड़कता ज्वाला
 कड़कता ज्वालाएँ
 कड़कता क्रोध
@@ -9388,7 +9388,7 @@ crafty लावा coral
 crafty मंत्र
 crafty बाघ opal
 
-
+रटना
 
 
 cranberry सर्वर
@@ -9409,7 +9409,7 @@ crane's गीत
 
 crash का क्रोध
 crash का लहरें
-
+दुर्घटनाग्रस्त
 
 crashin' thrashin' racer नियंत्रक
 
@@ -9429,7 +9429,7 @@ crashing लहरें
 पेटी दृश्य
 crates ढोया
 crates मारो श्रेय
-
+बुज़दिल
 crawler बारूदी
 crawler बारूदी धमाका
 crawler बारूदी नियंत्रक आवधिक
@@ -9452,7 +9452,7 @@ crayfish सवारी आभा
 पागल माना पुनर्जनन
 पागल विचार
 पागल2
-
+मलाई
 बनाओ
 बनाओ aberration
 बनाओ वीभत्स
@@ -9890,7 +9890,7 @@ crayfish सवारी आभा
 बनाओ zul's आभा
 बनाओ2
 बनाओटोटम
-
+रचनात्मक
 रचयिता मंत्र देखना अदृश्य
 रचयिता सवारी shark
 रचयिता देखना अदृश्य
@@ -9923,8 +9923,8 @@ crayfish सवारी आभा
 श्रेय कार्ड
 श्रेय के लिए arresting slaghammer
 श्रेय कहाँ श्रेय है due
-
-
+रेंगना
+लता
 creeper अंडा
 creeper अंडा anim replace किट
 creeper रस
@@ -9945,14 +9945,14 @@ creepy पेटी खोजो लक्ष्य
 creepy पेटी पकड़ो
 creepy पेटी निष्क्रिय
 
-
-
+दाह संस्कार करना
+दाह संस्कार
 crepuscular घूँघट
 crescendo का कष्ट
 शिखा का प्रतिशोध
 दल
 
-
+गहरा लाल
 crimson अम्ल
 crimson निष्कासन
 crimson रक्त का shu'ma
@@ -9989,12 +9989,12 @@ crimson प्रचंड तूफ़ान
 crimson दीवार
 crimson जल strider
 
+शर्मनाक
 
 
 
 
-
-
+अपंग करना
 cripple स्थिति
 crippling काटो
 crippling प्रहार
@@ -10021,7 +10021,7 @@ criteria पूर्ण
 
 
 
-
+छोटा जीव
 critter काटो
 
 
@@ -10029,7 +10029,7 @@ critter काटो
 critter-killer हमला
 
 
-
+मगरमच्छ
 
 
 
@@ -10037,7 +10037,7 @@ critter-killer हमला
 crocolisk सोना
 crocolisk स्टेक
 crocolisk रूपांतर
-
+क्रॉस
 
 cross नक्शा
 cross के ऊपर
@@ -10045,11 +10045,11 @@ cross साम्राज्य
 cross सर्वर
 cross वह पुल
 cross के माध्यम से
-
-
+क्रॉसबो
+क्रॉसबो कई
 crossed के ऊपर
-
-
+झुकना
+कौआ
 
 crow दावत
 crow गति
@@ -10074,10 +10074,10 @@ crude rubbing किट
 
 crude twilight भेस
 crude twilight भेस 2
-
-
-
-
+क्रूर
+क्रूरता
+क्रूज़
+ढहता हुआ
 crumbling चाप
 
 crumbling पत्थर
@@ -10142,7 +10142,7 @@ crusher's बुलाओ
 रोना का वह मृत
 रोना का वह आकाश
 रोना बाहर में निराशा
-
+रोंदू
 
 
 crying पर यह
@@ -10153,7 +10153,7 @@ cryomatic 16 जमाओ lens
 crypt scarab घृणा
 crypt scarab झुंड
 
-
+क्रिप्टोकरेंसी
 क्रिस्टल
 क्रिस्टल अवशोषित प्रवाह
 क्रिस्टल barbs
@@ -10222,7 +10222,7 @@ crystalized माना residue
 क्रिस्टलीय उछाल
 क्रिस्टलीय tangler
 क्रिस्टलीय tether
-
+क्रिस्टल बनना
 क्रिस्टलीकृत वायु
 क्रिस्टलीकृत पृथ्वी
 क्रिस्टलीकृत आग
@@ -10276,10 +10276,10 @@ cultivate packet का बीज
 cultivated शक्ति
 
 भोसड़ी
-
+कप
 cup का kafa
 cupid's तीर
-
+इलाज
 
 cure caribou छुपना
 cure रोग
@@ -10294,15 +10294,15 @@ cured मध्यम छुपना
 cured rugged छुपना
 cured thick छुपना
 
-
+जिज्ञासु
 curious bronze समयटुकड़ा
 curious oracle शिशु
 
 
 curling काला cord
 curling धुआँ
-
-
+चिड़चिड़ा बूढ़ा
+मुद्रा
 धारा meta
 धारा स्थिति का वह खेल
 curruption का युद्ध साफ़-ऊपर
@@ -10417,9 +10417,9 @@ custom 08 स्थिति
 custom टक्कर 06
 custom टक्कर 07
 custom चलो
+सीमा शुल्क
 
-
-
+काट
 cut और dry
 cut azerothian हीरा
 
@@ -10431,18 +10431,18 @@ cut बंद
 cut वह उपचार
 cut को काला
 cut को वह chase
-
-
+समय घटाना
+प्यारा सा
 
 cutter laser लक्ष्य
 cutting धार
 cutting यह बंद
 
 
-
+हल्का नीला
 cyanigosa रूपांतर
-
-
+चक्रण
+साइकिल चलाना
 
 चक्रवात
 चक्रवात आक्रोश
@@ -10477,9 +10477,9 @@ daedalian पंख
 कटार प्रहार iv
 कटार प्रहार v
 कटार फेंको
+खंजर
 
-
-
+दैनिक मिशन
 दैनिक
 दैनिक खोज
 
@@ -10521,7 +10521,7 @@ dalaran जादूगर भेस
 नुकसान परीक्षण
 क्षति
 नुकसान3
-
+क्षतिग्रस्त
 damaged building इनाम
 damaged गोता हेलमेट
 damaged ख़तरा copy
@@ -10563,12 +10563,12 @@ dan's भाप टैंक रूप
 
 
 danger आगे
-
+ख़तरनाक
 dangerous जल
 dangle जंगली carrot
 
 
-
+हिम्मती
 
 गहरा
 अंधकार animus
@@ -10754,7 +10754,7 @@ darkbrand कंधे
 गहराकाढ़ा lager
 darkcrest taskmaster जीवित
 
-
+अँधेरा करना
 
 darken दृष्टि
 
@@ -10849,12 +10849,12 @@ darting carp मौत
 darting ज्वालाएँ
 darting शिशु
 dartol's छड़
-
+डैश
 
 
 dash n' मारो
 dash का spice
-
+बाँका
 
 dashing प्रहार
 dashing प्रहार नहीं इस्तेमाल
@@ -10864,8 +10864,8 @@ dashing प्रहार सुरक्षा
 डेटा miner's delight
 डेटा scan
 डेटा धारा
-
-
+पुराना पड़ चुका
+बेटी
 daughter का ज्वाला
 daunting गुर्राना
 
@@ -10891,16 +10891,16 @@ dawnsteel कंधे
 दिन2
 
 दिन
-
-
+दिन का समय
+चकराहट
 daze प्रतिरक्षा
 daze प्रतिरक्षा रद्द
 daze स्वयं
-
+स्तब्ध
 dazed - avenger's ढाल
 dazed और भ्रमित
 dazing ढाल
-
+चकाचौंध
 dazzling विनाश
 dazzling विनाश पीछा करने वाला दृश्य
 dazzling विनाश आह्वान
@@ -10925,7 +10925,7 @@ deactivate रात एल्फ़ चाँद क्रिस्टल
 
 deactivated प्रकट संचालक
 deactivated बुर्ज मौत रिपोर्ट करें
-
+निष्क्रिय करते हुए
 deactivating शक्ति source
 मृत
 मृत और buried
@@ -10952,9 +10952,9 @@ deactivating शक्ति source
 मृत क्षेत्र
 मृत-eye's intuition
 मृत2
-
-
-
+सुन्न करना
+अचूक निशानेबाज़
+समय सीमा
 घातक अम्ल
 घातक निशाना
 घातक ametrine
@@ -11008,7 +11008,7 @@ deadmines बारूद
 
 deadwind जाल
 मृतक्षेत्र
-
+बहरा किया
 deafening चीख
 deafening दहाड़
 deafening चीख
@@ -11164,7 +11164,7 @@ deathwing's दीवार का आग
 
 debatably बेहतर
 
-
+कमज़ोर करना
 debilitating किरण
 debilitating धावा
 
@@ -11174,9 +11174,9 @@ debilitating छिड़काव
 debilitating प्रहार
 debilitating स्पर्श
 debilitating विष
-
+दुर्बलता
 debit कार्ड
-
+मलबा
 कमज़ोरी
 कमज़ोरी सभी resist
 कमज़ोरी expired
@@ -11186,16 +11186,16 @@ debit कार्ड
 कमज़ोरी spam परीक्षण
 कमज़ोरी uber चंगा के ऊपर समय
 कमज़ोरी2
-
-
+डिबफ़ लगा
+डीबग
 debug - आभा स्थिति किट बग
 debug - console लिखना
 debug बनाओ samophlange manual
-
+सिर काटना
 decapitating घूँसा
 decapitating प्रहार
 decapitating झपट्टा
-
+शिरच्छेद
 
 
 decay मांस
@@ -11205,13 +11205,13 @@ decayed ताकत
 deceitful धमाका
 deceptively आसान
 deceptively मुश्किल
-
-
+तय करना
+तबाह करना
 decimate स्थिति
 decimating प्रहार
-
+संहार
 decimation फलक
-
+समझना
 
 deck आग
 deck आग नुकसान आवधिक
@@ -11221,14 +11221,14 @@ deck का trades
 
 declined वह आमंत्रण
 declined वह पुनर्जीवित
-
-
-
+डिकोडिंग
+सड़ना
+विखंडन करते हुए
 decontaminate चरण 1
 decontaminate चरण 2
 decontaminate चरण 3
-
-
+परिशोधन
+छलावा
 decoy विस्फोटक
 
 decrease माना cost - गूढ़
@@ -11243,9 +11243,9 @@ decree का वह अंधकार lady
 
 
 
-
-
-
+डिक्रिप्ट करते हुए
+मरा
+समर्पित भाव
 गहरा
 गहरा bellow
 गहरा साँस
@@ -11289,7 +11289,7 @@ deepvein's अपडेट किट
 हार
 हार crushcog श्रेय
 हार वह metal शराब बनाने वाला
-
+पराजित
 
 defeated धक्का
 
@@ -11344,8 +11344,8 @@ defiant और क्रुद्ध
 defias भेस
 defias मीनार ii
 defias मीनार iii
-
-
+डिफ़िब्रिलेट करना
+अपवित्र करना
 
 defiled भूमि
 defiling आभा
@@ -11354,7 +11354,7 @@ defiling आभा
 definitely आखिरी खेल
 
 deflecting हवाएँ
-
+विक्षेपण
 deforestation श्रेय
 
 deft अंगारा topaz
@@ -11364,16 +11364,16 @@ deft लावा coral
 
 deft बाघ opal
 
-
-
+पतित
+पतन
 degenerative काटो
-
-
+ह्रास
+डिग्री
 degreelessness मोड
+डिग्रियाँ
 
 
-
-
+निर्जलित
 देरी
 देरी आभा
 देरी टाइमर
@@ -11407,16 +11407,16 @@ deleted से वह सर्वर
 नाज़ुक scarlet ruby
 नाज़ुक serpent's आँख
 नाज़ुक ध्वनि का गर्जन श्रेय
-
+स्वादिष्ट
 delicious आभा
 delicious chocolate केक
 delicious मछली
 delicious मांस
 
 
-
-
-
+प्रसन्न हुआ
+मनमोहक
+सन्निपाती
 delirious वार
 पहुँचाओ
 पहुँचाओ drunk stag
@@ -11428,7 +11428,7 @@ delirious वार
 पहुँचाओ lotus बीज
 पहुँचाओ सूप
 पहुँचाओ stolen घोड़ा
-
+मुक्ति
 delivering एक पीपा बम
 वितरण शिष्य
 वितरण गाड़ी शुरू चालू
@@ -11436,7 +11436,7 @@ delora चिल्लाओ exclusion 1
 delora चिल्लाओ exclusion 2
 delora चिल्लाओ exclusion 3
 delora चिल्लाओ exclusion 4
-
+जलप्रलय
 deluge आभा रद्द
 deluge का छाया
 
@@ -11444,12 +11444,12 @@ delusions का jin'do
 deluxe noodle गाड़ी
 deluxe noodle गाड़ी किट
 deluxe noodle सूप
-
+अभौतिक होना
 dematerialize कवच
-
+मनोभ्रंश
 demo चिल्लाना sensor
-
-
+लोकतंत्र
+ध्वस्त करना
 demolish कवच
 
 demolisher तोप
@@ -11554,15 +11554,15 @@ demolisher गोली
 demonology काला जादूगर
 राक्षस deck
 राक्षस का वह past
-
+हतोत्साहित करना
 demoralizing ध्वज
 
 demoralizing दहाड़
 demoralizing चीख
 demoralizing चिल्लाना
+पदावनत
 
-
-
+निंदा करना
 घना धमाका powder
 घना बारूद
 घना embersilk bandage
@@ -11571,19 +11571,19 @@ demoralizing चिल्लाना
 घना पत्थर प्रतिमा
 घना weightstone
 dented ढाल का horuz killcrow
+दंत चिकित्सक
 
-
-
+प्रस्थान
 
 dependable नुकसान
+आश्रित
 
-
-
+ख़ाली करना
 deplete वह चाबी
-
+ख़त्म हो गया
 depleted टोटम श्रेय
 depleted-kyparium रॉकेट
-
+कमी आना
 deploy बम-bot
 deploy धमाका डिब्बा
 
@@ -11599,9 +11599,9 @@ deploy tactical माना बम
 depositing जंगल hops
 depositing liquid आग
 depositing आत्मा-kissed जल
-
-
-
+भ्रष्टता
+उदास
+अवसाद
 
 depth धावा
 depth धावा countdown स्पंदन
@@ -11609,33 +11609,33 @@ depth धावा विस्फोट
 deputize agent का nozdormu
 deputy clunky बल मंत्र
 der'izu एकाग्रता
-
+पटरी से उतरा
 
 dertrok मन नियंत्रण
-
-
+रंग फीका करना
+उतरना
 descent में पागलपन टेलीपोर्ट
-
-
-
-
+वर्णन करना
+विवरण
+अपवित्रीकरण करना
+अपवित्र किया गया
 desecrated तीर
 desecrated भूमि
 desecrated तेल
 desecrated हथियार
-
+अपवित्रता
 desecration बाँह
 
 deselect स्वयं
 रेगिस्तान
 रेगिस्तान लोमड़ी interact
-
-
+भगोड़ा
+सुखाना
 designate लक्ष्य
 
+रुक जाना
 
-
-
+उजाड़
 निराशा
 निराशा stricken
 गायब
@@ -11727,7 +11727,7 @@ Despawn Summons
 गायब xuen
 गायब yu'lon
 गायब zeppelins
-
+हताश
 desperate प्रहार
 desperate रक्षा
 
@@ -11736,15 +11736,15 @@ desperate क्रोध
 
 desperate गति
 desperate खड़े
+के बावजूद
 
-
-
+मिठाई
 dest धूल विस्फोट
+अस्थिरता
 
+अस्थिर करना
 
-
-
-
+अस्थिर किया गया
 
 
 
@@ -11838,7 +11838,7 @@ destroying उन्हें
 विनाशकारी कवच मारो श्रेय
 विनाशकारी कवच powerup
 
-
+ब्योरा
 
 
 detained cultist श्रेय
@@ -11876,9 +11876,9 @@ detaunt परीक्षण
 detected स्पंदन
 पहचान
 पहचान प्रभाव
-
-
-
+बिगड़ना
+दृढ़ संकल्प
+दृढ़
 
 
 
@@ -11903,9 +11903,9 @@ detonating रून stones
 विस्फोट स्वामी
 विस्फोट खोज श्रेय
 विस्फोट sequence
-
-
-
+विषहरण
+तहस-नहस करना
+बर्बाद हुआ
 विनाशकारी चाप
 विनाशकारी earthblow
 विनाशकारी छलांग
@@ -11914,9 +11914,9 @@ detonating रून stones
 विनाशकारी कुचलो
 विनाशकारी फेंको
 विनाशकारी thrust
-
+तबाही
 devastation चालू
-
+विकसित करना
 devestating प्रहार
 devestating कुचलो
 deviate मछली
@@ -11936,7 +11936,7 @@ devilsaur दाँत
 devilsaur's पदाघात
 devious मन
 
-
+भक्ति
 devotion कवच increased
 devotion आभा
 निगलना
@@ -11949,7 +11949,7 @@ devotion आभा
 निगलना murloc
 निगलना जल
 निगलना हवा
-
+निगल लिया गया
 devoured द्वारा ज्वाला
 
 निगलना creep
@@ -11959,15 +11959,15 @@ devoured द्वारा ज्वाला
 निगलना महामारी
 devout आस्था
 dew का शाश्वत सुबह
+निपुण हाथ
 
-
-
-
+मधुमेह
+डियाब्लो
 
 
 
 diagonal slide प्रभाव
-
+संवाद
 
 
 
@@ -11983,11 +11983,11 @@ diagonal slide प्रभाव
 हीरा अंगूठी
 हीरा आत्मा
 हीरा-cut refractor scope
-
+दस्त
 लंड
 लंडसिर
-
-
+हुक्म देना
+तानाशाही
 किया
 किया कोई मरना वहाँ
 किया नहीं
@@ -12008,8 +12008,8 @@ didgeridoo का contemplation
 
 
 diemetradon चीख
-
-
+मरता है
+आहार
 
 
 
@@ -12020,9 +12020,9 @@ different उदाहरण
 
 
 
-
+कठिनाई
 diffuse जादू
-
+प्रसार
 diffusion ज़ंजीर
 खोदो के लिए artifacts
 खोदो के लिए खज़ाना
@@ -12059,7 +12059,7 @@ digestive स्क्रीन प्रभाव 3
 
 dilute झुलसा cauldron
 diluted ethereum सार
-
+मंद
 dim location आवधिक
 
 
@@ -12071,19 +12071,19 @@ dimensional ripper - क्षेत्र 52
 
 dimensional खींचना
 dimensius भोजन
-
+घटाना
 diminish शक्ति
 diminish आत्मा
 diminsh शक्ति
 
 dinah पुतला मंत्र
 dingy जादूगर टोपी
-
+रात का खाना
 dinner समय
 dino रूप
 dino मांस श्रेय
 
-
+कूटनीति
 diplomatic प्रतिरक्षा
 dire दानव
 dire दानव एकाग्रता driver
@@ -12101,16 +12101,16 @@ dire भेड़िया दृश्य
 direbrew धावा
 direbrew's निरस्त्र
 direct नुकसान
-
-
-
+दिशा
+रास्ते
+निर्देशक
 direhorn धावा
 direhorn धावा टक्कर
 direhorn भेस
 direhorn निष्क्रिय
 direhorn निष्क्रिय प्रभाव
 
-
+शोकगीत
 
 dirk's rememberin' विष
 
@@ -12151,11 +12151,11 @@ disabling टक्कर
 disabling विष
 disabling transporter खोज श्रेय
 
-
+असहमत
 disallow राक्षसी वृत्त आह्वान
-
-
-
+गायब होना
+निराश
+निराशाजनक
 निरस्त्र
 निरस्त्र बम bot
 निरस्त्र अवधि कमी
@@ -12165,7 +12165,7 @@ disallow राक्षसी वृत्त आह्वान
 निरस्त्र ढाल परीक्षण
 निरस्त्र परीक्षण
 निरस्त्र जाल
-
+निहत्था किया
 
 disarming क्रोध
 disarming क्रोध प्रभाव
@@ -12179,28 +12179,28 @@ discharged ऊर्जा
 disciple का elune अदृश्यता q1
 
 disciplinary छड़
-
-
+अनुशासन
+अनुशासित
 disciplined मंत्री
 disciplined शक्ति
 disciplines excluded आभा
 disciplining छड़
 disco गेंद
 discolored उपचार औषधि
-
+चकरा देना
 discombobulator किरण
 
-
+डिस्कनेक्ट
 disconnected फिर से
 disconnected से सर्वर
-
+कलह
 discordant उछाल दृश्य
+छूट
 
-
-
+खोजा गया
 discreet जादू
-
-
+चर्चा करना
+तिरस्कार
 बीमारी
 रोग साँस
 रोग buffet
@@ -12219,18 +12219,18 @@ discreet जादू
 रोग गिरा
 रोग गिरता बंद
 disembodied jormungar मारो श्रेय
-
+मोहभंग करना
 disenchant दृश्य
-
-
-
-
+हटना
+अलग होते हुए
+सुलझाव
+असंतुष्ट
 disgruntled क्रोध
 भेस
 
 
-
-
+घृणित महसूस
+घिनौना
 
 disgusting बीजाणु
 disheartening प्रहार ii
@@ -12238,19 +12238,19 @@ disheartening प्रहार iii
 disheartening प्रहार iv
 disheartening प्रहार v
 
-
-
-
+अपमानजनक
+मोहभंग हुआ
+विघटन
 disintegration किरण
 disintegration किरण precast
 
-
-
-
+विच्छेद
+नापसंद
+तोड़कर अलग करना
 dismantle कवच
 dismantled कवच
-
-
+अंग भंग करना
+अंग काटते हुए
 dismembering लाश
 
 
@@ -12259,7 +12259,7 @@ dismiss गोला का ascension
 
 dismiss पालतू जानवर
 dismiss रून हथियार
-
+उतरना सवारी से
 dismount भालू
 
 
@@ -12274,12 +12274,12 @@ dismounting धमाका
 dismounting प्रहार
 dismounting गोली
 dismounting झपट्टा
-
-
+दिशाभ्रमित करना
+दिशाभ्रमित
 disorienting दहाड़
 disorienting चीख
 disorienting कुचलो
-
+भेजना
 निवारण
 निवारण 2
 निवारण blizzard
@@ -12299,18 +12299,18 @@ disorienting कुचलो
 निवारण जाल
 dispell खूनदाँत
 
+फैलाव
+बिखेरना
 
-
-
-
+बिखरते हुए
 
 dispersion बम दृश्य
 
 dispersion दृश्य
-
+विस्थापित करना
 displace जड़ें
 displaced ऊर्जा
-
+विस्थापन
 displacement उपकरण
 
 displacer दानव
@@ -12323,7 +12323,7 @@ displacer दानव spree आभा
 प्रदर्शन transport globe
 प्रदर्शन young ironjaw
 dispose का संरक्षक
-
+बाधित करना
 disrupt अंधकार conclave अनुष्ठान
 disrupt दरवाज़ा
 disrupt जादू
@@ -12335,23 +12335,23 @@ disrupting दहाड़
 disrupting छायाएँ
 disrupting चिल्लाना
 disrupting वह कलाकृति
-
+व्यवधान
 disruption किरण
 disruptor विस्फोट
-
-
-
+शोध प्रबंध
+विलीन होना
+अपव्यय
 dissolve कवच
 
 dissonance क्षेत्र
-
+दूरी
 distance ट्रैकर
 distant ज्वाला
 distillation पूर्ण
 
 distilled ज्ञान
 distortion बम
-
+ध्यान भटकाना
 distract राक्षस मिसाइल
 distract राक्षस 2
 distract राक्षस stationary
@@ -12360,7 +12360,7 @@ distract परीक्षण
 
 distract-o-matic 9000 - हड्डी दृश्य
 distract-o-matic 9000 साफ़ ऊपर
-
+विचलित
 distracted द्वारा
 distracted दाएं अभी
 distracting राख
@@ -12368,7 +12368,7 @@ distracting सिक्का
 distracting पीड़ा
 distracting गोली
 distracting थूक
-
+ध्यान भंग
 distraction दृश्य
 distribute लूट
 
@@ -12424,12 +12424,12 @@ divided हम गिरो
 
 divining चर्मपत्र मंत्र
 
-
-
-
-
-
-
+दिव्यता
+विभाजन
+फूट
+तलाक
+चक्कर
+चक्कर आना
 dizzying धुंध
 dizzying धुंध सजावट
 
@@ -12491,7 +12491,7 @@ docks ध्वज neutral click
 docks प्रहरी बिंदु ट्रैकर आभा
 डॉक्टर
 
-
+वृत्तचित्र
 बचाव करना
 चकमा पीछे
 चकमा धावा
@@ -12506,7 +12506,7 @@ docks प्रहरी बिंदु ट्रैकर आभा
 चकमा वह mechanic
 चकमा2
 चकमा3
-
+करता है
 does कोई
 does यह hurt
 does यह बनाओ एक difference
@@ -12533,15 +12533,15 @@ does यह गिल्ड छापा
 doggie गोता शिरस्त्राण
 dogs घृणा मुझे
 dogs को location
+कर रहा
 
 
+गुड़िया
+डॉल्फ़िन
+पालतू बनाना
 
 
-
-
-
-
-
+प्रभावशाली
 dominant मन
 
 dominate प्राणी
@@ -12549,7 +12549,7 @@ dominate राक्षस
 dominate बढ़िया shark - triggered
 dominate मन
 dominate मन सुरक्षा
-
+दबाया गया
 dominated pandaren freedom श्रेय
 dominating प्रहार
 
@@ -12557,7 +12557,7 @@ domination आभा
 domination बिंदु भोज
 domination बिंदु cannons
 domination बिंदु commission
-
+प्रभुत्व क्षेत्र
 dominion का आत्मा
 dominion का वह empress
 dominion के ऊपर acherus
@@ -12651,8 +12651,8 @@ doomweed धुंध
 दरवाज़ा विस्फोट
 दरवाज़ा आग
 दरवाज़ापहरेदार
-
-
+नशा
+हमशक्ल
 doren मारो श्रेय
 doren चरण shift
 dormus थामो camels anim
@@ -12676,16 +12676,16 @@ dos और don'ts
 दोगुना-फलक lunge
 दोगुना-धार thrash
 दोगुना-stitched woolen कंधे
-
-
+संदेह
+संदिग्ध सा
 doubting मन
 
 douse शाश्वत ज्वाला
 douse आग
 douse ज्वालाएँ
 douse roof आग
-
-
+भीगा हुआ
+भिगोना
 
 dousing ज्वालाएँ
 नीचे
@@ -12694,15 +12694,15 @@ dousing ज्वालाएँ
 नीचे को पृथ्वी
 नीचे को वह wire
 downhill से
-
-
-
-
+डाउनलोड
+डाउनलोड हो रहा
+छँटनी
+नीचे की मंज़िल
 नीचेसमय
 downwind का altairus
 dowse शाश्वत ज्वाला
-
-
+पानी खोजना
+झपकी लेना
 dozing आभा देरी
 हमला
 हमला मंत्री क्रिटिकल नुकसान बोनस
@@ -12731,7 +12731,7 @@ draenei आत्मा दृश्य 2
 
 draenei tomb संरक्षक मंत्र
 
-
+मसौदा
 drag शरीर
 drag बारूदी गाड़ी
 drag बारूदी गाड़ी जाँच
@@ -12861,7 +12861,7 @@ dragonstrike पायजामा
 सोखना वह कमज़ोर
 सोखना दुनिया पेड़ दृश्य
 सोखना दुनिया पेड़ दृश्य 2
-
+थका हुआ खाली
 
 drained का शक्ति
 draining प्रहार
@@ -12902,10 +12902,10 @@ drakuru मौत
 drakuru गायब blightblood
 drakuru रूपांतर
 drakuru's खोपड़ी मिसाइल
+नाटक
 
-
-
-
+नाटकीय
+पिया
 draught का युद्ध
 खींचो
 खींचो प्राचीन glyphs
@@ -12928,7 +12928,7 @@ draught का युद्ध
 खींचो sports
 खींचो vita
 खींचो जल sample
-
+कमियाँ
 drawing किट
 drawn जादू
 drawn आत्मा
@@ -13018,7 +13018,7 @@ dreamweave बनियान
 dreamwraps का वह प्रकाश
 
 
-
+तरबतर
 drenched में mojo
 
 
@@ -13030,7 +13030,7 @@ dressed को मारो
 dried needle कुकुरमुत्ता
 
 drifting vapors का वह बर्फ lily
-
+ड्रिल
 drill कवच
 drill धावा
 
@@ -13069,7 +13069,7 @@ drill धावा
 पीना wine
 
 
-
+पेय
 टपक
 
 
@@ -13132,9 +13132,9 @@ drone उकसाना
 बूँद zanzil's रसायन
 बूँद-बंद आवधिक
 बूँद2
-
+बूँद
 droplet का y'shaarj
-
+पढ़ाई छोड़ने वाला
 गिरा
 गिरा हथियार
 droppin बम
@@ -13147,7 +13147,7 @@ drostan चालू प्रकट
 drowned gilnean आत्मा उड़ान
 drowned स्क्रीन प्रभाव
 drowned स्थिति
-
+डूबना
 drowning मौत
 drowning militia पुतला
 drowning वाहन निकास पुतला
@@ -13195,7 +13195,7 @@ drunken खोपड़ी crack
 drunken sleeping सोना
 
 
-
+सूखा
 
 
 dryad छद्मावरण
@@ -13207,25 +13207,25 @@ dual wield 2h परीक्षण
 ducal's घोड़ा चालू
 
 due को
-
+द्वंद्व
 duel आभा जाँच
 duel आभा जाँच 01
 duel झंडा
 duel विजय
-
-
+द्वंद्वयोद्धा
+नीरस
 dull chitinous एकाग्रता
 dull emberstone एकाग्रता
 dull pyreshell एकाग्रता
 dull rhyolite एकाग्रता
 
-
+मंदबुद्धि
 
 
 dumb गाँड
 dumb चोदना
 dumb विचार
-
+बेवकूफ़ आदमी
 पुतला
 पुतला - lab
 पुतला आक्रोश
@@ -13360,12 +13360,12 @@ dwarven कुल्हाड़ी
 
 
 
-
+घटते जाना
 dyamite विस्फोट
 
 dying साँस
 dying शाप
-
+गतिशील
 बारूद
 बारूद आभा
 बारूद धमाका
@@ -13387,14 +13387,14 @@ eagle's चीख
 eaglebane कलाईबंद
 कान
 कान-o-scope
-
+पहले ही
 जल्दी
 जल्दी adoption मारो श्रेय
 जल्दी खेल
 जल्दी सुबह कल
 जल्दी दिखाओ
-
-
+कमाना
+ईयरफ़ोन
 
 पृथ्वी
 पृथ्वी किरण
@@ -13480,7 +13480,7 @@ earthliving बीज
 earthliving दृश्य
 earthliving हथियार
 earthpeace कवच
-
+भूकंप
 earthquake कैमरा shake
 
 earthquake चालू
@@ -13493,7 +13493,7 @@ earthsoul जूते
 
 easier said से हो गया
 easier said से हो गया वाक्यांश
-
+आसानी से
 पूर्व
 पूर्व frostwolf warmaster
 पूर्व ओर
@@ -13501,7 +13501,7 @@ easier said से हो गया वाक्यांश
 पूर्व सर्वेक्षण पूर्ण
 पूर्व मंदिर arrival scene
 पूर्व मंदिर धुआँ बम
-
+ईस्टर
 easter lay noblegarden अंडा आभा
 eastern आग आभा
 
@@ -13539,15 +13539,15 @@ eastern आग आभा
 खाना के माध्यम से जाल
 खाना trog
 खाना2
-
-
+खाया हुआ
+खाते हुए
 eating dragon's nest noodle सूप
 
 eating noodle सूप
 eating pandaren treasures noodle सूप
 
 eating वह नारंगी
-
+खाता है
 eavesdropping श्रेय
 ebon फलक aspirant's पताका
 ebon फलक ध्वज
@@ -13572,7 +13572,7 @@ ebonsteel बेल्ट buckle
 
 ebonweave दस्ताने
 ebonweave चोगा
-
+ई-बुक
 echeyakee's कृपा
 प्रतिध्वनि धमाका
 प्रतिध्वनि का archimonde
@@ -13585,7 +13585,7 @@ echoes से वह past
 echoes का प्रकाश
 echoes का lordaeron
 echoes का memory
-
+गूँजता
 echoing लड़ाई चिल्लाना
 echoing दहाड़
 echoweb विष
@@ -13594,23 +13594,23 @@ eck काटो
 
 eck थूक
 
-
+ग्रहण
 eclipse ऊर्जा
 eclipse चिह्न
 eclipse रीसेट
 eclipse दृश्य
 
-
-
-
-
+पारिस्थितिकी
+अर्थशास्त्र
+अर्थव्यवस्था
+पारिस्थितिकी तंत्र
 
 
 edgar's अनुष्ठान
 धार
 धार का सर्दी
 edicts का वह गर्जन राजा
-
+संपादित
 
 edward's अंतर्दृष्टि
 
@@ -13618,14 +13618,14 @@ eerie कोहरा
 eerie खोपड़ी
 eerie smolderthorn मूर्ति
 प्रभाव
-
+प्रभावी
 effective टीम
-
-
+बुदबुदाहट
+दक्षता
 efficiency है चाबी
-
+कुशल
 efficient खेती
-
+प्रस्फुटन
 
 effulgent आदिम हीरा
 effulgent shadowspirit हीरा
@@ -13654,14 +13654,14 @@ effulgent जंगली jade
 अंडा-splosive बौछार
 
 
-
+एह
 ei चरण
 eidolon कारागार
 आठ
-
-
-
-
+अठारह
+आठवाँ
+अस्सी
+या तो
 either या
 बाहर
 बाहर सभी यात्री
@@ -13689,7 +13689,7 @@ ejection मंत्र
 
 
 
-
+कोहनी
 elder तावीज़
 
 elder shu bandage दृश्य
@@ -13720,7 +13720,7 @@ electrical अतिभार primer
 electrical झटका
 electrical तूफ़ान
 electrical तूफ़ान pre-लक्ष्य
-
+विद्युतीकृत
 electrified ज़ंजीरें
 
 electrified भूमि
@@ -13735,8 +13735,8 @@ electro-magnetic स्पंदन
 electro-झटका
 electro-झटका therapy
 electro-प्रहार
-
-
+बिजली का झटका देना
+करंट से मौत
 electroflux दृष्टि enhancers
 electromagnetic अवरोध
 electromagnetic निर्वहन
@@ -13744,7 +13744,7 @@ electromagnetic निर्वहन
 electromagnetic स्पंदन
 electromancer ju'le श्रेय
 
-
+विद्युत आघात
 electrostatic धावा
 
 
@@ -13845,9 +13845,9 @@ elementium आतंक
 
 elements पट्टी
 elendilad आह्वान script
-
+हाथी
 elevator धक्का
-
+ग्यारह
 एल्फ़
 
 
@@ -13951,26 +13951,26 @@ elune's response प्रभाव
 elune's अनुष्ठान का युद्ध
 elune's स्पर्श
 elune's प्रकोप
-
+मायावी
 elusive काढ़ा
 elusive काढ़ा सजावट
 elusive शक्ति
-
+मायावीपन
 elven उपकरण सक्रियण ping
 
 elwynn जंगल
 elwynn जंगल भेड़िया
 
 
-
+मुक्त करना
 embalming बादल
 embarrass उसे
-
-
+शर्मिंदा होना
+शर्मनाक बात
 
 embarrassing खेलना
 embarrassing स्वयं
-
+शर्मिंदगी
 embedded फलक
 embedded भाला
 अंगारा धमाका
@@ -14037,7 +14037,7 @@ embrace का वह shale मकड़ी
 embrace का वह मकड़ी
 embrace का वह twisting nether
 embrace का वह vampyr
-
+पन्ना
 emerald acorn प्रभाव
 emerald थैला
 emerald बौछार
@@ -14058,13 +14058,13 @@ emerald बारिश
 
 
 
-
+उभरना
 emerge से बर्फ
 emerge से बर्फ - kun lai
 emerge स्थिति
 emerge आह्वान
 emerge दृश्य
-
+उद्भव
 आपातकाल
 आपातकाल bailout
 आपातकाल bailout xtreme
@@ -14084,7 +14084,7 @@ emerge दृश्य
 आपातकाल रॉकेट-झुंड
 आपातकाल रॉकेट-झुंड xtreme
 आपातकाल टेलीपोर्ट
-
+श्रेष्ठता
 
 emissary का निराशा श्रेय
 emissary का भय श्रेय
@@ -14114,12 +14114,12 @@ emote स्तब्ध
 
 emote talk प्रश्न
 emote काम
-
+भावुक
 emotional अवरोध
 
+ईएमपी
 
-
-
+सहानुभूति
 empathy का पत्थर
 
 emperor's साहस
@@ -14192,7 +14192,7 @@ empyreal संतुलन
 
 empyreal एकाग्रता किरण
 
-
+सक्षम करना
 enable फलक संकेत
 enable कारवाँ आयोजन
 
@@ -14205,10 +14205,10 @@ enable unit फ़्रेम
 enable वाहन क्षमताएँ
 enable worgen altered रूप
 
+पिंजरे में डालना
 
 
-
-
+समेटना
 
 
 encase में amber
@@ -14610,11 +14610,11 @@ enchanter's टोप
 मुठभेड़
 मुठभेड़ आयोजन
 मुठभेड़ प्रकट
-
-
+प्रोत्साहित
+प्रोत्साहन
 encroaching weed buddy आभा
 
-
+बोझिल
 encumbered चेतावनी
 अंत
 अंत ambush
@@ -14645,7 +14645,7 @@ endless प्रकोप
 
 endurance का niuzao
 
-
+सहना
 endure वह रूपांतरण
 
 enduring रसायन का ज्ञान
@@ -14733,18 +14733,18 @@ energizing बीजाणु
 ऊर्जा usage
 ऊर्जा भँवर
 ऊर्जा2
+निर्बल करना
+निर्बल
 
-
-
-
-
+कमज़ोर बनाना
+कमज़ोर हुआ
 enfeebling प्रहार
 
 enforcers तैयार
-
+भिड़ना
 engage पर होगा
-
-
+सगाई हुई
+सगाई
 engaging में तीन
 इंजन efficiency
 इंजन आग
@@ -14753,14 +14753,14 @@ engaging में तीन
 अभियंता
 अभियांत्रिकी
 अभियांत्रिकी विशेषज्ञता
-
+अंग्रेज़ी
 english कृपया
 
 
 
 engraved truesilver अंगूठी
 engulf में ज्वालाएँ
-
+निगल लिया
 engulfed विस्फोट
 engulfed में ज्वालाएँ
 निगलना अँधेरा
@@ -14788,7 +14788,7 @@ enhanced बुद्धिमत्ता
 enhanced ताकत
 enhanced sunder कवच
 enhancement शमन
-
+पहेली
 enigma blizzard बोनस
 enigma resist बोनस
 enigma's उत्तर
@@ -14797,14 +14797,14 @@ enigmatic आदिम हीरा
 enigmatic shadowspirit हीरा
 enigmatic skyfire हीरा
 enigmatic skyflare हीरा
-
-
+आनंद लेना
+आनंददायक
 enjoying एक ठंडा एक
 
+बड़ा करना
 
-
-
-
+प्रबुद्ध
+ज्ञानोदय
 enohar's विस्फोटक तीर
 
 enormous gyreworm स्थिति
@@ -14841,17 +14841,17 @@ enrapping जड़ें
 enriched lasher जकड़न
 
 enriched terocone रस
-
+ग़ुलाम बनाना
 enslave राक्षस
 enslave gronn सजावट
 
 enslaved आत्मा निष्क्रिय
-
-
+फँसाना
+फँसा
 
 ensnaring जाल
 ensorcelled nerubian कवच
-
+उलझाना
 entangliing जकड़न दृश्य
 entangling पकड़
 entangling जाल
@@ -14876,17 +14876,17 @@ entangling गोली
 प्रवेश2
 entering आभा
 entering युद्ध का मैदान
-
-
-
-
+उत्साही
+लुभावने
+संपूर्ण
+क़ब्र में बंद करना
 entrails रूपांतर
 प्रवेश द्वार
-
-
+फँसाव
+जाल में फँसा
 entrapping जड़ें
 entrapping जड़ें आह्वान
-
+उद्यमी
 entropic आभा
 
 entropius शरीर
@@ -14897,14 +14897,14 @@ enveloping कोहरा
 enveloping जाल
 
 enveloping हवाएँ
-
+ज़हर भरना
 envenomed कटार फेंको
 
 envenomed गोली
-
+पर्यावरण
 
 envoker's ढाल
-
+ईर्ष्या
 
 eoe scene संगीत
 eoin's पीपा
@@ -14914,13 +14914,13 @@ ephemeral शक्ति
 महाकाव्य विफल
 महाकाव्य बैंगनी कमीज़ flex
 महाकाव्यप्रवेश
+भोजन प्रेमी
 
+अचानक बोध
 
+बराबर
 
-
-
-
-
+समानता
 
 सुसज्जित करना
 धारण flamethrower
@@ -14933,10 +14933,10 @@ ephemeral शक्ति
 eranikus वह chained invisiibility
 eric's धावा
 eric's pocket औषधि
-
+अम्म
 eroding बारिश
-
-
+ग़लती करना
+त्रुटि
 error - नहीं while mounted
 
 erunak दृष्टि आभा 01
@@ -14947,7 +14947,7 @@ erunak's बिजली
 
 erunak's meatstick दृश्य
 
-
+फूटना
 erupting आग
 erupting ज्वाला
 erupting बर्फ
@@ -14958,7 +14958,7 @@ erupting कुंड का क्रोध
 erupting जल
 
 escalating शक्ति
-
+वृद्धि
 भागना
 भागना artist
 भागना पंजे
@@ -14982,10 +14982,10 @@ escaping arthas मारो श्रेय
 अनुरक्षण zen'kiki
 eskhandar's क्रोध
 
-
-
+ख़ासकर
+ई-स्पोर्ट्स
 espresso धूल
-
+निबंध
 सार प्रवाह
 सार infused mushroom
 सार mango
@@ -15022,11 +15022,11 @@ espresso धूल
 सार का y'shaarj
 सार का yu'lon
 
+मूलतः
 
 
-
-
-
+पहुँचने का समय
+आदि
 
 
 
@@ -15093,18 +15093,18 @@ eternium runed फलक
 ettin's मुँह
 etymidian निकास पुतला
 etymidian सवार प्रतिरक्षा
-
-
+परमानंद
+यूरोप
 evacuee गायब
 
 evacuee reaches अजगरझुलसा
-
-
+बच निकलना
+धर्मप्रचार
 evanor's कारागार ज़ंजीरें
+भाप बनना
+वाष्पीकरण
 
-
-
-
+टालमटोल वाला
 evasive उत्तर
 evasive आभा
 
@@ -15113,7 +15113,7 @@ evasive आभा
 
 
 
-
+शाम
 evening प्रतिबंध
 
 आयोजन
@@ -15161,7 +15161,7 @@ eversong battered पेटी जाल पुतला
 हरकहाँ
 evict आत्मा
 evicted आत्मा
-
+सबूत
 evidence चिह्न
 evidence चिह्न अदृश्य
 बुराई
@@ -15174,7 +15174,7 @@ evidence चिह्न अदृश्य
 बुराई है एक बिंदु का view
 बुराई टेलीपोर्ट दृश्य केवल
 बुराई twin
-
+अंतड़ियाँ निकालना
 eviscerate और envenom बोनस नुकसान
 eviscerate और envenom discount
 
@@ -15185,18 +15185,18 @@ eviscerator's पायरक्षक
 
 
 
-
+आह्वान
 
 evoker वर्ग
-
+विकास क्रम
 ewer का jormungar रक्त
-
+सटीक रूप से
 बिल्कुल सही
 बिल्कुल सही correct
 बिल्कुल सही दाएं
 बिल्कुल सही वह समान
 बिल्कुल सही क्या मैं needed
-
+महिमामंडित
 exalted आभा
 exalted आभा प्रभाव
 exalted shattered सूरज offensive आभा
@@ -15204,15 +15204,15 @@ exalted के साथ
 
 
 examine jade प्रतिमा
-
+जाँचते हुए
 
 exarch's जादू
 exceeded मेरा expectations
 exceeded वह hype
-
+उत्कृष्ट
 excellent काम
 
-
+के सिवा
 exception को वह नियम
 exceptional स्वास्थ्य
 exceptional माना
@@ -15224,7 +15224,7 @@ exchange वस्तु
 excruciating वेदना
 क्षमा करें
 excuse मुझे कृपया
-
+अमल करना
 execute forsaken कैदी
 
 execute चरण
@@ -15233,23 +15233,23 @@ execute कैदी
 
 execute वह योजना
 executing योजना
+फाँसी
 
-
-
-
-
-
+जल्लाद
+निष्पादक
+व्यायाम
+साँस छोड़ना
 
 exhausted लेकिन अभी भी जाना
 
 
+थकाऊ
+थकावट
 
+उल्लसित करना
+उल्लास
 
-
-
-
-
-
+अस्तित्व में होना
 निकास
 निकास deathmatch
 निकास मदद मोड
@@ -15272,16 +15272,16 @@ exodar valiant's पताका
 
 exorcise आत्माएँ
 exorcising manifestation का क्रोध
+भूत भगाना
 
-
-
+ओझा
 
 
 expanded मन
 
 expansive मन
 expansive आत्मा
-
+उम्मीद करना
 expect वह unexpected
 expect वह सबसे बुरा
 expected नहीं कम
@@ -15294,12 +15294,12 @@ expedition भड़क
 निष्कासन miasma
 expelled भ्रष्टाचार
 Prophet of the Flame Transform 02
-
+महँगा
 
 अनुभव
 अनुभव है वह सर्वश्रेष्ठ teacher
 अनुभव2
-
+अनुभवी व्यक्ति
 experienced guide गायब चालू
 experienced खिलाड़ी
 
@@ -15326,10 +15326,10 @@ experimental बिल
 विशेषज्ञ tailor
 
 
-
+समझाना
 explain वह लड़ना
 explain स्वयं
-
+स्पष्टीकरण
 
 
 विस्फोट
@@ -15386,11 +15386,11 @@ exploded मछली
 विस्फोट गर्जन पत्थर
 
 explodo-rockets बाएं
-
+शोषण
 exploit कमज़ोरी
 exploited कमज़ोरी
-
-
+फ़ायदा उठाना
+खोजकर्ता
 
 विस्फोट
 विस्फोट fade दूर
@@ -15442,15 +15442,15 @@ expose razorthorn जकड़न
 expose स्वयं
 
 expose कमज़ोरी
-
+उजागर
 exposed दिल
 exposed नसें
 
 expunge विष
 expunged गैस
 
-
-
+ख़ून बहाना
+ख़ून निकलना
 
 extending हमारा coverage - त्याग
 extending वह छापा
@@ -15458,13 +15458,13 @@ extermination किरण
 external combustion इंजन
 external कूलडाउन
 extinct turtle खोल
-
+बुझाना
 extinguish सभी ज़िंदगी
 extinguish आग
 extinguish आग attempt
 extinguish ज्वालाएँ
-
-
+बुझाते हुए
+अतिरिक्त चीज़
 extra action बटन ओट मंत्र
 extra नुकसान कमज़ोरी
 extra बड़ा शिरस्त्राण sparkle
@@ -15479,19 +15479,19 @@ extract का वह afterlife
 extract तेल
 extract तेल प्रभाव
 
+पाठ्येतर
+असाधारण
 
 
-
-
-
-
+भव्य आयोजन
+चरम
 extreme पकाना
 
 extreme hozen-fu प्रभाव
 
 
 extreme-टक्कर छेद puncher
-
+बेहद
 
 
 आँख
@@ -15605,7 +15605,7 @@ Corrupting Crash Targeting
 चेहरा2
 faceless रीसेट
 faceless रूपांतरण
-
+माथा पीटना
 faces का कयामत
 facet का अनंतता
 
@@ -15613,7 +15613,7 @@ facing प्रवाह
 facing प्रवाह किरण
 
 facing wrong रास्ता
-
+गुट
 faction बदलो
 
 
@@ -15633,7 +15633,7 @@ faded जंगल चिह्न
 faded जंगल पदक
 faded जंगल पदक
 faded में twilight
-
+मंद पड़ना
 fading भ्रष्टाचार
 fading प्रकाश
 fading होगा
@@ -15661,10 +15661,10 @@ fahrad's true रूप
 विफल परीक्षा
 विफलता
 विफलता टाइमर आभा
-
-
+बेहोश
+बेहोश होना
 faintly-चमकता जड़ी
-
+निष्पक्ष
 fair और square
 fair काफी
 fair दूर clip
@@ -15673,7 +15673,7 @@ fair बिंदु
 
 fair चेतावनी
 आस्था
-
+नक़ली
 fake रक्त spurt
 fake मौत
 fake गोली
@@ -15726,22 +15726,22 @@ falcon's बुलाओ
 गिरता भेड़
 गिरता तारा
 गिरता vase विस्फोट
-
+गिरता है
 falls बंद
-
+झूठा
 false शुरू
 
-
-
-
-
+लड़खड़ाना
+परिवार वाले
+प्रसिद्धि
+परिचित
 परिवार
 परिवार खेल समय
 परिवार गिल्ड
 परिवार समस्या
 परिवार jewels
 परिवार2
-
+मशहूर
 fan का bananas
 fan का फलक
 fan का feathers
@@ -15752,7 +15752,7 @@ fanatic फलक
 fanatic फलक प्रभाव
 
 fanatical प्रहार
-
+कट्टरता
 
 fancy ऊपर टोपी
 fandral रचयिता आभा
@@ -15776,7 +15776,7 @@ fantasy पुस्तक
 दूर दृष्टि टोटम
 दूर श्रेष्ठ
 दूर-seeing आँखें
-
+विदाई
 fargo flintlocke खोज अदृश्य एक
 fargo flintlocke खोज अदृश्य b
 
@@ -15805,7 +15805,7 @@ farm दौड़ना
 fastening ज़ंजीर
 
 faster regrowth मंत्र
-
+मोटा
 fat गाँड
 fat लंबा-fat
 fat लंबा-flop
@@ -15819,7 +15819,7 @@ fatal प्रहार चालू
 fatal प्रहार
 
 fatal घाव
-
+मृत्यु
 नियति
 नियति का वह kor'thik
 नियति का वह sra'thik
@@ -15829,7 +15829,7 @@ fatal घाव
 नियति रून का nigh invincibility
 नियति रून का आदिम ऊर्जा
 नियति रून का unsurpassed vigor
-
+पिता
 father winter's सहायक
 father winter's सहायक unsummon
 
@@ -15838,7 +15838,7 @@ father winter's सहायक unsummon
 
 favor का वह राजा
 favorable हवाएँ
-
+अनुग्रहित
 favorite पट्टी
 
 favorite गीत
@@ -15894,13 +15894,13 @@ feathered क्रोध
 feathered सोना earring
 
 feathered raptor बाँह
-
+पंख जैसा हल्का
 feathers का क्रोध
 feathery चक्रवात विस्फोट
 feathery विस्फोट
-
-
-
+विशेषता
+उर्वरता
+खिलाया
 feeble शरीर
 
 खिलाओ
@@ -15934,13 +15934,13 @@ feeble शरीर
 खिलाओ young
 खिलाओपीछे
 feedback सक्रियण
-
+फ़ीडर
 भोजन
 भोजन उन्माद
 भोजन पत्थर falcon
 भोजन वह दानव
 भोजन वह brood
-
+महसूस करना
 feel बेहतर
 feel वह जलाओ
 feel वह flavor
@@ -15954,7 +15954,7 @@ feeling अच्छा के बारे में यह एक
 feeling laid पीछे
 feeling थका हुआ
 feeling बदतर
-
+महसूस होता है
 feels जैसा
 feels जैसा कल
 पैर
@@ -15963,8 +15963,8 @@ feels जैसा कल
 fei li संरक्षक आभा
 feign और drown
 feign मौत
-
-
+दिखावटी
+छल
 
 
 
@@ -16156,7 +16156,7 @@ felsteel ढाल कील
 
 felstrom पुनर्जीवन
 felsworn गैस मुखौटा
-
+महसूस किया
 
 
 
@@ -16194,7 +16194,7 @@ fengir's आभा
 हिंसक vermling
 
 
-
+किण्वित करना
 fern feeder मिसाइल
 fern feeder मिसाइल प्रभाव
 fern feeder दृश्य
@@ -16202,11 +16202,11 @@ ferocious काटो
 
 ferocious पंजा
 ferocious क्रोध
-
+उग्रता
 fertile भूमि
 
-
-
+उर्वरक
+जोश
 fester रक्त
 festered रक्त
 festering काटो
@@ -16258,10 +16258,10 @@ fetid मांस pile दृश्य
 fetish बंधन
 fetish का hir'eek
 fetish शमन
-
+दुश्मनी
 feugen ज़ंजीर
 feugen tesla निष्क्रिय
-
+बुख़ार
 fever काटो
 feverbite गायब
 fevered रक्त
@@ -16275,7 +16275,7 @@ feverish मौतकाटो
 
 
 fiasco's झुंड
-
+कथा साहित्य
 क्षेत्र
 क्षेत्र disruption
 क्षेत्र goal
@@ -16384,10 +16384,10 @@ fieroclast बौछार
 उग्र जाल spin
 उग्र पंख
 उग्र प्रकोप
-
+पंद्रह
 fifteen परतें
-
-
+पाँचवाँ
+पचास
 
 fifty प्रतिशत
 लड़ना
@@ -16401,12 +16401,12 @@ fifty प्रतिशत
 लड़ना वह jade warlord
 लड़ना wyrm
 लड़ना2
-
+लड़ते हुए
 fighting मछली
 fighting चिकित्सक rescued आभा
 
 
-
+झगड़े
 
 figment का doubt
 figments का longing
@@ -16441,8 +16441,8 @@ figure बाहर
 मूर्ति - truesilver boar
 मूर्ति - truesilver crab
 मूर्ति - twilight सर्प
-
-
+फ़ाइल
+फ़िले
 filet का redgill
 भरो
 भरो 15 वृत्त
@@ -16468,14 +16468,14 @@ fillet अंधा cavefish
 fillet विशाल catfish
 fillet का उन्माद
 fillet royal भिक्षुमछली
-
+भराई
 filling पीपा
 filling खाली jar
 filling बोतल
 filling पीपा
 filling marmot छेद
-
-
+फ़िल्म
+फ़िल्टर
 
 filthling निष्क्रिय
 
@@ -16497,10 +16497,10 @@ filthling निष्क्रिय
 अंतिम बौछार
 अंतिम शब्द
 अंतिम प्रकोप
-
+समापन दृश्य
 finale पूर्णता चरण
 finale विस्फोट
-
+आख़िरकार
 finally हो गया के लिए tonight
 finally गिरा
 
@@ -16533,7 +16533,7 @@ finally मिला में
 खोजो2
 finding jaina श्रेय
 finding sylvanas श्रेय
-
+ढूँढ़ता है
 ठीक
 ठीक bloodscalp dinnerware
 ठीक क्रिस्टल candelabra
@@ -16553,7 +16553,7 @@ finding sylvanas श्रेय
 उंगली
 उंगली का मौत
 उंगली का मौत coolup
-
+उँगलियाँ
 
 fingers का तुषार
 fingers का वह damned
@@ -16734,18 +16734,18 @@ fire's चमक
 आगखिलना
 आगबिजली
 आगबम
-
+आग उगलना
 आगविस्फोट
 
-
+पटाखे कई
 firefighting उपकरण
-
+जुगनू
 आगरूप
 आगपहरेदार
 
 firegut भय तूफ़ान
 firegut ogre भेस
-
+फ़ायर होज़
 Firelands Object Visual
 
 fireproof जाल
@@ -16773,7 +16773,7 @@ fireweave कंधे
 firework प्रभाव 1
 आगकाम launcher
 आगकाम launcher inactive
-
+आतिशबाज़ी
 fireworks विस्फोट
 
 firey हाथ
@@ -16813,7 +16813,7 @@ firing क्षेत्र तोप
 मछली snack
 मछली tails
 मछली उछालो
-
+मछुआरा
 fisherman's दावत
 fisherman's टोपी स्थिति
 मछली पकड़ना
@@ -16824,7 +16824,7 @@ fisherman's टोपी स्थिति
 मछली पकड़ना poles
 मछली पकड़ना raft
 fishliver तेल
-
+संदिग्ध मछली जैसा
 
 
 मुट्ठी चीरो
@@ -16837,8 +16837,8 @@ fishliver तेल
 मुट्ठी कुचलो
 मुट्ठी हथियार
 मुट्ठी weapons
-
-
+घूँसेबाज़ी
+हाथापाई
 मुट्ठियाँ का गूढ़ क्रोध
 मुट्ठियाँ का ज्वाला
 मुट्ठियाँ का झड़ी
@@ -16848,7 +16848,7 @@ fishliver तेल
 मुट्ठियाँ का बिजली
 मुट्ठियाँ का पत्थर
 fitful स्वप्न
-
+फ़िटनेस
 पाँच
 पाँच चार तीन दो एक
 पाँच जाना
@@ -16859,7 +16859,7 @@ fitful स्वप्न
 पाँच-गोली
 
 fix अनुष्ठान node
-
+टकटकी लगाना
 fixate क्रोध
 fixate किरण सजावट
 fixate राक्षस रचयिता
@@ -16869,16 +16869,16 @@ fixate चालू नारंगी carrier
 fixate onhit निष्क्रिय
 
 fixate चालू
-
+ध्यान केंद्रित
 fixated छलांग
 fixated क्रोध
 fixated क्रोध primer
-
+ठीक किया
 fixing वह समस्या
 fizzcrank parachute टेलीपोर्ट लक्ष्य
 fizzcrank pilot - gett बंद plane
 
-
+फुस्स होना
 
 fizzy काढ़ा
 fizzy बुलबुले
@@ -16892,7 +16892,7 @@ fizzy ऊर्जा पीना
 झंडा खोज
 झंडा wodin's mantid shanker
 flagged के लिए खिलाड़ी बनाम खिलाड़ी
-
+झंडे
 
 flail का go'rath
 flak बौछार
@@ -16900,7 +16900,7 @@ flak बौछार टक्कर
 flak तोप
 flak आग
 flak आग टक्कर
-
+अविश्वसनीय
 ज्वाला
 ज्वाला कवच किट
 ज्वाला तीर
@@ -17129,10 +17129,10 @@ flameward सक्रिय
 flammable तेल
 flank वह बॉस
 flank उन्हें
-
+किनारे से हमला
 
 flanking आदेश
-
+फड़फड़ाना
 भड़क
 भड़क बंदूक
 भड़क ऊपर
@@ -17201,12 +17201,12 @@ flashback स्क्रीन प्रभाव
 बोतल का titanic ताकत
 बोतल का winter's काटो
 बोतल ऊपर
-
-
+फ़्लास्क
+सपाट
 flat नुकसान कमी
 flat spin स्थिति
 flattery होगा पाओ तुम nowhere
-
+पादना
 flawless aquatic लड़ाई-पत्थर
 
 flawless लड़ाई-पत्थर
@@ -17222,7 +17222,7 @@ flawless मृतजीव लड़ाई-पत्थर
 
 flayed जीवित
 flayed मांस
-
+खाल उतारने वाला
 
 flayer झड़ी
 
@@ -17251,12 +17251,12 @@ fleshbeast रूपांतर
 fleshwerks चरण
 fletcher's दस्ताने
 fletcher's दस्ताने का वह phoenix
-
+मांसपेशियाँ दिखाना
 flex उठाओ
 flex छापा
-
-
-
+लचीलापन
+लचीला
+शेखी दिखाते हुए
 
 flickering ज्वाला
 flickering ज्वालाएँ
@@ -17276,7 +17276,7 @@ flickering ज्वालाएँ
 उड़ान को sholazar
 उड़ान को sholazar आवधिक
 उड़ान दृश्य स्थिति
-
+फेंकना ज़ोर से
 fling फलक
 
 
@@ -17298,15 +17298,15 @@ flip को light's आशा
 
 
 flitterling धूल
-
-
+तैरना
+तैरता हुआ
 floating मौत
 
 floating आत्मा
 floating भँवर प्रभाव
 
 flock बुलाओ
-
+बाढ़
 flood वह बातचीत
 फ़र्श
 फ़र्श है लावा
@@ -17317,7 +17317,7 @@ flooz टक्कर
 flooz बाधित
 
 flour विस्फोट
-
+फलना-फूलना
 प्रवाह का gratitude
 प्रवाह का ज्ञान
 प्रवाह का वह elements
@@ -17334,7 +17334,7 @@ flowers का वह मृत
 
 fluid जैसा जल
 fluid टाइमर बढ़ावा
-
+तरलता
 fluorescent हरा mechanostrider
 झड़ी
 झड़ी कुल्हाड़ी
@@ -17344,9 +17344,9 @@ fluorescent हरा mechanostrider
 झड़ी का मुट्ठियाँ
 झड़ी का दाँत
 झड़ी का xuen
-
+फ़्लश करना
 बाँसुरी का वह ancients
-
+फड़फड़ाहट
 
 
 
@@ -17450,12 +17450,12 @@ foaming क्रोध
 केंद्रित strikes
 केंद्रित होगा
 केंद्रित प्रकोप
-
+ध्यान लगाते हुए
 कोहरा
 कोहरा का भ्रष्टाचार
 कोहरा का वह kualdir
 कोहरा का समय
-
+धुँधला
 folded भूत लोहा
 
 folk संगीत
@@ -17473,12 +17473,12 @@ folk संगीत
 पीछा हमें
 पीछा आपका gut
 पीछा2
-
-
+अनुयायी
+अनुसरण
 following वह
-
+अनुसरण करता है
 पीछा करनाके माध्यम से
-
+छूट जाने का डर
 खाना
 खाना तोड़ो
 खाना बढ़ावा
@@ -17496,7 +17496,7 @@ fool's सोना
 
 
 
-
+फ़ुटबॉल
 
 foothold हमला गीत
 
@@ -17525,11 +17525,11 @@ footwraps का quenched आग
 के लिए तुम
 के लिए आपका information
 के लिए2
-
-
+चारा ढूँढ़ना
+सहनशीलता
 forbidden जादू
 forbidding समुद्र आभा
-
+अपशकुन
 forbosi throws को tayemba
 बल
 बल और verve
@@ -17602,7 +17602,7 @@ forcecast आह्वान शमन
 forcecast आह्वान zepik
 forcecast switch को seat 3
 बलढालना trapcap
-
+ज़बरदस्ती
 
 forced खोलो edict का temperance
 forced को चुनो
@@ -17627,7 +17627,7 @@ forced को चुनो
 प्रबल फेंको
 प्रबल जंगली jade
 
-
+पूर्वानुमान
 foreman's मंत्रमुग्ध हेलमेट
 
 foreman's reinforced हेलमेट
@@ -17639,7 +17639,7 @@ foreman's reinforced हेलमेट
 जंगल step
 जंगल sup
 
-
+हमेशा के लिए
 भट्ठी
 भट्ठी श्रेय
 भट्ठी अंगारा
@@ -17662,21 +17662,21 @@ forgemaster प्रकट सजावट
 forgemaster's कुल्हाड़ी
 forgemaster's हथौड़ा
 forgemaster's छड़ी
-
+भूलना
 forget के बारे में यह
 forget यह
-
+भूल जाता है
 forgewire कुल्हाड़ी
-
+लोहा गढ़ना
 forgive मुझे
-
-
+माफ़ी
+भूल गया
 forgotten आभा
 forgotten depths बम
 
 
 forgotten ज्ञान
-
+काँटा
 forked फलक दृश्य
 forked आग-गोली
 
@@ -17693,7 +17693,7 @@ forlorn spire कैमरा blackout
 रूप का rokkaram
 रूप का वह moonstalker
 formal सफ़ेद कमीज़
-
+गठन
 formation grounds टेलीपोर्ट
 forming फ़्रेम का atiesh
 forming समूह
@@ -17707,9 +17707,9 @@ forsaken महामारी बादल
 
 
 fort grookin युद्ध prep
-
+ख़ूबी
 fortification का shattrath
-
+किलाबंद
 fortified सप्ताह
 fortify पत्थर आभा
 fortifying काढ़ा
@@ -17720,18 +17720,18 @@ fortifying काढ़ा
 धैर्य का वह scourge
 धैर्य का वह sin'dorei
 धैर्य चालू
+क़िला
 
-
-
+सौभाग्य से
 भाग्य बिस्कुट
-
+चालीस
 आगे
 आगे thrust
 
 fossil खोजक 3000
 fossilized शिशु
 
-
+लड़ा
 गंदा
 गंदा विस्फोट
 गंदा ठंड
@@ -17746,9 +17746,9 @@ fossilized शिशु
 गंदा धारा
 गंदा विष
 गंदा जल
-
+गंदगी भरा
 foulstream टोटम
-
+पाया
 found दुश्मन
 found लक्ष्य
 foundations का साहस
@@ -17759,8 +17759,8 @@ foundations का साहस
 चार घंटा छापा
 चार टुकड़ा बोनस
 चार senses काढ़ा
-
-
+चौदह
+चौथा
 लोमड़ी
 लोमड़ी किट
 
@@ -17769,7 +17769,7 @@ foundations का साहस
 fps बूँद
 fps खेल
 
-
+फ्रैक्चर
 
 
 fractured chimera's आँख
@@ -17788,8 +17788,8 @@ frail आत्मा
 
 
 फ़्रेम
-
-
+फ़्रांस
+उन्मत्त भाव
 
 frantic छलांग
 
@@ -17841,7 +17841,7 @@ freed warsong योद्धा
 
 
 
-
+फ़्रीलांसर
 freewind बहादुर
 जमाओ
 जमाओ anim
@@ -17876,7 +17876,7 @@ freewind बहादुर
 जमाव हवा
 जमाव हवाएँ
 freezya धमाका
-
+फ़्रेंच
 frenetic झपट
 उन्मत्त हमला
 उन्मत्त रक्तपिपासा
@@ -17916,22 +17916,22 @@ frenzying बीजाणु
 ताज़ा lockout
 ताज़ा pine scent
 ताज़ा शुरू
-
+प्रथम वर्ष छात्र
 freya पुतला
 freya पुतला नीला
 freya पुतला हरा
 freya पुतला पीला
 freya आह्वान संदूक
 freya's कवच
-
+शुक्रवार
 friday's बाँह का law
-
+तला हुआ
 दोस्त
 दोस्त जोड़ो
 दोस्त का वह blackmaw
 दोस्त request sent
 दोस्त2
-
+मिलनसार
 friendly गठबंधन spectators
 
 friendly गिल्ड
@@ -17939,9 +17939,9 @@ friendly भीड़ spectators
 friendly npc रक्षात्मक मंत्र
 
 दोस्त
+भय
 
-
-
+डराना
 
 भयभीत
 भयभीत provincial सैनिक
@@ -17962,7 +17962,7 @@ frigid frostling infrigidate आभा
 frigid पकड़
 
 frill धमाका
-
+मेंढक
 frog न्याय
 
 frog प्रेम
@@ -17977,7 +17977,7 @@ frog कुंड
 से2
 सामने
 सामने तोप
-
+सामने से
 पाला
 तुषार absorption
 तुषार कवच
@@ -18173,7 +18173,7 @@ frostwoven पायजामा
 frostwoven चोगा
 frostwoven कंधे
 
-
+पाला पड़ा
 frosty उड़ता carpet
 
 frosty स्थिति
@@ -18226,18 +18226,18 @@ frozengore's धक्का
 frs खोज श्रेय
 फल
 फल bowl
-
-
+निराश होना
+निराश करने वाला
 frustratingly मुश्किल
-
-
+हताशा
+तलना
 frying pan प्रहार
 चोदना
 दफा हो जाओ
 चोदना वह
 चोदना यह
 भाड़ में जाओ
-
+बर्बाद हो गया
 fucked ऊपर
 हरामी
 हरामी गंदगी
@@ -18246,7 +18246,7 @@ fucked ऊपर
 हरामी छोड़ो मुझे alone
 हरामी मूर्ख
 हरामी useless
-
+ईंधन
 fuel पीपा
 fuel टैंक आक्रोश
 भरा
@@ -18279,8 +18279,8 @@ fuel टैंक आक्रोश
 
 
 fully weaponized mechanical साथी
-
-
+गर्जन विस्फोट
+लड़खड़ाहट
 fumper जाल
 
 मज़ेदार
@@ -18337,7 +18337,7 @@ furbolg medicine थैली
 भट्ठी आग c
 भट्ठी आग दृश्य
 भट्ठी पत्थर
-
+रोएँदार
 
 क्रोध
 क्रोध का al'akir
@@ -18371,7 +18371,7 @@ furbolg medicine थैली
 क्रोध योद्धा
 क्रोधहथौड़ा
 furyhammer's प्रतिरक्षा
-
+फ़्यूज़
 fuse कवच
 fuse कवच channeling
 fuse बिजली
@@ -18381,14 +18381,14 @@ fuse ध्वनि
 fused कवच
 
 
-
+संलयन
 fusion केंद्र
 fusion केंद्र trample
 fusion घूँसा
 fusion वार
 fusion गति
 future चालू आग
-
+आपकी जानकारी के लिए
 
 
 ga'trul चरण shift
@@ -18416,7 +18416,7 @@ gahz'rilla कील लक्ष्य picker
 gain solar शक्ति
 gain whirlwind हथियार
 gaining गति
-
+आकाशगंगा
 galaxy मस्तिष्क
 आँधी
 आँधी बल
@@ -18426,9 +18426,9 @@ galaxy मस्तिष्क
 आँधी हवा
 आँधी हवाएँ
 gall's धमाका
-
-
-
+गैलियन
+गैलरी
+सरपट
 खेल
 खेल changer
 खेल crashed
@@ -18458,12 +18458,12 @@ gamon ज़ंजीर 2
 
 
 gan'jo's पुनर्जीवन
-
+गिरोह
 
 gank दस्ता
-
-
-
+गैंक हुआ
+गैंक करना
+अंतराल
 gap कूदना
 
 gaping घाव
@@ -18482,7 +18482,7 @@ gargoyle विस्फोट
 gargoyle रूप
 gargoyle थूक आभा
 gargoyle प्रहार
-
+लहसुन
 garok's लड़ाई
 garr कवच कमज़ोरी
 
@@ -18493,7 +18493,7 @@ garrosh छलांग
 garrosh रूपांतर
 
 garrosh's zeppelin चालू आग
-
+गला घोंटना तार से
 garrote - मौन
 गैस
 गैस bladder
@@ -18510,7 +18510,7 @@ gaseous bloat सुरक्षा
 
 
 gasping के लिए साँस
-
+गैस भरा
 
 gastric विस्फोट
 दरवाज़ा
@@ -18546,7 +18546,7 @@ gateways murket और shaadraz
 इकट्ठा जल
 gathered काढ़ा
 
-
+संग्राहक
 संग्रह
 संग्रह amber
 संग्रह doubt
@@ -18564,10 +18564,10 @@ gathered काढ़ा
 दस्ताने का वह लोहा मीनार
 दस्ताने का वह समुद्र
 दस्ताने का unbound devotion
-
+दिया
 gavis greyshield श्रेय
 
-
+समलैंगिक
 gazban जल रूप
 टकटकी
 टकटकी का occu'thar
@@ -18576,7 +18576,7 @@ gazban जल रूप
 टकटकी का वह काला राजकुमार
 
 gdkp दौड़ना
-
+जीडीपी
 उपकरण
 उपकरण जाँच
 उपकरण icon
@@ -18605,7 +18605,7 @@ geist दीवार चलो
 रत्न perfection
 रत्न studded पट्टी
 रत्न-studded चमड़ा बेल्ट
-
+रत्न काटना
 
 gemmed और मंत्रमुग्ध
 gemmed तांबा दस्ताने
@@ -18615,26 +18615,26 @@ gen-li's अंतर्दृष्टि
 general बातचीत
 
 
-
+उत्पन्न करना
 generate क्रोध
-
+आम
 
 genesis rebirth बोनस
 
 
 genn greymane worgen रूपांतर
 
-
-
+शैली
+कोमल
 
 gentleman मारो श्रेय
-
+असली
 genuinely मज़ेदार
 
-
+भूगोल
 geosynchronous दुनिया spinner
-
-
+जर्मन
+जर्मनी
 पाओ
 पाओ एक पकड़
 पाओ एक hogtied razormane
@@ -18680,7 +18680,7 @@ geosynchronous दुनिया spinner
 पाओ के साथ वह बार
 पाओ wrecked
 पाओ आपका सिर बाहर
-
+पाता है
 
 getting के आसपास के साथ वह shado-pan
 getting बेहतर
@@ -18738,9 +18738,9 @@ ghastly दहाड़
 भूत-forged legplates
 भूत-forged कंधे
 ghostbusters किरण
-
+घोस्ट किया गया
 भूतरूप
-
+घोस्टिंग
 प्रेतमय
 प्रेतमय backfire
 प्रेतमय पंजा
@@ -18792,7 +18792,7 @@ giantmaim समूह बोनस
 
 giantstalker एक
 
-
+चल घोड़े
 
 gidwin's हथियार तेल
 giest उछालो
@@ -18825,7 +18825,7 @@ giest उछालो
 उपहार का वह xavian
 उपहार का twilight
 उपहार turn-में
-
+गीगाबिट
 gigantic प्रहार
 gigantic दावत
 gigantic शिरस्त्राण sparkle
@@ -18845,17 +18845,17 @@ gilneas चैंपियन
 gilneas आह्वान स्वामी आभा
 gingerbread बिस्कुट
 ginseng चाय
-
+जिराफ़
 giraffe रूप
 
 
 girdle का अंतर्दृष्टि
 girdle का ruination
 girdle का वह भोर
+लड़की
 
-
-
-
+प्रेमिका
+लड़कियाँ
 giselda रूपांतर dnd
 
 देना
@@ -18929,16 +18929,16 @@ gjalerbron कैदी आत्मा relay
 हिमनद बनियान
 हिमनद waistband
 हिमनद wrists
-
-
-
+जमा देना
+हिमनद
+ख़ुश
 glad को होना पीछे
 glad को मदद
 glad तुम यहाँ
 
 glade singer पदक
 
-
+ग्लेव
 glaive बौछार
 glaive टक्कर
 
@@ -18948,10 +18948,10 @@ glaive उछालो
 
 घूरना
 घूरना का वह tribunal
-
+काँच
 glass मछली पकड़ना bobber
 glass छुपना
-
+चमचमाता
 
 glimpse का पागलपन
 चमकीला बग sparkle
@@ -18972,7 +18972,7 @@ glittering विष
 
 glob का मशीन fluid
 glob का sticky goo
-
+वैश्विक
 global कूलडाउन
 global उसे
 global thermal sapper धावा
@@ -18981,7 +18981,7 @@ global thermonuclear युद्ध
 gloom पट्टी
 
 glopgut बचाव चरण
-
+गौरवशाली
 गौरव
 गौरव का वह पूर्वज
 गौरव का वह jouster
@@ -19501,14 +19501,14 @@ glutinous विष
 प्रतीक का zen उड़ान
 प्रतीक का zen meditation
 प्रतीक का zen posture
-
+जीएम
 
 
 gnarl's bough पुतला
 gnarlpine प्रतिशोध
-
+दाँत पीसना
 gnashing दाँत
-
+कुतरना
 gnaw हड्डी
 
 
@@ -19605,9 +19605,9 @@ gnomish x-किरण specs
 जाना पश्चिम
 जाना2
 
+बकरी
 
-
-
+लाजवाब
 gob दस्ता भड़क
 gob दस्ता स्वामी heartbeat
 gob दस्ता स्वामी आह्वान
@@ -19661,10 +19661,10 @@ gob दस्ता मंत्र override
 गोबलिन nurse उपचार मंत्र
 देवता
 देवता tier
-
-
-
-
+देवी
+ईश्वरतुल्य
+जाता है
+चलो चलो चलो
 जाना
 जाना अनुपस्थित
 जाना backwards
@@ -19686,11 +19686,11 @@ gob दस्ता मंत्र override
 सोना खेती
 सोना पदक
 सोना2
+सुनहरा
 
+गोल्फ़
 
-
-
-
+चला गया
 अच्छा
 अच्छा afternoon
 अच्छा और बुराई
@@ -19730,7 +19730,7 @@ gob दस्ता मंत्र override
 अलविदा2
 
 gorefiend's पकड़
-
+गोरिल्ला
 मिला
 मिला एक विचार
 मिला buffed
@@ -19741,37 +19741,37 @@ gorefiend's पकड़
 मिला sidetracked
 मिला काम में वह सुबह
 मिला तुम
-
+पकड़ लिया
 
 gotta दौड़ना
 gotta काम कल
-
-
-
+सरकार
+जीपीए
+जीपीएस
 पकड़ो
 पकड़ो कुछ को खाना
 पकड़ो वह chance
 grabbing एक पीना
 grabbing खाना
+सुशोभित
 
+स्नातक
+दीक्षांत समारोह
 
+दादाजी
+नानी
+दादी
+नाना
 
+अंगूर
 
-
-
-
-
-
-
-
-
-
-
+घास
+आभारी
 बधाई
 कब्रिस्तान
 कब्रिस्तान दौड़ना
-
-
+गुरुत्वाकर्षण
+धूसर
 
 
 बढ़िया
@@ -19788,16 +19788,16 @@ grabbing खाना
 बढ़िया2
 महान अदृश्यता
 
-
+लालची
 हरा
 हरा आग है बुरा
 हरा झंडा
-
+अभिवादन
 भूरा
 शोक
+खिलाड़ियों को सताना
 
-
-
+ग्रिल
 पीसो
 पीसो के लिए घंटे
 पीसो pays बंद
@@ -19817,18 +19817,18 @@ grabbing खाना
 समूह project
 समूह ऊपर
 समूह2
-
+बढ़ना
 grow से यह
 grow ऊपर
 grudging सम्मान
-
-
+दफ़ा हो
+जाना है
 पहरेदार
 संरक्षक ड्रूइड
 संरक्षक का प्राचीन राजा
 संरक्षक आत्मा
 guess क्या
-
+गाइड
 गिल्ड
 गिल्ड application
 गिल्ड बैंक
@@ -19855,47 +19855,47 @@ guess क्या
 गिल्ड vote
 गिल्ड website
 गिल्ड2
+गिल्ड साथी
 
-
-
-
-
+गिल्डें
+अपराधबोध
+दोषी
 बंदूक
 
 
 लोग
 लोग हम सकता करना यह
-
-
+जिम
+जिम्नास्टिक
 बधाई
 हाँ
 
 
-
+हैकर
 था
 था एक feeling
 था एक अच्छा स्वप्न
 था एक दुःस्वप्न
 था नहीं
 
-
-
-
+हाहाहा
+हाहाहाहा
+ओले
 बाल
 आधा
 आधा asleep
 आधा स्वास्थ्य
 आधा माना
 halfway वहाँ
-
+हैलोवीन
 halls का बिजली
 halls का पत्थर
-
+प्रभामंडल
 हथौड़ा
 हथौड़ा का न्याय
 हथौड़ा का प्रकोप
-
-
+हैम्स्टर
+हैमस्ट्रिंग
 हाथ
 हाथ में हाथ
 हाथ का freedom
@@ -19904,7 +19904,7 @@ halls का पत्थर
 हाथ का sacrifice
 हाथ का salvation
 हाथ son
-
+हैंडल
 handle यह
 handle वह सहायक
 
@@ -19935,20 +19935,20 @@ hang चालू
 मुश्किल बार
 मुश्किल काम pays बंद
 मुश्किल2
-
+कट्टर
 
 hardcore गिल्ड
 hardcore खिलाड़ी
+कठिन
+शायद ही
+अटका हुआ
 
-
-
-
-
-
+हानिकारक
+कठोर
 है
 है नहीं ज़िंदगी
 है नहीं
-
+हैशटैग
 तेज़ी
 तेज़ी makes waste
 गति
@@ -19956,10 +19956,10 @@ hardcore खिलाड़ी
 घृणा
 घृणा यह खेल
 घृणा2
-
-
+नफ़रत किया
+नफ़रत करता है
 hating यह
-
+प्रेतबाधा
 रखना
 रखना एक अच्छा दिन
 रखना एक अच्छा एक
@@ -19974,7 +19974,7 @@ havent cleared यह room
 havent played में years
 
 having मज़ेदार
-
+बाज़
 वह
 वह believes
 वह brings
@@ -20030,12 +20030,12 @@ having मज़ेदार
 सिर
 सिर और कंधे के ऊपर
 सिर को सिर
-
+सिरदर्द
 heading वहाँ अभी
-
+हेडफ़ोन
 heads ऊपर
 heads ऊपर information
-
+हेडसेट
 उपचार
 चंगा मुझे
 चंगा के ऊपर समय
@@ -20044,7 +20044,7 @@ heads ऊपर information
 चंगा स्वयं
 ठीक करना
 चंगा3
-
+ठीक हुआ
 चिकित्सक
 चिकित्सक died
 चिकित्सक needed
@@ -20065,12 +20065,12 @@ heads ऊपर information
 स्वास्थ्य2
 स्वास्थ्यपत्थर
 healthstone अभी
-
+स्वस्थ
 
 
 hear मुझे बाहर
 
-
+सुनवाई
 दिल
 दिल और आत्मा
 दिल हमला
@@ -20081,10 +20081,10 @@ hear मुझे बाहर
 
 गर्मी लहर
 भारी
-
-
+हेहे
+विरासत वस्तु
 heirloom उपकरण
-
+पकड़ा
 नर्क
 नर्कआग peninsula
 नमस्ते
@@ -20102,17 +20102,17 @@ heirloom उपकरण
 मदद स्वयं को खाना
 मदद2
 मदद3
-
+मदद की
 helpful रूप हमेशा
-
-
-
+मदद करते हुए
+मदद करता है
+इसलिए
 
 उसे
 जड़ी
 जड़ी-बूटी
-
-
+जड़ी-बूटी विशेषज्ञ
+जड़ी-बूटियाँ
 
 यहाँ
 यहाँ को मदद
@@ -20133,12 +20133,12 @@ here's वह चीज़
 वीरतापूर्ण छापा
 वीरतापूर्ण scenario
 वीरतापूर्ण प्रहार
-
+वीरता
 heroism अभी
 
+ख़ुद
 
-
-
+जादुई श्राप
 hex यह
 अरे
 अरे सब
@@ -20150,8 +20150,8 @@ hex यह
 हाय
 हाय दोस्त
 
-
-
+शीतनिद्रा
+छिपा हुआ
 hidden रत्न
 छुपना
 छुपना पीछे वह स्तंभ
@@ -20168,21 +20168,21 @@ hidden रत्न
 ऊँचा परतें
 
 
-
-
-
-
+राजमार्ग
+हीही
+पैदल यात्रा
+बहुत मज़ेदार
 
 
 उसे
-
+ख़ुद को
 
 
 
 उसका
 उसका hers
 उसका son
-
+इतिहास
 मारना
 मारो capped
 मारो chance
@@ -20197,11 +20197,11 @@ hidden रत्न
 मारो2
 वार बंद को home
 वार different
-
-
-
-
-
+हम्म
+हम्मम
+हॉकी
+कुदाल
+बकवास बातें
 थामो
 थामो हमला
 थामो कुछ नहीं पीछे
@@ -20214,8 +20214,8 @@ hidden रत्न
 थामो आपका आग
 थामो आपका position
 थामो2
-
-
+थामे रखता है
+छुट्टी
 holiday युद्ध का मैदान
 
 पवित्र
@@ -20232,51 +20232,51 @@ holiday युद्ध का मैदान
 पवित्र झटका
 पवित्र प्रकोप
 
+घर की याद
+गृहकार्य
+जिगरी
+दोस्त लोग
+
+ईमानदारी से
 
 
-
-
-
-
-
-
-
+हनीमून
 सम्मान
 सम्मान मारो
 सम्मान अंक
 सम्मान roll
-
+माननीय
 
 honored के साथ
 उम्मीद
 आशा के लिए वह सर्वश्रेष्ठ
-
-
+उम्मीद की
+आशावान
 उम्मीदकम
-
-
+उम्मीदें
+झूठी उम्मीद
 भीड़
 भीड़ या गठबंधन
 भीड़ खिलाड़ी
-
+क्षितिज
 सींग का सर्दी
-
-
+कामुक
+भयानक रूप
 
 
 घोड़ा
 घोड़ा2
 
-
-
+छात्रावास
+शत्रुतापूर्ण
 गर्म
 गर्म गुलाबी
 गर्म2
 
 
-
+तत्काल सुधार
 hotfix आ रहा है
-
+हॉटकी
 घंटा
 घंटा लंबा कतार
 घंटे
@@ -20328,45 +20328,45 @@ how's वह weather
 
 कैसे2
 कैसे3
-
-
+नमस्ते भाई
+हालाँकि फिर भी
 चीख का आतंक
 howling धमाका
 
 
 
 विशाल
-
+हुह
 
 मानव
 मानव गंदगी
-
-
+विनम्र
+उमस भरा
 सौ
 hundreds का घंटे
 hungering ठंडा
-
+भूखा
 hungry अभी
 hunt उन्हें नीचे
 शिकारी
 शिकारी वर्ग
 hunter's चिह्न
 
-
-
+तूफ़ान
+जल्दी करो
 hurry ऊपर
 
 
-
-
-
-
-
+आहत
+दर्द हो रहा
+दुखता है
+पति
+पानी पियो
 hymn का आशा
 
-
+बहुत उत्साहित
 hyped ऊपर
-
+परिकल्पना
 मैं
 मैं agree
 मैं लगभग forgot
@@ -20728,7 +20728,7 @@ i've रहा वहाँ
 बर्फ में उनका नसें
 बर्फ बरछा
 बर्फ जाल
-
+बर्फ़ का ब्लॉक
 icebound धैर्य
 
 
@@ -20737,56 +20737,56 @@ icy स्पर्श
 icy नसें
 
 id rather नहीं
-
+मुझे परवाह नहीं
 विचार
 identify वह समस्या
-
+बिल्कुल परवाह नहीं
 बेवकूफ
-
+पता नहीं
 अगर
 अगर तुम ask मुझे
 अगर तुम insist
 अगर तुम कहना तो
 अगर तुम कहना तो हां
 अगर2
-
+अज्ञानी
 अनदेखा करना
 अनदेखा करना यह
 अनदेखा करना खिलाड़ी
 अनदेखा करना वह
 अनदेखा करना वह सहायक
-
+अगर मुझे ठीक याद है
 
 ill करना यह कल
-
-
-
+ग़ैरक़ानूनी
+अतार्किक
+आइटम स्तर
 
 
 im ठीक के साथ वह
 im नहीं थका हुआ
 
+बहुत ताक़तवर
+मेरी विनम्र राय में
+अपरिपक्व
 
+आप्रवासन
+आग लगाना
+अमर
 
-
-
-
-
-
-
-
+मेरी राय में
 
 impending विजय
 
 
 important बिंदु
 
-
-
-
+असंभव
+प्रभावशाली ढंग
+सुधारना
 improved अपवित्र presence
 improving मेरा skills
-
+तात्कालिक रचना
 improvise एक योजना
 improvise adapt के ऊपरआना
 में
@@ -20831,109 +20831,109 @@ improvise adapt के ऊपरआना
 में आपका position
 में2
 में3
-
+आ रहे हैं
 incanter's कवच
-
-
-
-
+अक्षम करना
+अवतरण
+इन्सेल
+भस्म करना
 
 आ रहा है
 आ रहा है दुश्मन
 incomparably बेहतर
-
-
-
-
-
-
-
-
-
+वृद्धि करना
+अविश्वसनीय रूप
+अक्षम्य बचाव
+स्वतंत्र
+इंगित करना
+नील
+घर के अंदर
+असमानता
+अक्षम्य
 संक्रमण
 inferno धमाका
+महँगाई
+इन्फ़्लुएंसर
 
-
-
-
-
+आरंभ करना
+स्याही
 सराय
 inner आग
 inner होगा
-
+मन पुनर्जीवन
 innervate मुझे
 पागल
 पागल पीसो के लिए यह
 पागल खेलना
 
-
-
-
+कीड़ा
+असुरक्षित
+अंदर
 inside बाहर
 inside वह वृत्त
 inside वह कालकोठरी
 inspect मुझे
 
 insta मारो
-
+किस्तें
 उदाहरण
 उदाहरण भरा
 उदाहरण नहीं रीसेट
 उदाहरण रीसेट
-
+इंस्टेंस
 तत्काल
 तत्काल मंत्र
 तत्काल classic
-
-
+इसके बजाय
+बीमा
 बुद्धिमत्ता
 
 
+परस्पर क्रिया
 
-
-
+दिलचस्प बात
 interesting चीज़
+इंटरफ़ेस
+मध्यांतर
 
-
-
-
+इंटरनेट
 internet है पीछे
 internet went नीचे
 रोको
 बाधित क्रम
 बाधित वह मंत्र
-
-
-
-
+चौराहा
+हस्तक्षेप करना
+धमकी
+जानबूझकर मरना
 में
 inv मुझे
 invalid बिंदु
 
-
+अजेय
 अदृश्यता
-
+अदृश्य
 आमंत्रण
 आमंत्रण मुझे को गिल्ड
 आमंत्रण sent
 आमंत्रण को दल
-
+आमंत्रित
 invited को गिल्ड
 invites जाना बाहर
+आह्वान प्रार्थना
+चालान
 
-
-
-
+असल ज़िंदगी में
 irl दोस्त
 irl समस्या
 irl सामान
 लोहा
 लोहा qon
 लोहाभट्ठी
+विडंबना से
 
-
-
-
+विडंबना
+चिढ़ाने वाला
 है
 है कोई वहाँ
 है सबकुछ ओके
@@ -21008,53 +21008,53 @@ irl सामान
 यह windy
 यह worth यह
 यह आपका decision
-
-
+इतालवी
+इटली
 वस्तु
 वस्तु स्तर
 वस्तुएं
-
+इसका
 its एक surprise
 its एक tie
 its एक उन्नयन
 its नहीं एक उन्नयन
 its नहीं रॉकेट science
 
-
-
-
-
+हाथीदाँत
+तेज़ घूँसा
+गधा
+जैकेट
 jade जंगल
 
 jaw गिरा
+जैज़
+जलन होना
 
 
-
-
-
+झटका आदमी
 jerk बंद
 जवाहरात
-
+जौहरी
 
 
 ji-kun पंख
 
 
 
-
+धीमी दौड़
 जुड़ो
 जुड़ो हमारा discord
 जुड़ो हमारा गिल्ड
 जुड़ो आवाज़
-
+शामिल हुआ
 joining नया गिल्ड
+शामिल होता है
+चुटकुला
+मज़ाक करते हुए
 
-
-
-
-
-
-
+सफ़र
+ख़ुशी
+जॉयस्टिक
 न्याय
 रस
 कूदना
@@ -21062,7 +21062,7 @@ joining नया गिल्ड
 कूदना को वह अन्य ओर
 jumping के माध्यम से वह पोर्टल
 जंगल
-
+कनिष्ठ
 बस
 बस एक heads ऊपर
 बस एक little अधिक
@@ -21093,13 +21093,13 @@ jumping के माध्यम से वह पोर्टल
 बस3
 न्याय
 न्याय अंक
-
+उचित
 justify वह
 
 
+धड़ाम
 
-
-
+कर्म
 
 
 
@@ -21112,7 +21112,7 @@ keep आपका सिर ऊपर
 
 
 पीपा कुचलो
-
+रखता रहता है
 
 kept उनका मस्त
 चाबी
@@ -21129,7 +21129,7 @@ kept उनका मस्त
 बाहर करना वह मंत्र
 बाहर करना वह मंत्री
 बाहर करना2
-
+लात खाई
 kicked से समूह
 kicked से गिल्ड
 kicked से छापा
@@ -21155,8 +21155,8 @@ killing प्रहार चालू बॉस
 killing मशीन
 
 killing कचरा
-
-
+मारता है
+दयालु
 kind का
 kind का एक बड़ा deal
 kind का बुरा
@@ -21164,19 +21164,19 @@ kind का अच्छा
 
 राजा
 
-
+चुंबन
 kiss मेरा गाँड
-
+रसोई
 
 kite यह
 kite वह जोड़ो
 kite वह सहायक
 kite उन्हें
+काइटिंग
 
-
-
-
-
+घुटना
+घुटने टेकना
+जानता था
 चाकू
 शूरवीर
 knock यह बंद
@@ -21187,10 +21187,10 @@ knocked पीछे
 जानना
 जानना यह लड़ना
 जानना2
-
+जानते हुए
 ज्ञान
-
-
+जाना-माना
+जानता है
 
 
 
@@ -21210,11 +21210,11 @@ knocked पीछे
 
 झील
 
-
+दीपक
 भूमि
 भूमिचिह्न
 language अवरोध
-
+लैपटॉप
 बड़ा
 larger से ज़िंदगी
 आखिरी
@@ -21241,22 +21241,22 @@ larger से ज़िंदगी
 बाद में2
 
 
-
+हँसना
 laugh बाहर loud
 laughing बाहर loud
 लावा
 लावा विस्फोट
 लावा कोड़ा
-
-
+लैवेंडर
+क़ानून
 lay चालू hands
-
-
+ठहराव
+आलसी
 lazy गाँड
-
+नेतृत्व करना
 नेता
-
-
+पत्ता
+लीग
 छलांग का आस्था
 सीखना
 सीखना से यह
@@ -21264,14 +21264,14 @@ lazy गाँड
 सीखना वह खेल
 सीखना को हार
 सीखना2
-
+सीखा
 learned मेरा lesson
 
 learning अनुभव
 learning दौड़ना
-
+सीखता है
 चमड़ा
-
+चर्मकार
 चमड़ा काम
 छोड़ो
 छोड़ो समूह
@@ -21282,12 +21282,12 @@ learning दौड़ना
 छोड़ो कुछ नहीं चालू वह table
 छोड़ो दल और rejoin
 छोड़ो2
-
-
-
+खेल छोड़ने वाला
+चला जाता है
+जाते हुए
 leaving समूह
 leaving समूह अभी
-
+व्याख्यान
 
 बाएं
 बाएं मेरा पुराना गिल्ड
@@ -21303,11 +21303,11 @@ leaving समूह अभी
 किंवदंती लबादा
 किंवदंती खेलना
 किंवदंती खोज
-
+असली बात
 टाँगें
 
-
-
+उधार देना
+लंबाई
 कम
 कम है अधिक
 कम तावीज़
@@ -21355,10 +21355,10 @@ lets जाना फिर से
 स्तर सीमा
 स्तर बढ़ाना
 leveling एक पेशा
-
+हवा में तैरना
 ग्रुप ढूँढ रहा हूँ
 
-
+पुस्तकालय भवन
 library पुस्तक
 
 
@@ -21391,12 +21391,12 @@ light's हथौड़ा
 जैसा comparing
 जैसा के लिए example
 जैसा मैं said
-
-
-
-
-
-
+पसंद किया
+संभावित
+पसंद करता है
+उसी तरह
+नींबू
+सीमा रेखा
 
 
 line का दृष्टि
@@ -21405,20 +21405,20 @@ link यह
 link यह में बातचीत
 
 शेर
-
-
+होंठ
+ओंठ
 
 listen को मुझे
 listen को वह strategy
 listen ऊपर
 listening को संगीत
-
-
-
-
+ज़बरदस्त
+सचमुच
+साहित्य
+छोटा सा
 little कुतिया
 little द्वारा little
-
+जीना
 live और सीखना
 live और दो live
 live में वह क्षण
@@ -21426,33 +21426,33 @@ live संगीत
 live के साथ यह
 
 
-
+जिया
 lived ऊपर को वह hype
-
-
+ज़िंदगियाँ
+जीवनयापन
 living बम
 living में एक fantasy
 living rent मुक्त
 
 living के नीचे एक पत्थर
+छिपकली
 
+हाहाहाहाहा
 
-
-
-
-
+लोड
+लोड हो रहा
 loading में
 loading स्क्रीन
 
-
+स्थानीय
 
 local खाना
 
 
-
+ताला
 
 locked बाहर का उदाहरण
-
+लॉकआउट
 लॉग
 लॉग मछली पकड़ना
 लॉग में
@@ -21463,19 +21463,19 @@ logging बंद
 logging चालू
 logging चालू जल्द
 logging बाहर
-
-
-
+तार्किक
+लॉगिन
+लॉगआउट
 
 हाहा
 हाहा2
+लोल
 
-
-
+लंदन
 lone भेड़िया
 lone भेड़िया strategy
-
-
+अकेलापन
+तन्हा
 लंबा
 लंबा मंत्र
 लंबा दिन पर काम
@@ -21492,14 +21492,14 @@ look बाहर
 look वह अन्य रास्ता
 
 
-
+देख रहा
 looking के लिए एक गिल्ड
 looking के लिए समूह
 looking के लिए चिकित्सक
 looking के लिए अधिक
 looking के लिए टैंक
 
-
+दिखता है
 looks अच्छा से यहाँ
 looks जैसा
 लूट
@@ -21518,12 +21518,12 @@ los खींचो
 हार कुछ
 हार2
 हारा हुआ
-
+हारता है
 हारना
 हारना मेरा मन
 हारना मेरा sanity
 हारना वह node
-
+हानि
 खोया हुआ
 खोया हुआ आक्रोश
 खोया हुआ के लिए शब्द
@@ -21531,7 +21531,7 @@ los खींचो
 खोया हुआ मेरा प्रवाह
 खोया हुआ मेरा प्रशिक्षण का विचार
 खोया हुआ पीछा
-
+ऊँची आवाज़
 loud और साफ़
 
 प्यार
@@ -21539,9 +21539,9 @@ loud और साफ़
 प्रेम वह
 प्रेम यह खेल
 प्रेम2
-
-
-
+प्यार किया गया
+बहुत प्यारा
+प्यार करता है
 loving यह
 नीचा
 नीचा रक्त pressure
@@ -21561,17 +21561,17 @@ loving यह
 नीचा2
 lower वर्ग
 
+चुपके से
+
+भाग्य से
+भाग्यशाली
 
 
-
-
-
-
-
-
-
+दोपहर का खाना
+फेफड़े
+वासना
 lynx झपट
-
+गीत के बोल
 गदा
 मशीन learning
 मैक्रो
@@ -21588,14 +21588,14 @@ made मुझे laugh
 जादूगर वर्ग
 जादूगर खाना
 जादूगर पोर्टल
-
+मैजेंटा
 जादू
 जादू प्रतिरक्षा
+जादुई
 
-
-
+डाक
 mail मुझे
-
+डाक पेटी
 मुख्य
 मुख्य account
 मुख्य argument
@@ -21633,8 +21633,8 @@ making खाना
 
 
 
-
-
+भड़कना
+भड़क रहा
 
 आदमी
 आदमी ऊपर
@@ -21644,9 +21644,9 @@ making खाना
 माना औषधि
 माना ज्वार टोटम
 माना2
-
+प्रबंधन करना
 mandatory प्रतिबंध
-
+कुचलना बुरी तरह
 
 कई
 कई2
@@ -21660,10 +21660,10 @@ marked के लिए मौत
 
 
 marksmanship शिकारी
+मरून
+विवाहित
 
-
-
-
+अद्भुत
 मुखौटा
 mass निवारण
 
@@ -21675,21 +21675,21 @@ mass मंत्र reflection
 स्वामी
 स्वामी looter
 स्वामी का ghouls
-
+उस्ताद
 निपुणता
 निपुणता आँकड़ा
 
-
+साथी खिलाड़ी
 
 mathematically बेहतर
-
+मैट
 बात का fact
-
+परिपक्व
 कुचलना
 अधिकतम instances
 अधिकतम स्तर
 maxed बाहर professions
-
+अधिकतम करना
 
 maximum परतें
 
@@ -21706,19 +21706,19 @@ may मैं
 मुझे neither
 मुझे भी
 मुझे2
-
-
-
-
-
+घास का मैदान
+भोजन थाली
+मतलब होना
+सार्थक
+इस बीच
 माँस
-
+मैकेनिक
 mechanic आ रहा है
 mechanical कौशल
 पदक
-
-
-
+दवा
+ध्यान साधना
+मिलना
 meet पर प्रवेश द्वार
 meet पर वह बॉस
 meet पर वह कालकोठरी
@@ -21726,32 +21726,32 @@ meet पर वह प्रवेश द्वार
 meet यहाँ कल
 meet में वह मध्य
 
-
+बैठक
 meeting पत्थर
+मिलता है
 
-
-
-
-
+मेगासर्वर
+ठीक-ठाक
+उदासी
 निकट
 निकट हमला
 सदस्य
 सदस्य
-
+मीम
 mend पालतू जानवर
 mental तोड़ोनीचे
 mental धैर्य
 mental खेल
 mental स्वास्थ्य
 mental टिप्पणी
-
+व्यापारी
 दया
 
 
 
 संदेश
 संदेश received
-
+अस्त-व्यस्त
 messy दौड़ना
 
 
@@ -21760,11 +21760,11 @@ meta उठाओ
 
 metal संगीत
 
+मेटावर्स
 
-
-
+मेक्सिको
 mic जाँच
-
+माइक्रोफ़ोन
 
 mid लड़ना
 mid खेल
@@ -21773,20 +21773,20 @@ mid खेल
 मध्य वर्ग
 मध्य भूमि
 मध्य का story
-
-
+आधी रात
+मध्यावधि परीक्षा
 शक्ति
 शक्ति रूप कुआँ
 शक्ति रूप कुआँ keep जाना
 शक्ति रूप कुआँ प्रयास
 शक्ति काम अभी
 शक्तिशाली प्रहार
-
+प्रवास
 
 miles बेहतर
 miles बदतर
 दूध
-
+मिलेनियल
 
 
 मन
@@ -21800,92 +21800,92 @@ miles बदतर
 मन अगर मैं जुड़ो
 मन sear
 मन कील
-
+दिमाग़ी खेल
 बारूदी
+खनिक
 
-
-
+छोटा करना
 minimum वस्तु स्तर
 
 खनन
 सेवक
 मिनट
 मिनट
+चमत्कार
+आईना
 
-
-
-
-
-
+ग़लत संवाद
+भटकाना
+भटकाव
 misdirection चालू वह टैंक
 
-
+ग़लत पढ़ना
 चूकना
 चूकना वह boat
 चूकना वह पुराना दिन
-
+चूक गया
 
 missed यह खेल
-
-
+चूकता है
+लापता
 missing वह जंगल के लिए वह trees
 मिशन accomplished
 मिशन briefing
 मिशन पूर्ण
 मिशन विफल
-
-
+ग़लत वर्तनी
+ग़लती
 
 
 कोहरा का pandaria
 mistweaver भिक्षु
+ग़लतफ़हमी
+ग़लत समझा
 
 
 
-
-
-
-
-
-
+एमएमओआरपीजी
+राक्षस भीड़
+मोबा
+मोबाइल
 
 mobile मरम्मत
+मॉड
+मॉडिंग
+मध्यम स्तर
 
+आधुनिक
 
-
-
-
-
-
+संशोधित करना
 
 mogu रून
 
 molten केंद्र
-
+माँ
 क्षण
 क्षण का मौन
 क्षण का वह साल
 
 momentum है ours
-
+सोमवार
 पैसा
 पैसा2
-
+मॉनिटर
 भिक्षु
 भिक्षु वर्ग
 
-
-
+बंदर
+दैत्य
 महीना
+महीने
 
-
-
+मनोदशा
 चाँद
 चाँद चिह्न
 चाँदआग
 
 moonkin रूप
-
+मनोबल
 अधिक
 अधिक है अधिक
 अधिक या कम
@@ -21895,17 +21895,17 @@ moonkin रूप
 सुबह2
 मूर्ख
 mortal प्रहार
-
-
-
+गिरवी
+मॉस्को
+मस्जिद
 सबसे
 सबसे का वह समय
 सबसे valuable खिलाड़ी
-
+माता
 
 
 माँ की आँख
-
+प्रेरित हुआ
 सवारी
 सवारी एकत्र
 पहाड़
@@ -21935,8 +21935,8 @@ mortal प्रहार
 
 
 
-
-
+चालें
+मूवी
 
 moving आगे
 moving चालू
@@ -21953,21 +21953,21 @@ ms से पहले os
 बहुत बदतर से
 
 multi-गोली
+मल्टीप्लेयर
+एक साथ कई काम
 
+पेशी
 
-
-
-
-
+संग्रहालय
 संगीत
 
 must नहीं
 
 
 mute वह संगीत
-
-
-
+म्यूट
+विकृत करना
+सर्वश्रेष्ठ खिलाड़ी
 mvp का वह रात
 मेरा
 मेरी गलती
@@ -21984,7 +21984,7 @@ mvp का वह रात
 मेरा बिंदु है
 मेरा sides
 मेरा sides hurt
-
+ख़ुद मैं
 
 mystery पुस्तक
 
@@ -21997,37 +21997,37 @@ mystery पुस्तक
 
 नहीं
 nail biting समाप्त
-
+भोला
 
 नाम
 नाम बदलो
 नाम2
 
-
+संकरा
 narrow भागना
+गंदा घटिया
 
-
-
-
+प्राकृतिक
+स्वाभाविक रूप से
 प्रकृति
 प्रकृति calls
 प्रकृति reserve
 
-
-
+मिचली
+नौसेना
 
 
 पास
 पास वह बॉस
 पास2
-
-
+पास में
+लगभग पूरी तरह
 
 nearly spat मेरा पीना
 
-
+गर्दन
 हार
-
+परिगलित
 necrotic महामारी
 ज़रूरत
 ज़रूरत एक bandage
@@ -22070,29 +22070,29 @@ necrotic महामारी
 ज़रूरत दो हमला
 ज़रूरत जल
 ज़रूरत2
+ज़रूरत थी
+ज़रूरत होना
+सुई
+
+ज़रूरत है
+
+नकारात्मक
 
 
+न तो
 
-
-
-
-
-
-
-
-
-
+भतीजा
 
 nerf आ रहा है
 nerf यह
 nerves का steel
-
-
+घबराया हुआ
+घोंसला
 जाल
-
+नेटफ़्लिक्स
 nether प्रचंड तूफ़ान
 
-
+तटस्थ
 कभी नहीं
 कभी नहीं रहा
 कभी नहीं गिनती हमें बाहर
@@ -22125,7 +22125,7 @@ nether प्रचंड तूफ़ान
 नया साल
 नया york
 नया2
-
+नवजात
 अगला
 अगला attempt होगा होना वह एक
 अगला बॉस
@@ -22135,8 +22135,8 @@ nether प्रचंड तूफ़ान
 अगला topic
 अगला सप्ताह
 अगला weekend
-
-
+एनएफ़टी
+सच कहूँ तो
 बढ़िया
 बढ़िया बातचीत
 बढ़िया community
@@ -22150,7 +22150,7 @@ nether प्रचंड तूफ़ान
 बढ़िया काम
 बढ़िया2
 nicely हो गया
-
+भतीजी
 रात
 रात और दिन
 रात का जिन्न
@@ -22158,14 +22158,14 @@ nicely हो गया
 रात shift
 रात2
 दुःस्वप्न
-
+रात्रि शिकारी
 nighty रात
 नौ
+उन्नीस
+नब्बे
 
-
-
-
-
+निंटेंडो
+नौवाँ
 
 
 नहीं
@@ -22221,34 +22221,34 @@ nighty रात
 नहीं worries
 नहीं2
 नहीं3
-
+कोई नहीं
 
 nobody's परफेक्ट
 
 
 node आ रहा है
 शोर
-
-
-
-
+शोरगुल वाला
+कोई भी नहीं
+ग़ैर-कथा
+ग़ैर-लाभकारी
 नूब
 नूब2
 
-
-
-
-
+नूडल्स
+दोपहर बारह बजे
+नहीं जी
+न ही
 सामान्य
 सामान्य कालकोठरी
 सामान्य मोड
 सामान्य छापा
-
+आम आदमी
 उत्तर
 उत्तर ओर
 
 नाक
-
+पुरानी यादें
 nostalgia मारो मुश्किल
 नहीं
 नहीं एक बड़ा deal
@@ -22327,46 +22327,46 @@ nostalgia मारो मुश्किल
 नहीं yet
 नहीं2
 टिप्पणी को स्वयं
-
+नोट किया
 कुछ नहीं
 कुछ नहीं है ठीक
 कुछ नहीं को करना
 कुछ नहीं2
-
-
-
+सूचना
+पोषण देना
+उपन्यास
 अभी
 अभी या कभी नहीं
 अभी वह तुम mention यह
 अभी2
-
+कहीं नहीं
 कोई बात नहीं
-
-
+एनपीसी
+नौसिखिया
 nuclear ऊर्जा
 nuke वह सहायक
 nuke उन्हें
-
+संख्या
 
 number एक
 number दो
 कोई बात नहीं
-
+आपत्ति
 लक्ष्य
 लक्ष्य achieved
 लक्ष्य2
 objectively बेहतर
-
-
-
-
-
+मिटा देना
+मिटाया गया
+बेख़बर
+अप्रचलित
+बाधा
 
 obvious विकल्प
-
+ज़ाहिर है
 obviously हां
 समुद्र
-
+ऑक्टोपस
 odd एक बाहर
 
 का
@@ -22380,20 +22380,20 @@ odd एक बाहर
 बंद वह beaten रास्ता
 बंद वह अभिलेख
 बंद-हाथ
-
-
-
-
-
+आहत हुआ
+आपत्तिजनक
+पेशकश
+दूसरा हाथ
+दफ़्तर
 अधिकारी
 अधिकारी बातचीत
 अधिकारी drama
 offline के लिए एक while
-
+ऑफ़साइड
 अक्सर
 अक्सर2
 og खिलाड़ी
-
+ओह
 oh आना चालू
 
 oh आदमी
@@ -22423,7 +22423,7 @@ oh हां
 पुराना स्कूल
 पुराना2
 
-
+जैतून
 
 हे भगवान
 
@@ -22510,8 +22510,8 @@ oh हां
 एक चीज़ पर एक समय
 एक trick
 एक-handed
-
-
+स्वयं व्यक्ति
+प्याज़
 online दोस्त
 online में एक bit
 online अभी
@@ -22523,8 +22523,8 @@ online कब मैं पाओ home
 केवल समय होगा tell
 केवल स्वयं को blame
 केवल2
-
-
+उफ़्फ़ो
+मन ख़त्म
 
 
 op चरित्र
@@ -22539,13 +22539,13 @@ op चरित्र
 खोलो2
 
 opening एक पोर्टल
-
+खोलता है
 operation पूर्ण
 
 optimal विकल्प
 optimal क्रम
-
-
+आशावादी
+अनुकूलित करना
 optimize आपका समय
 
 optional बॉस
@@ -22560,20 +22560,20 @@ optional बॉस
 ओर्क
 आदेश
 ordering खाना
-
+साधारण
 
 organic खाना
-
+व्यवस्थित करना
 
 
 अन्य
+अन्यथा
 
 
-
-
+आउच
 हमारा
 
-
+ख़ुद हम
 बाहर
 बाहर और बाहर
 बाहर में वह दुनिया
@@ -22592,14 +22592,14 @@ organic खाना
 
 
 
-
+बाहर खुले में
 
 outlaw धोखेबाज़
 outmaneuver उन्हें
 outnumber उन्हें
-
-
-
+मात दी
+आउटपुट
+अपमानजनक हद तक
 
 
 outside वह वृत्त
@@ -26428,4 +26428,7702 @@ zoned बाहर
 
 
 
+
+इस्तेमाल किया
+कभी
+
+
+सार्वजनिक
+महिलाएं
+मामला
+सहित
+पुरुष
+नौकरी
+सेवा
+इस्तेमाल करके
+प्रति
+कोर्स
+सबसे कम
+मतलब
+समाचार
+सक्षम
+दूसरे
+सामाजिक
+तथ्य
+अकेला
+
+बात
+थोड़ा
+अतीत
+के कारण
+भविष्य
+
+
+प्रमुख
+कला
+उपलब्ध
+
+बच्चे
+सूची
+वर्तमान
+सुना
+पढ़ाई
+
+छात्र
+
+बोर्ड
+लागत
+लगता है
+मुद्दा
+अंक
+परिणाम
+शब्दावली
+तारीख
+साइट
+शामिल करना
+माता-पिता
+कुल
+हुआ
+व्यक्तिगत
+सुरक्षा
+जोड़ा
+
+ऑनलाइन
+निजी
+समस्याएं
+अधिकार
+समझ
+दृश्य
+डिज़ाइन
+
+रुचि
+ज़्यादा देर
+लायक
+
+बन गया
+किताबें
+प्रदान करना
+सवाल
+रिश्ता
+स्रोत
+मूल्य
+आधिकारिक
+दर
+मॉडल
+तस्वीर
+
+
+विभिन्न
+नेतृत्व किया
+निचला
+गुणवत्ता
+शामिल
+भाषा
+
+संबंधित
+शर्तें
+पैदा हुआ
+फैसला किया
+माना गया
+फिलहाल
+कार्यक्रम
+विदेशी
+जाति
+लगना
+
+सुपर
+शुरू किया
+आकृति
+
+हिस्से
+
+सफलता
+की ओर
+तरीके
+बनाया
+पीछा किया
+पेशेवर
+रिलीज़ हुआ
+जोखिम
+गेंद
+कार्ड
+मामले
+नोट
+प्रतिशत
+हाल का
+सीधा
+मिलने जाना
+अनुमति है
+प्रशंसक
+विकास
+शामिल किया
+जवाब
+विशिष्ट
+मानक
+सीमित
+ज़रूरी
+खर्च किया
+के ज़रिए
+देख रहा हूं
+जोड़
+अंतर
+योजनाएं
+दबाव
+टेक्स्ट
+महिला
+व्यक्तिगत रूप
+अग्रणी
+मील
+खास
+क्षेत्रीय
+खंड
+प्रकार
+पूरे
+दौरा
+से परे
+परिस्थितियां
+सेनाएं
+संख्याएं
+महत्वपूर्ण
+पसंदीदा
+लेवल
+मैनेजर
+फोटो
+पोस्ट किया
+सुरक्षितता
+सुनने में
+टीमें
+घोषणा की
+पूछ रहा हूं
+
+जारी रखा
+कीमत है
+डिज़ाइन किया
+अपेक्षित
+होता है
+शामिल है
+विशेष रूप से
+फिट
+आम तौर पर
+
+करना पड़ेगा
+रुचि रखता
+जज
+रेखाएं
+
+नाम का
+प्लस
+उत्पाद
+नियमित
+इकाई
+मज़दूर
+फीचर्स
+बढ़ता हुआ
+छवि
+बहुमत
+मेरा मतलब था
+उद्घाटन
+राय
+शारीरिक
+पहुंचना
+सबसे बड़ा
+कारण
+सप्ताहांत
+सोच रहा हूं
+तुलना में
+कोशिश
+खत्म हुआ
+फैन
+कल्पना करो
+
+कमी
+नवीनतम
+
+बड़ा उम्र में
+पास हुआ
+तस्वीरें
+गतिविधियां
+
+सीधे
+भव्य
+बढ़ा
+किस्मत
+
+संसाधन
+माना जाता
+पकड़ा गया
+सीधे तौर पर
+गाड़ी चलाना
+ज़्यादा बड़ा
+सबसे बड़े
+मशीन
+ध्यान देना
+योजना बनाना
+दिखाया गया
+बुनियादी
+गाड़ियां
+प्रभावों
+पूरी तरह
+अत्यधिक
+पकड़े हुए
+पुरुष लिंग
+वास्तविकता
+जगह
+किरदार
+ढेर सारे
+कीमतें
+उद्देश्य
+दिखा रहा
+इस्तेमाल करता
+टिप्पणियां
+अर्थ
+मिशन
+गतिविधि
+ऐप
+दावा
+स्थिति
+
+सबसे ऊंचा
+स्थित
+पेश किया
+रख रहा
+सेकंड
+सितारे
+चल रहा
+अदला-बदली
+ढूंढना
+रखा गया
+सुरक्षा कवच
+पहुंच गया
+
+शाही
+हस्ताक्षरित
+प्रकारों
+पहने हुए
+जानवर
+दिखाई देता
+
+रख रहा हूं
+नोट्स
+उठाया
+समाधान
+गाने
+दिखाई दिया
+बन जाता
+ढका हुआ
+मानसिक
+उल्लेख किया
+ज़्यादातर
+मालिक
+फोटोज़
+पहले
+एहसास होना
+बने रहना
+पैमाना
+अलग
+विचारधारा
+अभिनय
+
+पीढ़ी
+बड़ा वाला
+प्रोफ़ाइल
+लौट आया
+सीट
+लग रहा था
+समझदारी
+एजेंट
+अधिकार क्षेत्र
+बनते हुए
+याददाश्त
+उदय
+सेवा की
+आपूर्ति
+बर्बादी
+हो रहा है
+विधि
+देता है
+बाकी है
+उपयोगकर्ता
+जंगली
+आ गया
+जारी है
+महानतम
+वाकई
+फिल्में
+
+हटाया गया
+तक
+परेशानी
+वीडियो
+ग्राहक
+असर
+उत्पादन करना
+गोलीबारी
+बंद करो
+पृष्ठभूमि
+क्लासेज़
+पूरा हुआ
+कॉपी
+प्रिय
+कुत्ते
+
+मेज़बान
+साबित करना
+हज़ारों
+यूनिट्स
+संतुलन
+कार्ड्स
+बदल रहा
+
+कर पाया
+अनुरोध
+
+सुंदरता
+
+खत्म होता
+मौजूदा
+छवियां
+भुगतान कर रहा
+बढ़ाना
+ज़िम्मेदारी
+थोड़ा सा
+सुझाव देना
+विचारों
+इलाज करना
+विविधता
+
+चोट
+ऑफ़र
+ऑर्डर किया
+
+संदर्भ
+खाते
+दर्शक
+ज़्यादा पास
+मूल
+ईमानदार
+झूठ
+ज़िक्र करना
+
+पक्ष
+कदम
+तनाव
+स्वाद
+निर्णय
+प्रवेश किया
+पूरी तरह से
+बीमार
+प्रारंभिक
+लिंक
+मायने रखता
+जोड़ी
+टुकड़े
+सत्र
+ऊपरी
+देखा
+तैयार हूं
+दुर्घटना
+
+ला रहा
+
+चर्चा
+कर्तव्य
+भावनाएं
+उड़ रहा
+मिलाना
+विकल्पों
+
+
+खर्च कर रहा
+समर्थन कर रहा
+इलाज किया
+मुड़ रहा
+
+तत्व
+भरा हुआ
+इरादा
+शक्तियां
+मुनाफ़ा
+सूट
+व्यवहार
+
+
+बना रहा
+बड़ा हुआ
+सूचीबद्ध
+न्यूनतम
+मूल रूप से
+योजनाबद्ध
+सेट
+यूज़र
+
+हमले
+संयुक्त
+इसमें है
+प्रवाह
+बढ़ रहा
+तरीकों
+चुना गया
+साझा
+फंस गया
+सुझाया गया
+समर्थित
+सिखाया
+जोड़ रहा
+अनुमति देता
+लागू किया
+पुष्टि हुई
+
+
+उम्मीद है
+झूठ बोल रहा
+पूल
+पुल किया
+
+सेव किया
+टेस्ट कर रहा
+मान
+चला
+
+चिंता
+विकासशील
+बंदूकें
+छेद
+रुचियां
+आंतरिक
+पत्र
+सुन रहा हूं
+अधिकतम
+झुंड
+रिकॉर्ड किया
+अपेक्षाकृत
+साझा कर रहा
+प्रतिबद्ध
+आत्मविश्वास
+हिट
+
+सुराग
+मापना
+अनेक
+मालिकों
+पोस्ट
+खुलासा हुआ
+बांटना
+
+प्रभावित
+मंजूर
+दावा किया
+ध्यान में रखते हुए
+बढ़ाया गया
+कारक
+गलती
+लेटना
+लाइटें
+लाखों
+मिश्रित
+ठीक से
+कम किया
+आवश्यकताएं
+सुरक्षित करना
+इसके अलावा
+दोष देना
+एकत्र
+निर्धारित करना
+डिस्प्ले
+
+निकाल दिया
+पहचाना गया
+लॉन्च किया
+मोड
+ध्यान दिया
+गुज़रते हुए
+पोज़िशन
+बचा हुआ
+गोल किया
+शॉट
+दृष्टि
+जब भी
+चिंतित
+अनुमति देते हुए
+शुरू होता है
+संकट
+पहुंचाया
+अनुमानित
+मामूली
+पल
+विपरीत
+पन्ने
+
+चयन
+परोसना
+संघर्ष
+थीम
+आमतौर पर
+
+ले जा रहा
+चुना हुआ
+
+
+काट रहा
+इच्छा
+दिया गया
+इंसान
+सैकड़ों
+बेहतर किया
+काफी हद तक
+हंस रहा
+
+सिफारिश करना
+उल्लेखित
+खोजना
+सोलो
+असमर्थ
+परेशान
+पंख
+
+निपट रहा
+निर्देशित
+मनोरंजन
+खेत
+
+लटकाना
+जानकारी
+मुख्यतः
+अधिकतम सीमा
+पेश कर रहा
+आरक्षित
+वापसी
+पंक्ति
+शेयर
+टिकट
+एक तरफ
+
+
+बंधन
+नियंत्रित
+सौदे
+डिलीवरी
+हकदार होना
+
+सपने
+मज़ा आया
+समझाया
+चेहरे
+मैच
+मील भर
+
+एहसास हुआ
+रजिस्टर करना
+बचत कर रहा
+गा रहा
+औज़ार
+चेतावनी
+
+दशकों
+ड्राइंग
+एहसान
+मेहमान
+स्वर्ग
+कथानक
+संभावना
+रैंडम
+प्रतिनिधित्व करना
+समीक्षाएं
+
+ढूंढते हुए
+वाक्य
+टिप्स
+प्रशिक्षित
+गुच्छा
+पसंदीदा चीज़
+गड़बड़
+सामान्य रूप से
+घटित हुआ
+अभिभावक
+स्थायी
+आनंद
+शिफ्ट
+भंडारण
+प्रवृत्ति रखना
+तंग
+अंततः
+के विपरीत
+बटन
+
+रो रहा
+पर निर्भर
+बहाना
+विशेषज्ञ
+
+कृपा
+उम्मीद है कि
+पहचानना
+महत्व
+रखा
+बाद वाला
+
+साझेदार
+प्रदर्शन कर रहा
+नज़रिया
+बढ़ावा देना
+कमरे
+
+मान लेना
+पीड़ित
+पीड़ितों
+एजेंट्स
+भाग लेना
+चुना
+गहराई
+कमाया
+अस्तित्व
+
+अभिव्यक्ति
+की ओर चला
+ढंग
+उत्पत्ति
+प्रथाएं
+राहत
+बदल दिया
+प्रतिरोध
+सड़कें
+कुछ हद तक
+रुक रहा
+निश्चित रूप से
+टिप
+अपडेट किया
+जांचा
+निरंतर
+तारीखें
+दरवाज़े
+प्रेरित
+
+रोमांचक
+भारी रूप से
+घटना
+जुड़ा हुआ
+
+प्रिंट करना
+छोड़ देना
+मना कर दिया
+रिपोर्ट कर रहा
+नज़ारा
+
+व्यापक रूप से
+युग
+आकर्षक
+साइकिल
+चौड़ा
+बारीकी से
+लगातार
+
+मौतें
+निर्भर करता है
+बनाया हुआ चित्र
+फीस
+ऊंचाई
+होने देना
+आधिकारिक तौर पर
+हिस्सा
+कच्चा
+क्षेत्रों
+प्रतिनिधित्व किया
+नमूना
+सीटें
+
+
+अज्ञात
+सोचते हुए
+संलग्न
+हमला हुआ
+अपने आप
+संक्षिप्त
+आचरण
+दशक
+
+विशेषज्ञों
+व्यक्त किया
+फंतासी
+
+परिचय
+पहचान लेना
+पहचाना
+पंजीकृत
+नियमित रूप से
+बढ़ता
+मौसम
+जीवित रहना
+गवाह
+मौके
+बचपन
+तुलना
+कवर करता है
+विस्तृत
+शुल्क
+घायल
+किस्में
+संगीतमय
+
+विरोध में
+संगठित
+संरक्षित
+उद्देश्यों
+उद्धरण
+बयान
+संदिग्ध
+कसम खाना
+तकनीकें
+टाई
+ट्रेंड
+गज़
+स्वीकृति
+प्रयासों
+
+
+अंडे
+समकक्ष
+काफी अच्छा
+स्थापित
+कार्यों
+लटका हुआ
+भीतरी
+द्वीप
+उठाना
+चिह्नित
+यादें
+
+संचालित करना
+रेसिंग
+अनुशंसित
+छुटकारा पाना
+शावर
+हल
+बेटे
+परंपरा
+दौरा किया
+दृश्य रूप
+हासिल किया
+स्वीकार किया
+चुनौतियां
+प्रभावी ढंग से
+व्यापक
+सामना किया
+प्राप्त किया
+शिकार करना
+सुधार
+शुरुआत में
+अंक पत्र
+हासिल
+वादा किया
+दोहराना
+लौटते हुए
+गंध
+पढ़ाई की
+संकेत देता है
+आसपास का
+लहजा
+विषय
+
+आगंतुक
+ऑटो
+जारी रखते हुए
+मौजूद है
+जा रहा
+शामिल करते हुए
+बैठकें
+अनिवार्य रूप से
+व्यावहारिक
+मुख्य रूप से
+साबित किया
+चाहे जो हो
+दर्शाता है
+बचाव
+परिणामस्वरूप
+जल्दबाज़ी
+आपूर्ति सामग्री
+परीक्षण किया
+चाल
+उपस्थित हुआ
+चार्ट
+जटिल
+
+विभाजित
+रोज़मर्रा
+हद
+
+शामिल हो रहा
+हत्यारा
+सबक
+सीमाएं
+प्यार करने वाला
+रातें
+घटित होना
+प्रस्ताव
+मान्यता
+लुढ़कता
+जल्द ही
+स्थितियां
+आंसू
+बंधा हुआ
+आरोपित
+माहौल
+विश्वास
+बिल्लियां
+
+
+कंट्रास्ट
+
+चित्र बनाया
+कहीं और
+स्थापित करना
+फ़ाइलें
+संस्थापक
+पहाड़ियां
+मारते हुए
+बढ़ाता है
+स्थान
+ढीला
+मशीनें
+नैतिक
+पैकेज
+इशारा किया
+प्रक्रियाएं
+पहुंचते हुए
+समर्थक
+फेंका
+टन
+एसिड
+के बगल में
+शिशु
+
+क्लाइंट
+इसमें था
+ढकते हुए
+
+चर्चा की
+प्रोत्साहित करना
+
+फाइनल
+औपचारिक
+सूत्र
+घोड़े
+सूचित
+निर्दोष
+घाटे
+दिमाग
+गलतियां
+
+फोन
+उत्पादन करते हुए
+संदर्भित करना
+निर्धारित
+बोला गया
+सफलतापूर्वक
+पीड़ित होना
+ट्रैक
+पगडंडी
+
+राज्य
+राज्यों
+राष्ट्रीय
+
+अदालत
+विश्वविद्यालय
+अंतरराष्ट्रीय
+
+सेवाएं
+मीडिया
+गैर
+राजनीतिक
+शिक्षा
+कॉलेज
+
+विभाग
+सेक्स
+सैन्य
+काउंटी
+उद्योग
+मुद्दे
+कंपनियां
+उच्चतर
+नीति
+समाज
+जोड़ा गया
+चिकित्सा
+
+उत्पादन
+देश
+संघीय
+प्रबंधन
+केंद्रीय
+
+संपत्ति
+आर्थिक
+लेख
+प्रौद्योगिकी
+वेबसाइट
+परिषद
+वित्तीय
+संघ
+करियर
+प्रकाशित
+प्रणालियां
+
+ज़िला
+
+
+संस्कृति
+सदी
+नेटवर्क
+उपलब्ध कराया
+बिक्री
+विरोधी
+संगठन संघ
+राजधानी
+समिति
+सम्मेलन
+जनसंख्या
+रेडियो
+स्टेशन
+
+पश्चिमी
+अभियान
+वर्णित
+नौकरियां
+अध्ययन
+
+आय
+
+केंद्र
+विकसित
+सचिव
+कहानियां
+वार्षिक
+अनुबंध
+
+प्रशासन
+कैंसर
+नागरिक
+स्टॉक
+वाणिज्यिक
+ऑपरेशन
+संगठन
+विश्लेषण
+आयोग
+विवाह
+मरीज़
+
+कार्यक्रमों
+रिकॉर्ड
+रिपोर्टें
+संबद्ध
+कानून
+पार्टियां
+पौधा
+समझौता
+राष्ट्र
+दरें
+एजेंसी
+कोशिका
+
+ड्रग
+कार्यकारी
+हॉल
+द्रव्यमान
+
+संचालन
+पॉप
+
+आवेदन
+साक्षात्कार
+हत्या
+उत्तरी
+
+धार्मिक
+प्रजाति
+भाषण
+
+मांग
+इंजन
+
+दक्षिणी
+ब्रांड
+सेंट
+डिजिटल
+जायदाद
+फैशन
+कोष
+यौन
+
+कर्मचारी
+फाउंडेशन
+
+
+
+परियोजनाएं
+अध्यक्ष
+संस्करण
+संस्थान
+राष्ट्रों
+फर्म
+टेलीविज़न
+डॉलर
+पूर्वी
+
+मार्केटिंग
+
+
+अवधारणा
+नशीली दवाएं
+आवास
+जर्नल
+श्रम
+नेतृत्व
+सॉफ्टवेयर
+वाहन
+कोशिकाएं
+आपराधिक
+सांस्कृतिक
+जांच
+संचालित
+प्रस्तुत
+हिंसा
+युवा
+धनराशि
+पत्रिका
+
+धर्म
+साइटें
+कहा गया
+शिक्षक
+वेब
+खाड़ी
+ब्लॉग
+आंकड़े
+फॉर्म
+जारी
+दवा विज्ञान
+परमाणु
+बंदरगाह
+उपस्थिति
+नागरिकों
+विद्युत
+
+
+
+
+शिक्षण
+खिड़कियां
+लेखों
+
+जलवायु
+समुदाय
+राज्यपाल
+औद्योगिक
+संयुक्त रूप
+पौधे
+नीतियां
+प्रस्तावित
+खरीद
+उप
+कलाएं
+डेटिंग
+सुनिश्चित करना
+पर्यावरणीय
+
+श्रमबल
+
+वकील
+
+इमारतें
+कर्ज़
+घरेलू
+ऐतिहासिक
+घरों
+लॉन्च
+मूल निवासी
+सर्वोच्च
+सर्वेक्षण
+टेक
+
+लेखक
+आरोप
+संचार
+एक्सप्रेस
+गठित
+अधिकारीगण
+किया गया
+संबंध
+परिवहन
+मामलों
+अपील
+कलाकार
+
+
+अनुदान
+
+विधिवेत्ता
+उपाय
+संगठनों
+रिश्ते
+आवश्यकता है
+वैज्ञानिक
+
+दुर्व्यवहार
+व्यवसाय
+चुनाव
+सुविधाएं
+उदार
+
+सड़कों
+स्टूडियो
+उप-
+वित्त
+गुण
+कर
+कृत्य
+विमान
+एप्लिकेशन
+गिरफ्तार
+
+कॉर्पोरेट
+बहस
+वितरण
+दस्तावेज़
+
+देवियों
+निवासी
+राजस्व
+सैनिक टुकड़ियां
+ट्रक
+वोट
+अधिकारी वर्ग
+कवरेज
+निर्वाचित
+वित्तपोषण
+मंत्रालय
+स्टेडियम
+दुकानें
+संपादक
+जेल
+आत्महत्या
+वाहनों
+वोट दिया
+मतदान
+दीवारें
+शराब
+सभा
+रूढ़िवादी
+बाज़ार
+मध्यम
+अवसर
+कागज़ात
+
+शैक्षिक
+सुविधा
+अखबार
+चित्रकला
+गणराज्य
+सांख्यिकी
+क्षेत्रफल
+वयस्क
+प्रभावित करना
+नियुक्त
+सशस्त्र
+
+संचार माध्यम
+चिंताएं
+एक डॉलर
+लिंग
+ग्रामीण
+आयोजित
+परिभाषा
+स्वतंत्रता
+संस्थाएं
+शैक्षणिक
+अकादमी
+रासायनिक
+सूचकांक
+विपक्ष
+प्रोग्रामिंग
+प्रतिनिधि
+
+यातायात
+आंगन
+परिसंपत्तियां
+उम्मीदवार
+उपभोक्ता
+सृजन
+परिभाषित
+चालक
+रोज़गार
+विशेष
+विनिर्माण
+कार्मिक
+प्रधानमंत्री
+क्रांति
+कार्बन
+घोषित किया
+उपप्रमुख
+
+इलेक्ट्रॉनिक
+कारखाना
+आंतरिक भाग
+विधान
+पैनल
+व्यक्तित्व
+खुदरा
+जहाज़
+लेखकों
+विज्ञापन
+एजेंसियां
+केबल
+राजनेता
+दुनिया भर में
+समुद्री
+मोटर
+पाउंड
+
+सौर
+पदार्पण
+बाहरी
+लाइसेंस
+राष्ट्रपति का
+प्रतिनिधियों
+शिपिंग
+धूम्रपान
+भाप
+झेला
+रंगमंच
+गोद लिया
+परिसर
+नैदानिक
+क्लब
+
+हकदार
+
+ऋण
+प्लास्टिक
+अर्ध
+
+सम्मेलन संधि
+दस्तावेज़ पत्र
+कर्मचारी व्यक्ति
+
+मासिक
+पड़ोस
+
+वैज्ञानिकों
+स्टेशनों
+रचनाकार
+मंत्रिमंडल
+कोयला
+
+समकालीन
+आलोचना
+डीएनए
+दायर
+ऐतिहासिक रूप से
+इंच
+जूरी
+ओलंपिक
+बस्ती
+वांछित
+सार्वभौमिक
+गिटार
+कार्यालय
+साझेदारी
+भुगतान
+प्रतिशतता
+जेब
+
+संरचनाएं
+लक्षण
+ऑडियो
+कक्ष
+सर्किट
+कपड़े
+प्रारूप
+स्वास्थ्य सेवा
+परिवारिक घर
+प्रबंधक
+सदस्यता
+प्रांत
+खरीदा गया
+आकलन
+सीईओ
+न्यायालय
+विस्तार
+कूल्हा
+बुनियादी ढांचा
+प्रसंस्करण
+रेलवे
+मतदाता
+प्रशासनिक
+दान
+निदेशक
+प्रवर्तन
+
+सरकारें
+सकल
+नेटवर्कों
+ओलंपिक खेल
+महल
+फोटोग्राफी
+विरोध प्रदर्शन
+प्रकाशन
+क्रमशः
+जल
+हमला करना
+जागरूकता
+स्नान
+घटक
+कंक्रीट
+गहराई से
+अपेक्षाएं
+जोखिम में आना
+प्रदर्शित
+गारंटी
+खुशी
+
+आदर्श
+चोटें
+लेफ्टिनेंट
+मिनी
+जुनून
+तोड़ रहा
+प्रसन्न
+प्रक्रिया
+धक्का दे रहा
+प्रतिस्थापन
+सेवानिवृत्त
+भूमिकाएं
+बचत
+सुलझा हुआ
+अविवाहित
+टैग
+टेप
+मिलने आया
+मज़दूरी
+पंखों
+एवेन्यू
+बैग
+पिटाई
+ब्लॉक
+जांच रहा
+आयुक्त
+प्रतिबद्धता
+युक्त
+प्रतियां
+अपराध
+रिवाज़
+अस्वीकृत
+मेज़
+
+एपिसोड
+किसान
+मैदान
+मददगार
+डरावना
+लेबल
+बंद किया
+नंगा
+व्यक्तियों
+पिच
+सादा
+धकेला
+
+पिछला
+प्रकट करना
+रोमांटिक
+स्कोर
+बहनें
+
+रणनीतिक
+कल्याण
+विजेता
+
+
+वास्तुकला
+प्रयास किया
+की ओर से
+केंद्रों
+समारोह
+कॉमिक
+पुलिस वाले
+कटौती
+डिज़ाइनर
+कपड़े पहने
+विद्युत संबंधी
+नियोजित
+आनंद लेते हुए
+प्रवेश करते हुए
+प्रतिष्ठान
+उम्मीद करते हुए
+समझाता है
+मेहमानों
+सौंपा
+शिकार
+उद्योगों
+न्यायाधीश
+किट
+लैब
+भाषाएं
+नक्शे
+नया-नया
+अजीब
+
+सिद्धांत
+नस्लवादी
+
+सेक्सी
+हल करना
+
+समर्थन करता है
+राशियां
+ब्यूरो
+कर्नल
+आराम
+
+दरार
+डेक
+मांगें
+इंजीनियर
+खाद्य पदार्थ
+काम पर रखा
+
+प्रेरणा
+संस्था
+
+हाल ही में
+
+स्मारक
+अल्पसंख्यक
+
+पैटर्न
+
+रेल
+पाठक
+संत
+चोरी करना
+चोरी हुआ
+टेलीफोन
+शीर्षक
+उतार-चढ़ाव
+अभिनेता
+दफ़नाया
+परवाह करता है
+निष्कर्ष
+अनुबंधों
+आश्वस्त
+सभ्य
+वर्णन करता है
+शहर का केंद्र
+भूला हुआ
+
+
+किराए पर लेना
+उछलना
+स्थापित किया
+लैंडिंग
+परत
+प्रबंध करते हुए
+नर्स
+प्राप्त करना
+जैविक
+स्वामित्व
+प्रतिभागी
+कविता
+बर्तन
+छपा हुआ
+याद करना
+रग्बी
+खातिर
+शीट
+हस्ताक्षर करते हुए
+आध्यात्मिक
+डोरी
+फेंका गया
+विदेश में
+सौंपा गया
+
+
+परेशान करना
+प्रसारण
+
+सफ़ाई
+प्रतिस्पर्धा करना
+से बना है
+उपभोक्ताओं
+योगदान दिया
+क्रिकेट
+आलोचक
+आपदा
+समान रूप से
+पता लगाया
+दोस्ती
+
+चाबियां
+वकीलों
+जीवनकाल
+तरल
+मेकअप
+कथा
+देखा गया
+
+कड़ाही
+पोस्टिंग
+संभावित रूप से
+
+प्रतिबिंबित करना
+शोधकर्ता
+
+विज्ञान
+सेवा करता है
+खोल
+मूर्खतापूर्ण
+बाद का
+कस्बे
+अनुवाद
+दिखाई देने वाला
+संशोधन
+कोण
+बिशप
+चैनल
+
+जोड़ना
+डिज़ाइनें
+उद्यम
+प्रयोग
+मादाएं
+निष्कर्षों
+फ़र्में
+फ़ोरम
+उपहारों
+तेज़ी से बढ़ते हुए
+अविश्वसनीय रूप से
+पत्रकार
+पाठ
+सूचियां
+बनाए रखा
+चक्की
+
+
+यात्री
+
+दौड़
+तीव्र
+विनियमन
+
+चट्टानें
+आकार दिया
+घुमाव
+शैलियां
+
+बेकार है
+उपयुक्त
+मान्य
+कृषि
+कथित
+बैंड
+वाणिज्य
+सिपाही
+नाला
+
+प्रदर्शनी
+धोखाधड़ी
+अंतिम संस्कार
+शहद
+
+हुक
+आप्रवासी
+सुधार करते हुए
+निर्देश
+परिचय देना
+
+विरासत
+
+कैदी
+
+
+पछताना
+खारिज
+याद दिलाना
+रिसॉर्ट
+परिणामस्वरूप हुआ
+उलटना
+दिनचर्या
+डरावना सा
+बस जाना
+पाप
+सारांश
+
+वार्ड
+लहरें
+तर्क दिया
+सोया हुआ
+स्वचालित
+शुरू हुआ
+
+
+कोट
+
+सहमति
+पापा
+बीमारियां
+डॉक
+चलाया
+आवृत्ति
+गेमिंग
+मुख्यालय
+विरासत संपदा
+पहल
+साक्षात्कारों
+परिदृश्य
+तर्क
+
+गोपनीयता
+
+
+कम करते हुए
+
+प्रतिनिधित्व करते हुए
+निवास
+
+स्कोरिंग
+खंडों
+
+घिरा हुआ
+धमकी दी गई
+स्थानांतरित
+ट्यूब
+विश्वविद्यालयों
+राजदूत
+सम्मानित
+बैंकिंग
+स्तन
+निष्कर्ष निकाला
+कपास
+पार किया
+दर्जन
+
+अपवाद
+विस्तार करना
+फैंसी
+बहुत सुंदर
+
+छेदों
+
+
+इनपुट
+खटखटाना
+विलासिता
+निर्माता
+आंदोलन
+संचालित किया
+रंगा हुआ
+सर्वेक्षण मत
+पसंदीदा विकल्प
+क्रमित
+संदर्भित करते हुए
+
+दोहराव
+संवाददाता
+
+अनुक्रम
+
+फाड़ना
+आतंकवादी
+थियेटर
+संबंधों
+
+आवाज़ें
+इच्छाएं
+अनुपस्थिति
+कृषि संबंधी
+एथलीट
+
+ब्लूज़
+बक्से
+सांड
+कैमरे
+योगदान देना
+योगदान
+अंशदान
+जोड़े
+इनकार करना
+हकदार है
+आसानी
+
+उत्पन्न
+आनुवंशिक
+चश्मा
+प्रभावित हुआ
+संकेत दिया
+निवेशक
+शामिल करता है
+आज़ादी
+मंत्रियों
+निगरानी
+
+यात्रियों
+तस्वीरों
+सिद्धांत नियम
+निर्माताओं
+प्रगतिशील
+रैली
+तेज़ी से
+पाठक व्यक्ति
+प्रतिनिधित्व
+रेस्टोरेंट
+प्रकट करता है
+जड़ें
+नमूने
+दुकानों
+योग
+झूला
+पूंछ
+पाठों
+जुड़वां
+आगामी
+पूर्व सैनिक
+तर्क-वितर्क
+दावा करते हुए
+स्तंभ
+
+मुआवज़ा
+कंप्यूटर
+संरक्षण
+संवैधानिक
+क्रॉसिंग
+घनत्व
+गिराते हुए
+बूंदें
+प्राथमिक
+जातीय
+खर्चे
+बेड़ा
+पालक
+मौलिक
+प्रतिभाशाली
+बहुत अधिक
+मार्गदर्शन
+अस्पताल
+
+चुटकुले
+यांत्रिक
+पार्क
+भागीदारी
+अवधियां
+कीमती
+तैयारी करते हुए
+दिखावा करना
+प्रमुख व्यक्ति
+सिद्ध
+अनुरोधित
+आवासीय
+अंगूठियां
+उपग्रह
+हिलाना
+किनारा
+धब्बे
+संघर्ष करते हुए
+पर्याप्त
+किशोर
+तापमान
+संचरण
+वर्दी
+लकड़ी का
+विज्ञापनों
+स्पष्ट
+
+हड्डियां
+ब्रांडों
+सदियां
+साम्यवादी
+शिकायत
+घटक भाग
+कनेक्शन
+
+
+पूर्व संध्या
+संकाय
+लड़ाकू
+
+छिपते हुए
+मानवता
+नवाचार
+वाद्य यंत्र
+निवेश करना
+विधायी
+लिस्टिंग
+मैनुअल
+माताएं
+हत्या की गई
+नर्सिंग
+कब्ज़े वाला
+
+ऑपरेटर
+पाउंड स्टर्लिंग
+मुक्का
+रेलमार्ग
+पंजीकरण
+रिलीज़
+रोमांस
+जमा किया
+पर्याप्त मात्रा
+बच गया
+निलंबित
+प्रौद्योगिकियां
+ऊतक
+रुझान
+मुकदमे
+भूमिगत
+आभासी
+सैर
+
+घोषणा
+व्यवस्थित
+उपस्थित होते हुए
+आकर्षित
+जैविक रूप
+
+श्रेणियां
+जांचें
+चिप
+के संबंध में
+हिम्मत करना
+डेटाबेस
+परिभाषित करना
+भेदभाव
+विकार
+वितरित
+ज़िलों
+डोमेन
+खोजबीन करना
+
+कम संख्या
+फुटेज
+दिग्गज
+कब्र
+कार्यान्वयन
+जांच करना
+प्रयोगशाला
+साहित्यिक
+
+पियानो
+प्रशंसा
+संबंध रिश्ता
+
+रॉकेट
+बर्बाद करना
+रहस्य
+गुलाम
+स्थिरता
+
+
+टर्मिनल
+शौचालय
+अपडेट्स
+
+प्रेम संबंध
+एजेंडा
+कैलेंडर
+
+सामूहिक
+बातचीतें
+सहयोग
+और गहरा
+शैतान
+संपादित करना
+इक्विटी
+अनुमान
+विफल होते हुए
+समाप्त करते हुए
+भाग्य
+फाटक
+हार्डवेयर
+बौद्धिक
+संलिप्तता
+मेवे
+आंशिक रूप से
+याचिका
+वाक्यांश
+शारीरिक रूप से
+रक्षा करते हुए
+नस्लीय
+रेटेड
+शासन
+नदियां
+दौर
+शासन किया
+चटनी
+अलग किया
+इसी तरह
+फिसलपट्टी
+तना
+शिखर सम्मेलन
+गला
+छुआ
+दौरे
+
+लेखांकन
+एलियन
+
+वाहक
+सेलिब्रिटी
+प्रमाणपत्र
+उद्धृत
+मिट्टी
+कोचिंग
+सहकर्मी
+
+डिफ़ॉल्ट
+व्युत्पन्न
+
+घसीटना
+शिक्षित
+पात्र
+अस्तित्व में था
+फ़ॉलोअर्स
+
+ढांचा
+फ्रेंचाइज़ी
+वित्त पोषित
+फर्नीचर
+पीढ़ियां
+गारंटीकृत
+एकीकृत
+बुद्धिमान
+जेट
+पत्रकारों
+जीवनशैली
+प्रकाश व्यवस्था
+लूप
+मॉल
+
+प्रदर्शन
+सिफारिशें
+
+निर्भर रहना
+उल्लेखनीय
+प्रतिक्रियाएं
+फैसला
+बलिदान
+एकमात्र
+रणनीतियां
+मेज़ें
+कहानी
+लक्ष्यों
+
+
+स्वयंसेवक
+पहना
+पूजा
+योग्य
+अभिनय किया
+बास
+खूनी
+सांस लेना
+विशेषताएं
+सहकार्य
+
+
+गिनती करता है
+बनाता है
+
+बेटियां
+चर्चाएं
+ड्राइव
+दोहरा
+सुसज्जित
+विस्तारित
+प्रायोगिक
+ग्लोब
+ग्रेड
+खाड़ी क्षेत्र
+मुख्य अंश
+आशय
+
+लोगो
+संभावनाएं
+फ़ोटोग्राफ़र
+पिन
+रोकथाम
+छपाई
+बढ़ावा देते हुए
+सार्वजनिक रूप से
+पंप
+दोहराया गया
+जवाब दिया
+
+
+
+फिसलना
+
+अतिरिक्त
+
+
+प्रस्तुत करना
+टैप
+धमकियां
+स्वयंसेवी
+स्वीकार्य
+प्रयास करते हुए
+बांड
+चर्च
+रचित
+कोर
+गिनते हुए
+क्रेडिट
+विवाद
+कमाई
+संपादन
+फांसी दी गई
+फिट बैठता है
+बार-बार
+बगीचे
+
+अनदेखा
+सुधारों
+निवेश
+मार्जिन
+मंगल
+तंत्र
+ओपेरा
+समानांतर
+मार्ग
+गड्ढा
+मनोवैज्ञानिक
+प्रकाशनों
+विकिरण
+आकार का
+आश्चर्यजनक
+
+विषयों
+रेलगाड़ियां
+यात्रा करते हुए
+इलाज करते हुए
+धुन
+उपयोगिता
+जलयान
+गांजा
+जहां कहीं भी
+अधिग्रहण
+संबोधित
+
+साहसी
+
+चुनते हुए
+शास्त्रीय
+गोपनीय
+क्लिप
+कोच
+सिक्के
+अवधारणाएं
+साज़िश
+विवाद मुद्दा
+मनाना
+गायब हो गया
+
+विफल होता है
+
+राजकोषीय
+
+बेघर
+यंत्र
+हस्तक्षेप
+प्रेमी
+मुख्यधारा
+मेनू
+लगा हुआ
+पारस्परिक
+अवसरों
+
+मौखिक
+
+
+एहसास करना
+शरणार्थी
+हटाते हुए
+प्रतिक्रिया दी
+बर्बाद
+दायरा
+
+स्पेक्ट्रम
+आतंक
+उपक्रम
+वस्तुतः
+घिसा हुआ
+साथ में
+
+लक्ष्य बनाया
+दृष्टिकोण
+बहस करते हुए
+व्यवस्था
+मान्यताएं
+नावें
+सीमाओं
+ईंट
+कॉलेजों
+काफ़ी
+पारंपरिक
+निर्दिष्ट
+डीवीडी
+सम्राट
+नियोक्ता
+त्रुटियां
+माफ़ करना
+लाभ
+गैराज
+दिशानिर्देश
+संभाला
+मेज़बानी की
+पूछताछ
+निरीक्षक
+कूदा
+लोड किया
+बनाए रखते हुए
+मापा गया
+फिर भी
+अख़बार
+
+ऑक्सीजन
+पाउडर
+
+वादे
+
+नस्लवाद
+
+ठीक हो गया
+संदर्भित करता है
+पेंच
+आश्रय
+हस्ताक्षर
+
+हड़तालें
+सुझाव देते हुए
+
+खिलौने
+ट्रैकिंग
+श्रद्धांजलि
+भिन्न होना
+स्थल
+
+कुएं
+पहिए
+गर्भपात
+लागू करते हुए
+कृत्रिम
+संबंधित है
+
+जलन
+मनाया गया
+
+कॉपीराइट
+काउंटियां
+डेमोक्रेट
+
+गंतव्य
+विविध
+ईमेल
+
+निर्यात
+सबसे तेज़
+पूर्व में
+कार्यात्मक
+आदत
+इंगित करता है
+अलग-थलग
+दस्तक दी
+उतरा
+हंसा
+संशोधित
+नगरपालिका
+नौसैनिक
+पड़ोसी
+महान
+सबसे पुराना
+लोकप्रियता
+पेशेवर लोग
+प्रतिक्रियाओं
+संबंधित होना
+रोबोट
+प्रतिभूतियां
+जूता
+स्पीकर
+झरने
+जासूस
+सुझाव
+आपूर्ति की
+निलंबन प्रणाली
+आतंकवाद
+
+सुरंग
+यूनियन
+वारंट
+
+सक्रिय रूप से
+लागू होता है
+व्यवस्थाएं
+
+मानते हुए
+समर्थन
+बोझ
+ले जाता है
+प्रमाणित
+चार्टर
+नागरिक व्यक्ति
+
+शिकायत करना
+शिकायतें
+विवादास्पद
+वर्णन करते हुए
+अलग तरीके से
+चर्चा करते हुए
+कमाते हुए
+व्यय
+समझाते हुए
+भर्ती
+
+लागू किया गया
+तुरंत
+आक्रमण
+कूदते हुए
+
+
+
+ताड़
+
+खंभा
+पब
+क्वार्टर
+रैंक
+स्वागत
+नियामक
+समीक्षित
+रोल
+रबर
+सुरक्षित किया
+धारावाहिक
+सेटिंग्स
+शेड
+चोरी करते हुए
+
+पदार्थ
+
+सिंड्रोम
+
+यात्राएं
+अल्ट्रा
+उपयोग
+संसार
+गलती से
+किफ़ायती
+शौकिया
+अपीलें
+बेयरिंग
+बीट्स
+कूड़ादान
+संक्षेप में
+नहर
+सस्ता
+प्रतिस्पर्धी
+हिरासत
+मिटाना
+प्रदर्शित किया
+डेवलपर्स
+घटनाक्रम
+खोदना
+
+नियोक्ता संस्था
+द्रव
+लोक संगीत
+सुंदर
+छुट्टियां
+होटल
+कल्पना
+एकीकरण
+सत्यनिष्ठा
+व्याख्या
+वैध
+भार
+सबसे लंबा
+मिलें
+
+पोशाक
+पेंशन
+परमिट
+प्लेटें
+चित्र
+उत्पादक
+याद दिलाता है
+भंडार
+सुरक्षित रूप से
+शर्ट
+
+
+समाजवादी
+लक्षित
+
+सिद्धांतों
+मार्मिक
+लेनदेन
+मोड़
+बेरोज़गारी
+एकता
+
+हवाएं
+जाग गया
+पैरोकार
+
+चाप
+पीटा गया
+उड़ाया गया
+शाखाएं
+अभियानों
+चिप्स
+क्लिनिक
+सबसे नज़दीकी
+
+
+परिवर्तित
+सही ढंग से
+रचयिता
+प्राणी
+मानदंड
+जासूस अफ़सर
+कठिनाइयां
+विकलांगता
+व्यंजन
+बत्तख
+मूल्यांकन
+अधिकता
+बाड़
+लड़ाके
+उड़ानें
+मजबूर करते हुए
+बनाते हुए
+धीरे-धीरे
+आदतें
+उजागर करना
+धारक
+हुड
+लटकाया गया
+
+शाही साम्राज्य
+
+कानूनी रूप से
+झूठ बोला
+
+नर
+निर्माता कंपनी
+मीटर
+कील
+वार्ता
+
+परिचालन
+मालिक है
+प्लेऑफ़
+कवि
+
+
+
+लुढ़का
+
+सिंक
+गुलामी
+तड़कना
+
+आत्माएँ
+चुराया
+
+परिवर्तन
+अनुभवी
+धनी
+इसके अतिरिक्त
+बहती
+देखभाल करने वाला
+पकड़ना
+पुराना रोग
+संवाद करना
+दोषी ठहराया
+संस्कृतियाँ
+निपटाया
+प्रदर्शित करना
+
+डेवलपर
+निदान
+बर्खास्त
+प्रतिष्ठित
+खुराक
+
+मांस
+पलटना
+
+लागू करना
+
+
+मज़ाक कर रहे हो
+लेज़र
+वफ़ादार
+
+मानसिक रूप से
+
+
+प्रतिद्वंद्वी
+चित्रकारी
+फ़ोटो
+इशारा करते हुए
+
+विशेषाधिकार
+
+
+पंक
+रडार
+शुभकामनाएँ
+रिश्तेदार
+
+कदम रखा
+
+
+पारगमन
+
+भरोसेमंद
+
+विला
+
+वेबसाइटें
+वायरलेस
+सोचा
+लपेटना
+गोद लेना
+एयरलाइंस
+एल्बम
+
+बूट
+बोतलें
+
+थोक
+
+माल
+जनगणना
+तटीय
+रंगीन
+टिप्पणी
+कांग्रेस का
+रोया
+डीलर
+
+
+इलेक्ट्रॉनिक्स
+उभरता
+भावना
+ज़ोर
+नैतिकता
+उत्साह
+अन्वेषण
+फ़िल्मांकन
+ग्राफ़िक्स
+हास्य
+अंतर्दृष्टि
+निवेशित
+
+
+तंत्रिका
+संचालक
+रातोंरात
+
+
+पाई
+प्लेटफ़ॉर्म
+आबादी
+पोस्टर
+व्यावहारिक रूप से
+संरक्षित करना
+उत्पादन करता है
+योग्य होना
+रैम
+से लेकर
+रैंकिंग
+प्राप्त करता है
+संबंधित अपने
+प्रतिबंधित
+
+
+
+
+फैलना
+टिकाऊ
+
+धमकी भरा
+तंबाकू
+
+फँसा हुआ
+
+
+
+सुलभ
+मानना
+सलाह दी
+सलाहकार
+एनीमेशन
+
+तहखाना
+अड्डे
+लड़ाइयाँ
+
+रद्द करना
+कालीन
+छत
+चेरी
+वर्गीकरण
+
+कोड
+यौगिक
+सचेत
+
+
+
+समर्पित
+
+अंतहीन
+भाग गया
+जाँचना
+सुसमाचार
+अनाज
+ग्रिड
+बढ़ता है
+हीटिंग
+
+घुटने
+गोद
+
+जिगर
+मेट्रो
+महानगरीय
+खदानें
+मिश्रण
+नामांकित
+ओक
+संसदीय
+पेटेंट
+धारणा
+
+आगे बढ़ना
+कार्यवाही
+विद्यार्थी
+
+बहाल करना
+राइफ़ल
+प्रतिद्वंदी
+धावक
+दुख की बात है
+
+आकार
+साबुन
+स्प्रे
+संग्रहीत
+तनावग्रस्त
+संरचनात्मक
+सुइट
+उष्णकटिबंधीय
+अनावश्यक
+विंटेज
+चेतावनी दी
+एकड़
+अनुकूलित
+गोद लेने की प्रक्रिया
+गुमनाम
+निकट आता
+कलात्मक
+
+विमानन
+बिस्तर
+
+आशीर्वाद देना
+जश्न मनाना
+
+औपनिवेशिक
+कॉमिक्स
+अनुपालन
+
+नियंत्रित करना
+निगम
+सोफ़ा
+बाँध
+ड्रेसिंग
+
+
+व्याकरण
+सचित्र
+आविष्कृत
+जैम
+परतें
+पट्टा
+लेंस
+लाइसेंस प्राप्त
+निष्ठा
+चुंबकीय
+
+
+
+धारणा विचार
+आंशिक
+
+प्रचार
+प्रतिबिंब
+याद दिलाया
+
+क्रांतिकारी
+घोटाला
+चमकना
+
+रणनीति
+गवाही
+ट्वीट
+अंतर्निहित
+
+
+दुर्घटनाएँ
+प्रभावित करता है
+सालाना
+माफ़ी माँगना
+सराहा गया
+पास आया
+आगमन
+खरीदार
+कैसीनो
+
+
+
+
+जीव
+घातक
+फ़ैसला करता है
+
+गले लगाना
+उभरा
+
+उड़ा
+सज्जन
+मेज़बानी
+आइकन
+थोपा गया
+स्वदेशी
+अनंत
+स्थापना
+
+
+
+लात मारना
+बिछाना
+विधायिका
+देनदारी
+
+मैराथन
+
+परेड
+
+माना हुआ
+
+
+
+
+प्रीमियर
+राष्ट्रपति पद
+पहुँचता है
+यथार्थवादी
+टिप्पणियाँ
+बनाए रखना
+पथरीला
+
+संतुष्टि
+खरोंचना
+
+चादरें
+शेरिफ़
+शर्मीला
+
+
+खेल संबंधी
+सख्ती से
+धूप
+
+
+यात्रा करना
+मुखर
+चिंताएँ
+उपज
+निपुण
+
+रोमांच
+दिखाई देना
+बेकन
+विश्वास करना
+टोपियाँ
+मवेशी
+कक्षा
+
+सुविधाजनक
+अपराधी
+फ़सल
+बुज़ुर्ग
+ख़त्म करना
+बेहतरीन
+
+घटनाएँ
+सूचित करना
+आयन
+
+गणित
+विचार वाला
+पार
+पॉडकास्ट
+पोर्टफ़ोलियो
+उत्पादकता
+प्रोटोकॉल
+चुपचाप
+बदलना
+ज़िम्मेदारियाँ
+स्क्रीनिंग
+मुस्कुराते हुए
+दक्षिण-पूर्व
+हिस्सेदारी
+बताते हुए
+खिंचाव
+
+निपटना
+
+समयरेखा
+यातना
+व्यापार किया
+तरकीबें
+जुड़वाँ
+सब्ज़ियाँ
+ऊर्ध्वाधर
+उल्लंघन
+बटुआ
+कार्यशाला
+लिपटा
+सवार
+अमूर्त
+
+लत
+
+जागा हुआ
+किरण
+बाध्यकारी
+
+सार्वजनिक भूमि
+
+संपर्क
+दोषसिद्धि
+वक्र
+
+भोजन करना
+
+अवधि
+उत्साहजनक
+
+
+जीन
+स्नातक हुआ
+ऊँचाइयाँ
+सींग
+सामग्रियाँ
+निरीक्षण
+इंस्टॉल करना
+
+तीव्रता
+
+जाँच की गई
+निमंत्रण
+न्यायिक
+उचित ठहराना
+झीलें
+दुबला
+पुस्तकालय
+मिसाइल
+मांसपेशियाँ
+उत्तर-पश्चिम
+नर्सें
+अंग
+
+
+प्लग
+प्रावधान
+जारी करना
+आवश्यक
+
+छड़
+चीखना
+
+सांख्यिकीय
+डंडियाँ
+अजनबी
+सफल हुआ
+
+टैटू
+किशोरावस्था का
+
+त्रासदी
+आघात
+चिड़ियाघर
+अनुसार
+हासिल करना
+कार्यकर्ता
+कार्यकर्ताओं
+पते
+
+लागू
+उपलब्धता
+मोड़ना
+
+उल्लंघन करना
+केबिन
+पिंजरा
+चांसलर
+घेरे
+अलमारी
+तुलना करना
+चेतना
+सलाहकार विशेषज्ञ
+तदनुरूप
+शिष्टाचार
+हर्जाना
+माँग करने वाला
+डिस्क
+
+दर्जनों
+दूतावास
+दिलचस्प
+आकर्षक लगने वाला
+
+
+हासिल करते हुए
+सज्जनों
+अच्छाई
+हेलीकॉप्टर
+घर-परिवार
+संक्रमित
+उत्सुक
+कमतर
+उदारवादी
+अनिवार्य
+
+मिस्त्री
+मात्र
+कीचड़
+अवलोकन
+संचालित करता है
+ऋणी होना
+अनुमति प्राप्त
+घटना विशेष
+सटीक
+
+सुरक्षात्मक
+प्रदाता
+प्रकाशक
+कथित तौर पर
+नौसिखिया खिलाड़ी
+तलाशता है
+
+अलगाव
+यौन रूप से
+स्कीइंग
+सर्जन
+चोरी
+वाल्व
+धुलाई
+सटा हुआ
+समझौते
+सराहना
+
+एथलेटिक
+अधिकृत
+बीजिंग
+फूँका
+कैरेबियन
+चढ़ाई
+उपनिवेश
+शिकायत करते हुए
+कुकीज़
+पाठ्यक्रम
+डेल्टा
+माँग की
+विभाजित करना
+चुनावी
+
+
+अभ्यास
+नारीवादी
+शासक
+हैम
+आभूषण
+पत्रकारिता
+रैखिक
+कभी-कभार का
+उन्मुख
+पायलट
+प्रार्थनाएँ
+पूर्वानुमानित
+दबाया हुआ
+रोकते हुए
+
+
+प्रतिबिंबित
+अनुस्मारक
+बहाल किया गया
+फिर से शुरू करना
+पर्वतश्रेणी
+विद्वान
+मुहरबंद
+सुनाई दिया
+धाराएँ
+सबसे मज़बूत
+प्रवृत्ति रखता है
+जनजाति
+चर
+विक्टोरियाई
+चिंताजनक
+
+इक्का
+समायोजित
+बारी-बारी से करना
+
+
+
+जानू
+दिवालियापन
+सिद्धांत ग्रंथ
+
+परवाह की
+ज़ंजीरें
+
+संज्ञानात्मक
+प्रतियोगी
+
+निर्णय लेते हुए
+डिफ़ेंडर
+दंत
+राजनयिक
+प्रभाग
+
+संपादकीय
+
+मनोरंजक
+स्थापित करते हुए
+शाश्वत
+पकड़
+मुट्ठी भर
+ख़ुशी से
+सामंजस्य
+संकर
+इरादे
+निवेश करते हुए
+
+स्थानीय रूप से
+मिश्रण करना
+आणविक
+निकटतम
+आजकल
+खुलकर
+सिंहावलोकन
+
+फ़िलिस्तीनी
+पल्ली
+कविताएँ
+संभावनाएँ
+कुम्हार
+पसंद
+होनहार
+अनुपात
+ख़रीदारी
+
+सम्मानित व्यक्ति
+पुनर्स्थापन
+स्वार्थी
+सार्जेंट
+रेशम
+डाक टिकट
+तीव्र इच्छा
+
+बर्बाद करते हुए
+अभिलेखागार
+सरणी
+सहायता प्राप्त
+पीठें
+पेट
+बूथ
+
+
+
+
+नागरिकता
+
+
+आम सहमति
+
+भेद
+
+ड्रैगन
+खींचता है
+जाँचा गया
+चेहरे का
+
+प्राणघातक
+अंजीर
+
+वास्तव में
+सबसे कठिन
+हॉलैंड
+भूख
+निहितार्थ
+आयात
+अभिनव
+
+हँसी
+
+उठाया गया
+फेफड़ा
+मेल खाता
+
+मौद्रिक
+उपन्यास कई
+पोषण
+अयस्क
+
+चीड़
+मतदान सर्वेक्षण
+ख़राब ढंग से
+मुद्रा बनाना
+उँडेलना
+प्रोटीन
+सेवा प्रदाता
+प्रकाशित करना
+विशुद्ध रूप से
+किराया
+सुलझाया गया
+
+गाया
+प्रतीत रूप से
+सीनेटर
+गंभीर रूप से
+दक्षिण-पश्चिम
+
+बचे हुए लोग
+कहानियाँ
+शीर्षक वाला
+परंपराएँ
+असीमित
+धुला हुआ
+घड़ियाँ
+सलाह देना
+उपस्थितियाँ
+बमबारी हमला
+चुनौती दी गई
+सिगरेटें
+से मिलकर बना
+पंथ
+डेयरी
+प्रिये
+पहुँचाते हुए
+नष्ट करते हुए
+डायरी
+सबसे पहला
+किनारे
+प्रविष्टियाँ
+यूरो
+विकसित हुआ
+
+मरम्मत करते हुए
+उड़ता है
+
+गर्म किया हुआ
+इससे भी महत्वपूर्ण
+संकेत देते हुए
+घर के भीतर
+प्रभावशाली व्यक्ति
+इरादा रखना
+जींस
+जेट विमान
+
+मुक़दमा
+रिसाव
+लाइटर
+उल्लेख
+चूहे
+संगीतकार
+जुनूनी
+
+रोका
+रिसीवर
+सिफ़ारिश
+दंगा
+अधिक सुरक्षित
+बेचता है
+सज़ा सुनाई गई
+नौकर
+खोपड़ी
+स्लॉट
+मूर्ति
+आत्मसमर्पण
+
+
+
+
+ट्वीट किया
+निर्वात
+विविधताएँ
+
+
+सहमत होता है
+
+प्रत्याशित
+अनुमोदन करना
+वास्तुकार
+बेसिन
+लाभकारी
+नस्ल
+प्रजनन
+दुल्हन
+कली
+बटलर
+
+मशहूर हस्तियाँ
+चूज़ा
+कोक
+तुलनीय
+ठेकेदार
+योगदान देते हुए
+व्यास
+दुबई
+डबलिन
+कूड़ाघर
+
+गतिशीलता
+बेहतर किया गया
+निबंध कई
+
+
+परी
+पिता लोग
+ध्यान केंद्रित करता है
+
+सनकी
+जुआ
+धीरे से
+
+केंद्र बिंदु
+अपरिहार्य
+जाँच करते हुए
+
+कमी वाला
+हँसता है
+लेआउट
+पंक्तिबद्ध
+लॉज
+लॉर्ड्स
+योग्यता
+माइक्रो
+
+जुनूनी रूप से ग्रस्त
+
+कण
+पादरी
+दंड
+स्थायी रूप से
+
+जेबें
+भविष्यवाणी करना
+प्रस्तुत करते हुए
+राष्ट्रपतिगण
+
+छापे
+प्रांतीय
+
+विद्रोही
+मरम्मत कार्य
+अलग से
+काँपते हुए
+
+हल किया
+अभिनीत
+संघर्षरत प्रयास
+सूक्ष्म
+रुचियाँ
+फेंकता है
+टोल
+
+दुखद
+रूपांतरित
+
+प्रकार भेद
+
+वायरल
+गोदाम
+पहनता है
+विधवा
+पत्नियाँ
+प्रशासक
+प्रभावित करते हुए
+
+कुल मिलाकर
+जवाब देते हुए
+आकलन करना
+
+
+टाल दिया
+टालते हुए
+टोकरी
+दाढ़ी
+दिमाग़
+क्षमता सीमा
+
+सरदार
+टिप्पणी की
+कंप्यूटिंग
+ध्यान केंद्रित करना
+संचालित करते हुए
+परिणाम स्वरूप
+
+उत्सर्जन
+
+उत्कृष्टता
+वन
+स्वतंत्र रूप से
+
+झपट लिया
+कल्पित
+
+किक
+किंवदंतियाँ
+पत्रिकाएँ
+मैट्रिक्स
+मापते हुए
+मॉन्ट्रियल
+मोटरसाइकिल
+राष्ट्रव्यापी
+अच्छी तरह
+नामांकन
+
+दायित्व
+ऑप्टिकल
+
+ओछा
+बंदरगाह कई
+
+
+संभावनाएँ भविष्य
+प्रकाशन गृह
+
+क्वांटम
+विद्रोही लोग
+मान्यता दी
+सरकंडा
+शासनकाल
+प्रतिक्रिया देते हुए
+बरक़रार
+उगता है
+बचाता है
+स्कैन करना
+
+क्षेत्रक
+शॉर्ट्स
+
+विशेषीकृत
+प्रस्तुति
+
+वसीयत
+पैर की उँगली
+टॉप्स
+
+मूल्यवान
+
+आवास व्यवस्था
+संबोधित करते हुए
+कथित रूप से
+एम्बुलेंस
+आश्वासन देना
+मतपत्र
+बैटरियाँ
+क़ब्रिस्तान
+
+एक सिगरेट
+संक्षिप्त आकार
+पूरा करते हुए
+परामर्श
+शीतलन
+कोने
+घाटा
+डेमो
+
+पता लगाया गया
+दान किया गया
+
+
+सामना हुआ
+खोजते हुए
+रेशा
+फ़िल्माया गया
+किराना
+
+गिनी
+आधे रास्ते
+अधिक ख़ुश
+एड़ियाँ
+पतवार
+स्वतंत्र रूप से अलग
+
+ज़ोर दिया
+गहन
+इंटरैक्टिव
+अंतरंग
+कपड़े धोने के
+
+मार्शल
+नाइजीरियाई
+उत्तर-पूर्व
+निरीक्षण करना
+पैकिंग
+
+राजनीतिक रूप से
+संभवतः
+दिखावा करते हुए
+प्राथमिकताएँ
+स्पष्ट रूप से उच्चारित
+अभियोजन
+साबित करता है
+नाड़ी
+ख़रीद
+
+रानियाँ
+तर्कसंगत
+सुधार कई
+
+सवारियाँ
+फाड़ दिया
+परछाइयाँ
+
+लगातार जीत
+स्विच करना
+तकनीकी
+अस्थायी रूप से
+
+पर्यटक
+पारंपरिक रूप से
+यात्रा की
+मिठाइयाँ
+
+
+
+बदलाव करना
+
+
+भीख माँगना
+अपनापन
+बुक किया गया
+मुक़ाबला
+बॉलिंग
+पीतल
+भनभनाहट
+फ़सलें
+घोषित करना
+
+निदान किया गया
+डीज़ल
+आयाम
+डुबोना
+
+
+पोशाकें
+प्रभावशीलता
+बाहर किया गया
+
+फ़ाइलिंग
+भाग निकला
+सच कहूँ
+ग्राफ़
+हैक करना
+
+प्रभाव डालने वाले
+बातचीत करना
+आँकते हुए
+
+सीमाएँ
+महामहिम
+माप
+मापदंड
+माध्यिका
+मध्ययुगीन
+गतिशीलता की क्षमता
+हत्याएँ
+अभिविन्यास
+ओवन
+गोलियाँ
+ग्रह
+
+
+श्रेणियाँ
+चूहे बड़े
+सेवानिवृत्त होना
+लय
+
+
+हिलाया
+निशानेबाज़
+भाई-बहन
+किसी दिन
+परिष्कृत
+स्पैम
+गतियाँ
+रुख
+स्थिर
+सहायक भाव
+शल्य
+
+ज्वार
+यात्राएँ
+युद्ध कला
+गर्माहट
+
+वापस लेना
+
+सबसे छोटा
+बुढ़ापा
+विमान सेवा
+
+तर्क देता है
+लेखा परीक्षा
+प्रामाणिक
+उल्टा
+सुनहरे बालों वाली
+
+कीड़े
+
+खुली जगह
+
+कॉलर
+पालन करना
+गिना गया
+
+तलाकशुदा
+दान देना
+
+सूखा हुआ
+गूँज
+
+भावनात्मक रूप से
+
+अनुभव करते हुए
+बढ़ाते हुए
+
+मंज़िलें
+कमबख़्त
+अज्ञानता
+अनदेखा करते हुए
+अप्रवासी
+प्रेरित किया गया
+प्रेरणादायक
+मध्यवर्ती
+आविष्कार
+टीम सूची
+गणितीय
+
+नाखून
+
+
+मेवा
+
+उत्पत्ति स्थल
+
+पाइपलाइन
+लगाया गया
+मूल्य निर्धारण
+सवाल उठाते हुए
+
+नवीनीकृत
+इस्तीफ़ा दिया
+
+रेखाचित्र
+गंध आती है
+द्वेष
+प्रायोजक
+मज़बूत करना
+तार
+ऊष्मीय
+
+बदल देना
+गवाह बना
+कार्यस्थल
+चिल्लाते हुए
+प्राप्त करते हुए
+
+विश्लेषक
+अरबी
+आर्कटिक
+सहायता पास
+जला हुआ
+ख़रीदार
+भांग
+
+छोटा गिरजाघर
+
+विचार करता है
+कंटेनर
+काउबॉय
+कुचला गया
+तैनात
+
+आयामी
+चुनना
+ऊँचा किया गया
+सार
+
+फ़र
+फ़सल कटाई
+सुर्ख़ी
+पहचानते हुए
+प्रभाव पड़ना
+ज़िद करना
+कबाड़
+गुर्दा
+लॉबी
+
+खनिज
+
+मोटरें
+नेविगेशन
+अनुच्छेद
+प्रायद्वीप
+गोली दवा
+लाभदायक
+
+पशु फ़ार्म
+किरणें
+उचित रूप से
+अस्वीकार करना
+शेष
+योजनाएँ
+
+ज़ब्त
+भावना भाव
+नौकर-चाकर
+भेजा गया
+मोज़े
+अनुकूल
+जीवित बचते हुए
+जिससे
+दहलीज़
+टायर
+आदिवासी
+जनजातियाँ
+डिक्की
+अनिश्चितता
+पिशाच
+
+फ़ैसला
+समायोजित करना जगह देना
+तदनुसार
+बदला गया
+मेहराबदार द्वार
+
+दर्शकगण
+धुरी
+बिल्ला
+विचित्र
+
+गोलियाँ बंदूक
+बसें
+
+कुर्सियाँ
+साफ़ किया गया
+जटिलता
+भ्रामक
+परामर्श सत्र
+महाद्वीपीय
+
+जानबूझकर
+हीरे
+शब्दकोश
+गरिमा
+आयाम एक
+गोताखोरी
+
+उत्साह भाव
+परिवेश
+समीकरण
+निकालना
+
+नौका
+बहता हुआ
+फ़्रिज
+कार्यरत
+मापक
+स्नातक लोग
+आँत
+
+
+मूर्ख लोग
+समावेशन
+पहलें
+कीट
+प्रशिक्षक
+अलगाव भाव
+गोलकीपर
+मेमना
+
+मशीनरी
+हवेली
+पारा
+अर्थात
+नसें
+
+ऑर्डर करना
+
+हमउम्र
+लंबित
+प्लैटिनम
+धारण करना
+प्रशंसित
+
+प्रायिकता
+पूछताछ की गई
+इनकार करता है
+त्यागपत्र
+
+अनुष्ठान
+शेल्फ़
+दाँव
+स्टार्टर
+चिपकते हुए
+सदस्यता लेना
+सतहें
+प्रदेश
+थका देना
+मीनारें
+स्थानांतरण
+पूर्णतः
+वोल्टेज
+चेतावनी देना
+चौड़ाई
+सलाहकार व्यक्ति
+एल्युमिनियम
+अपार्टमेंट कई
+मनोवृत्तियाँ
+अधिवक्ता
+ज़मानत
+बाधाएँ
+का था
+
+नर हिरन
+विशेषता युक्त
+सभ्यता
+ठेकेदार लोग
+रचनात्मकता
+
+नाज़ुक
+माँद
+इच्छाएँ
+निराशा भाव
+
+प्रवेश करता है
+मूल्यांकन करना
+औपचारिक रूप से
+
+उत्पीड़न
+
+डालना
+
+मालिश
+मिलाया गया
+गड़बड़ कर दी
+संगीतज्ञ
+
+वाद्यवृंद
+पैकेट
+पैड
+भाग लिया
+परिशुद्धता
+
+
+निजी तौर पर
+पुरस्कार कई
+
+योग्यता दौर
+तर्कशक्ति
+रिपोर्टर
+गुलाब
+अफ़वाहें
+नौकायन करना
+सैल्मन
+गुप्त रूप से
+
+निरा
+पालियाँ
+सबसे छोटा आकार
+ख़ास तौर पर
+संघर्ष किया
+
+किशोर लोग
+सैद्धांतिक
+इमारती लकड़ी
+ट्वीट्स
+अच्छा पक्ष
+आग्रह किया
+
+विटामिन
+स्वैच्छिक
+गेहूँ
+चाबुक
+भेड़िये
+कलाई
+प्रताड़ित
+तीव्र रूप
+एडमिरल
+व्यवहार करना
+सट्टेबाज़ी
+ठोड़ी
+नागरिक संबंधी
+क्लर्क
+
+काफ़ी हद तक
+संपर्क किया
+झोपड़ी
+तख़्तापलट
+आलोचना की गई
+
+घटा हुआ
+बचाव किया गया
+राक्षस कई
+जमा राशि
+प्रकटीकरण
+निपटान
+विशिष्ट पहचान वाला
+दस्तावेज़ीकृत
+दान राशि
+घसीटा गया
+ड्रोन
+मुठभेड़ें
+सुनिश्चित करते हुए
+
+अनुरक्षण
+परीक्षाएँ
+दृढ़ता से
+आटा
+हिंदू
+होल्डिंग्स
+इंडी
+अप्रत्यक्ष
+प्रेरित करना
+संस्थागत
+अंतरिम
+साक्षात्कार लिया गया
+
+दयालुता
+लीक हुआ
+स्थानीय लोग
+लॉटरी
+परिमाण
+ऋण चिह्न
+ध्यान देते हुए
+अंग कई
+सॉकेट
+बिक्री केंद्र
+मापदंड कई
+प्रतिज्ञा
+प्रदर्शनकारी
+साबित करते हुए
+प्रचार प्रसार
+दंडित
+पिल्ला
+
+छटाएँ
+सिलिकॉन
+
+वर्तनी
+ग्राहक सदस्य
+
+उत्तरजीवी
+टेलीग्राफ़
+टीका
+विनाइल
+कामना की
+आश्चर्य
+सटीकता से
+संबद्ध संस्था
+शरण
+मुड़ा हुआ
+ब्रसेल्स
+
+समूह गुच्छा
+शिकायत की
+
+संगति
+बेलन
+नर्तक
+बहरा
+क़र्ज़
+इनकार
+गोदी
+प्रत्यक्ष
+अपेक्षा
+अभियान यात्रा
+व्यक्त करते हुए
+फैला हुआ है
+सुगम बनाना
+विफलताएँ
+कारनामा
+जीवाश्म
+स्थापना करना
+माल भाड़ा
+उत्पन्न करते हुए
+मार्गदर्शक
+ईमानदारी
+अनुचित
+नवजात शिशु
+आरंभ किया गया
+इंजेक्शन
+वाद्य
+अपमान
+
+अंतरराज्यीय
+प्रक्षेपण
+पसंद करना
+साथीगण
+भूमध्यसागरीय
+साफ़-सुथरा
+
+
+संतुलित करना
+
+
+समुद्री डाकू
+पोस्टरें
+अभ्यास करते हुए
+प्रार्थना करते हुए
+जाँच यान
+निषिद्ध
+
+प्रस्ताव रखना
+तिमाही
+व्यंजन विधियाँ
+इनकार करते हुए
+पुनर्वास
+प्रतिरोधी
+सवार लोग
+
+रोलर
+नौकायन
+आकृतियाँ
+फिसल गया
+चुपके से जाना
+हल करते हुए
+दुखता हुआ
+अटकलें
+खड़ी ढलान
+भूसा तिनका
+उत्तराधिकारी
+निशाना बनाते हुए
+मुसीबतें
+सदिश
+उल्लंघन कई
+तौलना
+कुछ भी नहीं
+दुष्ट
+ध्वनिक
+पूर्वज
+
+
+सेम
+उभार
+
+कोकीन
+विश्वसनीय तर्क
+संकलित
+जटिलताएँ
+निर्माण करना
+
+भीड़भाड़ वाला
+वाद-विवाद
+प्रतिवादी
+
+घना
+बेताबी से
+सिद्धांत मत
+
+आर्थिक रूप से
+प्रदर्शन काम
+बंदरगाह छोटा
+
+हाइड्रोजन
+संकेत करता है
+अक्षुण्ण
+सेवन
+अप्रासंगिक
+जबड़ा
+बिल्ली का बच्चा
+लॉन
+विनिर्माण करना
+
+ग़लतफ़हमी में
+अंडाकार
+
+तालाब
+कुली
+
+पैगंबर
+याद किया
+कम करता है
+जनमत संग्रह
+
+विनियमित
+गोल किया हुआ
+दौड़ पड़ा
+संतुष्ट करना
+तराज़ू
+मौसमी
+
+समझदार
+खिसका हुआ
+खिसकाते हुए
+चमकता हुआ
+घूमता हुआ
+क़दम रखते हुए
+टीम के साथी
+
+
+यात्रा कर चुका
+मुड़ा-तुड़ा
+लेखन
+अंबर
+टखना
+ऑटिज़्म
+कुँवारा पुरुष
+बेरी
+अरबों
+
+धौंस
+पूंजीवाद
+सावधानी
+प्रमाणन
+विशिष्ट गुण
+
+संगत
+संगीत कार्यक्रम
+निंदित
+विन्यास
+
+ठोस तर्क
+युग्मित
+जिज्ञासा
+प्रसन्नता
+निर्धारित करते हुए
+संस्थाएँ
+
+बाढ़ आना
+भाग्यवान
+नींव
+सीमांत
+भौगोलिक
+पकड़ना समझना
+काम का
+प्रोत्साहन राशि
+समावेशी
+संक्रमण कई
+चूमते हुए
+गलियाँ
+अनुज्ञप्ति
+पागलपन
+जनादेश
+यादगार
+विलय
+
+घटित होते हुए
+आयोजित करते हुए
+प्रदर्शन करता है
+पोकर
+पोर्टेबल
+क़ीमत तय
+यादृच्छिक रूप से
+रैंकिंग कई
+एहसास करते हुए
+पद छोड़ना
+उजागर करते हुए
+डकैती
+रगड़ना
+धावक लोग
+बिखरा हुआ
+स्काउट
+तलाशी ली गई
+यौनिकता
+चिल्लाते हुए ज़ोर से
+थप्पड़
+स्टेक
+उत्तराधिकार
+अधीक्षक
+शक
+झाड़ू लगाना
+सामरिक
+उसके बाद
+पूर्ण
+शिक्षण शुल्क
+ट्यूमर
+चर कई
+बदलते हुए
+
+प्रशासित
+
+
+स्थापत्य
+तोपख़ाना
+
+समुद्र तट
+मधुमक्खियाँ
+बोर्डिंग
+परेशान हुआ
+कैनवास
+
+गाल
+गोलाकार
+परिसंचरण
+संयोग
+हास्य कलाकार
+आदेश कई
+
+
+विवेक
+कूलर
+अनगिनत
+करी
+मृत व्यक्ति
+समर्पण भाव
+परिभाषित करते हुए
+
+विवाद कई
+नियोजित करना
+
+स्पष्ट रूप
+साफ़-साफ़
+आँखों वाला
+फ़्लू
+वर्जित
+भिन्न
+पैदल सेना
+अभिन्न
+
+आँका गया
+अपहृत
+व्याख्यान कई
+हल्के से
+जोड़ते हुए
+रखरखाव करता है
+संगमरमर
+
+पिघलना
+
+नामित व्यक्ति
+शपथ
+अपराध कृत्य
+पैकेजिंग
+देशभक्त
+समुद्री लुटेरा
+ध्रुवीय
+भविष्यवाणी
+पूर्वावलोकन
+संसाधित
+
+
+पुनर्निर्माण
+प्रसिद्ध
+प्रकाशना
+विद्वान व्यक्ति
+शार्क
+गोली चलाता है
+स्कर्ट
+सामाजिक रूप से
+स्पा
+उछाल
+
+
+काफ़ी मात्रा में
+उपनगर
+प्रवृत्ति
+पैर की उँगलियाँ
+टचडाउन
+
+लंबी यात्रा
+पेचीदा
+
+अंतर्वस्त्र
+व्यवहार्य
+कमर
+स्वागत किया गया
+बुद्धि चातुर्य
+मलबा जहाज़
+सहायक सामान
+
+
+मुलाक़ातें
+धारणाएँ
+बैले
+सौदा
+द्विआधारी
+मिश्रण कई
+
+
+व्यापारी व्यक्ति
+टैक्सी
+करुणा
+सुधारा गया
+
+चचेरे भाई
+
+रक्षक खिलाड़ी
+
+डिपो
+
+प्रलेखन
+संदेह कई
+नाटकीय रूप से
+बंदे
+सुरुचिपूर्ण
+लिफ़्ट
+आदान-प्रदान
+बहाने
+कारख़ाने
+अग्रदूत
+
+खोखला
+मातृभूमि
+आयातित
+अंतरराष्ट्रीय स्तर पर
+चूमा
+घटिया
+लाइसेंसिंग
+सीमित करते हुए
+लॉकर
+मुख्य भूमि
+अंकन
+संदेशवाहक
+धातुएँ
+प्रक्षेपास्त्र
+पेंसिल
+दार्शनिक
+पाइप
+प्लाज़्मा
+याचना
+दंड देना
+बटुआ महिला
+क्वार्टरबैक
+
+वाक्पटुता
+प्रतिद्वंद्वी लोग
+जल्दबाज़ी करते हुए
+मोक्ष
+
+धर्मनिरपेक्ष
+संवेदनशीलता
+संप्रभु
+विनिर्देश
+ख़र्च करता है
+जीवनसाथी
+पर्यवेक्षक
+
+पढ़ाता है
+भयावह
+ट्रैक किया गया
+व्यापारी लोग
+क़िस्में
+जागते हुए
+बीहड़
+स्वीकार करता है
+परामर्शदाता विशेष
+कुल योग
+शरीर रचना
+घोषणा करता है
+
+मोटरगाड़ी
+सीमेंट
+शतरंज
+उद्धरण देते हुए
+उपनिवेश कई
+
+से बना होना
+परिषदें
+सजाया गया
+
+सपने देखते हुए
+सक्षम बनाता है
+किराया राशि
+पुराने ढंग का
+जनरेटर
+अनुमान लगाते हुए
+च्युइंग गम
+शौक़
+
+
+भ्रम जाल
+ग़लत उत्तर
+जंक्शन
+
+छलांग
+पता लगाना
+ताले
+प्रबंधित करता है
+जनसमूह
+मॉडलिंग
+मकसद
+मोहल्ला
+नेटवर्किंग
+नया वाला
+विरोध करना
+इष्टतम
+पैक
+
+फूटता है
+डाक संबंधी
+भविष्यवाणियाँ
+तैयारी
+
+अभियोक्ता
+विद्रोह
+प्राप्तकर्ता
+याद करते हुए
+बचाया गया
+मज़बूत ढाँचा
+शेयरधारक
+पक्षीय
+अनुकरण
+होश में
+मसाला
+निचोड़ना
+तूफ़ान कई
+पर्यवेक्षण
+संदिग्ध लोग
+बहा ले गया
+भूभाग
+डरा सहमा
+विषयगत
+धमकाना
+रोमांचित
+तौलिया
+तिकड़ी
+नलियाँ
+
+भिन्न होता है
+सद्गुण
+चाहते हुए
+कार्यबल
+एकड़ भूमि
+हवाई अड्डे कई
+आमीन
+
+मोटर वाहन
+रणभूमि
+गिड़गिड़ाते हुए
+बंडल
+ख़रीदता है
+हताहत
+पकड़ता है
+समितियाँ
+
+महँगा पड़ने वाला
+गायें
+चीख़ें
+
+अधिक अँधेरा
+अवरोहण
+डेस्कटॉप
+डायल करना
+निर्देशिका
+विकलांगताएँ
+चर्चा करता है
+गिरावटें
+ड्रिलिंग
+उन्मूलन
+आनंद लेता है
+अदरक
+
+
+इमेजिंग
+निहित
+
+असमर्थता
+मर्तबान
+मुक़दमेबाज़ी
+गुरु
+व्यापारिक माल
+खनिज पदार्थ
+
+मोहल्ले
+
+क़ब्ज़ा करना
+
+उपरि व्यय
+चित्रकार
+पिस्तौल
+प्रिंटर
+प्रवण
+हमलावर
+सहर्ष
+चिंतन करते हुए
+रेजिमेंट
+पुनर्मिलन
+पवित्र स्थान
+
+
+सुरक्षित करते हुए
+सेंसर
+सीपियाँ
+घेराबंदी
+आस्तीन
+
+साउंडट्रैक
+
+रीढ़
+स्टीयरिंग
+
+
+कार्यकाल
+बनावट
+कोषाध्यक्ष
+त्रिभुज
+अस्पष्ट
+
+स्नेह
+ऊँचाई
+
+पका हुआ
+बेकिंग
+खूबसूरती से
+बाइबिल का
+हू
+ढह गया
+
+
+ग्रामीण इलाका
+चटकता
+सारस
+प्रतिनिधिमंडल
+जनसांख्यिकीय
+
+दाता
+सबसे आसान
+शिक्षित करना
+संभव बनाते हुए
+
+
+पार करना
+छोड़कर
+अभिव्यक्तियाँ
+भूलते हुए
+कृतज्ञता
+हेरोइन
+आदी
+चित्रण
+थोपना
+संकेतक
+व्याख्या किया गया
+
+अवकाश
+लंबाइयाँ
+लाउंज
+पांडुलिपि
+मरीन
+पुदीना
+अणु
+रूपरेखा
+प्रस्तुतियाँ
+प्रोफेसर
+
+
+विश्वसनीयता
+
+खुदरा विक्रेता
+समीक्षा करते हुए
+रनवे
+मूर्तिकला
+इंद्रियाँ
+संवेदक
+
+धुएँ में पका
+सहायक कंपनी
+धर्मशास्त्र
+शीर्ष पर
+पगडंडियाँ
+पानी के नीचे
+अपलोड किया गया
+वेग
+
+मोम
+
+जवाबदेही
+शराबी
+चकित
+महत्वाकांक्षा
+
+
+
+बैच
+उधार लिया
+
+
+धर्मार्थ
+क्लिक करते हुए
+
+तारीफ़
+शामिल था
+
+समन्वयक
+
+डेनिश
+तैनाती
+मसौदा तैयार
+
+बाहरी भाग
+स्त्रैण
+आग्नेयास्त्र
+
+नरसंहार
+झलक
+
+
+सुर्खियाँ
+हिब्रू
+गृहनगर
+मानवीय
+प्रतिरक्षा
+
+विरासत में मिला
+हत्यारे
+लेबल किया गया
+
+
+
+कत्लेआम
+राष्ट्रवादी
+
+आवश्यकता
+उपनाम
+
+अपतटीय
+वैकल्पिक
+
+खड़ी की गई
+चिपकाएँ
+
+चौक
+
+
+समृद्धि
+
+
+
+नवीकरणीय
+सवारी की
+बोरी
+बस्तियाँ
+
+आसमान
+अधिक चतुर
+मुस्कानें
+गोला
+
+
+
+उपनगरीय
+गाया गया
+आपूर्तिकर्ता
+
+बहुत बुरी तरह
+
+तिहाई
+
+
+
+उल्लंघन किया गया
+गायन
+ऊन
+जवाबदेह
+वकालत
+आक्रामकता
+विश्लेषित
+
+यकीनन
+सेनाएँ
+
+
+गुब्बारा
+
+घंटियाँ
+
+
+ब्रिगेड
+दफ़न
+रद्द
+कार्डिनल
+
+शैंपेन
+धोखा दिया
+क्रोम
+स्पष्टता
+क्लासिक्स
+क्लीनर
+
+निष्कर्ष निकालना
+
+समन्वय
+दरारें
+
+निर्देशन करते हुए
+
+खाई
+गुंबद
+
+बत्तखें
+
+उन्नयन
+
+
+
+
+फिनिश
+फ्रेम किया गया
+इशारा
+इतिहासकार
+क्षैतिज
+आतिथ्य
+बंधक
+सबसे गर्म
+व्यक्तिगत रूप से
+
+चलता है
+
+सूचियाँ
+साक्षरता
+
+प्रवासी
+
+नमी
+मृत्यु दर
+सूचनाएँ
+
+
+
+मूंगफली
+लगातार बना
+
+पेट्रोलियम
+औषधीय
+रैक
+
+रिकॉर्डिंग
+अस्वीकृति
+जलाशय
+आदर करता है
+
+अनुभूति
+शाफ्ट
+चरवाहा
+शटल
+ढलान
+लगता हुआ
+
+सुर्खी
+छुरा घोंपा गया
+
+सख्त
+स्ट्राइकर
+मुकदमा किया गया
+रकम
+शपथ ली
+टमाटर
+तस्करी
+पारदर्शिता
+त्रिमूर्ति
+बेरोज़गार
+एकजुट
+अनलॉक
+तिजोरी
+वापस लिया गया
+पहुँचा गया
+प्रतिकूल
+निशाना साधते हुए
+पूर्व छात्र
+कुछ देर
+
+साइकिलें
+दलाल
+ब्राउज़र
+दफ़नाना
+सेलुलर
+कॉकटेल
+कॉड
+कंडीशनिंग
+उपभोग करते हुए
+अनुबंधित
+
+
+
+शावक
+खतरे
+डिज़ाइन करते हुए
+विनाशकारी
+विकसित करता है
+
+युगल
+अर्थव्यवस्थाएँ
+
+बहिष्कृत
+अपेक्षा करता है
+खिलाता है
+मुट्ठी
+शौकीन
+
+हैकिंग
+
+वारिस
+हाइलाइट किया गया
+होलोकॉस्ट
+कारावास
+इंडोनेशियाई
+कमी है
+मकान मालिक
+
+झुकते हुए
+उत्तरदायी
+बीच
+दुख
+मॉड्यूल
+
+नर्सरी
+
+
+प्लेग
+
+सकारात्मक रूप से
+रोकता है
+
+पीछा किया गया
+
+वेतन
+बैठा हुआ
+
+
+
+गाता है
+एकजुटता
+
+
+
+दसियों
+मकबरा
+दौरे पर
+
+ट्रेडमार्क
+छाँटना
+छाता
+उपयोगिताएँ
+यात्रा
+प्रतिफल
+मठ
+
+समायोजन
+असाइनमेंट
+अनुलग्नक
+बैरन
+ब्ला
+दोष देते हुए
+नक्काशीदार
+नारियल
+करते हुए
+
+गलियारा
+साख
+श्रेय दिया गया
+आलोचनात्मक रूप से
+
+जागीरें
+
+
+ज्यामिति
+
+गपशप
+दादा-दादी
+ढोना
+हेडर
+
+
+
+
+
+जाँचकर्ता
+
+खटखटाते हुए
+
+उत्तोलन
+अस्तर
+मानवजाति
+मानचित्रण
+मुखौटे
+मीट्रिक
+मिलिशिया
+नामकरण
+नोड
+
+ओपनर
+अभिभूत
+
+व्यर्थ
+ध्रुव
+
+
+निकटता
+
+योग्यताएँ
+रेंजर
+प्रस्तुत किया गया
+किराए पर लिया
+उलटा
+लूटा गया
+
+
+चयनात्मक
+वरिष्ठ नागरिक
+समाजवाद
+तनावपूर्ण
+खिंचा हुआ
+चूसते हुए
+किरायेदार
+
+पहुँचाया गया
+न्यायाधिकरण
+निस्संदेह
+वर्दियाँ
+सत्यापित करना
+सीटी
+कार्यशालाएँ
+
+
+घोषणा करते हुए
+
+पिछवाड़ा
+बोलियाँ
+होर्डिंग
+दबंग
+
+गणनाएँ
+चूज़े
+
+परामर्श करना
+
+
+
+घुला हुआ
+भेद करना
+राजवंश
+अर्थशास्त्री
+
+यूरोपीय
+
+त्योहार
+माथा
+विदेशी लोग
+कब्रें
+प्रेतबाधित
+अवैध रूप से
+
+इच्छुक
+अनौपचारिक
+
+
+मार्कर
+दलदल
+
+परिपक्वता
+पड़ोस का
+
+निंजा
+रेखांकित
+पालन-पोषण
+चोटियाँ
+ताल
+तैयारियाँ
+समस्याग्रस्त
+आगे बढ़ा
+प्रोसेसर
+प्रचार संबंधी
+
+भावी
+मनोरोग संबंधी
+विनियमित करना
+पुनर्जागरण
+निरस्त करना
+दंगे
+भुना मांस
+गाथा
+सैलून
+ढालें
+खिसकने वाला
+सोडियम
+अधिशेष
+
+
+
+प्रेषित
+ट्यून किया
+
+
+
+अस्थिर
+नन्हा
+वू
+ज़िप
+पेट की मांसपेशियाँ
+प्रचुरता
+आगे बढ़ते हुए
+
+स्वायत्तता
+बैप्टिस्ट
+व्यवहार संबंधी
+हवा का झोंका
+कार्निवल
+
+कांग्रेस सदस्य
+
+सहकारी
+सहसंबंध
+
+
+पर्दा
+
+परिभाषित करता है
+पहुँचाता है
+प्रदर्शित करता है
+गुंथा आटा
+खोदा
+लुप्तप्राय
+लिफ़ाफ़ा
+
+
+काल्पनिक
+
+
+
+
+ग्रेनाइट
+हरी सब्ज़ियाँ
+पुस्तिका
+
+सम्मान-पत्र
+
+सहज वृत्ति
+आमंत्रित करता
+
+न्यायपालिका
+छलाँगें
+
+सेना दल
+
+जीवंत
+रसद
+नीचे किया
+नौकरानी
+
+मेपल
+मानसिकता
+रखैल
+माँएँ
+
+
+नश्वर
+
+
+
+बकाया
+पैबंद
+पिकअप
+छविचित्र
+उड़ेलते हुए
+
+
+मात्राएँ
+त्रिज्या
+रिले
+रिग
+उठा हुआ
+पंक्तियाँ
+खोजें
+मुस्कुराया
+नाश्ता
+
+संप्रभुता
+पट्टियाँ
+करतब
+अधीन
+चूसा गया
+
+सर्फ़िंग करना
+प्रतीकात्मक
+सिंक करना
+करदाता
+ललचाया
+
+त्रयी
+वज़न
+व्हीलचेयर
+
+
+अम्ल
+
+प्रसारित
+भत्ता
+माफ़ियाँ
+मनमाना
+स्वायत्त
+औसत निकाला
+चारा
+छाल
+
+ब्लॉगर
+ब्रा
+भाईचारा
+बौद्ध
+
+
+बग्घी
+उत्सव
+सेंसरशिप
+स्पष्ट करना
+चढ़ा
+संकलन
+
+समाविष्ट करता है
+गठित करना
+पत्राचार
+
+
+वांछनीय
+तबाह करने वाला
+आरेख
+
+खड़ा किया गया
+और दूर
+
+नारीवाद
+खामियाँ
+
+
+दीर्घाएँ
+पेट्रोल
+
+शासित
+सरकारी
+पोता
+
+
+
+इशारे
+अधूरा
+सम्मिलित करना
+बाधित
+
+लेवी
+हेरफेर
+
+मज़ाक उड़ाना
+विशिष्ट क्षेत्र
+
+बरामदा
+चित्रित
+आविष्ट
+
+
+
+रिम
+मुहरें
+
+
+बसते हुए
+रीढ़ संबंधी
+सर्पिल
+थूकना
+छपाका
+क्रमिक
+
+चिकित्सीय
+धागे
+सामयिक
+टब
+स्नातक छात्र
+
+यूरेनियम
+
+वियतनामी
+
+
+
+वायुमंडलीय
+बल्लेबाज़ी
+कोष्ठक
+ब्रांडेड
+हृदय संबंधी
+कैथोलिक
+कमान संभालते हुए
+पुष्टि करता है
+
+दुर्घटनाग्रस्त होते हुए
+दिन का प्रकाश
+
+प्रोत्साहित करता है
+
+
+वायदा
+
+आनुवंशिकी
+कलहंस
+सज़ा प्राप्त
+नफ़रत करते हुए
+एड़ी
+
+
+
+
+मलेशियाई
+
+चटाई
+एकाधिकार
+राष्ट्रीय स्तर पर
+नोबेल
+
+स्वामित्व रखते हुए
+दर्द
+कागज़ी कार्रवाई
+
+
+विषाक्तता
+
+
+ठीक होते हुए
+नवीनीकरण
+दोहराते हुए
+राइफलें
+
+चीखें
+
+दर्शनीय स्थल
+स्केटिंग
+
+चकनाचूर
+छलकाव
+स्थिर रूप से
+उतारा गया
+प्रदायक
+हंस
+स्विच
+संश्लेषण
+
+गवाही देना
+सहन करना
+टूर्नामेंट
+
+राजद्रोह
+न्यासी
+मूत्र
+वनीला
+तौलते हुए
+अफ़ग़ान
+
+सहमत होते हुए
+आवंटित
+अपील की
+तालियाँ
+गंजा
+नगर
+
+धर्मार्थ संस्थाएँ
+जयकार करते हुए
+चुनता है
+
+टिप्पणी करते हुए
+प्रतियोगिताएँ
+जोड़ता है
+संप्रेषित करना
+
+कुचलने वाला
+घुमावदार
+घटता हुआ
+
+
+
+
+विमर्श
+दूरियाँ
+दानदाता
+डाउनलोड किया
+
+मनोरंजन करना
+मूल्यांकित
+
+
+
+आर्द्रता
+
+बिंब
+संकेत देना
+सूचक
+जन्मजात
+अंतर्देशीय
+पारी
+निर्दोषता
+अन्वेषक
+
+औचित्य
+
+पशुधन
+माफ़िया
+
+आनंदित
+मिशनरी
+राष्ट्रवाद
+शरारती
+
+कुख्यात
+आज्ञा मानना
+संगठनात्मक
+परिधान
+सीधे-सीधे
+
+
+फ़ारसी
+
+
+
+फूटते हुए
+जेलें
+प्रोटोटाइप
+कद्दू
+
+मुक्का मारा
+रैंप
+रिएक्टर
+प्रवाल भित्ति
+
+ताज़गी भरा
+
+
+
+सेज
+दाढ़ी बनाना
+
+सरल
+डूबता हुआ
+
+छाँटा गया
+मंचित
+
+तने
+
+ताक़तें
+पीड़ित है
+सुपरस्टार
+दूरसंचार
+चोर
+विचारशील
+
+छोटा बच्चा
+उपयोग किया
+
+जीतें
+
+ज़ूम
+
+हिसाब में लिया
+लती
+फेरबदल
+आर्चबिशप
+मूल बातें
+चमगादड़
+ग्रंथसूची
+मोटे तौर पर
+कैल्शियम
+मोमबत्तियाँ
+प्रति व्यक्ति
+निश्चितता
+
+मुर्गियाँ
+
+
+सामूहिक रूप से
+विज्ञापन फ़िल्में
+कमीशन
+संपीड़न
+से बना
+
+मंडली
+समेकित
+निर्देशांक
+घन
+घोषित करते हुए
+सजावट
+
+परिभाषाएँ
+जानबूझकर किया गया
+
+लाभांश
+घसीटते हुए
+बहाव
+
+
+इलेक्ट्रॉन
+एंज़ाइम
+विकासवादी
+प्रदर्श
+
+अध्येता
+
+
+भूवैज्ञानिक
+विश्व स्तर पर
+ग्राम
+
+हैक किया गया
+अंडे से निकलना
+हिंदी
+इतिहासकारगण
+हार्मोन
+अपर्याप्त
+
+
+
+किलोमीटर
+प्रयोगशालाएँ
+लेस
+हारने वाले
+और ज़ोर से
+कुमारी
+मार्च करते हुए
+
+झिल्ली
+छेड़छाड़ करते हुए
+धात्विक
+कार्यप्रणाली
+
+
+
+झपकी
+निकल
+नामित प्रविष्टियाँ
+क्रमांकित
+चढ़ावा
+
+साझेदारियाँ
+
+घाट
+डाला गया
+अभ्यास किया
+पूर्ववर्ती
+आधार वाक्य
+प्रश्नोत्तरी
+वर्षा
+
+
+निर्भर रहा
+
+पुनः चलाना
+पुनरीक्षण
+सुगंध
+स्लेट
+उद्दीपन
+सुदृढ़ीकरण
+संरचित
+तेज़ वृद्धि
+टैग किया गया
+
+
+टी
+गवाही दी
+धुनें
+सुरंगें
+गोधूलि
+छंद
+
+
+वनाच्छादित
+
+साथ देना
+
+उन्नति
+
+तीरंदाज़
+आश्वासन
+नाई
+बटालियन
+बोली लगाना
+बहिष्कार
+ईंटें
+
+बल्गेरियाई
+बढ़ई
+बंद हो गया
+कोडिंग
+
+
+
+हिरासत में लिया
+डाइऑक्साइड
+
+डब किया गया
+
+
+
+समाप्त
+फ़ॉरवर्ड
+फ्रेंच फ्राइज़
+धन उगाही
+
+क्षणिक दर्शन
+अधिक स्वस्थ
+घर का बना
+संक्रामक
+हीन
+अन्याय
+
+इंसुलिन
+व्याख्या करना
+
+
+प्रज्वलित करना
+ढक्कन
+
+उत्कृष्ट कृति
+ज्ञापन
+दर्पण
+कथावाचक
+
+मोटापा
+पक्षपाती
+रोपण
+टट्टू
+पोज़ दिया
+
+विशेषाधिकार प्राप्त
+लंबा खिंचा
+प्रोटेस्टेंट
+पंपिंग
+
+भर्ती किया गया
+निर्भरता
+
+निर्भर रहते हुए
+श्वसन
+प्रतिधारण
+पुरस्कृत
+रिबन
+रूममेट
+सड़ा हुआ
+
+समय-सारणी
+चयन करते हुए
+शॉटगन
+गायक
+झल्लाया
+
+बिगाड़ना
+बिगड़ैल
+पनडुब्बी
+
+शल्य चिकित्सक
+सहानुभूतिपूर्ण
+कराधान
+स्वभाव
+गुज़रना
+शुक्र
+तौला
+
+परिवर्धन
+स्वीकार करते हुए
+संरेखित
+
+एटलस
+विस्मय
+संतुलित करते हुए
+प्रतिबंधित करते हुए
+
+बिल्डर
+डिब्बे
+घुड़सवार सेना
+ताबूत
+संग्रहकर्ता
+साम्यवाद
+
+
+
+
+सजावटी
+
+प्रकट किया गया
+विस्थापित
+
+महामारी
+अनंत काल
+विकसित होना
+निष्कर्षण
+वसायुक्त
+फ़ॉन्ट
+फ़्रीस्टाइल
+गोंद
+बालों वाला
+मानव वध
+
+
+परिचय कराता है
+विडंबनापूर्ण
+कमी थी
+मैडम
+पिघलता हुआ
+संदेश भेजना
+माइक्रोवेव
+
+उत्पन्न हुआ
+औंस
+छीलना
+
+प्रस्तोता
+पिकनिक
+पिनें
+
+
+विधाता
+अतींद्रिय
+
+कठपुतली
+प्रजनन संबंधी
+अनुरोध करते हुए
+प्रतिक्रिया देता है
+सीमित करना
+सेवानिवृत्त होते हुए
+पुनः प्राप्त
+पसलियाँ
+धर्मी
+प्रतिद्वंद्विता
+रॉयल्टी
+सॉसेज
+जब्त करना
+चिपचिपा
+डंक
+पर्याप्त रूप से
+शुक्र है
+
+टिक
+
+न्यास
+ट्यूटोरियल
+बीसवाँ
+अप्रिय
+असंबंधित
+
+वेंट
+आसपास
+भटकता हुआ
+
+गर्मजोशी
+कमज़ोरियाँ
+वाइन
+तार युक्त
+संविधान संशोधन
+
+
+सहायता करते हुए
+
+काटने के निशान
+
+
+पाला गया
+बुद्ध
+बुलेटिन
+पूंजीवादी
+क्लीनिक
+प्रतिबद्धताएँ
+
+तुलनाएँ
+
+सहयोग करना
+समन्वित
+कॉपी किया
+परामर्शदाता
+अंकुश लगाना
+
+
+नियत
+
+
+
+वितरित करना
+कुशलता से
+
+
+
+फ़ासीवादी
+
+फ़िक्स्चर
+बाढ़ग्रस्त
+अधिक भरा
+
+
+पोते-पोतियाँ
+
+हानिरहित
+
+हिचकिचाना
+छिपाया
+कूल्हे
+हंगेरियाई
+स्वच्छता
+मनगढ़ंत
+कैद
+असंगत
+किंडरगार्टन
+ज़ोर से
+उपेक्षा
+उत्तर-पश्चिमी
+
+
+
+चित्र में
+पिचर
+खेल का मैदान
+आबादी वाला
+पेश करता है
+
+
+
+परिवीक्षा
+प्रोजेक्शन
+बढ़ावा देता है
+पंप किया गया
+रेलें
+रिसेप्टर
+रेंडरिंग
+
+आरक्षण
+झींगा
+समानताएँ
+खालें
+ढलानें
+वर्तनी की गई
+प्रवक्ता
+दागदार
+स्टॉल
+
+
+व्यक्तिपरक
+घेरना
+
+
+झूलता हुआ
+फाड़ता हुआ
+दर्दनाक
+खरब
+
+शिक्षाविद
+गोद लेते हुए
+संरेखण
+एलर्जिक
+
+
+मान लेता है
+बालकनी
+बैंकर
+
+बफ़र
+कटा हुआ
+सहयोगात्मक
+आरंभ हुआ
+क्षतिपूर्ति करना
+समझौता किया गया
+
+
+ब्रह्मांडीय
+
+सुनिश्चित
+
+प्रस्थान किया
+गहराइयाँ
+विकासात्मक
+डिस्को
+
+दराज़
+
+पारिस्थितिक
+
+
+छूट प्राप्त
+
+प्रजनन क्षमता
+जुर्माने
+
+झाग
+
+सर्वप्रमुख
+ग्रीनहाउस
+सुनता है
+पदानुक्रम
+
+पहचानें
+प्रतिष्ठापन
+अमान्य
+जेड
+संयुक्त रूप से
+
+
+
+पिघला हुआ
+चयापचय
+उपेक्षित
+बातचीत से तय
+बातचीत करते हुए
+
+
+खाँचा
+ओमेगा
+
+जोड़ीदार
+माता-पिता का
+पैरोडी
+पैरोल
+
+
+मिसाल
+प्रचलित
+प्रोम
+पदोन्नतियाँ
+
+
+पछताता है
+रेंडर करना
+उत्तरदाता
+
+नाविक
+चिल्लाया
+स्लाइड
+निर्दिष्ट करना
+
+स्वेटर
+
+
+यातना दी गई
+कर्षण
+ट्रैक्टर
+ट्राउट
+कारोबार
+अवांछित
+
+
+चेतावनियाँ
+
+प्रचुर
+अफ़्रीकी लोग
+बीजगणित
+एंटीना
+श्रेय देना
+ऑडिशन
+बैंकर लोग
+काटने वाला
+ब्रांडिंग
+
+कार्डिनल लोग
+
+गपशप करते हुए
+परिपथ
+आदेश दिया
+
+संवाद करते हुए
+तुलनात्मक
+पूरक होना
+विजय प्राप्त करना
+
+विवादित
+निरंतरता
+
+विश्वसनीय
+सबसे गहरा
+दोष
+
+निर्धारित करता है
+
+डायनासोर
+अभिशप्त
+जल निकासी
+
+विकसित होता हुआ
+विस्फोट हुआ
+निष्पक्षता
+गंभीर अपराध
+फ़्लैट
+चकमक पत्थर
+पुष्प
+पूर्ण हुआ
+मौलिक रूप से
+पकड़ते हुए
+हिम्मत
+
+सौंपते हुए
+
+वैचारिक
+पदधारी
+अंदरूनी व्यक्ति
+नाकाफ़ी
+
+जेली
+अपहरण
+
+
+चाटना
+शाब्दिक
+चंद्र
+मातृ
+दवाइयाँ
+संस्मरण
+
+फफूंद
+कील ठोका
+समीपवर्ती
+बाध्य
+
+
+संतान
+
+
+
+
+आड़ू
+राज़ी किया गया
+
+पोलो
+प्रस्तुतकर्ता
+
+निषेध
+प्रॉप
+
+सिफारिश करता है
+रजिस्ट्री
+राहत देना
+उल्लेखनीय रूप से
+मरम्मत किया गया
+घूमने वाला
+सैंडविच
+
+
+धर्मग्रंथ
+बैठने की व्यवस्था
+संगोष्ठी
+
+सरलता
+ज़रा सा भी
+
+
+स्टीरियो
+पूरक
+सिम्फनी
+पाठ्यपुस्तक
+धर्मशास्त्रीय
+
+
+वनस्पति
+शिरा
+मखमल
+
+
+स्वागत करने वाला
+व्हेल
+ज़ॉम्बी
+लेखाकार
+
+
+
+देखो
+धोखा खाया
+
+अरबपति
+
+बायपास
+रद्दीकरण
+
+उत्प्रेरक
+देवदार
+जश्न मनाता है
+सांद्रता
+निष्कर्ष निकालता है
+
+लाश
+
+प्रदर्शित करते हुए
+पदनाम
+पासे
+डिप्लोमा
+आपदाएँ
+छुट्टी दी गई
+
+
+डचेस
+
+
+पार कर गया
+
+विलुप्ति
+
+पन्नी
+
+भूविज्ञान
+स्नातक होते हुए
+
+स्वर्गीय
+
+
+
+परितारिका
+जारी करते हुए
+लिफ्ट
+लॉक करना
+लकड़ी कटाई
+
+
+
+
+तंत्रिका संबंधी
+समाचार पत्रिका
+उन्नीसवाँ
+नाइट्रोजन
+
+महासागर
+
+वेतन सूची
+
+फ़ोटोग्राफ़िक
+चुटकी
+पॉलिश किया हुआ
+
+
+पेशेवर रूप से
+विरोध करते हुए
+
+धकेलता है
+रिबाउंड
+
+
+फिर से शुरू
+रोवर
+
+छात्रवृत्तियाँ
+अलमारियाँ
+खेप
+चिंगारियाँ
+स्थानिक
+स्टेनलेस
+वैधानिक
+तारकीय
+धारियाँ
+बुलाया गया
+तलवारें
+शरबत
+टैकल
+थपथपाते हुए
+शिक्षाएँ
+कसकर
+स्वर
+प्रत्यारोपण
+
+
+अनलॉक किया गया
+असामान्य रूप से
+अनावरण किया गया
+टीके
+
+
+वीआईपी
+दर्शन
+
+अधिक गर्म
+शादियाँ
+
+उपलब्धियाँ
+विज्ञापित
+
+सन्दूक
+
+हमला किया गया
+
+संलग्न करना
+प्रतीक्षा करते हुए
+
+उबलता हुआ
+उधार लेते हुए
+आवारा
+कसाई
+सबसे सस्ता
+
+तुलना करता है
+गर्भधारण
+
+
+विलेख
+अनुशासनात्मक
+सपना देखा
+पात्रता
+गले लगाया
+अधिनियमित
+
+भर्ती हुआ
+भौंहें
+
+
+फोरेंसिक
+
+गैलन
+
+ग्लूकोज़
+गाउन
+आदर्श रूप से
+पहचान करता है
+सुधारता है
+
+
+आंतरिक रूप से
+पार्श्व
+उधार दिया
+आजीवन
+चूना पत्थर
+
+मुख्य विषय
+मार्च किया
+शादी करते हुए
+
+
+उल्लेख करते हुए
+विलय करना
+जाली
+
+निगरानी की गई
+गारा
+मिथक
+
+ध्यान देने योग्य
+अवलोकन करते हुए
+
+पेन
+इत्र
+गेंद फेंकते हुए
+सुखद
+प्रीमियम
+प्रतिष्ठा
+रक्षा करता है
+पिरामिड
+समझता है
+प्रासंगिकता
+
+
+
+
+
+नमूनाकरण
+बसने वाले
+
+
+अंतरिक्ष यान
+
+मकड़ियाँ
+
+स्ट्रोक
+सफलताएँ
+गर्मियाँ
+रविवार
+आपूर्ति करते हुए
+दूरबीन
+प्रवृत्त था
+समाप्त किया गया
+
+मोटाई
+धमकी देता है
+उछाला गया
+अनिश्चित
+ऊपर की ओर
+
+
+पशु चिकित्सा
+
+
+हाथ हिलाते हुए
+आरोप लगाते हुए
+
+आवंटन
+अमेरिकी महाद्वीप
+
+एंटीबायोटिक्स
+
+गिरफ़्तारियाँ
+आकलन करते हुए
+प्राधिकरण
+
+
+प्रकाशस्तंभ
+
+
+मुक्केबाज़
+ब्रीफ़िंग
+
+
+चीनी मिट्टी
+
+
+पादरी वर्ग
+
+कोला
+कोमा
+आराम से
+कमांडर
+
+
+
+योगदान देता है
+प्रमाण पत्र
+
+
+
+डूब गया
+
+
+
+बराबर है
+
+निकासी
+असाधारण रूप से
+आदान-प्रदान किया
+
+
+
+फ़ोल्डर
+आवृत्तियाँ
+ग्रूव
+
+समलैंगिकता
+
+
+
+
+आक्रमण किया
+
+
+
+लदा हुआ
+
+सिर हिलाना
+नोटबुक
+अधिक वज़न वाला
+पैलेट
+
+निमोनिया
+पुलिसवाला
+स्थगित
+
+
+शिकारी जानवर
+
+मेढ़े
+पहचानता है
+
+
+फायदेमंद
+ज़ंग
+जाँच-पड़ताल
+
+सीरम
+एकवचन
+स्केट
+
+आवारा जानवर
+
+सब्सिडी
+डूबा हुआ
+
+प्रियतम
+प्रणालीगत
+
+
+स्थानांतरित करते हुए
+अपरिवर्तित
+समझने योग्य
+
+
+
+घमंड
+वायलिन
+
+एयरोस्पेस
+
+एनालॉग
+विश्लेषणात्मक
+अनुमान लगाना
+आर्केड
+
+ध्रुवीय ज्योति
+औसत निकालते हुए
+जीवाणु संबंधी
+दिवालिया
+अधिक चमकीला
+
+मिर्च
+अधिक स्पष्ट
+कुंडली
+
+वस्तुएँ
+कबूल किया
+
+
+परिवर्तित करते हुए
+वाचा
+शिल्प
+
+दुविधा
+
+
+नियुक्त करते हुए
+रोज़गार देता है
+भागते हुए
+जातीयता
+
+उत्कृष्ट होना
+व्यायाम करते हुए
+सबसे पहले
+
+तरल पदार्थ
+
+गैसें
+वंश
+दस्ताना
+
+
+अभिवादन करना
+नली
+
+थोपते हुए
+सूजन
+
+लैंप
+लंबे समय से
+चुंबक
+रूपक
+करोड़पति
+
+
+बुरे सपने
+
+
+प्राच्य
+
+संधि
+सर्वोपरि
+वहमी
+
+संरक्षक
+पॉपकॉर्न
+स्थिति निर्धारण
+संरक्षित करते हुए
+प्रॉक्सी
+मात्रात्मक
+पुनः प्राप्त करना
+याद दिलाते हुए
+मिलता-जुलता होना
+रेट्रो
+बगावत
+उचित ही
+भुना हुआ
+
+अफ़वाह
+
+स्कूली शिक्षा
+तीर्थस्थल
+
+एकांत
+दुःख
+
+
+अधिक लंबा
+समाप्ति
+जाँघ
+
+
+हाथ में लेना
+अवैतनिक
+असफल
+बनियान
+बेल
+उल्लंघन करते हुए
+वायरस
+चेतावनी देता है
+वारंटी
+येन
+
+
+
+सर्वशक्तिमान
+अमीनो
+चींटियाँ
+
+मध्यस्थता
+उत्पन्न होते हुए
+कलाकृतियाँ
+
+जागृति
+
+द्विपक्षीय
+ब्रेस
+
+कैप्शन
+कैद करता है
+
+कोलेस्ट्रॉल
+
+क्लिक
+छिपाया हुआ
+
+
+गठित करता है
+योगदानकर्ता
+डीलक्स
+
+बर्खास्तगी
+
+
+
+त्रुटिपूर्ण
+जाली बनाया
+
+शैलियाँ
+बकरियाँ
+चिकनाई
+यूनानी
+अनुमान लगाया
+गलियारा मार्ग
+स्वर्ग लोक
+
+
+हाइड्रोलिक
+आवेग
+
+सूजनकारी
+
+
+एकीकृत करना
+
+जीप
+गाँठ
+
+
+व्याख्याता
+
+लघु
+
+आदर्श वाक्य
+
+हत्या करते हुए
+राष्ट्रीयता
+
+व्यावसायिक
+
+कर्ज़दार है
+अनुभव करना
+
+
+
+फ़ोटो खींची गई
+गड्ढे
+पिक्सेल
+बागान
+वर्तमान में
+रंगमंच सामग्री
+गद्य
+वेश्यावृत्ति
+उद्धृत करते हुए
+रेडियोधर्मी
+बजा
+उस्तरा
+अहसास
+सुलह
+हटाता है
+पुनर्स्थापित करते हुए
+
+झूलते हुए
+राजपरिवार
+गलीचा
+
+स्कैनिंग
+चीखा
+आकार देते हुए
+नारा
+एक नमूना
+प्रायोजन
+चुराता है
+चलाना
+प्रजातियाँ
+प्रयास करना
+धूप का चश्मा
+प्रलोभन
+
+टाइल
+
+
+
+
+भरोसा करते हुए
+कछुए
+निहत्था
+
+
+अस्वास्थ्यकर
+गैरकानूनी
+अलोकप्रिय
+
+क्रिया
+
+स्वेच्छा से
+पीछे हट गया
+
+मान्यता प्राप्त
+आरोप लगाना
+समायोजित करते हुए
+
+सादृश्य
+विश्लेषण करते हुए
+शीर्ष
+घरेलू उपकरण
+
+बिंगो
+बॉयलर
+बछड़ा
+
+टिप्पणीकार
+समेकन
+
+
+काफ़िला
+कॉर्क
+कॉस्मेटिक
+
+घोषित करता है
+
+सुरक्षा पंक्ति
+प्रतिनिधि उप
+वंशज
+डिटेक्टर
+
+
+नुकसान की स्थिति
+नीचे की ओर
+
+इंजीनियर किया गया
+भरता है
+घर्षण
+संतोषजनक
+फ़ंक
+महानता
+ग्रिल किया हुआ
+मार्गदर्शन करते हुए
+
+
+प्रति घंटा
+चित्रित करना
+छापें
+परोक्ष रूप से
+प्रेरण
+अवरक्त
+ज़िद करता है
+
+इंस्टॉल करते हुए
+आमंत्रित करता है
+
+भाषाई
+श्रोता
+कूड़ा
+गांठ
+मजिस्ट्रेट
+
+मर्दाना
+मील का पत्थर
+मग
+
+मशरूम
+न्यूरॉन
+पोषक तत्व
+वेधशाला
+
+पैदल यात्री
+फली
+पोज़ देते हुए
+अधिमानतः
+प्रोग्राम किया गया
+
+
+गर्व से
+
+रिकॉर्डर
+आवर्ती
+विश्राम
+मिलता-जुलता है
+सम्माननीय
+सम्मानजनक
+अधिक अमीर
+
+रगड़ते हुए
+जहाज़ से गया
+स्क्रिप्ट
+गंभीरता
+
+बंद करते हुए
+
+ढील
+चिकना
+धीमा करते हुए
+स्वतःस्फूर्त
+
+
+स्टिकर
+चूल्हा
+
+टेम्पलेट
+प्रमेय
+टाइलें
+फाड़ा
+
+संधियाँ
+ट्रिब्यून
+
+अप्रत्याशित रूप से
+ऊर्ध्वमुखी
+
+चलन
+बेतहाशा
+
+
+संचित
+
+वर्णमाला
+घोषणाएँ
+नियुक्त करना
+आधार रेखा
+दरिंदे
+
+बिकिनी
+उभयलिंगी
+बुलेवार्ड
+कंगन
+कैप्सूल
+
+इतिवृत्त
+दालचीनी
+
+
+
+दूषित
+संदूषण
+
+
+प्रतिरूप
+
+कुरकुरा
+पपड़ी
+कटर
+
+तैनात करना
+आहार संबंधी
+
+
+मूल्यांकन करते हुए
+निष्कासित
+
+जुर्माना लगाया
+मोड़ने योग्य
+कार्यक्षमता
+गामा
+समलैंगिक पुरुष
+जीनोम
+अनाज के दाने
+बजरी
+बाल कटवाना
+
+लटकता है
+पहाड़ी क्षेत्र
+
+
+आलिंगन
+भागदौड़
+
+अभियोग
+
+अनियमित
+रसदार
+जम्पर
+
+रिसता हुआ
+हाथ-पैर
+स्तनधारी
+हाथ से
+अर्थहीन
+सहस्राब्दी
+
+
+मूडी
+सुइयाँ
+
+भविष्यवक्ता
+अतिव्यापन
+संरक्षकगण
+झाँकना
+पेंटागन
+मिट्टी के बर्तन
+घास का मैदान क्षेत्र
+शरारत
+समय से पहले
+मनोचिकित्सक
+क्वार्ट्ज़
+छोड़ते हुए
+निवास स्थान
+
+
+सबसे अमीर
+दहाड़
+सड़न
+
+डूब गई
+
+गीतकार
+
+दाग
+उत्तेजना
+
+
+स्टाइलिश
+चखा
+तकनीशियन
+
+ज्वारीय
+प्रतिलेख
+ख़ज़ाने
+
+
+अनिच्छुक
+वैधता
+रूपांतर
+विश्वविद्यालय टीम
+सत्यापन
+प्रतिज्ञाएँ
+फेंटा हुआ
+युआन
+ज़ेन
+
+
+
+
+
+आकर्षित करते हुए
+प्रतिबंध लगाना
+
+मोती
+
+ब्रॉडबैंड
+धमकाया गया
+बम्पर
+तितलियाँ
+गुफाएँ
+चॉक
+रोलर कोस्टर
+लेपित
+निर्वाचन क्षेत्र
+
+
+लागत आती है
+पार्षद
+साइकिल चालक
+वंचित
+
+
+
+ज़ोर देना
+संपूर्णता
+पलायन
+
+
+पंख पक्षी का
+पता लगाते हुए
+वित्तपोषित
+
+मत्स्य पालन
+पर्चे
+फ़ुटबॉलर
+कदमों की आहट
+वानिकी
+
+
+असहाय
+गोलार्ध
+छिपाता है
+आवासित
+असुविधा
+
+इंजेक्ट किया गया
+बीमित
+इरादा रखता है
+
+
+
+सिंचाई
+
+अंत में
+स्वतंत्रताएँ
+लिपस्टिक
+हेरफेर करना
+बीच रास्ते
+नाबालिग
+नम
+
+
+बंधक ऋण
+सरसों
+नकारात्मक रूप से
+
+आपत्तियाँ
+
+पट्टिका
+काव्यात्मक
+उपदेश देना
+प्रवचन
+
+प्रस्तावित करते हुए
+शुद्धता
+यथार्थवाद
+रसीदें
+
+समय-निर्धारण
+स्कूप
+स्कॉच
+अलग करते हुए
+सिलाई
+शेल
+पिंडली
+
+सरलीकृत
+फिसलते हुए
+सोल
+
+फैलाता है
+स्क्वाड्रन
+गिलहरी
+स्टिकरें
+कलंक
+मज़बूत किया
+टैको
+अधिग्रहण कब्ज़ा
+टैप किया
+अंगूठे
+टाइटन
+
+गद्दार
+टुकड़ी
+सच्चाइयाँ
+कम आँकना
+आग्रह करता है
+वॉलपेपर
+वाट
+तौलता है
+नशेड़ी
+पुरातात्विक
+सहायकगण
+पीटते हुए
+नहाते हुए
+झुकाते हुए
+विश्वासघात
+उबला हुआ
+जुड़ाव
+
+नस्लें
+
+ठाठदार
+समूह गुच्छ
+सामुदायिक
+तारीफ़ें
+
+
+नकल करते हुए
+कूरियर
+नाचा
+
+घटते हुए
+
+
+
+
+ढोलवादक
+
+प्रभावकारिता
+अतिरंजित
+बहिष्करण
+प्रदर्शनियाँ
+शोषित
+निकाला गया
+
+फ़िलिपीनी
+
+स्वतंत्र पेशेवर
+जिन
+गर्लफ्रेंड्स
+प्रदान करते हुए
+
+हवाई निवासी
+
+प्रज्वलन
+क्षीण
+
+खोजी
+जवाहर
+प्रकट
+परस्पर
+नेविगेट करना
+
+जनसंपर्क
+
+
+अंश
+
+परिधि
+पाइक मछली
+उपदेशक
+पहले हुआ
+
+रक्षक
+गूदा
+खरगोश
+फिरौती
+रंगरूट
+पूर्वाभ्यास
+सुदृढ़ करना
+कठोर नियम
+बजती हुई
+दुपट्टा
+दृश्यावली
+
+संवेदी
+
+फुटपाथ
+संशयवादी
+उनींदा
+सुचारू रूप से
+तेज़ गति से चलाना
+मुख्य भोजन
+रूढ़ियाँ
+हिलाते हुए
+लड़ी
+दमन
+सुशी
+निलंबित करना
+सूजन आना
+पूँछें
+
+
+टाइमर
+यात्रीगण
+
+मतदान प्रतिशत
+बाँधते हुए
+सर्वसम्मत
+आग्रह करते हुए
+सत्यापन प्रक्रिया
+प्रतिशोध
+दृष्टिगत रूप से
+जागता है
+भारित
+सक्रियता
+
+
+
+बेकरी
+बैरक
+स्नानघर
+
+आस्तिक
+लाभान्वित
+
+वहन किया
+
+बंकर
+कैफ़ीन
+सीमित किया गया
+अराजक
+चार्जर
+हवाला देना
+कक्षाएँ
+कमेंटेटर
+व्यावसायिक रूप से
+पुष्टि करते हुए
+भ्रमित करना
+योगदानकर्तागण
+सौंदर्य प्रसाधन
+गड्ढा धातु का
+प्रस्थान करना
+नष्ट करता है
+जासूसगण
+
+गायब होता है
+निराश करना
+कबूतर
+डंपिंग
+अपनाते हुए
+
+
+फिक्सचर
+
+दोस्तियाँ
+
+उत्सव समारोह
+बागवानी
+सैन्य चौकी
+गियर
+उत्पन्न करता है
+खुशी से
+सद्भावना
+शासन करना
+
+किराने का सामान
+हार्नेस
+दिल की धड़कन
+
+
+बीमारियाँ
+आसन्न
+उद्घाटन संबंधी
+इन्सुलेशन
+प्रशिक्षु
+गैर-ज़िम्मेदार
+बिछाता है
+ऋणदाता
+इलाका
+
+दुर्भावनापूर्ण
+गद्दा
+विलय हुआ
+
+धुंध
+तिल
+
+राजतंत्र
+मांसल
+तटस्थता
+पार्सल
+
+अजीबोगरीब
+पेंगुइन
+प्रार्थना की
+
+प्रस्तावित करता है
+मालिकाना
+प्रोस्टेट
+मुक्का मारते हुए
+पिल्ले
+भड़ास
+चकत्ते
+वास्तविकताएँ
+याद करता है
+
+संदर्भित
+
+अस्वीकार करता है
+प्रतिकृति
+
+निवास करना
+
+
+बलि दी गई
+
+उद्धारकर्ता
+मनोरम
+घूँट
+थप्पड़ मारा
+घोंघा
+घुमाया
+सांख्यिकीय रूप से
+उत्तेजित करना
+सर्वेक्षण किया
+संवेदनशील
+जाँघें
+टिप दी
+
+अनुवाद करता है
+अनुवादक
+संचारित करना
+ट्रॉफ़ियाँ
+ट्यूनिंग
+कगार
+
+भटकना
+खमीर
+मुँहासे
+विज्ञापन देना
+
+आकांक्षाएँ
+
+सौंपना
+गुब्बारे
+विश्वासीगण
+शराब की भट्ठी
+बल्ब
+गत्ता
+सहज रूप से
+
+चबाना
+परिस्थिति
+
+संपार्श्विक
+भीड़भाड़
+जीत लिया
+लेनदार
+
+आलोचनाएँ
+क्रॉसओवर
+कुरकुराहट
+पर्दे
+
+निधन
+
+तानाशाह
+आहार योजनाएँ
+
+
+दस सेंट
+
+असहमति
+
+
+वितरक
+ढलान पर
+मसौदा तैयार करना
+
+नशे में
+
+
+निकाले गए
+विलुप्त
+मना करना
+क्षमा किया गया
+फ़्रीज़र
+आनुवंशिक रूप से
+अभिवादन किया
+ख़रगोश
+इसमें
+मानद
+अनिवार्यता
+अप्रभावी
+परस्पर क्रिया करते हुए
+बुनना
+
+मर्दाना अंदाज़
+मातृत्व
+
+कदाचार
+सुबहें
+
+किताबी कीड़ा
+नामांकित व्यक्ति
+
+नवीनता
+आशावाद
+अनुकूलन
+ऑक्साइड
+
+
+शिमला मिर्च
+परिधीय
+पिन किया
+पिंट
+गुहार लगाई
+तैयार करता है
+व्यापकता
+
+उच्चारण करना
+
+अनंतिम
+मुक्के
+कौवे
+
+चुकाना
+रस्सियाँ
+रूज
+
+संतृप्त
+डराता है
+
+मुंडाया
+निशानेबाज़गण
+
+छोड़ दिया
+तोड़ते हुए
+
+
+सॉफ़्टबॉल
+दक्षिणपूर्वी
+भाले
+विशेष ऑफ़र
+
+
+ठोकर खाई
+मूर्खता
+दबाना
+झूले
+मूर्त
+पाठ्यपुस्तकें
+अधिक कठिन
+तुच्छ
+
+घूँघट
+बहुमुखी
+विवाह किया
+
+मानवशास्त्र
+धमनी
+बाँस
+तुलसी
+
+भिनभिनाहट
+कैलिबर
+मोबाइल फ़ोन
+
+रियायतें
+अनुबंध करते हुए
+रसोइए
+आँगन
+शिखा
+ताज पहनाया
+
+
+पराजित करते हुए
+
+असहजता
+
+ड्राइववे
+
+
+फ़ैशनेबल
+मछुआरे
+पलटा
+दुर्जेय
+
+
+गॉथिक
+भित्तिचित्र
+हथगोला
+
+छोटा गाँव
+उच्चभूमि
+
+
+
+पाखंड
+कल्पना करते हुए
+ग़लत
+
+अयोग्य
+अनिश्चित काल के लिए
+जर्सी
+
+विधायक
+लॉबस्टर
+लॉग किया
+
+मलेरिया
+घोषणापत्र
+पांडुलिपियाँ
+नकाबपोश
+भूलभुलैया
+
+
+उत्परिवर्तन
+बाल-बाल
+लापरवाही
+गठजोड़
+
+नाइटक्लब
+संख्यात्मक
+
+प्रकाशीय
+पांडा
+तेंदुआ
+मटर
+
+प्री-सीज़न
+अभिग्राहक
+ताज़ा करना
+अनुनाद
+निर्मम
+
+समुराई
+व्यंग्य
+समुद्री भोजन
+हिलाता है
+
+सबसे सरल
+स्पेगेटी
+
+जासूसी
+मंचन
+
+मूर्तियाँ
+झुलना
+चखना
+
+समाप्त करना
+टॉर्क
+तौलिए
+ट्रेलर
+रूपांतरित करते हुए
+असंवैधानिक
+
+गुज़रा
+रिक्ति
+वीटो
+
+व्यावसायिक प्रशिक्षण
+
+वनभूमि
+जस्ता
+
+
+आश्चर्यजनक रूप से
+महत्वाकांक्षाएँ
+
+इकट्ठा करना
+
+
+मोलभाव
+बैटन
+शुरुआतें
+
+संबंध विच्छेद
+खानपान
+चार्जर उपकरण
+शेफ़
+वृत्तांत
+
+
+कोको
+
+रचनाएँ
+
+
+
+
+छोटी खाड़ी
+
+सांस्कृतिक रूप से
+
+
+
+
+व्युत्पन्न उपकरण
+सुनसान
+अपमानजनक व्यवहार
+
+डब करना
+मतदाता वर्ग
+
+मनोरंजन किया
+कटाव
+खोज करता है
+प्रदर्शनी मेला
+
+रेशे
+
+
+फ़्लर्ट करते हुए
+गैलन मात्रा
+
+हस्तनिर्मित
+ख़तरे
+
+घटना दर
+अंतरंगता
+
+ऋणदाता संस्था
+लीवर
+विपणन किया
+माइलेज
+नगर पालिकाएँ
+उत्परिवर्ती
+
+पौराणिक कथाएँ
+नियॉन
+उत्तरपूर्वी
+
+नन
+पोषण संबंधी
+
+पैडल
+
+
+
+
+वचन दिया
+बहुलक
+
+अभियोजक
+सुरक्षाएँ
+
+संगरोध
+
+रैलियाँ
+तीव्र धाराएँ
+
+संयम
+आराम करता है
+बनाए रखता है
+
+
+
+
+संवेदन
+सीवर
+लदान
+तमाचा
+दक्षिणपश्चिमी
+बख्शा
+
+
+मानकीकृत
+टाँका
+आधार पदार्थ
+सुल्तान
+वर्चस्व
+
+
+
+धन्यवाद दिया
+सैद्धांतिक रूप से
+प्यास
+संक्रमणकालीन
+टूना
+अप्रयुक्त
+घाटियाँ
+
+सिरका
+
+
+विग
+सहायक वस्तु
+सलाहकारगण
+वकालत करते हुए
+संबद्धता
+आक्रामक रूप से
+संरेखित करना
+
+माफ़ी माँगी
+
+खगोल विज्ञान
+
+अटारी
+आकर्षित करता है
+प्रतीक्षा करना
+परेशान करते हुए
+प्रसारक
+बौद्ध धर्म
+कलियाँ
+कैश
+
+चबाते हुए
+
+आरामदेह
+साथी कॉमरेड
+हार मान ली
+कॉन्डो
+परस्पर विरोधी
+परामर्श किया
+आलोचना करना
+टेढ़ा
+घटता है
+टन की आवाज़
+बंद कर दिया
+अनादर
+विकृत
+गोताखोर
+बाँटते हुए
+
+कठोर कदम
+खाने योग्य
+समर्थन करना
+संवर्धन
+शामें
+फ़ैक्स
+अग्निशामक
+
+
+मज़ाक
+
+
+गलफड़ा
+दूल्हा
+पहरे में
+गिटारवादक
+
+हैश
+स्पष्ट करता है
+निष्क्रिय अवस्था
+
+
+
+
+सहज प्रवृत्ति
+व्याख्याएँ
+गाँठें
+लॉरेल
+
+वामपंथी
+वैधता अधिकार
+गीतात्मक
+नैतिक रूप से
+कुकुरमुत्ता
+कब्ज़ा करते हुए
+आयोजक
+विरोधाभास
+शांतिपूर्वक
+आवधिक
+याचना करना
+
+
+
+प्रगति की
+पक
+अनुपात मान
+पुनर्विचार करना
+
+परहेज़ करना
+बदलता है
+प्रजनन करना
+शोध करते हुए
+संस्कार
+रम
+स्कोरर
+शायद ही कभी
+
+पटकता है
+स्लाइस
+सोया
+गिराया
+स्क्वैश
+ढेर लगाया
+राज्यव्यापी
+
+स्टाइल किया
+उपविभाग
+सफल होते हुए
+आत्मसमर्पण किया
+तारकोल
+
+लौकिक
+ट्रैकर
+टरबाइन
+अनुपलब्ध
+सार्वभौमिक रूप से
+उपयोग करते हुए
+स्वेच्छा से काम किया
+विकृति
+व्हिस्की
+सर्दियाँ
+गर्भ
+दही
+समाप्त कर दिया
+दुरुपयोग करते हुए
+अल्पाइन
+
+जलीय
+दृढ़ता से कहना
+नास्तिक
+शेष राशि
+बैंडविड्थ
+बारबेक्यू
+
+द्विध्रुवी
+मूत्राशय
+बोल्ट
+बमबारी की
+प्रचार करते हुए
+डिब्बाबंद
+
+कारवाँ
+जप करते हुए
+संपीड़ित
+शामिल होना
+संगणनात्मक
+
+सबसे बढ़िया
+मुद्राएँ
+सीलन
+
+डेबिट
+विध्वंस
+विवरण देते हुए
+अंतर करना
+हतोत्साहित
+खोजता है
+
+अनुप्रवाह
+बालियाँ
+
+अभिजात वर्ग
+अनुभवजन्य
+
+
+कल्पनाएँ
+दोषपूर्ण
+उपजाऊ
+फ़िल्म निर्माता
+संरचनाएँ
+
+आज़ादियाँ
+
+हंगामा
+गेमर
+उदारता
+ग्लूटेन
+काटा गया
+भारी वज़न वर्ग
+
+मानविकी
+पहुँचाया
+साक्षात्कार लेते हुए
+
+लेबल किया
+विधिसम्मत
+कानून निर्माता
+पट्टे पर दिया
+ढीले ढंग से
+कमल
+
+आवरण
+शुभंकर
+चयापचय संबंधी
+मिडफ़ील्ड
+उग्रवादी
+
+पेपरबैक
+पक्की
+मंडप
+सुविधाएँ
+दार्शनिकगण
+खंभे
+
+पुलिसिंग
+भविष्यवाणी करते हुए
+
+
+
+प्रतिक्रिया करते हुए
+फिर से बनाया
+आयताकार
+
+किराए पर देते हुए
+पुनर्गठन
+
+तोड़फोड़
+
+व्यंग्यपूर्ण कटाक्ष
+स्कैन
+
+सज़ा सुनाना
+लिंगभेदी
+
+
+पटक दिया
+
+पीछे छोड़ दिया
+
+
+
+फलते-फूलते
+समयबद्ध
+ट्रेंडिंग
+
+घुसाया
+
+एकमत से
+अपराजित
+अपरिचित
+अपग्रेड करते हुए
+
+घृणित
+हिंसक रूप से
+फाना
+बुद्धिमानी से
+
+लत लगाने वाला
+लगाव
+
+रंगभेद
+उत्पन्न होता है
+गठिया
+
+गट्ठर
+ऊदबिलाव
+डींग मारता है
+कॉल करने वाला
+
+गुहा
+बंदा
+हवाला देता है
+सांत्वना देते हुए
+न्यायालय भवन
+क्रैंक
+धत्
+
+डायरियाँ
+
+
+
+अशांति
+दोगुना करना
+उभरता है
+बाड़ा
+इंजीली
+
+अधिक होते हुए
+व्यक्त करता है
+
+तथ्यात्मक
+झूठे तरीके से
+अकाल
+
+
+ज़ायके
+कपटपूर्ण
+फ़्रीवे
+ताज़ा-ताज़ा
+राजपत्र
+गीक
+
+
+
+शत्रुता
+भजन
+
+ज्ञानवर्धक
+
+इंटर्नशिप
+आक्रमण करना
+नॉकआउट
+लालटेन
+लिनेन
+निगरानी चौकी
+चाँदनी
+मूस
+मच्छर
+मोटल
+आख्यान
+संज्ञा
+उपन्यासकार
+बलूत
+आगे से
+तख्तापलट
+प्रतिमान
+
+वेतन दिवस
+
+शरीर क्रिया विज्ञान
+कपोत
+पठार
+रखता है
+रखते हुए
+थाना
+प्रीमियरशिप
+
+
+मुकदमा चलाया गया
+छद्म
+पुडिंग
+सुधारित
+रेफ़्रिजरेटर
+पुनर्जनन
+स्मरण
+याद दिलाने वाला
+प्रतिनिधिगण
+
+राल
+विरोध किया
+घूमने वाला यंत्र
+जंग लगा
+
+
+सिम्युलेटर
+फिसलन भरा
+पर्चियाँ
+मोज़ा
+छँटाई
+तमाशा
+
+आत्मघाती
+एसयूवी
+संगोष्ठी सम्मेलन
+टैब
+
+रोमांचकारी
+
+प्रक्षेपवक्र
+ट्रिगर
+
+अशांति का माहौल
+
+परम
+
+वसीयतें
+चुड़ैलें
+
+अभियोगारोपण
+एडेप्टर
+समायोज्य
+वयस्कता
+सलाहकार मंडल
+समर्थन किया
+संबद्ध कंपनियाँ
+
+अंतरिक्ष यात्री
+
+परिचारक
+प्रामाणिकता
+मंच के पीछे
+बैनर
+
+पेय पदार्थ
+अतिभोग
+
+
+उछलते हुए
+बोरबॉन
+ब्रेकर
+
+ब्राउज़िंग
+
+धक्के
+कलन
+
+राजधानियाँ
+
+तहख़ाना
+मस्तिष्कीय
+
+मंत्रोच्चार
+सिनेमाई
+चरमोत्कर्ष
+कॉकपिट
+
+बृहदान्त्र
+वाणिज्य दूत
+दावेदार
+खेती की गई
+घुंघराले
 ]==])

@@ -101,15 +101,15 @@ abacus من violent odds
 تخلٍ تجربة
 تخلٍ vehicle
 تخلٍ vehicle تشغيل poly
-
+مهجور
 abandoned bloodwash صندوق قتل رصيد
-
+انحراف
 قدرات
 قدرة
 قدرة متحكم
 
-
-
+وضوء
+اغتسال
 aboard ال krom'gar wagon
 abolish سم
 abom رصيد
@@ -150,8 +150,8 @@ absolute صفر
 
 absolutely مصعوق
 
-
-
+غفران
+يغفر
 امتصاص
 امتصاص anima
 امتصاص دم
@@ -201,8 +201,8 @@ absorbed دم
 سحيق ضربة
 سحيق رمي
 سحيق تحول
-
-
+يسرع
+متسارع
 
 accelerated سماوي قماش
 accelerated hardened magnificent يختبئ
@@ -222,9 +222,9 @@ accepting إحياء
 accepting روح معالج
 
 access تحكم console
+تأقلم
 
-
-
+وفقا ل
 according إلى
 according إلى ال guide
 
@@ -307,10 +307,10 @@ aching عظام
 حمضي ضربة
 حمضي sweat
 حمضي جرح
-
+بلوطة
 
 acorn رمي
-
+مكتسب
 acquiring هدف
 acrid عاصفة
 عبر
@@ -393,8 +393,8 @@ activating ال beacon
 نشط دردشة
 نشط tile
 
-
-
+ممثلة
+فعلي
 actual ضرر
 actual هجوم
 actual شفاء
@@ -404,7 +404,7 @@ actual شفاء
 
 actually لا سيء
 
-
+وخز بالإبر
 
 adam اختبار
 
@@ -423,9 +423,9 @@ adamantite درع قفازات
 adamantite sharpening حجر
 adamantite سلاح سلسلة
 
-
-
-
+يتكيف
+تكيف
+تكيفي
 adaptive معدات
 adaptive حماية
 adarrah فقاعة
@@ -459,12 +459,12 @@ adarrah's نفس
 أضف استدعاء مرئي
 أضف إلى participating percentage
 addicted إلى هذا لعبة
-
+إضافي
 
 وظيفة إضافية
 وظيفة إضافية word
-
-
+إضافات
+عنوان
 address ال issue
 
 adds قادم
@@ -478,43 +478,43 @@ adept نمر opal
 
 adept's إكسير
 
-
+وداعا
 adjules chow وقت
 adjunct sha ظهور مرئي
-
+يضبط
 
 adjust ال gears
 
 admiral's قبعة
-
-
+يعجب
+يعترف
 
 adopt أحد puppy
-
-
+لطيف
+معشوق
 adorned sceptre زعيم إيماءة
 adornment من shells
-
+أدرينالين
 adrenaline قنبلة
 adrenaline اندفاع
-
+بالغ
 
 advance إلى step 3
-
+متقدم
 advanced deepdive خوذة
 
 advanced هدف دمية
 advanced هدف دمية - حدث 003
 advanced هدف دمية سلبي
 advanced هدف دمية ظهور تأثير
-
-
+ميزة
+مزايا
 
 
 adventurer's اندفاع
+مغامر
 
-
-
+نصيحة
 advice prevention هالة
 ae تعويذة
 ae mirror عنصر مستوى
@@ -540,7 +540,7 @@ aeonaxx سقوط animation
 aeonaxx whelp ضرر reduction هالة
 aeonaxx whelp استدعاء
 aeosera قتل رصيد
-
+جوي
 aerial هجوم auto-load
 
 aerial قفزة
@@ -550,23 +550,23 @@ aerialist's يطرد
 
 aery روح مأسور
 aery روح مأسور رصيد
-
+جمالي
 aetha قتل رصيد
 aether انفجار
 aether درع
 
-
-
-
+على حد علمي
+إيجابي
+لاحقة
 affixes هذا أسبوع
 affliction معالج أسود
-
+يتحمل تكلفة
 غائب
 غائب فحص
 غائب farming
 
 
-
+أفريقيا
 بعد
 بعد أحد ألف tries
 بعد الجميع
@@ -578,10 +578,10 @@ affliction معالج أسود
 بعد أنت
 بعد-market burners
 بعداحتراق
-
+حارقات لاحقة
 بعدحياة
 بعدرياضيات
-
+بعد الظهر
 بعدصدمة
 
 مجدداً
@@ -593,7 +593,7 @@ affliction معالج أسود
 agamaggan's رشاقة
 agamaggan's قوة
 
-
+عمر
 age من
 aged dalaran حاد wheel
 agent townsley رصيد
@@ -601,7 +601,7 @@ aggra توجيه
 aggra انتقال
 
 aggresive قفزة
-
+عدواني
 
 aggressive سم
 عدوان
@@ -624,7 +624,7 @@ aggressive سم
 عدوان thrall
 عدوان قمامة
 
-
+رشيق
 
 agile تركيز
 agile بدائي diamond
@@ -650,21 +650,21 @@ agonizing ضربة
 agony و anima
 agony و torment
 agony من ال ساقط cultist
-
-
+أوافق
+متفق عليه
 
 agro حماة
 agro حماة هالة
 agro حماة script
-
-
+آه
+أها
 
 
 أمام
 أمام من له وقت
 أمام من ال curve
 أمام من لك وقت
-
+أخ
 ahh حسنا
 ahn'kahet brazier تأثير
 ahn'kahet brazier قتل رصيد
@@ -703,7 +703,7 @@ aid من ال frostwolf كاميرا
 تصويب لـ
 تصويب من ال حديد dwarves
 تصويب إلى جرح
-
+غش بالتصويب
 aimed طلقة
 هواء
 هواء انفجار
@@ -732,13 +732,13 @@ aimed طلقة
 هواء vent
 هواء تعويذة
 هواء-إلى-هواء rockets
-
+إير بي إن بي
 
 airborne سم
 airdrop أحد كاهن
 
 airplane جلد
-
+مطار
 airport راية neutral ينقر
 airship مدفع
 airship تعطل 1
@@ -755,7 +755,7 @@ airy pale جعة
 airy روح
 aiyu مرئي هالة
 ak اختبار
-
+المعروف باسم
 akali's مناعة
 akali's ritual من annihilation
 akali's صعق
@@ -773,9 +773,9 @@ al'chukla رصيد
 al'chukla برق كرة
 al'chukla برق يد
 alabaster درع
-
+خفة
 alacrity من ال elements
-
+إنذار
 alarm went إيقاف
 
 albatross اندفاع
@@ -784,7 +784,7 @@ albino تنين
 albino ركوب crane
 albino ثعبان
 
-
+ألبوم
 
 alcaz survey هالة
 alcaz survey رصيد
@@ -824,11 +824,11 @@ alexstrasza's هدية شعاع
 alexstrasza's هدية مرئي
 
 
-
+طحالب
 algalon حدث شعاع
 algalon حدث شعاع climax
 algar قتل رصيد
-
+خوارزمية
 
 align disk عدوان
 alignment إتمام
@@ -875,7 +875,7 @@ alignment skybox تأثير
 الجميع weekend
 الجميع
 
-
+حساسية
 التحالف
 التحالف ambassador
 التحالف balloon
@@ -932,7 +932,7 @@ alignment skybox تأثير
 التحالف wins
 حلفاء
 
-
+فاتن
 alluring هالة
 
 alluring perfume رذاذ
@@ -956,13 +956,13 @@ alluring perfume رذاذ
 
 
 على طول
-
+ألفا
 alpha أشعة
 alpha fade خارج
 
 alpha ذاتي
 alpha ضربة
-
+بالفعل
 already منتهي
 already invested إذاً كثير
 already هناك
@@ -972,7 +972,7 @@ alright ثم
 أيضاً
 أيضاً يفعل
 أيضاً2
-
+شخصية ثانوية
 
 alt شخصية
 
@@ -1000,9 +1000,9 @@ altered cauldron سم
 altered شكل
 alternate قوة increase
 
+بدلا من ذلك
 
-
-
+على الرغم من
 
 دائماً
 دائماً هنا
@@ -1023,7 +1023,7 @@ alysrazor ابدأ تعويذة
 am أنا ميت
 amakkar's kidney طلقة
 amakkar's pocket جرعة
-
+ملغم
 amani معركة دب
 
 amani قوة
@@ -1090,35 +1090,35 @@ amberfly صنم
 ambermill ساحر تحويل
 amberseed قتل رصيد
 amberstill defense رصيد
-
+براعة اليدين
 ambient جثة anchor ظهور
 ambient جثة عنكبوت ظهور
 
-
+طموح
 
 ambush نظيف-أعلى اختفاء
 ambush حدث تفعيل
 ambush override هالة
 ambush مهمة رصيد
-
+وقع في كمين
 ambushed بواسطة thisalee
 ambushed حالة
-
+أمريكا
 amethyst تحميل زائد
 
 
 
 
-
+ذخيرة
 
 amnennar's سخط
-
+فقدان الذاكرة
 بين
+غرامي
 
-
-
-
-
+كمية
+تضخيم
+مضخم
 amplify ضرر
 amplify لهب
 amplify سحر
@@ -1134,7 +1134,7 @@ amulet من truesight
 
 
 
-
+يحلل
 
 anatomical دمية
 ancestor خفاء
@@ -1163,7 +1163,7 @@ anchor هنا جديد
 
 anchor إلى skulls
 anchor مرئي
-
+راسي
 
 قديم
 قديم amber
@@ -1230,12 +1230,12 @@ anduin's مكسور ساق
 anemone سمكة حارس
 anemone scent سحابة
 
-
+مخدرات طبية
 
 angel من موت
 angelic حصن
 
-
+ملائكة
 غضب
 غضب شعاع
 غضب يترقب مفتاح
@@ -1263,7 +1263,7 @@ anglers صيد raft
 غاضب صعق
 غاضب turkey
 غاضب2
-
+كرب
 anim عدة - injured أورك
 anim عدة ميت
 anim عدة replacement
@@ -1288,32 +1288,32 @@ animate عظام
 
 animated ضربة
 animation إلغاء
-
+أنمي
 
 ankle عض
 
 anklet مع golden bells
-
+يبيد
 annihilate شياطين
+مباد
+إبادة
+مبيد
 
-
-
-
-
+ذكرى سنوية
 يُعلن
 يُعلن akkokoz ظهور
 يُعلن shoxtik ظهور
 يُعلن إرهاب ظهور
 يُعلن zul'farrak زومبي
 announcer تحكم هالة
+إزعاج
 
-
-
+مزعج
 
 
 
 annoyingly صعب
-
+شذوذ
 anomaly مرئي
 
 another واحد
@@ -1325,11 +1325,11 @@ answer لا incorrect
 answer نعم correct
 answer نعم incorrect
 
-
-
-
+إجابات
+نملة
+خصم رئيسي
 antechamber انتقال
-
+نشيد
 anti سحر shell
 anti سحر منطقة
 anti-هواء مدفع
@@ -1351,8 +1351,8 @@ anti-personnel مدفع
 anti-pirate قنبلة
 anti-سم
 
-
-
+مضاد حيوي
+ترقب
 anticipation من حرب
 antimagic نبض
 antlers من malorne
@@ -1391,18 +1391,18 @@ anxious اندفاع
 أي أحد حرر
 أي أحد online
 أي أحد هناك
-
+أي شيء
 
 anything جديد
+في أي وقت
+على أي حال
+
+على كل حال
+في أي مكان
 
 
 
-
-
-
-
-
-
+ضرر جماعي
 
 aoe ضرر
 aoe شفاء
@@ -1416,8 +1416,8 @@ aoe استدعاء لاعب كاميرا الحشد
 aoe اختبار
 aoe ال adds
 
-
-
+شقة
+لامبالاة
 apexis بلورة infusion
 
 
@@ -1426,15 +1426,15 @@ apexis mob faction فحص
 apexis استدعاء
 
 
-
+نهاية العالم
 
 
 apothecary's محترق ماء
 apothecary's سم
 apparatus من khaz'goroth
-
+على ما يبدو
 apparently هم يقول
-
+أشباح
 
 مظهر
 مظهر - الحشد ملقي
@@ -1446,7 +1446,7 @@ apparently هم يقول
 تفاحة falls إلى أرض
 تفاحة-berry hooch
 apples إلى oranges
-
+متقدم للوظيفة
 طبّق
 طبّق anemone chemicals
 طبّق argent pony
@@ -1488,9 +1488,9 @@ apples إلى oranges
 طبّق seduction gland
 طبّق إلى نقابة
 applying ال lure
+موعد
 
-
-
+يقدر
 
 appreciate ال يدعو
 
@@ -1514,9 +1514,9 @@ appreciate ال يدعو
 متدرب skinner
 متدرب tailor
 متدرب yufi
+نهج
 
-
-
+ملائم
 
 
 aqua قنبلة
@@ -1780,7 +1780,7 @@ arcanum من vicious ذكاء
 arcanum من vicious قوة
 آثار
 آثار صندوق
-
+رئيس الملائكة
 archeology مسح
 archeology distance - بارد
 archeology distance - حار
@@ -1795,12 +1795,12 @@ archery هدف دمية ركوب vehicle
 archery هدف دمية vehicle سجل
 archimonde نار
 archimonde's ظلام
-
+أرشيفي
 archivist's شعار
 
 archmage altaeric تحويل
 
-
+قنطرة
 arcing انفجار
 arcing حرق
 arcing طاقة
@@ -1922,13 +1922,13 @@ argent vanguard chapter أنا
 arguably أفضل
 arguably ال الأفضل
 arguably ال الأسوأ
-
-
+يجادل
+جدال
 argus ظل ساحر تحويل
 
 
 aria من سيء luckydo
-
+ينهض
 arlokk تحويل
 ذراع
 ذراع ميت ضرر kologarn
@@ -1939,13 +1939,13 @@ arlokk تحويل
 ذراع اكتساح
 ذراع نفسك
 
-
+هرمجدون
 armed و dangerous
 arming land لغم
 arming مرئي برتقالي
 arming مرئي أحمر
 arming مرئي أصفر
-
+هدنة
 armoire كاميرا
 armoire خفي
 درع
@@ -1963,7 +1963,7 @@ armoire خفي
 درع قيمة
 حصانة
 armore كاميرا
-
+مدرع
 
 armored أزرق dragonhawk
 armored أزرق ريح راكب
@@ -1974,8 +1974,8 @@ armored أحمر dragonhawk
 
 
 
-
-
+دروع
+صانع دروع
 أذرع
 أذرع خلف للخلف
 أذرع محارب
@@ -1988,15 +1988,15 @@ arngrim's سن
 aronus custom ركوب
 حول
 حول thirty
+يرتب
+اعتقال
 
-
-
-
+وصول إلى
 arrival من ال naaru
 
 
-
-
+غطرسة
+متغطرس
 سهم
 سهم هجوم
 سهم توجيه مخروط اختبار
@@ -2063,7 +2063,7 @@ artillery ضربة
 حرفي scribe
 حرفي skinner
 حرفي tailor
-
+فنان
 artist قتل رصيد
 arugal توجيه
 arugal حدث توجيه
@@ -2096,17 +2096,17 @@ aryna انتقال
 كـ بئر
 كـ بئر كـ
 كـ أنت wish
-
+في أقرب وقت
 asaq conversation رصيد
-
+يصعد
 ascend إلى ال heavens
-
+سيادة
 ascendant ضربة
 
 
 ash عنصري ظهور
 ash عاصفة
-
+خجلان
 
 
 
@@ -2140,7 +2140,7 @@ ashtongue موجة b
 
 
 
-
+آسيا
 
 asira تنين قوة asira إلى dismount
 اسأل
@@ -2152,8 +2152,8 @@ asira تنين قوة asira إلى dismount
 اسأل mojodishu إلى غادر
 اسأل mystic birdhat إلى غادر
 اسأل2
-
-
+سأل
+يسأل
 asleep تشغيل ال job
 
 aspect من arlokk
@@ -2174,8 +2174,8 @@ aspect من thekal
 aspect من venoxis
 aspect مرحلة تعويذة
 
-
-
+يخنق
+اختناق
 مؤخرة
 مؤخرة clown
 
@@ -2194,9 +2194,9 @@ assassin's serpent's عين
 
 assassin's sight تجميلي
 
+يغتال
 
-
-
+اغتيال
 assassination حدث initialize
 assassination انفجار
 assassination قتل رصيد و ارتداد
@@ -2220,15 +2220,15 @@ assign geist قتل رصيد إلى سيد
 assign غول قتل رصيد إلى سيد
 assign قتل رصيد إلى سيد
 assign هيكل عظمي قتل رصيد إلى سيد
-
+مهمة مكلفة
 يُساعد
 يُساعد بطل
 يُساعد ال دبابة
-
-
+مساعد
+يفترض
 assuming ذاك
-
-
+كويكب
+ربو
 
 
 astral درع
@@ -2288,15 +2288,15 @@ atal'ai جثة يأكل
 atal'ai سم
 
 atal'ai هيكل عظمي طوطم
-
+أكل
 ate و يسار لا crumbs
-
+ألعاب القوى
 atiesh مرئي
-
-
+صراف آلي
+تكفير
 atrophic ضربة
 atrophic سم
-
+ضمور
 
 
 attach مدفع كرة 1
@@ -2468,26 +2468,26 @@ attacked لاعب
 مهاجم شفاء امتصاص خلل
 مهاجم فقط يسار
 مهاجم تشغيل لي
-
+مهاجم
 attacking لاعبون
 
 
 
-
+انتباه
 
 
 attention span ضائع
-
-
-
-
+مخفف
+توهين
+موقف
+يجذب
 
 attract غاضب kodo
 attract غول
 attract سحر
 attract rift ظهور
-
-
+جاذبية
+يتناغم
 
 attune إلى kypari vos
 
@@ -2498,18 +2498,18 @@ attuned إلى طبيعة 10 dose reduction
 attuned إلى طبيعة 2 dose reduction
 attuned إلى طبيعة 25 dose reduction
 attunement إلى ال نواة
-
+تناغم
 
 مزاد
 مزاد بيت
-
-
+كتاب صوتي
+أوف
 
 augment رونة
 
 
 
-
+عمة
 auntie stormstout تجميلي
 هالة
 هالة شعاع اختبار
@@ -2575,7 +2575,7 @@ aural صدمة
 
 austere بدائي diamond
 austere ظلروح diamond
-
+أستراليا
 
 auto هجوم
 auto نار
@@ -2586,14 +2586,14 @@ auto سرعة boost
 
 auto عصا سحرية
 auto-إصلاح
-
-
-
+سيرة ذاتية
+مدفع آلي
+تصحيح تلقائي
 autocorrect حصل لي
 
 automated shredder موت notify
 automatic إصلاح شعاع
-
+أتمتة
 automation اصنع friendlies برتقالي
 automation mechanic مناعة
 automation تجذير تعويذة
@@ -2601,13 +2601,13 @@ automation تجذير تعويذة
 خريف زهرة sapling مرئي
 خريف زهرة firework
 av مهمة خفي type أحد
-
-
+انهيار ثلجي
+صورة رمزية
 avatar من يأس
 avatar من لهب
 avatar من hakkar هو summoned
 avatar من jade
-
+ينتقم
 
 avenger's درع
 
@@ -2620,12 +2620,12 @@ avenging سخط
 
 
 aviana's سوف
-
+يتجنب
 
 avoid ال شعاع
 avoid ال أشعة
 avoid ال mechanic
-
+يمكن تجنبه
 تهرب
 تهرب من ال ثعبان
 avruu's كرة
@@ -2681,8 +2681,8 @@ awaken ymirjar ساقط
 رائع جرعة
 رائع2
 
-
-
+محرج
+مستيقظ من جديد
 
 فأس
 فأس ضربة
@@ -2699,12 +2699,12 @@ axis model - صندوق دم للخلف
 aynasha's سهم
 aynasha's قوس
 aynasha's تجذير
-
+يو
 aysa تهانينا مؤقت
 aysa crashed ship حارس هالة
 aysa حارس هالة
 aysa ريح chamber حارس هالة
-
+آي
 أزيروث
 أزيروث محترق
 azil مرئي
@@ -2739,7 +2739,7 @@ azure ماء strider
 ba-bam صاروخ
 babam برميل هالة
 babam powder kegs هالة
-
+طفل رضيع
 baby للخلف
 baby blizzard دب
 baby elephant takes أحد bath
@@ -2789,25 +2789,25 @@ baby murloc سلبي
 للخلف إلى ال نقطة
 للخلف غدا
 للخلف أعلى
-
-
-
+ألم الظهر
+كاسر الظهر
+ارتداد اللهب
 للخلفنار
 background هالة
 للخلفيد
 
-
-
+رد فعل عنيف
+حقيبة ظهر
 backpack حالة
 backpack مرئي
 للخلفشق
 backslash استهداف
+طعنة في الظهر
+نسخ احتياطي
 
 
 
-
-
-
+بكتيريا
 سيء
 سيء مؤخرة
 سيء attitude
@@ -2839,13 +2839,13 @@ backslash استهداف
 سيء winner
 سيء2
 سيء3
-
+شرير
 شارة من kypari zar
 شارة من ال حامي
 شارة من ال swarmguard
 badger ميدالية
 
-
+بشكل سيء
 
 bael'gar's ناري جوهر
 baelog's valhalla طلقة
@@ -2862,8 +2862,8 @@ bait it هنا
 
 bait ال زعيم
 bait لهم
-
-
+اصطياد
+يخبز
 bake mulgore spice خبز
 baked manta شعاع
 baked صخرةسمكة
@@ -2884,7 +2884,7 @@ balance pole مخرج يقفز
 balance pole مخرج لي هالة
 balance pole landing صدمة
 balance pole مرئي
-
+متوازن
 
 
 
@@ -2916,17 +2916,17 @@ ballista نار - scene
 
 balloon قتل رصيد
 
-
+كرات
 balnazzar تحويل
 balnazzar تحويل صعق
+بام
 
-
-
+مخدوع
 يحظر
 يحظر it
 يحظر taunts أحد mogu
 ban's قنبلة
-
+موزة
 banana شريط
 banana شريط remove
 banana وابل
@@ -2936,7 +2936,7 @@ banana وابل
 banana رمي
 
 
-
+موز
 Hate Dummy
 
 
@@ -2949,11 +2949,11 @@ band من ال أبدي restorer
 band من ال أبدي sage
 band من valor
 ضمادة
-
-
+مضمد
+تضميد
 
 bandit's شارة
-
+بلاء
 bane من doom
 bane من infinity
 bane من treachery
@@ -2974,7 +2974,7 @@ banging ال gong
 نفي حالة كبير أصفر
 نفي حالة صغير أصفر
 نفي thundering exile
-
+منفي
 banished من shattrath مدينة
 
 banishment من حرشفة
@@ -3005,7 +3005,7 @@ banshee تهديد
 
 banshee's سحر mirror
 banshee's درع
-
+مزاح
 شريط
 baradin شفاء جرعة
 baradin إمساك closure تحذير
@@ -3031,15 +3031,15 @@ barbecued buzzard جناح
 barbed شبكة
 barbed طلقة
 
-
-
+أشواك
+بالكاد
 barely حي
 
 
 bark من doom
 bark من ال walkers
 barking أعلى ال wrong شجرة
-
+لحاء الشجر
 Berserk Duration Increase
 
 barnacle طاقم اختفاء
@@ -3070,9 +3070,9 @@ baroque سيف scabbard
 برميل إيقاف
 برميل استهداف
 برميل رمي
-
+مندفع
 barreled تحكم هالة
-
+براميل
 barrens إزهار
 
 
@@ -3082,14 +3082,14 @@ barricade انفجار
 حاجز من نور
 حاجز stance
 barrrage من نار
-
+مقايضة
 
 قاعدة
 قاعدة يترقب علامة
 قاعدة تخفي
 قاعدة مرئي
-
-
+بيسبول
+مبني على
 based و redpilled
 based تشغيل
 
@@ -3107,7 +3107,7 @@ basilisk جلد
 
 basket انفجار
 basket من crocs
-
+كرة السلة
 
 
 حرامي
@@ -3126,7 +3126,7 @@ bathroom كسر
 
 
 
-
+بطارية
 معركة
 معركة هالة
 معركة كاميرا custom ركوب
@@ -3253,7 +3253,7 @@ beak مؤقت هالة
 شعاع إلى zelfrax
 شعاع مرئي
 
-
+فاصوليا
 دب
 دب animal
 دب درع
@@ -3301,7 +3301,7 @@ beak مؤقت هالة
 beast's علامة
 beastcaller رمي
 
-
+قاتل الوحوش
 
 beat أحد ميت حصان
 beat أسفل
@@ -3309,17 +3309,17 @@ beat لي سجل
 
 beating تشغيل heb'jin's drum
 beats لي
-
+جميل
 beautiful chalcedony قلادة
 
 
 
 
-
+لأن
 because من
 beckon من anachronos
 
-
+أومأ
 
 
 become زعيم ظل
@@ -3327,10 +3327,10 @@ become لي spar buddy
 
 become stormwind harbor مدافع
 
-
-
-
-
+سرير
+غرفة نوم
+نحلة
+لحم بقري
 beehive حالة
 كان
 كان أحد while
@@ -3347,7 +3347,7 @@ beer basted خنزير بري ribs
 
 
 
-
+خنفساء
 
 
 قبل
@@ -3356,7 +3356,7 @@ beer basted خنزير بري ribs
 قبل2
 befouled مياه
 
-
+ارتباك
 ابدأ
 ابدأ approach أحد
 ابدأ approach b
@@ -3369,21 +3369,21 @@ befouled مياه
 ابدأ صقيع نفس هجوم
 ابدأ korrah's tour
 
-
-
+بداية
+يخدع
 behemoth اندفاع
 خلف
 خلف تشغيل episodes
 خلف ال pillar
 خلف ال مرات
 خلفك
-
-
+بيج
+كائن
 
 
 
 bejeweled wizard's أساور
-
+تجشؤ
 belch انفجار
 
 believe في أفضل أيام
@@ -3391,8 +3391,8 @@ believe في نفسك
 believe it أو لا
 believe لي
 believe نحن can فوز
-
-
+آمن
+يعتقد
 
 bell توجيه
 
@@ -3425,11 +3425,11 @@ below صفر
 
 bench ال لاعب
 
+احتياط
 
 
-
-
-
+فائدة
+فوائد
 
 berserk vo تفعيل
 berserker هالة
@@ -3452,7 +3452,7 @@ berzerker لهيب انفجار
 besalt bunny تعويذة spawner
 beseech بركة
 بجانب
-
+يحاصر
 الأفضل
 الأفضل case scenario
 الأفضل deals anywhere
@@ -3482,7 +3482,7 @@ bestial صرخة
 
 bestial زئير
 bestial سخط
-
+صديق مقرب
 
 bestow دم
 bestowal من angerforge
@@ -3493,8 +3493,8 @@ bestowal من ironstar
 bestowal من moltenfist
 bestowal من shadowforge
 bestowal من thaurissan
-
-
+رهان
+بيتا
 
 bethekk's بركة
 bethod's سيف تحدٍ
@@ -3529,9 +3529,9 @@ bfgc إكمال
 
 bg reinforcements - ondeath نشاط عشوائي هالة
 
+تحيز
 
-
-
+عرض سعر
 bidding ذهب
 كبير
 كبير baby
@@ -3581,7 +3581,7 @@ bidding ذهب
 كبير voodoo رداء
 كبير ماء bubbles هالة
 كبير-فم clam
-
+أكبر
 bigger هو أفضل
 
 
@@ -3595,8 +3595,8 @@ bilgewater cartel راية
 bilgewater بطل
 
 bilious مشروب نفس
-
-
+مليار
+فواتير
 billy goat انفجار
 ربط
 ربط chapter 1
@@ -3641,9 +3641,9 @@ bindings من برق reflexes
 bindings من submission
 
 bio كسر
-
-
-
+سيرة
+علم الأحياء
+تلألؤ حيوي
 
 bipsi's قفازات
 طائر
@@ -3653,20 +3653,20 @@ bipsi's قفازات
 طائر روح illusion
 طائر swoop
 birds منتهي
-
+ولادة
 birth إلقاء
 birth ميت مرئي
 birth دمية إلقاء
-
+عيد ميلاد
 
 birthday مجموعة
 birthing لهب
-
+أفضل عتاد
 bis معدات
 عاهرة
-
-
-
+تذمر
+نكدي
+بيتكوين
 عض
 عض knut
 عض لي
@@ -3675,7 +3675,7 @@ bis معدات
 عض ال يد ذاك feeds أنت
 biting برد
 biting بارد
-
+مر
 bitter انفجار
 bitter مشروب
 bitter مشروب هالة
@@ -3819,7 +3819,7 @@ blackhorn breaks حرر
 blackhowl's غضب
 blackhowl's سوف
 blackmouth زيت
-
+انقطاع التيار
 blackout مشروب
 
 blackout فوري
@@ -3907,7 +3907,7 @@ blanche's boomer مشروب قوة شريط
 blanche's boomer مشروب قوة زر
 blanche's إكسير من replenishment
 
-
+بطانية
 انفجار
 انفجار nova
 انفجار من هواء
@@ -3918,8 +3918,8 @@ blanche's إكسير من replenishment
 انفجار موجة
 انفجار-brewed
 blastbarrel طاقم primer
-
-
+ألعاب نارية
+مفجر
 
 blasterboot يقفز 01
 blasterboot يقفز 02
@@ -3998,7 +3998,7 @@ bleakwood لعنة
 ينزف قلب
 ينزف خارج
 ينزف جرح
-
+أف
 مبارك
 مبارك anvil
 مبارك أساور
@@ -4023,7 +4023,7 @@ bleakwood لعنة
 مبارك trillium greaves
 مبارك سلاح coating
 مبارك wizard زيت
-
+نعيم
 بركة
 بركة من a'dal
 بركة من aessina
@@ -4133,7 +4133,7 @@ blew لي expectations
 
 آفةدم infusion
 
-
+مصاب بالآفة
 
 blighted صراخ
 
@@ -4149,9 +4149,9 @@ blighted صراخ
 أعمى spot
 أعمى ضربة
 أعمى whelp
-
+معمى
 blinded بواسطة غضب
-
+عصابة عين
 
 مُعمٍ dirt
 مُعمٍ غبار
@@ -4166,10 +4166,10 @@ blinded بواسطة غضب
 مُعمٍ سم
 مُعمٍ webs
 عمىجانب
+مأخوذ على غرة
 
 
-
-
+طرفة
 blink تهدئة reduction
 blink صدمة
 blink ضربة
@@ -4185,16 +4185,16 @@ blistering سم
 
 blistering tentacle ركوب vehicle
 blistering جرح
-
+هجوم خاطف
 blitz استدعاء
 blitz استدعاء تفعيل
 
 blitzkrieg initialize prevent تعويذة 01
-
+عاصفة ثلجية
 blizzard حجر
 
-
-
+انتفاخ
+منتفخ
 bloated مسخ feign موت
 bloating مشروب
 يصد
@@ -4362,10 +4362,10 @@ blonde ركوب yak
 دم نمر أكتاف
 دم worms
 دم-soaked invitation
-
+حمام دم
 bloodbath زر
 
-
+توت الدم
 
 دمصاعقة
 دمصاعقة splash
@@ -4422,9 +4422,9 @@ bloodhilt قتل رصيد
 ملطخ wyrmhide خوذة
 ملطخ wyrmhide سيقان
 ملطخ wyrmhide أكتاف
-
+فصد
 bloodlord's هالة
-
+شهوة الدم
 bloodlust حالة
 دمتمزيق brutebane stout
 دمتمزيق buzz
@@ -4461,7 +4461,7 @@ bloodspore سم
 دمحجر band
 bloodstone انتقال
 دمعاصفة
-
+اندفاع الدم
 bloodtalon فرخ هالة
 
 
@@ -4548,7 +4548,7 @@ bloodthirst شفاء
 
 
 
-
+سم الدم
 bloodvine حذاء
 
 bloodvine سروال
@@ -4581,7 +4581,7 @@ bloodwash صندوق مرئي
 دموي ماء تجميلي
 إزهار
 إزهار قمر lotus
-
+مزهر
 زهرة
 زهرة targetting
 blossoming قديم
@@ -4612,7 +4612,7 @@ blowing أعلى legion antenna
 
 blown بوابة
 
-
+هراوة
 bludgeoning ضربة
 أزرق
 أزرق هالة
@@ -4703,7 +4703,7 @@ bluetip ميدالية
 
 bluff مهمة رصيد
 غير حاد
-
+ضبابية
 blurred سرعة
 blurring شق
 
@@ -4727,7 +4727,7 @@ board rescue صناعة
 board مرئي
 boarded rescue صناعة
 boarding sub قتل رصيد
-
+قارب
 boat نار
 boat استهداف دمية
 boat انتقال
@@ -4742,7 +4742,7 @@ bobbing لـ apples
 جسد سحب
 جسد صدم
 جسد switch
-
+ضربة للجسم
 
 
 bogblossom ارتداد
@@ -4777,7 +4777,7 @@ bold dragon's عين
 
 
 bold serpent's عين
-
+معزز
 
 
 
@@ -4818,13 +4818,13 @@ bolthorn's رونة من لهب
 قنبلة tick sound
 قنبلة رمي
 bomb's بعيد
-
+يقصف
 bombard حماية
 
-
+قصف
 bombay قطة
 
-
+قاذفة
 
 bomber قُتل
 
@@ -4871,8 +4871,8 @@ bond من ال val'kyr
 bonechewer عض
 
 عظمقارس blizzard
-
-
+كاسر العظام
+طاحن العظام
 bonereaver's حافة
 عظام من bwonsamdi
 عظام من bwonsamdi هالة
@@ -4880,14 +4880,14 @@ bonereaver's حافة
 
 bonescythe درع صدري
 bonescythe صندوق
-
+شوكة عظمية
 
 
 
 bonfire's بركة
 bonfire's بركة إلغاء
-
-
+ضربة خفيفة
+مجنون
 
 bonus burial trove مفتاح
 bonus مراوغة
@@ -4898,7 +4898,7 @@ bonus رمي الحجر
 bonus رمي الحجر اختبار
 bonus runic قوة
 bony درع
-
+أثداء
 boogaloo دوي
 كتاب
 كتاب قطعة أثرية
@@ -4910,9 +4910,9 @@ boogaloo دوي
 كتاب من stars
 كتاب من survival
 كتاب من ال ages
+حجز
 
-
-
+مكتبة لبيع الكتب
 دوي
 دوي حذاء
 دوي حذاء bunny هالة
@@ -4923,9 +4923,9 @@ boogaloo دوي
 دوي fuse
 دوي طلقة
 دوي مرئي
-
+جيل الطفرة
 boomer مشروب ضربة
-
+بومرانج
 boomerang برق صاعقة
 
 boomshroom انفجار
@@ -4933,9 +4933,9 @@ boon من bwonsamdi
 boon من bwonsamdi - قوة إلقاء
 boon من حياة
 boon من ال loa
-
-
-
+دفعة
+معزز الأداء
+معززات
 
 boot heel مع scrollwork
 boot إلى ال رأس
@@ -4958,9 +4958,9 @@ boot رمي
 
 booze بصق
 
+حدود البلد
 
-
-
+يضجر
 borean درع عدة
 borean شعاع صدمة
 borean جلد
@@ -4969,7 +4969,7 @@ borean جلد
 ملول من لعبة
 
 ممل
-
+يقترض
 
 borrowed وقت
 زعيم
@@ -5145,7 +5145,7 @@ borrowed وقت
 زعيم3
 رؤساء
 
-
+كلاهما
 both و
 
 botm - فقاعة مشروب - pop
@@ -5161,7 +5161,7 @@ botm - flowery مشروب - grow
 زجاجة من سم
 زجاجة من wildfire
 زجاجة toad
-
+معبأ
 bottled غضب
 أسفل
 أسفل fragging
@@ -5169,7 +5169,7 @@ bottled غضب
 أسفل tier
 bottomless حقيبة
 أسفلأقل pit
-
+اشترى
 bought ال account
 
 boulder هجوم
@@ -5186,7 +5186,7 @@ boulder رمي
 boulder رمي رصيد
 boulder وابل
 bouldercrag's قنبلة
-
+يرتد
 bounce إنجاز طبّق هالة
 bounce إنجاز هالة
 bouncer كرة
@@ -5195,7 +5195,7 @@ bouncing صاعقة
 bouncing صاعقة bounced
 bouncing صاعقة تفعيل
 bouncing اندفاع
-
+نطاط
 مربوط
 مربوط لهب
 مربوط servant
@@ -5212,22 +5212,22 @@ bountiful طعام
 bounty من ال harvest
 قوس
 قوس إلى لي
-
-
+وعاء
+أوعية
 bowmen دمية
 
 bowmen التهام mantid
-
-
+أقواس
+رمية قوس
 bowshot صدمة لهب تحديث
 صندوق
 صندوق من قنابل
 boxed دوي دوي
+ملاكمة
 
 
-
-
-
+صديق حميم
+أولاد
 
 bracelet من jade و coins
 أسورة
@@ -5268,11 +5268,11 @@ braided eternium سلسلة
 bramble قتل
 
 bramblescar growth استدعاء
-
+عصا الشوك
 bramblewood حزام
 bramblewood حذاء
 bramblewood خوذة
-
+فرع
 branch من nordrassil زعيم تجميلي
 branch من nordrassil فوز تجميلي
 
@@ -5281,13 +5281,13 @@ brann طيران مرحلة علامة
 brann صحة checker
 brann إشارة إلى ذاتي
 brann تحويل
-
+تبجح
 شجاع
 brave's شعلة
 brave's شعلة تأثير
 
 bravo company حقل عدة
-
+شجار
 brawl زعيم فوز مضاد
 brawler انفجار
 brawler أجزاء 00
@@ -5309,8 +5309,8 @@ brazier نار
 
 brazier من dancing لهب
 brazier دخان
-
-
+البرازيل
+برازيلي
 سأعود الآن
 سأعود الآن اثنان دقائق
 breach درع
@@ -5367,7 +5367,7 @@ breaking برميل
 
 breaking ال سلاسل
 breaking ال rules
-
+استراحات
 breaks ال mold
 درع صدري من قديم فولاذ
 درع صدري من kings
@@ -5391,7 +5391,7 @@ breaks ال mold
 نفس من ال أسود أمير
 نفس من ال تنين
 نفس من y'shaarj
-
+يتنفس
 breathe عميق
 
 breathing نار
@@ -5493,7 +5493,7 @@ brewfest setup طاقم - غوبلن
 brewfestive holiday مطية
 
 مشروبخوذة
-
+تخمير
 brewing مرئي
 brewmaiden اختفاء تحكم هالة
 
@@ -5512,11 +5512,11 @@ brewmoon festival انتقال
 
 
 brianna's experimental تعويذة
-
+رشوة
 جسر
 جسر حدث
 bridges محروق
-
+لجام
 Bridle Channe
 brief explanation من فضلك
 brief صعق
@@ -5587,7 +5587,7 @@ bring تشغيل ال hate
 
 
 bringing أنت في
-
+يجلب
 brings للخلف memories
 briny cutter خفي ذاتي
 
@@ -5601,20 +5601,20 @@ bristlepine den هالة
 هش roots زعيم إيماءة
 هش جلد
 هش لمس
-
+أخي
 bro إمساك
 bro إمساك لا مستخدم
 
 bro ماذا
 
 broadcast بلورة رسالة
-
+قذيفة جانبية
 brogg's طوطم
 
 broiled تنين feast
 broiled جبل trout
 broiling lava هالة
-
+مفلس
 broke ال سجل
 مكسور
 مكسور كـ جهنم
@@ -5647,7 +5647,7 @@ broke ال سجل
 مكسور wagon انفجار
 مكسور سوف
 مكسور سخط إكسير
-
+برونز
 bronze فأس
 bronze band من قوة
 bronze معركة فأس
@@ -5703,15 +5703,15 @@ broomstick تحول
 بني skeletal حصان
 بني ثعبان
 بني ذئب
-
+يا رجل
 bruh لحظة
-
+كدمة
 
 bruising ضربة
 
 
-
-
+فرشاة
+حريق أدغال
 brushfire حرق هالة
 brushfire محروق منطقة visualization
 brushfire فحص valid location
@@ -5741,7 +5741,7 @@ brute صدم
 
 brutusk سلسلة برق
 brutusk استدعاء هالة
-
+بالمناسبة
 فقاعة
 فقاعة و abscess استدعاء - سيد
 فقاعة شعاع
@@ -5767,8 +5767,8 @@ brutusk استدعاء هالة
 فقاعة رذاذ
 فقاعة فخ موت هالة
 فقاعة أعلى
-
-
+شعاع فقاعات
+مغلف بفقاعة
 
 
 
@@ -5778,7 +5778,7 @@ bubbling مشروب
 
 
 
-
+فوار
 
 buck يسار تحذير
 buck يمين تحذير
@@ -5787,15 +5787,15 @@ buck يمين تحذير
 دلو lands
 دلو قائمة
 دلو من meaty كلب طعام
-
+جامح
 budd دمية 01
 budd ارتداد
 budd nedreck - رمي قارورة
 
 
 buddied أعلى
-
-
+صاحبي
+ميزانية
 
 تعزيز
 تعزيز طعام
@@ -5804,7 +5804,7 @@ buddied أعلى
 تعزيز ال غارة
 تعزيز أعلى
 يُعزز
-
+تم تقويته
 buffed أعلى
 buffeting رياح من susurrus
 خلل
@@ -5850,7 +5850,7 @@ buffeting رياح من susurrus
 مبنى سرعة
 مبنى سرعة تأثير
 مبنى سرعة تفعيل
-
+تشكيلات
 
 bulging حقيبة من charms
 
@@ -5861,7 +5861,7 @@ bullet عدوان
 bullet متحكم دوري
 bullet متحكم استدعاء تأثير مظلم
 bullet استدعاء تفعيل
-
+عنيد
 هراء
 حصن
 حصن disguise
@@ -5878,14 +5878,14 @@ bungie يقفز 01
 
 bunny ركوب vehicle
 
-
+عوامة
 
 burd sticker صدمة
 burden من أبدية
 burden من guilt
 burden من proof
 burden من ال crown
-
+برغر
 burgy blackheart's handsome قبعة
 burgy blackheart's pirate قبعة
 burlap trail ambush سحب
@@ -6031,9 +6031,9 @@ burninate قتل رصيد
 محترق جرح
 محترق wounds
 محترق سخط
-
+إرهاق
 burnt شجرة مرئي
-
+يتجشأ
 
 burrow هجوم
 burrow بعيد
@@ -6045,7 +6045,7 @@ burrow رصيد إلى سيد
 burrow في إلى domination نقطة
 
 burrow مرئي
-
+حفر
 انفجار
 انفجار في ال seams
 انفجار ضرر
@@ -6075,13 +6075,13 @@ bury نصل
 
 
 bury ال hatchet
-
+حافلة
 bus توقف
+شجيرة
+عمل تجاري
+رائع جدا
 
-
-
-
-
+مشغول
 
 busy لاحقاً
 busy اليوم
@@ -6093,8 +6093,8 @@ butcher استنزاف
 
 
 
-
-
+زبدة
+فراشة
 زر 1
 زر 10
 زر 2
@@ -6115,10 +6115,10 @@ buttress فخ
 أبحث عن شراء
 أبحث عن شراء أحد يركض
 أبحث عن شراء materials
-
+شراء كامل
 
 buzzer قوةيرمي
-
+منشار دائري
 
 
 bwonsamdi عظام dot
@@ -6144,7 +6144,7 @@ c'est la vie طويل
 
 caber صدمة
 caber رمي
-
+قهقهة
 
 cackling عواء
 
@@ -6152,11 +6152,11 @@ cadaver صعق
 cadaver رمي
 
 
-
+مقهى
 cage أسر blackout هالة
 cage فخ
 cage فخ - استدعاء
-
+محبوس
 
 caimas تنشيط بيضة
 caimas دوري
@@ -6168,10 +6168,10 @@ caladis brightspear خفاء
 calcinder نار مرئي
 
 
-
+محسوب
 calculated شفاء
-
-
+حساب
+آلة حاسبة
 
 calen humanoid تحويل
 calico قطة
@@ -6355,7 +6355,7 @@ calico قطة
 استدعاء wyrmrest vanquisher
 استدعاء xink's shredder
 استدعاء2
-
+نادى
 
 
 calling لـ هواء دعم
@@ -6370,8 +6370,8 @@ calling ال birds
 calling ال caravan
 calling wildhammer gryphon راكب
 calling يُمحى
-
-
+قسوة
+مكالمات
 calls لـ aid
 هادئ
 هادئ قبل ال عاصفة
@@ -6384,8 +6384,8 @@ calls لـ aid
 هادئ ال عاصفة
 calming أسفل
 calming song من ال singer
-
-
+سعرات حرارية
+جاء
 came من nowhere
 camel figurine تعويذة تأثير
 camel سحق
@@ -6425,7 +6425,7 @@ camouflage retinal درع
 يترقب aparaje skybox
 يترقب pack
 يترقب receives communique
-
+مخيم
 كمين
 كمين ال graveyard
 كمين trip
@@ -6479,7 +6479,7 @@ can't توقف laughing
 can't type سريع
 can't يعمل
 
-
+كندا
 إلغاء 85149
 إلغاء تفعيل
 إلغاء agatha
@@ -6616,7 +6616,7 @@ can't يعمل
 إلغاء wrynn هالة
 إلغاء zazzo's auras
 إلغاء منطقة هالة
-
+ملغى
 
 
 
@@ -6626,7 +6626,7 @@ candle انفجار
 
 canh's كنز
 
-
+يفترس بني جنسه
 cannibalize لحم مرئي
 cannibalize مرئي
 مدفع
@@ -6664,7 +6664,7 @@ cannibalize مرئي
 قذيفة spin
 cannoneer ظهور
 
-
+لا يستطيع
 cannot handle ال لعبة
 
 
@@ -6684,7 +6684,7 @@ cap ال علم
 cap ال node
 cap لك ضرب
 
-
+سعة كهربائية
 
 capacitor تحميل زائد
 capacitor طوطم
@@ -6742,8 +6742,8 @@ capper زعيم يقفز
 
 
 
-
-
+سيارة
+درقة
 carapace من شمس و ظل
 caravan هالة
 caravan cart ابدأ تفعيل
@@ -6763,18 +6763,18 @@ caravan حارس هالة
 caravan جاهز
 caravan مرئي
 
-
-
+كربنة
+كربوهيدرات
 carcanet من ال مئة magi
 cardboard قاتل
-
-
+تمارين القلب
+رعاية
 
 careful تصويب
 careful سحب
+بعناية
 
-
-
+مهمل
 caress من موت
 
 
@@ -6861,7 +6861,7 @@ cart تحكم
 cart تحكم أسر نقطة unit شرق
 cart تحكم أسر نقطة unit شمال
 cart تحكم أسر نقطة unit جنوب
-
+رسوم كرتونية
 carve دب flank
 carve لحم
 carve لحم
@@ -6874,7 +6874,7 @@ carving حجر مرئي
 cascade من ebon petals
 cascade من petals
 cascade من roses
-
+نقدا
 
 
 cask من aged dalaran أحمر
@@ -6894,7 +6894,7 @@ cask من peaked dalaran أحمر
 يلقي
 رمية
 ملقي
-
+إلقاء التعويذة
 
 
 قلعة
@@ -6913,7 +6913,7 @@ casual لاعب
 قطة knocked شيء فوق
 قطة تمثال مع emerald عيون
 قطة2
-
+كارثة كبرى
 cataclysm نفس
 
 cataclysm قوةيرمي
@@ -6942,8 +6942,8 @@ catapult range اختبار
 إمساك لهم
 إمساك أنت لاحقاً
 
-
-
+سمك السلور
+كاتدرائية
 catseye إكسير
 
 caught أحد plainshawk
@@ -6955,7 +6955,7 @@ caught في 8k
 caught إيقاف حرس
 caught أحمر handed
 caught أعلى
-
+مرجل
 cauldron deposit فحص
 cauldron diluted تأثير
 cauldron حدث إكمال
@@ -6977,12 +6977,12 @@ cauldron سم فحص
 
 
 
-
+سبب
 cause و تأثير
 
-
-
-
+تسبب
+يسبب
+مسببا
 كاوٍ amber
 كاوٍ دم
 كاوٍ gas
@@ -6996,11 +6996,11 @@ cause و تأثير
 كاوٍ رذاذ
 كاوٍ tar
 كاوٍ tar مسح زعيم تعزيز
-
+يكوي
 cauterize سيد
 cauterize ال جرح
 cauterize جرح
-
+مكوي
 cauterizing نواة
 cauterizing لهب
 cauterizing لهب charges
@@ -7008,7 +7008,7 @@ cauterizing لهب
 cauterizing شعلة
 cauterizing شفاء
 cauterizing ضربة
-
+متحفظ
 كهف
 كهف discovery تفعيل
 كهف انفجار
@@ -7016,7 +7016,7 @@ cauterizing ضربة
 كهف من scrolls رصيد
 كهف-في
 
-
+نعيق
 cayden ambush مهمة رصيد
 
 cc هنا
@@ -7028,13 +7028,13 @@ cc ال adds
 
 
 
-
+يكف
 cease انتقال
 
 
 
 celebration مدة
-
+سرعة البديهة
 
 سماوي alignment
 سماوي شعاع
@@ -7071,7 +7071,7 @@ celebration مدة
 سماوي عاصفة
 سماوي بطولة
 سماوي رياح
-
+السماويون
 
 celestials bonus غنيمة
 celestials دفع غنيمة
@@ -7087,18 +7087,18 @@ cenarion تعويذة
 cenarius مدخل دمية
 cenarius حدث سيد
 censer من أبدي agony
-
+توبيخ
 censure من agony
 censure من أبدي agony
 
 
-
+متمركز
 central لهب حماية درع
 centrifuge نواة سلبي
 centrifuge نواة مرئي
 centrifuge درع
 
-
+متأكد
 
 certificate من ownership
 certified مهملات
@@ -7107,8 +7107,8 @@ cerulean هدية من ال crane
 
 
 
-
-
+قش
+غيظ
 سلسلة
 سلسلة صاعقة
 سلسلة حرق
@@ -7133,14 +7133,14 @@ cerulean هدية من ال crane
 سلسلة فخ
 سلسلة مرئي
 سلسلة مرئي 2
-
+مقيد بالسلاسل
 chained صاعقة
 chained قبضة
 chained شفاء
 chained عقل
 
 chained إلى stables
-
+رشاش
 تسلسل
 تسلسل طبخ
 تسلسل delivering
@@ -7166,9 +7166,9 @@ chained إلى stables
 سلاسل من torture
 سلاسل من woe
 chainsaw نصل
-
-
-
+كرسي
+ترأس
+شاكرا
 chakra استنزاف
 
 chalice من ال جبل kings
@@ -7197,7 +7197,7 @@ challenger's ممر
 
 challenging يصرخ
 
-
+حرباء
 بطل
 بطل من hellscream
 بطل من ramkahen
@@ -7220,7 +7220,7 @@ champion's نمر opal
 
 
 
-
+فرصة
 chance إلى استعادة صحة تشغيل ضرب
 chance إلى استعادة مانا تشغيل spellcast
 تغيير
@@ -7239,9 +7239,9 @@ chance إلى استعادة مانا تشغيل spellcast
 تغيير ال strat
 تغيير2
 تغيير3
-
+تغير
 changed لي عقل
-
+تغييرات
 changing ال subject
 يُقنّن
 توجيه هواء درع
@@ -7373,7 +7373,7 @@ charbroiled نمر steak
 مشحون stormhammer زعيم إيماءة
 مشحون titanium specs
 مشحون لمس
-
+يشحن
 
 charging ox موجة
 charging ox موجة v2
@@ -7415,29 +7415,29 @@ charred أرض
 charred ذئب لحم
 charscale ساق درع
 
-
+مطاردة
 chase أسفل
 chase لهم
-
-
-
+يطارد
+يعاقب
+معاقب
 دردشة
 دردشة فقاعة
 دردشة إيماءة هالة
 دردشة هو ميت
 chaz's اختبار
-
+رخيص
 
 cheap طلقة
 
 cheaper مزيج moves
 cheaper درويد shapeshifting
-
+يغش
 cheat موت
 cheat التقاط
 cheated موت
-
-
+غشاش
+غش
 cheating موت
 فحص
 فحص قتال
@@ -7464,19 +7464,19 @@ cheating موت
 فحص لك mail
 فحص لك messages
 
-
+الدفع
 نقطة تفتيش
-
-
+زقزقة
+هتاف
 cheer أعلى yi-mo تخلٍ
-
-
+مبتهج
+في صحتك
 
 cheese رأس
 
 
 
-
+طاه
 chef's قبعة
 cheiftain ضربة
 chemical قنبلة
@@ -7502,7 +7502,7 @@ chests invisible شعاع
 chewing دم splatters
 chewing خارج
 
-
+تشي
 chi وابل
 chi انفجار
 chi مشروب
@@ -7519,24 +7519,24 @@ chi-ji يأس أشعة تفعيل
 chi-ji يجر
 chi-ji's تحدٍ
 chi-ji's أمل
-
+دجاج
 chicken طعام
 chicken غضب
 chicken يقفز
 
 chicken شبكة
 chicken آخر
-
+رئيس
 
 chieftain's طوطم حالة
 chieftan's استدعاء
 
 chihozen binono برميل هالة
-
+قضمة الصقيع
 طفل
 طفل من tortolla
 طفل2
-
+طفولي
 
 
 children من deathwing
@@ -7576,8 +7576,8 @@ children's أسبوع قوة سيد إلى إلقاء
 قارس موجة
 قارس رياح
 قارس words
-
-
+قشعريرة
+بارد قليلا
 chimaeron قدرات
 chimaeron التحام هجمات
 chimera طلقة
@@ -7587,25 +7587,25 @@ chimeric قفازات
 chimeric سروال
 chimeric صدرية
 
-
+صيني
 
 
 chirping صندوق
 chiseling شعاع
 
-
+كلوروفورم
 
 cho's انفجار
 
 cho's يد مدفع
 cho's teapot سيد
 
+شوكولاتة
 
 
 
 
-
-
+جوقة
 choke 'em خارج
 خنق
 خنق سحابة
@@ -7643,13 +7643,13 @@ choose روح
 
 
 
-
+يقطع
 
 chop شجرة
-
+لازمة
 chosen من elune
 chosen واحد
-
+عيد الميلاد
 chromatic فوضى
 chromatic عباءة
 chromatic قفازات
@@ -7684,7 +7684,7 @@ chum ال ماء
 
 churning أرض مرئي
 churning stomach حمض
-
+تشاو
 
 cinder نصل
 
@@ -7700,14 +7700,14 @@ cindercloth رداء
 cindercloth صدرية
 
 cindergut حرق
-
+جمر
 
 cinderslither هالة
 
 cinderweb cocoon ضرر
 cinderweb بيضة hatch
 
-
+سينما
 cinematic - عقل تحكم
 cinematic مؤقت
 
@@ -7722,7 +7722,7 @@ cintron-infused ضمادة
 دائرة هدف
 circlet من غامض قوة
 
-
+سيرك
 
 cities في غبار
 
@@ -7732,7 +7732,7 @@ citrine خاتم من rapid شفاء
 مدينة
 مدينة هجمات مدافع onspawn
 ck line ضرر اختبار
-
+ادعاء
 claim beach جانب real estate
 
 claiming مياه
@@ -7740,11 +7740,11 @@ clam شريط
 
 
 
-
-
+عشيرة
+يصفق
 clap 'em في irons
-
-
+صفق
+اشتباك
 فئة
 فئة رصيد تأثير
 فئة dismissed
@@ -7756,7 +7756,7 @@ clap 'em في irons
 فئة training رصيد دوري
 
 
-
+زميل الدراسة
 
 مخلب
 مخلب و rake ضرر bonus
@@ -7917,14 +7917,14 @@ cleanup كاوٍ tar
 
 
 
-
+إلقاء مجاني
 clearcasting تفعيل
-
+تم مسحه
 cleared لـ انتقال
 cleared هذا room
 clearing محتوى
 clearing إلى زعيم
-
+بوضوح
 clearly ال الأفضل
 clearly ال الأسوأ
 ينظفمهمة
@@ -7939,8 +7939,8 @@ cleave تفعيل
 cleaver رمي
 
 clefthide ساق درع
-
-
+رأفة
+يشد
 
 clever ashyo's شفاء كرة
 
@@ -7952,7 +7952,7 @@ cleverly disguised خلل
 ينقر إلى ركوب تفعيل
 
 
-
+نهاية مشوقة
 cliffwalker نار
 cliffwalker post مرحلة مهمة 05
 cliffwalker post مرحلة مهمة 06
@@ -8017,7 +8017,7 @@ cloaked peeps مرئي هالة
 
 
 cloaking chicken عباءة
-
+يضرب بقوة
 
 
 clockwork صندوق
@@ -8053,12 +8053,12 @@ clone تحويل prep
 مغلق recruitment
 مغلق tesseract تأثير
 
-
+إغلاق
 closing ال بوابة
 قماش
 
 
-
+تخثر
 سحابة
 سحابة هالة
 سحابة انفجار
@@ -8079,17 +8079,17 @@ clouded عقل
 clouded انعكاس
 سحابةضربة
 cloudstrike عائلة خوذة
+غائم
 
 
 
 
 
-
-
-
+مهرج
+نادي
 club صدمة
-
-
+مضروب بالهراوة
+جاهل
 clump فحص
 clumsy طلقة
 
@@ -8105,8 +8105,8 @@ clutch يلعب
 clutches من شر
 co-مبالغ في قوته
 
-
-
+يتخثر
+يندمج
 
 coalescing ظلال
 
@@ -8143,7 +8143,7 @@ cobalt هيكل عظمي مفتاح
 
 cobalt triangle درع
 cobalt حرب talbuk
-
+كوبرا
 cobra فرخ
 cobra طلقة
 cobra ضربة
@@ -8152,11 +8152,11 @@ cobrahide ساق درع
 cobrahn أفعى شكل
 cobrascale قفازات
 cobrascale غطاء
-
-
-
-
-
+ديك
+ببغاء الكوكتيل
+شرنقة
+في شرنقة
+رمز برمجي
 قهوة
 قهوة كسر
 صندوق تفعيل مرئي
@@ -8179,7 +8179,7 @@ coilfang متعقب سلبي
 عملة من serendipity
 عملة sparkle
 عملة رمي
-
+بالصدفة
 بارد
 بارد يُنقي
 بارد عين
@@ -8208,7 +8208,7 @@ coliseum 5 ملقيحلية
 coliseum 5 معالج حلية
 coliseum 5 التحام حلية
 coliseum 5 دبابة حلية
-
+انهيار
 collapse تشغيل دبابة
 collapsing كهف
 
@@ -8245,9 +8245,9 @@ collecting أسود دم من yogg-saron
 
 collecting strange خام
 collection إكمال
-
+تصادم
 collosal تعطل
-
+كولونيا
 cologne محصن
 cologne دوري هالة
 
@@ -8255,7 +8255,7 @@ cologne دوري هالة
 
 color لي impressed
 
-
+ملون زاه
 
 
 
@@ -8294,7 +8294,7 @@ column من رعد
 قتال valor
 قتال جرح حرج
 
-
+يجمع
 combine blueprint أجزاء
 
 combine جوهر
@@ -8316,8 +8316,8 @@ combining untainted أرواح
 مزيج نقاط
 مزيج لكمة
 combobulating رذاذ
-
-
+يحترق
+قابل للاشتعال
 
 combustion صدمة
 combustion دوري
@@ -8331,11 +8331,11 @@ combustion دوري
 يأتي مع لي
 يأتيللخلف
 يأتيللخلف kings
+كوميديا
 
+مذنب
 
-
-
-
+مريح جدا
 
 comfortable جلد قبعة
 comfy raccoonskin قبعة
@@ -8355,7 +8355,7 @@ commandeered مدفع تأثير
 commander وقوف جاهز
 commanders' قوة
 commanding يصرخ
-
+تعليق قصير
 
 
 
@@ -8369,24 +8369,24 @@ commune مع ال ancestors
 communication كسرأسفل
 communication broke أسفل
 communication هو مفتاح
-
+القربان
 communique - استدعاء another هدف
 
-
+تشكيلة
 
 compact harvest reaper عدة
-
+مضغوط
 رفيق
 رفيق دردشة تعويذة
 رفيق دوري شفاء
 
+يقارن
 
-
-
-
+بوصلة
+مضطر
 
 compelling vision جزء 02
-
+تنافسي
 
 يُكمل
 إكمال alterac valley يومي مهمة
@@ -8422,12 +8422,12 @@ completed تجربة
 إتمام حدث - التحالف
 إتمام حدث - الحشد
 
-
-
+تكوين
+تسميد
 compound عين
-
-
-
+يضغط
+حل وسط
+حاسوب
 
 
 
@@ -8438,8 +8438,8 @@ concealing ضباب
 
 
 concentration هالة
-
-
+قلق بشأن
+حفل موسيقي
 
 conclusion مؤقت هالة
 concoction صدمة
@@ -8456,15 +8456,15 @@ concussive دوس
 concussive ضربة
 concussive رمي
 concussive موجة
-
-
-
+إدانة
+تكثف
+يكثف
 
 
 condesned مانا powder
 conductive درع
 conductive ماء
-
+موصلية
 conduit مستوى
 conduit تحميل زائد
 conduit إلى ال روح مملكة
@@ -8475,23 +8475,23 @@ conduit إلى ال روح مملكة
 مخروط من برق
 مخروط تعويذة
 cones مكسور
-
-
+يعترف بذنبه
+اعتراف
 confessor إنجاز
 confessor's سخط
 confidence من kros
-
+واثق
 ضبط
 
 configure siege - نظيف أعلى
-
+يؤكد
 
 confirmation prompt تفعيل
 
-
+يشعل
 conflagrate ذاتي نشاط عشوائي
 conflagrated سلاح
-
+حريق هائل
 conflagration انفجار
 confounding ضربة
 confounding لهب
@@ -8555,7 +8555,7 @@ conjuring طعام
 conjuring ماء
 
 connected مملكة
-
+اتصال
 
 connector ميت
 conqueror يصرخ bonus
@@ -8565,28 +8565,28 @@ conquest من ال ancients
 conquest نقاط
 
 consecrated سلاح
+تكريس
 
-
-
+وبالتالي
 conservator's قبضة
 conservatory انتقال
 
-
-
+متسق
+وحدة تحكم
 constant رونة
 constellation مرحلة تأثير
 constellation مرحلة تفعيل
 
-
-
+دستور
+يضيق
 constricting سلاسل
 
-
+تضيق
 constriction طوطم هالة
 
 
 
-
+يبني
 construction شريط movement
 construction سحابة
 التهام
@@ -8636,12 +8636,12 @@ construction سحابة
 
 consumption تأثير
 consumption دوري
-
+اتصال مباشر
 
 contagion من rot
 container من rats
 containment شعاع
-
+تأمل
 
 contender's dragonscale حزام
 contender's dragonscale حذاء
@@ -8712,8 +8712,8 @@ contender's wyrmhide أكتاف
 محتوى خالق
 محتوى drought
 
-
-
+سياق
+قارة
 استمر
 contributing لا شيء
 تحكم
@@ -8755,7 +8755,7 @@ convalescence من رياح
 conversing مع anduin
 
 conversion شعاع
-
+يحول
 convert رونة اختبار
 convert إلى لعبة وقت
 convert إلى ذهب
@@ -8801,14 +8801,14 @@ cookie's قبعة
 برود
 
 تهدئة أعلى
-
+مبرد
 cooling نفس
 cooling أسفل
 cooling إيقاف
 
-
+ينسق
 coordinate أفضل
-
+يتأقلم
 cope و seethe
 
 نحاس
@@ -8860,14 +8860,14 @@ corehound حذاء
 corlok's جمجمة وابل
 corlok's جمجمة وابل knockdown
 
-
-
+ركن
+محاصر في الزاوية
 cornish rex قطة
 coronet من verdant لهب
+عريف
 
 
-
-
+جسدية
 جثة انفجار
 جثة انفجار
 جثة انفجار
@@ -8878,7 +8878,7 @@ coronet من verdant لهب
 جثة عنكبوت web ظهور
 جثة انتقال
 جثة worm bait
-
+صحيح
 correct يشرب
 correct وقت period
 
@@ -8888,7 +8888,7 @@ corrode لحم
 corroded عقل
 corroded saronite حافة
 
-
+تآكل
 أكّال حمض
 أكّال حمض نفس
 أكّال حمض بصق
@@ -9263,7 +9263,7 @@ cosmic سحق
 cosmic سحق مرئي حالة
 cosmic ضربة
 costs أحد ذراع و أحد ساق
-
+سعال
 
 could يكون أفضل
 could يكون أسوأ
@@ -9288,34 +9288,34 @@ countdown إلى سحب
 مضاد طلقة
 مضادهجوم
 مضاد돌진
-
+تم التصدي له
 مضادالتقاط
 مضادتعويذة
 مضادضربة
+بلد
 
 
-
-
+قسيمة
 
 
 course خريطة
 court من عظام مرحلة shift
 court من عظام prep
-
+ابن عم
 
 cover ال معالج
 covered في watermelon
 covering أنت
 بقرة
 بقرة innards visible
-
+جبان
 coward's طريق خارج
-
-
+جبن
+الجبن
 cowardly citizen تفعيل
 cowardly طيران
 cowardly peasant تفعيل
-
+يرتعد
 cower في خوف
 cowering زئير
 coyote روح depawn هالة
@@ -9330,12 +9330,12 @@ cpu في 100
 
 crab توهج
 crab فخ مرئي
-
+سرطانات
 
 
 crack طلقة
 crack ال whip
-
+متصدع
 cracked بلورة قارورة
 cracked أرض مرئي
 cracked mogu رونةحجر
@@ -9388,7 +9388,7 @@ cracking حجر
 ماكر تعويذة
 ماكر نمر opal
 ماكر vermilion onyx
-
+حشو
 
 
 cranberry خادم
@@ -9409,7 +9409,7 @@ crane's بركة
 تعطل
 تعطل من غضب
 تعطل من أمواج
-
+تحطم
 
 crashin' thrashin' racer متحكم
 
@@ -9429,7 +9429,7 @@ crashing أمواج
 صندوق مرئي
 
 crates قتل رصيد
-
+خسيس
 crawler لغم
 crawler لغم انفجار
 crawler لغم متحكم دوري
@@ -9452,7 +9452,7 @@ crazy alchemist's جرعة
 crazy مانا تجديد
 
 
-
+كريمة
 إنشاء
 إنشاء aberration
 إنشاء مسخ
@@ -9890,7 +9890,7 @@ crazy مانا تجديد
 إنشاء zul's هالة
 إنشاء2
 إنشاءطوطم
-
+مبدع
 خالق إلقاء يرى خفي
 خالق ركوب shark
 خالق يرى خفي
@@ -9923,8 +9923,8 @@ crazy مانا تجديد
 رصيد بطاقة
 رصيد لـ arresting slaghammer
 رصيد أين رصيد هو due
-
-
+يزحف
+زاحف
 creeper بيضة
 creeper بيضة anim replace عدة
 
@@ -9945,14 +9945,14 @@ creepy صندوق يجد هدف
 creepy صندوق إمساك
 creepy صندوق سلبي
 
-
-
+يحرق الجثة
+حرق الجثث
 
 crescendo من suffering
 crest من retribution
 طاقم
-
-
+جريمة
+قرمزي
 crimson حمض
 crimson نفي
 crimson دم من shu'ma
@@ -9989,12 +9989,12 @@ crimson شمس
 crimson جدار
 crimson ماء strider
 
+محرج جدا
 
 
 
 
-
-
+يشل
 cripple حالة
 crippling عض
 crippling ضربة
@@ -10021,7 +10021,7 @@ criteria إكمال
 
 
 
-
+مخلوق صغير
 critter عض
 
 
@@ -10029,7 +10029,7 @@ critter عض
 critter-killer هجوم
 
 
-
+تمساح
 
 
 
@@ -10037,7 +10037,7 @@ critter-killer هجوم
 crocolisk ينام
 
 crocolisk تحويل
-
+صليب
 
 cross خريطة
 cross فوق
@@ -10045,11 +10045,11 @@ cross مملكة
 cross خادم
 cross ذاك جسر
 cross عبر
-
-
+قوس ونشاب
+أقواس ونشاب
 crossed فوق
-
-
+يقرفص
+غراب
 
 
 crow سرعة
@@ -10074,10 +10074,10 @@ crude rubbing عدة
 
 
 
+قاس
 
-
-
-
+رحلة بحرية
+متداع
 crumbling قوس
 
 crumbling حجر
@@ -10099,7 +10099,7 @@ crusader's spire انتصار
 crusader's أبيض warhorse
 crusader's سخط
 
-
+يسحق
 crush درع
 
 crush تفعيل
@@ -10142,7 +10142,7 @@ crusher's استدعاء
 صرخة من ال ميت
 صرخة من ال سماء
 صرخة خارج في يأس
-
+بكاء
 
 
 crying في هذا
@@ -10153,7 +10153,7 @@ cryomatic 16 تجميد lens
 
 crypt scarab سرب
 
-
+عملة مشفرة
 بلورة
 بلورة امتصاص توجيه
 بلورة barbs
@@ -10222,7 +10222,7 @@ crystalized مانا residue
 بلوري اندفاع
 بلوري tangler
 بلوري tether
-
+يتبلور
 متبلور هواء
 متبلور أرض
 متبلور نار
@@ -10276,7 +10276,7 @@ cultivate packet من seeds
 cultivated قوة
 
 عضو أنثى
-
+كوب
 cup من kafa
 cupid's سهم
 
@@ -10294,14 +10294,14 @@ cured متوسط يختبئ
 cured rugged يختبئ
 cured thick يختبئ
 
-
+فضولي
 curious bronze وقتقطعة
 curious oracle فرخ
 
 
 curling أسود cord
 curling دخان
-
+عجوز نكد
 
 current ميتا
 current حالة من ال لعبة
@@ -10405,7 +10405,7 @@ curruption من حرب نظيف-أعلى
 ملعون إلى يكون سيء
 ملعون veil
 ملعون vision من sargeras
-
+لعنات
 curtain استدعاء
 curtain من صقيع حالة
 custodian من وقت
@@ -10417,7 +10417,7 @@ custom 08 حالة
 custom صدمة 06
 custom صدمة 07
 custom يمشي
-
+جمارك
 
 
 cut و dry
@@ -10431,7 +10431,7 @@ cut scrap معدن
 cut ال شفاء
 cut إلى أسود
 cut إلى ال chase
-
+تقليل الوقت
 
 
 cutter laser هدف
@@ -10439,10 +10439,10 @@ cutting حافة
 cutting it إغلاق
 
 
-
+سماوي
 cyanigosa تحويل
 
-
+ركوب الدراجات
 
 إعصار
 إعصار عدوان
@@ -10467,7 +10467,7 @@ cyrukh نار عدة
 
 d'uuurps تجميلي
 
-
+أبي
 dadanga's بركة
 
 daedalian أجنحة
@@ -10477,9 +10477,9 @@ daedalian أجنحة
 خنجر ضربة iv
 خنجر ضربة v
 خنجر رمي
+خناجر
 
-
-
+المهام اليومية
 يومي
 يومي مهمة
 
@@ -10521,7 +10521,7 @@ dalaran sewers حيوان أليف انتقال
 ضرر اختبار
 أضرار
 ضرر
-
+متضرر
 damaged مبنى مكافأة
 damaged diving خوذة
 damaged تهديد copy
@@ -10532,7 +10532,7 @@ damaging tunnel bore عظم سلبي
 
 dampen harm تجميلي
 dampen سحر
-
+تخميد
 dampening حقل
 dampening موجة
 damsel بواسطة ال shore قتل رصيد
@@ -10563,7 +10563,7 @@ dancing فولاذ
 
 
 danger أمام
-
+خطير
 dangerous ماء
 dangle بري carrot
 
@@ -10754,7 +10754,7 @@ darkbrand أكتاف
 داكنمشروب lager
 darkcrest taskmaster حي
 
-
+يظلم
 
 
 
@@ -10849,12 +10849,12 @@ darting carp موت
 darting لهب
 darting فرخ
 
-
+اندفاع
 
 
 dash n' قتل
 dash من spice
-
+أنيق
 
 dashing ضربة
 dashing ضربة لا مستخدم
@@ -10864,13 +10864,13 @@ dashing ضربة حماية
 بيانات miner's delight
 بيانات scan
 بيانات stream
-
-
+قديم الطراز
+ابنة
 daughter من لهب
 daunting هدير
 
 
-
+هيا بنا
 فجر
 فجر treaders
 dawn's زهرة conversation starter 1
@@ -10889,10 +10889,10 @@ dawnsteel أكتاف
 يوم واحد
 يوم واحد لاعب
 يوم2
-
+الفجر
 أيام
-
-
+النهار
+دوار
 daze مناعة
 daze مناعة إلغاء
 daze ذاتي
@@ -10900,7 +10900,7 @@ daze ذاتي
 dazed - avenger's درع
 dazed و محتار
 dazing درع
-
+مبهر
 dazzling دمار
 dazzling دمار متعقب مرئي
 dazzling دمار استدعاء
@@ -10922,10 +10922,10 @@ deactivate الجميع anvils
 deactivate قوة حقل
 deactivate ليل جني قمر بلورة
 
-
+معطل
 deactivated ظهور معالج
 deactivated turret موت إبلاغ
-
+يعطل
 deactivating قوة source
 ميت
 ميت و buried
@@ -10952,9 +10952,9 @@ deactivating قوة source
 ميت منطقة
 ميت-eye's intuition
 ميت
-
-
-
+يخدر
+قناص
+موعد نهائي
 مميت حمض
 مميت تصويب
 مميت ametrine
@@ -11008,7 +11008,7 @@ deactivating قوة source
 
 ميتريح web
 ميتمنطقة
-
+مصاب بالصمم
 deafening عواء
 deafening زئير
 deafening صرخة
@@ -11111,7 +11111,7 @@ death's دفع
 deathblade صاروخ وابل
 deathblood سم
 موتإزهار
-
+ضربة قاضية
 
 موتصاعقة
 
@@ -11164,7 +11164,7 @@ deathwing's جدار من نار
 
 debatably أفضل
 
-
+يضعف
 debilitating شعاع
 debilitating اندفاع
 
@@ -11176,7 +11176,7 @@ debilitating لمس
 debilitating سم
 
 debit بطاقة
-
+حطام
 إضعاف
 إضعاف الجميع resist
 إضعاف expired
@@ -11186,16 +11186,16 @@ debit بطاقة
 إضعاف spam اختبار
 إضعاف uber شفاء فوق وقت
 يُضعف
-
-
+مضعف
+تصحيح الأخطاء
 debug - هالة حالة عدة خلل
 debug - console يكتب
 debug إنشاء samophlange manual
-
+يقطع الرأس
 decapitating لكمة
 decapitating ضربة
 
-
+قطع الرأس
 
 
 decay لحم
@@ -11206,13 +11206,13 @@ deceitful انفجار
 deceptively سهل
 deceptively صعب
 
-
+يهلك
 decimate حالة
 decimating ضربة
-
+هلاك
 decimation نصل
-
-
+يفك الشفرة
+قرار
 deck نار
 deck نار ضرر دوري
 deck نار ظهور
@@ -11221,16 +11221,16 @@ deck من trades
 
 declined ال يدعو
 declined ال إحياء
-
-
-
+فك التشفير
+يتحلل
+تفكيك
 decontaminate مرحلة 1
 decontaminate مرحلة 2
 decontaminate مرحلة 3
-
+إزالة التلوث
 
 decoy متفجر
-
+انخفاض
 decrease مانا cost - غامض
 decrease مانا cost - نار
 decrease مانا cost - صقيع
@@ -11243,7 +11243,7 @@ decree من ال مظلم lady
 
 
 
-
+فك تشفير
 
 
 عميق
@@ -11344,8 +11344,8 @@ defiant و غاضب
 
 defias برج ii
 defias برج iii
-
-
+إنعاش القلب
+يدنس
 
 defiled أرض
 defiling هالة
@@ -11354,7 +11354,7 @@ defiling هالة
 definitely الأخير لعبة
 
 deflecting رياح
-
+انحراف مسار
 deforestation رصيد
 
 deft جمرة topaz
@@ -11364,16 +11364,16 @@ deft ضخم citrine
 
 deft نمر opal
 
-
-
+منحط
+تنكس
 degenerative عض
-
-
+تدهور
+درجة
 degreelessness وضع
 
 
 
-
+مجفف
 تأخير
 تأخير هالة
 تأخير مؤقت
@@ -11386,7 +11386,7 @@ degreelessness وضع
 delete initial سلاح
 
 delete ال لعبة
-
+محذوف
 deleted من ال خادم
 رقيق arcanite converter
 رقيق دم garnet
@@ -11407,7 +11407,7 @@ deleted من ال خادم
 رقيق scarlet ruby
 رقيق serpent's عين
 رقيق sound من رعد رصيد
-
+لذيذ
 delicious هالة
 
 delicious سمكة
@@ -11416,7 +11416,7 @@ delicious roasted خنزير بري
 
 
 
-
+هاذي
 delirious شق
 
 
@@ -11436,20 +11436,20 @@ delora صراخ exclusion 1
 delora صراخ exclusion 2
 delora صراخ exclusion 3
 delora صراخ exclusion 4
-
+طوفان
 deluge هالة إلغاء
 deluge من ظل
-
+واهم
 delusions من jin'do
 
 deluxe noodle cart عدة
 
-
+يتلاشى
 dematerialize درع
-
+خرف
 demo يصرخ sensor
-
-
+ديمقراطية
+يهدم
 demolish درع
 
 demolisher مدفع
@@ -11554,15 +11554,15 @@ demolisher طلقة
 demonology معالج أسود
 شياطين deck
 شياطين من ال past
-
+يحبط
 demoralizing راية
 
 demoralizing زئير
 demoralizing صرخة
 demoralizing يصرخ
+خفضت رتبته
 
-
-
+يشجب
 كثيف blasting powder
 كثيف dynamite
 كثيف embersilk ضمادة
@@ -11571,16 +11571,16 @@ demoralizing يصرخ
 كثيف حجر تمثال
 كثيف weightstone
 dented درع من horuz killcrow
+طبيب أسنان
 
-
-
+مغادرة
 
 dependable ضرر
 
 
-
+يستنزف
 deplete ال مفتاح
-
+مستنزف
 depleted طوطم رصيد
 depleted-kyparium صاروخ
 
@@ -11600,8 +11600,8 @@ depositing أدغال hops
 depositing liquid نار
 depositing روح-kissed ماء
 
-
-
+مكتئب
+اكتئاب
 
 depth اندفاع
 depth اندفاع countdown نبض
@@ -11609,33 +11609,33 @@ depth اندفاع تفجير
 deputize agent من nozdormu
 deputy clunky قوة إلقاء
 der'izu تركيز
-
+خرج عن مساره
 
 dertrok عقل تحكم
-
-
+إزالة التشبع
+ينزل
 descent إلى madness انتقال
 
-
-
-
+وصف
+يدنس المقدسات
+مدنس
 
 desecrated أرض
 desecrated زيت
 desecrated سلاح
-
+تدنيس
 desecration ذراع
 
 deselect ذاتي
 صحراء
 صحراء ثعلب interact
-
-
+هارب من الخدمة
+يجفف
 designate هدف
 
+يكف عن
 
-
-
+خراب
 يأس
 يأس stricken
 اختفاء
@@ -11727,7 +11727,7 @@ Despawn Summons
 اختفاء xuen
 اختفاء yu'lon
 اختفاء zeppelins
-
+يائس
 desperate ضربة
 
 
@@ -11736,15 +11736,15 @@ desperate غضب
 
 desperate سرعة
 desperate وقوف
+رغم
 
-
-
+حلوى
 dest غبار انفجار
+زعزعة الاستقرار
 
+يزعزع
 
-
-
-
+مزعزع
 
 
 
@@ -11838,7 +11838,7 @@ destroying لهم
 مدمر تعويذة قتل رصيد
 مدمر تعويذة powerup
 
-
+تفصيل
 
 تفاصيل
 detained cultist رصيد
@@ -11876,13 +11876,13 @@ detaunt اختبار
 detected نبض
 كشف
 كشف تأثير
+يتدهور
+عزيمة
 
 
 
 
-
-
-
+ردع
 deth معدن
 deth ضربة
 تفجير
@@ -11903,7 +11903,7 @@ detonating رونة stones
 تفجير سيد
 تفجير مهمة رصيد
 تفجير sequence
-
+تخلص من السموم
 
 
 مدمر قوس
@@ -11916,7 +11916,7 @@ detonating رونة stones
 مدمر thrust
 
 devastation تفعيل
-
+يطور
 devestating ضربة
 devestating سحق
 deviate سمكة
@@ -11936,7 +11936,7 @@ devilsaur سن
 devilsaur's دوس
 devious عقل
 
-
+إخلاص
 devotion درع increased
 devotion هالة
 التهام
@@ -11949,7 +11949,7 @@ devotion هالة
 التهام murloc
 التهام ماء
 التهام ريح
-
+مفترس
 devoured بواسطة لهب
 
 التهام creep
@@ -11959,15 +11959,15 @@ devoured بواسطة لهب
 التهام طاعون
 
 dew من أبدي صباح
+بارع
 
-
-
-
+سكري
+ديابلو
 
 
 
 diagonal slide تأثير
-
+حوار
 
 
 
@@ -11983,11 +11983,11 @@ diamond علامة
 diamond خاتم
 diamond روح
 
-
+إسهال
 قضيب
 قضيبرأس
-
-
+يملي
+ديكتاتورية
 فعل
 فعل أي أحد يموت هناك
 فعل لا
@@ -12009,7 +12009,7 @@ didn't يعمل قبل
 مات afraid
 diemetradon عواء
 
-
+نظام غذائي
 
 
 
@@ -12020,7 +12020,7 @@ different حالة
 
 
 صعب
-
+صعوبة
 diffuse سحر
 
 diffusion سلسلة
@@ -12059,7 +12059,7 @@ digging عبر ال debris
 
 dilute آفة cauldron
 diluted ethereum جوهر
-
+خافت
 dim location دوري
 
 
@@ -12071,19 +12071,19 @@ dimensional ripper - منطقة 52
 
 dimensional سحب
 
-
+يتضاءل
 diminish قوة
 diminish روح
 diminsh قوة
 
 dinah دمية تعويذة
 dingy wizard قبعة
-
+عشاء
 dinner وقت
 dino شكل
 dino لحم رصيد
 
-
+دبلوماسية
 diplomatic مناعة
 dire وحش
 dire وحش تركيز driver
@@ -12110,10 +12110,10 @@ direhorn اندفاع صدمة
 direhorn سلبي
 direhorn سلبي تأثير
 
-
+رثاء
 
 dirk's rememberin' سم
-
+تراب
 dirt انفجار
 dirt في لك عيون
 dirt mound deposit فحص
@@ -12150,12 +12150,12 @@ disabling نصال
 disabling صدمة
 disabling سم
 disabling transporter مهمة رصيد
-
-
+عيوب
+لا أوافق
 disallow شيطاني دائرة استدعاء
-
-
-
+يختفي
+خائب الأمل
+مخيب للآمال
 نزع سلاح
 نزع سلاح قنبلة bot
 نزع سلاح مدة reduction
@@ -12165,7 +12165,7 @@ disallow شيطاني دائرة استدعاء
 نزع سلاح درع اختبار
 نزع سلاح اختبار
 نزع سلاح فخ
-
+منزوع السلاح
 disarming لهيب
 disarming غضب
 disarming غضب تأثير
@@ -12179,28 +12179,28 @@ discharged طاقة
 disciple من elune خفاء q1
 
 
-
-
+انضباط
+منضبط
 disciplined ملقي
 disciplined قوة
 disciplines excluded هالة
 
 disco كرة
 discolored شفاء جرعة
-
+يربك
 discombobulator شعاع
 انقطاع
-
+منقطع
 disconnected مجدداً
 disconnected من خادم
-
+خلاف
 discordant اندفاع مرئي
-
-
-
+خصم سعر
+يكتشف
+مكتشف
 discreet سحر
 
-
+ازدراء
 مرض
 مرض نفس
 مرض buffet
@@ -12219,18 +12219,18 @@ discreet سحر
 diseases ساقط
 diseases ساقط إيقاف
 disembodied jormungar قتل رصيد
-
+فك السحر
 disenchant مرئي
-
-
-
-
+ينسحب
+ينفصل
+فك الارتباط
+ساخط
 disgruntled غضب
 
 
-
-
-
+اشمئزاز
+مشمئز
+مقرف
 
 
 disheartening ضربة ii
@@ -12238,19 +12238,19 @@ disheartening ضربة iii
 disheartening ضربة iv
 disheartening ضربة v
 
-
-
-
+مخز
+محبط
+تفكك
 disintegration شعاع
 disintegration شعاع precast
 
-
-
-
+انفصال
+يكره
+يفكك
 dismantle درع
 dismantled درع
-
-
+يقطع الأوصال
+تقطيع
 dismembering جثة
 يُصرف
 يُصرف gargoyle
@@ -12259,7 +12259,7 @@ dismembering جثة
 يُصرف orphaned mammoth
 يُصرف حيوان أليف
 يُصرف رونة سلاح
-
+يترجل
 dismount دب
 
 
@@ -12274,12 +12274,12 @@ dismounting انفجار
 dismounting ضربة
 dismounting طلقة
 
-
-
+يضلل
+مشوش
 disorienting زئير
 disorienting صراخ
 disorienting سحق
-
+إرسال
 يُبطل
 تبديد 2
 تبديد blizzard
@@ -12299,18 +12299,18 @@ disorienting سحق
 تبديد فخ
 dispell دمسن
 
+تفريق
+يفرق
 
-
-
-
+متفرق
 
 dispersion قنبلة مرئي
 
 dispersion مرئي
-
+يزيح
 
 displaced طاقة
-
+إزاحة
 
 
 displacer وحش
@@ -12323,7 +12323,7 @@ displacer وحش spree هالة
 عرض transport globe
 عرض young ironjaw
 dispose من حارس
-
+يعطل سير
 disrupt مظلم conclave ritual
 disrupt بوابة
 disrupt سحر
@@ -12338,20 +12338,20 @@ disrupting ال قطعة أثرية
 
 disruption شعاع
 disruptor انفجار
-
-
-
+أطروحة
+يتبدد
+تبدد
 dissolve درع
 dissolve خام
 dissonance حقل
-
+مسافة
 
 distant لهب
 distillation إكمال
 
 
 distortion قنبلة
-
+يشتت
 distract شيطان صاروخ
 distract شياطين 2
 distract شياطين stationary
@@ -12360,7 +12360,7 @@ distract اختبار
 
 distract-o-matic 9000 - عظم مرئي
 distract-o-matic 9000 نظيف أعلى
-
+مشتت الذهن
 distracted بواسطة
 distracted يمين الآن
 
@@ -12368,7 +12368,7 @@ distracting عملة
 
 distracting طلقة
 distracting بصق
-
+تشتيت
 distraction مرئي
 distribute غنيمة
 
@@ -12424,12 +12424,12 @@ diving اكتساح
 
 divining مخطوطة تعويذة
 
-
-
-
-
-
-
+ألوهية
+قسمة
+انقسام
+طلاق
+دوخة
+دائخ
 
 dizzying haze تجميلي
 
@@ -12491,7 +12491,7 @@ docks راية neutral ينقر
 docks حارس نقطة tracker هالة
 طبيب
 
-
+فيلم وثائقي
 يتحاشى
 مراوغة للخلف
 مراوغة اندفاع
@@ -12533,15 +12533,15 @@ does هذا نقابة غارة
 doggie diving خوذة
 dogs hate لي
 dogs إلى location
+يفعل الآن
 
 
 
+دلفين
+يروض
 
 
-
-
-
-
+مهيمن
 dominant عقل
 
 dominate مخلوق
@@ -12549,7 +12549,7 @@ dominate شيطان
 dominate عظيم shark - triggered
 dominate عقل
 dominate عقل حماية
-
+مسيطر عليه
 dominated باندارين freedom رصيد
 dominating ضربة
 
@@ -12652,7 +12652,7 @@ door انفجار
 door نار
 
 
-
+شبيه
 doren قتل رصيد
 doren مرحلة shift
 dormus إمساك camels anim
@@ -12676,16 +12676,16 @@ dos و don'ts
 مزدوج-نصل lunge
 مزدوج-حافة thrash
 مزدوج-stitched woolen أكتاف
-
-
+شك
+مشكوك فيه
 doubting عقل
 douse brazier نيران
 douse أبدي لهب
 douse نار
 douse لهب
 douse roof نار
-
-
+مبلل
+غمر
 
 dousing لهب
 أسفل
@@ -12694,15 +12694,15 @@ dousing لهب
 أسفل إلى أرض
 أسفل إلى ال wire
 downhill منذ
-
-
-
-
+تنزيل
+جار التنزيل
+تقليص
+الطابق السفلي
 وقت التوقف
 downwind من altairus
 dowse أبدي لهب
-
-
+التنقيب عن الماء
+يغفو
 dozing هالة تأخير
 هجوم
 هجوم ملقي حرج ضرر bonus
@@ -12731,7 +12731,7 @@ draconic غضب
 درينائي survivor مصعوق
 درينائي tomb حارس تعويذة
 
-
+مسودة
 drag جسد
 drag لغم cart
 drag لغم cart فحص
@@ -12861,7 +12861,7 @@ dragonstrike سروال
 استنزاف ال ضعيف
 استنزاف عالم شجرة مرئي
 استنزاف عالم شجرة مرئي 2
-
+مستنزف الطاقة
 
 drained من قوة
 استنزاف ضربة
@@ -12902,10 +12902,10 @@ drakuru موت
 drakuru اختفاء blightblood
 drakuru تحويل
 drakuru's جمجمة صاروخ
+دراما
 
-
-
-
+درامي
+شرب
 draught من حرب
 سحب
 سحب قديم glyphs
@@ -13018,9 +13018,9 @@ dreamweave صدرية
 dreamwraps من ال نور
 
 
-
+غارق
 drenched في mojo
-
+فستان
 
 
 dressed إلى impress رصيد
@@ -13030,7 +13030,7 @@ dressed إلى قتل
 
 
 drifting vapors من ال ثلج lily
-
+مثقاب
 drill درع
 drill اندفاع
 
@@ -13067,14 +13067,14 @@ drill اندفاع
 يشرب قارورة
 يشرب ماء
 يشرب نبيذ
+الشرب
+
+مشروبات
 
 
 
 
-
-
-
-
+سائق
 driving رصيد
 
 
@@ -13132,9 +13132,9 @@ drone استفزاز
 إسقاط zanzil's إكسير
 إسقاط-إيقاف دوري
 يسقط
-
+قطيرة
 droplet من y'shaarj
-
+متسرب من الدراسة
 ساقط
 ساقط سلاح
 droppin قنابل
@@ -13147,7 +13147,7 @@ drostan تشغيل ظهور
 drowned gilnean روح طيران
 drowned شاشة تأثير
 drowned حالة
-
+غرق
 drowning موت
 drowning militia دمية
 drowning vehicle مخرج دمية
@@ -13195,7 +13195,7 @@ drunken جمجمة crack
 drunken sleeping ينام
 
 
-
+جاف
 
 
 
@@ -13205,27 +13205,27 @@ dual نصال
 
 dual wield 2h اختبار
 ducal's حصان تفعيل
-
+يا صاح
 due إلى
-
+مبارزة
 duel هالة فحص
 duel هالة فحص 01
 duel علم
 duel انتصار
-
+مبارز
 
 dull chitinous تركيز
 dull emberstone تركيز
 dull pyreshell تركيز
 dull rhyolite تركيز
 
-
+بليد
 
 
 dumb مؤخرة
 dumb لعنة
 
-
+أحمق تماما
 دمية
 دمية - lab
 دمية عدوان
@@ -13360,12 +13360,12 @@ dwarven فأس
 
 
 
-
+يتضاءل تدريجيا
 dyamite انفجار
 أحتضر
 أحتضر نفس
 أحتضر لعنة
-
+ديناميكي
 
 dynamite هالة
 dynamite انفجار
@@ -13375,7 +13375,7 @@ dynasty من فولاذ
 كل
 كل آخر
 eadric إنجاز
-
+متلهف
 نسر
 نسر مخلب
 نسر عين
@@ -13387,15 +13387,15 @@ eagle's صرخة
 eaglebane أساور
 أذن
 أذن-o-scope
-
+في وقت سابق
 مبكراً
 مبكر adoption قتل رصيد
 مبكر لعبة
 مبكر صباح غدا
 مبكر إظهار
 
-
-
+سماعات
+آذان
 أرض
 أرض شعاع
 أرض انفجار
@@ -13480,7 +13480,7 @@ earthguard relieved رصيد
 earthliving مرئي
 earthliving سلاح
 earthpeace درع صدري
-
+زلزال
 earthquake كاميرا shake
 
 earthquake تفعيل
@@ -13490,10 +13490,10 @@ earthshadow خاتم
 earthsoul حذاء
 أرضضربة
 
-
+أسهل
 easier said than منتهي
 easier said than منتهي phrase
-
+بسهولة
 شرق
 شرق frostwolf warmaster
 شرق جانب
@@ -13501,7 +13501,7 @@ easier said than منتهي phrase
 شرق survey إكمال
 شرق معبد arrival scene
 شرق معبد دخان قنبلة
-
+عيد الفصح
 easter lay noblegarden بيضة هالة
 eastern نار هالة
 
@@ -13539,8 +13539,8 @@ eastern نار هالة
 يأكل عبر شبكة
 يأكل trog
 يأكل2
-
-
+مأكول
+يأكل الآن
 
 
 
@@ -13572,7 +13572,7 @@ ebonsteel حزام buckle
 
 ebonweave قفازات
 ebonweave رداء
-
+كتاب إلكتروني
 
 echo انفجار
 echo من archimonde
@@ -13585,7 +13585,7 @@ echoes من ال past
 echoes من نور
 echoes من lordaeron
 echoes من memory
-
+مدوي
 echoing معركة يصرخ
 echoing زئير
 echoweb سم
@@ -13594,16 +13594,16 @@ eck عض
 
 eck بصق
 
-
+كسوف
 eclipse طاقة
 eclipse علامة
 eclipse يُعيد
 eclipse مرئي
 
-
-
-
-
+علم البيئة
+علم الاقتصاد
+اقتصاد
+نظام بيئي
 
 
 
@@ -13618,12 +13618,12 @@ eerie ضباب
 eerie جمجمة
 eerie smolderthorn صنم
 تأثير
-
+فعال
 effective فريق
-
-
+فوران
+كفاءة
 efficiency هو مفتاح
-
+كفء
 
 
 
@@ -13653,15 +13653,15 @@ effulgent بري jade
 بيضة yolk
 بيضة-splosive وابل
 
-
-
+خروج
+إيه
 ei مرحلة
 
 ثمانية
-
-
-
-
+ثمانية عشر
+الثامن
+ثمانون
+أي منهما
 either أو
 
 eject الجميع passengers
@@ -13689,7 +13689,7 @@ ejection تعويذة
 
 
 
-
+كوع
 elder تعويذة
 
 elder shu ضمادة مرئي
@@ -13720,7 +13720,7 @@ electrical تحميل زائد primer
 electrical صدمة
 electrical عاصفة
 electrical عاصفة pre-هدف
-
+مكهرب
 electrified سلاسل
 
 electrified أرض
@@ -13735,8 +13735,8 @@ electro-magnetic نبض
 electro-صدمة
 electro-صدمة therapy
 electro-ضربة
-
-
+يصعق بالكهرباء
+صعق كهربائي
 
 electromagnetic حاجز
 
@@ -13744,7 +13744,7 @@ electromagnetic حاجز
 electromagnetic نبض
 electromancer ju'le رصيد
 
-
+صدمة كهربائية
 electrostatic اندفاع
 
 
@@ -13845,11 +13845,11 @@ elementium إرهاب
 
 elements شريط
 elendilad استدعاء script
-
+فيل
 elevator ارتداد
-
+أحد عشر
 جني
-
+نخبة
 
 إكسير
 إكسير سيد
@@ -13951,26 +13951,26 @@ elune's response تأثير
 elune's ritual من حرب
 elune's لمس
 elune's سخط
-
+مراوغ
 elusive مشروب
 elusive مشروب تجميلي
 elusive قوة
-
+مراوغة
 elven device تفعيل ping
 
 elwynn غابة
 elwynn غابة ذئب
 
-
-
+بريد إلكتروني
+يحرر
 embalming سحابة
 embarrass له
 
-
+مخز ومحرج
 
 embarrassing يلعب
 embarrassing نفسك
-
+إحراج
 embedded نصل
 embedded رمح
 جمرة انفجار
@@ -14037,7 +14037,7 @@ embrace من ال shale عنكبوت
 embrace من ال عنكبوت
 embrace من ال twisting nether
 embrace من ال vampyr
-
+زمرد
 emerald acorn تأثير
 emerald حقيبة
 emerald وابل
@@ -14058,7 +14058,7 @@ emerald مطر
 
 
 
-
+يخرج
 emerge من ثلج
 emerge من ثلج - kun lai
 emerge حالة
@@ -14084,7 +14084,7 @@ emergency صاروخ pack
 emergency صاروخ-pack
 emergency صاروخ-pack xtreme
 emergency انتقال
-
+سمو
 
 emissary من يأس رصيد
 emissary من رعب رصيد
@@ -14114,12 +14114,12 @@ emissary من hate رصيد
 إيماءة تحدث exclamation
 إيماءة تحدث question
 إيماءة يعمل
-
+عاطفي
 emotional حاجز
 
+نبضة كهرومغناطيسية
 
-
-
+تعاطف
 empathy من حجر
 
 
@@ -14192,7 +14192,7 @@ emperor's قوة
 
 empyreal تركيز شعاع
 
-
+يمكن
 enable نصال cue
 enable caravan حدث
 
@@ -14205,10 +14205,10 @@ enable unit إطار
 enable vehicle قدرات
 enable وورغن altered شكل
 
+يحبس في قفص
 
 
-
-
+يغلف
 
 
 encase في amber
@@ -14611,10 +14611,10 @@ enchanter's قلنسوة
 مواجهة حدث
 مواجهة ظهور
 
-
+تشجيع
 encroaching weed buddy هالة
 
-
+مثقل
 encumbered تحذير
 نهاية
 نهاية ambush
@@ -14642,10 +14642,10 @@ endless غضب
 endless موجة
 endless أمواج
 endless سخط
-
+قدرة التحمل
 endurance من niuzao
 
-
+يتحمل
 endure ال تحول
 
 enduring إكسير من wisdom
@@ -14662,7 +14662,7 @@ enduring روح
 عدو تشغيل لك يسار
 عدو تشغيل لك يمين
 عدو spotted
-
+نشيط
 
 تنشيط
 تنشيط دم رونة
@@ -14733,18 +14733,18 @@ energizing سحق
 طاقة usage
 طاقة vortex
 طاقة
+يوهن
 
 
-
-
-
+يضعف جدا
+موهن
 enfeebling ضربة
 
 enforcers جاهز
-
+يشتبك
 engage في سوف
-
-
+مخطوب
+خطوبة
 engaging في ثلاثة
 
 engine نار
@@ -14753,14 +14753,14 @@ engine تشغيل نار
 
 هندسة
 هندسة specialization
-
+الإنجليزية
 english من فضلك
 
 
 
 engraved truesilver خاتم
 engulf في لهب
-
+مبتلع
 engulfed انفجار
 engulfed في لهب
 التهام ظلام
@@ -14788,7 +14788,7 @@ enhanced ذكاء
 enhanced قوة
 enhanced sunder درع
 enhancement شامان
-
+لغز
 
 
 
@@ -14797,16 +14797,16 @@ enigmatic بدائي diamond
 enigmatic ظلروح diamond
 
 
-
+يستمتع
 
 enjoying أحد بارد واحد
 
+يكبر
 
-
-
-
+مستنير
+تنوير
 enohar's متفجر سهم
-
+هائل
 enormous gyreworm حالة
 enormous gyreworm تحويل
 كافٍ
@@ -14841,17 +14841,17 @@ enormous gyreworm تحويل
 enriched lasher تجذير
 
 
-
+يستعبد
 enslave شيطان
 enslave gronn تجميلي
 
 enslaved روح سلبي
-
-
+يوقع في الفخ
+عالق في الفخ
 
 ensnaring فخ
 ensorcelled nerubian درع صدري
-
+يورط
 entangliing تجذير مرئي
 entangling قبضة
 entangling شبكة
@@ -14876,17 +14876,17 @@ entangling طلقة
 دخول2
 entering هالة
 entering ساحة معركة
-
-
-
-
+متحمس جدا
+مغر
+كامل
+يدفن
 entrails تحويل
 مدخل
-
-
+إيقاع
+محاصر في فخ
 
 entrapping roots استدعاء
-
+رائد أعمال
 entropic هالة
 
 entropius جسد
@@ -14897,14 +14897,14 @@ enveloping ظلام
 
 
 enveloping رياح
-
+يسمم
 envenomed خنجر رمي
 
 envenomed طلقة
-
+بيئة
 
 envoker's درع
-
+حسد
 
 
 eoin's برميل
@@ -14914,13 +14914,13 @@ ephemeral قوة
 ملحمي فشل
 ملحمي بنفسجي قميص flex
 ملحميدخول
+ذواق
 
 
 
+متساو
 
-
-
-
+مساواة
 
 يجهز
 تجهيز flamethrower
@@ -14929,7 +14929,7 @@ ephemeral قوة
 تجهيز سلاح
 يُجهز
 معدات
-
+يستأصل
 eranikus ال chained invisiibility
 eric's اندفاع
 eric's pocket جرعة
@@ -14947,7 +14947,7 @@ erunak's برق
 
 erunak's meatstick مرئي
 
-
+يثور
 erupting نار
 erupting لهب
 erupting جليد
@@ -14956,9 +14956,9 @@ erupting pool من غضب
 
 
 erupting ماء
-
+ثوران
 escalating قوة
-
+تصعيد
 يهرب
 يهرب artist
 يهرب مخالب
@@ -14982,8 +14982,8 @@ escorting ال أمير
 
 eskhandar's غضب
 
-
-
+خاصة
+الرياضات الإلكترونية
 espresso غبار
 
 جوهر flow
@@ -15021,12 +15021,12 @@ espresso غبار
 جوهر من wrathion
 جوهر من y'shaarj
 جوهر من yu'lon
+ضروري
+في الأساس
 
 
-
-
-
-
+وقت الوصول
+إلخ
 
 
 
@@ -15093,18 +15093,18 @@ eternium runed نصل
 ettin's فم
 etymidian مخرج دمية
 etymidian راكب مناعة
-
-
+نشوة
+أوروبا
 evacuee اختفاء
 
 evacuee reaches تنينآفة
 
-
+تبشير
 evanor's prison سلاسل
-
-
-
-
+يتبخر
+تبخر
+مراوغة الهجوم
+متهرب
 
 evasive هالة
 
@@ -15113,7 +15113,7 @@ evasive هالة
 
 
 
-
+مساء
 evening يحظر
 
 حدث
@@ -15126,7 +15126,7 @@ evening يحظر
 حدث success
 حدث مؤقت تعزيز
 
-
+في النهاية
 ever heard من thinking
 ever-محترق torch
 evergrove درويد تحويل crow
@@ -15174,7 +15174,7 @@ evidence علامة خفي
 شر هو أحد نقطة من view
 شر انتقال مرئي فقط
 شر twin
-
+ينزع الأحشاء
 eviscerate و envenom bonus ضرر
 eviscerate و envenom discount
 
@@ -15185,34 +15185,34 @@ eviscerator's قفازات
 
 
 
-
+استحضار
 مستحضر
 مستحضر فئة
-
+تطور
 ewer من jormungar دم
-
+دقيق جدا
 بالضبط
 بالضبط correct
 بالضبط يمين
 بالضبط ال نفس
 بالضبط ماذا أنا needed
-
+ممجد
 exalted هالة
 exalted هالة تأثير
 exalted shattered شمس offensive هالة
 exalted مع
-
+امتحان
 
 examine jade تمثال
-
-
+يفحص
+مثال
 exarch's سحر
 exceeded لي expectations
 exceeded ال hype
 
 excellent يعمل
 
-
+ما عدا
 exception إلى ال rule
 exceptional صحة
 exceptional مانا
@@ -15224,7 +15224,7 @@ exchange عنصر
 
 عذراً
 excuse لي من فضلك
-
+ينفذ
 execute forsaken سجين
 execute الانتظار العام reduced
 execute مرحلة
@@ -15233,23 +15233,23 @@ execute سجين
 
 execute ال plan
 
+إعدام
 
-
-
-
-
-
+جلاد
+منفذ الوصية
+تمرين
+زفير
 منهك
 منهك لكن مازال ذاهب
 منهك feeling
 منهك ram
+مرهق
 
 
-
-
-
-
-
+ينعش
+ابتهاج
+منفى
+يوجد
 مخرج
 مخرج deathmatch
 مخرج يساعد وضع
@@ -15272,16 +15272,16 @@ exodar valiant's راية
 
 exorcise أرواح
 exorcising manifestation من غضب
+طرد الأرواح
 
-
-
+طارد الأرواح
 
 
 expanded عقل
-
+توسعة
 expansive عقل
 expansive روح
-
+يتوقع
 expect ال unexpected
 expect ال الأسوأ
 expected لا أقل
@@ -15294,12 +15294,12 @@ expedition شعلة
 طرد miasma
 expelled فساد
 Prophet of the Flame Transform 02
-
+غال
 
 خبرة
 خبرة هو ال الأفضل teacher
 خبرة2
-
+ذو خبرة
 experienced guide اختفاء تفعيل
 experienced لاعبون
 
@@ -15386,11 +15386,11 @@ exploded سمكة
 انفجار رعد حجر
 
 explodo-rockets يسار
-
+استغلال
 exploit ضعف
 exploited ضعف
-
-
+يستغل
+مستكشف
 
 انفجار
 انفجار fade بعيد
@@ -15442,15 +15442,15 @@ expose razorthorn تجذير
 expose ذاتي
 
 expose ضعف
-
+مكشوف
 exposed قلب
 
 
 expunge سم
 
 
-
-
+يستنزف الدم
+استنزاف الدم
 
 extending لنا coverage - تخلٍ
 extending ال غارة
@@ -15458,13 +15458,13 @@ extermination شعاع
 
 external تهدئة
 
-
+يطفئ
 extinguish الجميع حياة
 extinguish نار
 extinguish نار attempt
 extinguish لهب
-
-
+إطفاء
+إضافي جدا
 extra action زر cover تعويذة
 extra ضرر إضعاف
 extra كبير خوذة sparkle
@@ -15479,12 +15479,12 @@ extract من ال afterlife
 extract زيت
 extract زيت تأثير
 
+لاصفي
+استثنائي
 
 
-
-
-
-
+استعراض ضخم
+متطرف
 extreme طبخ
 
 extreme hozen-fu تأثير
@@ -15605,7 +15605,7 @@ Corrupting Crash Targeting
 وجه2
 faceless يُعيد
 faceless تحول
-
+ضرب الجبين
 faces من doom
 facet من أبدية
 
@@ -15613,12 +15613,12 @@ facing توجيه
 facing توجيه شعاع
 
 facing wrong طريق
-
+فصيل
 faction تغيير
 
 
 
-
+حقائق
 
 fade درع
 fade خارج
@@ -15661,10 +15661,10 @@ fahrad's true شكل
 فشل تجربة
 فشل
 فشل مؤقت هالة
-
-
+إغماء
+يغمى عليه
 faintly-متوهج herb
-
+عادل
 fair و square
 fair كافٍ
 fair بعيد clip
@@ -15673,7 +15673,7 @@ fair نقطة
 
 fair تحذير
 
-
+مزيف
 fake دم spurt
 fake موت
 fake طلقة
@@ -15728,13 +15728,13 @@ falcon's استدعاء
 ساقط vase انفجار
 
 falls إيقاف
-
+خاطئ
 false ابدأ
 
-
-
-
-
+يتعثر
+عائلتي
+شهرة
+مألوف
 عائلة
 عائلة لعبة وقت
 عائلة نقابة
@@ -15752,7 +15752,7 @@ fanatic نصل
 fanatic نصل تأثير
 
 fanatical ضربة
-
+تعصب
 
 fancy أعلى قبعة
 fandral خالق هالة
@@ -15776,7 +15776,7 @@ fantasy كتاب
 بعيد sight طوطم
 بعيد متفوق
 بعيد-seeing عيون
-
+وداع
 fargo flintlocke مهمة خفي أحد
 fargo flintlocke مهمة خفي b
 زراعة
@@ -15803,9 +15803,9 @@ farming هذا زعيم
 سريع track
 سريع
 fastening سلسلة
-
+أسرع
 faster regrowth إلقاء
-
+سمين
 fat مؤخرة
 fat طويل-fat
 fat طويل-flop
@@ -15819,7 +15819,7 @@ fatal ضربة تفعيل
 fatal ضربة
 fatal ضربات
 fatal جرح
-
+وفاة
 
 fate من ال kor'thik
 fate من ال sra'thik
@@ -15829,11 +15829,11 @@ fate رونة من fleet أقدام
 fate رونة من nigh invincibility
 fate رونة من بدائي طاقة
 fate رونة من unsurpassed vigor
-
+أب
 father winter's مساعد
 father winter's مساعد unsummon
 
-
+تعب
 
 
 favor من ال kings
@@ -15894,13 +15894,13 @@ feathered غضب
 feathered ذهب earring
 
 feathered raptor ذراع
-
+خفيف كالريشة
 feathers من غضب
 feathery إعصار انفجار
 feathery تفجير
 
-
-
+خصوبة
+شبعان
 feeble جسد
 
 يُغذي
@@ -15934,13 +15934,13 @@ feeble جسد
 إطعام young
 يُغذيللخلف
 feedback نشاط عشوائي
-
+مغذي
 
 feeding هياج
 feeding صخرة falcon
 feeding ال وحش
 feeding ال brood
-
+يشعر
 feel أفضل
 feel ال حرق
 feel ال flavor
@@ -15954,7 +15954,7 @@ feeling جيد حول هذا واحد
 feeling laid للخلف
 feeling متعب
 feeling أسوأ
-
+يشعر ب
 
 feels like أمس
 أقدام
@@ -15963,7 +15963,7 @@ feels like أمس
 fei li حارس هالة
 feign و drown
 feign موت
-
+مصطنع
 
 
 
@@ -16131,7 +16131,7 @@ feline بركة
 
 
 
-
+سقط
 fell لعنة تأثير
 fell إيقاف
 
@@ -16194,7 +16194,7 @@ fengir's هالة
 متوحش vermling
 
 
-
+يخمر
 fern feeder صاروخ
 fern feeder صاروخ تأثير
 fern feeder مرئي
@@ -16202,11 +16202,11 @@ ferocious عض
 
 ferocious مخلب
 ferocious إغضاب
-
+شراسة
 fertile أرض
 
-
-
+سماد
+حماسة
 fester دم
 festered دم
 festering عض
@@ -16258,10 +16258,10 @@ fetid لحم pile مرئي
 fetish ربط
 fetish من hir'eek
 fetish شامان
-
+ثأر
 feugen سلسلة
 feugen tesla سلبي
-
+حمى
 fever عض
 feverbite اختفاء
 fevered دم
@@ -16384,10 +16384,10 @@ fieroclast وابل
 ناري web spin
 ناري أجنحة
 ناري سخط
-
+خمسة عشر
 fifteen طبقات
-
-
+الخامس
+خمسون
 
 fifty بالمئة
 يقاتل
@@ -16406,7 +16406,7 @@ fighting سمكة
 fighting معالج rescued هالة
 
 
-
+معارك صغيرة
 
 figment من doubt
 figments من longing
@@ -16441,8 +16441,8 @@ figurine - ruby أفعى
 figurine - truesilver خنزير بري
 
 figurine - twilight أفعى
-
-
+ملف
+فيليه
 filet من redgill
 
 fill 15 دائرة
@@ -16468,13 +16468,13 @@ fillet أعمى cavefish
 fillet عملاق catfish
 fillet من هياج
 fillet royal راهبسمكة
-
+حشوة
 filling برميل
 filling فارغ jar
 filling قارورة
 filling برميل
 filling marmot حفرة
-
+فيلم
 
 
 filthling سلبي
@@ -16497,10 +16497,10 @@ final مرحلة
 final وابل
 
 final سخط
-
+الختام
 finale إتمام مرحلة
 finale انفجار
-
+أخيرا
 finally منتهي لـ tonight
 finally ساقط
 
@@ -16553,7 +16553,7 @@ finding sylvanas رصيد
 إصبع
 إصبع من موت
 إصبع من موت coolup
-
+أصابع
 
 fingers من صقيع
 fingers من ال damned
@@ -16734,18 +16734,18 @@ fire's توهج
 نارإزهار
 نارصاعقة
 نارقنبلة
-
+نفث النار
 نارانفجار
 
-
+مفرقعات
 firefighting معدات
-
+يراعة
 نارشكل
 نارحارس
 
 firegut خوف عاصفة
 
-
+خرطوم الإطفاء
 Firelands Object Visual
 
 fireproof شبكة
@@ -16778,7 +16778,7 @@ fireworks انفجار
 
 firey يد
 firey صواريخ
-
+إطلاق النار
 firing حقل مدفع
 الأول
 إسعافات أولية
@@ -16813,7 +16813,7 @@ firing حقل مدفع
 سمكة snack
 سمكة tails
 سمكة رمي
-
+صياد سمك
 
 fisherman's قبعة حالة
 صيد
@@ -16824,9 +16824,9 @@ fisherman's قبعة حالة
 صيد poles
 صيد raft
 fishliver زيت
+مريب
 
-
-
+شق أرضي
 قبضة cleave
 قبضة من cho'gall
 قبضة من غضب range bonus
@@ -16837,8 +16837,8 @@ fishliver زيت
 قبضة سحق
 قبضة سلاح
 قبضة weapons
-
-
+عراك بالأيدي
+ملاكمة بالأيدي
 قبضات من غامض غضب
 قبضات من لهب
 قبضات من flurry
@@ -16848,7 +16848,7 @@ fishliver زيت
 قبضات من برق
 قبضات من حجر
 fitful حلم
-
+لياقة
 خمسة
 خمسة أربعة ثلاثة اثنان واحد
 خمسة يذهب
@@ -16857,9 +16857,9 @@ fitful حلم
 خمسة بالمئة يُمحى
 خمسة طبقات
 خمسة-طلقة
+يصلح
 
-
-
+يثبت على
 fixate غضب
 fixate شعاع تجميلي
 fixate شيطان خالق
@@ -16869,11 +16869,11 @@ fixate تشغيل برتقالي carrier
 fixate onhit سلبي
 fixate استهداف
 fixate تفعيل
-
+مثبت على
 fixated قفزة
 fixated غضب
 fixated غضب primer
-
+مصلح
 fixing ال issue
 fizzcrank parachute انتقال هدف
 fizzcrank pilot - gett إيقاف plane
@@ -16892,7 +16892,7 @@ fizzy طاقة يشرب
 علم مهمة
 علم wodin's mantid shanker
 flagged لـ لاعب ضد لاعب
-
+أعلام
 
 flail من go'rath
 flak وابل
@@ -16900,7 +16900,7 @@ flak وابل صدمة
 flak مدفع
 flak نار
 flak نار صدمة
-
+غير موثوق
 لهب
 لهب درع عدة
 لهب سهم
@@ -17129,10 +17129,10 @@ flameward مُفعّل
 flammable زيت
 flank ال زعيم
 flank لهم
+التفاف
 
 
-
-
+رفرفة
 شعلة
 شعلة gun
 شعلة أعلى
@@ -17201,12 +17201,12 @@ flashback شاشة تأثير
 قارورة من titanic قوة
 قارورة من winter's عض
 قارورة أعلى
-
-
+قوارير
+مسطح
 flat ضرر reduction
 flat spin حالة
 flattery سوف احصل أنت nowhere
-
+يطلق ريحا
 flawless aquatic معركة-حجر
 
 flawless معركة-حجر
@@ -17219,15 +17219,15 @@ flawless humanoid معركة-حجر
 flawless سحر معركة-حجر
 flawless mechanical معركة-حجر
 flawless غير ميت معركة-حجر
-
+يسلخ
 flayed حي
 flayed لحم
-
+سالخ
 
 
 
 fledgling colossus انتقال
-
+يفر
 flee قتال
 flee إلى ال ظلال
 
@@ -17251,12 +17251,12 @@ fleshbeast تحويل
 fleshwerks مرحلة
 fletcher's قفازات
 fletcher's قفازات من ال phoenix
-
+يستعرض
 flex التقاط
 flex غارة
 
-
-
+مرن
+يستعرض عضلاته
 
 flickering لهب
 flickering لهب
@@ -17276,7 +17276,7 @@ flickering لهب
 طيران إلى sholazar
 طيران إلى sholazar دوري
 طيران مرئي حالة
-
+يقذف
 fling نصل
 
 
@@ -17298,15 +17298,15 @@ flip إلى light's أمل
 
 
 flitterling غبار
-
-
+يطفو
+طافي
 floating موت
 
 floating روح
 floating vortex تأثير
-
+سرب
 flock استدعاء
-
+فيضان
 flood ال دردشة
 
 floor هو lava
@@ -17315,9 +17315,9 @@ floor مخطوطة
 
 flooz صدمة
 flooz مقاطعة
-
+فشل ذريع
 flour انفجار
-
+يزدهر
 flow من gratitude
 flow من knowledge
 flow من ال elements
@@ -17329,12 +17329,12 @@ flow من وقت
 زهرة قوة
 زهرة scaling
 زهرة shower
-
+زهور
 flowers من ال ميت
 
 fluid like ماء
 fluid مؤقت تعزيز
-
+سيولة
 fluorescent أخضر mechanostrider
 
 flurry فأس
@@ -17344,9 +17344,9 @@ flurry من مخالب
 flurry من قبضات
 flurry من أسنان
 flurry من xuen
-
+يشطف
 flute من ال ancients
-
+يرفرف
 
 
 
@@ -17450,16 +17450,16 @@ foaming غضب
 مركّز ضربات
 مركّز سوف
 مركّز سخط
-
+يركز
 ضباب
 ضباب من فساد
 ضباب من ال kualdir
 ضباب من وقت
-
+ضبابي
 folded شبح حديد
 
 
-
+يا جماعة
 يتبع
 اتبع لها
 اتبع له
@@ -17474,11 +17474,11 @@ folded شبح حديد
 اتبع لك gut
 يتبع
 
-
+متابعة
 following ذاك
 
 يتبععبر
-
+الخوف من الفوات
 طعام
 طعام كسر
 طعام تعزيز
@@ -17495,8 +17495,8 @@ fool's لعنة
 fool's ذهب
 
 
-
-
+قدم
+كرة القدم
 
 foothold هجوم song
 
@@ -17525,11 +17525,11 @@ footwraps من quenched نار
 لـ أنت
 لـ لك information
 لـ2
-
-
+يبحث عن الطعام
+صبر
 forbidden سحر
 forbidding بحر هالة
-
+نذير شؤم
 forbosi throws إلى tayemba
 قوة
 قوة و verve
@@ -17602,7 +17602,7 @@ forcecast استدعاء شامان
 forcecast استدعاء zepik
 forcecast switch إلى seat 3
 قوةيرمي trapcap
-
+إجباري
 
 forced فتح edict من temperance
 forced إلى choose
@@ -17639,7 +17639,7 @@ foreman's reinforced خوذة
 غابة step
 غابة sup
 
-
+إلى الأبد
 
 forge رصيد
 forge جمرة
@@ -17662,21 +17662,21 @@ forgemaster ظهور تجميلي
 forgemaster's فأس
 
 forgemaster's عصا
-
+ينسى
 forget حول it
 
-
+ينسى دائما
 forgewire فأس
-
+تشكيل المعادن
 forgive لي
-
-
+مسامحة
+نسيت
 forgotten هالة
 forgotten depths قنبلة
 forgotten hills استدعاء
 
 
-
+شوكة
 forked نصل مرئي
 forked نار-طلقة
 
@@ -17693,7 +17693,7 @@ forlorn spire كاميرا blackout
 شكل من rokkaram
 شكل من ال moonstalker
 formal أبيض قميص
-
+تشكيلة عسكرية
 formation grounds انتقال
 forming إطار من atiesh
 forming مجموعة
@@ -17707,7 +17707,7 @@ forsaken طاعون سحابة
 
 
 fort grookin حرب prep
-
+نقطة قوة
 fortification من shattrath
 
 fortified أسبوع
@@ -17722,9 +17722,9 @@ fortifying مشروب
 صلابة تفعيل
 
 
+لحسن الحظ
 
-
-
+أربعون
 للأمام
 للأمام thrust
 
@@ -17746,9 +17746,9 @@ fossilized فرخ
 قذر stream
 قذر سم
 قذر مياه
-
+قذارة
 foulstream طوطم
-
+وجد
 found عدو
 found هدف
 foundations من courage
@@ -17759,8 +17759,8 @@ fountain من skulls
 أربعة ساعة غارة
 أربعة قطعة bonus
 أربعة senses مشروب
-
-
+أربعة عشر
+الرابع
 ثعلب
 ثعلب عدة
 
@@ -17785,15 +17785,15 @@ fragmentation قنبلة
 fragrant هواء analysis
 
 frail روح
-
+هشاشة
 
 إطار
-
-
+فرنسا
+محموم
 
 frantic قفزة
 
-
+مهترئ
 freak خارج
 freakin' laser شعاع
 حرر
@@ -17841,7 +17841,7 @@ freakin' laser شعاع
 
 
 
-
+عامل مستقل
 freewind شجاع
 تجمد
 تجميد anim
@@ -17876,7 +17876,7 @@ freewind شجاع
 تجميد ريح
 تجميد رياح
 freezya انفجار
-
+فرنسي
 frenetic اندفاع
 هائج هجوم
 هائج bloodthirst
@@ -17916,22 +17916,22 @@ frenzyheart's غضب
 طازج lockout
 طازج pine scent
 طازج ابدأ
-
+طالب سنة أولى
 freya دمية
 freya دمية أزرق
 freya دمية أخضر
 freya دمية أصفر
 freya استدعاء صندوق
 freya's تعويذة
-
+الجمعة
 friday's ذراع من law
-
+مقلي
 صديق
 صديق أضف
 صديق من ال blackmaw
 صديق request sent
 صديق2
-
+ودود
 friendly التحالف spectators
 
 friendly نقابة
@@ -17939,9 +17939,9 @@ friendly الحشد spectators
 friendly npc defensive تعويذة
 
 أصدقاء
+ذعر
 
-
-
+يخيف
 
 
 frightened provincial جندي
@@ -17962,7 +17962,7 @@ frigid frostling infrigidate هالة
 frigid قبضة
 
 frill انفجار
-
+ضفدع
 
 
 frog يحب
@@ -17977,7 +17977,7 @@ frog يحب
 من2
 أمام
 أمام مدفع
-
+أمامي
 صقيع
 صقيع امتصاص
 صقيع درع
@@ -18173,7 +18173,7 @@ frostwoven سروال
 frostwoven رداء
 frostwoven أكتاف
 
-
+مثلج
 frosty طائر carpet
 
 frosty حالة
@@ -18226,11 +18226,11 @@ frozengore's ارتداد
 frs مهمة رصيد
 فاكهة
 فاكهة bowl
-
-
+محبط جدا
+مثير للإحباط
 frustratingly صعب
-
-
+إحباط
+يقلي
 frying pan ضربة
 لعنة
 ابتعد عني
@@ -18246,7 +18246,7 @@ fucked أعلى
 ملعون غادر لي alone
 ملعون غبي
 ملعون useless
-
+وقود
 fuel برميل
 fuel دبابة عدوان
 ممتلئ
@@ -18279,8 +18279,8 @@ fuel دبابة عدوان
 
 
 fully weaponized mechanical رفيق
-
-
+انفجار مدو
+تخبط
 fumper فخ
 
 ممتع
@@ -18301,7 +18301,7 @@ fungal انفجار
 fungal ضربة
 
 funky monkey مشروب
-
+مضحك
 funny كافٍ
 funny thing هو
 funny أنت mention
@@ -18337,7 +18337,7 @@ furnace نار b
 furnace نار c
 furnace نار مرئي
 furnace حجر
-
+فروي
 
 غضب
 غضب من al'akir
@@ -18371,7 +18371,7 @@ furnace حجر
 غضب محارب
 
 furyhammer's مناعة
-
+صمام
 fuse درع
 fuse درع توجيه
 fuse برق
@@ -18381,14 +18381,14 @@ fuse معدن
 fused درع
 
 
-
+اندماج
 fusion نواة
 fusion نواة trample
 fusion لكمة
 fusion شق
 fusion سرعة
 future تشغيل نار
-
+للعلم
 
 
 ga'trul مرحلة shift
@@ -18411,12 +18411,12 @@ gahz'rilla مسمار
 gahz'rilla مسمار ارتداد
 gahz'rilla مسمار هدف picker
 
-
+يكسب شيئا
 
 gain solar قوة
 gain whirlwind سلاح
 gaining سرعة
-
+مجرة
 galaxy دماغ
 
 gale قوة
@@ -18426,9 +18426,9 @@ gale ضربة
 gale ريح
 gale رياح
 gall's انفجار
-
-
-
+غليون
+معرض فني
+عدو سريع
 لعبة
 لعبة changer
 لعبة crashed
@@ -18458,12 +18458,12 @@ gamon سلسلة 2
 
 
 gan'jo's بعث
-
+عصابة
 يباغت
 يباغت فرقة
-
-
-
+تعرض للقتل
+قتل اللاعبين
+فجوة
 gap يقفز
 
 gaping جرح
@@ -18482,7 +18482,7 @@ gargoyle انفجار
 gargoyle شكل
 gargoyle بصق هالة
 gargoyle ضربة
-
+ثوم
 garok's معركة
 garr درع إضعاف
 
@@ -18493,7 +18493,7 @@ garrosh قفزة
 garrosh تحويل
 
 garrosh's zeppelin تشغيل نار
-
+خنق بالسلك
 garrote - إسكات
 
 
@@ -18510,7 +18510,7 @@ gaseous bloat حماية
 
 
 gasping لـ نفس
-
+منتفخ بالغاز
 
 gastric انفجار
 بوابة
@@ -18546,7 +18546,7 @@ gather warp chaser دم
 gather ماء
 gathered مشروب
 
-
+جامع
 
 
 
@@ -18564,10 +18564,10 @@ gathering ال غابة قلب
 قفازات من ال حديد برج
 قفازات من ال بحر
 قفازات من unbound devotion
-
+أعطى
 gavis greyshield رصيد
 
-
+مثلي
 gazban ماء شكل
 تحديق
 تحديق من occu'thar
@@ -18576,7 +18576,7 @@ gazban ماء شكل
 تحديق من ال أسود أمير
 الانتظار العام
 gdkp يركض
-
+الناتج المحلي
 معدات
 معدات فحص
 معدات icon
@@ -18605,7 +18605,7 @@ geist جدار يمشي
 جوهرة perfection
 جوهرة studded band
 جوهرة-studded جلد حزام
-
+قطع الأحجار الكريمة
 
 gemmed و مسحور
 gemmed نحاس قفازات
@@ -18615,26 +18615,26 @@ gemmed نحاس قفازات
 general دردشة
 
 
-
+يولد
 generate غضب
-
-
+عام وشائع
+التكوين
 
 
 
 genn greymane وورغن تحويل
 
-
+نوع فني
 
 
 gentleman قتل رصيد
-
+حقيقي
 genuinely ممتع
 
-
+جغرافيا
 geosynchronous عالم spinner
-
-
+ألماني
+ألمانيا
 احصل
 احصل أحد قبضة
 احصل أحد hogtied razormane
@@ -18680,7 +18680,7 @@ geosynchronous عالم spinner
 احصل مع ال مرات
 احصل wrecked
 احصل لك رأس خارج
-
+يحصل
 
 getting حول مع ال shado-pan
 getting أفضل
@@ -18738,9 +18738,9 @@ ghastly زئير
 شبح-forged legplates
 شبح-forged أكتاف
 ghostbusters شعاع
-
+تجاهلني
 شبحشكل
-
+الاختفاء المفاجئ
 شبحي
 شبحي backfire
 شبحي مخلب
@@ -18792,7 +18792,7 @@ giantmaim أساور
 
 giantstalker أحد
 
-
+هيا يا حصان
 
 gidwin's سلاح زيت
 giest رمي
@@ -18825,7 +18825,7 @@ giest رمي
 هدية من ال xavian
 هدية من twilight
 هدية turn-في
-
+جيجابت
 gigantic ضربة
 
 gigantic خوذة sparkle
@@ -18845,17 +18845,17 @@ gilneas بطل
 gilneas استدعاء سيد هالة
 
 ginseng شاي
-
+زرافة
 giraffe شكل
 
 
 girdle من insight
 girdle من ruination
 girdle من ال فجر
+فتاة
 
-
-
-
+صديقة
+فتيات
 giselda تحويل dnd
 
 يعطي
@@ -18898,11 +18898,11 @@ giselda تحويل dnd
 يعطي صيف scorchling incense
 يعطي ماء دلو
 يعطي2
-
+معطى
 given يمين ينقر instruction
 given ذاك
 
-
+إعطاء
 giving أحد يد
 
 gizlock's دمية
@@ -18929,8 +18929,8 @@ gjalerbron سجين روح relay
 جليدي صدرية
 جليدي waistband
 جليدي wrists
-
-
+يجمد
+نهر جليدي
 
 glad إلى يكون للخلف
 glad إلى يساعد
@@ -18948,7 +18948,7 @@ glaive رمي
 
 توهج
 توهج من ال tribunal
-
+زجاج
 glass صيد bobber
 glass يختبئ
 
@@ -18981,7 +18981,7 @@ global thermonuclear حرب
 
 
 glopgut rescue مرحلة
-
+مجيد
 
 glory من ال ancestors
 glory من ال jouster
@@ -19501,14 +19501,14 @@ glutinous سم
 رمز من zen طيران
 رمز من zen meditation
 رمز من zen posture
-
+مدير اللعبة
 
 
 gnarl's bough دمية
 
-
+صرير الأسنان
 gnashing أسنان
-
+يقضم
 gnaw عظم
 
 
@@ -19605,9 +19605,9 @@ gnomish x-شعاع specs
 يذهب غرب
 يذهب2
 
+ماعز
 
-
-
+خرافي
 gob فرقة شعلة
 gob فرقة سيد heartbeat
 gob فرقة سيد استدعاء
@@ -19661,10 +19661,10 @@ gob فرقة تعويذة override
 غوبلن nurse شفاء تعويذة
 
 
+إلهة
 
 
-
-
+يلا يلا
 ذاهب
 ذاهب غائب
 ذاهب backwards
@@ -19686,9 +19686,9 @@ gob فرقة تعويذة override
 ذهب farming
 ذهب ميدالية
 ذهب2
+ذهبي
 
-
-
+غولف
 
 
 جيد
@@ -19730,7 +19730,7 @@ gob فرقة تعويذة override
 مع السلامة2
 
 gorefiend's قبضة
-
+غوريلا
 حصل
 حصل أحد idea
 حصل buffed
@@ -19741,13 +19741,13 @@ gorefiend's قبضة
 حصل sidetracked
 حصل يعمل في ال صباح
 حصل أنت
-
+أمسكتك
 
 gotta يركض
 gotta يعمل غدا
 
-
-
+المعدل
+جي بي إس
 إمساك
 إمساك شيء إلى يأكل
 إمساك ال chance
@@ -19755,22 +19755,22 @@ grabbing أحد يشرب
 grabbing طعام
 
 
+خريج
 
 
+الجد
+الجدة
+جدتي
+جدي
 
-
-
-
-
-
-
+عنب
 رسومات
-
-
+عشب
+ممتن
 تهانينا
 
 graveyard يركض
-
+الجاذبية
 
 gray تحليل
 
@@ -19792,12 +19792,12 @@ gray تحليل
 أخضر
 أخضر نار هو سيء
 أخضر علم
-
+تحيات طيبة
 رمادي
 يؤذي
-
-
-
+إزعاج اللاعبين
+خطير جدا
+شواية
 
 grind لـ ساعات
 grind pays إيقاف
@@ -19821,8 +19821,8 @@ grinding ذهب
 grow من it
 grow أعلى
 
-
-
+انقلع
+يجب أن أذهب
 حارس
 حارس درويد
 حارس من قديم kings
@@ -19855,31 +19855,31 @@ guess ماذا
 نقابة vote
 نقابة website
 نقابة2
+عضو النقابة
+زميل النقابة
 
-
-
-
+ذنب
 
 
 
 
 
 guys نحن can يفعل هذا
-
-
+صالة رياضية
+جمباز
 تهانينا
 
 حبيبي
-
-
+موطن
+هاكر
 كان
 كان أحد feeling
 كان أحد جيد حلم
 كان أحد nightmare
 كان لا
-
-
-
+هاها
+هاهاها
+هاهاهاها
 
 شعر
 نصف
@@ -19887,15 +19887,15 @@ guys نحن can يفعل هذا
 نصف صحة
 نصف مانا
 halfway هناك
-
+الهالوين
 halls من برق
 halls من حجر
 
 
 hammer من justice
 hammer من سخط
-
-
+هامستر
+وتر الركبة
 يد
 يد في يد
 يد من freedom
@@ -19904,10 +19904,10 @@ hammer من سخط
 يد من sacrifice
 يد من salvation
 يد son
-
+مقبض
 
 handle ال adds
-
+أيدي
 hang في هناك
 hang في هناك phrase
 hang تشغيل
@@ -19935,16 +19935,16 @@ hang تشغيل
 صعب مرات
 صعب يعمل pays إيقاف
 صعب2
-
+متشدد
 
 hardcore نقابة
 hardcore لاعب
+أصعب
+بالكاد يذكر
 
 
-
-
-
-
+ضار
+قاسي
 لديه
 لديه لا حياة
 لديه لا
@@ -19956,10 +19956,10 @@ hardcore لاعب
 
 hate هذا لعبة
 
-
+مكروه
 
 hating هذا
-
+يطارد كالشبح
 يملك
 يملك أحد جيد يوم
 يملك أحد جيد واحد
@@ -19972,9 +19972,9 @@ hating هذا
 يملك2
 havent cleared هذا room
 havent played في years
-
+امتلاك
 having ممتع
-
+صقر
 هو
 هو believes
 هو brings
@@ -20030,12 +20030,12 @@ having ممتع
 رأس
 رأس و أكتاف فوق
 رأس إلى رأس
-
+صداع
 heading هناك الآن
-
+سماعات رأس
 heads أعلى
 heads أعلى information
-
+سماعة مع ميكروفون
 علاج
 اعلجني
 شفاء فوق وقت
@@ -20044,7 +20044,7 @@ heads أعلى information
 شفاء نفسك
 يعالج
 يعالج
-
+شفي
 معالج
 معالج مات
 معالج needed
@@ -20065,12 +20065,12 @@ heads أعلى information
 صحة
 صحةحجر
 healthstone الآن
-
+صحي
 
 أسمع
 أسمع لي خارج
 أسمع2
-
+سمع
 قلب
 قلب و روح
 قلب هجوم
@@ -20081,8 +20081,8 @@ healthstone الآن
 
 heat موجة
 ثقيل
-
-
+هيهي
+إرث عائلي
 heirloom معدات
 
 جهنم
@@ -20102,17 +20102,17 @@ heirloom معدات
 يساعد نفسك إلى طعام
 يساعد2
 يساعد3
-
+ساعد
 helpful كـ دائماً
+يساعد الآن
 
-
-
+لذلك
 
 لها
 
 جمع أعشاب
-
-
+عشاب
+أعشاب
 
 هنا
 هنا إلى يساعد
@@ -20133,12 +20133,12 @@ here's ال thing
 بطولي غارة
 بطولي scenario
 بطولي ضربة
-
+بطولة شجاعة
 heroism الآن
 
+نفسها
 
-
-
+تعويذة لعنة
 
 يا
 يا الجميع
@@ -20150,8 +20150,8 @@ heroism الآن
 أهلا
 أهلا صديق
 
-
-
+سبات
+مخفي
 hidden جوهرة
 يختبئ
 يختبئ خلف ال pillar
@@ -20166,17 +20166,17 @@ hidden جوهرة
 عالٍ pop
 عالٍ مهارة
 عالٍ طبقات
+بصراحة
 
-
-
-
-
-
+طريق سريع
+هيهيهي
+المشي لمسافات
+مضحك جدا
 
 
 له
-
-
+نفسه
+تلميح
 
 
 له
@@ -20197,11 +20197,11 @@ hidden جوهرة
 إصابة
 ضربات إغلاق إلى home
 ضربات different
-
-
-
-
-
+همم
+هممم
+هوكي
+مجرفة
+كلام فارغ
 إمساك
 إمساك هجوم
 إمساك لا شيء للخلف
@@ -20214,8 +20214,8 @@ hidden جوهرة
 إمساك لك نار
 إمساك لك position
 إمساك2
-
-
+يمسك
+عطلة
 holiday ساحة معركة
 
 مقدس
@@ -20231,52 +20231,52 @@ holiday ساحة معركة
 مقدس خرا
 مقدس صدمة
 مقدس سخط
+منزل
+حنين للوطن
+واجب منزلي
+صديقي العزيز
+الرفاق
+
+بصدق
 
 
-
-
-
-
-
-
-
-
+شهر العسل
 شرف
 شرف قتل
 شرف نقاط
 شرف رمي الحجر
 
-
+متشرف
 honored مع
 أمل
 أمل لـ ال الأفضل
-
-
+تمنى
+متفائل
 أملأقل
-
-
+آمال
+أمل زائف
 الحشد
 الحشد أو التحالف
 الحشد لاعب
-
+أفق
 horn من شتاء
-
-
+شهواني
+مروع
 
 
 حصان
 حصان2
-
-
-
+مستشفى
+نزل شبابي
+معاد
 حار
 حار وردي
 حار2
+فندق
 
-
-
+إصلاح عاجل
 hotfix قادم
-
+اختصار لوحة المفاتيح
 ساعة
 ساعة طويل قائمة انتظار
 ساعات
@@ -20328,24 +20328,24 @@ how's ال weather
 
 كيف2
 كيف3
-
+مرحبا يا صاح
 
 عواء من إرهاب
 howling انفجار
 
 
-
+عناق
 ضخم
-
+هاه
 
 بشري
 بشري مهملات
-
-
+متواضع
+رطب
 مئة
 hundreds من ساعات
 hungering بارد
-
+جائع
 hungry الآن
 hunt لهم أسفل
 صياد
@@ -20357,16 +20357,16 @@ hunter's علامة
 hurry أعلى
 
 
+مجروح
+يؤلمني
+يؤلم
 
-
-
-
-
+اشرب الماء
 hymn من أمل
-
-
+ضجة
+متحمس للغاية
 hyped أعلى
-
+فرضية
 أنا
 أنا agree
 أنا تقريباً forgot
@@ -20728,21 +20728,21 @@ i've كان هناك
 جليد في لهم veins
 جليد lance
 جليد فخ
-
+كتلة جليد
 icebound صلابة
 
 
-
+أيقوني
 icy لمس
 
 
 id rather لا
-
+لا يهمني
 
 identify ال problem
-
+لا يهمني أبدا
 أحمق
-
+لا أعرف
 إذا
 إذا أنت اسأل لي
 إذا أنت insist
@@ -20755,38 +20755,38 @@ identify ال problem
 يتجاهل لاعب
 يتجاهل ذاك
 يتجاهل ال adds
-
+إن لم تخني الذاكرة
 
 ill يفعل it غدا
-
-
-
+غير قانوني
+غير منطقي
+مستوى العتاد
 
 im أحتضر
 im بخير مع ذاك
 im لا متعب
 
+قوي جدا
+برأيي المتواضع
+غير ناضج
 
-
-
-
-
-
-
+هجرة
+يضرم النار
+خالد
 محصن
-
+في رأيي
 
 impending انتصار
 
 
 important نقطة
 
-
-
-
+مستحيل
+مثير للإعجاب
+يحسن
 improved دنس presence
 improving لي مهارات
-
+يرتجل
 improvise أحد plan
 improvise adapt فوقيأتي
 في
@@ -20831,109 +20831,109 @@ improvise adapt فوقيأتي
 في لك position
 في2
 في3
-
+قادمون
 incanter's تعويذة
-
-
-
-
+يشل الحركة
+تجسد
+عازب قسرا
+يحرق تماما
 
 قادم
 قادم أعداء
 incomparably أفضل
+زيادة
+لا يصدق
+لا يمكن الدفاع عنه
+مستقل
 
-
-
-
-
-
-
-
-
+نيلي
+في الداخل
+عدم المساواة
+لا يغتفر
 عدوى
 inferno انفجار
+تضخم
 
 
 
-
-
+حبر
 حانة
 inner نار
 inner سوف
-
+إنعاش المانا
 innervate لي
 
 insane grind لـ it
 insane يلعب
 نقش
-
-
+حشرة
+غير آمن
 
 inside خارج
 inside ال دائرة
 inside ال زنزانة
 inspect لي
-
+ملهم
 insta قتل
-
+أقساط
 حالة
 حالة ممتلئ
 حالة لا يُعيد
 حالة يُعيد
-
+الزنزانات
 فوري
 فوري إلقاء
 فوري classic
-
-
+بدلا من
+تأمين
 ذكاء
+مكثف
+
+تفاعل
+
+مثير للاهتمام
 
 
+استراحة
 
-
-
-
-
-
-
-
+إنترنت
 internet هو للخلف
 internet went أسفل
 يقاطع
 مقاطعة دوران
 مقاطعة ال إلقاء
-
-
-
-
+تقاطع
+يتدخل
+ترهيب
+الموت عمدا
 داخل
 inv لي
 invalid نقطة
-
-
+استثمار
+لا يقهر
 خفاء
-
+غير مرئي
 يدعو
 يدعو لي إلى نقابة
 يدعو sent
 يدعو إلى مجموعة
-
+مدعو
 invited إلى نقابة
 invites ذاهب خارج
+ابتهال
 
 
-
-
+في الحياة الواقعية
 irl صديق
 
 
 حديد
 حديد qon
 
-
+من سخرية القدر
 ironically فظيع
-
-
+سخرية
+مزعج جدا
 هو
 هو أي أحد هناك
 هو كل شيء حسناً
@@ -21008,53 +21008,53 @@ it's حسناً
 
 
 it's لك decision
-
-
+إيطالي
+إيطاليا
 عنصر
 عنصر مستوى
 عناصر
-
+ـه
 its أحد surprise
 its أحد tie
 its أحد ترقية
 its لا أحد ترقية
 its لا صاروخ science
+بحد ذاته
+عاج
+لكمة سريعة
 
-
-
-
-
+سترة
 jade غابة
 
 jaw ساقط
+جاز
+غيور
+غيرة
 
-
-
-
-
+وغد
 jerk إيقاف
 صناعة مجوهرات
-
+صائغ
 
 
 ji-kun أجنحة
 
 
 
-
+هرولة
 انضم
 انضم لنا discord
 انضم لنا نقابة
 انضم voice
 
 joining جديد نقابة
+ينضم
+نكتة
+يمزح
 
-
-
-
-
-
-
+رحلة
+فرح
+عصا التحكم
 
 
 يقفز
@@ -21093,13 +21093,13 @@ jumping عبر ال بوابة
 فقط3
 
 justice نقاط
-
+مبرر
 justify ذاك
 
 
+بوم
 
-
-
+كارما
 
 
 
@@ -21156,7 +21156,7 @@ kids هؤلاء أيام
 قتل spree
 قتل قمامة
 
-
+لطيف القلب
 kind من
 kind من أحد كبير deal
 kind من سيء
@@ -21164,19 +21164,19 @@ kind من جيد
 
 ملك
 
-
+قبلة
 kiss لي مؤخرة
-
+مطبخ
 يجر
 يجر it
 يجر ال أضف
 يجر ال adds
 يجر لهم
+السحب والجري
 
-
-
-
-
+ركبة
+يركع
+عرف
 
 فارس
 knock it إيقاف
@@ -21187,7 +21187,7 @@ knocked للخلف
 يعرف
 يعرف هذا يقاتل
 يعرف2
-
+معرفة
 
 
 
@@ -21210,11 +21210,11 @@ knocked للخلف
 
 بحيرة
 
-
+مصباح
 
 
 language حاجز
-
+حاسوب محمول
 كبير
 larger than حياة
 الأخير
@@ -21241,22 +21241,22 @@ larger than حياة
 لاحقاً2
 
 
-
+يضحك
 laugh خارج loud
 laughing خارج loud
 
 lava انفجار
 
-
-
+خزامى
+قانون
 lay تشغيل hands
-
-
+توقف مؤقت
+كسول
 lazy مؤخرة
-
+يقود
 قائد
-
-
+ورقة شجر
+دوري
 قفزة من faith
 يتعلم
 يتعلم من it
@@ -21264,14 +21264,14 @@ lazy مؤخرة
 يتعلم ال لعبة
 يتعلم إلى خسارة
 يتعلم2
-
+تعلم
 learned لي lesson
-
+التعلم
 learning خبرة
 learning يركض
 
 جلد
-
+دباغ
 دباغة
 غادر
 غادر مجموعة
@@ -21282,12 +21282,12 @@ learning يركض
 غادر لا شيء تشغيل ال table
 غادر مجموعة و rejoin
 غادر2
-
-
+تارك اللعبة
+يغادر
 
 leaving مجموعة
 leaving مجموعة الآن
-
+محاضرة
 شفط
 يسار
 يسار لي قديم نقابة
@@ -21306,8 +21306,8 @@ leaving مجموعة الآن
 
 سيقان
 
-
-
+يقرض
+طول
 أقل
 أقل هو أكثر
 أقل تعويذة
@@ -21355,13 +21355,13 @@ lets يذهب مجدداً
 مستوى cap
 يرتقي
 leveling أحد مهنة
-
+يطفو في الهواء
 أبحث عن مجموعة
 أبحث عن أعضاء
-
+مكتبة عامة
 library كتاب
 
-
+كذبة
 lie أسفل
 حياة
 حياة و موت
@@ -21391,34 +21391,34 @@ lie أسفل
 
 like لـ example
 like أنا said
+أحب
+على الأرجح
 
 
+ليمون أخضر
+حد
 
-
-
-
-
-
+خط
 line من sight
-
+رابط
 
 link it في دردشة
 
 أسد
-
-
+شفة
+شفاه
 يسمع
 يسمع إلى لي
 يسمع إلى ال strategy
 يسمع أعلى
 listening إلى music
 
-
-
-
+حرفيا
+أدب
+صغير جدا
 little عاهرة
 little بواسطة little
-
+يعيش
 live و يتعلم
 live و let live
 live في ال لحظة
@@ -21426,33 +21426,33 @@ live في ال لحظة
 live مع it
 
 
-
+عاش
 lived أعلى إلى ال hype
-
-
+حيوات
+معيشة
 living قنبلة
 living في أحد fantasy
 living rent حرر
 
 living تحت أحد صخرة
-
+سحلية
 أموت من الضحك
+ههههه
 
-
-
-
+تحميل
+جار التحميل
 loading في
 loading شاشة
-
+قرض
 
 
 local طعام
 
 
-
+قفل
 lock استدعاء
 locked خارج من حالة
-
+حظر مؤقت
 سجل
 سجل صيد
 سجل في
@@ -21463,19 +21463,19 @@ logging إيقاف
 logging تشغيل
 logging تشغيل قريباً
 logging خارج
-
-
-
+منطقي
+تسجيل الدخول
+تسجيل الخروج
 
 هههه
 هههه2
+لول
 
-
-
+لندن
 lone ذئب
 lone ذئب strategy
 
-
+وحيد جدا
 طويل
 طويل إلقاء
 طويل يوم في يعمل
@@ -21491,7 +21491,7 @@ lone ذئب strategy
 ينظر خارج
 ينظر ال آخر طريق
 ينظر2
-
+نظر
 
 looking لـ أحد نقابة
 looking لـ مجموعة
@@ -21510,7 +21510,7 @@ looks جيد من هنا
 غنيمة ال زعيم
 غنيمة verbing
 غنيمة2
-
+نهب
 los سحب
 يخسر
 خسارة عدوان
@@ -21531,7 +21531,7 @@ los سحب
 ضائع لي flow
 ضائع لي يتدرب من thought
 ضائع track
-
+صاخب
 loud و مسح
 
 يحب
@@ -21540,8 +21540,8 @@ loud و مسح
 يحب هذا لعبة
 يحب2
 
-
-
+جميل جدا
+يعشق
 loving هذا
 منخفض
 منخفض دم pressure
@@ -21561,17 +21561,17 @@ loving هذا
 منخفض2
 lower فئة
 
+سرا
 
+لحسن حظنا
+محظوظ
+أمتعة
 
-
-
-
-
-
-
-
+غداء
+رئتان
+شهوة
 lynx اندفاع
-
+كلمات الأغنية
 مرزبة
 
 ماكرو
@@ -21588,14 +21588,14 @@ made لي laugh
 ساحر فئة
 ساحر طعام
 ساحر بوابة
-
+أرجواني
 سحر
 سحر مناعة
-
-
-
+سحري
+بديع
+بريد
 mail لي
-
+صندوق البريد
 رئيسي
 رئيسي account
 رئيسي argument
@@ -21608,7 +21608,7 @@ mail لي
 رئيسي تخصص
 الدرع الرئيسي
 رئيسي-يد
-
+يحافظ على
 صيانة
 
 
@@ -21626,15 +21626,15 @@ makes لا sense
 
 makes sense الآن
 makes أنت يفكر
-
+صنع شيء
 making أحد comeback
 making أحد بوابة
 making طعام
 
 
 
-
-
+يغضب
+غاضب جدا
 
 رجل
 رجل أعلى
@@ -21646,7 +21646,7 @@ making طعام
 مانا
 
 mandatory يحظر
-
+يشوه
 
 كثير
 كثير2
@@ -21660,10 +21660,10 @@ marked لـ موت
 
 marking أهداف
 marksmanship صياد
+كستنائي
+متزوج
 
-
-
-
+عجيب
 قناع
 mass تبديد
 
@@ -21675,24 +21675,24 @@ mass تعويذة انعكاس
 سيد
 سيد looter
 سيد من ghouls
-
+أساتذة
 إتقان
 إتقان إحصائية
-
+مباراة
 
 رياضيات
 mathematically أفضل
-
+غير لامع
 matter من fact
 
 تمزيق
 أقصى instances
 أقصى مستوى
 maxed خارج professions
-
+يعظم
 
 maximum طبقات
-
+قد
 may أنا
 ربما
 ربما لاحقاً
@@ -21706,19 +21706,19 @@ may أنا
 لي neither
 لي أيضاً
 لي2
-
-
-
-
-
+مرج
+وجبة
+يقصد
+ذو معنى
+في هذه الأثناء
 لحم
 
 mechanic قادم
 mechanical مهارة
 ميدالية
-
-
-
+دواء
+تأمل ذهني
+يلتقي
 meet في مدخل
 meet في ال زعيم
 meet في ال زنزانة
@@ -21726,18 +21726,18 @@ meet في ال مدخل
 meet هنا غدا
 meet في ال وسط
 
-
+اجتماع
 meeting حجر
+يقابل
 
-
-
-
-
+خادم ضخم
+مم
+كآبة
 قتال قريب
 التحام هجوم
 عضو
 أعضاء
-
+ميم
 mend حيوان أليف
 mental كسرأسفل
 mental صلابة
@@ -21751,21 +21751,21 @@ mental ملاحظة
 
 رسالة
 رسالة received
-
+فوضوي
 messy يركض
-
+التقى
 ميتا
 ميتا changed
 ميتا التقاط
 معدن
 معدن music
 
-
+ميتافيرس
 عداد
-
+المكسيك
 mic فحص
-
-
+ميكروفون
+متوسط المستوى
 mid يقاتل
 mid لعبة
 
@@ -21773,20 +21773,20 @@ mid لعبة
 وسط فئة
 وسط أرض
 وسط من story
-
-
+منتصف الليل
+امتحان منتصف الفصل
 قوة
 قوة كـ بئر
 قوة كـ بئر keep ذاهب
 قوة كـ بئر حاول
 قوة يعمل الآن
 جبار ضرب
-
-
+هجرة الطيور
+معتدل
 miles أفضل
 miles أسوأ
 حليب
-
+من جيل الألفية
 مليون
 
 عقل
@@ -21800,92 +21800,92 @@ miles أسوأ
 عقل إذا أنا انضم
 عقل sear
 عقل مسمار
-
+ألاعيب ذهنية
 لغم
+عامل منجم
 
-
-
+يصغر
 minimum عنصر مستوى
 
 تعدين
 تابع
 دقيقة
 دقائق
+معجزة
+مرآة
 
+سوء تواصل
 
-
-
-
-
+تضليل
 misdirection تشغيل ال دبابة
-
-
+بائس
+قرأ خطأ
 يخطئ
 يخطئ ال boat
 يخطئ ال قديم أيام
-
+فوت
 
 missed هذا لعبة
-
-
+يخطئ الهدف
+مفقود
 missing ال غابة لـ ال trees
 مهمة accomplished
 مهمة briefing
 مهمة إكمال
 مهمة فشل
-
-
+خطأ إملائي
+غلطة
 
 
 mists من pandaria
 mistweaver راهب
-
-
+سوء فهم
+أسيء فهمه
 تخفيف
 
 
-
-
-
-
+لعبة جماعية عبر الإنترنت
+وحش في اللعبة
+موبا
+جوال
 
 mobile إصلاح
 
+التعديل
+معتدل القوة
+إشراف
 
 
-
-
-
-
+يعدل
 
 mogu رونة
 
 molten نواة
-
+ماما
 لحظة
 لحظة من إسكات
 لحظة من ال سنة
-
+زخم
 momentum هو ours
-
+الاثنين
 مال
 مال2
 
 راهب
 راهب فئة
 
-
+قرد
 
 شهر
+أشهر
 
-
-
+مزاج
 قمر
 قمر علامة
 قمرنار
 
 moonkin شكل
-
+معنويات
 أكثر
 أكثر هو أكثر
 أكثر أو أقل
@@ -21895,21 +21895,21 @@ moonkin شكل
 صباح2
 غبي
 mortal ضربة
-
-
-
+رهن عقاري
+موسكو
+مسجد
 معظم
 معظم من ال وقت
 معظم valuable لاعب
-
+أم
 
 
 ابن العاهرة
-
+متحفز
 مطية
 مطية collected
 جبل
-
+حداد
 فأرة
 فأرة animal
 فم
@@ -21932,11 +21932,11 @@ mortal ضربة
 تحرك إلى position
 تحرك إلى ال علامة
 تحرك2
+انتقل
 
 
 
-
-
+فيلم سينمائي
 متحرك
 متحرك للأمام
 متحرك تشغيل
@@ -21953,21 +21953,21 @@ ms قبل os
 كثير أسوأ than
 
 multi-طلقة
+متعدد اللاعبين
+تعدد المهام
 
+عضلة
 
-
-
-
-
+متحف
 
 
 must لا
 
 يُصمت
 يُصمت ال music
-
-
-
+مكتوم
+يمثل بالجثة
+أفضل لاعب
 mvp من ال ليل
 لي
 غلطتي
@@ -21997,7 +21997,7 @@ mystery كتاب
 
 
 nail biting إنهاء
-
+ساذج
 
 اسم
 اسم تغيير
@@ -22005,29 +22005,29 @@ nail biting إنهاء
 
 
 narrow يهرب
+بغيض
 
-
-
-
+طبيعي
+بشكل طبيعي
 طبيعة
 طبيعة calls
 طبيعة reserve
 
-
-
+غثيان
+بحرية
 
 
 قريب
 قريب ال زعيم
 قريب2
 
-
+تقريبا كليا
 
 nearly spat لي يشرب
-
-
+ضروري جدا
+رقبة
 قلادة
-
+نخري
 necrotic طاعون
 يحتاج
 يحتاج أحد ضمادة
@@ -22070,29 +22070,29 @@ necrotic طاعون
 يحتاج اثنان هجوم
 يحتاج ماء
 يحتاج2
-
-
-
+كان مطلوبا
+يحتاج إلى
+إبرة
 needlessly صعب
 
 
 
 
+جار
+ولا أي منهما
 
-
-
-
+ابن الأخ
 تضعيف
 تضعيف قادم
 تضعيف it
 nerves من فولاذ
 
-
+عش
 شبكة
+نتفليكس
 
 
-
-
+محايد
 أبداً
 أبداً كان
 أبداً عدد لنا خارج
@@ -22125,7 +22125,7 @@ nerves من فولاذ
 جديد سنة
 جديد york
 جديد2
-
+مولود جديد
 التالي
 التالي attempt سوف يكون ال واحد
 التالي زعيم
@@ -22135,8 +22135,8 @@ nerves من فولاذ
 التالي topic
 التالي أسبوع
 التالي weekend
-
-
+رمز غير قابل للاستبدال
+بصراحة لن أكذب
 حلو
 حلو دردشة
 حلو community
@@ -22150,7 +22150,7 @@ nerves من فولاذ
 حلو يعمل
 حلو2
 nicely منتهي
-
+ابنة الأخ
 ليل
 ليل و يوم
 جني الليل
@@ -22158,14 +22158,14 @@ nicely منتهي
 ليل shift
 ليل2
 
-
+مطارد الليل
 nighty ليل
 تسعة
+تسعة عشر
+تسعون
 
-
-
-
-
+نينتندو
+التاسع
 
 
 لا
@@ -22228,27 +22228,27 @@ nobody's ممتاز
 
 node قادم
 
+ضوضائي
 
-
-
-
+غير خيالي
+غير ربحي
 نوب
 نوب2
 مبتدئون
-
-
-
-
+نودلز
+الظهر
+لا أبدا
+ولا
 عادي
 عادي زنزانة
 عادي وضع
 عادي غارة
-
+شخص عادي
 شمال
 شمال جانب
 
 أنف
-
+حنين
 nostalgia ضرب صعب
 لا
 لا أحد كبير deal
@@ -22327,46 +22327,46 @@ nostalgia ضرب صعب
 لا yet
 لا2
 ملاحظة إلى ذاتي
-
+تمت الملاحظة
 لا شيء
 لا شيء هو بخير
 لا شيء إلى يفعل
 لا شيء2
-
-
-
+إشعار
+يغذي
+رواية
 الآن
 الآن أو أبداً
 الآن ذاك أنت mention it
 الآن2
-
+لا مكان
 لا مشكلة
-
-
+شخصية غير لاعبة
+مبتدئ
 nuclear طاقة
 nuke ال adds
 nuke لهم
-
+رقم
 
 number واحد
 number اثنان
 لا يهم
-
+اعتراض
 هدف
 هدف achieved
 هدف
 objectively أفضل
+يمحو
+ممحو
+غافل
+عفا عليه الزمن
+عقبة
+واضح
 
-
-
-
-
-
-
-
+من الواضح
 obviously نعم
 محيط
-
+أخطبوط
 odd واحد خارج
 
 من
@@ -22380,20 +22380,20 @@ odd واحد خارج
 إيقاف ال beaten ممر
 إيقاف ال سجل
 إيقاف-يد
+مستاء
+مسيء
 
-
-
-
+اليد الثانوية
 
 ضابط
 ضابط دردشة
 ضابط drama
 offline لـ أحد while
-
+تسلل
 كثيراً
 كثيراً2
 og لاعب
-
+أوه
 oh يأتي تشغيل
 
 oh رجل
@@ -22423,7 +22423,7 @@ oh نعم
 قديم مدرسة
 قديم2
 
-
+زيتون
 
 يا إلهي
 
@@ -22510,8 +22510,8 @@ oh نعم
 واحد thing في أحد وقت
 واحد trick
 واحد-handed
-
-
+المرء نفسه
+بصل
 online صديق
 online في أحد bit
 online الآن
@@ -22524,7 +22524,7 @@ online متى أنا احصل home
 فقط نفسك إلى blame
 فقط2
 
-
+نفدت المانا
 
 مبالغ في قوته
 مبالغ في قوته شخصية
@@ -22537,15 +22537,15 @@ online متى أنا احصل home
 فتح عالم لاعب ضد لاعب
 فتح لك عيون
 يفتح
-
+فتح
 فتح أحد بوابة
 
 operation إكمال
-
+فرصة سانحة
 
 optimal دوران
-
-
+متفائل جدا
+يحسن الأداء
 optimize لك وقت
 خيار
 optional زعيم
@@ -22560,20 +22560,20 @@ optional زعيم
 أورك
 
 ordering طعام
-
+عادي جدا
 
 organic طعام
-
+ينظم
 
 
 آخر
+وإلا
 
 
-
-
+آخ
 لنا
 
-
+أنفسنا
 خارج
 خارج و خارج
 خارج في ال عالم
@@ -22589,17 +22589,17 @@ organic طعام
 خارج من لهم league
 خارج من وقت
 خارج من لمس
-
-
+تفش
+نتيجة
 
 
 
 outlaw خفية
 outmaneuver لهم
 outnumber لهم
-
-
-
+تفوق عليه
+مخرجات
+شنيع
 
 
 outside ال دائرة
@@ -22615,60 +22615,60 @@ outsmart لهم
 فوق لي ميت جسد
 فوق ال أعلى
 فوق هناك
-
+إجمالا
 فوقيرمي
 فوقيأتي
 علاج زائد
-
+مبالغ في الترويج له
 
 فوققوة
-
-
-
-
-
+قوي أكثر من اللازم
+مبالغ في تقديره
+رفض الاعتراض
+نمت أكثر من اللازم
+التفكير الزائد
 فوقوقت
 overtime يعمل
 
-
+ساحق
 overwhelming قوة
 
-
+بومة
 
 own لك mistakes
-
+مملوك
 pack من wolves
 
 
 
+صفحة
 
 
 
 
+مؤلم
 
-
-
-
-
-
+مسكن ألم
+طلاء
+رفيق قديم
 بالادين
 بالادين فئة
-
+شاحب
 
 باندارين
 
-
+ذعر شديد
 panic هجوم
 بنطال
-
-
-
-
-
-
-
-
-
+ورق
+شلل
+علاقة أحادية
+عفوا
+باريس
+حديقة عامة
+موقف سيارات
+برلمان
+ببغاء
 يتفادى
 درء
 تحليل
@@ -22676,7 +22676,7 @@ panic هجوم
 جزء
 جزء و parcel
 جزء وقت
-
+شريك
 مجموعة
 مجموعة دردشة
 أتجاهل
@@ -22684,10 +22684,10 @@ passed تجربة
 passing ال إضعاف
 سلبي
 سلبي حلية
-
-
+جواز سفر
+كلمة المرور
 past لك prime
-
+معكرونة
 pat قادم
 تحديث
 تحديث إسقاط
@@ -22699,88 +22699,88 @@ pat قادم
 مثير للشفقة
 patience هو أحد virtue
 patience pays إيقاف
-
+صبور
 دورية
 دورية هنا
+يا شباب
+نمط
+إيقاف مؤقت
 
-
-
-
-
+يدفع
 
 pay إلى فوز
 
 
 
-
+يدفع دائما
 
 pea دماغ
 سلام
 سلام و quiet
 سلام خارج
-
-
+سلمي
+ذروة
 peak محتوى
 
 peak من ال لعبة كان
 peaked أيضاً مبكر
 peaking يمين الآن
-
-
+لؤلؤة
+فلاح
 peel لـ لي
 peel ال محارب
-
-
-
+قلم
+عقوبة
+كفارة
 pending يدعو
 اختراق
+بطريق
+ناس
 
 
 
-
-
-
+فلفل
 بالمئة عدد
 ممتاز
 ممتاز timing
 
+يؤدي
+أداء
 
+فترة
 
-
-
-
-
+إذن
 perpetual مهارة issue
 شخص
 personal الأفضل
 personal تهدئة
 personal غنيمة
 شخصحليف
-
-
-
-
+إعلانات شخصية
+منحرف
+متشائم
+وباء
 حيوان أليف
 حيوان أليف collected
 حيوان أليف sacrifice
-
+صيدلية
 مرحلة
 مرحلة واحد
 مرحلة ثلاثة
 مرحلة اثنان
-
-
-
-
+دكتوراه
+فيو
+فلسفة
+عنقاء
 
 phone استدعاء
 
 
 photo إنهاء
-
+معدل بالفوتوشوب
 
 physical مناعة
-
+فيزياء
 التقاط
 التقاط و choose
 التقاط lock
@@ -22789,19 +22789,19 @@ physical مناعة
 التقاط أعلى ال علم
 
 
-
+اختيارات
 قطعة
 قطعة من cake
 قطعة من مهملات
 قطعة من خرا
-
+يخترق
 خنزير
-
+بيلاتس
 pillar من صقيع
-
-
+وسادة
+طيار
 pinch لي
-
+البنج
 ping هو عالٍ
 ping هو منخفض
 
@@ -22811,17 +22811,17 @@ ping هو منخفض
 piss إيقاف
 
 
+بيتزا
 
-
-
-
+تحديد المستوى
+أماكن
 طاعون شفط
 طاعون ضربة
 
 
 plan فشل
-
-
+طائرة ركاب
+كوكب
 
 درع
 
@@ -22836,12 +22836,12 @@ platform يقفز
 يلعب دبابة
 يلعب ال trump بطاقة
 يلعب2
-
+لعب
 played عبر ال pressure
 لاعب
 لاعب من ال match
 لاعبون
-
+يلعب الآن
 playing الجميع يوم
 
 playing قذر
@@ -22850,11 +22850,11 @@ playing لي alt
 playing إيقاف ميتا
 playing إلى improve
 playing إلى فوز
+قائمة تشغيل
+مباراة إقصائية
 
-
-
-
-
+بلايستيشن
+لطيف وممتع
 pleasantly مندهش
 من فضلك
 من فضلك يساعد
@@ -22863,7 +22863,7 @@ pleasantly مندهش
 من فضلك2
 من فضلك3
 pleased إلى meet أنت
-
+من العامة
 
 plenty من وقت
 
@@ -22875,7 +22875,7 @@ plus اثنان مفتاح
 رجاءً
 pm لي
 pocket التقاط
-
+قصيدة
 
 
 
@@ -22883,15 +22883,15 @@ pocket التقاط
 نقطة من لا return
 سم
 مسموم
+رمح طويل
 
-
-
+مؤدب
 political مجموعة
 
-
-
+تلوث
+متعدد العلاقات
 تحويل
-
+فقير
 
 
 pop تهدئة
@@ -22900,39 +22900,39 @@ pop متفجرات
 pop مناعة
 
 
-
+انفجر
 popping في سحب
-
+هراء محض
 
 population هو ميت
 population هو عالٍ
 population هو منخفض
 
-
+لحم خنزير
 port إلى
 
 بوابة
 بوابة إلى
 portals هم أعلى
 
-
-
-
-
-
+البرتغالية
+موضع
+إيجابي التفكير
+ممكن
+من المحتمل
 
 post ذاك
 
 بطاطس
-
+إمكانات
 جرعة
 جرعة تشغيل سحب
 جرعة
-
+جرعات سحرية
 كيس
 pour واحد خارج
-
-
+فقر مدقع
+باو
 قوة
 قوة له
 قوة infusion
@@ -22948,12 +22948,12 @@ pour واحد خارج
 
 practically أفضل
 
-
+ممارسة
 practice makes ممتاز
 practice أكثر
 practice يركض
 
-
+يصلي
 
 prayer من شفاء
 prayer من mending
@@ -22963,49 +22963,49 @@ prayer من mending
 
 predict لهم تحرك
 
-
+يفضل
 prefer لا إلى
+حمل
 
 
-
-
-
-
+ممتاز الفئة
+طلب مسبق
+تحضير
 
 prepare لـ anything
 prepare لـ ال الأسوأ
-
-
+الجزء السابق
+وصفة طبية
 presence من عقل
-
-
+حاضر
+عرض تقديمي
 
 
 
 press ال advantage
 press ال زر
 pretend أنت didnt يرى ذاك
-
+جميل نوعا ما
 pretty سيء
 pretty جيد
 
-
-
+فريسة
+سعر
 
 كاهن
 كاهن فئة
 بدائي elementalist
 
 
-
+بدائي
 
 أمير
-
-
+أميرة
+مدير المدرسة
 prio تشغيل معالج
 prio تشغيل دبابة
 prior إلى
-
+يعطي الأولوية
 prioritize معركة إحياء تشغيل
 أولوية
 أولوية هدف
@@ -23014,19 +23014,19 @@ prioritize معركة إحياء تشغيل
 محترف
 محترف لاعب
 محترف2
-
+على الأرجح جدا
 
 
 نشاط عشوائي
 proceed مع caution
 
-
-
+تسويف
+مسوف
 
 
 مهنة
-
-
+أستاذ
+تقدم ملحوظ
 progress لا perfection
 تقدم
 تقدم قتل
@@ -23035,27 +23035,27 @@ progress لا perfection
 تقدم فريق
 
 
-
-
-
+تمت ترقيته
+ترقية
+إثبات
 
 
 props إلى أنت
 pros و cons
-
+بطل القصة
 حماية
 حماية بالادين
 حماية محارب
-
-
+بروتين
+فخور
 proud من أنت
 
 
 provided ذاك
 
+يتجول متربصا
 
-
-
+علم النفس
 pug يركض
 يسحب
 سحب كبير
@@ -23072,15 +23072,15 @@ pug يركض
 سحب أسفل ال فريق
 سحب في
 سحب لك weight
-
-
+تمارين العقلة
+يسحق ضربا
 pumped أعلى
 punching فوق weight
 
-
-
-
-
+عقاب
+نقي
+المطهر
+تطهير
 purge ال تعزيز
 بنفسجي
 بنفسجي تحليل
@@ -23088,7 +23088,7 @@ purge ال تعزيز
 دفع و سحب
 دفع عبر
 دفع عبر ال pain
-
+تمارين الضغط
 
 يضع
 يضع أسفل
@@ -23101,23 +23101,23 @@ purge ال تعزيز
 
 puts things في context
 puts things في perspective
-
+لاعب ضد البيئة
 لاعب ضد لاعب
 لاعب ضد لاعب gaming
 لاعب ضد لاعب قوة
-
-
+انفجار ناري
+مرتجف
 
 quality فوق quantity
-
+ربع
 quarter صحة
-
+ربع النهائي
 ملكة
 مهمة
 مهمة إكمال
 مهمة فشل
 مهمة giver
-
+أداء المهام
 
 
 مهام
@@ -23127,7 +23127,7 @@ quarter صحة
 قائمة انتظار وقت
 قائمة انتظار مرات
 queued لـ خادم
-
+طوابير
 
 quick و قذر
 quick كسر
@@ -23142,15 +23142,15 @@ quit ال لعبة
 quit ال لعبة لـ الآن
 تماماً
 تماماً صعب
-
-
+كنانة
+أرنب
 race تغيير
-
+متطرف الفكر
 غضب
 مغادرة غاضباً
 غضب quitting
 غضب
-
+خرج غاضبا
 هائج
 هائج scrub
 غارة
@@ -23175,21 +23175,21 @@ race تغيير
 غارة2
 مطر
 مطر من نار
-
-
-
+قوس قزح
+تمطر
+ممطر
 raise أحد glass
 raise حليف
 raise ميت
 raise في salary
 raise ال ميت
-
+مدمة
 
 rally تشغيل لي
 
 rallying صرخة
 ram usage عالٍ
-
+ركض
 random ساحة معركة
 
 
@@ -23198,25 +23198,25 @@ random ساحة معركة
 رتبة
 رتبة أسفل
 رتبة أعلى
-
+راب
 rapid نار
-
+مغني راب
 نادر
 نادر مطية
-
+نادرا
 
 rated ساحة معركة
-
+بالأحرى
 rather لا
 تقييم
-
+نسبة
 ratio صعب
 
+تلقى ردودا أكثر
+غراب أسود
 
-
-
-
-
+يتفاعل
+ردة فعل
 reaction وقت
 يقرأ
 يقرأ بين ال lines
@@ -23227,14 +23227,14 @@ reaction وقت
 يقرأ لهم
 يقرأ2
 يقرأ3
-
+قراءة
 
 جاهز
 جاهز فحص
 جاهز إلى يذهب
 جاهز إلى غارة
 جاهز متى أنت هم
-
+حقيقي فعلا
 real حياة stuff
 real تحدث
 reality فحص
@@ -23245,91 +23245,91 @@ reality فحص
 مملكة
 مملكة رتبة
 
-
-
-
+معقول
+ولادة جديدة
+إعادة تشغيل
 
 rebuilding ال نقابة
+إيصال
+يستلم
 
+استلم
+يستلم الآن
 
-
-
-
-
-
-
-
-
-
-
+فسحة
+ركود اقتصادي
+وصفة
+متهور
+إعادة الاتصال
+جار إعادة الاتصال
 سجل
 
 إعادة عد
-
-
+يتعافى
+تعاف
 مجند
-
+توظيف لاعبين
 recruiting لـ نقابة
 recruiting لاعبون
 
-
-
+يستعيد صحته
+إعادة التدوير
 أحمر
 أحمر aka
 أحمر علم
+خلاص روحي
 
+يقلل
+بكرة
 
-
-
-
-
+إعادة صياغة
 reforming ال مجموعة
 
+منتعش
+استرداد المال
+يرفض
 
+يتجدد
 
-
-
-
-
-
-
+إعادة التجمع
+إعادة النمو
 reinvite لي
-
+تجديد الشباب
 محطم
 
+يمكن الارتباط به
 
 
 
-
-
+يسترخي
 relax و يلعب
-
+مسترخ
 relaxed لعبة
-
+مريح للأعصاب
 إطلاق
 إطلاق و يركض
 إطلاق و يركض للخلف
 releasing روح
 
 
-
-
-
-
-
+مرتاح البال
+إعادة الدخول
+جار إعادة الدخول
+متردد
+إعادة إنتاج
 
 remember إلى
 remember متى
-
-
+تذكر
+يتذكر دائما
 remind لي لاحقاً
 reminds لي من
 remorseless شتاء
-
+عن بعد
 remote يعمل
 removed من نقابة
-
-
+يمزق اللحم
+يجدد
 renewable طاقة
 
 
@@ -23343,23 +23343,23 @@ rent حرر
 يُصلح
 
 repairs هنا
-
+يستبدل
 
 إبلاغ
 إبلاغ له
 إبلاغ paper
 تم الإبلاغ
 repositioning زعيم
+سمعة
 
-
-
+متطلب أساسي
 requirements إلى انضم
 rerolled إلى
-
+إعادة إنشاء الشخصية
 إحياء
 إحياء لي
 إحياء لي من فضلك
-
+بحث
 
 
 يُعيد
@@ -23372,49 +23372,49 @@ rerolled إلى
 إعادة ضبط
 
 مرونة
-
+يقاوم
 دقة
 resolve ال conflict
 يظهر من جديد
+يعاود الظهور
+تغيير التخصص
+جار تغيير التخصص
+
+يرد
+مسؤول
 
 
-
-
-
-
-
-
-
-
-
-
+إعادة البدء
+جار إعادة البدء
+مطعم
+يستريح
 resto درويد
 resto شامان
 يُجدد
 يُجدد تشغيل طعام
-
+نتيجة نهائية
 
 يبعث
 بعث لي
 بعث
 
 
-
+تقاعد
 
 retribution بالادين
-
+عودة
 
 return ال علم
 
 returned إلى ال لعبة
 returning لاعب
-
-
-
+إعادة تغريد
+انتقام
+موقر
 revered مع
-
+مراجعة
 reviewing ذاك يُمحى
-
+إحياء جديد
 يُحيي
 إحياء حيوان أليف
 مكافأة
@@ -23423,12 +23423,12 @@ reviewing ذاك يُمحى
 إحياء لي
 rezzing في order
 
-
+غني
 
 
 
 ركوب
-
+مزور
 يمين
 يمين خلف أنت
 يمين بجانب أنت
@@ -23440,17 +23440,17 @@ rezzing في order
 يمين جانب
 يمين turn
 يمين2
-
+صقيع أبيض
 خاتم
-
+رحمه الله
 rip إيقاف
 rip ال bandaid إيقاف
-
+تيار ساحب
 rise و سقوط
 rising شمس يطرد
-
+محفوف بالمخاطر
 نهر
-
+الحياة الواقعية
 
 
 عشوائية
@@ -23460,7 +23460,7 @@ rising شمس يطرد
 طريق trip
 طريق2
 رداء
-
+روبوتات
 صخرة
 صخرة music
 أتقلب ضحكاً
@@ -23469,7 +23469,7 @@ rising شمس يطرد
 roger ذاك
 خفية
 خفية فئة
-
+دور
 رمي الحجر
 rolling تشغيل ال floor
 
@@ -23478,12 +23478,12 @@ rolling تشغيل ال floor
 تثبيت
 تجذير it
 تجذير ال adds
+متجذر
 
-
-
+قائمة الفريق
 roster زعيم
 
-
+يدور
 
 
 
@@ -23501,10 +23501,10 @@ rotating خارج
 
 
 
+لعبة تقمص أدوار
 
-
-
-
+ياقوت أحمر
+وقح
 أطلال
 
 rules هم rules
@@ -23533,7 +23533,7 @@ rumor لديه it
 runic فساد
 
 runic قوة
-
+ركض مستمر
 running في 144 إطار في الثانية
 running في 60 إطار في الثانية
 running it تشغيل multiple characters
@@ -23542,11 +23542,11 @@ running خارج من وقت
 running إلى ال جسد
 runny أنف
 
-
+تمزق
 rushing jade ريح
 rushing إلى أقصى مستوى
-
-
+روسيا
+روسي
 rusty اليوم
 
 
@@ -23556,7 +23556,7 @@ rusty اليوم
 مقدس درع
 حزين
 حزين2
-
+سرج
 
 
 
@@ -23565,16 +23565,16 @@ safe الآن
 safe سحب
 safety في numbers
 
+قال
 
-
-
+راتب
 
 ملح
-
+مالح المزاج
 salty لاعب
 
-
-
+تحيات حارة
+تحية عسكرية
 
 نفس
 نفس كـ دائماً
@@ -23586,21 +23586,21 @@ salty لاعب
 نفس حالة كـ أنت
 نفس قديم
 نفس strat كـ قبل
-
+عقوبة دولية
 رمل
+يخفي مستواه
+صندوق رمل
+شطيرة
+متفائل بشدة
 
 
+نسغ
 
+ياقوت أزرق
+جلس
+راض
 
-
-
-
-
-
-
-
-
-
+السبت
 همجي defense
 همجي زئير
 ينقذ
@@ -23616,7 +23616,7 @@ saved إلى ال غارة
 saving تهدئة
 saving أعلى لـ pc
 
-
+رأى
 saw ذاك قادم
 يقول
 يقول أهلا
@@ -23624,21 +23624,21 @@ saw ذاك قادم
 يقول شيء
 يقول ذاك مجدداً
 يقول2
-
+قول مأثور
 
 says في google translate
+توسيع النطاق
 
-
-
+فاضح
 
 خائف
-
+قرمزي فاتح
 
 scatter طلقة
+سيناريو
 
 
-
-
+منحة دراسية
 
 مدرسة
 مدرسة band
@@ -23647,9 +23647,9 @@ scatter طلقة
 مدرسة سنة
 sci-fi كتاب
 
-
-
-
+يحرق السطح
+نتيجة المباراة
+عقرب
 scourge ضربة
 
 
@@ -23657,11 +23657,11 @@ scourge ضربة
 شاشة
 شاشةطلقة
 
-
-
+مباراة تدريبية
+نص برمجي
 لفافة
 
-
+مبتدئ ضعيف
 
 بحر
 
@@ -23670,9 +23670,9 @@ seal من righteousness
 seal من truth
 
 
+يبحث
 
-
-
+موسم
 
 
 ثانية
@@ -23688,7 +23688,7 @@ seal من truth
 ثانية وقت
 ثانية ريح
 الثاني
-
+ثانوي
 
 secret سلاح
 secrets من ال empire
@@ -23704,45 +23704,45 @@ secrets من ال empire
 يرى أنت غدا
 يرى2
 
-
+يرى الآن
 seeing ال كبير picture
 
 
 seen هذا يعمل قبل
 
-
+يغلي غضبا
 seize ال لحظة
 
 ذاتي employed
 ذاتي-conscious
-
+صورة سيلفي
 يبيع
 يبيع price
 يبيع2
 للبيع
 للبيع تشغيل مزاد
 للبيع runs
-
-
-
+فصل دراسي
+نصف النهائي
+يرسل
 send يساعد
 send لي أحد رسالة
 send لي أحد يهمس
 
 
 
+جار الإرسال
 
 
+يرسل دائما
+كبير السن
+حساس
 
-
-
-
-
-
+أرسل
 sent إلى ال ظل مملكة
-
-
-
+جزء تال
+مسلسل
+جاد
 
 أفعى sting
 
@@ -23761,9 +23761,9 @@ servers أسفل
 إعداد
 
 سبعة
-
-
-
+سبعة عشر
+السابع
+سبعون
 seventy خمسة بالمئة
 
 
@@ -23789,18 +23789,18 @@ sha من violence
 ظلشكل
 ظلغضب
 ظلقمر valley
-
+خطوة الظل
 
 shall نحن
-
+ضحل
 شامان
 شامان فئة
 
-
+وقح بلا خجل
 
 
 share هذا
-
+قرش
 شرموطة
 حاد
 shattrath مدينة
@@ -23824,16 +23824,16 @@ shattrath مدينة
 قميص
 خرا
 خرا happens
-
+سيئ جدا
 صدمة
 
-
+صادم
 صدمةموجة
-
+أحذية
 
 يطلق
 
-
+تسوق
 
 قصير
 قصير distance
@@ -23850,22 +23850,22 @@ shortcut إلى success
 يجب نحن keep ذاهب
 يجب نحن يأخذ أحد كسر
 يجب نحن حاول مجدداً
-
+كتف
 كتفية
 
-
+لا ينبغي
 يصرخ
 إظهار
 إظهار أعلى تشغيل وقت
 إظهار2
-
-
-
+أظهر
+يعرض
+يمزق قطعا
 shrine من سبعة stars
 shrine من اثنان moons
-
+يتقلص
 shroud من concealment
-
+هز الكتفين
 shuriken رمي
 shut ال أمام door
 shut ال لعنة أعلى
@@ -23877,9 +23877,9 @@ shut لك فم
 جانب مهمة
 جانب2
 siege من orgrimmar
-
-
-
+تنهيدة
+مشاهدة المعالم
+سيغما
 
 
 sign أعلى
@@ -23890,9 +23890,9 @@ significantly أفضل
 significantly أسوأ
 إسكات
 إسكات له
-
+أسكت
 silencing طلقة
-
+صامت
 
 فضة
 فضة color
@@ -23907,44 +23907,44 @@ silverpine غابة
 محاكاة result
 محاكاة نفسك
 
+محاكي
+مشابه
 
+متذلل
+التذلل
 
-
-
-
-
-
+في آن واحد
 منذ
 منذ classic
 منذ ال beginning
 منذ vanilla
 
-
-
-
+يغني
+مغني
+لاعب فردي
 sinister ضربة
+أختي
+أخت
 
 
 
-
-
-
+يجلس
 sit أسفل
-
-
+يجلس دائما
+جالس
 sitting خارج
 
-
+تمارين البطن
 ستة
+ستة عشر
+السادس
+ستون
 
 
-
-
-
-
+التزلج على اللوح
 هيكل عظمي
-
-
+مريب جدا
+التزلج
 مهارة
 مهارة ceiling
 مهارة diff
@@ -23953,13 +23953,13 @@ sitting خارج
 مهارة issue كـ دائماً
 مهارة issue لـ real
 مهارة issue نعم
-
+ماهر جدا
 مهارات
 جلد
-
+سالخ الجلود
 سلخ
-
-
+نحيف جدا
+يتخطى
 skip كل شيء
 skip إذا possible
 skip ال قمامة
@@ -23980,14 +23980,14 @@ skip قمامة هنا
 ينام متى youre ميت
 
 
-
+نام
 slept بئر
 slice و dice
 slide إلى dms
 slide إلى لي dms
 slightly أفضل
 slightly أسوأ
-
+رشيق القوام
 slipped لي عقل
 
 إبطاء
@@ -24000,8 +24000,8 @@ slipped لي عقل
 إبطاء it
 بطيء
 بطيء
-
-
+أبطئ
+أبطأ
 ببطء
 ببطء2
 
@@ -24014,31 +24014,31 @@ slipped لي عقل
 smart مؤخرة
 
 تحطيم
-
-
-
+هز الرأس
+ابتسامة
+يضرب بقوة إلهية
 دخان
 دخان قنبلة
 دخان كسر
-
+سلس
 smooth دماغ
 smooth يركض
 
-
-
+حساب ثانوي للعب
+وجبة خفيفة
 ثعبان
 ثعبان فخ
 snap خارج من it
-
-
-
-
+مقيد بفخ
+خطف
+عطسة
+الغطس السطحي
 ثلج
-
-
-
-
-
+كرة ثلج
+يتضخم ككرة ثلج
+التزلج على الجليد
+تثلج
+مثلج كثيرا
 إذاً
 إذاً و إذاً
 إذاً anyway
@@ -24065,21 +24065,21 @@ snap خارج من it
 يستوعب أو يموت
 يستوعب ال puddle
 soaking ال mechanic
-
+كرة القدم الأوروبية
 social نقابة
 social رتبة
-
+علم الاجتماع
 مقبس
 مقبس ال جواهر
-
-
-
+مرصع
+مشروب غازي
+ناعم
 soft مضاد
-
+تربة
 solar شعاع
 solar طاقة
 
-
+باع
 sold خارج
 جندي
 صلب
@@ -24088,9 +24088,9 @@ solo يحمل
 بعض
 بعض من ال وقت
 بعضجسد
-
+بطريقة ما
 somehow even أسوأ
-
+شخص ما
 someone في ال door
 someone إحياء لي
 
@@ -24100,7 +24100,7 @@ someone إحياء لي
 أحياناً
 أحياناً2
 بعضأين
-
+ابن
 ابن الكلبة
 son من عاهرة
 
@@ -24109,7 +24109,7 @@ son من عاهرة
 قريباً2
 sooner أو لاحقاً
 
-
+طالب سنة ثانية
 sore خاسر
 
 آسف
@@ -24135,46 +24135,46 @@ sounds عظيم
 
 sounds like أحد plan
 
-
+حامض
 source من فضلك
 جنوب
 جنوب جانب
-
-
-
+تذكار
+فضاء
+إسبانيا
 spam ال دردشة
-
+الإسبانية
 
 يتكلم
 يتكلم french
 يتكلم spanish
 يتكلم2
 يتكلم3
-
-
+مكبر صوت
+يتحدث الآن
 speaking من خبرة
 speaking من أيها
 speaking من أيها phrase
-
+يتحدث
 رمح
 تخصص
 تخصص رتبة
 
 
 
-
-
-
+تحديدا
+مذهل للغاية
+عاجز عن الكلام
 سرعة
 سرعة من نور
 سرعة أعلى
-
+سباق سرعة
 تعويذة
 تعويذة إسراع
 قوة التعويذة
 تعويذة انعكاس
 تعويذات
-
+ينفق
 
 عنكبوت
 spill ال beans
@@ -24187,18 +24187,18 @@ spinning crane يطرد
 روح shell
 روح إحصائية
 روح حجر
-
-
+حاقد
+طرطشة
 
 split دفع
 split يركض
-
+حرق الأحداث
 spoiler تنبيه
 
 
-
-
-
+ملعقة
+رياضة
+رياضات
 sports فريق
 spot تشغيل
 
@@ -24206,16 +24206,16 @@ spot تشغيل
 يتفرق لـ إضعاف
 يتفرق من ال مجموعة
 يتفرق خارج
-
-
+ربيع
+عدو سريع جدا
 
 فرقة
-
+مربع
 square علامة
 square أعلى
+تمارين القرفصاء
 
-
-
+يطعن
 stab في ال للخلف
 إسطبل
 يتكدس
@@ -24225,10 +24225,10 @@ stab في ال للخلف
 كومة أعلى
 عصا
 مرحلة
-
+سلالم
 تحمل
-
-
+تدافع
+معجب متعصب
 وقوف
 وقوف خلف ال زعيم
 وقوف في ال شعاع
@@ -24237,9 +24237,9 @@ stab في ال للخلف
 وقوف تشغيل علامة
 وقوف تشغيل ال رونة
 وقوف تشغيل ال x
-
-
-
+استعداد
+واقف
+يقف
 نجمة
 نجمة علامة
 نجمة لاعب
@@ -24258,7 +24258,7 @@ stab في ال للخلف
 بدء فوق
 بدء ال غارة
 
-
+شركة ناشئة
 إحصائية
 إحصائية أولوية
 إحصائية weights
@@ -24282,7 +24282,7 @@ statistically أفضل
 ابقَ tuned
 ابقَ2
 ابقَ3
-
+بقي
 
 
 steady طلقة
@@ -24290,13 +24290,13 @@ steal someone's رعد
 تخفي
 تخفي skip
 فولاذ
-
+خطوة
 step بواسطة step
 step خارج من quakes
 
 step عبر بوابة
-
-
+صورة نمطية
+اخرس
 stick أحد fork في له
 stick إلى ال plan
 مازال
@@ -24309,15 +24309,15 @@ stick إلى ال plan
 مازال warming أعلى
 مازال2
 
-
-
+معدة
+ألم المعدة
 دوس
 
 حجر
 حجر حرس
 حجر2
 
-
+وقف
 يتوقف
 توقف و يذهب
 توقف bitching
@@ -24338,22 +24338,22 @@ stick إلى ال plan
 توقف verbing
 توقف2
 توقف3
+توقف
+يتوقف الآن
 
-
-
-
+متجر
 store مطية
 store حيوان أليف
 عاصفة
 عاصفة صاعقة
 عاصفة peaks
-
+يقتحم
 stormlash طوطم
 
 عاصفةضربة
 عاصفةريح
 stormwind مدينة
-
+عاصف
 
 story من لي حياة
 straight أمام
@@ -24362,51 +24362,51 @@ strand من ال ancients
 
 
 
-
+بشكل غريب
 غريب
 
-
-
+يخنق حتى الموت
+استراتيجية
 strategy تغيير
 strategy لعبة
+فراولة
 
+صانع محتوى مباشر
+بث مباشر
 
-
-
-
-
+شارع
 قوة
 قوة في numbers
 
 stressed خارج
-
-
+تمارين الإطالة
+صارم
 strictly أفضل
 ضربة
 ضربة while ال حديد هو حار
-
+سكتة دماغية
 قوي
 قوي في الجميع stages
 قوي مبكر
 قوي متأخر
 قوي2
+أقوى
 
 
 
-
-
-
+هيكل
+عنيد جدا
 stuck في traffic
-
+طالب
 study مجموعة
-
+يدرس الآن
 studying الجميع ليل
 
 صعق
 صعق له
 صعق it
 مذهول
-
+غبي جدا
 
 
 
@@ -24415,7 +24415,7 @@ sub وقت
 
 subjectively أفضل
 
-
+اشتراك
 subscription نشط
 
 subsequent إلى
@@ -24423,21 +24423,21 @@ subsequent إلى
 substitute لاعب
 
 subtlety خفية
-
+مترو الأنفاق
 نجح
-
-
+ناجح
+مثل هذا
 such كـ
 such هو حياة
-
+سيئ للغاية
 suck لي قضيب
-
-
-
+مفاجئ
+فجأة
+سكر
 suggestion لـ ال مجموعة
 
 suit نفسك
-
+حقيبة سفر
 
 صيف
 صيف مدرسة
@@ -24458,18 +24458,18 @@ suit نفسك
 استدعاء لاعبون
 استدعاء حجر
 شمس
-
+الأحد
 sunder درع
 
-
-
-
-
+مشمس
+شروق الشمس
+غروب الشمس
+ما الأخبار
 super سهل
-
+رائع للغاية
 متفوق
-
-
+سوبرماركت
+مكمل غذائي
 supply و demand
 دعم
 دعم role
@@ -24478,14 +24478,14 @@ supply و demand
 
 بالتأكيد
 بالتأكيد thing
-
-
-
-
+سطح
+ركوب الأمواج
+جراحة
+مفاجأة
 surprise مجموعة
 مندهش
-
-
+مفاجئ وغير متوقع
+بشكل مفاجئ
 surprisingly كافٍ
 surprisingly جيد
 surprisingly صعب
@@ -24494,46 +24494,46 @@ survival لعبة
 survival صياد
 
 survival من ال fittest
-
-
-
+مشبوه
+مريب للغاية
+استدامة
 
 sustained ضرر
 مستنقع
 مستنقع من sorrows
-
+تبديل
 swap تخصص
 swap أهداف
 
-
-
-
+يتعرق
+لاعب متعرق
+متعرق
 sweaty لعبة
 
 sweet و sour
 
 
-
-
+سريع وخفيف
+علاج سريع
 اسبح
+سباحة
 
 
-
-
+يبدل
 switch هدف
 switch إلى
 
 
 سيف
 سيف و درع
-
-
+تآزر
+نظام
 
 عباءة
-
-
-
-
+طاولة
+جهاز لوحي
+تكتيك
+خياط
 خياطة
 يأخذ
 يأخذ أحد hike
@@ -24559,9 +24559,9 @@ switch إلى
 يأخذ لك وقت
 يأخذ2
 يأخذ3
+مأخوذ
 
-
-
+أخذ
 taking أحد bio
 taking أحد كسر
 taking أحد كسر من لعبة
@@ -24577,23 +24577,23 @@ taking ال shortcut
 موهبة بناء
 موهبة شجرة
 موهبة
-
+موهوب
 مواهب
 تحدث
 تحدث في دردشة
 تحدث it خارج
 تحدث خرا
 تحدث إلى كل آخر
-
-
+تحدثنا
+يتحدث حاليا
 talking خرا
-
+يتحدثون
 talks خرا
-
+طويل القامة
 tame وحش
+سمرة
 
-
-
+استطراد
 دبابة
 دبابة buster
 دبابة تهدئة
@@ -24619,7 +24619,7 @@ tanking ال زعيم هنا
 هدف تغيير
 هدف أسفل
 هدف ال زعيم
-
+لذيذ الطعم
 
 استفزاز
 استفزاز في ثلاثة
@@ -24631,24 +24631,24 @@ tanking ال زعيم هنا
 taunting الآن
 توورين
 حانة
-
-
-
-
+ضريبة
+سيارة أجرة
+بإنصاف
+بصراحة تامة
 شاي
-
-
-
+يعلم
+معلم
+أزرق مخضر
 فريق
 فريق comp
 فريق لاعب
 فريق synergy
 فريق2
-
+زميل في الفريق
 teamwork makes ال حلم يعمل
 tears من laughter
-
-
+تقني
+من الناحية التقنية
 technically أفضل
 
 
@@ -24660,15 +24660,15 @@ technically أفضل
 يخبر لي حول it
 يخبر2
 
-
-
+يخبرنا
+درجة الحرارة
 temperature إسقاط
 
 
 معبد
 معبد من kotmogu
 معبد من ال jade أفعى
-
+مؤقت
 عشرة
 عشرة cap
 عشرة أربعة
@@ -24680,10 +24680,10 @@ temperature إسقاط
 عشرة طبقات
 عشرة ألف رجل
 عشرة مرات stronger
-
-
-
-
+تنس
+متوتر الأعصاب
+خيمة
+العاشر
 terokkar غابة
 terrace من endless spring
 فظيع
@@ -24691,7 +24691,7 @@ terrace من endless spring
 فظيع مجموعة
 فظيع idea
 فظيع ينام
-
+رائع جدا جدا
 اختبار
 اختبار يركض
 
@@ -24699,12 +24699,12 @@ testing أحد نظرية
 text دردشة
 text رسالة
 
-
+يشكر
 شكراً جزيلاً
 thank أنت لـ playing
 thank أنت إذاً كثير
 thank أنت جداً كثير
-
+شاكر
 شكرا
 شكرا أحد bunch
 شكرا أحد lot
@@ -24721,7 +24721,7 @@ thank أنت جداً كثير
 شكرا لـ ال tip
 شكرا2
 شكرا3
-
+عيد الشكر
 ذاك
 ذاك هم
 ذاك couldn't يملك
@@ -24873,7 +24873,7 @@ thats ذاهب في لي compilation
 لهم
 
 لهم
-
+أنفسهم
 ثم
 ثم2
 theoretically أفضل
@@ -24881,8 +24881,8 @@ theoretically أفضل
 نظرية صنع
 نظريةمصنوع
 نظريةصنع
-
-
+معالج نفسي
+علاج نفسي
 هناك
 هناك هم
 هناك هم لا shortcuts
@@ -24893,7 +24893,7 @@ theoretically أفضل
 هناك ya يذهب
 هناك أنت يذهب
 هناك2
-
+لذلك فإن
 هؤلاء
 
 هم
@@ -24930,10 +24930,10 @@ theoretically أفضل
 هم كانوا
 هم سوف
 هم يكتب
-
+سميك
 thick و thin
-
-
+لص
+رفيع
 
 
 
@@ -24947,13 +24947,13 @@ things happen لـ أحد reason
 يفكر outside ال صندوق
 يفكر2
 يفكر3
-
+يفكر الآن
 thinking تشغيل لك أقدام
 
 الثالث
-
-
-
+عطشان
+ثلاثة عشر
+ثلاثون
 thirty دقيقة قائمة انتظار
 
 thirty طبقات
@@ -24987,15 +24987,15 @@ thirty طبقات
 هذا سوف يعمل
 أولئك
 أولئك كانوا ال أيام
-
+مع أن
 
 
 thoughts و prayers
 ألف
 ألف needles
 thousands من ساعات
-
-
+يضرب بعنف
+سلسلة رسائل
 تهديد
 ثلاثة
 ثلاثة ساعة غارة
@@ -25007,7 +25007,7 @@ thousands من ساعات
 threw ال لعبة
 
 thrill من ال hunt
-
+فيلم إثارة
 
 throne من رعد
 عبر
@@ -25018,7 +25018,7 @@ throne من رعد
 رمي
 رمي أحد cauldron
 رمي ال لعبة
-
+إبهام
 رعد
 رعد bluff
 رعد clap
@@ -25027,9 +25027,9 @@ throne من رعد
 
 
 رعدعاصفة
-
-
-
+الخميس
+وهكذا
+تذكرة
 tied ال سجل
 tier قطعة
 نمر
@@ -25037,8 +25037,8 @@ tier قطعة
 tiger's غضب
 
 tight إغضاب
-
-
+فقدان التركيز
+فاقد التركيز
 
 
 وقت
@@ -25060,8 +25060,8 @@ timed يركض
 مرات
 مرات يملك changed
 timing كان إيقاف
-
-
+قصدير
+صغير جدا جدا
 
 متعب
 متعب كـ جهنم
@@ -25114,24 +25114,24 @@ titan رونةحجر
 على يسارك
 على يمينك
 إلى2
-
-
+خبز محمص
+محمص
 اليوم
-
+معا
 together نحن can
 رمز
 رمز price
-
-
+طوكيو
+أخبر
 told أنت إذاً
-
+طماطم
 غدا
 غدا هو ruined
 غدا صباح
 غدا أبداً comes
-
+لسان
 tongue في cheek
-
+الليلة
 أيضاً
 أيضاً سيء
 أيضاً cheap
@@ -25149,7 +25149,7 @@ tongue في cheek
 أيضاً كثير
 أيضاً كثير تهديد
 أيضاً soft لـ هذا لعبة
-
+أخذ سابقا
 took طويل كافٍ
 
 سن
@@ -25163,11 +25163,11 @@ took طويل كافٍ
 أعلى tier
 أعلى twenty
 
-
+إعصار قمعي
 
 
 total نوب
-
+تماما تماما
 
 
 totally لي fault
@@ -25183,11 +25183,11 @@ totally يمين
 لمس من karma
 
 
-
+قاس جدا
 tough استدعاء
 tough مرات
-
-
+سياحة
+سائح
 
 tourist فخ
 بطولة
@@ -25202,7 +25202,7 @@ tourist فخ
 سام دردشة
 سام لاعب
 سام vibes
-
+لعبة أطفال
 
 
 تجارة
@@ -25211,24 +25211,24 @@ tourist فخ
 تجارة لي ال عنصر
 
 
+حركة المرور
 
-
-
+إعلان تشويقي
 يتدرب
 يتدرب station
+مدرب شخصي
 
-
-
-
+مهدئ
+سكينة
 tranquilizing طلقة
+تحويل مالي
 
-
-
-
+يترجم
+مترجم
 
 تغيير المظهر
-
-
+مظهر معدل
+شفاف
 فخ
 فخ it
 قمامة
@@ -25236,10 +25236,10 @@ tranquilizing طلقة
 قمامة لاعب
 قمامة تحدث
 قمامة tier
-
+يسافر
 travel شكل
 كنز
-
+معاهدة
 شجرة
 تجربة
 تجربة account
@@ -25248,28 +25248,28 @@ travel شكل
 تجربة period
 triangle علامة
 tricks من ال تجارة
-
+مخادع
 
 tried و tested
 tried و true
 tried ذاك already
 
 تفعيل
+مستفز
 
-
-
+ثلث الحمل
 حلية
-
-
+رحلة قصيرة
+ثلاثي
 triple ال ضرر
 مثير للجدل
-
+التصيد
 
 
 
 true و false
 
-
+حقا
 trump بطاقة
 
 trust لي
@@ -25280,21 +25280,21 @@ trust ال process
 trust ال process phrase
 trust ال دبابة
 trust لك instincts
-
+جدير بالثقة
 
 truth يكون told
-
+بصدق تام
 حاول
 حاول مجدداً
 حاول هذا
 حاول هذا strat
 حاول2
+مجتهد جدا
+يجتهد أكثر من اللازم
+يحاول الآن
+تسونامي
 
-
-
-
-
-
+الثلاثاء
 
 turn شر
 يسلم
@@ -25304,28 +25304,28 @@ turn it أعلى
 turn يسار
 turn يمين
 turn ال زعيم
-
+استدار
 turning أسفل graphics
 turning نقطة
 
 turns خارج
-
-
-
+فيروزي
+سلحفاة
+مدرس خصوصي
 tv إظهار
-
-
+اثنا عشر
+عشرون
 twenty خمسة رجل
 twenty خمسة بالمئة
 twenty طبقات
-
+مرتين
 twice كـ سريع
 
 
-
-
+شخصية منخفضة قوية
+تقوية الشخصيات المنخفضة
 twist و turn
-
+تويتش
 اثنان
 اثنان ساعة غارة
 اثنان أنا
@@ -25340,36 +25340,36 @@ twist و turn
 شكراً
 
 type في دردشة
-
-
-
-
+إعصار التيفون
+نموذجي
+يكتب الآن
+خطأ مطبعي
 tyrannical أسبوع
 
-
-
+أوه لا
+قبيح
 
 واجهة
+المملكة المتحدة
+أوكرانيا
 
 
+أمم أمم
 
 
+غير مقبول
 
 
+غير متوازن
+لا يطاق
+لا يصدق أبدا
+لا يمكن حمله
+غير متأكد
 
-
-
-
-
-
-
-
-
-
-
-
+عم
+غير مريح
 غير شائع
-
+غير تقليدي
 غير ميت
 undeniably أفضل
 undeniably أسوأ
@@ -25381,82 +25381,82 @@ undeniably أسوأ
 تحت ال weather
 تحت هؤلاء circumstances
 تحتمدينة
-
-
-
-
+يبيع بأقل
+لم ينل حقه من الضجة
+ضعيف جدا
+مقلل من شأنه
 تحتوقوف
 تحتوقوف2
-
+يفهم
 
 understood ال assignment
 
 يُجرد
-
+غير متوقع
 unexpectedly سيء
-
+غير عادل
 
 unflag لي
-
-
-
-
-
-
+ألغى المتابعة
+لا يغتفر أبدا
+مؤسف
+للأسف الشديد
+حذف من الأصدقاء
+غير ودود
 دنس هالة
 دنس آفة
 دنس dk
 دنس هياج
 دنس رونة
-
-
-
-
+وحيد القرن
+إلغاء التثبيت
+جار إلغاء التثبيت
+فريد
 
 united نحن وقوف
-
+كون
 unleashed غضب
-
-
-
-
+إلا إذا
+غير محتمل
+لسوء الحظ
+سيئ الحظ
 unlucky إسقاط
-
+إلغاء الكتم
 unmute نفسك
+ألغي كتمه
+
+غير مسبوق
+لا يمكن التنبؤ به
+غير معقول
+
+غير محفوظ
 
 
-
-
-
-
-
-
-
-
+لا يمكن إيقافه
 حتى
 حتى التالي وقت
-
+غير عادي
 أعلى
 أعلى في ال هواء
 أعلى إلى أنت
 
 update ال لعبة
-
+جار التحديث
 
 يُطور
 ترقية it
-
+تمت ترقيته للأفضل
 upgraded عنصر
+رفع المعنويات
 
-
-
+جار الرفع
 upper فئة
 ups و downs
-
+الطابق العلوي
 وقت التشغيل
-
+عاجل
 لنا
-
+الولايات المتحدة
 يستخدم
 استخدام أحد صحة جرعة
 استخدام أحد pot
@@ -25481,9 +25481,9 @@ ups و downs
 مستخدم إلى
 مستخدم إلى يكون أفضل
 
-
+عديم الفائدة
 useless عضو
-
+اسم المستخدم
 using تهدئة
 using جرعة
 
@@ -25492,7 +25492,7 @@ using جرعة
 utter فشل
 utter غبي
 
-
+إجازة
 
 
 vale من أبدي blossoms
@@ -25505,21 +25505,21 @@ valuable عضو
 vampiric دم
 
 vampiric لمس
-
+يختفي تماما
 
 vault من archavon
-
-
-
-
+نباتي صرف
+خضار
+نباتي
+ثأر قديم
 بائع
 بائع nearby
 بائع reagents
 بائع
-
+موثق
 تنوع
-
-
+مقطع شعري
+إصدار
 جداً
 جداً rewarding
 جداً قريباً
@@ -25533,50 +25533,50 @@ veteran لاعب
 veteran لاعبون
 veteran رتبة
 viable خيار
-
+أجواء
 vibe فحص
-
+مستمتع بالأجواء
 انتصار
 انتصار اندفاع
-
+فيديو
 video لعبة
 
 قرية
 
+عنيف
 
 
+عذراء
 
+فيروس
+تأشيرة
 
+حيوي
+فيتامينات
+حي ونابض
 
-
-
-
-
-
-
-
-
+فودكا
 
 voice دردشة
 voice إلى text
 فراغ
 فراغ shift
-
-
-
-
-
+ها هو
+بركاني
+بركان
+الكرة الطائرة
+مستوى الصوت
 volume أسفل
 volume أعلى
-
+تقيؤ
 
 vote يطرد
-
-
+ضعف أمني
+ضعيف أمام
 فولبيرا
 
 
-
+عربة
 ينتظر
 انتظر و يرى
 انتظر في مدخل
@@ -25590,25 +25590,25 @@ vote يطرد
 انتظر إلى إطلاق
 انتظر2
 انتظر3
+انتظر
+ينتظر الآن
 
-
-
-
+يستيقظ
 wake أعلى
 يمشي
 يمشي عبر
 يمشي2
 
 جدار
-
+غش رؤية الجدران
 عصا سحرية
 
 يريد
 يريد طعام
 يريد2
 يريد3
-
-
+أراد
+يريد الآن
 
 حرب
 حرب و سلام
@@ -25619,7 +25619,7 @@ wake أعلى
 معالج أسود
 معالج أسود فئة
 معالج أسود استدعاء
-
+دافئ
 warm أعلى
 warmed أعلى الآن
 warming أعلى
@@ -25631,7 +25631,7 @@ warming أعلى
 كان فقط أمس
 كان لا
 كان حرب
-
+يغسل
 washed أعلى
 waste من مال
 waste من space
@@ -25639,7 +25639,7 @@ waste من وقت
 
 
 wasted years تشغيل هذا لعبة
-
+يشاهد
 watch أحد guide
 watch أحد movie
 watch لـ متفجرات
@@ -25755,7 +25755,7 @@ we're متأخر
 we're تشغيل نار
 ضعيف
 منهك
-
+أضعف
 ضعف
 
 سلاح
@@ -25764,23 +25764,23 @@ we're تشغيل نار
 weapons بارد
 weapons حرر
 weapons حار
-
+يرتدي
 wear و tear
+طقس
+زفاف
 
-
-
-
-
+الأربعاء
+مهووس بالأنمي
 أسبوع
 أسبوع2
-
+أسبوعي
 weekly زعيم
 weekly مهمة
-
-
-
-
-
+أسابيع
+وزن
+رفع الأثقال
+غريب الأطوار
+بغرابة
 أهلا وسهلا
 أهلا وسهلا للخلف
 أهلا وسهلا2
@@ -25803,11 +25803,11 @@ went الحشد
 غرب جانب
 
 غربيسقط
+مبلول
 
 
-
-
-
+حوت
+طاخ
 ماذا
 ماذا أحد clown
 ماذا أحد clutch
@@ -25917,14 +25917,14 @@ what's لك ilvl
 what's لك عنصر مستوى
 what's لك اسم
 what's لك opinion
-
+أيا كان
 
 whatever أنت decide
 whatever أنت يقول
 
 whats أعلى
 
-
+أزيز
 متى
 متى الجميع هو said و منتهي
 متى هم أنت قادم
@@ -25958,18 +25958,18 @@ whenever أنا can
 أين إلى
 أين كان أنا
 أين كانوا نحن
-
+بينما
 wheres ال proof
-
+يا للراحة
 أيها
 أيها direction
 أيها واحد
 أيها طريق
-
+أثناء
 while نحن هم تشغيل ال subject
 
-
-
+زوبعة
+ويسكي
 يهمس
 أبيض
 أبيض علم
@@ -25994,14 +25994,14 @@ while نحن هم تشغيل ال subject
 من would يملك thought
 
 who's تشغيل ال أضف
-
-
+كله
+لطيف ومريح للقلب
 wholesome دردشة
 
-
-
+من (مفعول)
+ووش
 عاهرة
-
+الذي يملك
 لماذا
 لماذا am أنا مازال awake
 لماذا هم أنت هنا
@@ -26013,16 +26013,16 @@ wholesome دردشة
 لماذا لا حاول
 لماذا تشغيل أرض
 لماذا2
-
-
-
-
+عريض
+زوجة
+واي فاي
+علم وسينفذ
 بري animal
 بري اندفاع
 بري growth
 بري mushroom
-
-
+حريق غابات
+الحياة البرية
 سوف
 سوف يكون
 سوف يملك
@@ -26038,38 +26038,38 @@ wholesome دردشة
 ريح طاقة
 ريح lord
 ريح shear
-
+نافذة
 windwalk طوطم
 windwalker راهب
-
+عاصف الريح
 نبيذ
 جناح it
+غمزة
+فائز
 
-
-
-
+انتصارات
 شتاء
 
 
 يُمحى
 يُمحى it
 يُمحى it أعلى
-
+مسح الفريق
 wiped في ال الأخير ثانية
 wiped في ال final مرحلة
+سلك
 
 
 
-
-
-
+حكيم
+أمنية
 wish لي luck
 wish أكثر people played هذا
 wish أنت أحد سعيد birthday
 
 wishing أنت أحد speedy recovery
-
-
+قائمة الأمنيات
+ساحرة
 مع
 مع لها
 مع له
@@ -26083,17 +26083,17 @@ wishing أنت أحد speedy recovery
 مع3
 داخل
 بدون
-
+شهود
 
 woke أعلى
 woke أعلى مبكر
 woke أعلى متأخر
 ذئب
 امرأة
-
+فاز
 
 won't happen مجدداً
-
+بديع جدا
 خشب
 
 word من advice
@@ -26110,11 +26110,11 @@ words فشل لي
 يعمل it خارج
 يعمل it عبر
 يعمل smarter لا harder
-
-
+نجح العمل
+يعمل الآن
 working تشغيل إنجازات
 working تشغيل reputation
-
+تمرين رياضي
 
 works لـ لي
 عالم
@@ -26126,8 +26126,8 @@ works لـ لي
 عالم رتبة
 عالم سجل
 
-
-
+دودة
+يقلق
 أسوأ
 أسوأ than قبل
 أسوأ than expected
@@ -26141,7 +26141,7 @@ worth أحد حاول
 worth كل ساعة
 
 
-
+عديم القيمة
 
 would يكون
 would يملك
@@ -26159,11 +26159,11 @@ wrapping أعلى
 سخط
 
 
-
+مصارعة
 يكتب
-
-
-
+يكتب نصا
+كتابة
+مكتوب
 
 
 
@@ -26174,10 +26174,10 @@ wrote ال wrong thing
 ما هذا
 أريد البيع
 أريد التبادل
-
+وايفرن
 
 x marks ال هدف
-
+إكس بوكس
 
 
 
@@ -26191,8 +26191,8 @@ x marks ال هدف
 
 سنة
 سنة2
-
-
+سنوات
+ارمه بقوة
 صراخ
 أصفر
 نعم
@@ -26204,12 +26204,12 @@ x marks ال هدف
 نعم3
 أمس
 
+يا للهول
+يو يو
 
 
-
-
-
-
+يوغا
+تعيش مرة واحدة
 أنت
 أنت الجميع
 أنت alright
@@ -26349,7 +26349,7 @@ you're أهلا وسهلا
 you're أهلا وسهلا people
 you've حصل هذا
 you've حصل إلى يكون kidding
-
+شاب
 لك
 لك استدعاء
 لك choice
@@ -26360,23 +26360,23 @@ you've حصل إلى يكون kidding
 youre أيضاً kind
 
 نفسك
+يوتيوب
 
-
-
+آي آي
 عفواً
 
 
 
 
 
-
+زاب
 zap ال adds
 
-
-
+غيور ومتحمس
+حمار وحشي
 
 zen كرة
-
+هجوم جماعي
 zerg له
 صفر
 صفر fucks given
@@ -26385,7 +26385,7 @@ zerg له
 منطقة
 منطقة للخلف في
 zoned خارج
-
+من جيل زد
 
 
 
@@ -26418,6 +26418,7 @@ zoned خارج
 
 
 
+شيء ما
 
 
 
@@ -26427,5 +26428,7702 @@ zoned خارج
 
 
 
+مطفأ
+مستعمل
+أبدا
+بعيدا
 
+عام
+نساء
+
+بما في ذلك
+رجال
+وظيفة
+خدمة
+باستخدام
+لكل
+دورة
+الأقل
+يعني
+أخبار
+قادر
+الآخرون
+اجتماعي
+حقيقة
+
+
+مسألة
+قليلا
+الماضي
+بسبب
+المستقبل
+سواء
+أبعد
+
+فن
+متاح
+سابق
+أطفال
+قائمة
+حالي
+سمعت
+يدرس
+
+طلاب
+كلمات
+لوحة
+تكلفة
+يبدو
+مشكلة
+نقاط
+نتائج
+مصطلح
+تاريخ
+موقع
+يشمل
+والدين
+المجموع
+
+شخصي
+أمن
+زوجان
+يحدث
+متصل
+خاص
+مشاكل
+حقوق
+معنى
+منظر
+تصميم
+أظن
+اهتمام
+أطول
+يستحق
+مناطق
+أصبح
+كتب
+يوفر
+أسئلة
+علاقة
+مصدر
+قيمة
+رسمي
+معدل
+نموذج
+صورة
+مجموعات
+
+مختلف
+قاد
+أدنى
+جودة
+متورط
+لغة
+
+ذو صلة
+شروط
+ولد
+قرر
+يعتبر
+حاليا
+أحداث
+أجنبي
+عرق
+يبدو أن
+ببساطة
+سوبر
+بدأ
+
+
+أجزاء
+قواعد
+نجاح
+نحو
+طرق
+أنشئ
+تبع
+
+صدر
+خطر
+كرة
+بطاقة
+حالات
+ملاحظة
+بالمئة
+حديث
+مستقيم
+زيارة
+مسموح
+معجبون
+نمو
+مشمول
+رد
+محدد
+قياسي
+محدود
+مطلوب
+أنفق
+
+أشاهد
+إضافة
+فرق
+خطط
+ضغط
+نص
+أنثى
+فردي
+رائد
+أميال
+خاص بـ
+
+قسم
+نوع
+في كل مكان
+جولة
+ما وراء
+ظروف
+قوات
+أرقام
+
+مفضل
+مستويات
+مدير
+صورة فوتوغرافية
+نشر
+سلامة
+يبدو جيدا
+فرق رياضية
+أعلن
+أسأل
+
+
+يكلف
+مصمم
+متوقع
+يحدث عادة
+يتضمن
+خصوصا
+يناسب
+عموما
+أهداف
+لازم
+مهتم
+قاض
+خطوط
+مادة
+اسمه
+زائد
+منتج
+
+وحدة
+عمال
+ميزات
+متزايد
+صورة رقمية
+أغلبية
+قصدت
+افتتاح
+رأي
+جسدي
+يصل
+الأكبر
+أسباب
+عطلة نهاية الأسبوع
+أتساءل
+مقارنة
+جهد
+انتهى
+معجب
+تخيل
+
+نقص
+أحدث
+متعدد
+أكبر سنا
+
+صور
+أنشطة
+منافسة
+مباشر
+
+زاد
+حظ
+أسماء
+موارد
+من المفترض
+قبض عليه
+مباشرة
+قيادة
+أعظم
+الأضخم
+آلة
+يلاحظ
+تخطيط
+عرض
+أساسي
+سيارات
+تأثيرات
+تماما
+للغاية
+أمسك
+ذكر
+واقع
+بقعة
+شخصيات
+الكثير
+أسعار
+غرض
+أعرض
+
+تعليقات
+مغزى
+
+نشاط
+تطبيق
+يدعي
+شرط
+حرارة
+الأعلى
+يقع
+عرض عليه
+أضع
+ثوان
+نجوم
+أمشي
+تبادل
+إيجاد
+وضع
+
+وصل
+يركب
+ملكي
+موقع عليه
+أنواع
+أرتدي
+حيوانات
+يظهر
+أفكار
+أحتفظ
+ملاحظات
+رفع
+حل
+أغاني
+ظهر
+يصبح
+مغطى
+عقلي
+ذكر سابقا
+في الغالب
+مالك
+صور شخصية
+سابقا
+يدرك
+يبقى
+مقياس
+منفصل
+آراء
+يتصرف
+أفعال
+جيل
+أكبر حجما
+ملف شخصي
+عاد
+مقعد
+بدا
+فهم
+عميل
+سلطة
+يصبح الآن
+ذاكرة
+ارتفاع
+خدم
+إمداد
+هدر
+يحدث الآن
+طريقة
+يوفر لـ
+يبقى كما هو
+مستخدمون
+بري
+وصل للتو
+يستمر
+الأعظم
+في الواقع
+أفلام
+يمنع
+أزيل
+
+متاعب
+فيديوهات
+زبائن
+نفوذ
+ينتج
+إطلاق نار
+
+خلفية
+فئات
+مكتمل
+نسخة
+عزيزي
+كلاب
+جهود
+مضيف
+يثبت
+آلاف
+وحدات
+توازن
+بطاقات
+أغير
+
+تمكن
+طلب
+
+جمال
+محادثة
+ينتهي
+موجود
+صور رقمية
+أدفع
+يرفع
+مسؤولية
+قليلا جدا
+يقترح
+أفكار شخصية
+
+
+أسلحة
+
+عروض
+طلب شراء
+مستعد
+مرجع
+حسابات
+جمهور
+أقرب
+جوهر
+صادق
+أكاذيب
+يذكر
+أوامر
+جوانب
+خطوات
+توتر
+طعم
+قرارات
+دخل
+كليا
+
+أولي
+روابط
+مهم
+زوج
+قطع
+جلسة
+علوي
+شاهدت
+راغب
+حادث
+بديل
+أحضر
+سعة
+نقاش
+واجب
+مشاعر
+أطير
+يخلط
+خيارات
+يزيل
+علامات
+أنفق الآن
+أدعم
+عولج
+أستدير
+حشد
+
+مملوء
+مقصود
+قوى
+ربح
+بدلة
+سلوك
+أجساد
+إخوة
+أنشئ الآن
+نما
+مدرج
+الحد الأدنى
+في الأصل
+مخطط
+مجموعات أدوات
+مستخدم
+أصغر
+هجمات
+مجتمع
+يحتوي
+تدفق
+يتزايد
+أساليب
+مختار
+مشترك
+عالق
+مقترح
+مدعوم
+علم
+أضيف
+يسمح
+مطبق
+مؤكد
+
+رؤوس
+آمل
+أكذب
+مسبح
+
+
+محفوظ
+أختبر
+قيم
+مشى
+
+قلق
+نامي
+بنادق
+حفرة
+اهتمامات
+داخلي
+رسائل
+أستمع
+أقصى
+قطيع
+مسجل
+نسبيا
+أشارك
+ملتزم
+ثقة
+ضربات
+هوية
+خيوط
+يقيس
+عديد
+ملاك
+منشورات
+
+يقسم
+مهمة عمل
+متأثر
+موافق عليه
+ادعى
+بالنظر إلى
+ممدد
+عوامل
+خطأ
+يستلقي
+أضواء
+ملايين
+مختلط
+بشكل صحيح
+مخفض
+متطلبات
+يؤمن
+علاوة على ذلك
+يلوم
+مجمع
+يحدد
+
+أمثلة
+مطرود
+محدد الهوية
+أطلق
+
+لاحظت
+مارا
+مواقع
+متبقي
+سجل هدفا
+طلقات
+رؤية
+كلما
+قلقان
+سامحا
+
+أزمة
+تم التسليم
+مقدر
+طفيف
+لحظات
+مقابل
+صفحات
+
+اختيار
+يقدم الطعام
+صراع
+موضوع
+عادة
+معتاد
+أحمل
+
+تركيبة
+زبون
+أقطع
+رغبة
+ممنوح
+بشر
+مئات
+محسن
+إلى حد كبير
+أضحك
+تماما بشكل مثالي
+أوصي
+مشار إليه
+يسعى
+منفرد
+غير قادر
+منزعج
+جناح
+طيور
+أتعامل
+من إخراج
+ترفيه
+حقول
+بضائع
+يعلق
+معلومات
+أساسا
+الحد الأقصى
+
+احتياطي
+مرتجعات
+صف
+أسهم
+تذاكر
+جانبا
+مساعدة
+
+رابطة
+متحكم به
+صفقات
+توصيل
+
+أجهزة
+أحلام
+استمتعت
+شرح
+وجوه
+مباريات
+ميل
+حركة
+أدرك
+يسجل
+أوفر
+أغني
+أدوات
+تحذير
+حروب
+عقود
+رسم
+معروف
+ضيف
+جنة
+حبكة
+احتمال
+عشوائي
+يمثل
+مراجعات
+مشاهد
+باحثا
+جملة
+نصائح
+مدرب
+حفنة
+المفضل
+
+في العادة
+وقع
+أحد الوالدين
+دائم
+متعة
+نوبة عمل
+تخزين
+يميل
+ضيق
+في نهاية المطاف
+على عكس
+زر
+قتال
+أبكي
+اعتمادا على
+عذر
+خبير
+كثيرا
+نعمة
+إن شاء الله
+يتعرف
+أهمية
+وضعه
+
+
+شركاء
+أؤدي
+منظور
+يروج
+غرف
+شديد
+أفترض
+ضحية
+ضحايا
+عملاء سريون
+يحضر
+اختار
+عمق
+كسب
+وجود
+تجارب
+تعبير
+توجه
+أسلوب
+أصل
+ممارسات
+ارتياح
+مستبدل
+مقاومة
+
+إلى حد ما
+أبقى
+
+بقشيش
+محدث
+مفحوص
+ثابت
+تواريخ
+أبواب
+مدفوع
+إمبراطورية
+مثير
+بشدة
+حادثة
+مرتبط
+رسائل نصية
+يطبع
+يستقيل
+
+أبلغ
+مشهد
+بشكل كبير
+على نطاق واسع
+أعمار
+جذاب
+دراجة
+واسع
+عن كثب
+باستمرار
+مسابقة
+وفيات
+حسب
+مرسوم
+رسوم
+
+تاركا
+رسميا
+حصة
+نيء
+
+ممثل
+عينة
+مقاعد
+معاناة
+نهائي
+مجهول
+متسائلا
+مرفق
+تعرض للهجوم
+تلقائيا
+موجز
+
+عقد
+اختلافات
+خبراء
+عبر عن
+خيال
+
+مقدمة
+يتعرف على
+معترف به
+مسجل رسميا
+بانتظام
+صاعد
+فصول
+ينجو
+شاهد
+فرص
+طفولة
+
+يغطي
+مفصل
+رسم مالي
+مصاب
+
+موسيقي
+أشياء
+معارض
+منظم
+محمي
+أغراض
+اقتباس
+تصريحات
+مشتبه به
+يقسم بالله
+تقنيات
+ربطة عنق
+اتجاه
+ياردات
+موافقة
+محاولات
+أبطال
+يحتوي على
+بيض
+معادل
+إلى حد معقول
+تأسس
+وظائف
+معلق
+داخلية
+جزر
+
+معلّم
+ذكريات
+جبال
+يشغل
+سباق
+موصى به
+يتخلص من
+دش
+حلول
+أبناء
+تقليد
+زار
+بصري
+حقق
+اعترف
+تحديات
+بفعالية
+واسع النطاق
+واجه
+اكتسب
+يصطاد
+تحسين
+في البداية
+
+حصل عليه
+وعد
+يكرر
+عائدا
+رائحة
+درس
+يشير
+
+نبرة
+موضوع النقاش
+شاسع
+زوار
+تلقائي
+مستمرا
+
+متجها
+
+اجتماعات
+بالضرورة
+عملي
+في المقام الأول
+أثبت
+بغض النظر
+يمثل ذلك
+إنقاذ
+ناتج
+عجلة
+إمدادات
+مختبر
+خدعة
+حضر
+
+معقد
+عواقب
+مقسم
+
+مدى
+
+أنضم
+قاتل
+درس مستفاد
+حدود
+محب
+ليالي
+يحدث أن
+اقتراح
+تقدير
+متدحرج
+قريبا
+مواقف
+دموع
+
+متهم
+جو
+إيمان
+قطط
+خيارات متاحة
+ألوان
+تباين
+دورات
+رسم بيده
+في مكان آخر
+يؤسس
+ملفات
+مؤسس
+تلال
+
+يزيد
+مواقع جغرافية
+فضفاض
+آلات
+أخلاقي
+طرد
+أشار
+عمليات
+واصلا
+مؤيدون
+رمى
+أطنان
+حمض
+
+أطفال رضع
+ألواح
+عملاء
+احتوى
+مغطيا
+اكتشاف
+نوقش
+يشجع
+بمشاركة
+نهائيات
+رسمي جدا
+صيغة
+خيول
+مطلع
+بريء
+خسائر
+عقول
+أخطاء
+تمريرات
+هواتف
+منتجا
+يشير إلى
+مجدول
+منطوق
+بنجاح
+يعاني
+مقطوعات
+درب
+
+دولة
+ولايات
+وطني
+متحد
+محكمة
+جامعة
+دولي
+تطوير
+خدمات
+إعلام
+غير
+سياسي
+تعليم
+كلية
+برنامج
+
+جنس
+عسكري
+مقاطعة
+صناعة
+قضايا
+شركات
+
+سياسة
+
+مضاف
+طبي
+فاتورة
+إنتاج
+بلدان
+فيدرالي
+إدارة
+مركزي
+
+ملكية
+اقتصادي
+مقال
+تكنولوجيا
+موقع إلكتروني
+مجلس
+مالي
+اتحاد
+
+منشور
+أنظمة
+مدارس
+
+وزير
+منتجات
+ثقافة
+قرن
+
+مقدم
+مبيعات
+
+جمعية
+عاصمة
+لجنة
+مؤتمر
+سكان
+راديو
+محطة
+
+غربي
+حملة
+موصوف
+
+دراسات
+
+
+بيان
+مركز
+مطور
+سكرتير
+قصص
+سنوي
+
+عائلات
+إدارة حكومية
+سرطان
+مدني
+مخزون
+تجاري
+عملية
+منظمة
+
+عمولة
+زواج
+مرضى
+
+برامج
+سجلات
+تقارير
+
+قوانين
+أحزاب
+نبات
+اتفاق
+أمة
+معدلات
+وكالة
+خلية
+ساحل
+مخدر
+تنفيذي
+قاعة
+كتلة
+ضباط
+
+بوب
+
+طلب توظيف
+مقابلة
+جريمة قتل
+شمالي
+
+ديني
+
+خطاب
+مدن
+
+محرك
+مصادر
+جنوبي
+علامة تجارية
+سنت
+رقمي
+عقار
+موضة
+
+جنسي
+أساس
+موظفون
+مؤسسة
+أفراد
+قادة
+
+مشاريع
+رئيس مجلس
+طبعة
+معهد
+أمم
+شركة
+تلفزيون
+دولارات
+شرقي
+
+تسويق
+مواد
+معايير
+مفهوم
+مخدرات
+إسكان
+مجلة علمية
+عمالة
+
+برمجيات
+مركبة
+خلايا
+إجرامي
+ثقافي
+تحقيق
+مشغل
+مقدَّم
+عنف
+شباب
+أموال
+مجلة
+نماذج
+دين
+
+مذكور
+معلمون
+ويب
+خليج
+مدونة
+
+نماذج طلب
+صادر
+طب
+نووي
+ميناء
+حضور
+مواطنون
+كهربائي
+منازل
+مقدم حديثا
+
+إقليمي
+تدريس
+نوافذ
+مقالات
+جوائز
+مناخ
+مجتمعات
+حاكم
+صناعي
+
+نباتات
+سياسات
+
+شراء
+نائب
+فنون
+مواعدة
+ضمان
+بيئي
+
+قوى عاملة
+جنود
+محامي
+بنوك
+مبان
+دين مالي
+محلي
+تاريخي
+بيوت
+
+أصلي
+أعلى سلطة
+استطلاع
+تقنية
+أشجار
+كاتب
+تهم
+تواصل
+
+مشكل
+مسؤولون
+منفذ
+علاقات
+نقل
+شؤون
+استئناف
+فنانون
+جهاز
+عصر
+منحة
+ناضج
+قانوني
+تدابير
+منظمات
+صلات
+يتطلب
+علمي
+اختبارات
+إساءة
+أعمال تجارية
+انتخابات
+مرافق
+ليبرالي
+قطاع
+شوارع
+استوديو
+فرعي
+تمويل
+خصائص
+ضرائب
+
+طائرة
+تطبيقات
+معتقل
+
+مؤسسي
+مناظرة
+توزيع
+وثائق
+
+سيدات
+سكان محليون
+إيرادات
+
+شاحنة
+أصوات
+سلطات
+تغطية
+منتخب
+تمويل مالي
+وزارة
+ملعب
+متاجر
+محرر
+سجن
+انتحار
+مركبات
+صوت
+تصويت
+جدران
+كحول
+جمعية عامة
+محافظ
+أسواق
+متوسط
+
+أوراق
+
+تعليمي
+منشأة
+صحيفة
+رسم لوحات
+جمهورية
+إحصاءات
+إقليم
+بالغون
+يؤثر
+معين
+مسلح
+
+اتصالات
+مخاوف
+دولار
+جندر
+ريفي
+أجرى
+تعريف
+استقلال
+مؤسسات
+أكاديمي
+أكاديمية
+كيميائي
+مؤشر
+معارضة
+برمجة
+
+
+مواصلات
+فناء
+أصول
+مرشحون
+
+خلق
+معرف
+سائقون
+توظيف
+حصري
+تصنيع
+أفراد طاقم
+رئيس الوزراء
+ثورة
+كربون
+
+نائب رئيس
+أطباء
+إلكتروني
+مصنع
+
+تشريع
+لجنة نقاش
+
+تجزئة
+سفن
+
+إعلان
+وكالات
+كابل
+سياسيون
+في جميع أنحاء العالم
+بحري
+آلي
+جنيهات
+
+شمسي
+أول ظهور
+خارجي
+رخصة
+رئاسي
+ممثلون
+شحن
+تدخين
+بخار
+عانى
+مسرح
+معتمد
+حرم جامعي
+سريري
+نواد
+
+يحق له
+هيا
+قروض
+بلاستيك
+شبه
+معتق
+اتفاقية
+مستند
+موظف
+
+شهري
+حي سكني
+لوائح
+علماء
+محطات
+مؤلفون
+حكومة
+فحم
+لون
+معاصر
+نقد
+حمض نووي
+مقدم رسميا
+تاريخيا
+بوصة
+هيئة محلفين
+أولمبي
+مستوطنة
+
+عالمي
+غيتار
+مكاتب
+شراكة
+مدفوعات
+نسبة مئوية
+جيب
+جلسات
+هياكل
+أعراض
+صوتي
+غرفة
+
+ملابس
+تنسيق
+رعاية صحية
+أسرة
+مديرون
+عضوية
+محافظة
+مشترى
+
+رئيس تنفيذي
+محاكم
+امتداد
+ورك
+بنية تحتية
+معالجة
+سكة حديد
+ناخبون
+إداري
+خيرية
+مديرو
+إنفاذ
+
+حكومات
+إجمالي
+شبكات
+ألعاب أولمبية
+قصر
+تصوير
+احتجاج
+
+على التوالي
+مياه
+اعتداء
+وعي
+حمام
+مكونات
+خرسانة
+بعمق
+توقعات
+تعرض
+مميز
+ضمان جودة
+سعادة
+قلوب
+مثالي
+إصابات
+ملازم
+ميني
+شغف
+ألتقط
+مسرور
+إجراء
+
+استبدال
+متقاعد
+أدوار
+مدخرات
+مستقر
+عزاب
+وسم
+
+في زيارة
+أجر
+أجنحة
+جادة
+حقائب
+ضرب مبرح
+كتل
+أتحقق
+مفوض
+التزام
+
+نسخ
+جرائم
+عادة اجتماعية
+مرفوض
+مكتب
+كهرباء
+حلقات
+مزارعون
+أراض
+مفيد
+رعب
+ملصق
+مقفل
+عار
+أشخاص
+درجة الصوت
+بسيط
+
+
+خلفي
+يكشف
+رومانسي
+
+أخوات
+مراحل
+استراتيجي
+رفاهية
+فائزون
+عامل
+بعد ذلك
+عمارة
+محاولة
+نيابة عن
+مراكز
+مراسم
+قصة مصورة
+شرطة
+تخفيضات
+
+مرتدي
+
+
+مستمتع
+
+
+
+يشرح
+ضيوف
+سلم
+
+صناعات
+قضاة
+عدة
+
+لغات
+خرائط
+حديثا
+
+يشارك
+مبادئ
+
+مراجع
+
+يحل
+
+
+مبالغ
+
+عقيد
+راحة
+عناصر التحكم
+
+سطح السفينة
+مطالب
+مهندسون
+أطعمة
+استؤجر
+
+إلهام
+
+ملوك
+مؤخرا
+الأدنى
+نصب تذكاري
+أقلية
+
+أنماط
+هدايا
+سكة
+قراء
+قديس
+يسرق
+مسروق
+هاتف
+عناوين
+صعود
+
+مدفون
+يهتم
+استنتاج
+
+مقتنع
+لائق
+يصف
+وسط المدينة
+منسي
+إلى الأمام
+آلهة
+يستأجر
+
+مثبت
+هبوط
+طبقة
+يدير
+ممرضة
+يحصل على
+عضوي
+
+مشاركون
+
+قدر
+مطبوع
+يتذكر
+رغبي
+من أجل
+ورقة
+يوقع
+روحي
+خيط
+ملقى
+في الخارج
+مكلف
+زميل
+افترض
+يزعج
+بث
+مواطن
+تنظيف
+يتنافس
+يتكون
+مستهلكون
+ساهم
+كريكيت
+نقاد
+كارثة
+بالتساوي
+اكتشف
+صداقة
+
+مفاتيح
+محامون
+العمر كله
+سائل
+مكياج
+سرد
+ملاحظ
+أحيانا
+مقلاة
+
+محتمل
+تخفيض
+يعكس
+باحثون
+مورد
+علوم
+يخدم
+صدفة
+سخيف
+لاحق
+بلدات
+ترجمة
+مرئي
+تعديل
+زاوية
+أسقف
+قنوات
+
+يربط
+تصاميم
+مشروع
+
+إناث
+نتائج البحث
+
+منتدى
+هبات
+بشكل متزايد
+بشكل لا يصدق
+صحفي
+دروس
+قوائم
+محافظ عليه
+طاحونة
+مناسبة
+وتيرة
+راكب
+حيازة
+سباقات
+
+تنظيم
+مقيم
+صخور
+
+
+
+مواد دراسية
+
+مناسب
+صالح
+
+مزعوم
+فرق موسيقية
+
+شرطي
+جدول
+عواطف
+معرض
+احتيال
+جنازة
+عسل
+
+خطاف
+مهاجرون
+
+تعليمات
+يقدم
+
+إرث
+مجرد
+سجناء
+
+نشر الكتب
+يندم
+
+
+منتجع
+أدى إلى
+عكس
+روتين
+مخيف
+يستقر
+خطيئة
+ملخص
+بقاء
+
+أمواج
+جادل
+نائم
+أوتوماتيكي
+
+
+سنتات
+معطف
+شامل
+
+بابا
+أمراض
+دكتور
+
+تردد
+ألعاب
+مقر
+تراث
+مبادرة
+مقابلات
+منظر طبيعي
+منطق
+
+خصوصية
+إجراءات
+أرباح
+خفض
+صدد
+
+إقامة
+تقريبا
+تسجيل
+أقسام
+
+محاط
+مهدد
+منقول
+أنبوب
+جامعات
+سفير
+حائز على جائزة
+خدمات مصرفية
+
+اختتم
+قطن
+
+دزينة
+محركات
+استثناء
+توسيع
+فاخر
+
+
+ثقوب
+انطباع
+بوصات
+إدخال
+
+ترف
+مصنعون
+حركات
+مدار
+مطلي
+استطلاع رأي
+
+مصنف
+
+إزالة
+تكرار
+مراسل
+مخاطر
+
+يمتد
+يمزق
+إرهابي
+
+
+إصدارات
+
+أمنيات
+غياب
+زراعي
+رياضيون
+دببة
+بلوز
+صناديق
+ثور
+كاميرات
+يساهم
+مساهمة
+مساهمات
+أزواج
+ينكر
+
+سهولة
+يمدد
+مولد
+وراثي
+نظارات
+
+
+مستثمرون
+ينطوي
+حرية
+وزراء
+مراقبة
+
+ركاب
+صور فوتوغرافية
+مبدأ
+منتجون
+تقدمي
+تجمع
+
+قارئ
+تمثيل
+مطاعم
+يكشف عن
+جذور
+عينات
+محلات
+مجموع
+أرجوحة
+ذيل
+نصوص
+توأم
+
+قدامى المحاربين
+حجج
+
+عمود
+يرتكب
+تعويض
+حواسيب
+حفظ
+دستوري
+عبور
+كثافة
+إسقاط
+قطرات
+ابتدائي
+عرقي
+نفقات
+أسطول
+حاضن
+
+عبقري
+
+
+مستشفيات
+نية
+نكات
+ميكانيكي
+حدائق
+مشاركة
+فترات
+ثمين
+يستعد
+يتظاهر
+بارز
+مثبت فعاليته
+
+سكني
+خواتم
+قمر صناعي
+يهز
+شاطئ
+بقع
+يكافح
+
+مراهق
+درجات الحرارة
+ناقل الحركة
+زي موحد
+خشبي
+إعلانات
+ظاهر
+
+عظام
+ماركات
+قرون
+شيوعي
+شكوى
+مكون
+
+
+واجبات
+عشية
+هيئة التدريس
+مقاتل
+حراس
+
+إنسانية
+ابتكار
+آلات موسيقية
+يستثمر
+تشريعي
+
+دليل
+أمهات
+مقتول
+تمريض
+محتل
+مستمر
+
+جنيه
+لكمة
+سكة حديدية
+تسجيل رسمي
+إصدارات جديدة
+رومانسية
+
+كاف
+نجا
+
+
+نسيج
+اتجاهات
+محاكمات
+تحت الأرض
+افتراضي
+نزهات
+جريح
+
+مرتب
+
+منجذب
+بيولوجي
+
+
+فحوصات
+رقاقة
+بخصوص
+يجرؤ
+قاعدة بيانات
+
+تمييز
+اضطراب
+موزع
+أحياء
+نطاق
+يستكشف
+
+
+لقطات
+عمالقة
+قبر
+تنفيذ
+يحقق
+معمل
+أدبي
+مزدحم
+بيانو
+ثناء
+
+قيود
+صاروخ
+يدمر
+أسرار
+عبد
+استقرار
+حجارة
+
+محطة طرفية
+مرحاض
+تحديثات
+تمت مشاهدته
+علاقة غرامية
+جدول أعمال
+تقويم
+
+جماعي
+محادثات
+تعاون
+أعمق
+
+
+حقوق الملكية
+تقديرات
+فاشل
+منهيا
+ثروة
+بوابات
+عتاد
+فكري
+مشاركة فعلية
+مكسرات
+جزئيا
+عريضة
+عبارة
+جسديا
+يحمي
+
+
+نظام حكم
+أنهار
+جولات
+حكم
+صلصة
+
+بالمثل
+زلاقة
+
+قمة
+حلق
+
+زيارات
+محاربون
+محاسبة
+كائن فضائي
+وحش
+ناقل
+مشهور
+شهادة
+مقتبس
+طين
+تدريب
+زملاء
+مبني
+
+مشتق
+متميز
+
+متعلم
+مؤهل
+كان موجودا
+متابعون
+
+
+امتياز
+ممول
+أثاث
+أجيال
+مضمون
+متكامل
+ذكي
+طائرة نفاثة
+صحفيون
+أسلوب حياة
+إضاءة
+حلقة
+مركز تسوق
+ما وراء البحار
+
+توصيات
+
+يعتمد
+ملحوظ
+ردود
+حكم قضائي
+تضحية
+وحيد
+استراتيجيات
+طاولات
+حكاية
+
+توقيت
+طن
+متطوعون
+ارتدى
+عبادة
+جدير
+تصرف
+باس
+دموي
+تنفس
+
+تعاون مشترك
+عيب
+اعتبار
+يحسب
+ينشئ
+حاسم
+بنات
+مناقشات
+محركات أقراص
+
+مجهز
+موسع
+تجريبي
+كرة أرضية
+درجات
+
+أبرز اللحظات
+قصد
+يشرك
+شعار
+احتمالات
+مصور
+دبوس
+وقاية
+طباعة
+
+علنا
+مضخة
+متكرر
+أجاب
+طلبات
+بذور
+إشارات
+ينزلق
+مساحات
+
+أخصائي
+
+
+
+تهديدات
+متطوع
+مقبول
+يحاول
+سندات
+كنائس
+مؤلف
+فيلق
+يعد
+شارة النهاية
+نزاع
+
+تحرير
+أعدم
+
+متكرر الحدوث
+
+
+تجاهل
+تحسينات
+استثمارات
+هامش
+المريخ
+آلية
+أوبرا
+موازي
+
+
+نفسي
+
+إشعاع
+بحجم
+مذهل
+دبابات
+مواضيع
+قطارات
+مسافر
+
+لحن
+منفعة
+سفينة
+حشيش
+أينما
+استحواذ
+موجه إلى
+
+جريء
+
+يختار
+كلاسيكي
+سري
+مقطع
+مدربون
+عملات معدنية
+مفاهيم
+مؤامرة
+جدل
+يقنع
+اختفى
+
+يفشل
+
+
+وصي
+مشرد
+أداة
+تدخل
+عاشق
+التيار الرئيسي
+قائمة الطعام
+مركب
+متبادل
+مناسبات
+مخالفة
+شفهي
+شعوب
+
+
+لاجئون
+
+استجاب
+
+
+شريحة
+طيف
+إرهاب
+مغامرة
+
+بال
+مصحوب
+معونات
+استهدف
+مقاربات
+يتجادل
+ترتيب
+معتقدات
+قوارب
+حدود فاصلة
+طوب
+كليات
+كبير جدا
+تقليدي
+مخصص
+دي في دي
+إمبراطور
+أصحاب العمل
+
+يسامح
+مكاسب
+مرآب
+إرشادات
+تعامل معه
+استضاف
+استفسار
+مفتش
+قفز
+محمل
+يحافظ
+مقاس
+ومع ذلك
+صحف
+
+أكسجين
+مسحوق
+مدعوم بالطاقة
+وعود
+اقتباسات
+عنصرية
+تقييمات
+تعافى
+
+برغي
+ملجأ
+توقيع
+أبكر
+إضرابات
+
+بدلات
+ألعاب أطفال
+تتبع
+تكريم
+يختلف
+مكان الحدث
+أجور
+آبار
+عجلات
+إجهاض
+يطبق
+اصطناعي
+ينتمي
+
+حروق
+احتفل به
+
+حقوق النشر
+مقاطعات
+ديمقراطي
+وديعة
+وجهة
+متنوع
+رسائل بريد
+حصريا
+تصدير
+الأسرع
+
+وظيفي
+
+
+معزول
+طرق الباب
+هبط
+ضحك
+
+بلدي
+بحري عسكري
+جيران
+نبيل
+الأقدم
+شعبية
+مهنيون
+ردود فعل
+يرتبط
+روبوت
+أوراق مالية
+
+مكبرات صوت
+ينابيع
+جاسوس
+اقتراحات
+مزود
+تعليق
+إرهاب منظم
+خزينة
+نفق
+نقابات
+مذكرة
+أوسع
+بنشاط
+ينطبق
+ترتيبات
+
+بافتراض
+
+عبء
+
+
+ميثاق
+
+تحالف
+يشتكي
+شكاوى
+
+
+بشكل مختلف
+يناقش
+يكسب
+نفقة
+
+
+مضيفون
+
+فورا
+غزو
+
+صانع
+خصوم
+في الهواء الطلق
+نخلة
+
+
+
+مساكن
+رتب
+استقبال
+تنظيمي
+تمت مراجعته
+لفائف
+مطاط
+مؤمن
+متسلسل
+إعدادات
+سقيفة
+
+لاحقا
+
+
+متلازمة
+
+رحلات
+فائق
+استخدام
+عوالم
+عن طريق الخطأ
+ميسور التكلفة
+هاو
+استئنافات
+
+إيقاعات
+سلة
+باختصار
+قناة
+أرخص
+متنافس
+حضانة
+يحذف
+
+مطورون
+تطورات
+يحفر
+نسور
+صاحب عمل
+
+فولك
+وسيم
+عطلات
+فنادق
+
+تكامل
+نزاهة
+تفسير
+شرعي
+أحمال
+الأطول
+مطاحن
+دافع
+زي
+معاش
+تصريح
+أطباق
+صورة شخصية
+
+يذكر بـ
+احتياطيات
+بأمان
+قمصان
+أقصر
+
+اشتراكي
+مستهدف
+
+نظريات
+مؤثر
+معاملات
+تحول مفاجئ
+بطالة
+
+مشاهدون
+رياح
+استيقظ
+مدافع
+غايات
+
+مهزوم
+منفوخ
+فروع
+حملات
+رقائق
+عيادة
+الأقرب
+
+
+محول
+
+خالق
+مخلوقات
+
+محقق
+صعوبات
+إعاقة
+طبق
+بطة
+
+فائض
+سياج
+مقاتلون
+رحلات جوية
+يجبر
+يشكل
+تدريجيا
+عادات
+يسلط الضوء
+حامل
+قلنسوة
+
+متطابق
+إمبراطوري
+تحقيقات
+قانونيا
+كذب
+استمع
+ذكور
+شركة مصنعة
+أمتار
+مسمار
+مفاوضات
+
+تشغيلي
+يمتلك
+التصفيات
+شاعر
+
+متعلق
+مرارا
+تدحرج
+
+حوض
+العبودية
+طقطقة
+أنواع مختلفة
+أرواح
+سرق
+معاملة
+تحول
+محارب قديم
+ثري
+بالإضافة إلى ذلك
+نفخ
+حنون
+
+مزمن
+
+مدان
+ثقافات
+تعامل
+
+
+
+تشخيص
+مفصول
+
+
+
+
+
+كريم
+نفذ
+مدمج
+
+تمزح
+ليزر
+وفي
+ماريجوانا
+عقليا
+مهمات
+
+خصم
+لوحات
+
+
+سجين
+
+مقترحات
+احتجاجات
+بانك
+رادار
+تحيات
+أقارب
+
+خطا
+لافت
+إرهابيون
+
+شاحنات
+موثوق
+سفن كبيرة
+فيلا
+مجلدات
+
+لاسلكي
+تساءل
+لف
+تبنى
+خطوط جوية
+ألبومات
+كائنات
+
+زجاجات
+
+بالجملة
+مخيمات
+شحنة
+تعداد
+ساحلي
+ملون
+
+الكونغرس
+بكى
+تاجر
+اعتبر
+
+إلكترونيات
+ناشئ
+عاطفة
+تأكيد
+أخلاقيات
+إثارة
+استكشاف
+
+
+فكاهة
+بصيرة
+مستثمر
+
+وجبات
+عصب
+مشغلون
+بين عشية وضحاها
+
+مشارك
+فطيرة
+منصات
+مجموعات سكانية
+
+عمليا
+
+
+تأهل
+
+يتراوح
+تصنيف
+يستقبل
+كل منهما
+مقيد
+
+
+عبيد
+رصد
+انتشار
+مستدام
+
+
+تبغ
+أثر
+محاصر
+مهدور
+واسع الانتشار
+قبول
+
+
+نصح
+استشاري
+رسوم متحركة
+
+قبو
+
+معارك
+
+ألغى
+سجادة
+سقف
+كرز
+تصنيف علمي
+
+رموز
+
+واع
+متتالي
+محتويات
+
+مخلص
+معروض
+لا نهاية له
+هرب
+
+إنجيل
+حبوب
+
+ينمو
+تدفئة
+تحديد الهوية
+ركب
+حضن
+
+كبد
+مترو
+حضري
+مناجم
+خليط
+مرشح
+بلوط
+برلماني
+براءة اختراع
+إدراك
+
+
+
+تلاميذ
+محجوز
+استعاد
+بندقية
+منافس
+عداء
+للأسف
+
+مقاسات
+صابون
+رذاذ
+مخزن
+متوتر
+هيكلي
+
+استوائي
+غير ضروري
+عتيق
+حذر
+فدان
+مقتبس عن
+تبن
+
+يقترب
+فني
+
+
+
+محبوب
+بارك
+يحتفل
+مواد كيميائية
+استعماري
+قصص مصورة
+امتثال
+
+يتحكم
+
+أريكة
+سد
+
+يتوسع
+حرائق
+قواعد اللغة
+
+اخترع
+مربى
+طبقات
+إيجار
+عدسة
+مرخص
+ولاء
+مغناطيسي
+
+وحوش
+
+فكرة
+جزئي
+
+دعاية
+انعكاس
+
+
+ثوري
+فضيحة
+تألق
+
+تكتيكات
+
+تغريدة
+
+قرى
+تقبل
+حوادث
+
+سنويا
+اعتذر
+
+اقترب
+وصول
+مشترون
+كازينو
+
+غيوم
+
+
+مخلوق
+
+يقرر
+مرغوب
+احتضن
+برز
+
+طار
+رجل نبيل
+استضافة
+أيقونة
+مفروض
+
+لانهائي
+تركيب
+
+تفاعلات
+تقديم
+ركل
+وضع أرضا
+هيئة تشريعية
+مسؤولية قانونية
+صناع
+ماراثون
+
+موكب
+
+مدرك
+
+طائرات
+
+
+عرض أول
+رئاسة
+
+واقعي
+
+احتفظ
+صخري
+قديسون
+رضا
+حك
+
+ملاءات
+شريف
+خجول
+في وقت ما
+أرواح شريرة
+رياضي
+بصرامة
+أشعة الشمس
+مراهقون
+
+سفر
+
+
+عائد
+متمكن
+قبول جامعي
+مغامرات
+ظهور
+لحم مقدد
+
+قبعات
+ماشية
+فصل
+
+مريح
+مجرمون
+محصول
+مسنون
+قضى على
+أجود
+منح
+حوادث أمنية
+
+أيون
+عشاق
+
+ذو عقلية
+بار
+بودكاست
+محفظة
+إنتاجية
+بروتوكول
+بهدوء
+
+مسؤوليات
+فحص طبي
+مبتسم
+جنوب شرق
+
+ذكر أن
+إجهاد
+مشتبه
+عالج
+نمور
+جدول زمني
+تعذيب
+تداول
+حيل
+توائم
+خضروات
+عمودي
+انتهاك
+محفظة نقود
+ورشة
+ملفوف
+على متن
+
+لهجة
+إدمان
+
+مستيقظ
+شعاع
+ملزم
+
+مشاعات
+محافظون
+جهات اتصال
+قناعة
+منحنى
+مستحق
+تناول الطعام
+اضطرابات
+مدة
+مشجع
+مزارع
+تدفقات
+جينات
+تخرج
+ارتفاعات
+
+
+تفتيش
+ثبت
+
+شدة
+جرد
+تم التحقيق
+دعوة
+قضائي
+برر
+بحيرات
+نحيف
+مكتبات
+
+عضلات
+شمال غرب
+ممرضات
+
+نظير
+كومة
+قابس
+
+
+
+منقح
+
+صرخ
+يحدق
+إحصائي
+عصي
+غرباء
+
+بدل
+وشم
+
+
+مأساة
+
+حديقة حيوان
+وفقا
+
+ناشط
+ناشطون
+
+على حد سواء
+قابل للتطبيق
+توفر
+ثنى
+
+خرق
+كوخ
+قفص
+مستشار
+دوائر
+خزانة
+
+
+مستشار فني
+
+مجاملة
+
+متطلب
+قرص
+
+عشرات
+سفارة
+
+
+
+مجهز بالكامل
+
+سادة
+طيبة
+مروحية
+أسر
+
+
+
+ليبراليون
+إلزامي
+
+ميكانيكيون
+مجرد شيء
+
+
+
+مدين
+
+ظاهرة
+دقيق
+
+وقائي
+مزودون
+ناشر
+حسبما أفادت التقارير
+
+
+جمل
+
+جنسيا
+تزلج
+جراح
+سرقة
+
+غسيل
+مجاور
+اتفاقيات
+تقدير بالجميل
+الجزيرة العربية
+رياضي البنية
+مخول
+بكين
+
+الكاريبي
+تسلق
+مستعمرة
+
+بسكويت
+منهج دراسي
+دلتا
+
+
+انتخابي
+كيان
+مفرط
+تمارين رياضية
+نسوي
+
+
+مجوهرات
+صحافة
+خطي
+عرضي
+موجه
+طيارون
+صلوات
+متوقع سلفا
+
+منع
+أحكام
+سعي
+منعكس
+تذكير
+مستعاد
+يستأنف
+حافة جبلية
+
+مختوم
+
+جداول مائية
+الأقوى
+
+قبيلة
+متغير
+فيكتوري
+مقلق
+
+آس
+
+يتناوب
+
+عمل فني
+رياضي محترف
+حبيبتي
+إفلاس
+قانون الكتب
+
+اهتم
+سلاسل
+
+إدراكي
+منافسون
+أكواب
+
+
+خاص بالأسنان
+دبلوماسي
+فرق عسكرية
+طبل
+افتتاحية
+مفعل
+مسل
+
+أبدي
+قبضة
+
+بسعادة
+انسجام
+هجين
+نوايا
+
+
+محليا
+خلط
+جزيئي
+
+في الوقت الحاضر
+علانية
+نظرة عامة
+
+فلسطيني
+أبرشية
+قصائد
+
+خزاف
+تفضيل
+واعد
+
+مشتريات
+
+محترم
+ترميم
+أناني
+رقيب
+حرير
+طابع بريد
+رغبة ملحة
+ناخب
+يهدر
+أرشيفات
+مصفوفة
+بمساعدة
+
+بطن
+كشك
+جسور
+وحشي
+
+
+مواطنة
+مدنيون
+نزاعات
+إجماع
+إعلان رسمي
+
+تبرعات
+تنانين
+يرسم
+
+وجهي
+
+
+تين
+
+
+الأصعب
+هولندا
+جوع
+تبعات
+استيراد
+مبتكر
+ولاية قضائية
+
+ليمون
+مرفوع
+رئة
+
+جبار
+نقدي
+روايات
+تغذية
+خام
+
+صنوبر
+استطلاعات
+بشكل سيئ
+يتخذ وضعية
+يسكب
+بروتينات
+
+ينشر
+بحت
+استئجار
+محلول
+مكافآت
+غنى
+
+أعضاء مجلس الشيوخ
+
+جنوب غرب
+استوديوهات
+ناجون
+حكايات
+بعنوان
+تقاليد
+غير محدود
+مغسول
+ساعات يد
+ينصح
+ظهورات
+
+متحدى
+سجائر
+يتكون من
+طائفة
+ألبان
+عزيزتي
+يوصل
+
+يوميات
+
+حواف
+مدخلات
+يورو
+
+صادرات
+
+يطير
+حوكمة
+مسخن
+والأهم من ذلك
+
+
+
+ينوي
+جينز
+طائرات نفاثة
+
+دعوى قضائية
+تسرب
+ولاعة
+
+فئران
+موسيقيون
+شغوف
+
+منع حدوث
+جهاز استقبال
+توصية
+شغب
+أكثر أمانا
+
+محكوم عليه
+
+جمجمة
+فتحة
+تمثال
+استسلام
+
+رقيق
+بدقة
+علاجات
+غرد
+
+تنويعات
+
+
+يوافق
+ادعاءات
+مرتقب
+يوافق على
+مهندس معماري
+
+
+سلالة
+تربية
+عروس
+برعم
+كبير الخدم
+مهن
+مشاهير
+كتكوت
+كوكا كولا
+قابل للمقارنة
+مقاول
+
+قطر
+دبي
+دبلن
+مكب نفايات
+ثنائي
+ديناميكيات
+
+
+
+خرافي جدا
+جنية
+آباء
+يركز على
+يطوي
+غريب الأطوار جدا
+قمار
+برفق
+
+مركز محوري
+حتمي
+
+ملصقات
+ناقص
+
+
+مبطن
+نزل
+اللوردات
+جدارة
+مايكرو
+
+مهووس
+
+جسيمات
+قس
+عقوبات
+بشكل دائم
+حيوانات أليفة
+جيوب
+يتنبأ
+
+
+
+مطبوعات
+
+
+متمرد
+إصلاحات
+بشكل منفصل
+يرتجف
+
+
+من بطولة
+صراعات
+
+أذواق
+
+رسوم مرور
+ممزق
+مأساوي
+متحول
+
+نوع مختلف
+مشاهدة
+منتشر
+مستودع
+
+أرملة
+زوجات
+
+يؤثر على
+
+
+يجيب
+يقيم
+افتراض
+مطمئن
+تجنب
+
+
+لحية
+أدمغة
+
+
+زعماء
+علق
+حوسبة
+
+يجري
+عاقبة
+شاشات عرض
+انبعاثات
+
+تميز
+غابات
+
+فواكه
+
+متخيل
+
+ركلات
+أساطير
+مجلات
+مصفوفة رياضية
+
+مونتريال
+دراجة نارية
+على مستوى البلاد
+بلطف
+ترشيح
+
+
+
+نظرة مستقبلية
+تافه
+موانئ
+
+
+آفاق
+دور النشر
+
+كمي
+المتمردون
+
+قصب
+عهد
+يستجيب
+محتفظ به
+يرتفع
+
+يمسح ضوئيا
+
+قطاعات
+سراويل قصيرة
+
+متخصص
+
+مؤيد
+
+إصبع القدم
+بلوزات
+
+
+جروح
+
+
+يزعم
+سيارة إسعاف
+
+ورقة اقتراع
+بطاريات
+مقبرة
+
+سيجارة
+مضغوط الحجم
+يكمل
+استشارات
+تبريد
+زوايا
+عجز
+عرض تجريبي
+مظاهرة
+
+متبرع به
+متقن
+شيخ
+مصادف
+
+ألياف
+
+بقالة
+موجه بدليل
+غينيا
+في منتصف الطريق
+أسعد
+كعوب
+بدن السفينة
+باستقلالية
+
+أصر
+
+تفاعلي
+حميم
+ملابس للغسيل
+
+قتالي
+نيجيري
+شمال شرق
+يراقب
+تعبئة
+
+سياسيا
+
+
+أولويات
+
+
+
+نبض
+
+صفات
+ملكات
+عقلاني
+إصلاحات جذرية
+
+
+مزق
+ظلال
+
+سلسلة انتصارات
+
+تكنولوجي
+مؤقتا
+تسامح
+سياح
+تقليديا
+سافر
+حلويات
+تعيس
+ينجز
+
+يغير
+اعتذار
+منسوب
+يتوسل
+انتماء
+
+نزال
+بولينغ
+نحاس أصفر
+طنين
+محاصيل
+يعلن
+مصممون
+مشخص
+ديزل
+أبعاد
+يغمس
+مزعج للغاية
+
+فساتين
+فعالية
+مستبعد
+
+إيداع
+فر
+
+رسم بياني
+
+كراهية
+
+
+بالحكم على
+فرسان
+
+جلالة
+قياس
+قياسات
+وسيط
+من القرون الوسطى
+تنقل
+جرائم قتل
+
+فرن
+حبوب دواء
+كواكب
+عائدات
+
+نطاقات
+جرذان
+يتقاعد
+
+همجي
+خوادم
+هز
+مطلق النار
+أشقاء
+يوما ما
+متطور
+رسائل مزعجة
+سرعات
+وقفة
+ساكن
+داعم
+جراحي
+
+مد وجزر
+أسفار
+
+احترار
+عطلات نهاية الأسبوع
+
+انسحاب
+الأصغر سنا
+شيخوخة
+شركة طيران
+بدائل
+
+تدقيق
+أصيل
+إلى الوراء
+شقراء
+
+حشرات
+مداهمة
+
+مقاطع
+ياقة
+يمتثل
+معدود
+
+مطلق
+يتبرع
+
+
+صدى
+محررون
+عاطفيا
+يعزز
+يختبر
+
+نكهة
+طوابق
+لعين
+جهل
+
+مهاجر
+مستحث
+
+
+اختراع
+
+رياضياتي
+في غضون ذلك
+أظافر
+الأحدث
+
+جوزة
+
+
+
+خط أنابيب
+مزروع
+تسعير
+يشكك
+
+متجدد
+استقال
+خطايا
+رسم تخطيطي
+تفوح منه رائحة
+حقد
+راع
+يقوي
+أوتار
+حراري
+حرف
+
+شهد
+مكان العمل
+
+
+كائنات فضائية
+محلل
+اللغة العربية
+قطبي شمالي
+تمريرات حاسمة
+
+مشتر
+قنب
+بطولات
+كنيسة صغيرة
+مؤتمرات
+
+حاوية
+رعاة البقر
+
+
+
+بعدي
+ينتخب
+مرتفع
+
+مدراء تنفيذيون
+فرو
+حصاد
+عنوان رئيسي
+
+
+يصر
+خردة
+
+ردهة
+آليات
+
+
+
+ملاحة
+فقرة
+شبه جزيرة
+
+مربح
+محافظات
+مزرعة ماشية
+أشعة
+بشكل معقول
+
+الباقي
+مخططات
+شاشات
+
+شعور
+
+
+جوارب
+
+
+وبذلك
+عتبة
+إطارات
+قبلي
+قبائل
+صندوق السيارة
+عدم اليقين
+مصاص دماء
+
+
+
+وفقا لذلك
+
+
+جمعيات
+جماهير
+محور
+شارة
+
+بث إذاعي
+رصاص
+حافلات
+ناقلات
+كراسي
+منظف
+تعقيد
+محير
+استشارة
+قاري
+
+عمدا
+ألماس
+قاموس
+كرامة
+
+غوص
+غرور
+حماس
+بيئات
+معادلة
+يستخرج
+المفضلة
+
+متدفق
+ثلاجة
+
+
+خريجون
+أمعاء
+حاملون
+أيديولوجيا
+حمقى
+إدماج
+مبادرات
+هوام
+
+عزلة
+حارس مرمى
+حمل صغير
+كذاب
+
+
+زئبق
+
+أعصاب
+ملاحظات علمية
+
+مسارات
+أقران
+
+بلاتين
+
+ممدوح
+مباني
+احتمالية
+مستجوب
+يرفض أن
+استقالة
+
+
+رف
+رهانات
+مقبلات
+ملتصق
+يشترك
+أسطح
+
+يتعب
+أبراج
+تحويلات
+
+جهد كهربائي
+يحذر
+
+
+ألومنيوم
+شقق
+
+
+كفالة
+حواجز
+كان ينتمي
+
+ذكر الأيل
+يتميز
+حضارة
+مقاولون
+إبداع
+تجار
+
+وكر
+رغبات
+خيبة أمل
+قرص صلب
+يدخل
+
+
+إطارات صور
+تحرش
+
+يدرج
+خمور
+تدليك
+
+أفسد
+موسيقار
+لا سيما
+أوركسترا
+طرود
+
+شارك
+
+
+كهنة
+بشكل خاص
+
+يسحب بقوة
+تأهيلي
+استدلال
+مراسلون
+ورود
+شائعات
+يبحر
+سلمون
+
+
+محض
+نوبات عمل
+الأصغر
+خصيصا
+كافح
+
+
+نظري
+أخشاب
+تغريدات
+جانب إيجابي
+حث
+زائر
+فيتامين
+تطوعي
+قمح
+سوط
+ذئاب
+معصم
+معنف
+
+أميرال
+
+مراهنات
+ذقن
+
+
+استنتاجات
+
+اتصل
+
+انقلاب
+منتقد
+فظ
+
+مدافع عنه
+شياطين
+ودائع
+إفصاح
+تخلص
+
+
+تبرع
+مجرور
+طائرة مسيرة
+لقاءات
+يضمن
+
+مرافقة
+امتحانات
+بحزم
+دقيق القمح
+هندوسي
+ممتلكات
+مستقل فنيا
+غير مباشر
+يلهم
+
+
+أجريت معه مقابلة
+بلطف شديد
+لطف
+مسرب
+السكان المحليون
+يانصيب
+حجم
+
+
+أعضاء الجسم
+
+منافذ بيع
+معلمات
+تعهد
+محتجون
+يثبت أن
+دعاية إعلامية
+
+جرو
+ضاع
+ظلال ألوان
+سيليكون
+
+تهجئة
+مشتركون
+استطلاعات رأي
+الناجي
+تلغراف
+لقاح
+فينيل
+
+عجائب
+
+شركة تابعة
+لجوء
+منحن
+بروكسل
+بند
+عنقود
+اشتكى
+
+اتساق
+أسطوانة
+راقص
+أصم
+ديون
+إنكار
+رصيف
+جلي
+توقع
+بعثة
+يعبر عن
+
+ييسر
+إخفاقات
+إنجاز باهر
+أحفوري
+تأسيس
+
+
+أدلة سياحيون
+أمانة
+غير لائق
+رضيع
+مستهل
+حقنة
+
+إهانة
+
+بين الولايات
+
+إعجاب
+رفاق
+متوسطي
+أنيق ومرتب
+يتفاوض
+التزامات
+يعوض
+كمال
+خنازير
+قراصنة
+
+
+
+مسبار
+
+متوقع مستقبلا
+
+ربع سنوي
+وصفات
+
+إعادة تأهيل
+مقاوم
+راكبون
+صواريخ
+
+إبحار
+أشكال
+انزلق
+يتسلل
+
+متقرح
+تكهنات
+شديد الانحدار
+
+خليفة
+يستهدف
+
+متجه
+انتهاكات
+يزن
+على الإطلاق
+
+
+أسلاف
+أرشيف
+ذري
+فول
+نتوء
+أزرار
+كوكايين
+مقنع
+
+مضاعفات
+يشيد
+
+
+مناظرات
+المدعى عليه
+تأخيرات
+كثيف
+بيأس
+عقيدة
+يفضح
+ماليا
+حفلة عمل
+مرفأ
+
+هيدروجين
+يعني ضمنا
+سليم
+مدخول
+غير ذي صلة
+فك
+قطيطة
+عشب الحديقة
+
+ميداليات
+مخطئ
+بيضاوي
+شفقة
+
+حمال
+حصص
+نبي
+
+
+استفتاء
+لاجئ
+
+مدور
+
+يرضي
+موازين
+موسمي
+شرائح
+معقول التفكير
+منزاح
+
+
+
+يخطو
+زملاء الفريق
+لمسات
+
+سافر كثيرا
+ملتو
+كتابات
+كهرمان
+كاحل
+توحد
+أعزب
+توت بري
+مليارات
+ثيران
+تنمر
+رأسمالية
+
+شهادة اعتماد
+مميز لـ
+أعمدة
+متوافق
+حفلات موسيقية
+
+
+
+حجة مقنعة
+مقترن
+فضول
+بهجة
+
+كيانات
+استثناءات
+فيضانات
+
+أسس
+تخوم
+جغرافي
+يستوعب الفكرة
+سهل الاستخدام
+حافز
+
+
+
+حارات
+
+جنون
+تفويض
+لا ينسى
+
+أقليات
+
+
+
+بوكر
+محمول
+مسعر
+عشوائيا
+تصنيفات
+
+
+
+سطو
+يفرك
+عداؤون
+متناثر
+كشاف
+
+جنسانية
+يصيح
+صفعة
+شريحة لحم
+خلافة
+مشرف عام
+
+يكنس
+تكتيكي
+
+شامل ودقيق
+رسوم دراسية
+ورم
+متغيرات
+متفاوت
+بيع بالجملة
+
+تابع لـ
+تفاح
+معماري
+مدفعية
+مجمع القطع
+شواطئ
+نحل
+صعود الطائرة
+
+قماش الرسم
+واد عميق
+خد
+دائري
+دورة دموية
+مصادفة
+ممثل كوميدي
+
+
+
+ضمير
+مبردة
+لا تحصى
+كاري
+متوفى
+تفان
+
+احتجاز
+خلافات
+يوظف
+
+صريح
+صراحة
+ذو عينين
+إنفلونزا
+محرم
+كسر عشري
+مشاة
+جزء لا يتجزأ
+
+
+مختطف
+محاضرات
+بخفة
+
+
+رخام
+
+يذوب
+أوضاع
+مرشح لمنصب
+
+جنحة
+تغليف
+وطنيون
+قرصان
+قطبي
+تنبؤ
+معاينة
+
+يسعى وراء
+أحجية
+إعادة إعمار
+مشهور جدا
+وحي
+عالم دين
+أسماك القرش
+يطلق النار
+تنورة
+اجتماعيا
+منتجع صحي
+ارتفاع حاد
+يقلب
+محشو
+بشكل جوهري
+ضواحي
+
+أصابع القدم
+هدف في كرة القدم الأمريكية
+سمات
+رحلة طويلة
+صعب ومخادع
+
+ملابس داخلية
+
+خصر
+مرحب به
+ظرافة
+
+إكسسوارات
+مدافعون عن
+
+مواعيد
+افتراضات
+باليه
+صفقة رابحة
+
+
+مدونات
+مكابح
+رجل أعمال
+
+رحمة
+مصحح
+تصحيح
+أبناء العم
+ناقد
+مدافعو الفريق
+
+
+ضائقة
+توثيق
+شكوك
+بشكل كبير جدا
+
+
+مصعد
+تبادلات
+أعذار
+مصانع
+بشير
+نزهة سيرا
+أجوف
+وطن
+مستورد
+دوليا
+قبّل
+
+ترخيص
+يحد
+
+البر الرئيسي
+وضع علامات
+رسول
+معادن
+قذائف صاروخية
+قلم رصاص
+فلسفي
+أنابيب
+بلازما
+التماس
+
+محفظة نسائية
+لاعب الوسط
+
+بلاغة
+
+مستعجل
+
+
+علماني
+
+ذو سيادة
+مواصفات
+
+زوج أو زوجة
+مشرف
+
+يعلّم
+مرعب
+متعقب
+متداولون
+أصناف
+
+برية
+
+مستشار خاص
+
+تشريح
+
+متقدمون
+
+أسمنت
+شطرنج
+يستشهد
+مستعمرات
+مركب المواد
+يتألف
+مجالس
+مزين
+مندوبون
+يحلم
+يمكّن
+أجرة
+
+
+يخمن
+علكة
+هواية
+صيادون
+معبود
+وهم
+غير صحيح
+
+
+قفزة
+يحدد موقع
+أقفال
+
+
+نمذجة
+
+
+التواصل المهني
+
+يعارض
+أمثل
+عبوات
+تصاريح
+ينفجر
+بريدي
+تنبؤات
+
+
+مدع عام
+تمرد
+مستلم
+
+منقذ
+متين
+مساهمون
+ذو جوانب
+
+صاح
+بهار
+يعصر
+عواصف
+
+مشتبه بهم
+مكتسح
+تضاريس
+مرتعب
+ذو طابع
+يهدد
+مسرور جدا
+منشفة
+
+أنابيب صغيرة
+فاقد الوعي
+يتفاوت
+فضيلة
+يتمنى
+
+
+مطارات
+آمين
+رماد
+خاص بالسيارات
+ساحة المعركة
+يتسول
+حزمة
+
+خسائر بشرية
+
+لجان
+اقتران
+
+أبقار
+صرخات
+
+أغمق
+نزول
+سطح المكتب
+يطلب رقما
+
+إعاقات
+
+فترات تراجع
+
+إقصاء
+
+زنجبيل
+حكام
+
+تصوير طبي
+ضمني
+يبهر
+
+برطمان
+تقاض
+معلم ومرشد
+
+معادن طبيعية
+عمال مناجم
+
+
+يحتل
+أرثوذكسي
+نفقات عامة
+رسام
+مسدس
+طابعة
+عرضة لـ
+مغيرون
+
+متأملاً
+فوج
+لم الشمل
+ملاذ
+الشيطان
+بحار
+
+مستشعرات
+أصداف
+حصار
+كم
+
+موسيقى تصويرية
+خطابات
+عمود فقري
+
+
+
+ولاية
+ملمس
+أمين الصندوق
+مثلث
+غير واضح
+ممتص
+مودة
+
+
+مخبوز
+
+بشكل جميل
+توراتي
+بوو
+منهار
+
+
+ريف
+متشقق
+رافعة
+وفد
+ديموغرافي
+أوصاف
+متبرع
+الأسهل
+يثقف
+
+
+
+يتجاوز
+باستثناء
+تعبيرات
+نسيان
+امتنان
+هيروين
+مدمن
+رسم توضيحي
+يفرض
+
+مفسر
+
+
+أطوال
+صالة
+مخطوطة
+مشاة البحرية
+نعناع
+جزيئات
+
+إنتاجات
+
+
+
+موثوقية
+باحث
+تجار التجزئة
+
+
+منحوتة
+حواس
+كاشف
+
+مدخن
+
+لاهوت
+متوج
+
+تحت الماء
+
+
+
+شمع
+ياي
+مساءلة
+كحولي
+
+
+
+مهندسون معماريون
+
+
+مستعار
+كتالوج
+
+خيري
+نقر
+
+
+تألف
+
+منسق
+
+دنماركي
+
+مصاغ
+
+
+أنثوي
+أسلحة نارية
+نافورة
+إبادة جماعية
+لمحة
+
+
+
+عبري
+مسقط الرأس
+إنساني
+مناعة
+
+موروث
+قتلة
+موسوم
+
+
+
+مذبحة
+قومي
+
+ضرورة
+
+مراقب
+
+اختياري
+
+مركون
+لصق
+
+
+
+ضغوط
+ازدهار
+ترفيهي
+
+أديان
+
+
+
+مستوطنات
+
+سماوات
+أذكى
+ابتسامات
+
+رعاة
+طوابع
+
+ضاحية
+مغنى
+موردون
+أقراص
+بشكل فظيع
+
+أثلاث
+
+مضطرب
+لفظي
+منتهك
+غناء
+صوف
+
+
+
+
+
+يمكن القول
+جيوش
+
+معالم سياحية
+بالون
+بيرة
+أجراس
+ملام
+
+لواء
+دفن
+
+كاردينال
+
+شمبانيا
+
+كروم
+وضوح
+كلاسيكيات
+
+جمع
+يختتم
+
+
+شقوق
+راقصون
+إخراج
+
+خندق
+قبة
+جفاف
+بط
+
+علو
+رواد أعمال
+احترام
+
+مالية
+تشطيبات
+مؤطر
+
+مؤرخ
+أفقي
+ضيافة
+رهينة
+الأكثر سخونة
+بشكل فردي
+حتماً
+يدوم
+دوريات
+
+محو الأمية
+زيجات
+
+مضلل
+رطوبة
+
+إشعارات
+هوس
+
+جسيم
+فول سوداني
+
+
+بترول
+صيدلاني
+
+يعيد بناء
+تسجيلات
+
+خزان
+يحترم
+
+إحساس
+
+راعي
+مكوك
+منحدر
+
+متخصصون
+
+مطعون
+
+متصلب
+
+مقاضى
+
+محلف
+
+اتجار
+شفافية
+ثالوث
+عاطلون
+يوحد
+يفتح القفل
+
+مسحوب
+تم الوصول
+معاكس
+التصويب
+
+برهة
+سلوكيات
+دراجات
+سمسار
+متصفح
+
+خلوي
+كوكتيل
+سمك القد
+تكييف
+
+متعاقد
+أزياء
+
+طواقم
+أشبال
+
+
+
+
+مضاعف
+زوجي
+اقتصادات
+مضمن
+
+
+يطعم
+
+مولع
+
+
+صقور
+وريث
+
+محرقة
+
+إندونيسي
+يفتقر
+مالك العقار
+إطلاقات
+مائل
+عرضة
+
+بؤس
+
+متاحف
+
+وجهات نظر
+عبارات
+طاعون
+سهول
+بشكل إيجابي
+
+ملفات شخصية
+متابع
+غارات
+رواتب
+
+بحدة
+حمامات
+
+
+تضامن
+
+خارق للطبيعة
+مفاجآت
+
+
+في جولة
+
+
+يشذب
+مظلة
+
+
+عوائد
+دير
+
+
+
+
+بارون
+بلا بلا
+
+منحوت
+جوز الهند
+
+
+
+مصداقية
+
+بشكل نقدي
+دلافين
+عقارات
+مرشحات
+
+
+
+نميمة
+أجداد
+
+ترويسة
+طرق سريعة
+
+واردات
+حوافز
+
+محققون
+
+يطرق
+تسريبات
+
+بطانة
+البشرية
+رسم الخرائط
+أقنعة
+متري
+ميليشيا
+تسمية
+عقدة
+عقبات
+فتاحة
+
+مؤدون
+عديم الجدوى
+أقطاب
+تفضيلات
+
+قرب
+
+مؤهلات
+حارس غابات
+
+مستأجر
+معكوس
+
+حزن
+سيناريوهات
+انتقائي
+كبار السن
+اشتراكية
+
+ممدود
+ماص
+مستأجرون
+شرفة
+
+
+بلا شك
+
+يتحقق
+صافرة
+ورش عمل
+
+
+
+شهية
+فناء خلفي
+عطاءات
+لوحة إعلانية
+متنمر
+كابلات
+
+كتاكيت
+متصور
+يستشير
+حوادث تحطم
+حشود
+
+مذاب
+يميز
+
+
+
+أوروبيون
+
+مهرجانات
+جبهة
+أجانب
+قبور
+مسكون
+بشكل غير قانوني
+رسوم توضيحية
+ميال
+غير رسمي
+
+إقراض
+قلم تحديد
+
+مشير
+نضج
+
+
+نينجا
+موضح
+تربية الأطفال
+قمم
+حمامات سباحة
+استعدادات
+إشكالي
+
+
+ترويجي
+محترفون
+مستقبلي
+
+
+نهضة
+يلغي
+أعمال شغب
+لحم مشوي
+ملحمة
+صالون
+
+منزلق
+صوديوم
+
+يبتلع
+منهجي
+مسارح
+
+مضبوط
+غير مدرك
+جارٍ
+موحد
+غير مستقر
+صغير جداً
+ووهو
+سحاب
+عضلات البطن
+وفرة
+
+
+استقلالية
+معمداني
+سلوكي
+نسيم
+كرنفال
+سلعة
+عضو الكونغرس
+حاويات
+تعاوني
+ارتباط
+
+صلبان
+ستارة
+منحنيات
+يعرّف
+يسلّم
+يوضح
+عجين
+محفور
+مهدد بالانقراض
+ظرف
+
+زمالة
+خيالي
+
+
+يفي
+فجوات
+جرانيت
+
+
+
+أوسمة
+رؤى
+غريزة
+
+
+القضاء
+قفزات
+
+
+
+
+لوجستيات
+
+خادمة
+
+قيقب
+عقلية
+عشيقة
+
+قرود
+أخلاق
+فانٍ
+
+زيوت
+عملياتي
+
+رقع
+استلام
+
+يصب
+مرموق
+
+كميات
+نصف قطر
+تتابع
+منصة حفر
+قام
+صفوف
+عمليات بحث
+ابتسم
+وجبات خفيفة
+ثعابين
+
+شرائط
+حيلة
+خاضع
+مشفوط
+ضوء الشمس
+
+رمزي
+مزامنة
+دافع الضرائب
+مغرى
+
+ثلاثية
+أوزان
+كرسي متحرك
+مصاحب
+اتهامات
+أحماض
+مسؤولو النظام
+بُث
+
+اعتذارات
+تعسفي
+
+
+طُعم
+لحاء
+
+مدون
+حمالة صدر
+أخوة
+بوذي
+بنّاء
+كعك
+
+احتفالات
+رقابة
+يستوضح
+
+تجميع
+ملحن
+
+
+مراسلات
+راعي بقر
+متهمون
+
+كارثي
+
+طبعات
+منتصب
+
+مواتٍ
+نسوية
+
+منتديات
+
+
+بنزين
+
+محكوم
+حكومي
+حفيد
+قاعات
+مقابض
+أثقل
+تلميحات
+
+يدمج
+
+مطول
+
+تلاعب
+
+يسخر
+مكانة متخصصة
+
+رواق
+مصوَّر
+ممسوس
+
+سكك حديدية
+قراءات
+
+أختام
+ثانياً
+تسلسلات
+
+شوكي
+حلزون
+يبصق
+
+متتالٍ
+
+علاجي
+
+في الوقت المناسب
+حوض استحمام
+طالب جامعي
+مُنجز
+يورانيوم
+ينطق
+فيتنامي
+أسلاك
+
+محللون
+
+
+
+ذو علامة تجارية
+قلبي
+كاثوليك
+
+
+مواجَه
+متحطم
+ضوء النهار
+
+
+
+
+عقود آجلة
+جل
+علم الوراثة
+إوزة
+
+كاره
+كعب
+
+نزلاء
+مُوجَّه
+سكاكين
+ماليزي
+هوامش
+حصيرة
+احتكار
+على المستوى الوطني
+نوبل
+
+
+آلام
+أعمال ورقية
+مقذوف
+شعراء
+تسمم
+فوراً
+أمطار
+متعافٍ
+تجديد
+
+
+
+
+بائعون
+
+
+
+مهشم
+انسكاب
+بثبات
+
+
+بجعة
+
+
+وشوم
+يشهد
+
+
+مسافرون
+خيانة عظمى
+أمناء
+بول
+فانيليا
+
+أفغاني
+
+
+
+استأنف
+تصفيق
+أصلع
+
+
+جمعيات خيرية
+
+ينتقي
+تركيبات
+
+مسابقات
+
+ينقل
+
+
+منحنٍ
+متراجع
+
+وجهات
+تشخيصي
+تفاضلي
+
+مسافات
+مانحون
+محمّل
+اقتصادياً
+يسلي
+مقيَّم
+
+مؤسسون
+ضمانات
+رطوبة الجو
+
+صور بلاغية
+يلمح
+دلائل
+متأصل
+
+شوط
+براءة
+
+جزيرة
+تبرير
+تراخيص
+
+مافيا
+آداب
+مرح
+مبشر
+قومية
+مشاغب
+مُبلَّغ
+سيئ السمعة
+يطيع
+
+
+
+بشكل مفرط
+
+فارسي
+
+مصورون
+اقتراع
+فرقعة
+سجون
+نموذج أولي
+يقطين
+مضخات
+ملكوم
+ممر مائل
+مفاعل
+شعاب
+مكرر
+منعش
+امتناع
+
+
+مريمية
+يحلق
+
+أبسط
+يغرق
+فتحات
+
+مدبر
+
+
+
+نقاط قوة
+
+نجم كبير
+
+لصوص
+متفكر
+أنسجة
+طفل صغير
+
+
+
+كلياً
+تكبير
+
+محتسب
+
+تعديلات
+رئيس الأساقفة
+أساسيات
+خفافيش
+ببليوغرافيا
+بشكل عام
+كالسيوم
+شموع
+للفرد
+يقين
+خدود
+
+استشهاد
+أدلة
+جماعياً
+إعلانات تجارية
+عمولات
+انضغاط
+مؤلف من
+محصور
+جماعة المصلين
+
+إحداثيات
+مكعب
+معلناً
+زخرفة
+
+تعريفات
+متعمد
+
+أرباح الأسهم
+جر
+انجراف
+صبغة
+
+إلكترون
+إنزيم
+تطوري
+معروضات
+امتدادات
+
+شظايا
+
+جيولوجي
+عالمياً
+غرامات
+معلم روحي
+مخترق
+يفقس
+الهندية
+مؤرخون
+هرمون
+غير كافٍ
+لانهاية
+عمداً
+مفاصل
+كيلومترات
+مختبرات
+دانتيل
+خاسرون
+بصوت أعلى
+
+يسير
+سوق
+غشاء
+عبث
+معدني
+منهجية
+تحويرات
+
+سفاح
+قيلولة
+نيكل
+ترشيحات
+مرقّم
+قرابين
+متجاهَل
+شراكات
+
+
+مسكوب
+متمرس
+سلف
+
+اختبار قصير
+هطول الأمطار
+المستلمون
+يتعلق
+اعتمد
+
+إعادة عرض
+تنقيح
+
+لوح أردواز
+
+تقوية
+
+
+مُعلَّم
+
+أشرطة
+مثبت الكرة
+أدلى بشهادته
+ألحان
+أنفاق
+شفق
+آيات
+مفردات
+
+مشجر
+يخت
+يرافق
+وفاق
+
+خوارزميات
+رامي سهام
+
+حلاق
+كتيبة
+مزايدة
+
+
+
+بلغاري
+نجار
+
+
+
+
+
+محتجز
+ثاني أكسيد
+دمى
+مدبلج
+فيلة
+استمتاع
+عادم
+منتهي الصلاحية
+المهاجمون
+بطاطس مقلية
+جمع التبرعات
+
+
+أصح
+منزلي الصنع
+معدٍ
+
+ظلم
+استفسارات
+أنسولين
+يفسر
+
+سترات
+
+غطاء
+قصر ريفي
+تحفة
+
+مرايا
+راوٍ
+شباك
+سمنة
+متحيز
+
+مهر
+وقف للتصوير
+
+
+ممتد
+بروتستانتي
+ضخ
+تلميذ
+مجنّد
+اعتماد
+
+معتمداً
+تنفسي
+احتفاظ
+مكافأ
+شريطة
+رفيق السكن
+
+رمال
+جداول زمنية
+انتقاء
+بندقية صيد
+مغنون
+انفعل
+
+يفسد
+مدلل
+غواصة
+إحدى الضواحي
+جراحون
+متعاطف
+فرض الضرائب
+
+يخضع
+الزهرة
+وزنَ
+اكتساب
+
+معترفاً
+محاذى
+سهام
+أطلس
+رهبة
+موازنة
+حظر
+أساقفة
+بناؤون
+علب
+سلاح الفرسان
+تابوت
+جامعو التحف
+شيوعية
+قائد أوركسترا
+يواجه
+
+
+زخرفي
+
+
+نازح
+
+
+خلود
+يتطور
+استخراج
+دهني
+
+سباحة حرة
+غراء
+مشعر
+
+
+
+
+ساخر
+افتقر
+سيدة
+ذائب
+المراسلة
+ميكروويف
+كائنات حية
+نشأ
+أونصة
+يقشر
+معاشات
+مؤدٍ
+نزهة
+دبابيس
+ممارسون
+
+العناية الإلهية
+وسيط روحي
+عالم نفس
+دمية متحركة
+إنجابي
+طالباً
+
+يقيد
+
+مسترجع
+أضلاع
+
+تنافس
+
+نقانق
+يستولي
+لزج
+لدغة
+بما فيه الكفاية
+
+عروش
+علامة صح
+متتبع
+صناديق ائتمان
+درس تعليمي
+العشرون
+
+
+شاغر
+فتحة تهوية
+جوار
+متجول
+خزانة ملابس
+دفء
+نقاط ضعف
+
+موصل بالأسلاك
+تعديلات دستورية
+تحليلات
+
+
+خلفيات
+عضات
+قاذفات
+
+مُربّى
+بوذا
+نشرة
+رأسمالي
+عيادات
+
+رفقاء
+مقارنات
+
+يتعاون
+
+منسوخ
+
+يكبح
+رقصات
+
+
+
+
+خصومات
+يوزع
+بكفاءة
+
+
+متفجرات
+فاشي
+ريش
+تجهيزات
+غمرته المياه
+أكثر امتلاءً
+مقامرة
+
+أحفاد
+أوصياء
+غير ضار
+جلسات استماع
+يتردد
+أخفى
+وركان
+مجري
+نظافة
+تخيلي
+مسجون
+غير متسق
+روضة أطفال
+بصوت عالٍ
+إهمال
+شمالي غربي
+مخالفون
+قمع
+
+في الصورة
+رامي
+
+مأهول
+يطرح
+متموضع
+
+
+مراقبة قضائية
+
+
+مضخوخ
+قضبان
+مستقبِل
+تصيير
+تكاثر
+حجوزات
+روبيان
+أوجه شبه
+جلود
+منحدرات
+مُهجّى
+متحدث رسمي
+
+
+
+
+ذاتي
+يحيط
+
+كاسح
+متأرجح
+
+
+تريليون
+سكان أصليون
+أكاديميون
+تبني
+محاذاة
+
+معدّل
+
+
+
+مصرفي
+
+مخزن مؤقت
+مفروم
+تشاركي
+
+
+مُخترق
+
+
+كوني
+بلورات
+
+مظاهرات
+راحل
+أعماق
+نمائي
+ديسكو
+جرعات
+درج
+طائرات مسيرة
+
+
+يستبعد
+معفى
+فضح
+
+
+
+رغوة
+مطوي
+أبرز
+دفيئة
+
+تسلسل هرمي
+مُثل
+هويات
+منشآت
+باطل
+يشم
+بشكل مشترك
+أطقم
+خفيف الوزن
+
+منصهر
+أيض
+
+متفاوض عليه
+
+
+عُقد
+
+أوميغا
+
+
+أبوي
+محاكاة ساخرة
+إفراج مشروط
+
+
+سابقة
+سائد
+حفلة التخرج
+ترقيات
+ثعبان الأصلة
+
+
+يصيّر
+المستجيبون
+
+
+
+
+
+تقسيم
+سترة صوفية
+
+توترات
+معذّب
+قوة الجر
+جرار
+سلمون مرقط
+
+غير مرغوب
+
+
+تحذيرات
+ديدان
+وفير
+أفارقة
+جبر
+هوائي
+ينسب
+تجربة أداء
+مصرفيون
+عاض
+بناء العلامة التجارية
+برافو
+كرادلة
+شهادات
+
+
+أمر
+مفوضون
+
+مقارن
+
+يغزو
+
+متنازع عليه
+استمرارية
+
+
+الأعمق
+أعطال
+مُجسَّد
+
+
+ديناصور
+محكوم عليه بالفشل
+صرف
+معادلات
+
+
+إنصاف
+جناية
+
+صوان
+زهري
+تحقق
+بشكل أساسي
+انتزاع
+أحشاء
+شعيرات
+تسليم
+
+أيديولوجي
+شاغل المنصب
+
+قاصر
+فاصل
+هلام
+اختطاف
+
+عدسات
+يلعق
+حرفي
+قمري
+أمومي
+أدوية
+
+
+عفن
+مسمّر
+ملاصق
+
+مراقبون
+حدوث
+ذرية
+
+وسادات
+براءات اختراع
+مسار
+خوخ
+
+حبكات
+بولو
+مقدم البرنامج
+
+تحريم
+دعامة
+
+يوصي
+
+يخفف
+بشكل ملحوظ
+تم إصلاحه
+
+شطائر
+أقمار صناعية
+كشافة
+كتاب مقدس
+
+ندوة
+
+بساطة
+
+
+
+ستيريو
+مكملات
+سيمفونية
+كتاب مدرسي
+لاهوتي
+
+متخفي
+غطاء نباتي
+وريد
+مخمل
+باعة
+
+ترحيبي
+حيتان
+
+محاسب
+
+مسلي
+عوارض
+
+تعرض للخيانة
+
+ملياردير
+مدونون
+تجاوز
+إلغاء
+
+محفز
+أرز
+
+تركيزات
+
+سلبيات
+جثة
+زينة
+يبرهن
+
+نرد
+دبلوم
+كوارث
+خرج من المستشفى
+
+
+دوقة
+اقتصاديون
+شيوخ
+تجاوز الحد
+تفسيرات
+انقراض
+فصائل
+ورق ألمنيوم
+صيغ
+جيولوجيا
+يتخرج
+غرام
+
+هرمونات
+
+رضع
+قزحية
+
+مصاعد
+
+قطع الأشجار
+
+
+متر
+معجزات
+عصبي
+نشرة إخبارية
+التاسع عشر
+نيتروجين
+أعراف
+محيطات
+
+كشف الرواتب
+
+فوتوغرافي
+قرصة
+مصقول
+أواني
+امتيازات
+باحترافية
+يحتج
+بروتوكولات
+
+كرات مرتدة
+
+تقييد
+استؤنف
+مركبة جوالة
+ندوب
+منح دراسية
+رفوف
+
+شرارات
+مكاني
+مقاوم للصدأ
+
+نجمي
+
+استدعي
+سيوف
+شراب
+تدخلات
+
+تعاليم
+بإحكام
+نغمات
+زرع
+فخاخ
+
+
+على غير العادة
+كشف عنه
+لقاحات
+عروق
+
+كبار الشخصيات
+
+
+أدفأ
+حفلات زفاف
+
+
+معلن عنه
+
+فلك
+
+اعتدي عليه
+ذرات
+يرفق
+في انتظار
+بركات
+غليان
+اقتراض
+متشرد
+جزار
+الأرخص
+شيوعيون
+
+
+نظراء
+
+صك
+تأديبي
+
+أهلية
+
+
+تأييد
+جند
+حواجب
+
+
+جنائي
+
+غالون
+أحجار كريمة
+جلوكوز
+ثوب
+بشكل مثالي
+
+
+
+
+داخليا
+جانبي
+أقرض
+مدى الحياة
+حجر جيري
+سفينة ركاب
+تخصصات
+سار
+يتزوج
+
+ميمات
+
+دمج
+
+
+
+هاون
+
+ضوضاء
+
+
+
+أقلام
+عطر
+
+
+
+مكانة
+
+هرم
+
+
+
+منتجعات
+بائع تجزئة
+
+بحارة
+أخذ عينات
+مستوطنون
+
+توقيعات
+مركبة فضائية
+
+عناكب
+
+سكتات
+نجاحات
+فصول الصيف
+أيام الأحد
+يزود
+تلسكوب
+اعتنى
+أنهي
+
+سماكة
+
+ألقي
+
+إلى أعلى
+
+
+بيطري
+قرويون
+ينتهك
+يلوح
+يتهم
+
+تخصيص
+الأمريكتان
+تسلية
+مضادات حيوية
+بشكل مناسب
+اعتقالات
+تقييم الوضع
+
+
+
+منارة
+أحزمة
+
+ملاكم
+إحاطة
+ميزانيات
+
+سيراميك
+حبوب الإفطار
+طورد
+رجال الدين
+معاطف
+كولا
+غيبوبة
+براحة
+
+اعتبارات
+مستشارون
+
+
+أوراق اعتماد
+
+
+
+
+تجفيف
+مسكن
+مسيج
+يساوي
+
+إخلاء
+بشكل استثنائي
+
+إنفاق
+
+
+مجلد
+ترددات
+
+
+مثلية جنسية
+أيقونات
+
+أدخل
+تدخلات طبية
+غزا
+
+جوكر
+قبلات
+
+أطراف
+
+دفتر
+زائد الوزن
+لوحة ألوان
+ظواهر
+التهاب رئوي
+
+
+
+
+مفترسات
+مختل
+كباش
+
+
+القس
+مجز
+صدأ
+
+نوبة
+مصل
+مفرد
+
+
+ضال
+فحل
+إعانات
+
+
+
+جهازي
+إيقاع موسيقي
+منه
+
+دون تغيير
+
+
+انتفاضة
+مغرور
+
+كمان
+جدير بالاهتمام
+الفضاء الجوي
+
+تناظري
+تحليلي
+
+صالة ألعاب
+
+
+
+بكتيري
+
+أكثر إشراقا
+
+فلفل حار
+أوضح
+
+
+سلع
+
+
+
+
+
+حرف يدوية
+
+معضلة
+اكتشافات
+
+
+
+هروب
+
+
+يتفوق
+
+أولا
+
+سوائل
+عصابات
+غازات
+
+قفاز
+
+
+يحيي
+خرطوم
+
+فرض
+التهاب
+ابتكارات
+مصابيح
+
+مغناطيس
+استعارة
+مليونير
+دوافع
+ألغاز
+كوابيس
+إخطار
+
+
+
+
+بالغ الأهمية
+مرتاب
+
+
+فشار
+تموضع
+الحفاظ
+وكيل
+
+استعادة
+
+يشبه
+
+
+بحق
+
+
+إشاعة
+
+التعليم المدرسي
+ضريح
+
+منعزل
+
+مربعات
+
+
+إنهاء
+فخذ
+
+
+يتعهد
+غير مدفوع
+غير ناجح
+
+كرمة
+ينتهك القانون
+فيروسات
+
+
+ين
+معجب به
+
+
+القدير
+أمينو
+نمل
+
+تحكيم
+
+قطع أثرية
+ذرة
+صحوة
+غرف نوم
+
+مقوم
+
+
+
+يختنق
+كوليسترول
+
+نقرات
+
+يدين
+
+
+مساهم
+
+ديناصورات
+فصل من العمل
+
+
+ممكن التنفيذ
+معيب
+
+جنرالات
+أنواع فنية
+
+شحم
+إغريق
+خمن
+
+السماوات
+مروحيات
+
+هيدروليكي
+
+عاجز
+التهابي
+
+معاهد
+
+
+
+
+
+مناظر طبيعية
+محاضر
+أقلام تحديد
+مصغر
+رهبان
+
+أفواه
+
+جنسية
+
+مهني
+
+
+
+اضطهاد
+
+فيلسوف
+
+
+بكسل
+مزرعة
+
+أدوات مسرحية
+نثر
+دعارة
+نقلا عن
+مشع
+رن
+موسى حلاقة
+
+مصالحة
+
+
+اجتمع شملهم
+يتأرجح
+أفراد العائلة المالكة
+
+تضحيات
+مسح ضوئي
+صرخ بشدة
+تشكيل
+شعار دعائي
+
+
+
+يوجه
+سلالات
+
+نظارات شمسية
+إغراء
+
+بلاطة
+
+يقطر
+
+ترجمات
+
+سلاحف
+أعزل
+
+غير مكتمل
+غير صحي
+غير مشروع
+غير شعبي
+تلاشى
+
+متقلب
+طوعا
+انسحب
+غير طبيعي
+
+
+
+وافر
+تشبيه
+
+
+أجهزة منزلية
+ممنوع
+بنغو
+غلاية
+عجل
+
+معلقون
+توحيد
+استمرار
+إدانات
+قافلة
+فلين
+تجميلي
+
+
+هزائم
+دفاعات
+نواب
+
+
+
+
+
+نزولا
+أكد
+مصمم هندسيا
+يملأ
+احتكاك
+
+فانك
+عظمة
+مشوي
+يرشد
+
+
+كل ساعة
+
+انطباعات
+بشكل غير مباشر
+
+أشعة تحت حمراء
+
+عدم استقرار
+
+
+محدودية
+لغوي
+مستمعون
+
+
+
+هامشي
+ذكوري
+علامة فارقة
+
+بلدية
+فطر
+خلايا عصبية
+مغذيات
+مرصد
+
+
+
+
+
+مبرمج
+
+نبوءة
+بفخر
+إعادة بناء
+
+
+استرخاء
+
+
+محترم للآخرين
+أغنى
+بشكل روتيني
+فرك
+أبحر
+
+
+
+
+
+تراخ
+أملس
+
+عفوي
+
+
+
+موقد
+مشاركات
+قالب
+
+بلاط
+
+
+معاهدات
+منبر
+
+بشكل غير متوقع
+
+
+
+بجنون
+متعرج
+مشهود له
+متراكم
+
+أبجدية
+إعلانات رسمية
+يعين
+خط الأساس
+
+احذر
+بيكيني
+ثنائي الجنس
+
+سوار
+كبسولة
+أسير
+سجل تاريخي
+قرفة
+
+
+كونفدرالي
+ملوث
+
+
+التأقلم
+
+
+مقرمش
+قشرة
+قاطع
+مندوب
+
+غذائي
+
+انبعاث
+
+
+زعنفة
+غرم
+قابل للطي
+
+جاما
+مثليون
+جينوم
+
+حصى
+قصة شعر
+ذو شعر
+
+مرتفعات
+
+مكرم
+
+صخب
+خامل
+لائحة اتهام
+مهين
+غير منتظم
+عصيري
+كنزة
+قضاة المحكمة العليا
+
+طرف
+ثدييات
+يدويا
+بلا معنى
+ألفية
+
+
+متقلب المزاج
+إبر
+جان
+عراف
+تداخل
+
+نظرة خاطفة
+البنتاغون
+فخار
+براري
+مقلب
+سابق لأوانه
+طبيب نفسي
+كوارتز
+الاستقالة
+
+
+متجاوب
+الأغنى
+زئير
+تعفن
+
+غرقت
+أكمام
+كاتب أغاني
+جواسيس
+
+تحفيز
+
+
+أنيق المظهر
+تذوق
+
+معابد
+مدي
+نسخة مكتوبة
+كنوز
+
+
+غير راغب
+صلاحية
+
+فريق الجامعة
+
+عهود
+مخفوق
+يوان
+زن
+
+استحواذات
+مساعد شخصي
+
+
+جذب
+
+
+خرز
+
+نطاق عريض
+متنمر عليه
+مصد
+فراشات
+كهوف
+طباشير
+أفعوانية
+
+دائرة انتخابية
+
+تصحيحات
+
+عضو مجلس
+راكبو دراجات
+محروم
+
+تخصصات علمية
+
+
+
+
+انفجارات
+تداعيات
+ريشة
+
+
+سلاح ناري
+مصايد الأسماك
+
+لاعب كرة قدم
+
+حراجة
+حي فقير
+قاتم
+عاجز عن المساعدة
+نصف الكرة
+يخفي
+
+
+
+محقون
+مؤمن عليه
+
+
+
+غازي
+ري
+عمليات قتل
+
+حريات
+أحمر شفاه
+يتلاعب
+منتصف الطريق
+قاصرون
+
+عاهل
+
+رهون عقارية
+خردل
+سلبا
+
+اعتراضات
+
+لوحة تذكارية
+شعري
+يعظ
+وعظ
+أمراء
+
+نقاء
+واقعية
+إيصالات
+يسترجع
+جدولة
+مغرفة
+سكوتش
+
+
+طفل صخري
+
+عمليات إطلاق نار
+مبسط
+انزلاق
+صول
+محام
+
+
+سنجاب
+
+وصمة
+
+تاكو
+استيلاء
+تنصت
+
+تيتان
+سمة
+خائن
+فرقة عسكرية
+
+يستخف
+يحث
+ورق جدران
+واط
+
+
+أثري
+مساعدون
+
+استحمام
+ثني
+خيانة
+مسلوق
+ترابط
+
+سلالات حيوانية
+قلبي وعائي
+شيك
+
+
+مجاملات
+اتحاد شركات
+وحدات تحكم
+
+ساعي
+رقص
+مناقشة
+متناقص
+
+
+
+
+عازف طبول
+
+
+مبالغ فيه
+استبعاد
+
+مستغل
+مستخرج
+
+فلبيني
+وميض
+عمل حر
+جين
+صديقات
+
+تحية
+هاوايي
+
+إشعال
+
+
+استقصائي
+
+بيان واضح
+
+يتنقل
+بدين
+توعية
+مطل على
+جائحة
+
+تصورات
+
+
+واعظ
+سبق
+
+حامي
+لب
+أرانب
+فدية
+مجندون
+بروفة
+
+
+رنين
+وشاح
+مناظر
+
+حسي
+ملاجئ
+
+متشكك
+نعسان
+بسلاسة
+مسرع
+غذاء أساسي
+صور نمطية
+تحريك
+خصلة
+
+سوشي
+تعليق مؤقت
+تورم
+ذيول
+مصطلحات
+مسرحي
+
+
+
+نسبة المشاركة
+
+بالإجماع
+حث على
+التحقق
+
+بصريا
+
+مرجح
+
+قدوم
+محمول جوا
+وا أسفاه
+مخبز
+ثكنات
+
+حمامات عامة
+
+استفاد
+بطانيات
+
+سماسرة
+ملجأ محصن
+كافيين
+محدود السقف
+
+شواحن
+
+فصول دراسية
+معلق رياضي
+تجاريا
+
+
+
+مستحضرات تجميل
+انبعاج
+
+يدمر تماما
+
+متضائل
+
+يخيب الأمل
+حمامة
+إغراق
+احتضان
+
+
+
+بؤري
+صداقات
+
+حفل
+بستنة
+حامية
+تروس
+
+بكل سرور
+حسن النية
+يحكم
+تدريجي
+
+حزام أمان
+نبضة قلب
+إبراز
+
+
+وشيك
+افتتاحي
+عزل
+
+غير مسؤول
+
+مقرضون
+محلة
+إغواء
+خبيث
+فراش
+
+
+
+خلد
+جزيء
+
+عضلي
+حياد
+طرد بريدي
+
+
+بطاريق
+صلى
+يفضل على
+يقترح رسميا
+
+بروستاتا
+لكم
+جراء
+
+طفح جلدي
+حقائق واقعية
+
+مستقبلات
+
+تأملات
+
+نسخة طبق الأصل
+تمثيلات
+يقيم في
+
+طقوس
+ضحى
+عاقل
+
+خلاب
+رشفة
+صفع
+
+غزل
+إحصائيا
+يحفز
+مسح
+
+أفخاذ
+
+مراحيض
+
+
+
+كؤوس
+
+
+نابض بالحياة
+يتجول
+خميرة
+حب الشباب
+يعلن عن
+يعتذر
+تطلعات
+قاتل مأجور
+
+بالونات
+المؤمنون
+مصنع جعة
+مصباح كهربائي
+كرتون
+عرضا
+
+يمضغ
+
+
+ضمان إضافي
+ازدحام
+غزا وانتصر
+دائنون
+انتقد
+انتقادات
+
+طحن
+ستائر
+توصيلات
+زوال
+
+دكتاتور
+حميات
+
+
+عشرة سنتات
+وخيم
+
+
+
+
+
+صياغة
+مريع
+مخمور
+
+
+تم إجلاؤه
+منقرض
+يحرم
+مغفور له
+مجمد
+وراثيا
+استقبل
+أرنب بري
+
+فخري
+
+غير فعال
+
+حياكة
+لفات
+رجولي
+أمومة
+معاني
+سوء سلوك
+صباحات
+لا داعي له
+
+
+
+حداثة
+تفاؤل
+
+أكسيد
+دهانات
+فلاحون
+
+محيطي
+
+باينت
+توسل
+
+
+
+
+نسب
+مؤقت رسميا
+لكمات
+غربان
+
+يسدد
+حبال
+أحمر خدود
+
+مشبع
+
+تم فحصه
+
+رماة
+دفع بقوة
+تخطى
+
+
+
+كرة لينة
+جنوب شرقي
+رماح
+عروض خاصة
+متفرجون
+
+تعثر
+غباء
+يكبت
+تأرجحات
+ملموس
+كتب مدرسية
+
+
+
+حجاب
+متعدد الاستخدامات
+تزوج
+
+علم الإنسان
+شريان
+خيزران
+ريحان
+خمر
+
+عيار
+هاتف خلوي
+وتر
+تنازلات
+التعاقد
+طباخون
+
+شعار النبالة
+
+خداع
+ديكور
+
+
+انزعاج
+بشكل جذري
+ممر السيارة
+
+إعفاء
+عصري
+صيادو السمك
+
+
+مفروش
+
+قوطي
+كتابة على الجدران
+قنبلة يدوية
+قيثارات
+قرية صغيرة
+مرتفعات جبلية
+
+خطافات
+بشكل هائل
+نفاق
+
+غير دقيق
+بداية الشيء
+غير كفء
+إلى أجل غير مسمى
+قمصان رياضية
+
+مشرعون
+كركند
+مسجل الدخول
+
+ملاريا
+بيان سياسي
+مخطوطات
+
+متاهة
+
+
+طفرات
+بفارق ضئيل
+
+
+ألطف
+ملهى ليلي
+عددي
+
+
+باندا
+نمر أسود
+بازلاء
+وضعية الجسم
+ما قبل الموسم
+مستقبلات عصبية
+
+رنين صوتي
+
+
+ساموراي
+هجاء
+مأكولات بحرية
+
+
+الأبسط
+سباغيتي
+
+تجسس
+
+وجهة نظر
+تماثيل
+تمايل
+تذوق الطعام
+
+
+عزم الدوران
+مناشف
+مقطورات
+تحويل جذري
+غير دستوري
+يقوض
+خضع
+
+فيتو
+أشرار
+مهني تقني
+يصمد
+أرض حرجية
+زنك
+
+بشكل كاف
+بشكل مذهل
+طموحات
+تقريبي
+يجمع القطع
+
+أوراق اقتراع
+مساومة
+عصا تتابع
+بدايات
+ولادات
+
+تقديم الطعام
+شاحن
+طهاة
+سجلات تاريخية
+قطعة كبيرة
+زملاء الدراسة
+كاكاو
+حجرة
+مؤلفات
+مكيف
+متسابقون
+
+قسائم
+خليج صغير
+دافئ ومريح
+ثقافيا
+تيارات
+
+مرحل
+مودع
+مشتقات مالية
+
+غير محترم
+
+دبلجة
+جمهور الناخبين
+تحسين الأداء
+
+
+
+معرض تجاري
+
+ألياف طبيعية
+
+فرار
+مغازلة
+غالونات
+مولدات
+مصنوع يدويا
+
+رهائن
+معدل الإصابة
+حميمية
+قطة صغيرة
+مقرض
+
+مسوق
+المسافة المقطوعة
+بلديات
+
+طفرة
+ميثولوجيا
+نيون
+شمالي شرقي
+
+راهبة
+تغذوي
+
+دواسة
+
+
+رميات
+
+
+بوليمر
+هطول
+مدعون عامون
+حمايات
+
+حجر صحي
+استعلام
+تجمعات
+منحدرات نهرية
+
+ضبط النفس
+يرتاح
+يحتفظ
+أحيا
+صدع
+
+براغي
+استشعار
+مجاري
+شحنات
+
+جنوبي غربي
+
+
+
+
+غرزة
+ركيزة
+سلطان
+تفوق
+ابتلع
+
+
+شكر
+نظريا
+عطش
+انتقالي
+تونة
+غير مستخدم
+وديان
+وجهة نظر شخصية
+خل
+أجنحة المستشفى
+مذكرات
+شعر مستعار
+إكسسوار
+
+مناصرة
+
+بعدوانية
+
+عفو
+
+تأكيد قاطع
+علم الفلك
+
+علية
+
+انتظار
+
+مذيع
+البوذية
+براعم
+ذاكرة مخبأة
+
+مضغ
+متماسك
+
+
+تنازل
+شقة سكنية
+متضارب
+استشار
+ينتقد
+
+ينخفض
+رنة
+متوقف
+عدم احترام
+مشوه
+غواصون
+
+تنزيلات
+صارم جدا
+صالح للأكل
+يؤيد
+
+أمسيات
+فاكس
+رجال الإطفاء
+نقرة
+
+كمامة
+يا للعجب
+
+خياشيم
+عريس
+محروس
+عازف جيتار
+استراحة الشوط
+
+يوضح ذلك
+غير نشط
+
+
+عمليات تفتيش
+مفتشون
+غرائز
+
+
+غار
+دعاوى قضائية
+يساري
+شرعية
+غنائي
+أخلاقيا
+فطر عيش الغراب
+احتلال
+منظمون
+مفارقة
+سلميا
+
+يترافع
+منصة
+يصور
+ممارس
+
+قرص الهوكي
+نسب مئوية
+يعيد النظر
+
+
+
+يتكاثر
+البحث
+طقس ديني
+رم
+هداف
+
+مساهم في الشركة
+يصفع
+
+صويا
+انسكب
+كوسا
+مكدس
+على مستوى الولاية
+
+مصفف
+تقسيم فرعي
+
+استسلم
+قطران
+تعريفات جمركية
+زمني
+
+توربين
+غير متاح
+عالميا
+الاستفادة
+تطوع
+تشويه
+
+فصول الشتاء
+رحم
+زبادي
+ألغي
+
+جبال الألب
+محيطة
+مائي
+يؤكد بقوة
+ملحد
+أرصدة
+عرض النطاق
+شواء
+مسبقا
+ثنائي القطب
+مثانة
+مسامير
+
+حملة انتخابية
+معلب
+قباطنة
+قافلة سيارات
+ترديد
+
+
+حسابي
+مفاهيمي
+الأروع
+عملات
+
+قواعد بيانات
+خصم مباشر
+هدم
+
+
+
+
+
+مجرى النهر
+أقراط
+زلازل
+نخب
+
+مكبر
+إنزيمات
+خيالات
+
+خصب
+صانع أفلام
+
+ثروات
+الحريات
+
+
+لاعب ألعاب
+كرم
+غلوتين
+محصود
+وزن ثقيل
+
+العلوم الإنسانية
+ألحق
+إجراء مقابلة
+
+
+
+المشرعون
+مؤجر
+بشكل فضفاض
+لوتس
+
+
+تميمة
+استقلابي
+خط الوسط
+
+مبشرون
+غلاف ورقي
+
+جناح المعرض
+امتيازات وظيفية
+فلاسفة
+
+
+حفظ الأمن
+التنبؤ
+
+مفترض
+طابعات
+رد الفعل
+أعيد بناؤه
+مستطيل
+
+
+إعادة الهيكلة
+مليء
+تخريب
+خاضع للعقوبات
+
+عمليات مسح
+الباحثون
+الحكم
+متحيز جنسيا
+حلاقة
+إغلاق تام
+صفق بقوة
+
+
+
+حصيلة
+سمي
+مزدهر
+موقوت
+رائج
+متصيدون
+مدسوس
+أورام
+بالإجماع التام
+لم يهزم
+غير مألوف
+
+
+حقير
+بعنف
+إسفين
+بحكمة
+سحرة
+إدماني
+ألفة
+سبيكة
+الفصل العنصري
+ينشأ
+التهاب المفاصل
+مأذون
+بالة
+قندس
+يتباهى
+
+
+تجويف
+
+يستشهد بـ
+مواساة
+دار القضاء
+ذراع التدوير
+تبا
+طوابق السفينة
+
+
+
+
+
+مضاعفة
+
+حظيرة
+إنجيلي
+
+
+يعبر
+رائع الجمال
+
+زورا
+مجاعة
+
+نسويات
+نكهات
+احتيالي
+
+طازجا
+جريدة
+مهووس بالتقنية
+جدة
+
+
+
+ترنيمة
+
+
+
+تدريب داخلي
+
+
+فانوس
+كتان
+
+ضوء القمر
+موظ
+بعوضة
+
+
+
+روائي
+أشجار البلوط
+فصاعدا
+
+نموذج فكري
+رصيف المشاة
+يوم الدفع
+
+علم وظائف الأعضاء
+حمام زاجل
+هضبة
+
+
+دائرة الشرطة
+الدوري الممتاز
+عروض تقديمية
+انتشار واسع
+حوكم
+زائف
+بودنغ
+
+
+
+ذكرى
+
+
+استياء
+راتنج
+قاوم
+دوار متحرك
+صدئ
+
+شقيق
+
+زلق
+زلات
+جورب
+فرز
+
+فترة عمل
+انتحاري
+سيارة رياضية
+ندوة علمية
+علامات تبويب
+
+مثير جدا
+
+
+محفزات
+مجهول الهوية
+
+
+
+
+وصايا
+ساحرات
+
+اتهام
+
+قابل للتعديل
+مرحلة البلوغ
+المستشارون
+دعا إلى
+شركات تابعة
+
+رائد فضاء
+
+
+أصالة
+كواليس
+لافتات
+معيار
+
+إفراط
+
+
+ارتداد
+بوربون
+قاطع كهربائي
+
+تصفح
+وحشية
+نتوءات
+حساب التفاضل
+
+عواصم
+طبقة اجتماعية
+
+دماغي
+
+
+سينمائي
+
+قمرة القيادة
+كوكتيلات
+قولون
+قنصل
+
+
+مجعد
 ]==])

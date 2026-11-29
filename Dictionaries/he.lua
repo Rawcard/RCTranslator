@@ -101,15 +101,15 @@ abacus של violent odds
 נטישה ניסיון
 נטישה vehicle
 נטישה vehicle דלוק poly
-
+נטוש
 abandoned bloodwash ארגז הרוג קרדיט
-
+סטייה
 יכולות
 יכולת
 יכולת בקר
 
-
-
+רחצה
+טבילות
 aboard ה krom'gar wagon
 abolish רעל
 abom קרדיט
@@ -131,7 +131,7 @@ abort משימה
 מעל מים
 מעל אפס
 
-
+נעדר
 
 
 
@@ -150,7 +150,7 @@ absolute אפס
 
 absolutely מוהלם
 
-
+מחילה
 
 ספיגה
 ספיגה anima
@@ -183,7 +183,7 @@ absolutely מוהלם
 absorbed דם
 ספיגה
 ספיגה מגן
-
+אבסורדי
 
 תהומי תיק
 תהומי clam
@@ -201,14 +201,14 @@ absorbed דם
 תהומי מכה
 תהומי זרוק
 תהומי טרנספורמציה
-
-
+להאיץ
+מואץ
 
 accelerated שמימי בד
 accelerated hardened magnificent להסתתר
 
 
-
+תאוצה
 
 לקבל
 לקבל it
@@ -216,20 +216,20 @@ accelerated hardened magnificent להסתתר
 לקבל תור
 לקבל לחשים
 לקבל surrender
-
+התקבל
 accepted ה להזמין
 accepting תחיה
 accepting רוח מרפא
-
+גישה
 access שליטה console
+התאקלמות
 
-
-
+לפי
 according ל
 according ל ה guide
 
 
-
+דיוק
 
 
 
@@ -307,7 +307,7 @@ aching עצמות
 חומצי מכה
 חומצי sweat
 חומצי פצע
-
+בלוט
 
 acorn זרוק
 
@@ -315,13 +315,13 @@ acquiring מטרה
 acrid סערה
 
 across transborea השלם
-
+לפעול
 act עכשיו
 act דלוק שלי קרא
 act שלך age
 
 acting like אחד clown
-
+פעולה
 
 
 actions יש consequences
@@ -393,19 +393,19 @@ activating ה beacon
 פעיל שיחה
 פעיל tile
 
-
-
+שחקנית
+ממשי
 actual נזק
 actual נזק
 actual ריפוי
-
+בעצם
 
 
 
 actually לא רע
 
-
-
+דיקור
+פרסומת
 adam מבחן
 
 
@@ -423,9 +423,9 @@ adamantite שריון כפפות
 adamantite sharpening אבן
 adamantite נשק שרשרת
 
+להסתגל
 
-
-
+מסתגל
 adaptive ציוד
 adaptive הגנה
 adarrah בועה
@@ -463,8 +463,8 @@ addicted ל זה משחק
 
 תוסף
 תוסף word
-
-
+תוספים
+כתובת
 address ה issue
 
 adds מגיע
@@ -481,40 +481,40 @@ adept's שיקוי
 
 adjules chow זמן
 adjunct sha הופעה חזותי
-
+לכוונן
 
 adjust ה gears
 
 admiral's כובע
-
-
+להעריץ
+להודות
 
 adopt אחד puppy
-
-
+מקסים
+נערץ
 adorned sceptre בוס emote
 adornment של shells
-
+אדרנלין
 adrenaline פצצה
 adrenaline הסתערות
-
+מבוגר
 
 advance ל step 3
-
+מתקדם
 advanced deepdive קסדה
 
 advanced מטרה בובה
 advanced מטרה בובה - אירוע 003
 advanced מטרה בובה סביל
 advanced מטרה בובה הופעה אפקט
-
-
-
+יתרון
+יתרונות
+הרפתקה
 
 adventurer's הסתערות
+הרפתקן
 
-
-
+עצה
 advice prevention הילה
 ae קמע
 ae mirror פריט רמה
@@ -540,7 +540,7 @@ aeonaxx נפילה animation
 aeonaxx whelp נזק reduction הילה
 aeonaxx whelp זימון
 aeosera הרוג קרדיט
-
+אווירי
 aerial מתקפה auto-load
 
 aerial זינוק
@@ -550,23 +550,23 @@ aerialist's לבעוט
 
 aery נשמה נלכד
 aery נשמה נלכד קרדיט
-
+אסתטי
 aetha הרוג קרדיט
 aether פיצוץ
 aether מגן
 
-
-
+עד כמה שידוע לי
+חיובי
 
 affixes זה שבוע
 affliction מכשף
-
+להרשות לעצמי
 לא כאן
 לא כאן בדיקה
 לא כאן farming
 
-
-
+מפחד
+אפריקה
 אחרי
 אחרי אחד אלף tries
 אחרי כולם
@@ -578,10 +578,10 @@ affliction מכשף
 אחרי אתה
 אחרי-market burners
 אחרישריפה
-
+מבערים
 אחריחיים
 
-
+אחר הצהריים
 אחריהלם
 
 שוב
@@ -593,7 +593,7 @@ affliction מכשף
 agamaggan's זריזות
 agamaggan's כוח
 
-
+גיל
 age של
 aged dalaran חד wheel
 agent townsley קרדיט
@@ -601,7 +601,7 @@ aggra הטענה
 aggra שיגור
 
 aggresive זינוק
-
+תוקפני
 
 aggressive רעל
 תוקפנות
@@ -624,7 +624,7 @@ aggressive רעל
 תוקפנות thrall
 תוקפנות זבל
 
-
+זריז
 
 agile ריכוז
 agile קדמוני diamond
@@ -650,21 +650,21 @@ agonizing מכה
 agony ו anima
 agony ו torment
 agony של ה נפול cultist
-
-
+מסכים
+מוסכם
 
 
 agro protectors הילה
 
-
-
+אה
+אהה
 
 
 קדימה
 קדימה של שלו זמן
 קדימה של ה curve
 קדימה של שלך זמן
-
+אחח
 ahh בסדר
 ahn'kahet brazier אפקט
 ahn'kahet brazier הרוג קרדיט
@@ -703,7 +703,7 @@ aid של ה frostwolf מצלמה
 כוון בשביל
 כוון של ה ברזל dwarves
 כוון ל פצע
-
+שימוש באיימבוט
 aimed ירייה
 אוויר
 אוויר פיצוץ
@@ -732,13 +732,13 @@ aimed ירייה
 אוויר vent
 אוויר קמע
 אוויר-ל-אוויר rockets
-
+איירביאנבי
 
 airborne רעלן
 airdrop אחד כוהן
-
+מטוס
 airplane עור
-
+שדה תעופה
 airport דגל neutral click
 airship תותח
 
@@ -755,7 +755,7 @@ airship שיגור
 airy נשמה
 aiyu חזותי הילה
 ak מבחן
-
+המכונה
 akali's חסינות
 akali's ritual של annihilation
 akali's הלם
@@ -775,7 +775,7 @@ al'chukla ברק יד
 alabaster מגן
 
 alacrity של ה elements
-
+אזעקה
 alarm went כבוי
 
 albatross מטען
@@ -784,7 +784,7 @@ albino דרקון
 albino רכיבה crane
 albino נחש
 
-
+אלבום
 
 alcaz survey הילה
 alcaz survey קרדיט
@@ -824,11 +824,11 @@ alexstrasza's מתנה קרן
 alexstrasza's מתנה חזותי
 
 
-
+אצות
 algalon אירוע קרן
 algalon אירוע קרן climax
 algar הרוג קרדיט
-
+אלגוריתם
 
 align disk תוקפנות
 alignment השלמה
@@ -875,7 +875,7 @@ alignment skybox אפקט
 כולם weekend
 כולם2
 
-
+אלרגיות
 הברית
 הברית ambassador
 הברית balloon
@@ -931,8 +931,8 @@ alignment skybox אפקט
 הברית חזותי
 הברית wins
 בעלי ברית
-
-
+לאפשר
+מפתה
 alluring הילה
 
 alluring perfume תרסיס
@@ -953,16 +953,16 @@ alluring perfume תרסיס
 כמעט שם
 כמעט worked
 כמעט2
+לבד
 
 
-
-
+אלפא
 alpha קרניים
 alpha fade בחוץ
 
 alpha עצמי
 alpha מכה
-
+כבר
 already גמור
 already invested אז הרבה
 already שם
@@ -972,7 +972,7 @@ alright אז
 גם
 גם לעשות
 גם2
-
+דמות משנית
 
 alt דמות
 
@@ -1000,9 +1000,9 @@ altered cauldron רעלן
 altered צורה
 alternate כוח increase
 
+לחלופין
 
-
-
+למרות ש
 
 תמיד
 תמיד כאן
@@ -1090,35 +1090,35 @@ amberfly אליל
 ambermill קוסם שינוי
 amberseed הרוג קרדיט
 amberstill defense קרדיט
-
+דו-ידיות
 ambient גופה anchor הופעה
 ambient גופה עכביש הופעה
 
-
-
+שאפתן
+מארב
 ambush נקי-למעלה היעלמות
 ambush אירוע הפעל
 ambush override הילה
 ambush משימה קרדיט
-
+הותקף ממארב
 ambushed על ידי thisalee
 ambushed מצב
-
+אמריקה
 amethyst עומס יתר
 
 
 
 
-
+תחמושת
 
 amnennar's חמה
-
+שכחה
 בין
+מאוהב
 
-
-
-
-
+כמות
+הגברה
+מגבר
 amplify נזק
 amplify להבות
 amplify קסם
@@ -1134,8 +1134,8 @@ amulet של truesight
 
 
 
-
-
+לנתח
+חרם
 anatomical בובה
 ancestor היעלמות
 ancestor חזותי
@@ -1163,7 +1163,7 @@ anchor כאן חדש
 
 anchor ל skulls
 anchor חזותי
-
+מעוגן
 
 עתיק
 עתיק amber
@@ -1229,13 +1229,13 @@ anduin's שבור רגל
 
 anemone דג שומר
 anemone scent ענן
-
-
-
+חומר הרדמה
+חומרי הרדמה
+מלאך
 angel של מוות
 angelic מבצר
 
-
+מלאכים
 כעס
 כעס קרן
 כעס מחנה מפתח
@@ -1263,7 +1263,7 @@ anglers דיג raft
 כועס הלם
 כועס turkey
 כועס2
-
+ייסורים
 anim ערכה - injured אורק
 anim ערכה מת
 anim ערכה replacement
@@ -1284,38 +1284,38 @@ animal pillar נשק
 animate עצמות
 
 
-
+מונפש
 
 animated מכה
 animation בטל
-
+אנימה
 
 ankle נשיכה
 
 anklet עם golden bells
-
+להשמיד
 annihilate שדים
 
+השמדה
+משמיד
 
-
-
-
+יום נישואין
 
 announce akkokoz הופעה
 announce shoxtik הופעה
 announce טרור הופעה
 announce zul'farrak זומבי
 announcer שליטה הילה
+מטרד
+מעוצבן
+מעצבן
 
 
 
 
-
-
-
-
+אנומליה
 anomaly חזותי
-
+עוד אחד
 another אחד
 
 
@@ -1325,11 +1325,11 @@ answer לא incorrect
 answer כן correct
 answer כן incorrect
 
-
-
-
+תשובות
+נמלה
+אנטגוניסט
 antechamber שיגור
-
+המנון
 anti קסם shell
 anti קסם אזור
 anti-אוויר תותח
@@ -1351,8 +1351,8 @@ anti-personnel תותח
 anti-pirate פצצה
 anti-ארס
 
-
-
+אנטיביוטיקה
+ציפייה
 anticipation של מלחמה
 antimagic פעימה
 antlers של malorne
@@ -1368,8 +1368,8 @@ anuniaq's רשת
 anveena אנרגיה ניקוז
 
 anvil click בובה
-
-
+חרדה
+חרד
 anxious הסתערות
 כל
 כל נזק
@@ -1391,18 +1391,18 @@ anxious הסתערות
 מישהו שחרר
 מישהו online
 מישהו שם
-
+כל דבר
 
 anything חדש
+בכל עת
+בכל אופן
+
+בכל מקרה
+בכל מקום
 
 
 
-
-
-
-
-
-
+נזק אזורי
 
 aoe נזק
 aoe ריפוי
@@ -1415,9 +1415,9 @@ aoe זימון שחקן מצלמה
 aoe זימון שחקן מצלמה ההורד
 aoe מבחן
 aoe ה adds
-
-
-
+בנפרד
+דירה
+אדישות
 apexis גביש infusion
 
 
@@ -1426,16 +1426,16 @@ apexis mob faction בדיקה
 apexis זימון
 
 
-
+אפוקליפסה
 
 
 apothecary's בוער מים
 apothecary's רעל
 apparatus של khaz'goroth
-
+כנראה
 apparently הם לומר
-
-
+רוחות רפאים
+להופיע
 
 appearance - ההורד מטיל
 appearance - ההורד קרבי
@@ -1446,7 +1446,7 @@ appearance - ההורד טנק
 תפוח falls ל קרקע
 תפוח-berry hooch
 apples ל oranges
-
+מועמד לעבודה
 החל
 החל anemone chemicals
 החל argent pony
@@ -1488,9 +1488,9 @@ apples ל oranges
 החל seduction gland
 החל ל גילד
 applying ה lure
-
-
-
+פגישה
+שומה
+להעריך
 
 appreciate ה להזמין
 
@@ -1514,7 +1514,7 @@ appreciate ה להזמין
 שוליה skinner
 שוליה tailor
 שוליה yufi
-
+לגשת
 
 
 
@@ -1780,7 +1780,7 @@ arcanum של vicious אינטלקט
 arcanum של vicious כוח
 
 archaeology ארגז
-
+מלאך עליון
 archeology נקה
 archeology distance - קר
 archeology distance - חם
@@ -1795,12 +1795,12 @@ archery מטרה בובה רכיבה vehicle
 archery מטרה בובה vehicle רשומה
 archimonde אש
 archimonde's חושך
-
+ארכיוני
 archivist's סמל
 
 archmage altaeric שינוי
 
-
+קשת כניסה
 arcing פיצוץ
 arcing שרוף
 arcing אנרגיה
@@ -1922,13 +1922,13 @@ argent vanguard chapter אני
 arguably טוב יותר
 arguably ה הטוב ביותר
 arguably ה הגרוע ביותר
-
-
+להתווכח
+טיעון
 argus צל קוסם שינוי
 
 
 aria של רע luckydo
-
+לקום
 arlokk שינוי
 זרוע
 זרוע מת נזק kologarn
@@ -1939,13 +1939,13 @@ arlokk שינוי
 זרוע סחיפה
 זרוע עצמך
 
-
+ארמגדון
 armed ו dangerous
 arming land מוקש
 arming חזותי כתום
 arming חזותי אדום
 arming חזותי צהוב
-
+שביתת נשק
 armoire מצלמה
 armoire נעלם
 שריון
@@ -1963,7 +1963,7 @@ armoire נעלם
 שריון ערך
 שריון2
 armore מצלמה
-
+משוריין
 
 armored כחול dragonhawk
 armored כחול רוח רוכב
@@ -1974,8 +1974,8 @@ armored אדום dragonhawk
 
 
 
-
-
+שריונות
+שריונר
 זרועות
 זרועות מאחורי אחורה
 זרועות לוחם
@@ -1988,15 +1988,15 @@ arngrim's שן
 aronus custom רכיבה
 סביב
 סביב thirty
+לסדר
+מעצר
 
-
-
-
+הגעה
 arrival של ה naaru
 
 
-
-
+יהירות
+יהיר
 
 arrow מתקפה
 arrow ערוץ חרוט מבחן
@@ -2063,7 +2063,7 @@ artillery מכה
 אומן scribe
 אומן skinner
 אומן tailor
-
+אמן
 artist הרוג קרדיט
 arugal ערוץ
 arugal אירוע ערוץ
@@ -2096,17 +2096,17 @@ aryna שיגור
 כ באר
 כ באר כ
 כ אתה wish
-
+בהקדם האפשרי
 asaq conversation קרדיט
-
+לעלות
 ascend ל ה heavens
-
+עליונות
 ascendant מכה
-
+התעלות
 
 ash יסודי הופעה
 ash סערה
-
+מתבייש
 
 
 
@@ -2140,7 +2140,7 @@ ashtongue גל b
 
 
 
-
+אסיה
 
 asira דרקון כוח asira ל dismount
 שאל
@@ -2173,8 +2173,8 @@ aspect של ה רוח צייד
 aspect של thekal
 aspect של venoxis
 aspect שלב לחש
-
-
+היבטים
+לחנוק
 
 תחת
 תחת clown
@@ -2194,9 +2194,9 @@ assassin's serpent's עין
 
 assassin's sight קוסמטי
 
+להתנקש
 
-
-
+התנקשות
 assassination אירוע initialize
 assassination פיצוץ
 assassination הרוג קרדיט ו הדיפה
@@ -2220,15 +2220,15 @@ assign geist הרוג קרדיט ל אדון
 assign רוח רפאים הרוג קרדיט ל אדון
 assign הרוג קרדיט ל אדון
 assign שלד הרוג קרדיט ל אדון
-
+מטלה
 
 assist אלוף
 assist ה טנק
-
+עוזר
 
 assuming זה
-
-
+אסטרואיד
+אסטמה
 
 
 astral שריון
@@ -2288,15 +2288,15 @@ atal'ai גופה לאכול
 atal'ai רעל
 
 atal'ai שלד טוטם
-
+אכל
 ate ו שמאל לא crumbs
-
+אתלטיקה
 atiesh חזותי
-
-
+כספומט
+כפרה
 atrophic מכה
 atrophic רעל
-
+ניוון
 
 
 attach תותח כדור 1
@@ -2468,26 +2468,26 @@ attacked שחקן
 תוקף ריפוי ספיגה באג
 תוקף רק שמאל
 תוקף דלוק אותי
-
+תוקף
 attacking שחקנים
 
 
 
-
+תשומת לב
 
 
 attention span אבוד
-
-
-
+מחליש
+החלשה
+גישה נפשית
 
 
 attract זועם kodo
 attract רוח רפאים
 attract קסם
 attract rift הופעה
-
-
+אטרקציה
+לכוונן אנרגיה
 
 attune ל kypari vos
 
@@ -2498,18 +2498,18 @@ attuned ל טבע 10 dose reduction
 attuned ל טבע 2 dose reduction
 attuned ל טבע 25 dose reduction
 attunement ל ה ליבה
-
+מתכוונן
 
 מכירה פומבית
 מכירה פומבית בית
-
-
+ספר שמע
+אוף
 
 augment רון
 
 
 
-
+דודה
 auntie stormstout קוסמטי
 הילה
 הילה קרן מבחן
@@ -2575,7 +2575,7 @@ aural הלם
 
 austere קדמוני diamond
 austere צלרוח diamond
-
+אוסטרליה
 
 auto התקפה
 auto אש
@@ -2586,14 +2586,14 @@ auto מהירות boost
 
 auto שרביט קסמים
 auto-תקן
-
-
-
+אוטוביוגרפיה
+תותח אוטומטי
+תיקון אוטומטי
 autocorrect קיבל אותי
 
 automated shredder מוות notify
 automatic תקן קרן
-
+אוטומציה
 automation עשה friendlies כתום
 automation mechanic חסינות
 automation שורש לחש
@@ -2601,13 +2601,13 @@ automation שורש לחש
 סתיו פריחה sapling חזותי
 סתיו פרח firework
 av משימה נעלם type אחד
-
-
+מפולת שלגים
+אווטאר
 avatar של ייאוש
 avatar של להבה
 avatar של hakkar הוא summoned
 avatar של jade
-
+לנקום
 
 avenger's מגן
 
@@ -2616,16 +2616,16 @@ avenging זעם
 avenging זעם
 avenging רוחות
 avenging חמה
-
+ממוצע
 
 
 aviana's יהיה
-
+להימנע
 
 avoid ה קרן
 avoid ה קרניים
 avoid ה mechanic
-
+נמנע
 
 avoidance של ה נחש
 avruu's כדור
@@ -2673,7 +2673,7 @@ awaken ymirjar נפול
 פרס valor 1000
 פרס valor 500
 פרס ysondre הרוג קרדיט
-
+מודע ל
 רחוק מ
 רחוק מ ה בוס
 מדהים
@@ -2681,7 +2681,7 @@ awaken ymirjar נפול
 מדהים קסם שתייה
 מדהים2
 
-
+מביך
 
 
 גרזן
@@ -2699,12 +2699,12 @@ axis model - תיבה דם אחורה
 
 aynasha's קשת
 aynasha's שורש
-
+יו
 aysa מזל טוב טיימר
 aysa crashed ship שומר הילה
 aysa שומר הילה
 aysa רוח chamber שומר הילה
-
+איי
 
 azeroth בוער
 azil חזותי
@@ -2739,7 +2739,7 @@ azure מים strider
 ba-bam רקטה
 babam חבית הילה
 babam powder kegs הילה
-
+תינוק
 baby אחורה
 baby blizzard דב
 baby elephant takes אחד bath
@@ -2789,25 +2789,25 @@ baby murloc סביל
 אחורה ל ה נקודה
 אחורה מחר
 אחורה למעלה
-
-
-
+כאב גב
+שובר גב
+התלקחות חוזרת
 אחורהאש
 background הילה
 אחורהיד
 
-
-
+תגובת נגד
+תרמיל
 backpack מצב
 backpack חזותי
 אחורהחתך
 backslash כיוון
+דקירה בגב
 
 
+לאחור
 
-
-
-
+חיידקים
 רע
 רע תחת
 רע attitude
@@ -2839,13 +2839,13 @@ backslash כיוון
 רע winner
 רע2
 רע3
-
+רע מעללים
 תג של kypari zar
 תג של ה מגן
 תג של ה swarmguard
 badger מדליון
 
-
+גרוע
 
 bael'gar's לוהט מהות
 baelog's valhalla ירייה
@@ -2862,8 +2862,8 @@ bait it כאן
 
 bait ה בוס
 bait אותם
-
-
+פיתיון
+לאפות
 bake mulgore spice לחם
 baked manta קרן
 baked סלעדג
@@ -2884,7 +2884,7 @@ balance pole יציאה לקפוץ
 balance pole יציאה אותי הילה
 balance pole landing פגיעה
 balance pole חזותי
-
+מאוזן
 
 
 
@@ -2916,17 +2916,17 @@ ballista אש - scene
 
 balloon הרוג קרדיט
 
-
+כדורים
 balnazzar שינוי
 balnazzar שינוי הלם
+באם
 
-
-
+רומה
 לחסום
 לחסום it
 לחסום taunts אחד mogu
 ban's פצצה
-
+בננה
 banana סרגל
 banana סרגל remove
 banana מטח
@@ -2936,7 +2936,7 @@ banana מטח
 banana זרוק
 
 
-
+בננות
 Hate Dummy
 
 
@@ -2949,8 +2949,8 @@ band של ה נצחי restorer
 band של ה נצחי sage
 band של valor
 
-
-
+חבוש
+חבישה
 
 bandit's סמל
 
@@ -2974,7 +2974,7 @@ banging ה gong
 גירוש מצב גדול צהוב
 גירוש מצב קטן צהוב
 גירוש thundering exile
-
+גורש
 banished מ shattrath עיר
 
 banishment של קשקש
@@ -3005,7 +3005,7 @@ banshee איום
 
 banshee's קסם mirror
 banshee's מגן
-
+התבדחות
 סרגל
 baradin ריפוי קסם שתייה
 baradin החזק closure אזהרה
@@ -3031,15 +3031,15 @@ barbecued buzzard כנף
 barbed רשת
 barbed ירייה
 
-
-
+עוקצים
+בקושי
 barely חי
 
 
 bark של doom
 bark של ה walkers
 barking למעלה ה wrong עץ
-
+קליפת עץ
 Berserk Duration Increase
 
 barnacle צוות היעלמות
@@ -3070,9 +3070,9 @@ baroque חרב scabbard
 חבית כבוי
 חבית כיוון
 חבית זרוק
-
+דהר
 barreled שליטה הילה
-
+חביות
 barrens פריחה
 
 
@@ -3082,14 +3082,14 @@ barricade פיצוץ
 מחסום של אור
 מחסום stance
 barrrage של אש
-
+סחר חליפין
 
 
 base מחנה סימון
 base הסתרה
 base חזותי
-
-
+בייסבול
+מבוסס
 based ו redpilled
 based דלוק
 
@@ -3100,14 +3100,14 @@ based דלוק
 
 basic התקפה ריכוז cost modifier
 basic זונה
-
+בעיקרון
 
 
 basilisk עור
 
 basket פיצוץ
 basket של crocs
-
+כדורסל
 
 
 ממזר
@@ -3123,10 +3123,10 @@ bathed ב אור
 bathed ב זעם
 
 bathroom שבור
+בלילה
 
 
-
-
+סוללה
 קרב
 קרב הילה
 קרב מצלמה custom רכיבה
@@ -3253,7 +3253,7 @@ beak טיימר הילה
 קרן ל zelfrax
 קרן חזותי
 
-
+שעועית
 דב
 דב animal
 דב שריון
@@ -3301,7 +3301,7 @@ beak טיימר הילה
 beast's סימון
 beastcaller זרוק
 
-
+צייד חיות
 
 beat אחד מת סוס
 beat למטה
@@ -3315,22 +3315,22 @@ beautiful chalcedony שרשרת
 
 
 
-
+כי
 because של
 beckon של anachronos
 
+קרא לבוא
 
-
-
+להפוך ל
 become בוס צל
 become שלי spar buddy
 
 become stormwind harbor מגן
 
-
-
-
-
+מיטה
+חדר שינה
+דבורה
+בשר בקר
 beehive מצב
 היה
 היה אחד while
@@ -3347,7 +3347,7 @@ beehive מצב
 
 
 
-
+חיפושית
 
 
 לפני
@@ -3356,7 +3356,7 @@ beehive מצב
 לפני2
 befouled מים
 
-
+בלבול
 התחל
 התחל approach אחד
 התחל approach b
@@ -3369,30 +3369,30 @@ befouled מים
 התחל כפור נשימה התקפה
 התחל korrah's tour
 
-
-
+התחלה
+לפתות
 behemoth מטען
 מאחורי
 מאחורי דלוק episodes
 מאחורי ה pillar
 מאחורי ה פעמים
 מאחורי אתה
-
-
+בז'
+ישות
 
 
 
 bejeweled wizard's צמידים
-
+גיהוק
 belch פיצוץ
-
+להאמין
 believe ב טוב יותר ימים
 believe ב עצמך
 believe it או לא
 believe אותי
 believe אנחנו can ניצחון
-
-
+האמין
+מאמין ש
 
 bell ערוץ
 
@@ -3402,7 +3402,7 @@ belly פיצוץ
 belly חסום
 
 
-
+להשתייך
 
 below מקפיא
 below אפס
@@ -3422,14 +3422,14 @@ below אפס
 חגורה של ה ארוך כביש
 חגורה של ה לילה שמיים
 חגורה של ה titans
-
+ספסל
 bench ה שחקן
 
+ישב על הספסל
 
 
 
-
-
+הטבות
 
 berserk vo הפעל
 berserker הילה
@@ -3441,7 +3441,7 @@ berserker זעם אפקט
 berserker הסתערות
 
 berserker stance סביל
-
+השתוללות
 berserking מטען
 berserking תיבה
 berserking יללה
@@ -3452,7 +3452,7 @@ berzerker להבה פיצוץ
 besalt bunny לחש spawner
 beseech ברכה
 
-
+לכתר
 הטוב ביותר
 הטוב ביותר case scenario
 הטוב ביותר deals anywhere
@@ -3482,7 +3482,7 @@ bestial צעקה
 
 bestial שאגה
 bestial חמה
-
+חבר הכי טוב
 
 bestow דם
 bestowal של angerforge
@@ -3493,8 +3493,8 @@ bestowal של ironstar
 bestowal של moltenfist
 bestowal של shadowforge
 bestowal של thaurissan
-
-
+הימור
+בטא
 
 bethekk's ברכה
 bethod's חרב אתגר
@@ -3529,9 +3529,9 @@ bfgc השלם
 
 bg reinforcements - ondeath proc הילה
 
+הטיה
 
-
-
+הצעת מחיר
 bidding זהב
 גדול
 גדול baby
@@ -3595,7 +3595,7 @@ bilgewater cartel דגל
 bilgewater אלוף
 
 bilious משקה נשימה
-
+מיליארד
 
 billy goat פיצוץ
 כבול
@@ -3641,9 +3641,9 @@ bindings של ברק reflexes
 bindings של submission
 
 bio שבור
-
-
-
+ביוגרפיה
+ביולוגיה
+הארה ביולוגית
 
 bipsi's כפפות
 ציפור
@@ -3653,20 +3653,20 @@ bipsi's כפפות
 ציפור רוח illusion
 ציפור swoop
 birds גמור
-
+לידה
 birth הטל
 birth מת חזותי
 birth בובה הטל
-
+יום הולדת
 
 birthday חבורה
 birthing להבה
-
+הציוד הטוב ביותר
 bis ציוד
 זונה
-
-
-
+קיטורים
+עצבני
+ביטקוין
 נשיכה
 נשיכה knut
 נשיכה אותי
@@ -3675,7 +3675,7 @@ bis ציוד
 נשיכה ה יד זה feeds אתה
 biting צינה
 biting קר
-
+מר
 bitter פיצוץ
 bitter משקה
 bitter משקה הילה
@@ -3819,7 +3819,7 @@ blackhorn breaks שחרר
 blackhowl's זעם
 blackhowl's יהיה
 blackmouth שמן
-
+הפסקת חשמל
 blackout משקה
 
 blackout מיידי
@@ -3907,7 +3907,7 @@ blanche's boomer משקה כוח סרגל
 blanche's boomer משקה כוח כפתור
 blanche's שיקוי של replenishment
 
-
+שמיכה
 פיצוץ
 פיצוץ nova
 פיצוץ של אוויר
@@ -3918,8 +3918,8 @@ blanche's שיקוי של replenishment
 פיצוץ גל
 פיצוץ-brewed
 blastbarrel צוות primer
-
-
+זיקוקים
+מפוצץ
 
 blasterboot לקפוץ 01
 blasterboot לקפוץ 02
@@ -3998,7 +3998,7 @@ bleeding נשיכה
 bleeding לב
 bleeding בחוץ
 bleeding פצע
-
+איכס
 מבורך
 מבורך anvil
 מבורך צמידים
@@ -4133,7 +4133,7 @@ blew שלי expectations
 
 כימשוןדם infusion
 
-
+מוכה פגע
 
 blighted צרחה
 
@@ -4149,9 +4149,9 @@ blighted צרחה
 עיוור spot
 עיוור מכה
 עיוור whelp
-
+מסונוור
 blinded על ידי זעם
-
+כיסוי עיניים
 
 מסנוור dirt
 מסנוור אבק
@@ -4166,10 +4166,10 @@ blinded על ידי זעם
 מסנוור רעלן
 מסנוור webs
 עיוורצד
+הופתע
 
 
-
-
+מצמוץ
 blink התקררות reduction
 blink פגיעה
 blink מכה
@@ -4185,16 +4185,16 @@ blistering רעל
 
 blistering tentacle רכיבה vehicle
 blistering פצע
-
+בליץ
 blitz זימון
 blitz זימון הפעל
 
 blitzkrieg initialize prevent לחש 01
-
+סופת שלגים
 blizzard אבן
 
-
-
+נפיחות
+נפוח
 bloated תועבה feign מוות
 bloating משקה
 לחסום
@@ -4249,7 +4249,7 @@ bloating משקה
 blockade פיצוץ bunny - אש
 blockade פיצוץ bunny - מים
 
-
+חוסם
 blonde רכיבה yak
 דם
 דם ו רעם
@@ -4362,10 +4362,10 @@ blonde רכיבה yak
 דם נמר כתפיים
 דם worms
 דם-soaked invitation
-
+מרחץ דמים
 bloodbath כפתור
 
-
+פטל דם
 
 דםברק
 דםברק splash
@@ -4422,9 +4422,9 @@ bloodhilt הרוג קרדיט
 מגואל בדם wyrmhide קסדה
 מגואל בדם wyrmhide רגליים
 מגואל בדם wyrmhide כתפיים
-
+הקזת דם
 bloodlord's הילה
-
+תאוות דם
 bloodlust מצב
 דםריסוק brutebane stout
 דםריסוק buzz
@@ -4461,7 +4461,7 @@ bloodspore רעל
 דםאבן band
 bloodstone שיגור
 דםסערה
-
+נחשול דם
 bloodtalon גור הילה
 
 
@@ -4548,7 +4548,7 @@ bloodthirst ריפוי
 
 
 
-
+ארס דם
 bloodvine מגפיים
 
 bloodvine מכנסיים
@@ -4581,7 +4581,7 @@ bloodwash ארגז חזותי
 עקוב מדם מים קוסמטי
 פריחה
 פריחה ירח lotus
-
+פורח
 פריחה
 פריחה targetting
 blossoming עתיק
@@ -4700,10 +4700,10 @@ bludgeoning מכה
 כחול wyrmrest warden קרן
 כחול2
 bluetip מדליון
-
+בלוף
 bluff משימה קרדיט
 קהה
-
+טשטוש
 blurred מהירות
 blurring חתך
 
@@ -4727,13 +4727,13 @@ board rescue מלאכה
 board חזותי
 boarded rescue מלאכה
 boarding sub הרוג קרדיט
-
+סירה
 boat אש
 boat כיוון בובה
 boat שיגור
 bobbing בשביל apples
 
-
+נמחץ
 
 גוף
 גוף ו נשמה
@@ -4742,7 +4742,7 @@ bobbing בשביל apples
 גוף משוך
 גוף טריקה
 גוף switch
-
+מכה לגוף
 
 
 bogblossom הדיפה
@@ -4777,7 +4777,7 @@ bold dragon's עין
 
 
 bold serpent's עין
-
+מחוזק
 
 
 
@@ -4818,13 +4818,13 @@ bolthorn's רון של להבה
 פצצה tick sound
 פצצה זרוק
 bomb's רחוק
-
+להפציץ
 bombard הגנה
 
-
+הפצצה
 bombay חתול
 
-
+מפציץ
 
 bomber נהרג
 
@@ -4871,8 +4871,8 @@ bond של ה val'kyr
 bonechewer נשיכה
 
 עצםמצמרר blizzard
-
-
+שובר עצמות
+טוחן עצמות
 bonereaver's קצה
 עצמות של bwonsamdi
 עצמות של bwonsamdi הילה
@@ -4880,14 +4880,14 @@ bonereaver's קצה
 
 bonescythe שריון חזה
 bonescythe תיבה
-
+קוץ עצם
 
 
 
 bonfire's ברכה
 bonfire's ברכה בטל
-
-
+בונק
+מטורף
 
 bonus burial trove מפתח
 bonus התחמקות
@@ -4898,7 +4898,7 @@ bonus מטרה
 bonus roll מבחן
 bonus runic כוח
 bony שריון
-
+ציצים
 boogaloo בום
 ספר
 ספר חפץ
@@ -4911,8 +4911,8 @@ boogaloo בום
 ספר של survival
 ספר של ה ages
 
-
-
+סומן
+חנות ספרים
 בום
 בום מגפיים
 בום מגפיים bunny הילה
@@ -4923,9 +4923,9 @@ boogaloo בום
 בום fuse
 בום ירייה
 בום חזותי
-
+בומר
 boomer משקה מכה
-
+בומרנג
 boomerang ברק ברק
 
 boomshroom פיצוץ
@@ -4933,9 +4933,9 @@ boon של bwonsamdi
 boon של bwonsamdi - כוח הטל
 boon של חיים
 boon של ה loa
-
-
-
+דחיפה
+קיבל דחיפה
+מגברים
 
 boot heel עם scrollwork
 boot ל ה ראש
@@ -4957,10 +4957,10 @@ boot זרוק
 מגפיים של wintry endurance
 
 booze יריקה
+חטף
 
 
-
-
+לשעמם
 borean שריון ערכה
 borean קרן פגיעה
 borean עור
@@ -4969,7 +4969,7 @@ borean עור
 משועמם של משחק
 
 
-
+ללוות
 
 borrowed זמן
 בוס
@@ -5144,8 +5144,8 @@ borrowed זמן
 בוס
 בוס3
 בוסים
-
-
+בוט
+שניהם
 both ו
 
 botm - בועה משקה - pop
@@ -5161,7 +5161,7 @@ botm - flowery משקה - grow
 בקבוק של רעל
 בקבוק של wildfire
 בקבוק toad
-
+בבקבוק
 bottled כעס
 תחתון
 תחתון fragging
@@ -5169,7 +5169,7 @@ bottled כעס
 תחתון tier
 bottomless תיק
 תחתוןפחות pit
-
+קנה
 bought ה account
 
 boulder מתקפה
@@ -5195,7 +5195,7 @@ bouncing ברק
 bouncing ברק bounced
 bouncing ברק הפעל
 bouncing מטען
-
+קופצני
 כבול
 כבול להבות
 כבול servant
@@ -5212,13 +5212,13 @@ bountiful אוכל
 bounty של ה harvest
 קשת
 קשת ל אותי
-
-
+קערה
+קערות
 bowmen בובה
 
 bowmen בולע mantid
-
-
+קשתות
+ירייה בקשת
 bowshot פגיעה להבה עדכון
 קופסה
 קופסה של פצצות
@@ -5228,7 +5228,7 @@ boxed בום בום
 
 
 
-
+טמבל
 bracelet של jade ו coins
 צמידים
 צמידים של הרסני כוח
@@ -5268,11 +5268,11 @@ braided eternium שרשרת
 bramble הרוג
 
 bramblescar growth זימון
-
+מטה קוצים
 bramblewood חגורה
 bramblewood מגפיים
 bramblewood קסדה
-
+ענף
 branch של nordrassil בוס קוסמטי
 branch של nordrassil ניצחון קוסמטי
 
@@ -5281,13 +5281,13 @@ brann מעוף שלב סמן
 brann בריאות checker
 brann אות ל עצמי
 brann שינוי
-
+רברבנות
 אמיץ
 brave's זיקוק
 brave's זיקוק אפקט
 
 bravo company שדה ערכה
-
+קטטה
 brawl בוס ניצחון נגד
 brawler פיצוץ
 brawler חלקים 00
@@ -5309,8 +5309,8 @@ brazier אש
 
 brazier של dancing להבות
 brazier עשן
-
-
+ברזיל
+ברזילאי
 חוזר עוד רגע
 חוזר עוד רגע שניים דקות
 breach שריון
@@ -5361,13 +5361,13 @@ breadth של כפור הפעל
 שבורלמטה
 שבורמהיר
 
-
+שבירה
 breaking ו entering
 breaking חבית
 
 breaking ה שרשראות
 breaking ה rules
-
+הפסקות
 breaks ה mold
 שריון חזה של עתיק פלדה
 שריון חזה של kings
@@ -5391,7 +5391,7 @@ breaks ה mold
 נשימה של ה שחור נסיך
 נשימה של ה דרקון
 נשימה של y'shaarj
-
+לנשום
 breathe עמוק
 
 breathing אש
@@ -5493,7 +5493,7 @@ brewfest setup צוות - גובלין
 brewfestive holiday רכב
 
 משקהקסדה
-
+מבשל בירה
 brewing חזותי
 brewmaiden היעלמות שליטה הילה
 
@@ -5512,11 +5512,11 @@ brewmoon festival שיגור
 
 
 brianna's experimental לחש
-
+שוחד
 גשר
 גשר אירוע
 bridges שרוף
-
+רסן
 Bridle Channe
 brief explanation בבקשה
 brief הלם
@@ -5579,7 +5579,7 @@ brilliance הילה
 מבריק titansteel treads
 מבריק wizard שמן
 brinescale ארס
-
+להביא
 bring ב ה sub
 
 bring דלוק ה hate
@@ -5608,13 +5608,13 @@ bro תפוס לא בשימוש
 bro מה
 
 broadcast גביש הודעה
-
+מטח צד
 brogg's טוטם
 
 broiled דרקון feast
 broiled הר trout
 broiling lava הילה
-
+מרושש
 broke ה רשומה
 שבור
 שבור כ גיהינום
@@ -5647,7 +5647,7 @@ broke ה רשומה
 שבור wagon פיצוץ
 שבור יהיה
 שבור חמה שיקוי
-
+ארד
 bronze גרזן
 bronze band של כוח
 bronze קרב גרזן
@@ -5679,10 +5679,10 @@ brood של onyxia
 brood מגפה
 brood זעם
 broomstick טרנספורמציה
+אח
 
 
-
-
+הביא
 חום
 חום דרקון turtle
 חום elekk
@@ -5703,15 +5703,15 @@ broomstick טרנספורמציה
 חום skeletal סוס
 חום נחש
 חום זאב
-
+אחי שלי
 bruh רגע
 
 
 bruising מכה
 
 
-
-
+מברשת
+שריפת שיחים
 brushfire שרוף הילה
 brushfire שרוף אזור visualization
 brushfire בדיקה valid location
@@ -5741,7 +5741,7 @@ brute טריקה
 
 brutusk שרשרת ברק
 brutusk זימון הילה
-
+אגב
 בועה
 בועה ו abscess זימון - אדון
 בועה קרן
@@ -5767,8 +5767,8 @@ brutusk זימון הילה
 בועה תרסיס
 בועה מלכודת מוות הילה
 בועה למעלה
-
-
+קרן בועות
+עטוף בבועה
 
 
 
@@ -5778,7 +5778,7 @@ bubbling משקה
 
 
 
-
+תוסס
 
 buck שמאל אזהרה
 buck ימין אזהרה
@@ -5787,15 +5787,15 @@ buck ימין אזהרה
 דלי lands
 דלי רשימה
 דלי של meaty כלב אוכל
-
+מתפרע
 budd בובה 01
 budd הדיפה
 budd nedreck - זרוק בקבוקון
 
 
 buddied למעלה
-
-
+חבר טוב
+תקציב
 
 חיזוק
 חיזוק אוכל
@@ -5804,7 +5804,7 @@ buddied למעלה
 חיזוק ה פשיטה
 חיזוק למעלה
 חיזוק2
-
+חוזק
 buffed למעלה
 buffeting רוחות של susurrus
 באג
@@ -5850,7 +5850,7 @@ buffeting רוחות של susurrus
 בניין מהירות
 בניין מהירות אפקט
 בניין מהירות הפעל
-
+בילדים
 
 bulging תיק של charms
 
@@ -5861,7 +5861,7 @@ bullet תוקפנות
 bullet בקר מחזורי
 bullet בקר זימון אפקט אפל
 bullet זימון הפעל
-
+עקשן
 שטויות
 מבצר
 מבצר disguise
@@ -5878,14 +5878,14 @@ bungie לקפוץ 01
 
 bunny רכיבה vehicle
 
-
+מצוף
 
 burd sticker פגיעה
 burden של נצח
 burden של guilt
 burden של proof
 burden של ה crown
-
+המבורגר
 burgy blackheart's handsome כובע
 burgy blackheart's pirate כובע
 burlap trail ambush משוך
@@ -6031,9 +6031,9 @@ burninate הרוג קרדיט
 בוער פצע
 בוער wounds
 בוער חמה
-
+שחיקה
 burnt עץ חזותי
-
+גרעפס
 
 burrow התקפה
 burrow רחוק
@@ -6045,7 +6045,7 @@ burrow קרדיט ל אדון
 burrow ב ל domination נקודה
 
 burrow חזותי
-
+חופר
 פיצוץ
 פיצוץ ב ה seams
 פיצוץ נזק
@@ -6067,7 +6067,7 @@ burrow חזותי
 פיצוץ של מהירות
 פיצוץ של מהירות - permanent
 פיצוץ ירה
-
+מתפקע
 
 
 buru שינוי
@@ -6075,13 +6075,13 @@ bury להב
 
 
 bury ה hatchet
-
+אוטובוס
 bus עצור
+שיח
+עסק
+מטורף לגמרי
 
-
-
-
-
+עסוק
 
 busy מאוחר יותר
 busy היום
@@ -6092,9 +6092,9 @@ busy היום
 butcher ניקוז
 
 
-
-
-
+ישבן
+חמאה
+פרפר
 כפתור 1
 כפתור 10
 כפתור 2
@@ -6115,10 +6115,10 @@ buttress מלכודת
 קונה
 קונה אחד לרוץ
 קונה materials
-
+רכישה מלאה
 
 buzzer כוחלזרוק
-
+מסור עגול
 
 
 bwonsamdi עצמות dot
@@ -6144,7 +6144,7 @@ c'est la vie ארוך
 
 caber פגיעה
 caber זרוק
-
+צחקוק
 
 cackling יללה
 
@@ -6152,11 +6152,11 @@ cadaver הלם
 cadaver זרוק
 
 
-
+בית קפה
 cage לכוד blackout הילה
 cage מלכודת
 cage מלכודת - זימון
-
+כלוא
 
 caimas הפעל ביצה
 caimas מחזורי
@@ -6166,12 +6166,12 @@ cairne pyre קרדיט
 caladis brightspear היעלמות
 
 calcinder אש חזותי
+לחשב
 
-
-
+מחושב
 calculated ריפוי
-
-
+חישוב
+מחשבון
 
 calen humanoid שינוי
 calico חתול
@@ -6355,7 +6355,7 @@ calico חתול
 קרא wyrmrest vanquisher
 קרא xink's shredder
 קרא2
-
+נקרא
 
 
 calling בשביל אוויר תמיכה
@@ -6370,7 +6370,7 @@ calling ה birds
 calling ה caravan
 calling wildhammer gryphon רוכב
 calling נגב
-
+אכזריות
 
 calls בשביל aid
 רגוע
@@ -6384,7 +6384,7 @@ calls בשביל aid
 רגוע ה סערה
 calming למטה
 calming song של ה singer
-
+קלוריות
 
 came מ nowhere
 camel figurine לחש אפקט
@@ -6425,7 +6425,7 @@ camouflage retinal שריון
 מחנה aparaje skybox
 מחנה pack
 מחנה receives communique
-
+קמפר
 
 camping ה graveyard
 
@@ -6479,7 +6479,7 @@ can't עצור laughing
 can't type מהיר
 
 
-
+קנדה
 בטל 85149
 בטל הפעלה
 בטל agatha
@@ -6616,17 +6616,17 @@ can't type מהיר
 בטל wrynn הילה
 בטל zazzo's auras
 בטל אזור הילה
+בוטל
 
 
-
-
+מועמד בבחירות
 candied sweet תפוח אדמה
 
 candle פיצוץ
 
 canh's אוצר
 
-
+לקניבל
 cannibalize בשר חזותי
 cannibalize חזותי
 תותח
@@ -6664,7 +6664,7 @@ cannibalize חזותי
 פגז spin
 cannoneer הופעה
 
-
+לא יכול
 cannot handle ה משחק
 
 
@@ -6684,7 +6684,7 @@ cap ה דגל
 cap ה node
 cap שלך פגיעה
 
-
+קיבול
 
 capacitor עומס יתר
 capacitor טוטם
@@ -6739,11 +6739,11 @@ capper בוס לקפוץ
 נלכד טוטם מחזורי
 נלכד פראי camel
 נלכד yak
+לוכד
 
 
-
-
-
+מכונית
+שריון גב
 carapace של שמש ו צל
 caravan הילה
 caravan cart התחל הפעל
@@ -6763,18 +6763,18 @@ caravan שומר הילה
 caravan מוכן
 caravan חזותי
 
-
-
+המסה של גז
+פחמימות
 carcanet של ה מאה magi
 cardboard מתנקש
-
-
-
+אירובי
+אכפתיות
+זהיר
 careful כוון
 careful משיכה
+בזהירות
 
-
-
+רשלן
 caress של מוות
 
 
@@ -6798,7 +6798,7 @@ carried ה קבוצה דלוק שלהם אחורה
 
 
 carrion נחיל
-
+גזר
 carrot נשימה
 carrot נשימה זימון
 
@@ -6861,7 +6861,7 @@ cart שליטה
 cart שליטה לכוד נקודה unit מזרח
 cart שליטה לכוד נקודה unit צפון
 cart שליטה לכוד נקודה unit דרום
-
+סרט מצויר
 carve דב flank
 carve בשר
 carve בשר
@@ -6874,7 +6874,7 @@ carving אבן חזותי
 cascade של ebon petals
 cascade של petals
 cascade של roses
-
+מזומן
 
 
 cask של aged dalaran אדום
@@ -6894,12 +6894,12 @@ cask של peaked dalaran אדום
 הטל2
 הטל3
 מטיל
-
+הטלת כישוף
 
 
 טירה
 טירה של חול
-
+קז'ואל
 
 casual גילד
 casual שחקן
@@ -6913,7 +6913,7 @@ casual שחקן
 חתול knocked משהו מעל
 חתול פסל עם emerald עיניים
 חתול2
-
+קטקליזמה
 cataclysm נשימה
 
 cataclysm כוחלזרוק
@@ -6941,9 +6941,9 @@ catapult range מבחן
 תפוס ה מים רוח
 תפוס אותם
 תפוס אתה מאוחר יותר
-
-
-
+קטגוריה
+שפמנון
+קתדרלה
 catseye שיקוי
 
 caught אחד plainshawk
@@ -6955,7 +6955,7 @@ caught ב 8k
 caught כבוי שומר
 caught אדום handed
 caught למעלה
-
+קדרה
 cauldron deposit בדיקה
 cauldron diluted אפקט
 cauldron אירוע השלם
@@ -6977,12 +6977,12 @@ cauldron רעל בדיקה
 
 
 
-
+סיבה
 cause ו אפקט
 
-
-
-
+גרם
+גורם
+גורם ל
 צורב amber
 צורב דם
 צורב gas
@@ -6996,11 +6996,11 @@ cause ו אפקט
 צורב תרסיס
 צורב tar
 צורב tar נקה בוס חיזוק
-
+לצרוב
 cauterize אדון
 cauterize ה פצע
 cauterize פצע
-
+נצרב
 cauterizing ליבה
 cauterizing להבה
 cauterizing להבה charges
@@ -7008,7 +7008,7 @@ cauterizing להבות
 cauterizing זיקוק
 cauterizing ריפוי
 cauterizing מכה
-
+זהיר מאוד
 מערה
 מערה discovery הפעל
 מערה פיצוץ
@@ -7016,7 +7016,7 @@ cauterizing מכה
 מערה של scrolls קרדיט
 מערה-ב
 
-
+קרקור
 cayden ambush משימה קרדיט
 
 cc כאן
@@ -7028,13 +7028,13 @@ cc ה adds
 
 
 
-
+לחדול
 cease שיגור
 
-
+לחגוג
 
 celebration משך
-
+מהירות תגובה
 
 שמימי alignment
 שמימי קרן
@@ -7071,7 +7071,7 @@ celebration משך
 שמימי סערה
 שמימי טורניר
 שמימי רוחות
-
+ישויות שמימיות
 
 celestials bonus שלל
 celestials דחוף שלל
@@ -7087,12 +7087,12 @@ cenarion קמע
 cenarius כניסה בובה
 cenarius אירוע אדון
 censer של נצחי agony
-
+גינוי
 censure של agony
 censure של נצחי agony
 
 
-
+ממורכז
 central להבה הגנה מגן
 centrifuge ליבה סביל
 centrifuge ליבה חזותי
@@ -7107,8 +7107,8 @@ cerulean מתנה של ה crane
 
 
 
-
-
+מוץ
+אכזבה
 שרשרת
 שרשרת ברק
 שרשרת שרוף
@@ -7140,7 +7140,7 @@ chained ריפוי
 chained נפש
 
 chained ל stables
-
+מקלע
 
 chaining בישול
 
@@ -7166,9 +7166,9 @@ chaining בישול
 שרשראות של torture
 שרשראות של woe
 chainsaw להב
-
-
-
+כיסא
+עמד בראש
+צ'אקרה
 chakra ניקוז
 
 chalice של ה הר kings
@@ -7194,10 +7194,10 @@ chalice של ה הר kings
 challenger הוא dazed
 challenger's שביל
 
-
+מאתגר
 challenging לצעוק
 
-
+זיקית
 אלוף
 אלוף של hellscream
 אלוף של ramkahen
@@ -7218,7 +7218,7 @@ champion's ענק citrine
 
 champion's נמר opal
 
-
+אליפות
 
 
 chance ל שחזר בריאות דלוק פגיעה
@@ -7239,9 +7239,9 @@ chance ל שחזר מאנה דלוק spellcast
 שינוי ה strat
 שינוי2
 שינוי3
-
+השתנה
 changed שלי נפש
-
+שינויים
 changing ה subject
 לאפיק
 ערוץ אוויר מגן
@@ -7301,7 +7301,7 @@ chao שומר הילה
 כאוטי temperament
 chapel קרדיט
 chapel היעלמות
-
+פרק
 chapter 1 השלמה אירוע
 chapter 2 השלמה אירוע
 chapter ו verse
@@ -7373,7 +7373,7 @@ charbroiled נמר steak
 טעון stormhammer בוס emote
 טעון titanium specs
 טעון מגע
-
+נטען
 
 charging ox גל
 charging ox גל v2
@@ -7409,35 +7409,35 @@ charging למעלה
 קמע sully
 קמע taylor
 קמע woodland יצור
-
+מכושף
 charred דב kabobs
 charred אדמה
 charred זאב בשר
 charscale רגל שריון
 
-
+מרדף
 chase למטה
 chase אותם
-
-
-
+רודף
+לנזוף
+ננזף
 שיחה
 שיחה בועה
 שיחה emote הילה
 שיחה הוא מת
 chaz's מבחן
-
+זול
 
 cheap ירייה
 
 cheaper שילוב moves
 cheaper דרואיד shapeshifting
-
+לרמות
 cheat מוות
 cheat בחר
 cheated מוות
-
-
+רמאי
+רמאות
 cheating מוות
 בדיקה
 בדיקה קרב
@@ -7464,26 +7464,26 @@ cheating מוות
 בדיקה שלך mail
 בדיקה שלך messages
 
-
+קופה
 בדיקהנקודה
 
-
+עידוד
 cheer למעלה yi-mo נטישה
-
-
+עליז
+לחיים
 
 cheese ראש
 
 
 
-
+שף
 chef's כובע
 cheiftain מכה
 chemical פצצה
 chemical ענן
 chemical להבות
 
-
+כימיה
 chen carries אחד חבית
 chen's festival משקה
 
@@ -7502,7 +7502,7 @@ chests invisible קרן
 chewing דם splatters
 chewing בחוץ
 
-
+צ'י
 chi מטח
 chi פיצוץ
 chi משקה
@@ -7519,7 +7519,7 @@ chi-ji ייאוש קרניים הפעל
 
 chi-ji's אתגר
 chi-ji's תקווה
-
+עוף
 chicken אוכל
 chicken זעם
 chicken לקפוץ
@@ -7532,11 +7532,11 @@ chieftain's טוטם מצב
 chieftan's קרא
 
 chihozen binono חבית הילה
-
+אבעבועות קור
 ילד
 ילד של tortolla
 ילד2
-
+ילדותי
 
 
 children של deathwing
@@ -7576,8 +7576,8 @@ children's שבוע כוח אדון ל הטל
 מצמרר גל
 מצמרר רוחות
 מצמרר words
-
-
+צמרמורת
+קריר
 chimaeron יכולות
 chimaeron קרבי התקפות
 chimera ירייה
@@ -7587,25 +7587,25 @@ chimeric כפפות
 chimeric מכנסיים
 chimeric אפוד
 
-
+סיני
 
 
 chirping קופסה
 chiseling קרן
 
-
+כלורופורם
 
 cho's פיצוץ
 
 cho's יד תותח
 cho's teapot אדון
 
+שוקולד
 
 
 
 
-
-
+מקהלה
 choke 'em בחוץ
 חנק
 חנק ענן
@@ -7643,13 +7643,13 @@ choose רוח
 
 
 
-
+לקצוץ
 
 chop עץ
-
+פזמון
 chosen של elune
 chosen אחד
-
+חג המולד
 chromatic כאוס
 chromatic גלימה
 chromatic כפפות
@@ -7684,7 +7684,7 @@ chum ה מים
 
 churning קרקע חזותי
 churning stomach חומצה
-
+צ'או
 
 cinder להב
 
@@ -7700,14 +7700,14 @@ cindercloth גלימה
 cindercloth אפוד
 
 cindergut שרוף
-
+גחלים
 
 cinderslither הילה
 
 cinderweb cocoon נזק
 cinderweb ביצה hatch
 
-
+קולנוע
 cinematic - נפש שליטה
 cinematic טיימר
 
@@ -7722,7 +7722,7 @@ cinematic טיימר
 מעגל מטרה
 circlet של נסתר עוצמה
 
-
+קרקס
 
 cities ב אבק
 
@@ -7732,7 +7732,7 @@ citrine טבעת של rapid ריפוי
 עיר
 עיר התקפות מגן onspawn
 ck line נזק מבחן
-
+טענה
 claim beach צד real estate
 
 claiming מים
@@ -7740,11 +7740,11 @@ clam סרגל
 
 
 
-
-
+שבט
+למחוא כפיים
 clap 'em ב irons
-
-
+מחא כפיים
+התנגשות
 מחלקה
 מחלקה קרדיט אפקט
 מחלקה dismissed
@@ -7756,7 +7756,7 @@ clap 'em ב irons
 מחלקה training קרדיט מחזורי
 
 
-
+חבר לכיתה
 
 טופר
 טופר ו rake נזק bonus
@@ -7916,15 +7916,15 @@ cleanup צורב tar
 
 
 
-
-
+אישור יציאה
+הטלה ללא עלות
 clearcasting הפעל
-
+נוקה
 cleared בשביל שיגור
 cleared זה room
 clearing תוכן
 clearing ל בוס
-
+בבירור
 clearly ה הטוב ביותר
 clearly ה הגרוע ביותר
 לנקותמשימה
@@ -7937,11 +7937,11 @@ cleave ה adds
 cleave הפעל
 
 cleaver זרוק
-
+ביקוע
 clefthide רגל שריון
-
-
-
+חנינה
+לקפוץ אגרוף
+חכם
 clever ashyo's ריפוי כדור
 
 cleverly disguised באג
@@ -7952,7 +7952,7 @@ click ה כדור
 click ל רכיבה הפעל
 
 
-
+מתח בסוף פרק
 cliffwalker אש
 cliffwalker post שלב משימה 05
 cliffwalker post שלב משימה 06
@@ -8017,13 +8017,13 @@ cloaked peeps חזותי הילה
 
 
 cloaking chicken גלימה
-
-
+להרביץ
+שעון
 
 clockwork קופסה
 clockwork גנום
 clockwork רקטה bot
-
+שיבוט
 clone bunny שינוי
 clone קסם
 clone אדון בריאות
@@ -8052,13 +8052,13 @@ clone שינוי prep
 סגור minded
 סגור recruitment
 סגור tesseract אפקט
-
-
+נסגר
+סגירה
 closing ה פורטל
 בד
 
 
-
+קרישה
 ענן
 ענן הילה
 ענן פיצוץ
@@ -8079,23 +8079,23 @@ clouded נפש
 clouded השתקפות
 ענןמכה
 cloudstrike משפחה קסדה
+מעונן
 
 
 
 
 
-
-
-
+ליצן
+מועדון
 club פגיעה
-
-
+הוכה באלה
+חסר מושג
 clump בדיקה
 clumsy ירייה
 
 cluster רקטה
 cluster ירייה
-
+קלאץ'
 clutch הוא ב שלנו דם
 clutch רגע
 clutch של מוות
@@ -8104,9 +8104,9 @@ clutch לשחק
 
 clutches של רשע
 
-
-
-
+מאמן
+להקריש
+להתלכד
 
 coalescing צללים
 
@@ -8143,7 +8143,7 @@ cobalt שלד מפתח
 
 cobalt triangle מגן
 cobalt מלחמה talbuk
-
+קוברה
 cobra גור
 cobra ירייה
 cobra מכה
@@ -8152,11 +8152,11 @@ cobrahide רגל שריון
 cobrahn נחש צורה
 cobrascale כפפות
 cobrascale ברדס
-
-
-
-
-
+תרנגול
+קוקטייל
+פקעת
+עטוף בפקעת
+קוד
 קפה
 קפה שבור
 תיבה הפעלה חזותי
@@ -8179,7 +8179,7 @@ coilfang עוקב סביל
 מטבע של serendipity
 מטבע sparkle
 מטבע זרוק
-
+במקרה
 קר
 קר cleanse
 קר עין
@@ -8208,7 +8208,7 @@ coliseum 5 מטילתכשיט
 coliseum 5 מרפא תכשיט
 coliseum 5 קרבי תכשיט
 coliseum 5 טנק תכשיט
-
+קריסה
 collapse דלוק טנק
 collapsing מערה
 
@@ -8245,9 +8245,9 @@ collecting שחור דם של yogg-saron
 
 collecting strange עפרה
 collection השלם
+התנגשות כלי רכב
 
-
-
+מי בושם
 
 cologne מחזורי הילה
 
@@ -8255,7 +8255,7 @@ cologne מחזורי הילה
 
 color אותי impressed
 
-
+ססגוני
 
 
 
@@ -8294,7 +8294,7 @@ column של רעם
 קרב valor
 קרב פצע קריטי
 
-
+לשלב
 combine blueprint חלקים
 
 combine מהות
@@ -8316,9 +8316,9 @@ combining untainted רוחות
 שילוב נקודות
 שילוב אגרוף
 combobulating תרסיס
-
-
-
+להתלקח
+דליק
+בעירה
 combustion פגיעה
 combustion מחזורי
 לבוא
@@ -8331,9 +8331,9 @@ combustion מחזורי
 לבוא עם אותי
 לבואאחורה
 לבואאחורה kings
+קומדיה
 
-
-
+שביט
 
 
 
@@ -8369,10 +8369,10 @@ commune עם ה ancestors
 communication שבורלמטה
 communication broke למטה
 communication הוא מפתח
-
+סעודת קודש
 communique - זימון another מטרה
-
-
+קהילה
+הרכב קבוצה
 
 compact harvest reaper ערכה
 
@@ -8380,13 +8380,13 @@ compact harvest reaper ערכה
 בן לוויה שיחה לחש
 בן לוויה מחזורי ריפוי
 
+להשוות
 
-
-
-
+מצפן
+נאלץ
 
 compelling vision חלק 02
-
+תחרותי
 
 להשלים
 השלם alterac valley יומי משימה
@@ -8422,12 +8422,12 @@ completed ניסיון
 השלמה אירוע - הברית
 השלמה אירוע - ההורד
 
-
-
+הרכב
+קומפוסטציה
 compound עין
-
-
-
+לדחוס
+פשרה
+מחשב
 
 
 
@@ -8439,7 +8439,7 @@ concealing ערפל
 
 concentration הילה
 
-
+קונצרט
 
 conclusion טיימר הילה
 concoction פגיעה
@@ -8456,15 +8456,15 @@ concussive רמיסה
 concussive מכה
 concussive זרוק
 concussive גל
-
-
-
+גינוי חריף
+עיבוי
+לעבות
 
 
 condesned מאנה powder
 conductive מגן
 conductive מים
-
+מוליכות
 conduit רמה
 conduit עומס יתר
 conduit ל ה רוח ממלכה
@@ -8475,23 +8475,23 @@ conduit ל ה רוח ממלכה
 חרוט של ברק
 חרוט לחש
 cones שבור
-
-
+להתוודות
+וידוי
 confessor הישג
 confessor's חמה
 confidence של kros
-
+בטוח בעצמו
 
 
 configure siege - נקי למעלה
-
+לאשר
 
 confirmation prompt הפעל
 
-
+להבעיר
 conflagrate עצמי proc
 conflagrated נשק
-
+תבערה
 conflagration פיצוץ
 confounding מכה
 confounding להבות
@@ -8506,7 +8506,7 @@ congealed ייאוש
 congealed ייאוש חזותי
 congealed טרור
 congealed טרור חזותי
-
+נקרש
 congealing דם
 מזל טוב
 מזל טוב דלוק
@@ -8553,9 +8553,9 @@ conjured פריטים
 conjured מים
 conjuring אוכל
 conjuring מים
-
+מחובר
 connected ממלכה
-
+חיבור
 
 connector מת
 conqueror לצעוק bonus
@@ -8565,28 +8565,28 @@ conquest של ה ancients
 conquest נקודות
 
 consecrated נשק
+הקדשה
 
-
-
+כתוצאה מכך
 conservator's אחיזה
 conservatory שיגור
-
-
-
+לשקול
+עקבי
+קונסולה
 constant רון
 constellation שלב אפקט
 constellation שלב הפעל
-
-
-
+עצירות
+חוקה
+לכווץ
 constricting שרשראות
 
-
+כיווץ
 constriction טוטם הילה
 
 
 
-
+בונה
 construction סרגל movement
 construction ענן
 צרוך
@@ -8641,7 +8641,7 @@ consumption מחזורי
 contagion של rot
 container של rats
 containment קרן
-
+הרהור
 
 contender's dragonscale חגורה
 contender's dragonscale מגפיים
@@ -8712,8 +8712,8 @@ contender's wyrmhide כתפיים
 תוכן בורא
 תוכן drought
 
-
-
+הקשר
+יבשת
 המשך
 contributing כלום
 שליטה
@@ -8753,9 +8753,9 @@ controlled pandaren freedom קרדיט
 convalescence של רוחות
 
 conversing עם anduin
-
+המרה
 conversion קרן
-
+להמיר
 convert רון מבחן
 convert ל משחק זמן
 convert ל זהב
@@ -8801,12 +8801,12 @@ cookie's כובע
 התקררות2
 
 cooldowns למעלה
-
+קורר
 cooling נשימה
 cooling למטה
 cooling כבוי
 
-
+לתאם
 coordinate טוב יותר
 
 cope ו seethe
@@ -8860,14 +8860,14 @@ corehound מגפיים
 corlok's גולגולת מטח
 corlok's גולגולת מטח knockdown
 
-
-
+פינה
+לכוד בפינה
 cornish rex חתול
 coronet של verdant להבה
+רב טוראי
+תאגיד
 
-
-
-
+גשמיות
 גופה פיצוץ
 גופה התפוצצות
 גופה פיצוץ
@@ -8888,7 +8888,7 @@ corrode בשר
 corroded נפש
 corroded saronite קצה
 
-
+קורוזיה
 מאכל חומצה
 מאכל חומצה נשימה
 מאכל חומצה יריקה
@@ -9263,7 +9263,7 @@ cosmic ניפוץ
 cosmic ניפוץ חזותי מצב
 cosmic מכה
 costs אחד זרוע ו אחד רגל
-
+שיעול
 
 could להיות טוב יותר
 could להיות גרוע יותר
@@ -9288,34 +9288,34 @@ countdown ל משוך
 נגד ירייה
 נגדהתקפה
 נגדמטען
-
+נוטרל
 נגדבחר
 נגדלחש
 נגדמכה
+ארץ
 
 
-
-
+קופון
 
 
 course מפה
 court של עצמות שלב shift
 court של עצמות prep
-
+בן דוד
 
 cover ה מרפא
 covered ב watermelon
 covering אתה
 פרה
 פרה innards visible
-
+פחדן
 coward's דרך בחוץ
-
-
+פחדנות
+מורך לב
 cowardly citizen הפעל
 cowardly מעוף
 cowardly peasant הפעל
-
+להתכווץ מפחד
 cower ב פחד
 cowering שאגה
 coyote רוח depawn הילה
@@ -9330,19 +9330,19 @@ cpu ב 100
 
 crab זוהר
 crab מלכודת חזותי
-
+סרטנים
 
 
 crack ירייה
 crack ה whip
-
+סדוק
 cracked גביש בקבוקון
 cracked אדמה חזותי
 cracked mogu רוןאבן
 
 cracking מכה
 cracking אבן
-
+פצפוץ
 מתפצח להבה
 מתפצח להבות
 מתפצח זעם
@@ -9388,7 +9388,7 @@ crafty פצצה
 crafty לחש
 crafty נמר opal
 
-
+חזרה בלחץ
 
 
 cranberry שרת
@@ -9409,7 +9409,7 @@ crane's ברכה
 
 crash של זעם
 crash של גלים
-
+התרסק
 
 crashin' thrashin' racer בקר
 
@@ -9429,7 +9429,7 @@ crashing גלים
 ארגז חזותי
 
 crates הרוג קרדיט
-
+מוג לב
 crawler מוקש
 crawler מוקש פיצוץ
 crawler מוקש בקר מחזורי
@@ -9452,7 +9452,7 @@ crazy alchemist's קסם שתייה
 crazy מאנה התחדשות
 
 
-
+שמנת
 צור
 צור aberration
 צור תועבה
@@ -9890,7 +9890,7 @@ crazy מאנה התחדשות
 צור zul's הילה
 צור2
 צורטוטם
-
+יצירתי
 בורא הטל רואה נעלם
 בורא רכיבה shark
 בורא רואה נעלם
@@ -9923,8 +9923,8 @@ crazy מאנה התחדשות
 קרדיט קלף
 קרדיט בשביל arresting slaghammer
 קרדיט איפה קרדיט הוא due
-
-
+זחילה
+רמש
 creeper ביצה
 creeper ביצה anim replace ערכה
 
@@ -9945,14 +9945,14 @@ creepy ארגז מצא מטרה
 creepy ארגז תפוס
 creepy ארגז סביל
 
-
-
+לשרוף גופה
+שריפת גופות
 
 crescendo של suffering
 crest של retribution
 צוות
-
-
+פשע
+ארגמן
 crimson חומצה
 crimson גירוש
 crimson דם של shu'ma
@@ -9989,12 +9989,12 @@ crimson שמש
 crimson קיר
 crimson מים strider
 
+קרינג'
 
 
 
 
-
-
+לשתק
 cripple מצב
 crippling נשיכה
 crippling מכה
@@ -10021,7 +10021,7 @@ criteria השלם
 
 
 
-
+יצור קטן
 critter נשיכה
 
 
@@ -10029,7 +10029,7 @@ critter נשיכה
 critter-killer התקפה
 
 
-
+תנין
 
 
 
@@ -10037,7 +10037,7 @@ critter-killer התקפה
 crocolisk לישון
 
 crocolisk שינוי
-
+צלב
 
 cross מפה
 cross מעל
@@ -10045,11 +10045,11 @@ cross ממלכה
 cross שרת
 cross זה גשר
 cross דרך
-
-
+קשת מכנית
+קשתות מכניות
 crossed מעל
-
-
+להתכופף
+עורב
 
 
 crow מהירות
@@ -10074,10 +10074,10 @@ crude rubbing ערכה
 
 
 
+אכזרי
 
-
-
-
+שייט
+מתפורר
 crumbling קשת
 
 crumbling אבן
@@ -10099,7 +10099,7 @@ crusader's spire ניצחון
 crusader's לבן warhorse
 crusader's חמה
 
-
+למחוץ
 crush שריון
 
 crush הפעל
@@ -10142,7 +10142,7 @@ crusher's קרא
 צעקה של ה מת
 צעקה של ה שמיים
 צעקה בחוץ ב ייאוש
-
+בכיין
 
 
 crying ב זה
@@ -10153,7 +10153,7 @@ cryomatic 16 הקפא lens
 
 crypt scarab נחיל
 
-
+מטבע קריפטו
 גביש
 גביש ספיגה ערוץ
 גביש barbs
@@ -10222,7 +10222,7 @@ crystalized מאנה residue
 גבישי נחשול
 גבישי tangler
 גבישי tether
-
+להתגבש
 crystallized אוויר
 crystallized אדמה
 crystallized אש
@@ -10274,12 +10274,12 @@ culling ה herd
 cultist ברדס
 cultivate packet של seeds
 cultivated כוח
-
+גידול
 כוס
 
 cup של kafa
 
-
+תרופה
 
 cure caribou להסתתר
 cure מחלה
@@ -10294,14 +10294,14 @@ cured בינוני להסתתר
 cured rugged להסתתר
 cured thick להסתתר
 
-
+סקרן
 curious bronze זמןחתיכה
 curious oracle גור
 
 
 curling שחור cord
 curling עשן
-
+זקן רטנן
 
 
 current מצב של ה משחק
@@ -10405,7 +10405,7 @@ curruption של מלחמה נקי-למעלה
 מקולל ל להיות רע
 מקולל veil
 מקולל vision של sargeras
-
+קללות
 curtain קרא
 curtain של כפור מצב
 custodian של זמן
@@ -10417,9 +10417,9 @@ custom 08 מצב
 custom פגיעה 06
 custom פגיעה 07
 custom הלך
+מכס
 
-
-
+לחתוך
 cut ו dry
 
 
@@ -10431,18 +10431,18 @@ cut scrap מתכת
 cut ה ריפוי
 cut ל שחור
 cut ל ה chase
-
-
+קיצור זמן
+חמוד
 
 cutter laser מטרה
 cutting קצה
 cutting it סגור
 
 
-
+ציאן
 cyanigosa שינוי
-
-
+מחזור
+רכיבה על אופניים
 
 ציקלון
 ציקלון תוקפנות
@@ -10477,9 +10477,9 @@ daedalian כנפיים
 פגיון מכה iv
 פגיון מכה v
 פגיון זרוק
+פגיונות
 
-
-
+משימות יומיות
 יומי
 יומי משימה
 
@@ -10521,7 +10521,7 @@ dalaran sewers חיית מחמד שיגור
 נזק מבחן
 נזקים
 נזק3
-
+ניזוק
 damaged בניין פרס
 damaged diving קסדה
 damaged איום copy
@@ -10532,7 +10532,7 @@ damaging tunnel bore עצם סביל
 
 dampen harm קוסמטי
 dampen קסם
-
+ריכוך
 dampening שדה
 dampening גל
 damsel על ידי ה shore הרוג קרדיט
@@ -10563,7 +10563,7 @@ dancing פלדה
 
 
 danger קדימה
-
+מסוכן
 dangerous מים
 dangle פראי carrot
 
@@ -10754,7 +10754,7 @@ darkbrand כתפיים
 כההמשקה lager
 darkcrest taskmaster חי
 
-
+להחשיך
 
 
 
@@ -10849,12 +10849,12 @@ darting carp מוות
 darting להבות
 darting גור
 
-
+זינוק
 
 
 dash n' הרוג
 dash של spice
-
+מהודר
 
 dashing מכה
 dashing מכה לא בשימוש
@@ -10865,7 +10865,7 @@ dashing מכה הגנה
 נתונים scan
 נתונים stream
 
-
+בת
 daughter של להבה
 daunting נהמה
 
@@ -10891,16 +10891,16 @@ dawnsteel כתפיים
 יום2
 
 ימים
-
+שעות היום
 
 daze חסינות
 daze חסינות בטל
 daze עצמי
-
+המום
 dazed - avenger's מגן
 dazed ו מבולבל
 dazing מגן
-
+מסנוור
 dazzling הרס
 dazzling הרס עוקב חזותי
 dazzling הרס זימון
@@ -10922,10 +10922,10 @@ deactivate כולם anvils
 deactivate כוח שדה
 deactivate לילה שדון ירח גביש
 
-
+מושבת
 deactivated הופעה מפעיל
 deactivated turret מוות דיווח
-
+משבית
 deactivating כוח source
 מת
 מת ו buried
@@ -10952,9 +10952,9 @@ deactivating כוח source
 מת אזור
 מת-eye's intuition
 מת2
-
-
-
+להקהות
+צלף
+מועד אחרון
 קטלני חומצה
 קטלני כוון
 קטלני ametrine
@@ -11005,10 +11005,10 @@ deactivating כוח source
 
 
 
-
+משקל מת
 מתרוח web
 מתאזור
-
+מחורש
 deafening יללה
 deafening שאגה
 deafening צווחה
@@ -11111,7 +11111,7 @@ death's דחוף
 deathblade רקטה מטח
 deathblood ארס
 מוותפריחה
-
+מכת מוות
 
 מוותברק
 
@@ -11164,7 +11164,7 @@ deathwing's קיר של אש
 
 debatably טוב יותר
 
-
+להחליש
 debilitating קרן
 debilitating מטען
 
@@ -11176,7 +11176,7 @@ debilitating מגע
 debilitating ארס
 
 debit קלף
-
+הריסות
 היחלשות
 היחלשות כולם resist
 היחלשות expired
@@ -11186,16 +11186,16 @@ debit קלף
 היחלשות spam מבחן
 היחלשות uber ריפוי מעל זמן
 היחלשות2
-
-
+נחלש
+ניפוי באגים
 debug - הילה מצב ערכה באג
 debug - console לכתוב
 debug צור samophlange manual
-
+לערוף ראש
 decapitating אגרוף
 decapitating מכה
 
-
+עריפת ראש
 
 
 decay בשר
@@ -11205,14 +11205,14 @@ decayed כוח
 deceitful פיצוץ
 deceptively קל
 deceptively קשה
-
-
+להחליט
+להשמיד לגמרי
 decimate מצב
 decimating מכה
-
+השמדה המונית
 decimation להב
-
-
+לפענח
+החלטה
 deck אש
 deck אש נזק מחזורי
 deck אש הופעה
@@ -11221,16 +11221,16 @@ deck של trades
 
 declined ה להזמין
 declined ה תחיה
-
-
-
+פענוח
+להירקב
+מפרק
 decontaminate שלב 1
 decontaminate שלב 2
 decontaminate שלב 3
-
-
+טיהור
+פתיון
 decoy נפיץ
-
+ירידה
 decrease מאנה cost - נסתר
 decrease מאנה cost - אש
 decrease מאנה cost - כפור
@@ -11243,7 +11243,7 @@ decree של ה אפל lady
 
 
 
-
+מפענח
 
 
 עמוק
@@ -11289,7 +11289,7 @@ deepvein's עדכון ערכה
 תבוסה
 תבוסה crushcog קרדיט
 תבוסה ה מתכת brewer
-
+הובס
 
 defeated הדיפה
 
@@ -11344,8 +11344,8 @@ defiant ו זועם
 
 defias מגדל ii
 defias מגדל iii
-
-
+לבצע דפיברילציה
+לטמא
 
 defiled קרקע
 defiling הילה
@@ -11354,7 +11354,7 @@ defiling הילה
 definitely אחרון משחק
 
 deflecting רוחות
-
+הסטה
 deforestation קרדיט
 
 deft גחלת topaz
@@ -11364,16 +11364,16 @@ deft ענק citrine
 
 deft נמר opal
 
-
+מנוון
 
 degenerative נשיכה
-
+השפלה
 
 degreelessness מצב
+מעלות
 
 
-
-
+מיובש
 עיכוב
 עיכוב הילה
 עיכוב טיימר
@@ -11386,7 +11386,7 @@ degreelessness מצב
 delete initial נשק
 
 delete ה משחק
-
+נמחק
 deleted מ ה שרת
 עדין arcanite converter
 עדין דם garnet
@@ -11407,16 +11407,16 @@ deleted מ ה שרת
 עדין scarlet ruby
 עדין serpent's עין
 עדין sound של רעם קרדיט
-
+טעים
 delicious הילה
 
 delicious דג
 delicious בשר
 
 
-
-
-
+שמח מאוד
+מענג
+הוזה
 delirious חתך
 
 
@@ -11428,7 +11428,7 @@ deliver אבוד hen
 
 
 deliver stolen סוס
-
+גאולה
 delivering אחד חבית פצצה
 delivery שוליה
 delivery cart התחל הפעל
@@ -11436,19 +11436,19 @@ delora צעקה exclusion 1
 delora צעקה exclusion 2
 delora צעקה exclusion 3
 delora צעקה exclusion 4
-
+מבול
 deluge הילה בטל
 deluge של צל
-
+הזוי
 delusions של jin'do
 
 deluxe noodle cart ערכה
 
-
+להתאדות
 dematerialize שריון
-
+דמנציה
 demo לצעוק sensor
-
+דמוקרטיה
 
 demolish שריון
 
@@ -11554,15 +11554,15 @@ demolisher ירייה
 demonology מכשף
 שדים deck
 שדים של ה past
-
+לדכא מורל
 demoralizing דגל
 
 demoralizing שאגה
 demoralizing צווחה
 demoralizing לצעוק
+הורד בדרגה
 
-
-
+להוקיע
 צפוף blasting powder
 צפוף dynamite
 צפוף embersilk bandage
@@ -11571,19 +11571,19 @@ demoralizing לצעוק
 צפוף אבן פסל
 צפוף weightstone
 dented מגן של horuz killcrow
-
+רופא שיניים
 
 
 
 dependable נזק
+תלותי
 
-
-
+לרוקן
 deplete ה מפתח
-
+מרוקן
 depleted טוטם קרדיט
 depleted-kyparium רקטה
-
+דלדול
 deploy פצצה-bot
 deploy בום קופסה
 
@@ -11600,8 +11600,8 @@ depositing ג'ונגל hops
 depositing liquid אש
 depositing רוח-kissed מים
 
-
-
+מדוכא
+דיכאון
 
 depth מטען
 depth מטען countdown פעימה
@@ -11609,33 +11609,33 @@ depth מטען פיצוץ
 deputize agent של nozdormu
 deputy clunky כוח הטל
 der'izu ריכוז
-
+ירד מהפסים
 
 dertrok נפש שליטה
-
-
+להוריד רוויה
+לרדת
 descent לתוך madness שיגור
-
-
-
-
+לתאר
+תיאור
+לחלל
+מחולל
 
 desecrated קרקע
 desecrated שמן
 desecrated נשק
-
+חילול
 desecration זרוע
 
 deselect עצמי
 מדבר
 מדבר שועל interact
-
-
+עריק
+לייבש
 designate מטרה
 
+לחדול מ
 
-
-
+שממה
 ייאוש
 ייאוש stricken
 היעלמות
@@ -11727,7 +11727,7 @@ Despawn Summons
 היעלמות xuen
 היעלמות yu'lon
 היעלמות zeppelins
-
+נואש
 desperate מכה
 
 
@@ -11736,17 +11736,17 @@ desperate זעם
 
 desperate מהירות
 desperate עמידה
+למרות
 
-
-
+קינוח
 dest אבק פיצוץ
+ערעור יציבות
 
+לערער
 
+מעורער
 
-
-
-
-
+גורל
 
 הרוס
 הרוס כולם drakes
@@ -11838,7 +11838,7 @@ destroying אותם
 הרסני קמע הרוג קרדיט
 הרסני קמע powerup
 
-
+פרט
 
 
 detained cultist קרדיט
@@ -11876,13 +11876,13 @@ detaunt מבחן
 detected פעימה
 זיהוי
 זיהוי אפקט
+להידרדר
+נחישות
+נחוש
 
 
 
-
-
-
-
+הרתעה
 deth מתכת
 deth מכה
 פיצוץ
@@ -11903,8 +11903,8 @@ detonating רון stones
 פיצוץ אדון
 פיצוץ משימה קרדיט
 פיצוץ sequence
-
-
+ניקוי רעלים
+להחריב
 
 הרסני קשת
 הרסני earthblow
@@ -11914,9 +11914,9 @@ detonating רון stones
 הרסני ניפוץ
 הרסני זרוק
 הרסני thrust
-
+חורבן
 devastation הפעל
-
+לפתח
 devestating מכה
 devestating ניפוץ
 deviate דג
@@ -11949,7 +11949,7 @@ devotion הילה
 זלול murloc
 זלול מים
 זלול רוח
-
+נטרף
 devoured על ידי להבה
 
 זולל creep
@@ -11959,15 +11959,15 @@ devoured על ידי להבה
 זולל מגפה
 
 dew של נצחי בוקר
+מיומן
 
-
-
-
+סוכרת
+דיאבלו
 
 
 
 diagonal slide אפקט
-
+דיאלוג
 
 
 
@@ -11983,11 +11983,11 @@ diamond סימון
 diamond טבעת
 diamond נשמה
 
-
+שלשול
 זין
 זיןראש
-
-
+מכתיב
+דיקטטורה
 עשה
 עשה מישהו למות שם
 עשה לא
@@ -12008,8 +12008,8 @@ didn't work לפני
 נפטר
 נפטר afraid
 diemetradon יללה
-
-
+מת עכשיו
+דיאטה
 
 
 
@@ -12020,9 +12020,9 @@ different מופע
 
 
 
-
+קושי
 diffuse קסם
-
+דיפוזיה
 diffusion שרשרת
 dig בשביל artifacts
 dig בשביל אוצר
@@ -12059,7 +12059,7 @@ digging דרך ה debris
 
 dilute כימשון cauldron
 diluted ethereum מהות
-
+עמום
 dim location מחזורי
 
 
@@ -12071,19 +12071,19 @@ dimensional ripper - אזור 52
 
 dimensional שאיבה
 
-
+להפחית
 diminish כוח
 diminish נשמה
 diminsh כוח
 
 dinah בובה לחש
 dingy wizard כובע
-
+ארוחת ערב
 dinner זמן
 dino צורה
 dino בשר קרדיט
 
-
+דיפלומטיה
 diplomatic חסינות
 dire חיה
 dire חיה ריכוז driver
@@ -12102,18 +12102,18 @@ direbrew מטען
 direbrew's פירוק נשק
 direct נזק
 
-
-
+הוראות הגעה
+במאי
 direhorn מטען
 direhorn מטען פגיעה
 
 direhorn סביל
 direhorn סביל אפקט
 
-
+קינה
 
 dirk's rememberin' רעל
-
+עפר
 dirt פיצוץ
 dirt ב שלך עיניים
 dirt mound deposit בדיקה
@@ -12150,12 +12150,12 @@ disabling להבים
 disabling פגיעה
 disabling רעל
 disabling transporter משימה קרדיט
-
-
+חסרונות
+לא מסכים
 disallow שדי מעגל זימון
-
-
-
+להיעלם
+מאוכזב
+מאכזב
 פירוק נשק
 פירוק נשק פצצה bot
 פירוק נשק משך reduction
@@ -12165,7 +12165,7 @@ disallow שדי מעגל זימון
 פירוק נשק מגן מבחן
 פירוק נשק מבחן
 פירוק נשק מלכודת
-
+פורק מנשקו
 disarming להבה
 disarming זעם
 disarming זעם אפקט
@@ -12179,28 +12179,28 @@ discharged אנרגיה
 disciple של elune היעלמות q1
 
 
-
-
+משמעת
+ממושמע
 disciplined מטיל
 disciplined כוח
 disciplines excluded הילה
 
 disco כדור
 discolored ריפוי קסם שתייה
-
+לבלבל
 discombobulator קרן
 
-
+מנותק
 disconnected שוב
 disconnected מ שרת
 
 discordant נחשול חזותי
-
-
-
+הנחה
+לגלות
+התגלה
 discreet קסם
-
-
+לדון
+בוז
 מחלה
 מחלה נשימה
 מחלה buffet
@@ -12219,18 +12219,18 @@ discreet קסם
 diseases נפל
 diseases נופל כבוי
 disembodied jormungar הרוג קרדיט
-
+לפרק כישוף
 disenchant חזותי
-
-
-
-
+להתנתק
+מתנתק
+התרה
+ממורמר
 disgruntled כעס
 
 
-
-
-
+גועל
+נגעל
+מגעיל
 
 
 disheartening מכה ii
@@ -12238,19 +12238,19 @@ disheartening מכה iii
 disheartening מכה iv
 disheartening מכה v
 
-
-
-
+מביש
+מאוכזב מהחיים
+התפוררות
 disintegration קרן
 disintegration קרן precast
 
-
-
-
+ניתוק
+לא אוהב
+לפרק
 dismantle שריון
 dismantled שריון
-
-
+לבתר
+מבתר
 dismembering גופה
 
 
@@ -12259,7 +12259,7 @@ dismiss כדור של ascension
 
 dismiss חיית מחמד
 dismiss רון נשק
-
+לרדת מהרכיבה
 dismount דב
 
 
@@ -12274,7 +12274,7 @@ dismounting פיצוץ
 dismounting מכה
 dismounting ירייה
 
-
+לבלבל כיוונים
 
 disorienting שאגה
 disorienting צרחה
@@ -12299,18 +12299,18 @@ disorienting ניפוץ
 ביטול מלכודת
 dispell דםשן
 
+פיזור
+לפזר
 
-
-
-
+מתפזר
 
 dispersion פצצה חזותי
 
 dispersion חזותי
-
+לעקור
 
 displaced אנרגיה
-
+עקירה
 
 
 displacer חיה
@@ -12323,7 +12323,7 @@ displacer חיה spree הילה
 תצוגה transport globe
 תצוגה young ironjaw
 dispose של שומר
-
+לשבש
 disrupt אפל conclave ritual
 disrupt שער
 disrupt קסם
@@ -12335,23 +12335,23 @@ disrupting שאגה
 disrupting צללים
 disrupting לצעוק
 disrupting ה חפץ
-
+שיבוש
 disruption קרן
 disruptor פיצוץ
-
-
-
+עבודת גמר
+להתפוגג
+התפוגגות
 dissolve שריון
 dissolve עפרה
 dissonance שדה
-
+מרחק
 
 distant להבה
 distillation השלם
 
 
 distortion פצצה
-
+להסיח את הדעת
 distract שד טיל
 distract שדים 2
 distract שדים stationary
@@ -12360,7 +12360,7 @@ distract מבחן
 
 distract-o-matic 9000 - עצם חזותי
 distract-o-matic 9000 נקי למעלה
-
+מוסח
 distracted על ידי
 distracted ימין עכשיו
 
@@ -12368,7 +12368,7 @@ distracting מטבע
 
 distracting ירייה
 distracting יריקה
-
+הסחת דעת
 distraction חזותי
 distribute שלל
 
@@ -12424,12 +12424,12 @@ diving סחיפה
 
 divining מגילה לחש
 
-
-
-
-
-
-
+אלוהות
+חלוקה
+פילוג
+גירושים
+סחרחורת
+מסוחרר
 
 dizzying haze קוסמטי
 
@@ -12491,7 +12491,7 @@ docks דגל neutral click
 docks זקיף נקודה tracker הילה
 רופא
 
-
+סרט תעודה
 להתחמק
 התחמקות אחורה
 התחמקות מטען
@@ -12506,7 +12506,7 @@ docks זקיף נקודה tracker הילה
 התחמקות ה mechanic
 התחמקות2
 התחמקות3
-
+עושה
 does מישהו
 
 does it עשה אחד difference
@@ -12533,15 +12533,15 @@ does זה גילד פשיטה
 doggie diving קסדה
 dogs hate אותי
 dogs ל location
+עושה עכשיו
 
 
 
+דולפין
+לביית
 
 
-
-
-
-
+דומיננטי
 dominant נפש
 
 dominate יצור
@@ -12557,7 +12557,7 @@ domination הילה
 domination נקודה banquet
 domination נקודה cannons
 domination נקודה commission
-
+שלטון
 dominion של נשמה
 dominion של ה empress
 dominion מעל acherus
@@ -12652,7 +12652,7 @@ door התפוצצות
 door אש
 
 
-
+כפיל
 doren הרוג קרדיט
 doren שלב shift
 dormus החזק camels anim
@@ -12676,16 +12676,16 @@ dos ו don'ts
 כפול-להב lunge
 כפול-קצה thrash
 כפול-stitched woolen כתפיים
-
-
+ספק
+מפוקפק
 doubting נפש
 douse brazier אש
 douse נצחי להבה
 douse אש
 douse להבות
 douse roof אש
-
-
+הוצף
+הרטבה
 
 dousing להבות
 למטה
@@ -12694,15 +12694,15 @@ dousing להבות
 למטה ל אדמה
 למטה ל ה wire
 downhill מאז
-
-
-
+הורדה
+מוריד
+צמצום
 
 למטהזמן
 downwind של altairus
 dowse נצחי להבה
-
-
+חיפוש מים
+מנמנם
 dozing הילה עיכוב
 נזק
 נזק מטיל קריטי נזק bonus
@@ -12731,7 +12731,7 @@ draenei רוח חזותי 2
 draenei survivor מוהלם
 draenei tomb שומר לחש
 
-
+טיוטה
 drag גוף
 drag מוקש cart
 drag מוקש cart בדיקה
@@ -12861,7 +12861,7 @@ dragonstrike מכנסיים
 ניקוז ה חלש
 ניקוז עולם עץ חזותי
 ניקוז עולם עץ חזותי 2
-
+מרוקן כוח
 
 drained של כוח
 ניקוז מכה
@@ -12902,10 +12902,10 @@ drakuru מוות
 drakuru היעלמות blightblood
 drakuru שינוי
 drakuru's גולגולת טיל
+דרמה
 
-
-
-
+דרמטי
+שתה
 draught של מלחמה
 משוך
 משוך עתיק glyphs
@@ -12928,7 +12928,7 @@ draught של מלחמה
 משוך sports
 משוך vita
 משוך מים sample
-
+חסרונות בעבודה
 drawing ערכה
 drawn קסם
 drawn נשמה
@@ -13018,9 +13018,9 @@ dreamweave אפוד
 dreamwraps של ה אור
 
 
-
+ספוג
 drenched ב mojo
-
+שמלה
 
 
 dressed ל impress קרדיט
@@ -13030,7 +13030,7 @@ dressed ל הרוג
 
 
 drifting vapors של ה שלג lily
-
+מקדחה
 drill שריון
 drill מטען
 
@@ -13067,11 +13067,11 @@ drill מטען
 לשתות בקבוקון
 לשתות מים
 לשתות wine
+שתייה
 
+משקאות
 
-
-
-
+נסיעה
 
 
 
@@ -13132,9 +13132,9 @@ drone התגרות
 הפל zanzil's שיקוי
 הפל-כבוי מחזורי
 הפל2
-
+טיפה
 droplet של y'shaarj
-
+נושר
 נפל
 נפל נשק
 droppin פצצות
@@ -13147,7 +13147,7 @@ drostan דלוק הופעה
 drowned gilnean רוח מעוף
 drowned מסך אפקט
 drowned מצב
-
+טביעה
 drowning מוות
 drowning militia בובה
 drowning vehicle יציאה בובה
@@ -13195,7 +13195,7 @@ drunken גולגולת crack
 drunken sleeping לישון
 
 
-
+יבש
 
 
 
@@ -13205,21 +13205,21 @@ dual להבים
 
 dual wield 2h מבחן
 ducal's סוס הפעל
-
+אחי הגבר
 due ל
-
+דו-קרב
 duel הילה בדיקה
 duel הילה בדיקה 01
 duel דגל
 duel ניצחון
-
-
+דו-קרבן
+משעמם
 dull chitinous ריכוז
 dull emberstone ריכוז
 dull pyreshell ריכוז
 dull rhyolite ריכוז
 
-
+טיפש גמור
 
 
 dumb תחת
@@ -13360,12 +13360,12 @@ dwarven גרזן
 
 
 
-
+להצטמק
 dyamite פיצוץ
 
 dying נשימה
 dying קללה
-
+דינמי
 
 dynamite הילה
 dynamite פיצוץ
@@ -13375,7 +13375,7 @@ dynasty של פלדה
 כל
 כל אחר
 eadric הישג
-
+להוט מאוד
 נשר
 נשר טופר
 נשר עין
@@ -13393,9 +13393,9 @@ eaglebane צמידים
 מוקדם משחק
 מוקדם בוקר מחר
 מוקדם הצג
-
-
-
+להרוויח
+אוזניות
+אוזניים
 אדמה
 אדמה קרן
 אדמה פיצוץ
@@ -13480,7 +13480,7 @@ earthguard relieved קרדיט
 earthliving חזותי
 earthliving נשק
 earthpeace שריון חזה
-
+רעידת אדמה
 earthquake מצלמה shake
 
 earthquake הפעל
@@ -13490,10 +13490,10 @@ earthshadow טבעת
 earthsoul מגפיים
 אדמהמכה
 
-
+קל יותר
 easier said than גמור
 easier said than גמור phrase
-
+בקלות
 מזרח
 מזרח frostwolf warmaster
 מזרח צד
@@ -13501,7 +13501,7 @@ easier said than גמור phrase
 מזרח survey השלם
 מזרח מקדש arrival scene
 מזרח מקדש עשן פצצה
-
+פסחא
 easter lay noblegarden ביצה הילה
 eastern אש הילה
 
@@ -13539,8 +13539,8 @@ eastern אש הילה
 לאכול דרך רשת
 לאכול trog
 לאכול2
-
-
+נאכל
+אוכל עכשיו
 
 
 
@@ -13572,7 +13572,7 @@ ebonsteel חגורה buckle
 
 ebonweave כפפות
 ebonweave גלימה
-
+ספר אלקטרוני
 
 echo פיצוץ
 echo של archimonde
@@ -13585,7 +13585,7 @@ echoes מ ה past
 echoes של אור
 echoes של lordaeron
 echoes של memory
-
+מהדהד
 echoing קרב לצעוק
 echoing שאגה
 echoweb רעלן
@@ -13594,23 +13594,23 @@ eck נשיכה
 
 eck יריקה
 
-
+ליקוי
 eclipse אנרגיה
 eclipse סמן
 eclipse איפוס
 eclipse חזותי
 
-
-
-
-
+אקולוגיה
+כלכלה כמדע
+כלכלה
+מערכת אקולוגית
 
 
 
 קצה
 קצה של חורף
 edicts של ה רעם מלך
-
+נערך
 
 
 
@@ -13618,12 +13618,12 @@ eerie ערפל
 eerie גולגולת
 eerie smolderthorn אליל
 אפקט
-
+יעיל
 effective קבוצה
-
-
+תסיסה
+יעילות
 efficiency הוא מפתח
-
+חסכוני
 
 
 
@@ -13653,15 +13653,15 @@ effulgent פראי jade
 ביצה yolk
 ביצה-splosive מטח
 
-
-
+יציאה החוצה
+הא
 ei שלב
 
 שמונה
-
-
-
-
+שמונה עשרה
+שמיני
+שמונים
+אחד מהשניים
 either או
 
 eject כולם passengers
@@ -13689,7 +13689,7 @@ ejection לחש
 
 
 
-
+מרפק
 elder קמע
 
 elder shu bandage חזותי
@@ -13720,7 +13720,7 @@ electrical עומס יתר primer
 electrical הלם
 electrical סערה
 electrical סערה pre-מטרה
-
+מחושמל
 electrified שרשראות
 
 electrified קרקע
@@ -13735,8 +13735,8 @@ electro-magnetic פעימה
 electro-הלם
 electro-הלם therapy
 electro-מכה
-
-
+לחשמל
+התחשמלות
 
 electromagnetic מחסום
 
@@ -13744,7 +13744,7 @@ electromagnetic מחסום
 electromagnetic פעימה
 electromancer ju'le קרדיט
 
-
+הלם חשמלי
 electrostatic מטען
 
 
@@ -13756,7 +13756,7 @@ elegon שלל
 elegon הופעה קוסמטי
 elekk dispersion קרן
 elekk dispersion קרן - הרוג קרדיט
-
+יסוד
 יסודי
 יסודי שריון
 יסודי backwards מוות
@@ -13845,11 +13845,11 @@ elementium טרור
 
 elements סרגל
 elendilad זימון script
-
+פיל
 elevator הדיפה
-
+אחת עשרה
 שדון
-
+עילית
 
 אליקסיר
 שיקוי אדון
@@ -13951,26 +13951,26 @@ elune's response אפקט
 elune's ritual של מלחמה
 elune's מגע
 elune's חמה
-
+חמקמק
 elusive משקה
 elusive משקה קוסמטי
 elusive כוח
-
+חמקמקות
 elven device הפעלה ping
 
 elwynn יער
 elwynn יער זאב
 
-
-
+דוא"ל
+לשחרר
 embalming ענן
 embarrass אותו
-
-
+נבוך
+מביך מאוד
 
 embarrassing לשחק
 embarrassing עצמך
-
+מבוכה
 embedded להב
 embedded חנית
 גחלת פיצוץ
@@ -14037,7 +14037,7 @@ embrace של ה shale עכביש
 embrace של ה עכביש
 embrace של ה twisting nether
 embrace של ה vampyr
-
+אזמרגד
 emerald acorn אפקט
 emerald תיק
 emerald מטח
@@ -14058,13 +14058,13 @@ emerald גשם
 
 
 
-
+לצאת
 emerge מ שלג
 emerge מ שלג - kun lai
 emerge מצב
 emerge זימון
 emerge חזותי
-
+הופעה
 
 
 
@@ -14084,7 +14084,7 @@ emergency רקטה pack
 emergency רקטה-pack
 emergency רקטה-pack xtreme
 emergency שיגור
-
+רוממות
 
 emissary של ייאוש קרדיט
 emissary של אימה קרדיט
@@ -14114,12 +14114,12 @@ emote דבר
 emote דבר exclamation
 emote דבר question
 
-
+רגשי
 emotional מחסום
 
+דופק אלקטרומגנטי
 
-
-
+אמפתיה
 empathy של אבן
 
 
@@ -14205,7 +14205,7 @@ enable unit מסגרת
 enable vehicle יכולות
 enable worgen altered צורה
 
-
+לכלוא בכלוב
 
 
 
@@ -14610,11 +14610,11 @@ enchanter's ברדס
 מפגש
 מפגש אירוע
 מפגש הופעה
-
+עודד
 
 encroaching weed buddy הילה
 
-
+עמוס
 encumbered אזהרה
 סוף
 סוף ambush
@@ -14662,7 +14662,7 @@ enduring רוח
 אויב דלוק שלך שמאל
 אויב דלוק שלך ימין
 אויב spotted
-
+אנרגטי
 
 הטען
 הטען דם רון
@@ -14733,18 +14733,18 @@ energizing ניפוץ
 אנרגיה usage
 אנרגיה vortex
 אנרגיה2
+להתיש
+מותש
 
-
-
-
-
+להחליש מאוד
+מוחלש
 enfeebling מכה
 
 enforcers מוכן
-
+להתעסק
 engage ב יהיה
 
-
+אירוסין
 engaging ב שלוש
 
 engine אש
@@ -14753,14 +14753,14 @@ engine דלוק אש
 
 הנדסה
 הנדסה specialization
-
+אנגלית
 english בבקשה
 
 
 
 engraved truesilver טבעת
 engulf ב להבות
-
+נבלע
 engulfed פיצוץ
 engulfed ב להבות
 בולע חושך
@@ -14788,7 +14788,7 @@ enhanced אינטלקט
 enhanced כוח
 enhanced sunder שריון
 enhancement שמאן
-
+חידה
 
 
 
@@ -14797,14 +14797,14 @@ enigmatic קדמוני diamond
 enigmatic צלרוח diamond
 
 
-
-
+ליהנות
+מהנה
 enjoying אחד קר אחד
 
+להגדיל
 
-
-
-
+נאור
+הארה
 enohar's נפיץ arrow
 
 enormous gyreworm מצב
@@ -14841,17 +14841,17 @@ enraging מכה
 enriched lasher שורש
 
 
-
+לשעבד
 enslave שד
 enslave gronn קוסמטי
 
 enslaved נשמה סביל
-
+ללכוד
 
 
 ensnaring מלכודת
 ensorcelled nerubian שריון חזה
-
+לסבך
 entangliing שורש חזותי
 entangling אחיזה
 entangling רשת
@@ -14876,17 +14876,17 @@ entangling ירייה
 כניסה2
 entering הילה
 entering שדה קרב
-
-
-
-
+נלהב
+מפתה מאוד
+שלם
+לקבור
 entrails שינוי
 כניסה
-
+לכידה
 
 
 entrapping roots זימון
-
+יזם
 entropic הילה
 
 entropius גוף
@@ -14897,14 +14897,14 @@ enveloping חושך
 
 
 enveloping רוחות
-
+להרעיל
 envenomed פגיון זרוק
 
 envenomed ירייה
-
+סביבה
 
 envoker's מגן
-
+קנאה
 
 
 eoin's חבית
@@ -14914,13 +14914,13 @@ ephemeral כוח
 אפי כשל
 אפי סגול חולצה flex
 אפיכניסה
+אנין טעם
+
+התגלות
+פרק בסדרה
 
 
-
-
-
-
-
+שוויון
 
 לצייד
 צייד flamethrower
@@ -14929,14 +14929,14 @@ ephemeral כוח
 צייד נשק
 צייד2
 ציוד
-
+למגר
 eranikus ה chained invisiibility
 eric's מטען
 eric's pocket קסם שתייה
-
+אממ
 eroding גשם
-
-
+לטעות
+שגיאה
 error - לא while mounted
 
 erunak vision הילה 01
@@ -14947,7 +14947,7 @@ erunak's ברק
 
 erunak's meatstick חזותי
 
-
+להתפרץ
 erupting אש
 erupting להבה
 erupting קרח
@@ -14956,9 +14956,9 @@ erupting pool של כעס
 
 
 erupting מים
-
+התפרצות
 escalating כוח
-
+הסלמה
 לברוח
 לברוח artist
 לברוח טפרים
@@ -14983,7 +14983,7 @@ escorting ה נסיך
 eskhandar's זעם
 
 
-
+ספורט אלקטרוני
 espresso אבק
 
 מהות flow
@@ -15021,12 +15021,12 @@ espresso אבק
 מהות של wrathion
 מהות של y'shaarj
 מהות של yu'lon
+חיוני
+ביסודו
 
 
-
-
-
-
+זמן הגעה
+וכו'
 
 
 
@@ -15093,27 +15093,27 @@ eternium runed להב
 ettin's פה
 etymidian יציאה בובה
 etymidian רוכב חסינות
-
-
+אופוריה
+אירופה
 evacuee היעלמות
 
 evacuee reaches דרקוןכימשון
 
-
+אוונגליזם
 evanor's prison שרשראות
 
-
-
-
+אידוי
+התחמקות
+מתחמק
 
 evasive הילה
 
 
 
+אפילו
 
 
-
-
+ערב
 evening לחסום
 
 אירוע
@@ -15161,7 +15161,7 @@ eversong battered ארגז מלכודת בובה
 כלאיפה
 evict נשמה
 evicted נשמה
-
+ראיות
 evidence סמן
 evidence סמן נעלם
 רשע
@@ -15174,7 +15174,7 @@ evidence סמן נעלם
 רשע הוא אחד נקודה של view
 רשע שיגור חזותי רק
 רשע twin
-
+לבקר את הבטן
 eviscerate ו envenom bonus נזק
 eviscerate ו envenom discount
 
@@ -15185,18 +15185,18 @@ eviscerator's כפפות
 
 
 
-
+העלאה באוב
 
 evoker מחלקה
-
+אבולוציה
 ewer של jormungar דם
-
+מדויק לגמרי
 בדיוק
 בדיוק correct
 בדיוק ימין
 בדיוק ה אותו
 בדיוק מה אני needed
-
+נעלה
 exalted הילה
 exalted הילה אפקט
 exalted shattered שמש offensive הילה
@@ -15205,14 +15205,14 @@ exalted עם
 
 examine jade פסל
 
-
+דוגמה
 exarch's כישוף
 exceeded שלי expectations
 exceeded ה hype
+מצוין
 
 
-
-
+חוץ מ
 exception ל ה rule
 exceptional בריאות
 exceptional מאנה
@@ -15224,7 +15224,7 @@ exchange פריט
 
 סלח לי
 excuse אותי בבקשה
-
+להוציא להורג
 execute forsaken אסיר
 
 execute שלב
@@ -15233,23 +15233,23 @@ execute אסיר
 
 execute ה plan
 
+הוצאה להורג
 
-
-
-
-
-
+תליין
+מוציא לפועל
+תרגיל
+לנשוף
 
 exhausted אבל עדיין הולך
 
 
+מתיש
+תשישות
 
-
-
-
-
-
-
+להמריץ
+התרוממות רוח
+גלות
+להתקיים
 יציאה
 יציאה deathmatch
 יציאה עזרה מצב
@@ -15272,16 +15272,16 @@ exodar פורטל מצב
 
 exorcise רוחות
 exorcising manifestation של כעס
+גירוש שדים
 
-
-
+מגרש שדים
 
 
 expanded נפש
 
 expansive נפש
 expansive נשמה
-
+לצפות
 expect ה unexpected
 expect ה הגרוע ביותר
 expected לא פחות
@@ -15299,7 +15299,7 @@ Prophet of the Flame Transform 02
 ניסיון
 ניסיון הוא ה הטוב ביותר teacher
 ניסיון2
-
+מנוסה
 experienced guide היעלמות הפעל
 experienced שחקנים
 
@@ -15326,10 +15326,10 @@ experiment ערוץ
 מומחה tailor
 
 
-
+להסביר
 explain ה להילחם
 explain עצמך
-
+הסבר
 
 
 התפוצצות
@@ -15386,11 +15386,11 @@ exploded דג
 מתפוצץ רעם אבן
 
 explodo-rockets שמאל
-
+ניצול
 exploit חולשה
 exploited חולשה
-
-
+מנצל
+חוקר
 
 פיצוץ
 פיצוץ fade רחוק
@@ -15449,7 +15449,7 @@ exposed לב
 expunge רעל
 
 
-
+לנקז דם
 
 
 extending שלנו coverage - נטישה
@@ -15458,12 +15458,12 @@ extermination קרן
 
 external התקררות
 
-
+לכבות
 extinguish כולם חיים
 extinguish אש
 extinguish אש attempt
 extinguish להבות
-
+מכבה
 
 extra action כפתור cover לחש
 extra נזק היחלשות
@@ -15479,19 +15479,19 @@ extract של ה afterlife
 extract שמן
 extract שמן אפקט
 
+חוץ לימודי
 
 
 
-
-
-
+חגיגה גדולה
+קיצוני
 extreme בישול
 
 extreme hozen-fu אפקט
 
 
 extreme-פגיעה חור puncher
-
+מאוד מאוד
 
 
 עין
@@ -15605,7 +15605,7 @@ Corrupting Crash Targeting
 פנים2
 faceless איפוס
 faceless טרנספורמציה
-
+יד על הפנים
 faces של doom
 facet של נצח
 
@@ -15613,12 +15613,12 @@ facing ערוץ
 facing ערוץ קרן
 
 facing wrong דרך
-
+פלג
 faction שינוי
 
 
 
-
+עובדות
 
 fade שריון
 fade בחוץ
@@ -15633,7 +15633,7 @@ faded יער סמל
 faded יער מדליה
 faded יער מדליון
 faded לתוך twilight
-
+דועך
 fading שחיתות
 fading אור
 fading יהיה
@@ -15662,9 +15662,9 @@ fahrad's true צורה
 כישלון
 כישלון טיימר הילה
 
-
+מתעלף
 faintly-זוהר herb
-
+הוגן
 fair ו square
 fair מספיק
 fair רחוק clip
@@ -15673,7 +15673,7 @@ fair נקודה
 
 fair אזהרה
 
-
+מזויף
 fake דם spurt
 fake מוות
 fake ירייה
@@ -15728,12 +15728,12 @@ falcon's קרא
 נופל vase פיצוץ
 
 falls כבוי
-
+שקרי
 false התחל
 
-
-
-
+לגמגם
+משפחה שלי
+תהילה
 
 משפחה
 משפחה משחק זמן
@@ -15741,7 +15741,7 @@ false התחל
 משפחה issue
 משפחה jewels
 משפחה2
-
+מפורסם
 fan של bananas
 fan של להבים
 fan של feathers
@@ -15752,7 +15752,7 @@ fanatic להב
 fanatic להב אפקט
 
 fanatical מכה
-
+קנאות
 
 fancy עליון כובע
 fandral בורא הילה
@@ -15762,7 +15762,7 @@ fandral's להבה
 ניב של ה גביש עכביש
 fanged גלימה pin
 fangs של ה ירח
-
+פנטסטי
 fantasy ספר
 רחוק
 רחוק רחוק
@@ -15776,7 +15776,7 @@ fantasy ספר
 רחוק sight טוטם
 רחוק עליון
 רחוק-seeing עיניים
-
+פרידה
 fargo flintlocke משימה נעלם אחד
 fargo flintlocke משימה נעלם b
 חרישה
@@ -15803,7 +15803,7 @@ farming זה בוס
 מהיר track
 מהיר2
 fastening שרשרת
-
+מהר יותר
 faster regrowth הטל
 
 fat תחת
@@ -15829,11 +15829,11 @@ fate רון של fleet רגליים
 fate רון של nigh invincibility
 fate רון של קדמוני אנרגיה
 fate רון של unsurpassed vigor
-
+אבא שלי
 father winter's עוזר
 father winter's עוזר unsummon
 
-
+עייפות
 
 
 favor של ה kings
@@ -15869,7 +15869,7 @@ favorable רוחות
 פחדפחות
 פחדפחות enabler
 fearless שאגה
-
+פחדים
 fearsome יללה
 fearsome שאגה
 fearwurm תג
@@ -15894,13 +15894,13 @@ feathered זעם
 feathered זהב earring
 
 feathered raptor זרוע
-
+קל כנוצה
 feathers של זעם
 feathery ציקלון פיצוץ
 feathery פיצוץ
-
-
-
+תכונה
+פוריות
+האכיל
 feeble גוף
 
 האכל
@@ -15934,13 +15934,13 @@ feeble גוף
 האכל young
 האכלאחורה
 האכלאחורה proc
-
+מאכיל
 
 feeding טירוף
 feeding סלע falcon
 feeding ה חיה
 feeding ה brood
-
+להרגיש
 feel טוב יותר
 feel ה שרוף
 feel ה flavor
@@ -15954,7 +15954,7 @@ feeling טוב על זה אחד
 feeling laid אחורה
 feeling עייף
 feeling גרוע יותר
-
+מרגיש
 
 feels like אתמול
 רגליים
@@ -15963,8 +15963,8 @@ feels like אתמול
 fei li שומר הילה
 feign ו drown
 feign מוות
-
-
+מעושה
+הטעיה
 
 
 
@@ -16156,7 +16156,7 @@ felsteel מגן קוץ
 
 felstrom תחייה
 felsworn gas מסכה
-
+הרגיש
 
 
 
@@ -16194,7 +16194,7 @@ fengir's הילה
 פראי vermling
 
 
-
+להתסיס
 fern feeder טיל
 fern feeder טיל אפקט
 fern feeder חזותי
@@ -16202,11 +16202,11 @@ ferocious נשיכה
 
 ferocious טופר
 ferocious הכעס
-
+פראות
 fertile קרקע
 
-
-
+דשן
+להט
 fester דם
 festered דם
 festering נשיכה
@@ -16275,7 +16275,7 @@ feverish מוותנשיכה
 
 
 
-
+סיפורת
 שדה
 שדה disruption
 שדה goal
@@ -16384,10 +16384,10 @@ fieroclast מטח
 לוהט web spin
 לוהט כנפיים
 לוהט חמה
+חמש עשרה
 
-
-
-
+חמישי
+חמישים
 
 fifty אחוז
 להילחם
@@ -16406,7 +16406,7 @@ fighting דג
 fighting מרפא rescued הילה
 
 
-
+מריבות
 
 figment של doubt
 figments של longing
@@ -16441,8 +16441,8 @@ figurine - ruby נחש
 
 
 figurine - twilight נחש
-
-
+קובץ
+פילה
 filet של redgill
 
 fill 15 מעגל
@@ -16468,14 +16468,14 @@ fillet עיוור cavefish
 fillet ענק catfish
 fillet של טירוף
 fillet royal נזירדג
-
+מילוי
 filling חבית
 filling ריק jar
 filling בקבוקון
 filling חבית
 filling marmot חור
-
-
+סרט
+מסנן
 
 filthling סביל
 
@@ -16497,10 +16497,10 @@ final שלב
 final מטח
 
 final חמה
-
+סיום
 finale השלמה שלב
 finale פיצוץ
-
+סוף סוף
 finally גמור בשביל tonight
 finally נפל
 
@@ -16533,7 +16533,7 @@ finally קיבל ב
 מצא2
 finding jaina קרדיט
 finding sylvanas קרדיט
-
+מוצא
 בסדר
 בסדר bloodscalp dinnerware
 בסדר גביש candelabra
@@ -16553,7 +16553,7 @@ finding sylvanas קרדיט
 אצבע
 אצבע של מוות
 אצבע של מוות coolup
-
+אצבעות
 
 fingers של כפור
 fingers של ה damned
@@ -16734,18 +16734,18 @@ fire's זוהר
 אשפריחה
 אשברק
 אשפצצה
-
+נשיפת אש
 אשפיצוץ
 
-
+חזיזים
 firefighting ציוד
-
+גחלילית
 אשצורה
 אששומר
 
 firegut פחד סערה
 
-
+זרנוק
 Firelands Object Visual
 
 fireproof רשת
@@ -16813,7 +16813,7 @@ firing שדה תותח
 דג snack
 דג tails
 דג זרוק
-
+דייג
 
 fisherman's כובע מצב
 דיג
@@ -16824,7 +16824,7 @@ fisherman's כובע מצב
 דיג poles
 דיג raft
 fishliver שמן
-
+חשוד כמו דג
 
 
 אגרוף cleave
@@ -16837,7 +16837,7 @@ fishliver שמן
 אגרוף ניפוץ
 אגרוף נשק
 אגרוף weapons
-
+קרב אגרופים
 
 אגרופים של נסתר זעם
 אגרופים של להבה
@@ -16848,7 +16848,7 @@ fishliver שמן
 אגרופים של ברק
 אגרופים של אבן
 fitful חלום
-
+כושר
 חמש
 חמש ארבע שלוש שניים אחד
 חמש ללכת
@@ -16859,7 +16859,7 @@ fitful חלום
 חמש-ירייה
 
 
-
+להתקבע
 fixate כעס
 fixate קרן קוסמטי
 fixate שד בורא
@@ -16869,16 +16869,16 @@ fixate דלוק כתום carrier
 fixate onhit סביל
 fixate כיוון
 fixate הפעל
-
+מקובע
 fixated זינוק
 fixated זעם
 fixated זעם primer
-
+תוקן
 fixing ה issue
 fizzcrank parachute שיגור מטרה
 fizzcrank pilot - gett כבוי plane
 
-
+לפשל
 
 fizzy משקה
 
@@ -16892,7 +16892,7 @@ fizzy אנרגיה לשתות
 דגל משימה
 דגל wodin's mantid shanker
 flagged בשביל שחקן נגד שחקן
-
+דגלים
 
 flail של go'rath
 flak מטח
@@ -16900,7 +16900,7 @@ flak מטח פגיעה
 flak תותח
 flak אש
 flak אש פגיעה
-
+לא אמין
 להבה
 להבה שריון ערכה
 להבה arrow
@@ -17129,10 +17129,10 @@ flameward מופעל
 flammable שמן
 flank ה בוס
 flank אותם
+איגוף
 
 
-
-
+לנפנף
 זיקוק
 זיקוק gun
 זיקוק למעלה
@@ -17201,12 +17201,12 @@ flashback מסך אפקט
 בקבוקון של titanic כוח
 בקבוקון של winter's נשיכה
 בקבוקון למעלה
-
-
+בקבוקונים
+שטוח
 flat נזק reduction
 flat spin מצב
 flattery יהיה קבל אתה nowhere
-
+להפליץ
 flawless aquatic קרב-אבן
 
 flawless קרב-אבן
@@ -17219,10 +17219,10 @@ flawless humanoid קרב-אבן
 flawless קסם קרב-אבן
 flawless mechanical קרב-אבן
 flawless מת חי קרב-אבן
-
+לפשוט עור
 flayed חי
 flayed בשר
-
+פושט עור
 
 
 
@@ -17251,12 +17251,12 @@ fleshbeast שינוי
 fleshwerks שלב
 fletcher's כפפות
 fletcher's כפפות של ה phoenix
-
+להתגאות
 flex בחר
 flex פשיטה
 
-
-
+גמיש
+מתגאה בשרירים
 
 flickering להבה
 flickering להבות
@@ -17276,7 +17276,7 @@ flickering להבות
 מעוף ל sholazar
 מעוף ל sholazar מחזורי
 מעוף חזותי מצב
-
+להשליך
 fling להב
 
 
@@ -17298,15 +17298,15 @@ flip ל light's תקווה
 
 
 flitterling אבק
-
-
+לצוף
+צף
 floating מוות
 
 floating רוח
 floating vortex אפקט
 
 flock קרא
-
+הצפה
 flood ה שיחה
 
 floor הוא lava
@@ -17317,7 +17317,7 @@ flooz פגיעה
 flooz הפרעה
 
 flour פיצוץ
-
+לשגשג
 flow של gratitude
 flow של knowledge
 flow של ה elements
@@ -17329,12 +17329,12 @@ flow של זמן
 פרח כוח
 פרח scaling
 פרח shower
-
+פרחים
 flowers של ה מת
 
 fluid like מים
 fluid טיימר חיזוק
-
+זורמות
 fluorescent ירוק mechanostrider
 
 flurry גרזן
@@ -17344,9 +17344,9 @@ flurry של טפרים
 flurry של אגרופים
 flurry של שיניים
 flurry של xuen
-
+להוריד מים
 flute של ה ancients
-
+לרפרף
 
 
 
@@ -17450,16 +17450,16 @@ foaming זעם
 ממוקד מכות
 ממוקד יהיה
 ממוקד חמה
-
+מתמקד
 ערפל
 ערפל של שחיתות
 ערפל של ה kualdir
 ערפל של זמן
-
+ערפילי
 folded רוח ברזל
 
 
-
+חבר'ה
 לעקוב
 עקוב אותה
 עקוב אותו
@@ -17473,12 +17473,12 @@ folded רוח ברזל
 עקוב אותנו
 עקוב שלך gut
 עקוב2
-
+עוקב
 
 following זה
-
+עוקב אחרי
 לעקובדרך
-
+פחד להחמיץ
 אוכל
 אוכל שבור
 אוכל חיזוק
@@ -17496,7 +17496,7 @@ fool's זהב
 
 
 
-
+כדורגל
 
 foothold מתקפה song
 
@@ -17525,11 +17525,11 @@ footwraps של quenched אש
 בשביל אתה
 בשביל שלך information
 בשביל2
-
-
+ללקט
+איפוק
 forbidden קסם
 forbidding ים הילה
-
+תחושה רעה
 forbosi throws ל tayemba
 כוח
 כוח ו verve
@@ -17602,7 +17602,7 @@ forcecast זימון שמאן
 forcecast זימון zepik
 forcecast switch ל seat 3
 כוחלזרוק trapcap
-
+כפוי
 
 forced פתח edict של temperance
 forced ל choose
@@ -17627,7 +17627,7 @@ forced ל choose
 תקיף זרוק
 תקיף פראי jade
 
-
+תחזית
 foreman's מוקסם קסדה
 
 foreman's reinforced קסדה
@@ -17662,21 +17662,21 @@ forgemaster הופעה קוסמטי
 forgemaster's גרזן
 
 forgemaster's שרביט
-
+לשכוח
 forget על it
 
-
+שוכח
 forgewire גרזן
-
+חישול
 forgive אותי
-
-
+מחילה מלאה
+שכחתי
 forgotten הילה
 forgotten depths פצצה
 forgotten hills זימון
 
 
-
+מזלג
 forked להב חזותי
 forked אש-ירייה
 
@@ -17693,7 +17693,7 @@ forlorn spire מצלמה blackout
 צורה של rokkaram
 צורה של ה moonstalker
 formal לבן חולצה
-
+מבנה
 formation grounds שיגור
 forming מסגרת של atiesh
 forming קבוצה
@@ -17707,9 +17707,9 @@ forsaken מגפה ענן
 
 
 fort grookin מלחמה prep
-
+צד חזק
 fortification של shattrath
-
+מבוצר
 fortified שבוע
 fortify אבן הילה
 fortifying משקה
@@ -17722,16 +17722,16 @@ fortifying משקה
 חוסן הפעל
 
 
+למרבה המזל
 
-
-
+ארבעים
 קדימה
 קדימה thrust
 
 
 fossilized גור
 
-
+נלחם
 מטונף
 מטונף פיצוץ
 מטונף צינה
@@ -17746,9 +17746,9 @@ fossilized גור
 מטונף stream
 מטונף ארס
 מטונף מים
-
+טינופת
 foulstream טוטם
-
+נמצא
 found אויב
 found מטרה
 foundations של courage
@@ -17759,8 +17759,8 @@ fountain של skulls
 ארבע שעה פשיטה
 ארבע חתיכה bonus
 ארבע senses משקה
-
-
+ארבע עשרה
+רביעי
 שועל
 שועל ערכה
 
@@ -17769,7 +17769,7 @@ fountain של skulls
 fps הפל
 fps משחק
 
-
+שבר
 
 
 fractured chimera's עין
@@ -17788,12 +17788,12 @@ frail נשמה
 
 
 מסגרת
-
+צרפת
 
 
 frantic זינוק
 
-
+מרופט
 freak בחוץ
 freakin' laser קרן
 שחרר
@@ -17841,7 +17841,7 @@ freakin' laser קרן
 
 
 
-
+פרילנסר
 freewind אמיץ
 הקפאה
 הקפא anim
@@ -17876,7 +17876,7 @@ freewind אמיץ
 מקפיא רוח
 מקפיא רוחות
 freezya פיצוץ
-
+צרפתית
 frenetic הסתערות
 מטורף מתקפה
 מטורף bloodthirst
@@ -17916,22 +17916,22 @@ frenzyheart's זעם
 טרי lockout
 טרי pine scent
 טרי התחל
-
+שנה ראשונה
 freya בובה
 freya בובה כחול
 freya בובה ירוק
 freya בובה צהוב
 freya זימון תיבה
 freya's קמע
-
+יום שישי
 friday's זרוע של law
-
+מטוגן
 חבר
 חבר הוסף
 חבר של ה blackmaw
 חבר request sent
 חבר2
-
+ידידותי
 friendly הברית spectators
 
 friendly גילד
@@ -17939,9 +17939,9 @@ friendly ההורד spectators
 friendly npc defensive לחש
 
 חברים
+בהלה
 
-
-
+להפחיד
 
 
 frightened provincial חייל
@@ -17962,7 +17962,7 @@ frigid frostling infrigidate הילה
 frigid אחיזה
 
 frill פיצוץ
-
+צפרדע
 
 
 frog אהבה
@@ -17977,7 +17977,7 @@ frog אהבה
 מ2
 חזית
 חזית תותח
-
+חזיתי
 כפור
 כפור ספיגה
 כפור שריון
@@ -18226,18 +18226,18 @@ frozengore's הדיפה
 frs משימה קרדיט
 פרי
 פרי bowl
-
-
+מתוסכל
+מתסכל
 frustratingly קשה
-
-
+תסכול
+לטגן
 frying pan מכה
 זיין
 תסתלק
 זיין זה
 זיין זה
 לך תזדיין
-
+דפוק
 fucked למעלה
 מזוין
 מזוין אשפה
@@ -18246,7 +18246,7 @@ fucked למעלה
 מזוין עזוב אותי alone
 מזוין מטומטם
 מזוין useless
-
+דלק
 fuel חבית
 fuel טנק תוקפנות
 מלא
@@ -18279,8 +18279,8 @@ fuel טנק תוקפנות
 
 
 fully weaponized mechanical בן לוויה
-
-
+הרעמה
+גמגום ידיים
 fumper מלכודת
 
 כיף
@@ -18301,7 +18301,7 @@ fungal פיצוץ
 fungal מכה
 
 funky monkey משקה
-
+מצחיק
 funny מספיק
 funny thing הוא
 funny אתה mention
@@ -18337,8 +18337,8 @@ furnace אש b
 furnace אש c
 furnace אש חזותי
 furnace אבן
-
-
+פרוותי
+יתרה מזאת
 זעם
 זעם של al'akir
 זעם של cho'gall
@@ -18371,7 +18371,7 @@ furnace אבן
 זעם לוחם
 
 furyhammer's חסינות
-
+נתיך
 fuse שריון
 fuse שריון הטענה
 fuse ברק
@@ -18381,14 +18381,14 @@ fuse מתכת
 fused שריון
 
 
-
+היתוך
 fusion ליבה
 fusion ליבה trample
 fusion אגרוף
 fusion חתך
 fusion מהירות
 future דלוק אש
-
+לידיעתך
 
 
 ga'trul שלב shift
@@ -18411,12 +18411,12 @@ gahz'rilla קוץ
 gahz'rilla קוץ הדיפה
 gahz'rilla קוץ מטרה picker
 
-
+לזכות
 
 gain solar כוח
 gain whirlwind נשק
 gaining מהירות
-
+גלקסיה
 galaxy מוח
 
 gale כוח
@@ -18426,9 +18426,9 @@ gale מכה
 gale רוח
 gale רוחות
 gall's פיצוץ
-
-
-
+ספינת מפרש
+גלריה
+דהירה
 משחק
 משחק changer
 משחק crashed
@@ -18458,12 +18458,12 @@ gamon שרשרת 2
 
 
 gan'jo's תחייה
-
+כנופיה
 
 gank כיתה
-
-
-
+נרצח בהפתעה
+הריגה בהפתעה
+פער
 gap לקפוץ
 
 gaping פצע
@@ -18482,7 +18482,7 @@ gargoyle פיצוץ
 gargoyle צורה
 gargoyle יריקה הילה
 gargoyle מכה
-
+שום
 garok's קרב
 garr שריון היחלשות
 
@@ -18493,7 +18493,7 @@ garrosh זינוק
 garrosh שינוי
 
 garrosh's zeppelin דלוק אש
-
+חניקה בחוט
 garrote - השתקה
 
 
@@ -18510,7 +18510,7 @@ gaseous bloat הגנה
 
 
 gasping בשביל נשימה
-
+נפוח מגזים
 
 gastric פיצוץ
 שער
@@ -18546,7 +18546,7 @@ gather warp chaser דם
 gather מים
 gathered משקה
 
-
+לקט
 
 
 
@@ -18564,10 +18564,10 @@ gathering ה יער לב
 כפפות של ה ברזל מגדל
 כפפות של ה ים
 כפפות של unbound devotion
-
+נתן
 gavis greyshield קרדיט
 
-
+הומו
 gazban מים צורה
 מבט
 מבט של occu'thar
@@ -18576,7 +18576,7 @@ gazban מים צורה
 מבט של ה שחור נסיך
 
 gdkp לרוץ
-
+תמ"ג
 ציוד
 ציוד בדיקה
 ציוד icon
@@ -18605,36 +18605,36 @@ geist קיר הלך
 אבן חן perfection
 אבן חן studded band
 אבן חן-studded עור חגורה
-
+ליטוש אבנים
 
 gemmed ו מוקסם
 gemmed נחושת כפפות
 
 
-
+כללי
 general שיחה
 
 
 
 generate זעם
-
-
+גנרי
+בראשית
 
 
 
 genn greymane worgen שינוי
 
-
-
+ז'אנר
+עדין
 
 gentleman הרוג קרדיט
-
+אמיתי
 genuinely כיף
 
-
+גאוגרפיה
 geosynchronous עולם spinner
-
-
+גרמנית
+גרמניה
 קח
 קבל אחד אחיזה
 קבל אחד hogtied razormane
@@ -18738,7 +18738,7 @@ ghastly שאגה
 רוח-forged legplates
 רוח-forged כתפיים
 ghostbusters קרן
-
+נעלם לי
 רוחצורה
 
 רפאים
@@ -18792,7 +18792,7 @@ giantmaim צמידים
 
 giantstalker אחד
 
-
+דיו
 
 gidwin's נשק שמן
 giest זרוק
@@ -18825,7 +18825,7 @@ giest זרוק
 מתנה של ה xavian
 מתנה של twilight
 מתנה turn-ב
-
+ג'יגה-ביט
 gigantic מכה
 
 gigantic קסדה sparkle
@@ -18845,16 +18845,16 @@ gilneas אלוף
 gilneas זימון אדון הילה
 
 ginseng תה
-
+ג'ירפה
 giraffe צורה
 
 
 girdle של insight
 girdle של ruination
 girdle של ה שחר
+בחורה
 
-
-
+חברה שלי
 
 giselda שינוי dnd
 
@@ -18902,7 +18902,7 @@ giselda שינוי dnd
 given ימין click instruction
 given זה
 
-
+נתינה
 giving אחד יד
 
 gizlock's בובה
@@ -18929,8 +18929,8 @@ gjalerbron אסיר נשמה relay
 קרחוני אפוד
 קרחוני waistband
 קרחוני wrists
-
-
+להקפיא
+קרחון
 
 glad ל להיות אחורה
 glad ל עזרה
@@ -18938,7 +18938,7 @@ glad you're כאן
 
 glade singer מדליון
 
-
+להב כפול
 glaive מטח
 glaive פגיעה
 
@@ -18948,10 +18948,10 @@ glaive זרוק
 
 זוהר
 זוהר של ה tribunal
-
+זכוכית
 glass דיג bobber
 glass להסתתר
-
+נוצץ
 
 glimpse של madness
 נוצץ באג sparkle
@@ -18972,7 +18972,7 @@ glittering רעל
 
 glob של machine fluid
 glob של sticky goo
-
+גלובלי
 global התקררות
 global אותו
 global thermal sapper מטען
@@ -19501,14 +19501,14 @@ glutinous רעל
 סמל של zen מעוף
 סמל של zen meditation
 סמל של zen posture
-
+מנהל משחק
 
 
 gnarl's bough בובה
 
-
+לחרוק שיניים
 gnashing שיניים
-
+לכרסם
 gnaw עצם
 
 
@@ -19664,7 +19664,7 @@ gob כיתה לחש override
 
 
 
-
+יאללה יאללה
 הולך
 הולך לא כאן
 הולך backwards
@@ -19686,9 +19686,9 @@ gob כיתה לחש override
 זהב farming
 זהב מדליה
 זהב2
+זהוב
 
-
-
+גולף
 
 
 טוב
@@ -19730,7 +19730,7 @@ gob כיתה לחש override
 להתראות2
 
 gorefiend's אחיזה
-
+גורילה
 קיבל
 קיבל אחד idea
 קיבל buffed
@@ -19741,36 +19741,36 @@ gorefiend's אחיזה
 קיבל sidetracked
 קיבל work ב ה בוקר
 קיבל אתה
-
+תפסתי אותך
 
 gotta לרוץ
 gotta work מחר
-
-
-
+ממשלה
+ממוצע ציונים
+ג'י-פי-אס
 תפוס
 תפוס משהו ל לאכול
 תפוס ה chance
 grabbing אחד לשתות
 grabbing אוכל
+חינני
+ציון
 
+טקס סיום
 
+סבא רבא
+סבתא
+סבתא רבתא
+סבא
 
+ענב
 
-
-
-
-
-
-
-
-
-
-
+דשא
+אסיר תודה
 מזל טוב
 
 graveyard לרוץ
-
+כוח משיכה
 
 
 
@@ -19788,16 +19788,16 @@ graveyard לרוץ
 נהדר2
 גדול היעלמות
 
-
+חמדן
 ירוק
 ירוק אש הוא רע
 ירוק דגל
 
 אפור
 
+הצקה לשחקנים
 
-
-
+גריל
 
 grind בשביל שעות
 grind pays כבוי
@@ -19817,12 +19817,12 @@ grinding זהב
 קבוצה project
 קבוצה למעלה
 קבוצה2
-
+לצמוח
 grow מ it
 grow למעלה
 
-
-
+תעוף מפה
+חייב לזוז
 שומר
 שומר דרואיד
 שומר של עתיק kings
@@ -19855,47 +19855,47 @@ guess מה
 גילד vote
 גילד website
 גילד2
+חבר גילדה
+חבר לגילדה
+גילדות
+
+אשם
 
 
-
-
-
-
-
-
+בחור
 
 guys אנחנו can לעשות זה
-
-
+חדר כושר
+התעמלות
 מזל טוב
 
 
-
-
+בית גידול
+האקר
 היה
 היה אחד feeling
 היה אחד טוב חלום
 היה אחד nightmare
 היה לא
 
-
-
-
+חחחח
+חחחחח
+ברד
 שיער
 חצי
 חצי asleep
 חצי בריאות
 חצי מאנה
 halfway שם
-
+ליל כל הקדושים
 halls של ברק
 halls של אבן
 
 
 hammer של justice
 hammer של חמה
-
-
+אוגר
+גיד הברך
 יד
 יד ב יד
 יד של freedom
@@ -19904,10 +19904,10 @@ hammer של חמה
 יד של sacrifice
 יד של salvation
 יד son
-
+ידית
 
 handle ה adds
-
+ידיים
 hang ב שם
 hang ב שם phrase
 hang דלוק
@@ -19935,20 +19935,20 @@ hang דלוק
 קשה פעמים
 קשה work pays כבוי
 קשה2
-
+הארדקור
 
 hardcore גילד
 hardcore שחקן
+קשה יותר
+כמעט לא
 
 
-
-
-
-
+מזיק
+קשוח
 יש
 יש לא חיים
 יש לא
-
+האשטאג
 זירוז
 זירוז makes waste
 מהירות
@@ -19956,8 +19956,8 @@ hardcore שחקן
 
 hate זה משחק
 
-
-
+שנוא
+שונא
 hating זה
 
 יש
@@ -19972,9 +19972,9 @@ hating זה
 יש2
 havent cleared זה room
 havent played ב years
-
+בעל
 having כיף
-
+נץ
 הוא
 הוא believes
 הוא brings
@@ -20030,12 +20030,12 @@ having כיף
 ראש
 ראש ו כתפיים מעל
 ראש ל ראש
-
+כאב ראש
 heading שם עכשיו
-
+אוזניות גדולות
 heads למעלה
 heads למעלה information
-
+אוזניות עם מיקרופון
 ריפוי
 ריפוי אותי
 ריפוי מעל זמן
@@ -20044,7 +20044,7 @@ heads למעלה information
 ריפוי עצמך
 לרפא
 ריפוי3
-
+נרפא
 מרפא
 מרפא נפטר
 מרפא needed
@@ -20065,12 +20065,12 @@ heads למעלה information
 בריאות2
 בריאותאבן
 healthstone עכשיו
-
+בריא
 
 
 hear אותי בחוץ
 
-
+שמיעה
 לב
 לב ו נשמה
 לב התקפה
@@ -20081,10 +20081,10 @@ hear אותי בחוץ
 
 heat גל
 כבד
-
-
+הההה
+ירושה משפחתית
 heirloom ציוד
-
+החזיק
 גיהינום
 גיהינוםאש peninsula
 שלום
@@ -20102,18 +20102,18 @@ heirloom ציוד
 עזרה עצמך ל אוכל
 עזרה2
 עזרה3
-
+עזר
 helpful כ תמיד
+עוזר עכשיו
 
-
-
+לכן
 
 אותה
 
 קטיף עשבי מרפא
-
-
-
+מלקט צמחים
+עשבי תיבול
+עדר
 כאן
 כאן ל עזרה
 כאן אנחנו ללכת
@@ -20133,12 +20133,12 @@ here's ה thing
 גיבורי פשיטה
 גיבורי scenario
 גיבורי מכה
-
+גבורה
 heroism עכשיו
+שלה
+את עצמה
 
-
-
-
+קללת כישוף
 
 הי
 הי כולם
@@ -20150,8 +20150,8 @@ heroism עכשיו
 היי
 היי חבר
 
-
-
+תרדמת חורף
+נסתר
 hidden אבן חן
 להסתתר
 להסתתר מאחורי ה pillar
@@ -20166,23 +20166,23 @@ hidden אבן חן
 גבוה pop
 גבוה כישור
 גבוה stacks
+האמת
 
-
-
-
-
-
+כביש מהיר
+היהי
+טיול רגלי
+מצחיק נורא
 
 
 אותו
-
+את עצמו
 
 
 
 שלו
 שלו hers
 שלו son
-
+היסטוריה
 לפגוע
 פגיעה capped
 פגיעה chance
@@ -20197,11 +20197,11 @@ hidden אבן חן
 פגיעה2
 פגיעות סגור ל home
 פגיעות different
-
-
-
-
-
+הממ
+המממ
+הוקי
+מעדר
+שטויות במיץ
 החזק
 החזק נזק
 החזק כלום אחורה
@@ -20215,7 +20215,7 @@ hidden אבן חן
 החזק שלך position
 החזק2
 
-
+חג
 holiday שדה קרב
 
 קדוש
@@ -20232,51 +20232,51 @@ holiday שדה קרב
 קדוש הלם
 קדוש חמה
 
+מתגעגע הביתה
+שיעורי בית
+אחי היקר
+החבר'ה
+
+בכנות
 
 
-
-
-
-
-
-
-
+ירח דבש
 כבוד
 כבוד הרוג
 כבוד נקודות
 כבוד roll
-
-
+מכובד מאוד
+מתכבד
 honored עם
 תקווה
 תקווה בשביל ה הטוב ביותר
-
-
+קיווה
+מלא תקווה
 תקווהפחות
-
-
+תקוות
+תקווה מופרזת
 ההורד
 ההורד או הברית
 ההורד שחקן
-
+אופק
 horn של חורף
-
-
+חרמן
+איום ונורא
 
 
 סוס
 סוס2
-
-
-
+בית חולים
+אכסניה
+עוין
 חם
 חם ורוד
 חם2
+מלון
 
-
-
+תיקון חם
 hotfix מגיע
-
+קיצור מקשים
 שעה
 שעה ארוך תור
 שעות
@@ -20328,45 +20328,45 @@ how's ה weather
 
 איך2
 איך3
-
-
+הוואדי
+עם זאת
 יללה של טרור
 howling פיצוץ
 
 
-
+חיבוק
 ענק
-
+מה?
 
 אנושי
 אנושי אשפה
-
-
+צנוע
+לח
 מאה
 hundreds של שעות
 hungering קר
-
+רעב
 hungry עכשיו
 hunt אותם למטה
 צייד
 צייד מחלקה
 hunter's סימון
 
-
-
+הוריקן
+למהר
 hurry למעלה
 
 
-
-
-
+נפגע
+כואב לי
+כואב
 
 
 hymn של תקווה
-
-
+הייפ
+נלהב מאוד
 hyped למעלה
-
+השערה
 אני
 אני agree
 אני כמעט forgot
@@ -20728,21 +20728,21 @@ i've היה שם
 קרח ב שלהם veins
 קרח lance
 קרח מלכודת
-
+גוש קרח
 icebound חוסן
 
 
-
+איקוני
 icy מגע
 
 
 id rather לא
-
+לא אכפת לי
 
 identify ה problem
-
+ממש לא אכפת לי
 אידיוט
-
+לא יודע
 אם
 אם אתה שאל אותי
 אם אתה insist
@@ -20755,38 +20755,38 @@ identify ה problem
 להתעלם שחקן
 להתעלם זה
 להתעלם ה adds
-
+אם אני זוכר נכון
 
 ill לעשות it מחר
-
-
-
+לא חוקי
+לא הגיוני
+רמת ציוד
 
 
 im בסדר עם זה
 im לא עייף
 
+חזק מדי
+לדעתי הצנועה
+לא בוגר
 
+הגירה
+להצית
+בן אלמוות
 
-
-
-
-
-
-
-
+לדעתי
 
 impending ניצחון
 
 
 important נקודה
 
-
-
-
+בלתי אפשרי
+מרשים
+לשפר
 improved טמא presence
 improving שלי מיומנויות
-
+לאלתר
 improvise אחד plan
 improvise adapt מעללבוא
 ב
@@ -20831,109 +20831,109 @@ improvise adapt מעללבוא
 ב שלך position
 ב2
 ב3
-
+מגיעים
 incanter's קמע
-
-
-
-
+לנטרל
+גלגול
+אינסל
+לשרוף לאפר
 
 מגיע
 מגיע אויבים
 incomparably טוב יותר
 
-
-
-
-
-
-
-
-
+לא ייאמן
+בלתי ניתן להגנה
+עצמאי
+להצביע על
+אינדיגו
+בבית פנימה
+אי-שוויון
+בלתי נסלח
 זיהום
 inferno פיצוץ
+אינפלציה
+משפיען
 
-
-
-
+ליזום
 
 פונדק
 inner אש
 inner יהיה
-
+לחזק מאנה
 innervate אותי
 
 insane grind בשביל it
 insane לשחק
 
-
-
-
+חרק
+חסר ביטחון
+בפנים
 inside בחוץ
 inside ה מעגל
 inside ה מבוך
 inspect אותי
-
+בהשראה
 insta הרוג
 
 מופע
 מופע מלא
 מופע לא איפוס
 מופע איפוס
-
+אינסטנסים
 מיידי
 מיידי הטל
 מיידי classic
-
-
+במקום זאת
+ביטוח
 אינטלקט
+אינטנסיבי
+
+אינטראקציה
+
+מעניין
 
 
+הפסקה
 
-
-
-
-
-
-
-
+אינטרנט
 internet הוא אחורה
 internet went למטה
 הפרע
 הפרעה rotation
 הפרעה ה הטל
-
-
-
-
+צומת
+להתערב
+הפחדה
+מת בכוונה
 לתוך
 inv אותי
 invalid נקודה
-
-
+השקעה
+בלתי מנוצח
 היעלמות
-
+בלתי נראה
 להזמין
 להזמין אותי ל גילד
 להזמין sent
 להזמין ל חבורה
-
+הוזמן
 invited ל גילד
 invites הולך בחוץ
+קריאה לאל
+חשבונית
 
-
-
-
+בחיים האמיתיים
 irl חבר
 
 
 ברזל
 ברזל qon
 
-
+באירוניה
 ironically נורא
-
-
+אירוניה
+מרגיז
 הוא
 הוא מישהו שם
 הוא הכול אוקיי
@@ -21008,8 +21008,8 @@ it's אוקיי
 
 
 it's שלך decision
-
-
+איטלקי
+איטליה
 פריט
 פריט רמה
 פריטים
@@ -21019,29 +21019,29 @@ its אחד tie
 its אחד שדרוג
 its לא אחד שדרוג
 its לא רקטה science
-
-
-
-
-
+עצמו של דבר
+שנהב
+מכה מהירה
+חמור גרם
+ז'קט
 jade יער
 
 jaw נפל
+ג'אז
+מקנא
+קנאה עזה
 
-
-
-
-
+מניאק
 jerk כבוי
 ייצור תכשיטים
-
+צורף
 
 
 ji-kun כנפיים
 
 
 
-
+ריצה קלה
 הצטרף
 הצטרף שלנו discord
 הצטרף שלנו גילד
@@ -21049,12 +21049,12 @@ ji-kun כנפיים
 
 joining חדש גילד
 
+בדיחה
+מתבדח
 
-
-
-
-
-
+מסע
+שמחה
+ג'ויסטיק
 
 
 לקפוץ
@@ -21062,7 +21062,7 @@ joining חדש גילד
 לקפוץ ל ה אחר צד
 jumping דרך ה פורטל
 ג'ונגל
-
+זוטר
 רק
 רק אחד heads למעלה
 רק אחד little יותר
@@ -21093,13 +21093,13 @@ jumping דרך ה פורטל
 רק3
 
 justice נקודות
-
+מוצדק
 justify זה
 
 
 
 
-
+קארמה
 
 
 
@@ -21113,7 +21113,7 @@ keep שלך ראש למעלה
 
 חבית ניפוץ
 
-
+שמר
 kept שלהם מגניב
 מפתח
 מפתח רמה
@@ -21129,7 +21129,7 @@ kept שלהם מגניב
 לבעוט ה הטל
 לבעוט ה מטיל
 לבעוט2
-
+נבעט
 kicked מ קבוצה
 kicked מ גילד
 kicked מ פשיטה
@@ -21155,8 +21155,8 @@ kids אלה ימים
 הריגה machine
 הריגה spree
 הריגה זבל
-
-
+הורג
+חביב
 kind של
 kind של אחד גדול deal
 kind של רע
@@ -21164,19 +21164,19 @@ kind של טוב
 
 מלך
 
-
+נשיקה
 kiss שלי תחת
-
+מטבח
 
 
 kite ה הוסף
 kite ה adds
 kite אותם
+קייטינג
 
-
-
-
-
+ברך
+לכרוע ברך
+ידע
 
 
 knock it כבוי
@@ -21187,9 +21187,9 @@ knocked אחורה
 יודע
 יודע זה להילחם
 יודע2
+יודע ש
 
-
-
+ידוע
 
 
 
@@ -21209,12 +21209,12 @@ knocked אחורה
 
 
 אגם
-
-
+לוזר
+מנורה
 
 
 language מחסום
-
+מחשב נייד
 גדול
 larger than חיים
 אחרון
@@ -21241,22 +21241,22 @@ larger than חיים
 מאוחר יותר2
 
 
-
+לצחוק
 laugh בחוץ loud
 laughing בחוץ loud
 
 lava פיצוץ
 
-
-
+לבנדר
+חוק
 lay דלוק hands
-
-
+עצירת ביניים
+עצלן
 lazy תחת
-
+להוביל
 מנהיג
-
-
+עלה
+ליגה
 זינוק של faith
 ללמוד
 ללמוד מ it
@@ -21266,12 +21266,12 @@ lazy תחת
 ללמוד2
 
 learned שלי lesson
-
+לימוד
 learning ניסיון
 learning לרוץ
-
+לומד
 עור
-
+עבדן עור
 עיבוד עור
 עזוב
 עזוב קבוצה
@@ -21282,12 +21282,12 @@ learning לרוץ
 עזוב כלום דלוק ה table
 עזוב חבורה ו rejoin
 עזוב2
-
-
-
+נוטש משחקים
+עוזב
+עוזב עכשיו
 leaving קבוצה
 leaving קבוצה עכשיו
-
+הרצאה
 
 שמאל
 שמאל שלי ישן גילד
@@ -21297,7 +21297,7 @@ leaving קבוצה עכשיו
 שמאל turn
 רגל
 רגל סחיפה
-
+חוקי
 
 אגדי
 אגדי גלימה
@@ -21306,8 +21306,8 @@ leaving קבוצה עכשיו
 
 רגליים
 
-
-
+להשאיל
+אורך
 פחות
 פחות הוא יותר
 קטן קמע
@@ -21350,18 +21350,18 @@ lets קבל it
 lets קבל זה לחם
 lets ללכת
 lets ללכת שוב
-
+מכתב
 רמה
 רמה cap
 לעלות רמה
 leveling אחד מקצוע
-
+לרחף
 מחפש קבוצה
 מחפש חברים
-
+ספרייה
 library ספר
 
-
+שקר
 lie למטה
 חיים
 חיים ו מוות
@@ -21391,34 +21391,34 @@ lie למטה
 
 like בשביל example
 like אני said
+אהב
 
-
-
-
-
-
+אוהב את
+כמו כן
+ליים
+גבול מקסימלי
 
 
 line של sight
-
+קישור
 
 link it ב שיחה
 
 אריה
 
-
+שפתיים
 
 listen ל אותי
 listen ל ה strategy
 listen למעלה
 listening ל music
-
-
-
+מטורף ושמח
+ממש פשוטו כמשמעו
+ספרות
 
 little זונה
 little על ידי little
-
+לחיות
 live ו ללמוד
 live ו let live
 live ב ה רגע
@@ -21428,31 +21428,31 @@ live עם it
 
 
 lived למעלה ל ה hype
-
+חיים רבים
 
 living פצצה
 living ב אחד fantasy
 living rent שחרר
 
 living תחת אחד סלע
+לטאה
 
 
 
-
-
-
+טעינה
+נטען עכשיו
 loading ב
 loading מסך
-
-
+הלוואה
+מקומי
 
 local אוכל
 
 
-
+נעילה
 lock זימון
 locked בחוץ של מופע
-
+נעילת מבוך
 יומן
 יומן דיג
 יומן ב
@@ -21463,19 +21463,19 @@ logging כבוי
 logging דלוק
 logging דלוק בקרוב
 logging בחוץ
+הגיוני
 
-
-
-
+יציאה מהחשבון
+יומנים
 חחח
 חחח2
+לול
 
-
-
+לונדון
 lone זאב
 lone זאב strategy
-
-
+בדידות
+בודד
 ארוך
 ארוך הטל
 ארוך יום ב work
@@ -21491,8 +21491,8 @@ look דלוק ה בהיר צד
 look בחוץ
 look ה אחר דרך
 
-
-
+הסתכל
+מסתכל
 looking בשביל אחד גילד
 looking בשביל קבוצה
 looking בשביל מרפא
@@ -21510,7 +21510,7 @@ looks טוב מ כאן
 שלל ה בוס
 שלל verbing
 שלל2
-
+ביזה
 los משוך
 להפסיד
 הפסד תוקפנות
@@ -21523,7 +21523,7 @@ los משוך
 מפסיד שלי נפש
 מפסיד שלי sanity
 מפסיד ה node
-
+הפסד
 אבוד
 אבוד תוקפנות
 אבוד בשביל words
@@ -21531,7 +21531,7 @@ los משוך
 אבוד שלי flow
 אבוד שלי להתאמן של thought
 אבוד track
-
+רועש
 loud ו נקה
 
 אהבה
@@ -21540,7 +21540,7 @@ loud ו נקה
 אהבה זה משחק
 אהבה2
 
-
+מקסימה
 
 loving זה
 נמוך
@@ -21561,17 +21561,17 @@ loving זה
 נמוך2
 lower מחלקה
 
+בשקט בשקט
 
+למזלנו
+בר מזל
+מזוודות
 
-
-
-
-
-
-
-
+ארוחת צהריים
+ריאות
+תאווה
 lynx הסתערות
-
+מילים לשיר
 אלה
 
 פקודה מהירה
@@ -21588,14 +21588,14 @@ made אותי laugh
 קוסם מחלקה
 קוסם אוכל
 קוסם פורטל
-
+מג'נטה
 קסם
 קסם חסינות
-
-
-
+קסום
+מפואר ועצום
+דואר
 mail אותי
-
+תיבת דואר
 ראשי
 ראשי account
 ראשי argument
@@ -21608,7 +21608,7 @@ mail אותי
 ראשי spec
 ראשי טנק
 ראשי-יד
-
+לתחזק
 תחזוקה
 
 
@@ -21626,15 +21626,15 @@ makes לא sense
 
 makes sense עכשיו
 makes אתה חושב
-
+עשייה
 making אחד comeback
 making אחד פורטל
 making אוכל
 
 
 
-
-
+מתעצבן
+מתעצבן מאוד
 
 איש
 איש למעלה
@@ -21644,9 +21644,9 @@ making אוכל
 מאנה קסם שתייה
 מאנה tide טוטם
 מאנה2
-
+לנהל
 mandatory לחסום
-
+לרסק
 
 הרבה
 הרבה2
@@ -21660,10 +21660,10 @@ marked בשביל מוות
 
 marking מטרות
 marksmanship צייד
+בורדו
+נשוי
 
-
-
-
+נפלא
 מסכה
 mass ביטול
 
@@ -21675,24 +21675,24 @@ mass לחש השתקפות
 אדון
 אדון looter
 אדון של ghouls
-
+מאסטרים
 שליטה
 שליטה נתון
-
-
+משחק תחרותי
+חבר צוות
 
 mathematically טוב יותר
-
+מט
 matter של fact
 
 ריסוק
 מרבי instances
 מרבי רמה
 maxed בחוץ professions
+למקסם
 
 
-
-
+ייתכן
 may אני
 אולי
 אולי מאוחר יותר
@@ -21706,19 +21706,19 @@ may אני
 אותי neither
 אותי גם
 אותי2
+אחו
+ארוחה
+להתכוון
 
-
-
-
-
+בינתיים
 בשר
-
+מכונאי
 mechanic מגיע
 mechanical כישור
 מדליה
-
-
-
+תרופות
+מדיטציה
+לפגוש
 meet ב כניסה
 meet ב ה בוס
 meet ב ה מבוך
@@ -21726,18 +21726,18 @@ meet ב ה כניסה
 meet כאן מחר
 meet ב ה אמצע
 
-
+ישיבה
 meeting אבן
+פוגש
 
+מגה-שרת
 
-
-
-
+מלנכוליה
 קרבי
 קרבי נזק
 חבר
 חברים
-
+מם
 mend חיית מחמד
 mental שבורלמטה
 mental חוסן
@@ -21751,20 +21751,20 @@ mental הערה
 
 הודעה
 הודעה received
-
+מבולגן
 messy לרוץ
-
+פגש
 
 
 meta בחר
 מתכת
 מתכת music
 
+מטאוורס
 
-
-
+מקסיקו
 mic בדיקה
-
+מיקרופון
 
 mid להילחם
 mid משחק
@@ -21773,20 +21773,20 @@ mid משחק
 אמצע מחלקה
 אמצע קרקע
 אמצע של story
-
-
+חצות
+מבחן אמצע
 עוצמה
 עוצמה כ באר
 עוצמה כ באר keep הולך
 עוצמה כ באר נסה
 עוצמה work עכשיו
 אדיר מהלומה
-
-
+נדידה
+מתון
 miles טוב יותר
 miles גרוע יותר
 חלב
-
+בן דור המילניום
 
 
 נפש
@@ -21800,92 +21800,92 @@ miles גרוע יותר
 נפש אם אני הצטרף
 נפש sear
 נפש קוץ
-
+משחקי ראש
 מוקש
-
-
-
+כורה
+מינימלי
+למזער
 minimum פריט רמה
 
 כרייה
 שרת
 דקה
 דקות
+נס
 
 
-
-
-
+תקשורת לקויה
+להטעות
 
 misdirection דלוק ה טנק
-
-
+אומלל
+לקרוא לא נכון
 להחטיא
 להחטיא ה boat
 להחטיא ה ישן ימים
-
+החמיץ
 
 missed זה משחק
-
-
+מחטיא
+חסר
 missing ה יער בשביל ה trees
 משימה accomplished
 משימה briefing
 משימה השלם
 משימה נכשל
-
-
+שגיאת כתיב
+טעות
 
 
 mists של pandaria
 mistweaver נזיר
+אי הבנה
+לא הובן
 
 
 
-
-
-
-
-
-
+משחק תפקידים מקוון
+מפלצת במשחק
+מובה
+נייד
 
 mobile תקן
+מוד
+מודינג
+מתון בינוני
+ניהול שיחה
+מודרני
 
-
-
-
-
-
-
+לשנות
 
 mogu רון
 
 molten ליבה
-
+אמא
 רגע
 רגע של השתקה
 רגע של ה שנה
-
+תנופה
 momentum הוא ours
-
+יום שני
 כסף
 כסף2
 
 נזיר
 נזיר מחלקה
 
-
-
+קוף
+מפלצת
 חודש
+חודשים
 
-
-
+מצב רוח
 ירח
 ירח סימון
 ירחאש
 
 moonkin צורה
-
+מורל
 יותר
 יותר הוא יותר
 יותר או פחות
@@ -21895,9 +21895,9 @@ moonkin צורה
 בוקר2
 מטומטם
 mortal מכה
-
-
-
+משכנתא
+מוסקבה
+מסגד
 רוב
 רוב של ה זמן
 רוב valuable שחקן
@@ -21905,7 +21905,7 @@ mortal מכה
 
 
 בן זונה
-
+בעל מוטיבציה
 רכב
 רכב collected
 הר
@@ -21932,11 +21932,11 @@ mortal מכה
 זוז ל position
 זוז ל ה סמן
 זוז2
+זז
 
 
-
-
-
+מהלכים
+סרט קולנוע
 נע
 נע קדימה
 נע דלוק
@@ -21953,21 +21953,21 @@ ms לפני os
 הרבה גרוע יותר than
 
 multi-ירייה
+מרובה משתתפים
+ריבוי משימות
 
+שריר
 
-
-
-
-
+מוזיאון
 
 
 must לא
 
 
 mute ה music
-
-
-
+מושתק
+להשחית
+השחקן המצטיין
 mvp של ה לילה
 שלי
 אשמתי
@@ -21984,7 +21984,7 @@ mvp של ה לילה
 שלי נקודה הוא
 שלי sides
 שלי sides hurt
-
+בעצמי
 
 mystery ספר
 
@@ -21997,37 +21997,37 @@ mystery ספר
 
 
 nail biting סיים
-
+תמים
 
 שם
 שם שינוי
 שם2
 
-
+צר
 narrow לברוח
+מגעיל לגמרי
 
-
-
-
+טבעי
+באופן טבעי
 טבע
 טבע calls
 טבע reserve
 
-
+בחילה
 
 
 
 קרוב
 קרוב ה בוס
 קרוב2
-
-
+בקרבת מקום
+כמעט לגמרי
 
 nearly spat שלי לשתות
-
-
+הכרחי
+צוואר
 שרשרת
-
+נמקי
 necrotic מגפה
 צריך
 צריך אחד bandage
@@ -22070,29 +22070,29 @@ necrotic מגפה
 צריך שניים נזק
 צריך מים
 צריך2
+היה צריך
+זקוק
+מחט
 
 
 
+שלילי
 
+שכן
+אף אחד מהשניים
 
-
-
-
-
-
-
-
+אחיין
 
 nerf מגיע
 
 nerves של פלדה
 
-
+קן
 רשת
+נטפליקס
 
 
-
-
+ניטרלי
 לעולם לא
 לעולם לא היה
 לעולם לא ספירה אותנו בחוץ
@@ -22125,7 +22125,7 @@ nerves של פלדה
 חדש שנה
 חדש york
 חדש2
-
+רך נולד
 הבא
 הבא attempt יהיה להיות ה אחד
 הבא בוס
@@ -22135,8 +22135,8 @@ nerves של פלדה
 הבא topic
 הבא שבוע
 הבא weekend
-
-
+אן-אף-טי
+לא אשקר
 יפה
 יפה שיחה
 יפה community
@@ -22150,7 +22150,7 @@ nerves של פלדה
 יפה work
 יפה2
 nicely גמור
-
+אחיינית
 לילה
 לילה ו יום
 שד לילה
@@ -22158,14 +22158,14 @@ nicely גמור
 לילה shift
 לילה2
 
-
+צייד לילה
 nighty לילה
 תשעה
+תשע עשרה
+תשעים
 
-
-
-
-
+נינטנדו
+תשיעי
 
 
 לא
@@ -22221,34 +22221,34 @@ nighty לילה
 לא worries
 לא2
 לא3
-
+אף אחד
 
 nobody's מושלם
 
 
 node מגיע
 
+רועש מאוד
 
-
-
-
+עיון
+ללא מטרות רווח
 נוב
 נוב2
 
-
-
-
-
+נודלס
+צהריים
+ממש לא
+וגם לא
 רגיל
 רגיל מבוך
 רגיל מצב
 רגיל פשיטה
-
+נורמי
 צפון
 צפון צד
 
 אף
-
+נוסטלגיה
 nostalgia פגיעה קשה
 לא
 לא אחד גדול deal
@@ -22327,26 +22327,26 @@ nostalgia פגיעה קשה
 לא yet
 לא2
 הערה ל עצמי
-
+נרשם
 כלום
 כלום הוא בסדר
 כלום ל לעשות
 כלום2
 
-
+להזין
 
 עכשיו
 עכשיו או לעולם לא
 עכשיו זה אתה mention it
 עכשיו2
-
+בשום מקום
 אין בעיה
-
-
+דמות ממוחשבת
+מתחיל גרוע
 nuclear אנרגיה
 nuke ה adds
 nuke אותם
-
+מספר
 
 number אחד
 number שניים
@@ -22356,17 +22356,17 @@ number שניים
 מטרה achieved
 מטרה2
 objectively טוב יותר
+למחוק כליל
+נמחק כליל
+לא מודע
 
+מכשול
+ברור
 
-
-
-
-
-
-
+ברור מאליו
 obviously כן
 אוקיינוס
-
+תמנון
 odd אחד בחוץ
 
 של
@@ -22380,20 +22380,20 @@ odd אחד בחוץ
 כבוי ה beaten שביל
 כבוי ה רשומה
 כבוי-יד
+נעלב
+פוגעני
 
-
-
-
+יד משנית
 
 קצין
 קצין שיחה
 קצין drama
 offline בשביל אחד while
-
+נבדל
 לעתים קרובות
 לעתים קרובות2
 og שחקן
-
+אוי
 oh לבוא דלוק
 
 oh איש
@@ -22423,7 +22423,7 @@ oh כן
 ישן בית ספר
 ישן2
 
-
+זית
 
 אלוהים
 
@@ -22510,8 +22510,8 @@ oh כן
 אחד thing ב אחד זמן
 אחד trick
 אחד-handed
-
-
+האדם עצמו
+בצל
 online חבר
 online ב אחד bit
 online עכשיו
@@ -22523,8 +22523,8 @@ online מתי אני קבל home
 רק זמן יהיה tell
 רק עצמך ל blame
 רק2
-
-
+אופס
+אזלה המאנה
 
 
 op דמות
@@ -22537,15 +22537,15 @@ op דמות
 פתח עולם שחקן נגד שחקן
 פתח שלך עיניים
 פתח2
-
+נפתח
 פתיחה אחד פורטל
 
 operation השלם
 
 
 
-
-
+אופטימי
+לייעל
 optimize שלך זמן
 
 optional בוס
@@ -22563,9 +22563,9 @@ ordering אוכל
 
 
 organic אוכל
+לארגן
 
-
-
+מקורי
 אחר
 
 
@@ -22573,7 +22573,7 @@ organic אוכל
 
 שלנו
 
-
+את עצמנו
 בחוץ
 בחוץ ו בחוץ
 בחוץ ב ה עולם
@@ -22589,23 +22589,23 @@ organic אוכל
 בחוץ של שלהם league
 בחוץ של זמן
 בחוץ של מגע
-
-
-
+התפרצות מחלה
+תוצאה
+מיושן לגמרי
 
 
 outlaw נוכל
 outmaneuver אותם
 outnumber אותם
-
-
-
+שיחק טוב יותר
+פלט
+שערורייתי
 
 
 outside ה מעגל
 outside ה מבוך
 outsmart אותם
-
+יוצא מן הכלל
 
 מעל
 מעל ו בחוץ
@@ -22615,60 +22615,60 @@ outsmart אותם
 מעל שלי מת גוף
 מעל ה עליון
 מעל שם
-
+בסך הכל
 מעללזרוק
 מעללבוא
 מעלריפוי
-
+מוערך יתר על המידה
 
 מעלכוח
 
-
-
-
-
+מוערך מדי
+נדחה בשיפוט
+נרדמתי יותר מדי
+חשיבת יתר
 מעלזמן
 מעלזמן work
 
 
 overwhelming כוח
-
-
-
+אאוץ'
+ינשוף
+בבעלותי
 own שלך mistakes
-
+בבעלות
 pack של wolves
 
 
 
 
+שולם
 
 
 
+כואב מאוד
 
+משכך כאבים
 
-
-
-
-
+חבר ותיק
 פלדין
 פלדין מחלקה
+חיוור
 
 
 
-
-
+פאניקה
 panic התקפה
 מכנסיים
+נייר
+שיתוק
+חד-צדדי
 
-
-
-
-
-
-
-
-
+פריז
+פארק
+חניה
+פרלמנט
+תוכי
 להטות
 הדיפה2
 
@@ -22676,7 +22676,7 @@ panic התקפה
 חלק
 חלק ו parcel
 חלק זמן
-
+שותף
 חבורה
 חבורה שיחה
 
@@ -22684,10 +22684,10 @@ passed ניסיון
 passing ה היחלשות
 סביל
 סביל תכשיט
-
-
+דרכון
+סיסמה
 past שלך prime
-
+פסטה
 pat בא
 עדכון
 עדכון הפל
@@ -22699,14 +22699,14 @@ pat בא
 עלוב
 patience הוא אחד virtue
 patience pays כבוי
-
+סבלני
 סיור
 סיור כאן
+החבר'ה שלי
+דפוס
+השהיה
 
-
-
-
-
+לשלם
 
 pay ל ניצחון
 
@@ -22718,69 +22718,69 @@ pea מוח
 שלום
 שלום ו quiet
 שלום בחוץ
-
-
+שליו
+שיא
 peak תוכן
 
 peak של ה משחק היה
 peaked גם מוקדם
 peaking ימין עכשיו
-
-
+פנינה
+איכר
 peel בשביל אותי
 peel ה לוחם
-
-
-
+עט
+עונש
+חרטה
 pending להזמין
 
+פינגווין
 
 
 
 
-
-
+פלפל
 אחוז ספירה
 מושלם
 מושלם timing
 
 
+ביצועים
 
+תקופה
 
-
-
-
+רשות
 perpetual כישור issue
 אדם
 personal הטוב ביותר
 personal התקררות
 personal שלל
 אדםבעל ברית
-
-
-
-
+מודעות היכרות
+סוטה
+פסימי
+מגפה
 חיית מחמד
 חיית מחמד collected
 חיית מחמד sacrifice
-
+בית מרקחת
 שלב
 שלב אחד
 שלב שלוש
 שלב שניים
-
-
-
-
+דוקטורט
+פיו
+פילוסופיה
+עוף החול
 
 phone קרא
 
 
 photo סיים
-
+עבר פוטושופ
 
 physical חסינות
-
+פיזיקה
 בחר
 בחר ו choose
 בחר lock
@@ -22789,19 +22789,19 @@ physical חסינות
 בחר למעלה ה דגל
 
 
-
+בחירות שלו
 חתיכה
 חתיכה של cake
 חתיכה של אשפה
 חתיכה של חרא
-
+לנקב
 חזיר
-
+פילאטיס
 pillar של כפור
-
-
+כרית
+טייס
 pinch אותי
-
+פינג
 ping הוא גבוה
 ping הוא נמוך
 
@@ -22809,19 +22809,19 @@ ping הוא נמוך
 ורוד
 
 piss כבוי
+עצבני לגמרי
+
+פיצה
 
 
-
-
-
-
+מקומות
 מגפה leech
 מגפה מכה
 
 
 plan נכשל
-
-
+מטוס נוסעים
+כוכב לכת
 
 שריון
 
@@ -22836,12 +22836,12 @@ platform לקפוץ
 לשחק טנק
 לשחק ה trump קלף
 לשחק2
-
+שיחק
 played דרך ה pressure
 שחקן
 שחקן של ה match
 שחקנים
-
+משחק עכשיו
 playing כולם יום
 
 playing מלוכלך
@@ -22850,11 +22850,11 @@ playing שלי alt
 playing כבוי meta
 playing ל improve
 playing ל ניצחון
-
-
-
-
-
+רשימת השמעה
+פלייאוף אחד
+משחק כעת
+פלייסטיישן
+נעים
 
 בבקשה
 בבקשה עזרה
@@ -22863,7 +22863,7 @@ playing ל ניצחון
 בבקשה2
 בבקשה3
 pleased ל meet אתה
-
+פשוטי העם
 
 plenty של זמן
 
@@ -22875,7 +22875,7 @@ plus שניים מפתח
 
 pm אותי
 pocket בחר
-
+שיר
 
 
 
@@ -22883,15 +22883,15 @@ pocket בחר
 נקודה של לא return
 ארס
 
-
-
-
+כלי מוט
+משטרה
+מנומס
 political חבורה
+פוליטיקה
 
-
-
+פוליאמורי
 שינוי צורה
-
+עני
 
 
 
@@ -22902,37 +22902,37 @@ pop חסינות
 
 
 popping ב משוך
-
-
+קשקוש
+פופולרי
 population הוא מת
 population הוא גבוה
 population הוא נמוך
 
-
+בשר חזיר
 port ל
 
 פורטל
 פורטל ל
 portals הם למעלה
-
-
-
-
-
-
-
+העברה
+פורטוגזית
+עמדה
+חיובי בגישה
+אפשרי
+אולי בהחלט
+פוסט
 post זה
 
 תפוח אדמה
-
+פוטנציאל
 קסם שתייה
 קסם שתייה דלוק משוך
 קסם
-
+שיקויים
 שקית
 pour אחד בחוץ
-
-
+עוני
+פאו
 כוח
 כוח אותו
 כוח infusion
@@ -22948,64 +22948,64 @@ pour אחד בחוץ
 
 practically טוב יותר
 
-
+תרגול
 practice makes מושלם
 practice יותר
 practice לרוץ
 
-
+להתפלל
 
 prayer של ריפוי
 prayer של mending
 
 
 
-
+טורף
 predict שלהם זוז
 
-
+להעדיף
 prefer לא ל
+הריון
+בהריון
 
-
-
-
-
-
-
+פרימיום
+הזמנה מוקדמת
+הכנה
+להכין
 prepare בשביל anything
 prepare בשביל ה הגרוע ביותר
-
-
+פריקוול
+מרשם
 presence של נפש
-
-
-
-
+נוכח
+מצגת
+נשיא
+ללחוץ
 
 press ה advantage
 press ה כפתור
 pretend אתה didnt רואה זה
-
+די
 pretty רע
 pretty טוב
 
-
-
+טרף
+מחיר
 
 כוהן
 כוהן מחלקה
 קדמוני elementalist
 
 
-
+פרימיטיבי
 
 נסיך
-
-
+נסיכה
+מנהל בית ספר
 prio דלוק מרפא
 prio דלוק טנק
 prior ל
-
+לתעדף
 prioritize קרב תחיה דלוק
 
 priority מטרה
@@ -23014,18 +23014,18 @@ priority מטרה
 
 pro שחקן
 
-
+כנראה מאוד
 
 
 
 proceed עם caution
-
-
-
-
+תהליך
+דחיינות
+דחיין
+מפיק
 
 מקצוע
-
+פרופסור
 
 progress לא perfection
 התקדמות
@@ -23033,29 +23033,29 @@ progress לא perfection
 התקדמות raiding
 התקדמות לרוץ
 התקדמות קבוצה
-
-
-
-
-
-
+פרויקט
+הבטחה
+קודם בדרגה
+קידום
+הוכחה
+כמו שצריך
 
 props ל אתה
 pros ו cons
-
+גיבור הסיפור
 הגן
 הגנה פלדין
 הגנה לוחם
-
-
+חלבון
+גאה
 proud של אתה
 
 
 provided זה
 
+לשוטט
 
-
-
+פסיכולוגיה
 pug לרוץ
 למשוך
 משוך גדול
@@ -23073,13 +23073,13 @@ pug לרוץ
 משיכה ב
 משיכה שלך weight
 
-
+להלום
 pumped למעלה
 punching מעל weight
 
-
-
-
+ענישה
+טהור
+כור המצרף
 
 purge ה חיזוק
 סגול
@@ -23088,7 +23088,7 @@ purge ה חיזוק
 דחוף ו משוך
 דחוף דרך
 דחוף דרך ה pain
-
+שכיבות סמיכה
 
 
 put למטה
@@ -23101,23 +23101,23 @@ put it מאחורי אתה
 
 puts things ב context
 puts things ב perspective
-
+שחקן נגד סביבה
 שחקן נגד שחקן
 שחקן נגד שחקן gaming
 שחקן נגד שחקן כוח
 
-
+רועד
 
 quality מעל quantity
-
+רבע
 quarter בריאות
-
+רבע גמר
 מלכה
 משימה
 משימה השלם
 משימה נכשל
 משימה giver
-
+ביצוע משימות
 
 
 משימות
@@ -23127,7 +23127,7 @@ quarter בריאות
 תור זמן
 תור פעמים
 queued בשביל שרת
-
+תורים
 
 quick ו מלוכלך
 quick שבור
@@ -23137,20 +23137,20 @@ quick שבור
 
 במהירות
 במהירות2
-
+שקט
 quit ה משחק
 quit ה משחק בשביל עכשיו
 למדי
 למדי קשה
-
-
+אשפה לחצים
+ארנב
 race שינוי
-
+קיצוני ברעיונות
 זעם
 זעם quit
 זעם quitting
 זעם2
-
+עזב בזעם
 משתולל
 משתולל scrub
 פשיטה
@@ -23175,48 +23175,48 @@ race שינוי
 פשיטה2
 גשם
 גשם של אש
-
-
-
+קשת בענן
+יורד גשם
+גשום
 raise אחד glass
 raise בעל ברית
 raise מת
 raise ב salary
 raise ה מת
-
+מגרפה
 
 rally דלוק אותי
-
+התכנסות
 rallying צעקה
 ram usage גבוה
 
 random שדה קרב
 
-
+טווח
 מטווח
 מטווח נזק
 דרגה
 דרגה למטה
 דרגה למעלה
-
+ראפ
 rapid אש
-
+ראפר
 נדיר
 נדיר רכב
-
+לעתים רחוקות
 
 rated שדה קרב
-
+דווקא
 rather לא
 דירוג
 
 ratio קשה
 
+קיבל יותר תגובות
+עורב שחור
 
-
-
-
-
+להגיב
+תגובה רגשית
 reaction זמן
 לקרוא
 לקרוא בין ה lines
@@ -23227,14 +23227,14 @@ reaction זמן
 לקרוא אותם
 לקרוא2
 לקרוא3
-
+קריאה
 
 מוכן
 מוכן בדיקה
 מוכן ל ללכת
 מוכן ל פשיטה
 מוכן מתי אתה הם
-
+אמיתי באמת
 real חיים stuff
 real דבר
 reality בדיקה
@@ -23244,11 +23244,11 @@ reality בדיקה
 באמת3
 ממלכה
 ממלכה דרגה
-
-
-
-
-
+סיבה אמיתית
+סביר
+לידה מחדש
+אתחול
+דחייה
 rebuilding ה גילד
 
 
@@ -23256,23 +23256,23 @@ rebuilding ה גילד
 
 
 
-
-
-
-
-
-
+הפסקה בבית ספר
+מיתון
+מתכון
+פזיז
+להתחבר מחדש
+מתחבר מחדש
 רשומה
+הקלטה
 
-
-
-
+להחלים
+החלמה
 גיוס
 
 recruiting בשביל גילד
 recruiting שחקנים
-
-
+גיוס עובדים
+להתאושש
 
 אדום
 אדום aka
@@ -23280,59 +23280,59 @@ recruiting שחקנים
 
 
 
+סליל
 
-
-
+לחשל מחדש
 reforming ה קבוצה
 
+רענן
+החזר כספי
+לסרב
 
+מתחדש
 
-
-
-
-
-
-
+להתארגן מחדש
+צמיחה מחדש
 reinvite אותי
 
 הושמד
 
+מזדהה
 
+קרוב משפחה
 
-
-
-
+להירגע
 relax ו לשחק
 
 relaxed משחק
-
+מרגיע
 שחרר
 שחרר ו לרוץ
 שחרר ו לרוץ אחורה
 releasing רוח
-
-
-
-
-
-
-
-
+רלוונטי
+אמין
+הוקל לי
+להתחבר שוב
+מתחבר שוב
+מסתייג
+גרסה מחודשת
+לזכור
 remember ל
 remember מתי
-
-
+נזכר
+זוכר
 remind אותי מאוחר יותר
 reminds אותי של
 remorseless חורף
-
+שלט רחוק
 
 removed מ גילד
-
-
+לקרוע לגזרים
+לחדש
 renewable אנרגיה
 
-
+שכירות
 rent שחרר
 
 לתקן
@@ -23343,24 +23343,24 @@ rent שחרר
 תקן3
 
 repairs כאן
-
-
+להחליף
+תשובה
 דיווח
 דיווח אותו
 דיווח paper
 
 repositioning בוס
-
-
-
+מוניטין
+לדרוש
+דרישה
 requirements ל הצטרף
 rerolled ל
-
+יוצר דמות מחדש
 תחיה
 תחיה אותי
 תחיה אותי בבקשה
-
-
+מחקר
+הזמנת מקום
 
 איפוס
 איפוס it
@@ -23370,47 +23370,47 @@ rerolled ל
 איפוס ה מפגש
 איפוס ה להילחם
 איפוס2
+מאפס
 
-
-
+להתנגד
 
 resolve ה conflict
 התחדשות
+נולד מחדש
+שינוי התמחות
+משנה התמחות
 
-
-
-
-
-
-
-
-
-
-
-
+להשיב
+אחראי
+החייאה
+מנוחה
+אתחול מחדש
+מאתחל מחדש
+מסעדה
+נח
 resto דרואיד
 resto שמאן
 
 restock דלוק אוכל
-
+תוצאה סופית
 
 לתחיה
 תחייה אותי
 תחייה
 
 
-
+פרישה
 
 retribution פלדין
-
+לחזור
 
 return ה דגל
 
 returned ל ה משחק
 returning שחקן
-
-
-
+ציוץ מחדש
+נקמה
+נערץ מאוד
 revered עם
 
 reviewing זה נגב
@@ -23426,9 +23426,9 @@ rezzing ב order
 
 
 
-
+מגוחך
 רכיבה
-
+מכור
 ימין
 ימין מאחורי אתה
 ימין beside אתה
@@ -23440,15 +23440,15 @@ rezzing ב order
 ימין צד
 ימין turn
 ימין2
-
+כפור לבן
 טבעת
-
+נוח על משכבו
 rip כבוי
 rip ה bandaid כבוי
-
+זרם הפוך
 rise ו נפילה
 rising שמש לבעוט
-
+מסוכן מעט
 נהר
 
 
@@ -23460,30 +23460,30 @@ rng hates אותי
 כביש trip
 כביש2
 גלימה
-
+רובוטים
 סלע
 סלע music
 
-
+רוג'ר
 
 roger זה
 נוכל
 נוכל מחלקה
-
+תפקיד
 
 rolling דלוק ה floor
 
 
-
+חדר
 עיגון
 שורש it
 שורש ה adds
-
+מושרש
 
 
 roster בוס
 
-
+לסובב
 
 
 
@@ -23501,10 +23501,10 @@ rotating בחוץ
 
 
 
+משחק תפקידים
 
-
-
-
+אודם
+גס רוח
 חורבות
 
 rules הם rules
@@ -23533,7 +23533,7 @@ rumor יש it
 runic שחיתות
 
 runic כוח
-
+ריצה
 running ב 144 fps
 running ב 60 fps
 running it דלוק multiple characters
@@ -23541,12 +23541,12 @@ running מאוחר
 running בחוץ של זמן
 running ל ה גוף
 runny אף
-
-
+רץ תמיד
+קרע
 rushing jade רוח
 rushing ל מרבי רמה
-
-
+רוסיה
+רוסית
 rusty היום
 
 
@@ -23556,7 +23556,7 @@ rusty היום
 קדוש מגן
 עצוב
 עצוב2
-
+אוכף
 
 
 
@@ -23565,16 +23565,16 @@ safe עכשיו
 safe משוך
 safety ב numbers
 
-
-
-
-
+אמר
+סלט
+משכורת
+מכירה
 מלח
-
+ממורמר קצת
 salty שחקן
 
-
-
+ברכות שלום
+הצדעה
 
 אותו
 אותו כ תמיד
@@ -23586,21 +23586,21 @@ salty שחקן
 אותו מופע כ אתה
 אותו ישן
 אותו strat כ לפני
-
+סנקציה
 חול
+מסתיר יכולות
+ארגז חול
+כריך
+אופטימי מאוד
 
 
+לשד
+
+ספיר
+ישב
 
 
-
-
-
-
-
-
-
-
-
+שבת
 פרא defense
 פרא שאגה
 להציל
@@ -23616,7 +23616,7 @@ saved ל ה פשיטה
 saving התקררות
 saving למעלה בשביל pc
 
-
+ראה
 saw זה בא
 לומר
 לומר היי
@@ -23624,21 +23624,21 @@ saw זה בא
 לומר משהו
 לומר זה שוב
 לומר2
-
+אמירה
 
 says ב google translate
 
 
-
+שערורייתי לגמרי
 
 מפוחד
-
+ארגמני
 
 scatter ירייה
-
-
-
-
+תרחיש
+סצנה
+לוח זמנים
+מלגה
 
 בית ספר
 בית ספר band
@@ -23646,22 +23646,22 @@ scatter ירייה
 בית ספר trip
 בית ספר שנה
 sci-fi ספר
-
-
-
-
+מדע
+לחרוך
+ניקוד
+עקרב
 scourge מכה
-
+צורח
 
 
 מסך
 מסךירייה
-
-
-
+סופר סת"ם
+משחק אימון
+תסריט
 מגילה
-
-
+מגילות
+מתחיל עלוב
 
 ים
 
@@ -23670,9 +23670,9 @@ seal של righteousness
 seal של truth
 
 
+מחפש
 
-
-
+עונה
 
 
 שני
@@ -23688,7 +23688,7 @@ seal של truth
 שני זמן
 שני רוח
 שני2
-
+משני
 
 secret נשק
 secrets של ה empire
@@ -23704,45 +23704,45 @@ secrets של ה empire
 רואה אתה מחר
 רואה2
 
-
+רואה עכשיו
 seeing ה גדול picture
 
-
+נראה כבר
 seen זה work לפני
 
-
+רותח מכעס
 seize ה רגע
-
+לבחור
 עצמי employed
 עצמי-conscious
-
+סלפי
 למכור
 למכור price
 למכור2
 מוכר
 מוכר דלוק מכירה פומבית
 מוכר runs
-
-
-
+סמסטר
+חצי גמר
+לשלוח
 send עזרה
 send אותי אחד הודעה
 send אותי אחד ללחוש
 
 
 
+שולח עכשיו
 
 
+שולח
+בכיר
+רגיש
 
-
-
-
-
-
+נשלח
 sent ל ה צל ממלכה
-
-
-
+סרט המשך
+סדרה
+רציני
 
 נחש sting
 
@@ -23761,9 +23761,9 @@ servers למטה
 
 
 שבעה
-
-
-
+שבע עשרה
+שביעי
+שבעים
 seventy חמש אחוז
 
 
@@ -23789,18 +23789,18 @@ sha של violence
 צלצורה
 צלזעם
 צלירח valley
-
+צעד צל
 
 shall אנחנו
-
+רדוד
 שמאן
 שמאן מחלקה
+בושה
+חסר בושה
 
-
-
-
+לשתף
 share זה
-
+כריש
 
 חד
 shattrath עיר
@@ -23820,20 +23820,20 @@ shattrath עיר
 מגן קיר
 מגן2
 מבריק
-
+ספינה
 חולצה
 חרא
 חרא happens
-
+מחורבן
 הלם
 
-
+מזעזע
 הלםגל
-
+נעליים
 
 ירה
 
-
+קניות
 
 קצר
 קצר distance
@@ -23850,7 +23850,7 @@ shortcut ל success
 צריך אנחנו keep הולך
 צריך אנחנו לקחת אחד שבור
 צריך אנחנו נסה שוב
-
+כתף
 כתפיות
 
 
@@ -23858,14 +23858,14 @@ shortcut ל success
 הצג
 הצג למעלה דלוק זמן
 הצג2
+הראה
 
-
-
+לגרוס
 shrine של שבעה stars
 shrine של שניים moons
-
+להתכווץ
 shroud של concealment
-
+משיכת כתפיים
 shuriken זרוק
 shut ה חזית door
 shut ה זיין למעלה
@@ -23877,11 +23877,11 @@ shut שלך פה
 צד משימה
 צד2
 siege של orgrimmar
+אנחה
+סיורים
+סיגמה
 
-
-
-
-
+סימן
 sign למעלה
 sign למעלה בשביל פשיטה
 אות
@@ -23890,9 +23890,9 @@ significantly טוב יותר
 significantly גרוע יותר
 דממה
 השתקה אותו
-
+הושתק
 silencing ירייה
-
+דומם
 
 כסף
 כסף color
@@ -23907,44 +23907,44 @@ silverpine יער
 
 sim עצמך
 
+סימולטור
+דומה
 
+חנפן
+מתחנף
 
-
-
-
-
-
+בו זמנית
 מאז
 מאז classic
 מאז ה beginning
 מאז vanilla
 
-
-
-
+לשיר
+זמר
+שחקן יחיד
 sinister מכה
+אחותי
 
 
 
 
-
-
+לשבת
 sit למטה
-
-
+יושב
+יושב עכשיו
 sitting בחוץ
 
-
+כפיפות בטן
 שישה
+שש עשרה
+שישי
+שישים
+גודל
 
-
-
-
-
-
+סקייטבורד
 שלד
-
-
+מפוקפק לגמרי
+סקי
 כישור
 כישור ceiling
 כישור diff
@@ -23953,13 +23953,13 @@ sitting בחוץ
 כישור issue כ תמיד
 כישור issue בשביל real
 כישור issue כן
-
+מיומן מאוד
 מיומנויות
 עור
-
+פושט עורות
 הפשטת עור
 
-
+לדלג
 skip הכול
 skip אם possible
 skip ה זבל
@@ -23978,16 +23978,16 @@ skip זבל כאן
 לישון הוא בשביל ה חלש
 לישון באר
 לישון מתי youre מת
+ישן עכשיו
 
-
-
+ישנתי
 slept באר
 slice ו dice
 slide לתוך dms
 slide לתוך שלי dms
 slightly טוב יותר
 slightly גרוע יותר
-
+דק
 slipped שלי נפש
 
 האטה
@@ -24000,8 +24000,8 @@ slipped שלי נפש
 האטה it
 האטה2
 האטה3
-
-
+הואט
+איטי יותר
 לאט לאט
 לאט לאט2
 
@@ -24009,14 +24009,14 @@ slipped שלי נפש
 קטן מוח
 קטן details
 קטן עולם
-
+קטן יותר
 
 smart תחת
 
 ניפוץ
-
-
-
+מניד ראש
+חיוך
+להכות בזעם
 עשן
 עשן פצצה
 עשן שבור
@@ -24024,21 +24024,21 @@ smart תחת
 smooth מוח
 smooth לרוץ
 
-
-
+שחקן מתחפש
+חטיף
 נחש
 נחש מלכודת
 snap בחוץ של it
-
-
-
-
+לכוד בפח
+נחטף
+עיטוש
+שנורקלינג
 שלג
-
-
-
-
-
+כדור שלג
+מתגלגל ככדור שלג
+סנובורד
+יורד שלג
+מושלג
 אז
 אז ו אז
 אז anyway
@@ -24065,21 +24065,21 @@ snap בחוץ של it
 soak או למות
 soak ה puddle
 soaking ה mechanic
-
+כדורגל אירופי
 social גילד
 social דרגה
-
+סוציולוגיה
 
 socket ה אבני חן
-
-
-
+משובץ
+סודה
+רך
 soft נגד
 
 solar קרן
 solar אנרגיה
 
-
+נמכר
 sold בחוץ
 חייל
 מוצק
@@ -24088,7 +24088,7 @@ solo לשאת
 כמה
 כמה של ה זמן
 כמהגוף
-
+איכשהו
 somehow even גרוע יותר
 
 someone ב ה door
@@ -24100,7 +24100,7 @@ someone תחיה אותי
 לפעמים
 לפעמים2
 כמהאיפה
-
+בן
 בן כלבה
 son של זונה
 
@@ -24109,7 +24109,7 @@ son של זונה
 בקרוב2
 sooner או מאוחר יותר
 
-
+תלמיד שנה ב'
 sore מפסיד
 
 סליחה
@@ -24135,47 +24135,47 @@ sounds נהדר
 
 sounds like אחד plan
 
-
+חמוץ
 source בבקשה
 דרום
 דרום צד
-
-
-
+מזכרת
+חלל
+ספרד
 spam ה שיחה
-
+ספרדית
 
 לדבר
 לדבר french
 לדבר spanish
 לדבר2
 לדבר3
-
+רמקול
 
 speaking מ ניסיון
 speaking של איזה
 speaking של איזה phrase
-
+מדבר כעת
 חנית
 
 spec דרגה
+מיוחד
 
 
-
-
-
-
+במיוחד ובפירוש
+מרהיב
+פעור פה
 מהירות
 מהירות של אור
 מהירות למעלה
-
+ספידראן
 לחש
 לחש זירוז
 לחש כוח
 לחש השתקפות
 לחשים
-
-
+להוציא כסף
+חריף
 עכביש
 spill ה beans
 spinning crane לבעוט
@@ -24187,18 +24187,18 @@ spinning crane לבעוט
 רוח shell
 רוח נתון
 רוח אבן
-
-
+מרושע
+שפריץ
 
 split דחוף
 split לרוץ
-
+ספוילר
 spoiler התראה
+דיבר
 
-
-
-
-
+כף
+ספורט
+ענפי ספורט
 sports קבוצה
 spot דלוק
 
@@ -24206,16 +24206,16 @@ spot דלוק
 spread בשביל היחלשות
 spread מ ה קבוצה
 spread בחוץ
-
-
+אביב
+ספרינט
 
 כיתה
-
+ריבוע
 square סימון
 square למעלה
+סקוואטים
 
-
-
+לדקור
 stab ב ה אחורה
 
 ערימה
@@ -24225,10 +24225,10 @@ stab ב ה אחורה
 ערימה למעלה
 שרביט
 שלב
-
+מדרגות
 סיבולת
-
-
+דהרה המונית
+מעריץ מושבע
 עמידה
 עמידה מאחורי ה בוס
 עמידה ב ה קרן
@@ -24237,9 +24237,9 @@ stab ב ה אחורה
 עמידה דלוק סמן
 עמידה דלוק ה רון
 עמידה דלוק ה x
-
-
-
+כוננות
+עומד
+עומד שם
 כוכב
 כוכב סימון
 כוכב שחקן
@@ -24258,12 +24258,12 @@ stab ב ה אחורה
 starting מעל
 starting ה פשיטה
 
-
+סטארט-אפ
 נתון
 נתון priority
 נתון weights
 statistically טוב יותר
-
+סטטוס
 הישאר
 הישאר אחורה
 הישאר רגוע
@@ -24283,8 +24283,8 @@ statistically טוב יותר
 הישאר2
 הישאר3
 
-
-
+נשאר תמיד
+יציב
 steady ירייה
 steal someone's רעם
 הסתרה
@@ -24295,8 +24295,8 @@ step על ידי step
 step בחוץ של quakes
 
 step דרך פורטל
-
-
+סטריאוטיפ
+סתום ת'פה
 stick אחד fork ב אותו
 stick ל ה plan
 עדיין
@@ -24309,15 +24309,15 @@ stick ל ה plan
 עדיין warming למעלה
 עדיין2
 
-
-
+בטן
+כאב בטן
 רמיסה
-
+רקיעה
 אבן
 אבן שומר
 אבן2
 
-
+עמד
 לעצור
 עצור ו ללכת
 עצור bitching
@@ -24339,21 +24339,21 @@ stick ל ה plan
 עצור2
 עצור3
 
-
-
-
+עוצר עכשיו
+עוצר
+חנות
 store רכב
 store חיית מחמד
 סערה
 סערה ברק
 סערה peaks
-
+מסתער
 stormlash טוטם
 
 סערהמכה
 סערהרוח
 stormwind עיר
-
+סוער
 
 story של שלי חיים
 straight קדימה
@@ -24362,60 +24362,60 @@ strand של ה ancients
 
 
 
+באופן מוזר
 
 
-
-
-
+לחנוק עד מוות
+אסטרטגיה
 strategy שינוי
 strategy משחק
+תות
 
+סטרימר
+סטרימינג
 
-
-
-
-
+רחוב
 כוח
 כוח ב numbers
 
 stressed בחוץ
-
-
+מתיחות
+קפדן
 strictly טוב יותר
 מכה
 מכה while ה ברזל הוא חם
-
+שבץ
 חזק
 חזק ב כולם stages
 חזק מוקדם
 חזק מאוחר
 חזק2
+חזק יותר
+
+בתוקף
 
 
-
-
-
-
+עקשן גמור
 stuck ב traffic
-
+סטודנט
 study קבוצה
-
+לומד עכשיו
 studying כולם לילה
 
 הלם
 הלם אותו
 הלם it
 מוהלם
+מטופש
 
 
-
-
+סגנון
 
 sub זמן
 
 subjectively טוב יותר
 
-
+מנוי
 subscription פעיל
 
 subsequent ל
@@ -24425,19 +24425,19 @@ substitute שחקן
 subtlety נוכל
 
 
-
-
+מוצלח
+כזה
 such כ
 such הוא חיים
-
+גרוע לגמרי
 suck שלי זין
-
-
-
+פתאומי
+פתאום
+סוכר
 suggestion בשביל ה קבוצה
 
 suit עצמך
-
+מזוודה
 
 קיץ
 קיץ בית ספר
@@ -24458,34 +24458,34 @@ suit עצמך
 זימון שחקנים
 זימון אבן
 שמש
-
+יום ראשון
 sunder שריון
 
-
-
-
-
+שמשי
+זריחה
+שקיעה
+מה קורה
 super קל
-
+מעולה
 עליון
-
+סופרמרקט
 
 supply ו demand
 תמיכה
 תמיכה role
 תמיכה שלך קבוצה
 תמיכה2
-
+כביכול
 בטוח
 בטוח thing
+משטח
+גלישה
 
-
-
-
+הפתעה
 surprise חבורה
 
-
-
+מפתיע
+באופן מפתיע
 surprisingly מספיק
 surprisingly טוב
 surprisingly קשה
@@ -24494,9 +24494,9 @@ survival משחק
 survival צייד
 
 survival של ה fittest
+חשוד לי
 
-
-
+קיימות
 
 sustained נזק
 
@@ -24504,36 +24504,36 @@ swamp של sorrows
 
 
 swap מטרות
-
-
-
-
+זיעה
+מזיע
+טרייהארד מזיע
+מיוזע
 sweaty משחק
-
+מתוק
 sweet ו sour
 
 
-
-
+מהיר וזריז
+ריפוי מהיר
 שחה
+שחייה
 
 
-
-
+מתג
 switch מטרה
 switch ל
 
 
 חרב
 חרב ו מגן
-
-
+סינרגיה
+מערכת
 
 גלימה
-
-
-
-
+שולחן
+טאבלט
+טקטיקה
+חייט
 תפירה
 לקחת
 לקחת אחד hike
@@ -24559,9 +24559,9 @@ switch ל
 לקחת שלך זמן
 לקחת2
 לקחת3
-
-
-
+נלקח
+לוקח
+לקיחה
 taking אחד bio
 taking אחד שבור
 taking אחד שבור מ משחק
@@ -24584,16 +24584,16 @@ taking ה shortcut
 דבר it בחוץ
 דבר חרא
 דבר ל כל אחר
-
-
+דיברנו
+מדבר עכשיו
 talking חרא
-
+מדבר הרבה
 talks חרא
 
 tame חיה
+שזוף
 
-
-
+משיק
 טנק
 טנק buster
 טנק התקררות
@@ -24619,7 +24619,7 @@ tanking ה בוס כאן
 מטרה שינוי
 מטרה למטה
 מטרה ה בוס
-
+טעים מאוד
 
 התגרות
 התגרות ב שלוש
@@ -24631,26 +24631,26 @@ tanking ה בוס כאן
 taunting עכשיו
 טאורן
 
-
-
-
-
+מס
+מונית
+בהגינות
+בכנות לגמרי
 תה
-
-
-
+ללמד
+מורה
+טורקיז כהה
 קבוצה
 קבוצה comp
 קבוצה שחקן
 קבוצה synergy
 קבוצה2
-
+חבר לקבוצה
 teamwork makes ה חלום work
 tears של laughter
-
-
+טכני
+טכנית
 technically טוב יותר
-
+טכניקה
 
 שיניים
 
@@ -24660,15 +24660,15 @@ tell אותי
 tell אותי על it
 
 
-
-
+מספר ש
+טמפרטורה
 
 
 
 מקדש
 מקדש של kotmogu
 מקדש של ה jade נחש
-
+זמני
 עשרה
 עשרה cap
 עשרה ארבע
@@ -24680,10 +24680,10 @@ tell אותי על it
 עשרה stacks
 עשרה אלף איש
 עשרה פעמים stronger
-
-
-
-
+טניס
+מתוח
+אוהל
+עשירי
 terokkar יער
 terrace של endless spring
 נורא
@@ -24691,7 +24691,7 @@ terrace של endless spring
 נורא קבוצה
 נורא idea
 נורא לישון
-
+נהדר ביותר
 מבחן
 מבחן לרוץ
 
@@ -24704,7 +24704,7 @@ text הודעה
 thank אתה בשביל playing
 thank אתה אז הרבה
 thank אתה מאוד הרבה
-
+אסיר תודה מאוד
 תודה
 תודה אחד bunch
 תודה אחד lot
@@ -24721,7 +24721,7 @@ thank אתה מאוד הרבה
 תודה בשביל ה tip
 תודה2
 תודה3
-
+חג ההודיה
 זה
 זה הם
 זה couldn't יש
@@ -24873,7 +24873,7 @@ thats הולך ב שלי compilation
 שלהם
 
 אותם
-
+את עצמם
 אז
 אז2
 theoretically טוב יותר
@@ -24893,9 +24893,9 @@ theoretically טוב יותר
 שם ya ללכת
 שם אתה ללכת
 שם2
-
+לפיכך
 אלה
-
+תזה
 הם
 הם הם
 הם הם בא
@@ -24930,10 +24930,10 @@ theoretically טוב יותר
 הם היו
 הם יהיה
 הם לכתוב
-
+עבה
 thick ו thin
 
-
+דק מאוד
 
 
 
@@ -24947,13 +24947,13 @@ things happen בשביל אחד reason
 חושב outside ה קופסה
 חושב2
 חושב3
-
+חושב עכשיו
 thinking דלוק שלך רגליים
 
 שלישי
-
-
-
+צמא
+שלוש עשרה
+שלושים
 thirty דקה תור
 
 
@@ -24987,15 +24987,15 @@ thirty דקה תור
 זה יהיה work
 אלו
 אלו היו ה ימים
-
+אף על פי
 
 
 thoughts ו prayers
 אלף
 אלף needles
 thousands של שעות
-
-
+להלקות
+שרשור
 איום
 שלוש
 שלוש שעה פשיטה
@@ -25007,7 +25007,7 @@ thousands של שעות
 threw ה משחק
 
 thrill של ה hunt
-
+מותחן
 
 throne של רעם
 דרך
@@ -25018,7 +25018,7 @@ throne של רעם
 זריקה
 זריקה אחד cauldron
 זריקה ה משחק
-
+אגודל
 רעם
 רעם bluff
 רעם clap
@@ -25027,9 +25027,9 @@ throne של רעם
 
 
 רעםסערה
-
-
-
+יום חמישי
+ובכך
+כרטיס
 tied ה רשומה
 tier חתיכה
 נמר
@@ -25037,8 +25037,8 @@ tier חתיכה
 tiger's זעם
 
 tight הכעס
-
-
+טילט
+בטילט
 
 
 זמן
@@ -25061,7 +25061,7 @@ timed לרוץ
 פעמים יש changed
 timing היה כבוי
 
-
+זעיר
 
 עייף
 עייף כ גיהינום
@@ -25114,24 +25114,24 @@ titan רוןאבן
 ל שלך שמאל
 ל שלך ימין
 ל2
-
-
+טוסט
+קלוי
 היום
-
+ביחד
 together אנחנו can
 אסימון
 אסימון price
-
-
+טוקיו
+סיפר
 told אתה אז
-
+עגבנייה
 מחר
 מחר הוא ruined
 מחר בוקר
 מחר לעולם לא comes
-
+לשון
 tongue ב cheek
-
+הלילה
 גם
 גם רע
 גם cheap
@@ -25149,9 +25149,9 @@ tongue ב cheek
 גם הרבה
 גם הרבה איום
 גם soft בשביל זה משחק
-
+לקח
 took ארוך מספיק
-
+כלי
 שן
 שן ו nail
 עליון
@@ -25163,11 +25163,11 @@ took ארוך מספיק
 עליון tier
 עליון twenty
 
-
+טורנדו
 
 
 total נוב
-
+לגמרי לגמרי
 
 
 totally שלי fault
@@ -25183,11 +25183,11 @@ totally ימין
 מגע של karma
 
 
-
+קשוח מאוד
 tough קרא
 tough פעמים
-
-
+תיירות
+תייר
 
 tourist מלכודת
 טורניר
@@ -25202,7 +25202,7 @@ tourist מלכודת
 רעיל שיחה
 רעיל שחקן
 רעיל vibes
-
+צעצוע
 
 
 מסחר
@@ -25210,25 +25210,25 @@ tourist מלכודת
 מסחר שיחה
 מסחר אותי ה פריט
 
+מסורתי
+תנועה בכביש
 
-
-
-
+טריילר
 להתאמן
 להתאמן station
+מאמן אישי
 
-
-
-
+הרגעה
+שלווה
 tranquilizing ירייה
 
 
-
-
+לתרגם
+תורגם
 
 שינוי מראה
-
-
+שינה מראה
+שקוף
 מלכודת
 מלכודת it
 זבל
@@ -25236,7 +25236,7 @@ tranquilizing ירייה
 זבל שחקן
 זבל דבר
 זבל tier
-
+לטייל
 travel צורה
 אוצר
 
@@ -25248,7 +25248,7 @@ travel צורה
 ניסיון period
 triangle סימון
 tricks של ה מסחר
-
+ערמומי
 
 tried ו tested
 tried ו true
@@ -25257,21 +25257,21 @@ tried זה already
 הפעל
 
 
-
+שליש הריון
 תכשיט
-
-
+טיול
+משולש
 triple ה נזק
 טרול
-
+טרולינג
 
 
 
 true ו false
 
-
+באמת ובתמים
 trump קלף
-
+אמון
 trust אותי
 trust אותי bro
 trust אותי דלוק זה
@@ -25280,21 +25280,21 @@ trust ה process
 trust ה process phrase
 trust ה טנק
 trust שלך instincts
-
-
+אמין לגמרי
+אמת
 truth להיות told
-
+למען האמת
 נסה
 נסה שוב
 נסה זה
 נסה זה strat
 נסה2
+מתאמץ מדי
+מתאמץ יותר מדי
+מנסה עכשיו
+צונאמי
 
-
-
-
-
-
+יום שלישי
 
 turn רשע
 turn ב
@@ -25304,28 +25304,28 @@ turn it למעלה
 turn שמאל
 turn ימין
 turn ה בוס
-
+הסתובב
 turning למטה graphics
 turning נקודה
-
+תורות
 turns בחוץ
-
-
-
+טורקיז
+צב
+מורה פרטי
 tv הצג
-
-
+שתים עשרה
+עשרים
 twenty חמש איש
 twenty חמש אחוז
 
-
+פעמיים
 twice כ מהיר
 
 
-
-
+טווינק
+העצמת דמות נמוכה
 twist ו turn
-
+טוויץ'
 שניים
 שניים שעה פשיטה
 שניים אני
@@ -25338,38 +25338,38 @@ twist ו turn
 שניים thirds
 שניים-handed
 תודה
-
+להקליד
 type ב שיחה
-
-
-
-
+טייפון
+טיפוסי
+מקליד
+שגיאת הקלדה
 tyrannical שבוע
 
 
-
+מכוער
 
 ממשק
+בריטניה
+אוקראינה
 
 
+אמ
 
 
+לא מקובל
 
 
+לא מאוזן
+בלתי נסבל
+בלתי יאומן
+בלתי ניתן לסחיבה
+לא בטוח
 
-
-
-
-
-
-
-
-
-
-
-
+דוד
+לא נוח
 לא נפוץ
-
+לא שגרתי
 מת חי
 undeniably טוב יותר
 undeniably גרוע יותר
@@ -25381,82 +25381,82 @@ undeniably גרוע יותר
 תחת ה weather
 תחת אלה circumstances
 תחתעיר
-
-
-
-
+לתמחר נמוך
+לא מוערך מספיק
+חלש מדי
+מוערך פחות מדי
 תחתעמידה
 תחתעמידה2
-
-
+מבין
+הובן
 understood ה assignment
 
 
-
+לא צפוי
 unexpectedly רע
-
+לא הוגן
 
 unflag אותי
-
-
-
-
-
-
+הוסר ממעקב
+בלתי נסלח לגמרי
+מצער
+לצערי
+הוסר מחברים
+לא ידידותי
 טמא הילה
 טמא כימשון
 טמא dk
 טמא טירוף
 טמא רון
-
-
-
-
+חד קרן
+להסיר התקנה
+מסיר התקנה
+ייחודי
 
 united אנחנו עמידה
-
+יקום
 unleashed זעם
-
-
-
-
+אלא אם כן
+לא סביר
+לרוע המזל
+חסר מזל
 unlucky הפל
-
+לבטל השתקה
 unmute עצמך
+ההשתקה בוטלה
+
+חסר תקדים
+בלתי צפוי
+לא הגיוני בכלל
+לא בטוח לשימוש
+לא נשמר
 
 
-
-
-
-
-
-
-
-
+בלתי ניתן לעצירה
 עד
 עד הבא זמן
-
+יוצא דופן במקצת
 למעלה
 למעלה ב ה אוויר
 למעלה ל אתה
 
 update ה משחק
-
+מעדכן
 
 לשדרג
 שדרוג it
-
+שודרג
 upgraded פריט
-
-
-
+התעלות רוח
+העלאה
+מעלה עכשיו
 upper מחלקה
 ups ו downs
 
 
 
 אותנו
-
+ארה"ב
 להשתמש
 השתמש אחד בריאות קסם שתייה
 השתמש אחד pot
@@ -25480,10 +25480,10 @@ ups ו downs
 השתמש2
 בשימוש ל
 בשימוש ל להיות טוב יותר
-
-
+שימושי
+חסר תועלת
 useless חבר
-
+שם משתמש
 using התקררות
 using קסם שתייה
 
@@ -25492,9 +25492,9 @@ using קסם שתייה
 utter כישלון
 utter מטומטם
 
+חופשה
 
-
-
+מעורפל
 vale של נצחי blossoms
 valid נקודה
 
@@ -25505,21 +25505,21 @@ valuable חבר
 vampiric דם
 
 vampiric מגע
-
-
+להיעלם לגמרי
+שונות
 vault של archavon
-
-
-
-
+טבעוני
+ירק
+צמחוני
+נקמת דם
 מוכר
 מוכר nearby
 מוכר reagents
 מוכר2
-
+מאומת
 גמישות
-
-
+בית בשיר
+גרסה
 מאוד
 מאוד rewarding
 מאוד בקרוב
@@ -25533,50 +25533,50 @@ veteran שחקן
 veteran שחקנים
 veteran דרגה
 
-
+וייב
 vibe בדיקה
-
+נהנה מהוייב
 ניצחון
 ניצחון הסתערות
-
+וידאו
 video משחק
 
 כפר
+נבל
 
 
 
+בתול
 
+וירוס
+ויזה
+נראות
+חיוני מאוד
+ויטמינים
+חי וצבעוני
 
-
-
-
-
-
-
-
-
-
+וודקה
 
 voice שיחה
 voice ל text
 ריק
 ריק shift
-
-
-
-
-
+הנה
+געשי
+הר געש
+כדורעף
+עוצמת שמע
 volume למטה
 volume למעלה
-
+מקיא
 
 vote לבעוט
 
+פגיע
 
 
 
-
-
+עגלה
 לחכות
 המתן ו רואה
 המתן ב כניסה
@@ -25590,25 +25590,25 @@ vote לבעוט
 המתן ל שחרר
 המתן2
 המתן3
-
-
-
-
+חיכה
+מחכה
+מחכה תמיד
+להתעורר
 wake למעלה
 הלך
 הלך דרך
 הלך2
 
 קיר
-
+ראייה דרך קירות
 שרביט קסמים
 
 רוצה
 רוצה אוכל
 רוצה2
 רוצה3
-
-
+רצה
+רוצה עכשיו
 
 מלחמה
 מלחמה ו שלום
@@ -25631,7 +25631,7 @@ warming למעלה
 היה רק אתמול
 היה לא
 היה מלחמה
-
+לשטוף
 washed למעלה
 waste של כסף
 waste של space
@@ -25639,7 +25639,7 @@ waste של זמן
 
 
 wasted years דלוק זה משחק
-
+לצפות ב
 watch אחד guide
 watch אחד movie
 watch בשביל חומרי נפץ
@@ -25755,32 +25755,32 @@ we're מאוחר
 we're דלוק אש
 חלש
 
-
+חלש יותר
 חולשה
-
+עושר
 נשק
 נשק נזק
 נשק2
 weapons קר
 weapons שחרר
 weapons חם
-
+ללבוש
 wear ו tear
+מזג אוויר
+חתונה
 
-
-
-
-
+יום רביעי
+ויבו
 שבוע
 שבוע2
-
+שבועי
 weekly בוס
 weekly משימה
-
-
-
-
-
+שבועות
+משקל
+הרמת משקולות
+משונה
+באופן משונה
 ברוך הבא
 ברוך הבא אחורה
 ברוך הבא2
@@ -25803,11 +25803,11 @@ went ההורד
 מערב צד
 
 מערבליפול
+רטוב
 
 
-
-
-
+לווייתן
+באם!
 מה
 מה אחד clown
 מה אחד clutch
@@ -25917,14 +25917,14 @@ what's שלך ilvl
 what's שלך פריט רמה
 what's שלך שם
 what's שלך opinion
-
+מה שלא יהיה
 
 whatever אתה decide
 whatever אתה לומר
 
 whats למעלה
-
-
+גלגל
+צפצופים בנשימה
 מתי
 מתי כולם הוא said ו גמור
 מתי הם אתה בא
@@ -25958,18 +25958,18 @@ whenever אני can
 איפה ל
 איפה היה אני
 איפה היו אנחנו
-
+בעוד ש
 wheres ה proof
-
+וואו איזה הקלה
 איזה
 איזה direction
 איזה אחד
 איזה דרך
-
+בזמן ש
 while אנחנו הם דלוק ה subject
 
-
-
+מערבולת
+וויסקי
 ללחוש
 לבן
 לבן דגל
@@ -25994,14 +25994,14 @@ while אנחנו הם דלוק ה subject
 מי would יש thought
 
 who's דלוק ה הוסף
-
-
+שלם לגמרי
+מחמם לב
 wholesome שיחה
 
-
-
+את מי
+ווש
 זונה
-
+של מי
 למה
 למה am אני עדיין awake
 למה הם אתה כאן
@@ -26015,14 +26015,14 @@ wholesome שיחה
 למה2
 
 
-
-
+וויי-פיי
+קיבלתי ואבצע
 פראי animal
 פראי מטען
 פראי growth
 פראי mushroom
-
-
+שריפת יער
+חיות בר
 יהיה
 יהיה להיות
 יהיה יש
@@ -26038,23 +26038,23 @@ wholesome שיחה
 רוח אנרגיה
 רוח lord
 רוח shear
-
+חלון
 windwalk טוטם
 windwalker נזיר
-
+סוער ברוח
 
 כנף it
-
-
-
-
+קריצה
+מנצח
+מנצח עכשיו
+ניצחונות
 חורף
 
 
 נגב
 נגב it
 נגב it למעלה
-
+נמחקה הקבוצה
 wiped ב ה אחרון שני
 wiped ב ה final שלב
 
@@ -26062,14 +26062,14 @@ wiped ב ה final שלב
 
 
 
-
+משאלה
 wish אותי luck
 wish יותר people played זה
 wish אתה אחד שמח birthday
 
 wishing אתה אחד speedy recovery
-
-
+רשימת משאלות
+מכשפה
 עם
 עם אותה
 עם אותו
@@ -26083,17 +26083,17 @@ wishing אתה אחד speedy recovery
 עם3
 בתוך
 בלי
-
+עדים
 
 woke למעלה
 woke למעלה מוקדם
 woke למעלה מאוחר
 זאב
 אישה
-
+ניצח
 
 won't happen שוב
-
+נפלא ביותר
 עץ
 
 word של advice
@@ -26111,10 +26111,10 @@ work it בחוץ
 work it דרך
 work smarter לא harder
 
-
+עובד עכשיו
 working דלוק הישגים
 working דלוק reputation
-
+אימון כושר
 
 works בשביל אותי
 עולם
@@ -26126,7 +26126,7 @@ works בשביל אותי
 עולם דרגה
 עולם רשומה
 
-
+תולעת
 
 גרוע יותר
 גרוע יותר than לפני
@@ -26141,7 +26141,7 @@ worth אחד נסה
 worth כל שעה
 
 
-
+חסר ערך
 
 would להיות
 would יש
@@ -26158,12 +26158,12 @@ wrap שלך ראש סביב it
 wrapping למעלה
 חמה
 
-
-
+הרוס לגמרי
+היאבקות
 לכתוב
-
-
-
+כותב
+כתיבה
+כתוב
 
 
 
@@ -26174,10 +26174,10 @@ wrote ה wrong thing
 מה לעזאזל
 רוצה למכור
 
-
+וייברן
 
 x marks ה מטרה
-
+אקסבוקס
 
 
 
@@ -26191,8 +26191,8 @@ x marks ה מטרה
 
 שנה
 שנה2
-
-
+שנים
+לזרוק בכוח
 צעקה
 צהוב
 כן
@@ -26204,12 +26204,12 @@ x marks ה מטרה
 כן3
 אתמול
 
+אויש
+יו יו
 
 
-
-
-
-
+יוגה
+חיים רק פעם אחת
 אתה
 אתה כולם
 אתה alright
@@ -26349,7 +26349,7 @@ you're ברוך הבא
 you're ברוך הבא people
 you've קיבל זה
 you've קיבל ל להיות kidding
-
+צעיר
 שלך
 שלך קרא
 שלך choice
@@ -26360,23 +26360,23 @@ you've קיבל ל להיות kidding
 youre גם kind
 
 עצמך
+יוטיוב
 
-
-
+איי איי
 בבקשה
 
 
 
 
 
-
+זאפ
 zap ה adds
 זין
-
-
+קנאי
+זברה
 
 zen כדור
-
+הסתערות המונית
 zerg אותו
 אפס
 אפס fucks given
@@ -26385,7 +26385,7 @@ zerg אותו
 אזור
 אזור אחורה ב
 zoned בחוץ
-
+בן דור זד
 
 
 
@@ -26428,4 +26428,7702 @@ zoned בחוץ
 
 
 
+כבוי
+משומש
+אי פעם
+
+
+ציבורי
+נשים
+מקרה
+כולל
+גברים
+עבודה
+שירות
+משתמש ב
+לכל
+קורס
+הכי פחות
+אומר
+חדשות
+מסוגל
+אחרים
+חברתי
+עובדה
+יחיד
+
+עניין
+קצת
+עבר
+בגלל
+עתיד
+האם
+יותר רחוק
+עיקרי
+אמנות
+זמין
+לשעבר
+ילדים
+רשימה
+נוכחי
+שמעתי
+
+עצמי
+סטודנטים
+מילים
+לוח
+עלות
+נראה
+בעיה
+נקודות
+תוצאות
+מונח
+תאריך
+אתר
+לכלול
+הורים
+סך הכל
+קרה
+אישי
+אבטחה
+זוג
+לקרות
+מקוון
+פרטי
+בעיות
+זכויות
+חוש
+נוף
+עיצוב
+אני מניח
+עניין אישי
+יותר זמן
+שווה
+אזורים
+הפך
+ספרים
+לספק
+שאלות
+מערכת יחסים
+מקור
+ערך
+רשמי
+קצב
+דגם
+תמונה
+קבוצות
+
+שונים
+הוביל
+נמוך יותר
+איכות
+מעורב
+שפה
+לורד
+קשור
+תנאים
+נולד
+החליט
+נחשב
+כרגע
+אירועים
+זר
+גזע
+להיראות
+פשוט
+סופר
+התחיל
+
+
+חלקים
+חוקים
+הצלחה
+לעבר
+דרכים
+נוצר
+עקב
+מקצועי
+שוחרר
+סיכון
+כדור
+קלף
+מקרים
+הערה
+אחוז
+לאחרונה
+ישר
+לבקר
+מותר
+מעריצים
+צמיחה
+כלול
+תגובה
+ספציפי
+סטנדרטי
+מוגבל
+נדרש
+הוצא
+
+צופה
+תוספת
+הבדל
+תוכניות
+לחץ
+טקסט
+נקבה
+אינדיבידואלי
+מוביל
+מיילים
+מסוים
+
+סעיף
+סוג
+לאורך כל
+סיבוב הופעות
+מעבר
+נסיבות
+כוחות
+מספרים
+משמעותי
+מועדף
+רמות
+מנהל
+תצלום
+פרסם
+בטיחות
+נשמע
+צוותים
+הכריז
+שואל
+אוסף
+המשיך
+עולה
+מעוצב
+צפוי
+קורה
+כולל את
+במיוחד
+להתאים
+בדרך כלל
+מטרות
+חייב
+מעוניין
+שופט
+קווים
+חומר
+בשם
+פלוס
+מוצר
+
+יחידה
+עובדים
+תכונות
+גדל
+דימוי
+
+התכוונתי
+פתיחה
+דעה
+פיזי
+להגיע
+הגדול ביותר
+סיבות
+סוף שבוע
+תוהה
+בהשוואה
+מאמץ
+הסתיים
+מעריץ
+לדמיין
+השפעה
+חוסר
+האחרון
+מרובה
+מבוגר יותר
+עבר בהצלחה
+תמונות
+פעילויות
+תחרות
+ישיר
+
+הוגדל
+מזל
+שמות
+משאבים
+אמור
+נתפס
+ישירות
+נהיגה
+גדול יותר
+הכי גדול
+מכונה
+לשים לב
+תכנון
+הוצג
+בסיסי
+מכוניות
+אפקטים
+לגמרי
+
+מחזיק
+זכר
+מציאות
+מקום
+דמויות
+המון
+מחירים
+
+מראה
+משתמש
+תגובות
+משמעות
+
+פעילות
+אפליקציה
+טוען
+מצב
+
+הכי גבוה
+ממוקם
+הציע
+
+שניות
+כוכבים
+
+החלפה
+מציאה
+הונח
+
+הגיע
+לרכוב
+מלכותי
+חתום
+סוגים
+לובש
+חיות
+מופיע
+רעיונות
+
+רשימות
+הורם
+פתרון
+שירים
+הופיע
+הופך
+מכוסה
+נפשי
+הזכיר
+בעיקר
+בעלים
+צילומים
+קודם
+להבין
+להישאר
+קנה מידה
+נפרד
+דעות
+פועל
+פעולות
+דור
+גדול יותר עוד
+פרופיל
+חזר
+מושב
+נראה היה
+הבנה
+סוכן
+סמכות
+הופך ל
+זיכרון
+עלייה
+שירת
+אספקה
+בזבוז
+מתרחש
+שיטה
+מספק
+נשאר
+משתמשים
+פראי
+הגיע לכאן
+ממשיך
+הגדול מכולם
+אכן
+סרטים
+למנוע
+הוסר
+
+צרות
+סרטונים
+לקוחות
+השפעה רבה
+
+ירי
+לסגור
+רקע
+מעמדות
+הושלם
+עותק
+יקר
+כלבים
+מאמצים
+מארח
+להוכיח
+אלפים
+יחידות
+איזון
+קלפים
+משנה
+
+הצליח
+בקשה
+מקל
+יופי
+
+נגמר
+קיים
+תמונות דיגיטליות
+משלם
+להעלות
+אחריות
+במעט
+להציע
+מחשבות
+לטפל
+מגוון
+נשקים
+פציעה
+הצעות
+הזמין
+
+הפניה
+חשבונות
+קהל
+קרוב יותר
+ליבה
+
+שקרים
+להזכיר
+פקודות
+צדדים
+צעדים
+לחץ נפשי
+טעם
+החלטות
+נכנס
+לחלוטין
+
+ראשוני
+קישורים
+חשוב
+זוג פריטים
+חתיכות
+סשן
+
+צפיתי
+מוכן ל
+תאונה
+חלופה
+מביא
+קיבולת
+דיון
+חובה
+רגשות
+
+לערבב
+אפשרויות
+להסיר
+סימנים
+מוציא
+תומך
+טופל
+מסתובב
+קהל רב
+אלמנטים
+
+מיועד
+כוחות על
+רווח
+חליפה
+התנהגות
+גופות
+אחים
+יוצר
+גדל כבר
+רשום
+מינימום
+במקור
+מתוכנן
+סטים
+משתמש יחיד
+צעיר יותר
+התקפות
+משולב
+מכיל
+זרימה
+עולה בהדרגה
+שיטות
+נבחר
+משותף
+תקוע
+מוצע
+נתמך
+לימד
+מוסיף
+מאפשר
+יושם
+אושר
+
+ראשים
+מקווה
+משקר
+בריכה
+פולל
+מסלול
+נשמר
+בודק
+ערכים
+
+
+דאגה
+מתפתח
+רובים
+חור
+תחומי עניין
+פנימי
+מכתבים
+מקשיב
+מקס
+להקה
+מוקלט
+יחסית
+משתף
+מחויב
+ביטחון עצמי
+פגיעות
+זהות
+רמזים
+למדוד
+רבים
+בעלי בית
+פוסטים
+נחשף
+לפצל
+משימה קטנה
+מושפע
+מאושר
+טען
+בהתחשב
+מוארך
+גורמים
+אשמה
+לשכב
+אורות
+מיליונים
+מעורבב
+כראוי
+מופחת
+דרישות
+לאבטח
+חוץ מזה
+להאשים
+נאסף
+לקבוע
+תצוגה
+דוגמאות
+פוטר
+זוהה
+הושק
+מצב תצוגה
+שמתי לב
+עובר
+עמדות
+נותר
+הבקיע
+יריות
+חזון
+בכל פעם ש
+מודאג
+
+מתחיל
+משבר
+נמסר
+מוערך
+קטין
+רגעים
+מול
+עמודים
+נשאר שם
+בחירה
+מגיש
+מאבק
+נושא
+בדרך כלל כך
+
+סוחב
+
+
+לקוח
+חותך
+תשוקה
+הוענק
+בני אדם
+מאות
+משופר
+במידה רבה
+צוחק
+בצורה מושלמת
+להמליץ
+הופנה
+לחפש
+סולו
+לא מסוגל
+נסער
+כנף
+ציפורים
+מתמודד
+ביים
+בידור
+שדות
+סחורות
+לתלות
+מידע
+
+מקסימום
+מציע
+רזרבה
+החזרות
+שורה
+מניות
+כרטיסים
+הצידה
+סיוע
+
+קשר
+נשלט
+עסקאות
+משלוח
+להגיע לו
+מכשירים
+חלומות
+נהניתי
+הסביר
+פרצופים
+משחקים
+מייל
+תנועה
+הבין
+להירשם
+חוסך
+שר
+כלים
+אזהרה
+מלחמות
+עשורים
+ציור
+טובה
+אורח
+גן עדן
+עלילה
+אפשרות
+אקראי
+לייצג
+ביקורות
+סצנות
+מחפש את
+משפט
+טיפים
+מאומן
+
+אהוב
+בלגן
+
+התרחש
+הורה
+קבוע
+הנאה
+משמרת
+אחסון
+נוטה
+הדוק
+בסופו של דבר
+בניגוד ל
+כפתור
+
+בוכה
+תלוי ב
+תירוץ
+מומחה
+
+חסד
+בתקווה
+לזהות
+חשיבות
+הניח
+
+אובייקט
+שותפים
+מופיע על במה
+פרספקטיבה
+לקדם
+חדרים
+חמור
+להניח
+קורבן
+קורבנות
+סוכנים
+להשתתף
+
+עומק
+הרוויח
+קיום
+חוויות
+הבעה
+פנה ל
+אופן
+
+נהלים
+הקלה
+הוחלף
+התנגדות
+כבישים
+במידת מה
+נשאר כאן
+בוודאי
+טיפ
+עודכן
+נבדק
+קבוע ומתמיד
+תאריכים
+דלתות
+מונע
+אימפריה
+מרגש
+בכבדות
+תקרית
+מקושר
+הודעות
+להדפיס
+לפרוש
+סירב
+מדווח
+
+באופן משמעותי
+בהרחבה
+גילאים
+מושך
+אופניים
+רחב
+מקרוב
+ללא הרף
+
+מקרי מוות
+תלוי
+מצויר
+עמלות
+גובה
+נותן
+באופן רשמי
+מנה
+נא
+
+מיוצג
+דגימה
+מושבים
+סבל
+אולטימטיבי
+לא ידוע
+
+מצורף
+הותקף
+אוטומטית
+
+התנהלות
+עשור
+הבדלים
+מומחים
+הביע
+פנטזיה
+
+הקדמה
+לזהות מישהו
+
+
+באופן קבוע
+
+עונות
+לשרוד
+
+סיכויים
+ילדות
+השוואה
+מכסה
+מפורט
+תשלום
+נפצע
+
+מוזיקלי
+חפצים
+מתנגד
+מאורגן
+מוגן
+
+ציטוט
+הצהרות
+חשוד
+להישבע
+טכניקות
+עניבה
+מגמה
+יארדים
+אישור
+ניסיונות
+אלופים
+להכיל
+ביצים
+שווה ערך
+
+נוסד
+פונקציות
+תלוי באוויר
+פנימיות
+איים
+להרים
+מסומן
+זיכרונות
+הרים
+להפעיל
+מרוצים
+מומלץ
+להיפטר
+מקלחת
+פתרונות
+בנים
+מסורת
+ביקר
+חזותי
+השיג
+הודה
+אתגרים
+ביעילות
+נרחב
+התמודד
+רכש
+לצוד
+שיפור
+בהתחלה
+ציונים
+הושג
+הבטיח
+לחזור על
+חוזר
+ריח
+למד
+מרמז
+מסביב
+טון
+נושא שיחה
+
+מבקרים
+אוטו
+
+
+בדרך ל
+כרוך
+פגישות
+בהכרח
+מעשי
+בראש ובראשונה
+הוכיח
+בלי קשר
+מייצג
+חילוץ
+כתוצאה
+עומס
+
+נבדק כבר
+טריק
+השתתף
+תרשים
+מסובך
+השלכות
+מחולק
+יומיומי
+היקף
+
+מצטרף
+רוצח
+שיעור
+גבולות
+אוהב מאוד
+לילות
+להתרחש
+הצעה
+הכרה
+מתגלגל
+
+מצבים
+דמעות
+
+מואשם
+אווירה
+אמונה
+חתולים
+בחירות
+צבעים
+ניגודיות
+קורסים
+צייר
+במקום אחר
+לבסס
+קבצים
+מייסד
+גבעות
+מכה בחוזקה
+מגדיל
+מיקומים
+רופף
+מכונות
+מוסרי
+חבילה
+הצביע
+תהליכים
+מגיע אל
+תומכים
+זרק
+טונות
+חומצה
+לצד
+תינוקות
+חטיפים
+לקוחות קבועים
+הכיל
+מכסה את
+תגלית
+נדון
+לעודד
+בהשתתפות
+גמרים
+פורמלי
+נוסחה
+סוסים
+מעודכן
+חף מפשע
+הפסדים
+מוחות
+טעויות
+מסירות
+טלפונים
+מייצר
+להתייחס
+מתוזמן
+מדובר
+בהצלחה
+לסבול
+רצועות
+
+
+מדינה
+מדינות
+לאומי
+מאוחד
+בית משפט
+אוניברסיטה
+בינלאומי
+פיתוח
+שירותים
+תקשורת
+
+פוליטי
+חינוך
+מכללה
+תוכנית
+
+סקס
+צבאי
+מחוז
+תעשייה
+סוגיות
+חברות
+גבוה יותר
+מדיניות
+חברה
+נוסף
+רפואי
+חשבון
+ייצור
+ארצות
+פדרלי
+ניהול
+מרכזי
+
+רכוש
+כלכלי
+מאמר
+טכנולוגיה
+אתר אינטרנט
+מועצה
+פיננסי
+איחוד
+קריירה
+פורסם
+מערכות
+בתי ספר
+רובע
+
+מוצרים
+תרבות
+
+
+סופק
+מכירות
+אנטי
+עמותה
+בירה
+ועדה
+כנס
+אוכלוסייה
+רדיו
+תחנה
+טיפול
+מערבי
+קמפיין
+
+משרות
+לימודים
+בנייה
+הכנסה
+הצהרה
+מרכז
+פותח
+מזכיר
+סיפורים
+שנתי
+חוזה
+משפחות
+ממשל
+סרטן
+אזרחי
+מלאי
+מסחרי
+מבצע
+ארגון
+ניתוח
+עמלה
+נישואים
+מטופלים
+
+
+רשומות
+דוחות
+משויך
+
+מפלגות
+צמח
+הסכם
+אומה
+תעריפים
+סוכנות
+תא
+חוף
+סם
+מנהל בכיר
+אולם
+מסה
+קצינים
+
+פופ
+הופק
+
+ראיון
+רצח
+צפוני
+
+דתי
+מין ביולוגי
+נאום
+ערים
+ביקוש
+מנוע
+מקורות
+דרומי
+מותג
+סנט
+דיגיטלי
+אחוזה
+אופנה
+קרן
+מיני
+בסיס
+
+קרן צדקה
+יחידים
+מנהיגים
+
+פרויקטים
+יושב ראש
+מהדורה
+מכון
+אומות
+פירמה
+טלוויזיה
+דולרים
+מזרחי
+פונקציה
+שיווק
+חומרים
+תקנים
+מושג
+סמים
+דיור
+כתב עת
+עבודה פיזית
+מנהיגות
+תוכנה
+
+תאים
+פלילי
+תרבותי
+חקירה
+מפעיל
+
+אלימות
+נוער
+כספים
+מגזין
+דגמים
+דת
+אתרים
+נאמר
+מורים
+רשת אינטרנט
+מפרץ
+בלוג
+
+טפסים
+הונפק
+רפואה
+גרעיני
+נמל
+נוכחות
+אזרחים
+חשמלי
+בתים
+הוצג לראשונה
+
+אזורי
+הוראה
+חלונות
+מאמרים
+פרסים
+אקלים
+קהילות
+מושל
+תעשייתי
+
+צמחים
+מדיניות שונות
+
+רכישה
+סגן
+אמנויות
+היכרויות
+להבטיח
+סביבתי
+אינטליגנציה
+כוח עבודה
+חיילים
+עורך דין
+בנקים
+בניינים
+חוב
+ביתי
+היסטורי
+בתי מגורים
+השקה
+יליד
+
+סקר
+טק
+עצים
+
+אישומים
+תקשורת בין אישית
+אקספרס
+
+פקידים
+בוצע
+יחסים
+תחבורה
+ענייני
+ערעור
+אמנים
+מכשיר
+עידן
+מענק
+בוגר
+משפטן
+אמצעים
+ארגונים
+קשרים
+דורש
+מדעי
+בדיקות
+התעללות
+עסקים
+
+מתקנים
+ליברלי
+מגזר
+רחובות
+סטודיו
+תת
+כספים ציבוריים
+מאפיינים
+מסים
+מעשים
+כלי טיס
+יישומים
+נעצר
+סכסוך
+תאגידי
+ויכוח
+הפצה
+מסמכים
+
+גבירותיי
+תושבים
+הכנסות
+
+משאית
+קולות
+רשויות
+כיסוי
+
+מימון
+משרד
+אצטדיון
+חנויות
+עורך
+כלא
+התאבדות
+כלי רכב
+
+הצבעה
+קירות
+אלכוהול
+אספה
+שמרני
+שווקים
+בינוני
+הזדמנויות
+ניירות
+
+חינוכי
+מתקן
+עיתון
+
+רפובליקה
+סטטיסטיקה
+טריטוריה
+מבוגרים
+להשפיע
+מונה
+חמוש
+
+תקשורות
+חששות
+דולר
+מגדר
+כפרי
+
+הגדרה
+עצמאות
+מוסדות
+אקדמי
+אקדמיה
+כימי
+מדד
+אופוזיציה
+תכנות
+נציג
+תוכנית פעולה
+תחבורה ציבורית
+חצר
+נכסים
+מועמדים
+צרכן
+בריאה
+מוגדר
+נהגים
+תעסוקה
+בלעדי
+ייצור תעשייתי
+כוח אדם
+ראש ממשלה
+מהפכה
+פחמן
+
+סגן ראש
+רופאים
+אלקטרוני
+מפעל
+
+חקיקה
+פאנל
+אישיות
+קמעונאות
+ספינות
+כותבים
+פרסום
+סוכנויות
+כבל
+פוליטיקאים
+ברחבי העולם
+ימי
+ממונע
+לירות
+רפורמה
+סולארי
+הופעת בכורה
+חיצוני
+רישיון
+נשיאותי
+נציגים
+
+עישון
+קיטור
+
+תיאטרון
+אומץ
+קמפוס
+קליני
+מועדונים
+
+זכאי
+בואו
+הלוואות
+פלסטיק
+
+מיושן
+אמנה
+מסמך
+עובד
+
+חודשי
+שכונה
+תקנות
+מדענים
+תחנות
+מחברים
+קבינט
+פחם
+צבע
+עכשווי
+ביקורת
+דנ"א
+הוגש
+היסטורית
+אינץ'
+חבר מושבעים
+אולימפי
+התנחלות
+מבוקש
+אוניברסלי
+גיטרה
+משרדים
+שותפות
+תשלומים
+אחוזים
+כיס
+מפגשים
+מבנים
+תסמינים
+אודיו
+לשכה
+
+בגדים
+פורמט
+שירותי בריאות
+משק בית
+מנהלים
+חברות במועדון
+פרובינציה
+נרכש
+הערכה
+מנכ"ל
+בתי משפט
+הרחבה
+ירך
+תשתית
+עיבוד
+רכבת
+מצביעים
+מנהלי
+צדקה
+דירקטורים
+אכיפה
+
+ממשלות
+ברוטו
+רשתות
+אולימפיאדה
+ארמון
+צילום
+מחאה
+פרסום רשמי
+בהתאמה
+
+תקיפה
+מודעות
+אמבטיה
+רכיבים
+בטון
+עמוקות
+ציפיות
+חשיפה
+מוצג
+
+
+לבבות
+אידיאלי
+פציעות
+סגן משנה
+
+
+קוטף
+מרוצה
+נוהל
+דוחף
+
+בדימוס
+תפקידים
+חסכונות
+הוסדר
+רווקים
+תג
+סרט הדבקה
+בביקור
+שכר
+כנפיים
+שדרה
+תיקים
+מכות
+בלוקים
+
+נציב
+מחויבות
+
+עותקים
+פשעים
+מנהג
+נדחה
+שולחן כתיבה
+חשמל
+פרקים
+חקלאים
+שטח
+מועיל
+אימה
+תווית
+נעול
+עירום
+אנשים
+גובה צליל
+
+נדחף
+מעלה
+אחורי
+לחשוף
+רומנטי
+
+אחיות
+שלבים
+אסטרטגי
+רווחה
+מנצחים
+
+אחר כך
+ארכיטקטורה
+ניסה
+
+מרכזים
+טקס
+קומיקס
+שוטרים
+קיצוצים
+מעצב
+לבוש
+חשמלאי
+מועסק
+נהנה
+
+מוסד
+מצפה
+מסביר
+אורחים
+מסר
+ציד
+תעשיות
+שופטים
+ערכה
+מעבדה
+שפות
+מפות
+לאחרונה מחדש
+מוזר
+
+עקרונות
+גזען
+הפניות
+סקסי
+לפתור
+פגע
+
+סכומים
+
+קולונל
+נוחות
+בקרים
+סדק
+סיפון
+
+מהנדסים
+מזונות
+נשכר
+
+השראה
+מוסד ציבורי
+מלכים
+
+הנמוך ביותר
+אנדרטה
+מיעוט
+
+דפוסים
+מתנות
+מסילה
+קוראים
+
+לגנוב
+גנוב
+טלפון
+כותרות
+עליות
+
+קבור
+אכפת לו
+מסקנה
+חוזים
+משוכנע
+הגון
+מתאר
+מרכז העיר
+נשכח
+
+אלים
+לשכור
+לקפץ
+מותקן
+נחיתה
+שכבה
+
+אחות
+להשיג
+אורגני
+בעלות
+משתתפים
+שירה
+סיר
+מודפס
+להיזכר
+רוגבי
+למען
+גיליון
+חותם
+רוחני
+חוט
+נזרק
+בחו"ל
+הוקצה
+עמית
+
+להטריד
+שידור
+אזרח
+ניקיון
+להתחרות
+מורכב
+צרכנים
+תרם
+קריקט
+
+אסון
+באותה מידה
+
+ידידות
+טיפול בדברים
+מפתחות
+עורכי דין
+כל החיים
+נוזל
+איפור
+נרטיב
+נצפה
+מדי פעם
+מחבת
+פרסום פוסט
+פוטנציאלית
+הפחתה
+לשקף
+חוקרים
+משאב
+מדעים
+משרת
+קונכייה
+טיפשי
+לאחר מכן
+עיירות
+תרגום
+
+תיקון
+זווית
+בישוף
+ערוצים
+
+לחבר
+עיצובים
+מיזם
+ניסוי
+נקבות
+ממצאים
+פירמות
+פורום
+מתנות לצדקה
+יותר ויותר
+בצורה מדהימה
+עיתונאי
+שיעורים
+
+מתוחזק
+טחנה
+הזדמנות
+
+נוסע
+החזקה
+
+
+רגולציה
+תושב
+סלעים
+
+סיבוב
+סגנונות
+מקצועות
+מבאס
+מתאים
+תקף
+חקלאות
+לכאורה
+להקות
+
+שוטר
+נחל
+
+תערוכה
+הונאה
+הלוויה
+דבש
+
+וו
+מהגרים
+משפר
+הוראות
+להציג
+אדמות
+מורשת
+
+אסירים
+
+הוצאה לאור
+להתחרט
+
+
+אתר נופש
+הביא ל
+להפוך
+שגרה
+מפחיד
+להתיישב
+חטא
+סיכום
+הישרדות
+
+גלים
+
+
+אוטומטי
+
+
+סנטים
+מעיל
+מקיף
+הסכמה
+אבא
+מחלות
+דוקטור
+נהג
+תדירות
+גיימינג
+מטה
+מורשת תרבותית
+יוזמה
+ראיונות
+
+היגיון
+
+פרטיות
+
+רווחים
+מפחית
+בהקשר
+
+מגורים
+בערך
+קליעה
+מקטעים
+רצועה
+מוקף
+מאוים
+הועבר
+צינור
+אוניברסיטאות
+שגריר
+זכה בפרס
+בנקאות
+
+סיכם
+כותנה
+חצה
+תריסר
+מנועים
+חריג
+להרחיב
+מפואר
+מהמם
+גיבורים
+חורים
+רושם
+אינצ'ים
+קלט
+לדפוק
+מותרות
+יצרנים
+תנועות
+הופעל
+צבוע
+סקר דעת קהל
+
+מדורג
+מתייחס
+הסרה
+חזרה
+כתב
+סיכונים
+רצף
+למתוח
+לקרוע
+מחבל
+
+
+גרסאות
+
+משאלות
+היעדרות
+חקלאי
+ספורטאים
+דובים
+בלוז
+קופסאות
+פר
+מצלמות
+לתרום
+תרומה
+תרומות
+זוגות
+להכחיש
+מגיע לו
+קלות
+להאריך
+
+גנטי
+משקפיים
+מתרשם
+צוין
+משקיעים
+
+חופש
+שרים
+ניטור
+
+הנוסעים
+תצלומים
+עיקרון
+מפיקים
+פרוגרסיבי
+עצרת
+
+קורא
+ייצוג
+מסעדות
+חושף
+שורשים
+דגימות
+
+סכום
+נדנדה
+זנב
+טקסטים
+תאום
+
+ותיקים
+טיעונים
+טוען ש
+עמודה
+לבצע
+פיצוי
+מחשבים
+שימור
+חוקתי
+מעבר חצייה
+צפיפות
+מפיל
+טיפות
+
+אתני
+הוצאות
+צי
+אומנה
+
+גאון
+
+הדרכה
+בתי חולים
+כוונה
+בדיחות
+מכני
+פארקים
+השתתפות
+תקופות
+יקר ערך
+מתכונן
+להעמיד פנים
+בולט
+מוכח
+התבקש
+מגורים פרטיים
+טבעות
+לוויין
+לנער
+חוף ים
+כתמים
+נאבק
+
+בן נוער
+טמפרטורות
+תמסורת
+מדים
+עשוי עץ
+
+לכאורה נראה
+
+עצמות
+מותגים
+מאות שנים
+קומוניסטי
+תלונה
+רכיב
+חיבורים
+גיוון
+חובות
+ערב חג
+סגל
+
+שומרים
+מתחבא
+אנושות
+חדשנות
+כלי נגינה
+להשקיע
+מחוקק
+רישום
+מדריך
+אמהות
+נרצח
+סיעוד
+כבוש
+מתמשך
+
+לירה
+אגרוף
+מסילת ברזל
+הרשמה
+מהדורות
+רומנטיקה
+
+
+שרד
+מושעה
+טכנולוגיות
+רקמה
+מגמות
+משפטים
+תת קרקעי
+וירטואלי
+הליכות
+פצוע
+
+מסודר
+משתתף
+נמשך
+ביולוגי
+לוחות
+קטגוריות
+
+שבב
+בנוגע ל
+להעז
+מסד נתונים
+להגדיר
+אפליה
+הפרעה
+מופץ
+מחוזות
+תחום
+לחקור
+
+
+
+ענקים
+קבר
+יישום
+לחקור לעומק
+מעבדת מחקר
+ספרותי
+דחוס
+פסנתר
+שבח
+יחס
+הגבלות
+טיל
+להרוס
+סודות
+עבד
+יציבות
+אבנים
+
+מסוף
+
+עדכונים
+
+רומן
+סדר יום
+לוח שנה
+
+קולקטיבי
+שיחות
+שיתוף פעולה
+עמוק יותר
+שטן
+לערוך
+הון עצמי
+הערכות
+
+מסיים
+הון
+שערים
+חומרה
+אינטלקטואלי
+מעורבות
+אגוזים
+חלקית
+עצומה
+ביטוי
+פיזית
+
+גזעי
+
+משטר
+נהרות
+סבבים
+שלט
+רוטב
+מופרד
+באופן דומה
+מגלשה
+גבעול
+פסגה
+גרון
+נגע ללב
+ביקורים
+לוחמים
+הנהלת חשבונות
+חייזר
+חיה
+
+סלבריטי
+תעודה
+צוטט
+חימר
+אימון
+עמיתים
+נבנה
+ברירת מחדל
+נגזר
+מובחן
+לגרור
+משכיל
+
+היה קיים
+עוקבים
+טיפש
+
+זיכיון
+ממומן
+רהיטים
+דורות
+מובטח
+
+נבון
+מטוס סילון
+עיתונאים
+סגנון חיים
+תאורה
+לולאה
+קניון
+מעבר לים
+הופעות
+המלצות
+
+להסתמך
+יוצא דופן
+
+פסיקה
+הקרבה
+יחידי
+אסטרטגיות
+שולחנות
+מעשייה
+יעדים
+תזמון
+
+מתנדבים
+לבש
+פולחן
+ראוי
+פעל
+בס
+מדמם
+
+
+שיתוף
+חיסרון
+שיקול
+
+
+מכריע
+בנות
+דיונים
+כוננים
+
+מצויד
+מורחב
+ניסיוני
+גלובוס
+
+
+נקודות שיא
+
+לערב
+לוגו
+
+צלם
+סיכה
+מניעה
+הדפסה
+מקדם
+בפומבי
+משאבה
+
+ענה
+בקשות
+זרעים
+אותות
+להחליק
+מרחבים
+רזרבי
+
+
+להגיש
+להקיש
+איומים
+מתנדב
+מקובל
+מנסה
+אגרות חוב
+כנסיות
+מורכב מ
+חיל
+סופר מספרים
+כתוביות סיום
+מחלוקת
+
+עריכה
+הוצא להורג
+
+תכוף
+גנים
+
+התעלם
+שיפורים
+השקעות
+שוליים
+מאדים
+מנגנון
+אופרה
+מקביל
+
+בור
+פסיכולוגי
+פרסומים
+קרינה
+בגודל
+
+טנקים
+נושאים
+רכבות
+מטייל
+מטפל
+מנגינה
+תועלת
+כלי שיט
+גראס
+בכל מקום ש
+
+מופנה
+מגובה
+נועז
+
+בוחר
+קלאסי
+מסווג
+קליפ
+מאמנים
+מטבעות
+מושגים
+קונספירציה
+מחלוקת ציבורית
+לשכנע
+נעלם
+בחינה
+נכשל ב
+פדרציה
+פיסקלי
+אפוטרופוס
+חסר בית
+
+התערבות
+מאהב
+זרם מרכזי
+תפריט
+
+הדדי
+
+עבירה
+בעל פה
+עמים
+לרדוף
+
+פליטים
+מסיר
+הגיב
+
+
+פלח
+ספקטרום
+טרור
+
+
+שחוק
+מלווה
+עזרים
+כיוון
+גישות
+מתווכח
+הסדר
+אמונות
+סירות
+גבולות גזרה
+לבנה
+מכללות
+ניכר
+קונבנציונלי
+
+
+קיסר
+מעסיקים
+שגיאות
+לסלוח
+
+מוסך
+הנחיות
+
+אירח
+בירור
+מפקח
+קפץ
+
+שומר על
+נמדד
+למרות זאת
+עיתונים
+
+חמצן
+אבקה
+מונע על ידי
+הבטחות
+ציטוטים
+גזענות
+רייטינג
+התאושש
+
+בורג
+מחסה
+חתימה
+מוקדם יותר
+שביתות
+
+חליפות
+צעצועים
+מעקב
+מחווה
+להשתנות
+
+
+בארות
+גלגלים
+הפלה
+מיישם
+מלאכותי
+שייך
+מתחת
+כוויות
+נחגג
+באופן עקבי
+זכויות יוצרים
+
+דמוקרט
+פיקדון
+יעד
+
+
+באופן בלעדי
+יצוא
+המהיר ביותר
+
+פונקציונלי
+הרגל
+מצביע על
+מבודד
+דפק
+נחת
+צחק
+שונה
+עירוני
+
+שכנים
+אציל
+העתיק ביותר
+פופולריות
+אנשי מקצוע
+
+
+רובוט
+ניירות ערך
+נעל
+רמקולים
+מעיינות
+מרגל
+
+
+מתלים
+טרוריזם
+
+מנהרה
+איגודים
+צו
+רחב יותר
+באופן פעיל
+חל
+הסדרים
+נכס
+בהנחה
+גיבוי
+נטל
+
+מוסמך
+
+
+קואליציה
+להתלונן
+תלונות
+שנוי במחלוקת
+
+אחרת
+דן
+מרוויח
+הוצאה
+
+
+מנחים
+
+מיד
+פלישה
+קופץ
+יצרן
+יריבים
+
+דקל
+
+עמוד
+פאב
+רבעים
+דרגות
+קבלה
+רגולטורי
+נסקר
+גלילים
+גומי
+מאובטח
+סדרתי
+הגדרות
+מחסן
+גונב
+
+
+
+תסמונת
+
+טיולים
+אולטרה
+שימוש
+עולמות
+בטעות
+במחיר סביר
+חובבן
+ערעורים
+מיסב
+ביטים
+פח
+בקצרה
+תעלה
+זול יותר
+מתחרה
+משמורת
+למחוק
+הודגם
+מפתחים
+התפתחויות
+לחפור
+נשרים
+מעסיק
+
+פולק
+נאה
+חגים
+מלונות
+דמיון
+
+יושרה
+פרשנות
+לגיטימי
+מטענים
+הארוך ביותר
+טחנות
+מוטיבציה
+תלבושת
+פנסיה
+היתר
+צלחות
+דיוקן
+פרודוקטיבי
+
+רזרבות
+בבטחה
+חולצות
+קצר יותר
+
+סוציאליסטי
+
+מתח
+תיאוריות
+נוגע ללב
+
+תפנית
+אבטלה
+אחדות
+צופים
+רוחות
+התעורר
+
+
+
+הוכה
+נשף
+ענפים
+קמפיינים
+צ'יפס
+מרפאה
+הקרוב ביותר
+אוספים
+רציף
+הומר
+נכון
+
+יצורים
+קריטריונים
+בלש
+קשיים
+מוגבלות
+
+ברווז
+
+עודף
+גדר
+
+טיסות
+מאלץ
+יוצר צורה
+בהדרגה
+הרגלים
+להדגיש
+
+ברדס
+
+
+קיסרי
+חקירות
+באופן חוקי
+שיקר
+הקשיב
+זכרים
+יצרנית
+מטרים
+מסמר
+משא ומתן
+
+מבצעי
+
+פלייאוף
+משורר
+
+
+שוב ושוב
+התגלגל
+מדען
+כיור
+עבדות
+נקישה
+סוגים שונים
+נשמות
+גנב
+עסקה
+
+ותיק
+עשיר
+בנוסף
+נושב
+אכפתי
+תופס
+כרוני
+לתקשר
+הורשע
+תרבויות
+טיפל
+להדגים
+מחלקות
+
+אבחנה
+
+מכובד
+מינון
+ניסויים
+
+
+נדיב
+ליישם
+שולב
+הושפע
+צוחק עליי
+לייזר
+נאמן
+מריחואנה
+נפשית
+
+עיסוק
+יריב
+ציורים
+
+מצביע
+אסיר
+זכות יתר
+
+מחאות
+פאנק
+מכ"ם
+דרישת שלום
+קרובי משפחה
+אך ורק
+צעד
+
+מחבלים
+
+משאיות
+מהימן
+
+וילה
+כרכים
+
+אלחוטי
+תהה
+לעטוף
+לאמץ
+חברות תעופה
+אלבומים
+
+מגף
+בקבוקים
+
+בתפזורת
+מחנות
+
+מפקד אוכלוסין
+חופי
+צבעוני
+
+של הקונגרס
+בכה
+סוחר
+
+
+אלקטרוניקה
+
+רגש
+דגש
+אתיקה
+התרגשות
+חקירה מדעית
+
+גרפיקה
+הומור
+תובנה
+השקיע
+
+ארוחות
+עצב
+מפעילים
+בן לילה
+
+
+פאי
+פלטפורמות
+אוכלוסיות
+כרזה
+למעשה
+לשמר
+
+להעפיל
+זיכרון RAM
+נע בין
+
+מקבל
+
+
+מסלולים
+
+עבדים
+
+מתפשט
+בר קיימא
+
+מאיים
+טבק
+עקבות
+
+מבוזבז
+
+מקבל על עצמו
+נגיש
+להכיר ב
+יעץ
+מייעץ
+אנימציה
+חשוף
+מרתף
+בסיסים
+קרבות
+
+לבטל
+שטיח
+תקרה
+דובדבן
+סיווג
+רמז
+קודים
+תרכובת
+מודע
+רצוף
+תכולה
+תחפושת
+מסור
+
+אינסופי
+ברח
+לבחון
+בשורה
+דגן
+
+
+חימום
+
+ברכיים
+חיק
+אריות
+
+רכבת תחתית
+מטרופוליני
+מכרות
+תערובת
+מועמד
+אלון
+פרלמנטרי
+פטנט
+תפיסה
+
+להמשיך
+הליכים
+תלמידים
+שמור
+לשחזר
+רובה
+
+רץ
+למרבה הצער
+
+מידות
+סבון
+תרסיס
+מאוחסן
+לחוץ
+מבני
+סוויטה
+טרופי
+מיותר
+וינטג'
+הזהיר
+דונמים
+מעובד
+אימוץ
+אנונימי
+מתקרב
+אמנותי
+
+תעופה
+מיטות
+
+לברך
+חוגג
+כימיקלים
+קולוניאלי
+
+ציות
+מנוגד
+שולט
+תאגידים
+ספה
+סכר
+רוטב לסלט
+מתרחב
+שריפות
+דקדוק
+מאויר
+הומצא
+ריבה
+שכבות
+חכירה
+עדשה
+מורשה
+נאמנות
+מגנטי
+
+מפלצות
+מסתורי
+רעיון
+חלקי
+מיקום
+תעמולה
+השתקפות
+
+
+מהפכני
+שערורייה
+לזרוח
+
+טקטיקות
+עדות
+ציוץ
+
+כפרים
+
+תאונות
+משפיע
+מדי שנה
+להתנצל
+
+התקרב
+
+קונים
+קזינו
+מצעדים
+עננים
+מחבר
+יועץ משפטי
+יצור
+קטלני
+מחליט
+רצוי
+לאמץ בחום
+צץ
+תערוכה להציג
+טס
+ג'נטלמן
+
+
+הוטל
+ילידי
+אינסוף
+התקנה
+
+אינטראקציות
+מציג
+בועט
+מניח
+בית מחוקקים
+חבות
+יוצרים
+מרתון
+
+מצעד
+
+
+
+מטוסים
+פוליטיקאי
+מקדים
+בכורה
+נשיאות
+מגיע ל
+ריאליסטי
+הערות
+לשמור
+סלעי
+קדושים
+שביעות רצון
+לגרד
+
+סדינים
+שריף
+ביישן
+מתישהו
+
+ספורטיבי
+בהחלט
+
+בני נוער
+דרג
+
+קולי
+דאגות
+תשואה
+מוכשר
+קבלה ללימודים
+הרפתקאות
+
+בייקון
+מאמין
+כובעים
+
+
+
+נוח
+פושעים
+יבול
+קשישים
+לחסל
+
+מענקים
+תקריות
+ליידע
+יון
+אוהבים
+מתמטיקה
+בעל גישה
+פאר
+פודקאסט
+תיק השקעות
+פריון
+פרוטוקול
+בשקט
+מחליף
+
+הקרנה
+מחייך
+דרום מזרח
+נתח
+מציין
+
+
+להתמודד
+נמרים
+ציר זמן
+עינויים
+נסחר
+טריקים
+תאומים
+ירקות
+אנכי
+הפרה
+ארנק
+סדנה
+עטוף
+על הסיפון
+מופשט
+מבטא
+התמכרות
+
+ער
+
+מחייב
+
+שטחים ציבוריים
+שמרנים
+אנשי קשר
+הרשעה
+עקומה
+
+סעודה
+הפרעות
+משך
+מעודד
+חוות
+זרימות
+
+סיים לימודים
+גבהים
+קרן חיה
+מרכיבים
+
+להתקין
+
+
+
+נחקר
+הזמנה
+שיפוטי
+להצדיק
+אגמים
+רזה
+ספריות
+
+שרירים
+צפון מערב
+
+איבר
+
+
+תקע
+הוראת חוק
+משחרר
+
+מתוקן
+מוט
+לצרוח
+בוהה
+סטטיסטי
+מקלות
+זרים
+
+החליף
+קעקוע
+של גיל ההתבגרות
+סיבובי הופעות
+טרגדיה
+טראומה
+גן חיות
+התאם
+לרכוש
+
+פעילים
+כתובות
+כאחד
+ישים
+זמינות
+לכופף
+גבול
+הפרת חוזה
+בקתה
+כלוב
+קנצלר
+מעגלים
+ארון
+משווה
+תודעה
+יועץ
+תואם
+נימוס
+
+תובעני
+דיסק
+מנות
+עשרות
+שגרירות
+מרתק
+
+
+מותאם
+צובר
+רבותיי
+טוב לב
+מסוק
+משקי בית
+נגוע
+להוט
+
+ליברלים
+
+יוצר במפעל
+מכונאים
+גרידא
+בוץ
+תצפית
+
+
+
+תופעה
+מדויק
+סיכוי
+
+ספקים
+מוציא לאור
+על פי הדיווחים
+טירון
+
+
+
+מינית
+
+מנתח
+גניבה
+שסתום
+כביסה
+סמוך
+הסכמים
+הוקרה
+ערב הסעודית
+אתלטי
+
+בייג'ינג
+
+הקריביים
+טיפוס
+מושבה
+מתלונן
+עוגיות
+תוכנית לימודים
+דלתא
+דרש
+לחלק
+אלקטורלי
+
+מופרז
+תרגילים
+פמיניסטי
+
+חזיר מעושן
+תכשיטים
+עיתונאות
+ליניארי
+מזדמן
+מכוון
+טייסים
+תפילות
+נחזה
+נלחץ
+
+
+
+משתקף
+תזכורת
+שוחזר
+
+רכס
+מלומדים
+
+
+נחלים
+החזק ביותר
+
+
+משתנה
+ויקטוריאני
+מדאיג
+
+אס
+
+לסירוגין
+
+יצירת אמנות
+ספורטאי
+מותק
+פשיטת רגל
+קאנון
+
+היה אכפת
+שרשראות
+
+קוגניטיבי
+מתחרים
+ספלים
+
+
+דנטלי
+דיפלומטי
+אוגדות
+תוף
+מאמר מערכת
+
+משעשע
+מבסס
+נצחי
+אחיזה
+קומץ
+באושר
+הרמוניה
+היברידי
+כוונות
+משקיע
+
+מקומית
+ערבוב
+מולקולרי
+
+בימינו
+בגלוי
+סקירה
+
+פלסטיני
+קהילה כנסייתית
+
+
+קדר
+העדפה
+מבטיח
+פרופורציה
+רכישות
+משקף
+
+שיקום
+אנוכי
+
+משי
+בול
+דחף
+
+מבזבז
+ארכיונים
+מערך
+בסיוע
+גבים
+כרס
+דוכן
+גשרים
+ברוטלי
+
+
+אזרחות
+
+סכסוכים
+
+
+הבחנה
+
+דרקונים
+מצייר
+
+של הפנים
+
+
+תאנה
+הולם
+
+הקשה ביותר
+הולנד
+
+
+ייבוא
+חדשני
+סמכות שיפוט
+צחוק
+לימון
+
+ריאה
+
+אדיר
+מוניטרי
+רומנים
+תזונה
+עפרה
+
+אורן
+סקרים
+באופן גרוע
+להצטלם
+למזוג
+חלבונים
+ספק שירות
+לפרסם
+
+השכרה
+נפתר
+תגמולים
+
+
+סנאטורים
+בחומרה
+דרום מערב
+אולפנים
+ניצולים
+מעשיות
+
+מסורות
+בלתי מוגבל
+שטוף
+שעונים
+לייעץ
+
+
+מאותגר
+סיגריות
+
+כת
+מוצרי חלב
+יקירתי
+
+הורס
+
+המוקדם ביותר
+קצוות
+
+אירו
+התפתח
+
+
+
+
+מחומם
+חשוב מכך
+
+בתוך הבית
+בעל השפעה
+
+ג'ינס
+מטוסי סילון
+
+תביעה
+דליפה
+מצית
+אזכורים
+עכברים
+מוזיקאים
+
+תפוחי אדמה
+מנע
+מקלט
+המלצה
+מהומה
+בטוח יותר
+
+נידון
+
+גולגולת
+חריץ
+פסל
+כניעה
+מתבגר
+
+ביסודיות
+טיפולים
+צייץ
+ואקום
+וריאציות
+מוכר כחוק
+התקדמויות
+
+האשמות
+צפוי מראש
+
+אדריכל
+אגן
+
+
+רבייה
+כלה
+ניצן
+משרת ראשי
+קריירות
+ידוענים
+אפרוח
+קולה
+בר השוואה
+קבלן
+תורם
+קוטר
+דובאי
+דבלין
+מזבלה
+צמד
+דינמיקה
+
+
+
+
+פיה
+אבות
+
+לקפל
+פריק
+הימורים
+בעדינות
+
+מוקד
+בלתי נמנע
+
+תוויות
+
+
+פריסה
+מרופד
+
+לורדים
+הצטיינות
+מיקרו
+
+אובססיבי
+
+חלקיקים
+כומר
+קנסות
+לצמיתות
+חיות מחמד
+כיסים
+לחזות
+
+נשיאים
+דוחק
+הדפסים
+פרובינציאלי
+
+מורד
+תיקונים
+
+
+
+פתר
+בכיכובו של
+מאבקים
+
+טעמים
+זורק
+אגרה
+קרוע
+טרגי
+
+
+
+צפייה
+ויראלי
+
+
+אלמנה
+נשים נשואות
+מנהל מערכת
+
+
+
+
+
+
+
+
+נמנע מ
+סל
+זקן
+
+
+
+ראשי שבטים
+
+מחשוב
+להתרכז
+
+
+תצוגות
+פליטות
+אתי
+מצוינות
+יערות
+בחופשיות
+פירות
+תפס
+מדומיין
+
+בעיטות
+אגדות
+מגזינים
+מטריצה
+מודד
+מונטריאול
+אופנוע
+ארצי
+
+מועמדות
+ראוי לציון
+
+אופטי
+
+קטנוני
+נמלים
+
+
+
+הוצאות לאור
+
+קוונטי
+מורדים
+הכיר
+קנה סוף
+
+מגיב
+נשמר בידי
+
+מציל
+לסרוק
+
+מגזרים
+מכנסיים קצרים
+
+מתמחה
+הגשה
+
+צוואה
+אצבע רגל
+
+
+
+פצעים
+לינה
+מטפל ב
+
+אמבולנס
+
+פתק הצבעה
+סוללות
+בית קברות
+לשכות
+סיגריה
+קומפקטי
+משלים
+ייעוץ
+קירור
+פינות
+גירעון
+דמו
+הדגמה
+
+נתרם
+
+זקן השבט
+נתקל
+חוקר שטח
+סיב
+צולם
+מכולת
+מודרך
+גינאה
+באמצע הדרך
+מאושר יותר
+עקבים
+גוף ספינה
+באופן עצמאי
+אינדיקציה
+התעקש
+
+אינטראקטיבי
+אינטימי
+כביסה מלוכלכת
+הרמה
+לחימה
+ניגרי
+צפון מזרח
+
+אריזה
+
+מבחינה פוליטית
+ככל הנראה
+מעמיד פנים
+סדרי עדיפויות
+מובהק
+תביעה פלילית
+מוכיח
+דופק
+
+
+מלכות
+רציונלי
+רפורמות
+
+נסיעות
+
+צללים
+
+
+
+טכנולוגי
+זמנית
+סובלנות
+תיירים
+באופן מסורתי
+נסע
+פינוקים
+
+
+
+
+התנצלות
+מיוחס
+להתחנן
+שייכות
+
+
+באולינג
+פליז
+זמזום
+יבולים
+להכריז
+מעצבים
+אובחן
+דיזל
+ממדים
+לטבול
+מטריד
+
+שמלות
+
+הודח
+
+תיוק
+
+
+גרף
+לפרוץ
+שנאה
+השפעות
+לתקשר זה עם זה
+אם לשפוט לפי
+אבירים
+מגבלות
+הוד מלכותו
+מדידה
+
+חציון
+ימי ביניימי
+ניידות
+רציחות
+אוריינטציה
+תנור
+
+כוכבי לכת
+תמורה
+
+טווחים
+חולדות
+
+
+
+שרתים
+ניער
+יורה
+
+
+מתוחכם
+דואר זבל
+מהירויות
+
+סטטי
+
+כירורגי
+סמלים
+גאות
+מסעות
+לוחמה
+התחממות
+סופי שבוע
+לסגת
+נסיגה
+הצעיר ביותר
+הזדקנות
+חברת תעופה
+חלופות
+
+ביקורת חשבונות
+אותנטי
+
+בלונדינית
+
+חרקים
+
+קרחת יער
+קטעים
+צווארון
+לציית
+נספר
+
+גרוש
+
+
+
+הד
+עורכים
+רגשית
+
+חווה
+מאריך
+
+קומות
+
+בורות
+מתעלם
+מהגר
+מושרה
+מעורר השראה
+ביניים
+המצאה
+
+מתמטי
+
+ציפורניים
+החדש ביותר
+אף על פי כן
+אגוז
+
+
+
+
+נטוע
+תמחור
+מטיל ספק
+בילוי
+מחודש
+התפטר
+חטאים
+סקיצה
+מריח
+זדון
+נותן חסות
+לחזק
+מיתרים
+תרמי
+
+להפוך צורה
+היה עד
+מקום עבודה
+צועק
+משיג
+חייזרים
+אנליסט
+ערבית
+ארקטי
+בישולים
+
+
+קנאביס
+אליפויות
+קפלה
+כנסים
+שוקל
+מכולה
+בוקרים
+מרוסק
+נפרס
+להיבדל
+ממדי
+לבחור בבחירות
+מוגבה
+מהות
+מנהלים בכירים
+פרווה
+קציר
+כותרת
+מזהה
+השפעות על
+להתעקש
+גרוטאות
+כליה
+לובי
+מנגנונים
+מינרל
+
+
+ניווט
+פסקה
+חצי אי
+גלולה
+רווחי
+
+חווה גדולה
+קרניים
+באופן סביר
+לדחות
+שארית
+
+
+הוחרם
+
+משרתים
+
+גרביים
+מתאים ל
+שורד
+בכך
+סף
+צמיגים
+שבטי
+שבטים
+תא מטען
+אי ודאות
+ערפד
+
+פסק דין
+לאכלס
+בהתאם
+
+
+אגודות
+קהלים
+ציר
+
+
+
+כדורי רובה
+אוטובוסים
+מובילים
+כיסאות
+
+מורכבות
+מבלבל
+התייעצות
+יבשתי
+
+בכוונה
+יהלומים
+מילון
+
+ממד
+צלילה
+אגו
+התלהבות
+סביבות
+משוואה
+לחלץ
+מועדפים
+מעבורת
+זורם
+מקרר
+מתפקד
+מד
+בוגרים
+מעיים
+מחזיקים
+אידאולוגיה
+אידיוטים
+הכללה
+יוזמות
+חרקים מעופפים
+
+בידוד
+שוער
+טלה
+שקרן
+
+
+כספית
+כלומר
+עצבים
+תצפיות
+
+שבילים
+
+ממתין
+פלטינה
+להחזיק ב
+זכה לשבחים
+חצרים
+הסתברות
+
+מסרב
+התפטרות
+רוכב
+
+מדף
+
+מנה ראשונה
+נדבק
+
+משטחים
+שטחים
+לעייף
+מגדלים
+העברות
+
+מתח חשמלי
+להזהיר
+רוחב
+
+אלומיניום
+דירות
+
+
+ערבות
+מחסומים
+השתייך
+
+צבי זכר
+מאופיין
+ציוויליזציה
+קבלנים
+יצירתיות
+סוחרים
+
+מאורה
+תשוקות
+
+
+
+
+רשמית
+מסגרות
+הטרדה
+
+להכניס
+משקה חריף
+עיסוי
+הותאם
+דפק את זה
+מוזיקאי
+
+תזמורת
+חבילות
+רפידה
+
+
+
+כמרים
+באופן פרטי
+
+
+
+הנמקה
+כתבים
+ורדים
+שמועות
+להפליג
+סלמון
+בסתר
+
+מוחלט
+משמרות
+הקטן ביותר
+
+
+אהדה
+
+תיאורטי
+
+ציוצים
+צד חיובי
+הפציר
+מבקר
+ויטמין
+התנדבותי
+חיטה
+שוט
+זאבים
+פרק כף היד
+עבר התעללות
+
+אדמירל
+להתנהג
+
+סנטר
+
+פקיד
+מסקנות
+במידה ניכרת
+יצר קשר
+
+הפיכה
+ספג ביקורת
+גולמי
+ירד
+
+שדים
+פיקדונות
+גילוי
+סילוק
+
+מתועד
+
+נגרר
+רחפן
+
+
+מפעלים
+ליווי
+בחינות
+בתקיפות
+קמח
+הינדי
+אחזקות
+אינדי
+עקיף
+לעורר השראה
+מוסדי
+
+רואיין
+בטובו
+
+הודלף
+מקומיים
+הגרלה
+
+מינוס
+
+איברים
+שקע
+נקודות מכירה
+פרמטרים
+התחייבות
+מפגינים
+מוכיח ש
+
+נענש
+גור
+
+גוונים
+סיליקון
+פרוסה
+איות
+מנויים
+
+השורד
+טלגרף
+חיסון
+ויניל
+איחל
+פלאים
+במדויק
+שלוחה
+מקלט מדיני
+כפוף
+בריסל
+
+אשכול
+התלונן
+תרכובות
+עקביות
+גליל
+רקדן
+חירש
+
+הכחשה
+מזח
+
+
+משלחת
+
+משתרע
+להקל
+כישלונות
+
+מאובן
+ייסוד
+
+
+מדריכים
+יושר
+לא הולם
+
+יזום
+
+אינסטרומנטלי
+עלבון
+
+בין-מדינתי
+
+חיבה
+חברים קרובים
+ים-תיכוני
+
+לנהל משא ומתן
+התחייבויות
+לקזז
+שלמות
+חזירים
+שודדי ים
+כרזות
+מתאמן
+מתפלל
+גשושית
+אסור
+צפוי לעתיד
+
+רבעוני
+מתכונים
+מסרב ל
+
+עמיד
+רוכבים
+רקטות
+גלגלת
+שיט
+צורות
+החליק
+להתגנב
+פותר
+
+ספקולציה
+תלול
+קש
+יורש
+מכוון אל
+
+וקטור
+הפרות
+
+שום דבר
+
+אקוסטי
+אבות קדמונים
+ארכיון
+אטומי
+
+גבשושית
+כפתורים
+קוקאין
+משכנע
+מלוקט
+סיבוכים
+לבנות
+
+צפוף
+ויכוחים
+נאשם
+עיכובים
+
+נואשות
+דוקטרינה
+
+מבחינה כלכלית
+הופעה בתשלום
+נמל עוגן
+סכנה
+מימן
+
+
+צריכה
+לא רלוונטי
+לסת
+חתלתולה
+מדשאה
+
+מדליות
+טועה
+סגלגל
+רחמים
+
+
+מנות אוכל
+נביא
+
+
+משאל עם
+פליט
+מוסדר
+מעוגל
+מיהר
+
+מאזניים
+עונתי
+פלחים
+
+הוזז
+מזיז
+
+
+דורך
+חברי קבוצה
+נגיעות
+
+נסע רבות
+מעוות
+
+ענבר
+קרסול
+אוטיזם
+רווק
+גרגר יער
+מיליארדים
+שוורים
+בריונות
+קפיטליזם
+זהירות
+הסמכה
+אופייני
+עמודות
+
+
+
+תצורה
+ללא הפסקה
+טיעון משכנע
+מצומד
+סקרנות
+עונג
+קובע
+ישויות
+חריגים
+שיטפונות
+בר מזל גדול
+יסודות
+גבול רחוק
+גאוגרפי
+לתפוס
+
+תמריץ
+מכליל
+זיהומים
+מתנשק
+נתיבים
+
+
+מנדט
+בלתי נשכח
+מיזוג
+מיעוטים
+
+מארגן
+
+פוקר
+
+מתומחר
+באקראי
+דירוגים
+
+להתפטר
+
+שוד
+לשפשף
+רצים
+מפוזר
+סייר
+נסרק
+מיניות
+צועק בקול
+סטירה
+סטייק
+ירושה
+
+חשד
+לטאטא
+טקטי
+
+
+שכר לימוד
+
+משתנים
+
+סיטונאות
+ניתן
+מסונף
+תפוחים
+אדריכלי
+ארטילריה
+הורכב
+חופים
+דבורים
+עלייה למטוס
+מוטרד
+קנבס
+
+לחי
+מעגלי
+זרימת דם
+צירוף מקרים
+קומיקאי
+
+
+מרוכז
+מצפון
+צידנית
+אין ספור
+קארי
+
+מסירות נפש
+מגדיר
+
+מחלוקות
+להעסיק
+לאכוף
+מפורש
+במפורש
+בעל עיניים
+שפעת
+אסור לגעת
+
+חי"ר
+אינטגרלי
+
+נשפט
+
+הרצאות
+
+מקשר
+מתחזק
+שיש
+
+להמס
+
+מועמד רשמי
+שבועה
+
+
+פטריוטים
+שודד ים
+קוטבי
+
+תצוגה מקדימה
+
+רודף אחרי
+פאזל
+שחזור
+נודע
+
+מלומד
+כרישים
+
+חצאית
+חברתית
+ספא
+
+
+ממולא
+באופן מהותי
+פרברים
+נטייה
+אצבעות הרגליים
+טאצ'דאון
+
+מסע רגלי
+
+
+תחתונים
+בר קיימא כלכלית
+מותניים
+התקבל בברכה
+שנינות
+הריסה
+אביזרים
+
+
+
+הנחות יסוד
+בלט
+
+בינארי
+
+בלוגים
+בלם
+איש עסקים
+
+חמלה
+
+
+בני דודים
+
+שחקני הגנה
+מכחיש
+
+מצוקה
+תיעוד
+ספקות
+באופן דרמטי
+
+אלגנטי
+מעלית
+חילופים
+תירוצים
+
+מבשר
+
+חלול
+מולדת
+מיובא
+בינלאומית
+נישק
+
+מתן רישיונות
+מגביל
+לוקר
+יבשה
+
+שליח
+מתכות
+טילים
+עיפרון
+פילוסופי
+צינורות
+פלזמה
+
+להעניש
+ארנק נשים
+קוורטרבק
+
+רטוריקה
+
+ממהר
+ישועה
+סנקציות
+חילוני
+רגישות
+ריבוני
+מפרטים
+
+בן זוג
+מפקח עבודה
+סינתטי
+מלמד
+מבעית
+במעקב
+
+זנים
+מתעורר
+
+מודה
+יועץ אישי
+מצטבר
+אנטומיה
+מכריז
+
+
+מלט
+שחמט
+מצטט
+מושבות
+מרוכב
+להיות מורכב מ
+מועצות
+מקושט
+
+חולם
+
+דמי נסיעה
+
+גנרטור
+מנחש
+מסטיק
+תחביב
+ציידים
+אליל
+אשליה
+שגוי
+
+רומח
+קפיצה
+לאתר
+מנעולים
+
+המונים
+מידול
+מניע
+
+נטוורקינג
+חדש יותר
+
+אופטימלי
+חפיסות
+היתרים
+
+
+תחזיות
+
+
+תובע
+מרד
+נמען
+
+ניצל
+איתן
+בעלי מניות
+צדדי
+סימולציה
+פיכח
+תבלין
+לסחוט
+סערות
+פיקוח
+חשודים
+נסחף
+פני השטח
+מבועת
+נושאי
+לאיים
+נרגש מאוד
+מגבת
+שלישייה
+שפופרות
+מחוסר הכרה
+משתנה בין
+מידה טובה
+מייחל
+
+אקר
+שדות תעופה
+
+אפר
+תעשיית הרכב
+
+מתחנן
+צרור
+
+נפגעים
+
+ועדות
+צירוף
+יקר מאוד
+פרות
+זעקות
+מחזורים
+כהה יותר
+
+שולחן העבודה
+לחייג
+ספרייה דיגיטלית
+מוגבלויות
+דן ב
+שפל
+קידוח
+הדחה
+
+ג'ינג'ר
+מושלים
+עצירה
+דימות
+משתמע
+להרשים
+חוסר יכולת
+צנצנת
+התדיינות
+מנטור
+סחורה
+מינרלים
+כורים
+שכונות
+
+לכבוש
+אורתודוקסי
+תקורה
+
+אקדח
+מדפסת
+
+פושטים
+ברצון
+מהרהר
+גדוד
+
+
+השטן
+
+מאבטח
+חיישנים
+צדפים
+מצור
+שרוול
+
+פסקול
+נאומים
+עמוד שדרה
+היגוי
+
+לקיים
+כהונה
+מרקם
+גזבר
+
+לא ברור
+נספג
+
+
+
+אפוי
+אפייה
+יפהפה
+תנכי
+
+קרס
+
+
+
+נסדק
+עגור
+
+דמוגרפי
+תיאורים
+
+הכי קל
+לחנך
+
+
+
+לחרוג
+למעט
+ביטויים
+
+הכרת תודה
+הרואין
+
+איור
+לכפות
+
+
+כתבי עת
+פנאי
+אורכים
+טרקלין
+כתב יד
+נחתים
+נענע
+מולקולות
+מתווה
+הפקות
+פרופסורים
+מהיר יותר
+
+אמינות
+
+קמעונאים
+סוקר
+מסלול המראה
+
+חושים
+גלאי
+
+מעושן
+חברה בת
+תאולוגיה
+מוכתר
+
+תת-מימי
+הועלה
+
+אולמות
+שעווה
+
+אחריותיות
+אלכוהוליסט
+נדהם
+שאפתנות
+
+אדריכלים
+
+אצווה
+שאול
+קטלוג
+
+
+לוחץ
+אספן
+מחמאה
+
+
+רכז
+
+דני
+
+נוסח
+אקזוטי
+
+נשי
+כלי ירייה
+מזרקה
+רצח עם
+
+
+חציר
+
+עברית
+עיר הולדת
+הומניטרי
+חסינות
+
+ירש
+רוצחים
+מתויג
+שחרור
+סבירות
+
+טבח
+לאומני
+
+הכרח
+כינוי
+משקיף
+מחוץ לחוף
+אופציונלי
+
+חונה
+הדבק
+חלוץ
+כיכר
+נרשם במרשם
+לחצים
+שגשוג
+
+
+דתות
+
+
+שק
+התנחלויות
+מחסור
+
+חכם יותר
+חיוכים
+
+נותני חסות
+בולים
+לבהות
+פרברי
+מושר
+
+טבליות
+
+טריטוריאלי
+שלישים
+
+
+מילולי
+הופר
+
+צמר
+
+הסברה
+
+נותח
+זוויות
+ניתן לטעון
+צבאות
+הוערך
+אטרקציות
+בלון
+בירות
+פעמונים
+הואשם
+בלמים
+חטיבה
+קבורה
+
+קרדינל
+
+שמפניה
+
+כרום
+בהירות
+קלאסיקות
+מנקה
+משלב
+לסכם
+חסוי
+תיאום
+סדקים
+רקדנים
+מביים
+שיקול דעת
+
+כיפה
+בצורת
+ברווזים
+הושלך
+הגבהה
+יזמים
+
+
+
+גימורים
+ממוסגר
+
+היסטוריון
+אופקי
+הכנסת אורחים
+בן ערובה
+הכי חם
+
+
+
+ליגות
+
+אוריינות
+
+
+מטעה
+לחות
+תמותה
+
+אובססיה
+
+חלקיק
+בוטן
+מתמיד
+אישיויות
+נפט
+פרמצבטי
+מתלה
+לבנות מחדש
+הקלטות
+
+מאגר
+מכבד
+
+תחושה
+פיר
+רועה
+
+מדרון
+
+
+זרקור
+נדקר
+
+נוקשה
+שחקן התקפה
+נתבע
+
+מושבע
+עגבניות
+סחר
+שקיפות
+שילוש
+מובטלים
+לאחד
+לפתוח
+כספת
+
+
+
+
+
+זמן מה
+התנהגויות
+
+מתווך
+דפדפן
+
+סלולרי
+
+בקלה
+התניה
+צורך
+בחוזה
+תחפושות
+
+
+גורים
+סכנות
+
+הרסני
+
+הוכפל
+
+כלכלות
+
+הוחרג
+
+
+
+אוהב
+מחונן
+פריצה
+נצים
+
+מודגש
+שואה
+מאסר
+אינדונזי
+
+בעל בית
+שיגורים
+נשען
+
+
+
+מודול
+מוזיאונים
+חדר ילדים
+נקודות מבט
+צירופים
+
+מישורים
+באופן חיובי
+
+פרופילים
+נרדף
+פשיטות
+משכורות
+
+בחדות
+מקלחות
+
+
+סולידריות
+התמחות
+על-טבעי
+הפתעות
+
+
+בסיבוב הופעות
+
+סימן מסחרי
+לגזום
+מטרייה
+
+
+תשואות
+מנזר
+
+התאמה
+מטלות
+קובץ מצורף
+ברון
+בלה
+מאשים
+מגולף
+קוקוס
+
+
+מסדרון
+מהימנות
+זוכה
+באופן ביקורתי
+דולפינים
+אחוזות
+מסננים
+טיפשים
+גאומטריה
+
+רכילות
+סבא וסבתא
+
+כותרת עליונה
+כבישים מהירים
+
+יבוא
+תמריצים
+
+בלשים
+
+
+דליפות
+מינוף
+בטנה
+האנושות
+מיפוי
+מסכות
+מטרי
+מיליציה
+מתן שמות
+
+מכשולים
+פותחן
+
+מבצעים
+חסר טעם
+קטבים
+העדפות
+הונע
+קרבה
+
+הסמכות
+
+
+שכור
+הפוך
+נשדד
+
+תרחישים
+סלקטיבי
+
+סוציאליזם
+מלחיץ
+
+מוצץ
+דיירים
+מרפסת
+
+בית דין
+ללא ספק
+
+לאמת
+משרוקית
+סדנאות
+
+מתעלל
+
+תיאבון
+חצר אחורית
+
+שלט חוצות
+בריון
+כבלים
+חישובים
+אפרוחים
+נהגה
+להתייעץ
+התרסקויות
+
+ארור
+מומס
+להבחין
+שושלת
+כלכלן
+
+אירופאים
+
+פסטיבלים
+מצח
+
+קברים
+רדוף רוחות
+באופן לא חוקי
+איורים
+
+לא רשמי
+
+
+טוש
+
+מרשל
+בגרות
+
+
+נינג'ה
+משורטט
+הורות
+פסגות
+בריכות
+הכנות
+בעייתי
+
+מעבד
+קידומי
+מקצוענים
+עתידי
+פסיכיאטרי
+להסדיר
+רנסנס
+
+מהומות
+צלי
+סאגה
+סלון
+מגנים
+הזזה
+נתרן
+
+לבלוע
+שיטתי
+תיאטראות
+שודר
+מכוונן
+
+בעיצומו
+
+לא יציב
+קטנטן
+וו-הו
+רוכסן
+שרירי בטן
+שפע
+
+
+אוטונומיה
+בפטיסט
+התנהגותי
+בריזה
+קרנבל
+
+חבר קונגרס
+מכולות
+שיתופי
+קורלציה
+
+צלבים
+וילון
+עקומות
+
+
+מדגים
+בצק
+חפור
+בסכנת הכחדה
+מעטפה
+
+אחווה
+בדיוני
+שביר
+
+למלא
+פערים
+גרניט
+
+
+
+אותות כבוד
+תובנות
+אינסטינקט
+מזמין
+שיפוט
+מערכת המשפט
+קפיצות
+בחורים
+לגיון
+
+
+לוגיסטיקה
+הונמך
+עוזרת בית
+מאייש
+אדר
+תפיסת עולם
+פילגש
+
+קופים
+מוסר
+בן תמותה
+גובר
+שמנים
+
+שחייבים
+טלאים
+איסוף
+דיוקנאות
+שופך
+יוקרתי
+הנחיה
+כמויות
+רדיוס
+שליחים
+אסדה
+קם לתחייה
+שורות
+חיפושים
+חייך
+
+נחשים
+ריבונות
+
+פעלול
+נתון ל
+נשאב
+אור שמש
+לגלוש
+סמלי
+לסנכרן
+משלם מסים
+מפותה
+
+טרילוגיה
+משקולות
+כיסא גלגלים
+נלווה
+
+חומצות
+מנהלי מערכת
+הוקרן
+קצבה
+התנצלויות
+שרירותי
+
+
+
+קליפה
+
+בלוגר
+חזייה
+אחוות אחים
+בודהיסטי
+בנאי
+עוגות
+כרכרה
+חגיגות
+צנזורה
+להבהיר
+טיפס
+
+מלחין
+
+להוות
+התכתבות
+קאובוי
+נאשמים
+
+מחריב
+
+
+הוקם
+רחוק יותר
+
+פמיניזם
+פגמים
+פורומים
+
+גלריות
+בנזין
+
+
+ממשלתי
+נכד
+
+ידיות
+כבד יותר
+
+לא שלם
+
+נקטע
+ממושך
+היטל
+מניפולציה
+
+ללעוג
+נישה
+עלום
+מרפסת כניסה
+מתואר
+אחוז דיבוק
+
+מסילות ברזל
+קריאות
+חישוק
+חותמות
+שנית
+רצפים
+מתיישב
+שדרתי
+ספירלה
+לירוק
+התזה
+
+
+טיפולי
+חוטים
+בזמן
+אמבט
+סטודנט לתואר ראשון
+
+אורניום
+להשמיע
+וייטנאמי
+חוטי חשמל
+
+אנליסטים
+אטמוספרי
+חבטה
+סוגריים
+ממותג
+לבבי
+קתולים
+
+מאשר
+התעמת
+מתרסק
+אור יום
+
+
+
+
+חוזים עתידיים
+ג'ל
+גנטיקה
+אווז
+מרותק
+
+
+צריף
+
+הונחה
+סכינים
+מלזי
+מרווחים
+מחצלת
+מונופול
+ארצית
+נובל
+
+
+כאבים
+ניירת
+
+משוררים
+הרעלה
+מייד
+גשמים
+מחלים
+חידוש
+
+
+שליט
+צרחות
+מוכרים
+מראות
+החלקה
+שחיטה
+מנופץ
+שפך
+בהתמדה
+הופשט
+
+ברבור
+מתגים
+סינתזה
+קעקועים
+להעיד
+
+טורנירים
+מטיילים
+בגידה
+נאמנים
+שתן
+וניל
+
+אפגני
+
+
+
+ערער
+מחיאות כפיים
+קירח
+
+פריצת דרך
+ארגוני צדקה
+מריע
+
+שילובים
+
+תחרויות
+
+להעביר
+
+מוחץ
+מעוקל
+יורד
+מדכא
+
+אבחוני
+דיפרנציאלי
+
+מרחקים
+תורמים
+הורד
+
+לבדר
+נבחן
+הוטס
+מייסדים
+ערבויות
+לחות אוויר
+
+דימויים
+לרמוז
+מחוונים
+מובנה
+פנימה לארץ
+אינינג
+תמימות
+חוקר משטרה
+אי
+הצדקה
+רישיונות
+בעלי חיים
+מאפיה
+נימוסים
+
+מיסיונר
+לאומיות
+שובב
+הודע
+ידוע לשמצה
+
+ארגוני
+תלבושות
+
+יתר על המידה
+
+פרסי
+
+צלמים
+
+מתפוצץ
+בתי כלא
+אב טיפוס
+דלעת
+משאבות
+
+רמפה
+כור
+שונית
+מעודן
+מרענן
+סירוב
+
+
+מרווה
+להתגלח
+
+פשוט יותר
+שוקע
+חריצים
+ממוין
+מבוים
+
+גבעולים
+
+חוזקות
+סובל
+כוכב-על
+
+גנבים
+מתחשב
+רקמות
+פעוט
+נוצל
+
+
+
+זום
+מקרי
+
+התמכרותי
+כוונונים
+ארכיבישוף
+
+עטלפים
+ביבליוגרפיה
+באופן רחב
+סידן
+נרות
+לנפש
+ודאות
+
+תרנגולות
+
+
+באופן קולקטיבי
+פרסומות
+
+דחיסה
+הורכב מ
+
+
+מגובש
+קואורדינטות
+קובייה
+מצהיר
+קישוט
+
+
+
+מגלה
+דיבידנד
+גורר
+סחיפה
+צבען
+מחנכים
+אלקטרון
+אנזים
+אבולוציוני
+מוצגים
+הרחבות
+
+שברים
+דלקים
+גאולוגי
+גלובלית
+גרמים
+גורו
+נפרץ
+לבקוע
+
+היסטוריונים
+הורמון
+לא מספק
+
+
+מפרקים
+קילומטרים
+מעבדות
+תחרה
+מפסידים
+בקול רם יותר
+עלמה
+צועד
+שוק
+קרום
+מתעסק
+מתכתי
+מתודולוגיה
+
+
+
+תנומה
+ניקל
+מועמדויות
+ממוספר
+מנחות
+שלא הובחן
+שותפויות
+
+
+נשפך
+תורגל
+קודמו
+הנחת יסוד
+חידון
+כמות משקעים
+נמענים
+
+הסתמך
+
+שידור חוזר
+
+ניחוח
+צפחה
+גירוי
+
+
+נחשול
+תויג
+תגיות
+קלטות
+טי
+העיד
+מנגינות
+מנהרות
+
+פסוקים
+אוצר מילים
+נכונות
+מיוער
+יאכטה
+
+
+
+אלגוריתמים
+
+
+גלב
+בטליון
+הצעות מחיר
+
+לבנים
+
+בולגרי
+נגר
+חדל
+קידוד
+
+
+
+עצור
+דו-תחמוצת
+בובות
+מדובב
+פילים
+
+פליטה
+פג תוקף
+חלוצים
+
+גיוס כספים
+
+הצצה
+בריא יותר
+תוצרת בית
+מדבק
+נחות
+עוול
+בירורים
+אינסולין
+לפרש
+פתיח
+ז'קטים
+
+
+בית אחוזה
+יצירת מופת
+תזכיר
+ראי
+קריין
+
+השמנה
+מפלגתי
+נטיעה
+פוני
+הצטלם
+
+
+
+פרוטסטנטי
+שאיבה
+תלמיד
+גויס
+הסתמכות
+מסתמך
+תוך הסתמכות
+נשימתי
+
+תוגמל
+סרט קישוט
+שותף לדירה
+רקוב
+חולות
+לוחות זמנים
+בורר
+רובה ציד
+זמרים
+התפרץ
+
+לקלקל
+מפונק
+צוללת
+פרבר
+מנתחים
+אוהד
+מיסוי
+מזג
+לעבור
+נוגה
+נשקל
+רוכש
+תוספות
+
+מיושר
+חיצים
+אטלס
+יראה
+מאזן
+אוסר
+בישופים
+בונים
+פחיות
+פרשים
+ארון מתים
+אספנים
+קומוניזם
+
+לעמוד מול
+אילוצים
+
+דקורטיבי
+סופי
+
+עקור
+מופרע
+אפידמיה
+נצח
+להתפתח
+מיצוי
+
+גופן
+סגנון חופשי
+דבק
+שעיר
+
+
+
+
+אירוני
+היה חסר
+מאדאם
+נמס
+העברת הודעות
+מיקרוגל
+אורגניזמים
+מקורו
+אונקיה
+לקלף
+פנסיות
+
+פיקניק
+סיכות
+מטפלים
+
+השגחה עליונה
+מדיום
+פסיכולוג
+בובת תיאטרון
+רבייתי
+מבקש
+
+להגביל
+פורש
+אוחזר
+צלעות
+צדיק
+יריבות
+תמלוגים
+נקניקייה
+
+דביק
+עקיצה
+במידה מספקת
+
+כסאות מלכות
+סימון וי
+נעקב
+נאמנויות
+
+העשרים
+לא נעים
+לא קשור
+פנוי
+פתח אוורור
+סביבה קרובה
+נודד
+ארון בגדים
+
+חולשות
+יינות
+מחווט
+
+אנליזות
+
+מסייע
+רקעים
+נשיכות
+מפציצים
+בונוסים
+
+בודהה
+עלון
+קפיטליסטי
+מרפאות
+
+בני לוויה
+השוואות
+
+לשתף פעולה
+מתואם
+הועתק
+
+לרסן
+ריקודים
+
+נועד
+
+
+הנחות
+להפיץ
+
+מחסל
+נאכף
+חומרי נפץ
+פשיסטי
+נוצות
+אביזרים קבועים
+
+מלא יותר
+
+
+נכדים
+אפוטרופוסים
+לא מזיק
+שימועים
+להסס
+הסתיר
+ירכיים
+הונגרי
+היגיינה
+דמיוני
+נכלא
+לא עקבי
+גן ילדים
+בקול
+הזנחה
+צפון-מערבי
+עבריינים
+דיכוי
+פטריוטי
+בתמונה
+
+מגרש משחקים
+מאוכלס
+מציב
+
+דעה קדומה
+
+תקופת מבחן
+
+
+מנופח
+מסילות
+קולטן
+רינדור
+
+הזמנות
+שרימפס
+קווי דמיון
+עורות
+מדרונות
+מאוית
+דובר
+מוכתם
+
+
+
+סובייקטיבי
+להקיף
+
+סוחף
+מתנדנד
+קורע
+טראומטי
+טריליון
+
+אנשי אקדמיה
+
+יישור
+אלרגי
+
+
+
+
+בנקאי
+גופני
+מאגר זמני
+קצוץ
+
+
+לפצות
+
+
+
+קוסמי
+גבישים
+
+הפגנות
+עזב
+מעמקים
+התפתחותי
+דיסקו
+מינונים
+מגירה
+רחפנים
+אקולוגי
+יורו
+להחריג
+פטור
+
+
+
+
+קצף
+מקופל
+הראשון במעלה
+חממה
+שומע
+היררכיה
+אידיאלים
+זהויות
+התקנות
+לא תקף
+ירקן
+במשותף
+ערכות
+קל משקל
+
+מותך
+חילוף חומרים
+מוזנח
+נוהל משא ומתן
+מנהל משא ומתן
+
+צמתים
+חירוץ
+אומגה
+בצלים
+מזווג
+הורי
+פרודיה
+שחרור על תנאי
+
+רוח רפאים
+תקדים
+
+נשף סיום
+קידומים
+פיתון
+
+מתחרט
+לעבד
+נשאלים
+
+
+צעק
+שקופיות
+לפרט
+פיצול
+סוודר
+שוכר
+מתחים
+
+
+טרקטור
+פורל
+
+לא רצוי
+שדרוגים
+
+אזהרות
+תולעים
+שופע
+אפריקאים
+אלגברה
+אנטנה
+לייחס
+אודישן
+בנקאים
+נושך
+מיתוג
+בראבו
+קרדינלים
+תעודות
+משוחח
+
+פיקד
+נציבים
+מתקשר
+השוואתי
+
+
+כיבוש
+
+רציפות
+לזחול
+
+העמוק ביותר
+ליקויים
+
+
+ספרה
+דינוזאור
+נידון לכישלון
+
+משוואות
+
+התפוצץ
+הגינות
+פשע חמור
+
+
+פרחוני
+התגשם
+
+חוטף
+קרביים
+שערות
+מעביר
+
+אידיאולוגי
+מכהן
+איש פנים
+בלתי מספיק
+מרווח
+ג'לי
+חטיפה
+
+עדשות
+ללקק
+
+ירחי
+אימהי
+תכשירים
+
+
+עובש
+ממוסמר
+
+
+
+התרחשות
+צאצאים
+
+רפידות
+פטנטים
+נתיב
+אפרסק
+שוכנע
+עלילות
+פולו
+מנחה
+
+איסור
+אביזר
+
+ממליץ
+
+
+באופן ניכר
+
+
+כריכים
+לוויינים
+
+כתבי הקודש
+מקומות ישיבה
+סמינר
+
+פשטות
+הקלה ביותר
+
+
+סטריאו
+תוספי תזונה
+סימפוניה
+ספר לימוד
+תאולוגי
+
+סמוי
+צמחייה
+וריד
+קטיפה
+רוכלים
+
+מסביר פנים
+לווייתנים
+זומבים
+רואה חשבון
+
+
+קורות
+
+נבגד
+מוטה
+מיליארדר
+בלוגרים
+לעקוף
+
+מקל הליכה
+זרז
+ארז
+
+ריכוזים
+מסכם
+
+גופה
+קישוטים
+
+ייעוד
+קוביות
+
+אסונות
+
+
+
+דוכסית
+כלכלנים
+זקנים
+חרג
+הסברים
+הכחדה
+פלגים
+נייר כסף
+פורמטים
+גאולוגיה
+מסיים לימודים
+
+שמימי
+הורמונים
+
+
+קשתית
+מנפיק
+מעליות
+
+כריתת עצים
+
+מנטליות
+מטר
+ניסים
+עצבי
+ידיעון
+התשע עשרה
+חנקן
+נורמות
+אוקיינוסים
+אוו
+רשימת שכר
+פנומנלי
+צילומי
+קורט
+מלוטש
+סירים
+פריבילגיות
+באופן מקצועי
+מפגין
+פרוטוקולים
+
+ריבאונדים
+
+הגבלה
+
+רכב חלל
+צלקות
+מלגות
+מדפים
+
+ניצוצות
+מרחבי
+נירוסטה
+סטטוטורי
+כוכבי
+פסים
+זומן
+חרבות
+סירופ
+תיקולים
+מקיש
+
+בחוזקה
+
+השתלה
+מלכודות
+
+לא נעול
+באופן חריג
+
+חיסונים
+ורידים
+מיזמים
+אח"מ
+חזיונות
+
+חם יותר
+חתונות
+
+
+
+
+תיבה
+
+
+אטומים
+לצרף
+
+ברכות שמיים
+רותח
+לווה
+קבצן
+
+הזול ביותר
+קומוניסטים
+
+התעברות
+
+
+שטר
+משמעתי
+חלם
+זכאות
+אימץ
+נחקק
+
+התגייס
+גבות
+
+ספינת דגל
+משפטי
+
+גלון
+אבני חן
+גלוקוז
+
+באופן אידיאלי
+מזהה את
+
+
+
+באופן פנימי
+צידי
+השאיל
+לכל החיים
+אבן גיר
+אוניית נוסעים
+מקצועות ראשיים
+
+מתחתן
+
+ממים
+
+למזג
+
+
+מנוטר
+טיט
+מיתוסים
+רעשים
+מורגש
+מתבונן
+
+עטים
+בושם
+
+
+פרמיות
+יוקרה
+
+פירמידה
+
+רלוונטיות
+מרחוק
+אתרי נופש
+קמעונאי
+
+מלחים
+
+מתיישבים
+
+חתימות
+חללית
+מפרט
+עכבישים
+
+שבצים
+הצלחות
+קיצים
+ימי ראשון
+
+טלסקופ
+נטה
+הופסק
+טקסטיל
+עובי
+
+
+
+כלפי מעלה
+לנצל
+הערכת שווי
+וטרינרי
+כפריים
+להפר
+מנופף
+
+נעזר
+הקצאה
+האמריקות
+שעשוע
+
+
+מעצרים
+מעריך
+
+
+
+משואה
+חגורות
+
+מתאגרף
+תדריך
+תקציבים
+סרטים מצוירים
+קרמיקה
+דגני בוקר
+
+כמורה
+מעילים
+
+תרדמת
+בנוחות
+מפקדים
+שיקולים
+יועצים
+
+
+אישורים
+
+
+
+
+ייבוש
+משכן
+מגודר
+שווה ל
+ארוטי
+פינוי
+באופן יוצא דופן
+
+
+בז
+טובות
+תיקייה
+תדרים
+גרוב
+גדר חיה
+הומוסקסואליות
+
+מרכיב
+הוכנס
+התערבויות
+נפלש
+
+ג'וקר
+נשיקות
+
+גפיים
+להנהן
+מחברת
+בעל עודף משקל
+פלטה
+תופעות
+דלקת ריאות
+
+
+
+
+טורפים
+פסיכי
+אילים
+מכיר ב
+שיפוץ
+
+מתגמל
+חלודה
+בדיקה מדוקדקת
+התקף
+נסיוב
+
+
+
+תועה
+סוס הרבעה
+סובסידיות
+
+
+
+מערכתי
+טמפו
+
+
+ללא שינוי
+מובן
+זקוף
+התקוממות
+
+יוהרה
+כינור
+כדאי
+תעופה וחלל
+
+אנלוגי
+אנליטי
+
+ארקייד
+קם
+זוהר קוטבי
+
+חיידקי
+פושט רגל
+בהיר יותר
+טקסים
+צ'ילי
+ברור יותר
+
+
+
+
+בוחרים
+
+ממיר
+ברית
+מלאכות יד
+
+דילמה
+תגליות
+קלון
+
+מעסיקה
+בורח
+מוצא אתני
+סופו של דבר
+להצטיין
+
+ראשית
+
+נוזלים
+כנופיות
+גזים
+
+כפפה
+
+ענבים
+
+
+
+כופה
+דלקת
+חידושים
+מנורות
+
+מגנט
+מטפורה
+מיליונר
+מניעים
+תעלומות
+סיוטים
+להודיע
+
+
+בשל
+ברית הגנה
+
+פרנואיד
+פטריוט
+פטרון
+פופקורן
+
+משמר
+מיופה כוח
+כמותי
+להחזיר
+מזכיר ל
+להידמות
+רטרו
+
+בצדק
+
+
+שמועה
+
+
+
+
+
+צער
+ריבועים
+מנות פתיחה
+
+
+
+
+נחשף לעין
+לקחת על עצמו
+לא שולם
+לא מוצלח
+אפוד
+גפן
+מפר
+וירוסים
+מזהיר
+
+ין
+
+
+
+כל יכול
+אמינו
+
+הלבשה
+בוררות
+נובע
+חפצים עתיקים
+אטום
+התעוררות
+חדרי שינה
+דו-צדדי
+סד
+המבורגרים
+כיתוב
+
+להיחנק
+כולסטרול
+
+הקלקות
+מוסתר
+לגנות
+עימות
+מהווה
+תורם תוכן
+
+דינוזאורים
+פיטורין
+תחומים
+אנסמבל
+
+פגום
+
+גנרלים
+ז'אנרים
+עיזים
+שומן
+יוונים
+ניחש
+
+
+מסוקים
+הומוסקסואל
+הידראולי
+
+
+מעורר דלקת
+
+מכונים
+
+
+ג'יפ
+
+
+נופים
+מרצה
+טושים
+מיניאטורי
+נזירים
+מוטו
+פיות
+
+
+ילידים
+תעסוקתי
+
+
+
+רדיפה
+
+פילוסוף
+
+
+פיקסל
+מטע
+כיום
+אביזרי במה
+פרוזה
+זנות
+
+רדיואקטיבי
+צלצל
+תער
+
+פיוס
+
+משחזר
+התאחדו
+
+בני המלוכה
+
+
+סריקה
+צרח
+
+
+
+חסות
+
+לנווט
+
+לשאוף
+משקפי שמש
+פיתוי
+ריגוש
+אריח
+
+
+
+תרגומים
+בוטח
+צבים
+לא חמוש
+
+לא גמור
+לא בריא
+בלתי חוקי
+לא פופולרי
+
+
+הפכפך
+מרצון
+
+
+
+
+
+
+אנלוגיה
+
+
+מכשירי חשמל
+נאסר
+בינגו
+דוד חימום
+עגל
+ציפוי
+פרשנים
+
+
+הרשעות
+שיירה
+פקק
+קוסמטי
+מעוקב
+
+תבוסות
+הגנות
+סגנים
+
+
+תקציר
+
+
+כלפי מטה
+הדגיש
+מהונדס
+ממלא
+חיכוך
+מספק תחושה
+
+גדולה
+צלוי
+
+האקרים
+
+לפי שעה
+להמחיש
+רשמים
+בעקיפין
+
+אינפרא אדום
+מתעקש
+חוסר יציבות
+מתקין
+
+מגבלה
+לשוני
+מאזינים
+פסולת
+גוש
+שופט שלום
+שולי
+גברי
+אבן דרך
+ספל
+עירייה
+פטריות
+נוירונים
+חומרים מזינים
+מצפה כוכבים
+פתחים
+הולך רגל
+
+מצטלם
+
+מתוכנת
+
+נבואה
+בגאווה
+בנייה מחדש
+מקליט
+
+הרפיה
+דומה ל
+
+
+עשיר יותר
+באופן שגרתי
+משפשף
+הפליג
+תסריטים
+
+
+סוגר
+סקיצות
+רפיון
+חלקלק
+מאט
+ספונטני
+כיכב
+מוצב
+מדבקה
+כיריים
+הגשות
+תבנית
+משפט מתמטי
+אריחים
+
+
+
+טריבון
+
+באופן בלתי צפוי
+
+
+
+בפראות
+מתפתל
+זוכה לשבחים
+נצבר
+
+אלפבית
+
+למנות
+קו בסיס
+
+היזהרו
+ביקיני
+דו-מיני
+
+צמיד
+כמוסה
+שבוי
+כרוניקה
+קינמון
+
+
+קונפדרטי
+מזוהם
+
+
+התמודדות
+מקבילה
+
+פריך
+
+
+
+לפרוס
+תזונתי
+דיבידנדים
+
+מעריך את
+
+סנפיר
+נקנס
+מתקפל
+פונקציונליות
+גמא
+הומואים
+
+דגנים
+חצץ
+תספורת
+בעל שיער
+
+
+היסטוריות
+מכובד בכבוד
+חיבוקים
+המולה
+בטל
+כתב אישום
+מעליב
+לא סדיר
+עסיסי
+
+שופטים עליונים
+דולף
+
+יונקים
+ידנית
+חסר משמעות
+אלף שנים
+
+מודולים
+מצברוח משתנה
+מחטים
+עבריין
+אורקל
+חפיפה
+
+
+הפנטגון
+קדרות
+ערבה
+מתיחה
+מוקדם מדי
+פסיכיאטר
+קוורץ
+מתפטר
+תושבות
+
+
+העשיר ביותר
+שאגה
+ריקבון
+שליטים
+טבעה
+שרוולים
+כותב שירים
+מרגלים
+כתם
+
+
+
+אופנתי
+
+טכנאי
+מקדשים
+גאות ושפל
+תמליל
+אוצרות
+
+
+
+
+
+נבחרת אוניברסיטה
+אימות
+נדרים
+מוקצף
+יואן
+זן
+התעללויות
+
+
+
+
+
+איסורים
+
+חרוזים
+
+פס רחב
+הוטרד
+פגוש
+פרפרים
+מערות
+גיר
+רכבת הרים
+מצופה
+מחוז בחירה
+כוח משימה
+
+
+חבר מועצה
+רוכבי אופניים
+מקופח
+דיפלומט
+תחומי דעת
+הבכור
+
+
+
+פיצוצים
+נשורת
+נוצה
+מבין את
+
+
+
+עלונים
+כדורגלן
+
+ייעור
+גטו
+קודר
+חסר אונים
+חצי כדור
+מסתיר
+שוכן
+אי נוחות
+משלב בתוכו
+הוזרק
+מבוטח
+מתכוון
+
+מסקרן
+פולשני
+השקיה
+הריגות
+לבסוף
+חירויות
+שפתון
+לתמרן
+
+קטינים
+
+מונרך
+אנדרטאות
+משכנתאות
+חרדל
+באופן שלילי
+
+התנגדויות
+פרסונה
+לוחית
+פואטי
+להטיף
+הטפה
+נסיכים
+
+טוהר
+ריאליזם
+קבלות
+לאחזר
+
+כף גלידה
+סקוטש
+מפריד
+
+פצלים
+
+
+מפושט
+מחליק
+סול
+
+מפיץ
+טייסת
+סנאי
+מדבקות
+סטיגמה
+
+טאקו
+השתלטות
+האזין
+אגודלים
+טיטאן
+
+בוגד
+פלוגה
+אמיתות
+להמעיט בערך
+מפציר
+טפט
+ואט
+
+
+ארכאולוגי
+עוזרים
+
+רוחץ
+מכופף
+
+מבושל
+התקשרות
+
+גזעים
+קרדיווסקולרי
+שיק
+אשכולות
+קהילתי
+מחמאות
+קונסורציום
+
+מעתיק
+
+רקד
+
+
+פגם
+
+
+לטבוע
+מתופף
+
+
+מוגזם
+הדרה
+תערוכות
+מנוצל
+
+תקלות
+פיליפיני
+מהבהב
+
+ג'ין
+
+מעניק
+ברכת שלום
+הוואי
+כאבי ראש
+הצתה
+לקוי
+
+חקירתי
+
+גלוי
+הדדית
+לנווט בדרך
+
+
+משקיף על
+
+
+תפיסות
+
+זאב מים
+מטיף
+קדם
+
+מגן על
+עיסה
+ארנבים
+כופר
+מגויסים
+
+
+קפדני
+צלצול
+צעיף
+נוף טבעי
+מבחר
+חושי
+מקלטים
+מדרכה
+סקפטי
+ישנוני
+בצורה חלקה
+נוהג במהירות
+מצרך בסיסי
+סטריאוטיפים
+מערבב
+גדיל
+
+סושי
+להשעות
+
+זנבות
+מינוח
+תיאטרלי
+טיימר
+
+
+שיעור הצבעה
+קושר
+פה אחד
+מפציר ב
+אימות נתונים
+
+ויזואלית
+
+משוקלל
+אקטיביזם
+הופעתו
+מוטס
+אבוי
+מאפייה
+מגורי חיילים
+חדרי רחצה
+אמבטיות
+
+
+שמיכות
+נישא
+מתווכים
+בונקר
+קפאין
+
+כאוטי
+
+לצטט
+כיתות
+פרשן ספורט
+מסחרית
+
+
+
+מוצרי קוסמטיקה
+שקע במתכת
+לעזוב
+
+
+פחת
+נעלם מהעין
+לאכזב
+יונה
+השלכה
+
+
+
+
+מוקדי
+חברויות
+
+גאלה
+גינון
+חיל מצב
+הילוכים
+
+בשמחה
+רצון טוב
+למשול
+הדרגתי
+מצרכים
+רתמה
+פעימת לב
+מדגיש
+נכבד
+
+קרב ובא
+חנוכה
+
+
+חסר אחריות
+
+מלווים
+יישוב
+
+זדוני
+מזרן
+מוזג
+
+
+
+מולקולה
+מלוכה
+שרירי
+ניטרליות
+
+מחיצה
+
+פינגווינים
+התפלל
+מעדיף
+מציע רשמית
+קנייני
+ערמונית
+
+
+תלונה ארוכה
+
+מציאויות
+
+מקלטי שידור
+הוזכר
+השתקפויות
+דוחה
+העתק
+ייצוגים
+מתגורר
+
+טקסים דתיים
+הקריב
+שפוי
+מושיע
+ציורי
+לגימה
+סטר
+חילזון
+
+סטטיסטית
+לעורר
+
+רגיש ל
+
+הטה
+
+מתרגם ל
+מתרגם
+לשדר
+גביעים
+כוונון
+
+
+
+שמרים
+אקנה
+
+
+שאיפות
+מתנקש
+להקצות
+בלונים
+מאמינים
+מבשלת בירה
+נורה
+קרטון
+באופן מזדמן
+
+ללעוס
+נסיבה
+צוקים
+בטוחה
+גודש
+כבש
+נושים
+
+
+הצלבה
+חריקה
+וילונות
+משלוחים
+קץ
+תלות
+דיקטטור
+דיאטות
+
+
+מטבע עשרה סנט
+
+אי הסכמה
+
+התעלמות
+
+במורד
+ניסוח
+
+שיכור
+
+
+פונה
+נכחד
+לאסור
+נסלח
+
+גנטית
+קיבל בברכה
+ארנבת
+בזאת
+
+
+לא יעיל
+מקיים אינטראקציה
+לסרוג
+הקפות
+גברי מאוד
+
+משמעויות
+התנהגות פסולה
+
+
+חנון
+
+התראות
+
+אופטימיות
+מיטוב
+תחמוצת
+
+איכרים
+פלפלים
+היקפי
+נעוץ
+פיינט
+התחנן
+מכין
+שכיחות
+הליך
+לבטא
+פרופורציות
+
+אגרופים
+עורבים
+
+להחזיר חוב
+חבלים
+סומק
+
+רווי
+מפחיד את
+
+גילח
+יורים
+
+דילג
+מנפץ
+תמונות מהירות
+
+סופטבול
+דרום מזרחי
+חניתות
+
+צופים במשחק
+דרבן
+מעד
+טיפשות
+לדכא
+נדנדות
+מוחשי
+ספרי לימוד
+קשוח יותר
+טריוויאלי
+
+רעלה
+רב-תכליתי
+נישא לאישה
+
+אנתרופולוגיה
+עורק
+במבוק
+בזיליקום
+
+
+קליבר
+טלפון סלולרי
+אקורד
+ויתורים
+מתכווץ
+טבחים
+
+סמל משפחה
+הוכתר
+
+עיצוב פנים
+מביס
+נגזרת
+אי נוחות גופנית
+באופן דרסטי
+שביל גישה
+באופן שווה
+
+אופנתי מאוד
+דייגים
+
+
+מרוהט
+מטושטש
+גותי
+גרפיטי
+רימון
+גיטרות
+כפר קטן
+
+כיבודים
+ווים
+
+צביעות
+מדמיין
+לא מדויק
+
+חסר כישרון
+ללא הגבלת זמן
+
+
+מחוקקים
+לובסטר
+
+לולאות
+מלריה
+מניפסט
+כתבי יד
+רעול פנים
+
+
+
+מוטציות
+
+רשלנות
+קשר מרכזי
+נחמד יותר
+מועדון לילה
+מספרי
+עבירות
+
+פנדה
+פנתר
+אפונה
+יציבה
+טרום עונה
+קולטנים
+לרענן
+תהודה
+
+הצלת רכוש
+סמוראי
+סאטירה
+פירות ים
+מנער
+איתות
+הפשוט ביותר
+ספגטי
+מהיר מאוד
+ריגול
+
+נקודת מבט
+פסלים
+נדנוד
+טעימה
+
+
+מומנט
+מגבות
+טריילרים
+משנה צורה
+לא חוקתי
+
+
+משרה פנויה
+וטו
+נבלים
+
+לעמוד בפני
+חורש
+אבץ
+
+כראוי לגמרי
+באופן מדהים
+
+משוער
+להרכיב
+ממוצעים
+פתקי הצבעה
+מיקוח
+
+התחלות
+לידות
+
+קייטרינג
+מטען טלפון
+שפים
+דברי הימים
+
+חברים לכיתה
+קקאו
+
+יצירות
+ממוזג
+מתמודדים
+קורפוס
+קופונים
+מפרצון
+נעים וחמים
+מבחינה תרבותית
+זרמים
+
+גורש מהארץ
+הופקד
+נגזרים
+
+לא מכבד
+
+דיבוב
+ציבור הבוחרים
+
+שעשע
+סחף
+
+
+
+סיבים
+אגף
+נמלט
+מפלרטט
+גלונים
+גנרטורים
+בעבודת יד
+
+בני ערובה
+שכיחות מקרים
+אינטימיות
+חתלתול
+מלווה כסף
+מנוף
+שווק
+קילומטראז'
+רשויות מקומיות
+מוטנט
+מוטציה
+מיתולוגיה
+ניאון
+צפון מזרחי
+מבחין
+נזירה
+
+
+דוושה
+
+
+הטלות
+
+התחייב
+פולימר
+משקעים
+תובעים
+
+
+הסגר
+שאילתה
+עצרות
+אשדות
+
+
+
+
+
+
+איש מכירות
+ברגים
+חישה
+ביוב
+
+
+דרום מערבי
+נחסך
+
+
+
+תפר
+מצע
+סולטן
+
+בלע
+התנפחות
+סימפטום
+הודה ל
+באופן תיאורטי
+
+
+טונה
+לא בשימוש
+עמקים
+נקודת השקפה
+חומץ
+
+צווים
+פאה
+אקססורי
+
+
+השתייכות
+באגרסיביות
+ליישר
+
+התנצל
+
+אסטרונומיה
+על גבי
+עליית גג
+מושך אליו
+
+
+גוף שידור
+בודהיזם
+ניצנים
+מטמון
+
+לועס
+קוהרנטי
+נוח מאוד
+חברים לנשק
+ויתר
+
+סותר
+התייעץ
+
+עקום
+פוחת
+דינג
+הופסק ייצורו
+זלזול
+
+צוללנים
+מחלק
+הורדות
+
+אכיל
+לתמוך ב
+
+ערבים
+פקס
+כבאים
+
+פאנקי
+גאג
+
+ענקי
+זימים
+חתן
+
+גיטריסט
+מחצית
+גיבוב
+ממחיש
+לא פעיל
+קלטים
+לבדוק
+ביקורות פיקוח
+מפקחים
+אינסטינקטים
+פרשנויות
+
+דפנה
+תביעות משפטיות
+שמאלני
+לגיטימיות
+לירי
+מבחינה מוסרית
+פטרייה
+כובש
+מארגנים
+פרדוקס
+בשלווה
+מחזורי
+
+פודיום
+לגלם
+מתרגל
+התקדם
+דסקית
+
+לשקול מחדש
+הפחתות
+
+
+להתרבות
+
+
+רום
+קלע
+
+בעל מניות
+טורק
+פרוסות
+סויה
+
+
+מוערם
+כלל מדינתי
+נייח
+
+תת-חלוקה
+מצליח
+נכנע
+זפת
+מכסים
+
+
+טורבינה
+לא זמין
+באופן אוניברסלי
+
+התנדב
+עיוות
+ויסקי
+חורפים
+רחם
+יוגורט
+
+
+אלפיני
+
+
+לטעון
+אתאיסט
+יתרות
+רוחב פס
+ברביקיו
+מראש
+דו-קוטבי
+שלפוחית
+ברגים חזקים
+הופצץ
+
+משומר
+קברניטים
+שיירת קרוונים
+
+
+
+חישובי
+מושגי
+הכי מגניב
+
+לח מעט
+מסדי נתונים
+חיוב
+
+פירוט
+
+מיואש
+
+
+במורד הזרם
+עגילים
+רעידות אדמה
+אליטות
+אמפירי
+מוגדל
+אנזימים
+פנטזיות
+תקול
+פורה
+יוצר סרטים
+תצורות
+
+חירויות האדם
+כבשן
+
+גיימר
+נדיבות
+גלוטן
+נקצר
+משקל כבד
+
+מדעי הרוח
+
+מראיין
+
+
+
+מחוקקים בכנסת
+הוחכר
+באופן רופף
+לוטוס
+
+מעטה
+
+מטבולי
+
+מיליטנטי
+מיסיונרים
+כריכה רכה
+סלול
+ביתן
+
+פילוסופים
+עמודי תווך
+
+שיטור
+
+
+
+מדפסות
+מגיב ל
+נבנה מחדש
+מלבני
+רגולטור
+
+ארגון מחדש
+רכוב
+חבלה
+
+סרקזם
+סריקות
+מחפשים
+גזר דין
+סקסיסט
+גילוח
+
+נטרק
+
+עלה על
+ממתקים
+
+כונה
+משגשג
+
+טרנדי
+טרולים
+תחוב
+גידולים
+באופן פה אחד
+
+לא מוכר
+משדרג
+
+
+באלימות
+טריז
+בחוכמה
+קוסמים
+ממכר
+זיקה
+סגסוגת
+אפרטהייד
+
+דלקת פרקים
+
+חבילת קש
+
+מתגאה
+
+
+
+
+מצטט את
+מנחם
+
+ארכובה
+
+סיפונים
+
+שונה זה מזה
+
+פירוק
+
+הכפלה
+
+מתחם
+אוונגלי
+
+עולה על
+
+
+עובדתי
+
+
+
+פמיניסטיות
+
+הונאתי
+
+
+
+חנון מחשבים
+
+
+
+עוינות
+מזמור
+היפותטי
+אינפורמטיבי
+
+
+לפלוש
+נוקאאוט
+פנס
+פשתן
+
+אור ירח
+איל קורא
+יתוש
+מוטל
+נרטיבים
+שם עצם
+
+אלונים
+והלאה
+
+פרדיגמה
+מדרכה סלולה
+יום משכורת
+
+פיזיולוגיה
+יונה עירונית
+רמה גבוהה
+מחזיק ב
+
+תחנת משטרה
+ליגת העל
+מצגות
+התפשטות
+הועמד לדין
+מדומה
+פודינג
+עבר רפורמה
+
+
+
+מזכיר את
+
+טינה
+שרף
+התנגד
+סיבובי
+חלוד
+
+אח או אחות
+
+חלקלק מאוד
+פתקים
+גרב
+מיון
+מחזה
+תקופה קצרה
+אובדני
+רכב שטח
+כנס מדעי
+לשוניות
+מסופים
+
+הקשוח ביותר
+מסלול טיסה
+
+לא מזוהה
+
+
+מרבי
+
+צוואות
+מכשפות
+צעירים
+האשמה
+מתאם
+
+
+היועצים
+דגל ב
+חברות בנות
+אלרגיה
+אסטרונאוט
+
+
+אותנטיות
+מאחורי הקלעים
+
+אמת מידה
+
+זלילה
+ביסקוויטים
+
+
+בורבון
+מפסק
+עוצר נשימה
+
+
+בליטות
+חשבון דיפרנציאלי
+סוגי סרטן
+
+קאסטה
+
+מוחי
+
+
+קולנועי
+
+תא טייס
+קוקטיילים
+מעי גס
+קונסול
+
+
+מתולתל
 ]==])

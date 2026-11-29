@@ -101,15 +101,15 @@ iwanan ang Nalason isip
 iwanan pagsubok
 iwanan sasakyan
 iwanan sasakyan sa poly
-
+inabandona
 abandoned bloodwash kahon patayin kredito
-
+aberasyon
 kakayahan
 kakayahan
 kakayahan kontrolador
 
-
-
+paghuhugas
+mga paghuhugas
 aboard ang krom'gar kariton
 abolish lason
 abom kredito
@@ -150,7 +150,7 @@ tiyak
 tiyak rinsed
 tiyak natulala
 tiyak stunning
-
+kapatawaran
 
 sipsipin
 sipsipin anima
@@ -183,7 +183,7 @@ sipsipin tubig elemental kredito
 absorbed dugo
 pagsipsip
 pagsipsip kalasag
-
+kahangalan
 abuse ito
 kailaliman bag
 kailaliman kabibe
@@ -201,7 +201,7 @@ kailaliman basagin
 kailaliman hampas
 kailaliman ihagis
 kailaliman pagbabago
-
+pabilisin
 pinabilis
 pinabilis balanse trillium tinunaw na metal
 pinabilis makalangit tela
@@ -222,7 +222,7 @@ tinanggap ang anyayahan
 accepting espiritu manggagamot
 
 access kontrol console
-
+pag-aangkop sa klima
 
 ayon
 ayon sa
@@ -248,7 +248,7 @@ acherus deathcharger
 acherus portal manika
 
 
-
+makamit
 achieve takbo
 tagumpay
 tagumpay - labanan galit kasama galit
@@ -392,8 +392,8 @@ aktibo kakayahan
 aktibo palakas
 aktibo chat
 aktibo tile
-
-
+aktor
+aktres
 tunay
 tunay pinsala
 tunay dps
@@ -404,8 +404,8 @@ talaga baliw
 talaga laughed
 Hindi naman pala pangit
 talaga2
-
-
+akupunktura
+patalastas
 adam pagsubok
 adamantine kabibe
 adamantite palaso maker
@@ -423,8 +423,8 @@ adamantite saklaw
 adamantite paghahasa bato
 adamantite sandata kadena
 adamantite weightstone
-
-
+umangkop
+adaptasyon
 adaptive
 adaptive kagamitan
 adaptive pananggalang
@@ -459,11 +459,11 @@ idagdag nakawin maskara orasyon
 idagdag tawagin biswal
 idagdag sa participating percentage
 addicted sa ito laro
-
+karagdagan
 addle humanoid
 
 addon salita
-
+mga addon
 
 address ang problema
 
@@ -486,18 +486,18 @@ iayos ugali
 iayos ang gears
 
 admiral's sombrero
-
+hangaan
 aminin
 
 adopt isang puppy
 
-
+sinasamba
 adorned sceptre boss emote
 adornment ng shells
 adrenalina
 adrenalina bomba
 adrenalina dagsa
-
+nasa hustong gulang
 sumulong
 sumulong sa hakbang 3
 advanced
@@ -508,11 +508,11 @@ advanced target manika - kaganapan 003
 advanced target manika pasibo
 advanced target manika lumitaw epekto
 bentahe
-
+mga kalamangan
 
 adventurer's pagdating
 adventurer's dagsa
-
+mapangahas
 adverse reaksyon
 payo
 payo pag-iwas aura
@@ -550,23 +550,23 @@ aerialist's sipain
 aerie determinasyon
 aery kaluluwa nabihag
 aery kaluluwa nabihag kredito
-
+estetika
 aetha patayin kredito
 aether pagputok
 aether kalasag
 aether paningin
-
+sa pagkakaalam ko
 Oo, tama
-
+panlapi
 affixes ito linggo
 pagdurusa mangkukulam
-
+kayang bilhin
 AFK
 AFK suriin
 AFK pagsasaka
 
 takot
-
+Aprika
 pagkatapos
 pagkatapos isang libo sinusubukan
 pagkatapos lahat
@@ -578,7 +578,7 @@ pagkatapos ang hilahin
 pagkatapos ikaw
 pagkatapos-market burners
 pagkatapossunugin
-
+afterburner
 kabilang-buhay
 bunga
 hapon
@@ -703,7 +703,7 @@ tumutok
 tumutok para
 tumutok ng ang bakal dwarves
 tumutok sa sugat
-
+pag-aimbot
 aimed putok
 hangin
 hangin pagsabog
@@ -738,7 +738,7 @@ airborne lason
 airdrop isang pari
 Eroplano
 Eroplano balat
-
+paliparan
 airport bandila neutral i-click
 barkong panghimpapawid kanyon
 barkong panghimpapawid bagsak 1
@@ -755,7 +755,7 @@ airy pale serbesa
 airy kaluluwa
 aiyu biswal aura
 ak pagsubok
-
+kilala rin bilang
 akali kaligtasan
 akali ritual ng pagkalipol
 akali tulala
@@ -824,11 +824,11 @@ alexstrasza regalo sinag
 alexstrasza regalo biswal
 alexstrasza presensya
 alexstrasza luha
-
+lumot
 algalon kaganapan sinag
 algalon kaganapan sinag climax
 algar patayin kredito
-
+algoritmo
 alicite palawit
 align disk aggro
 pagkakahanay pagkumpleto
@@ -875,7 +875,7 @@ lahat magkasama
 lahat katapusan ng linggo
 lahat2
 allergic reaksyon
-
+mga allergy
 alyansa
 alyansa embahador
 alyansa lobo
@@ -931,7 +931,7 @@ alyansa torneo eligibility pakawalan
 alyansa biswal
 alyansa nanalo
 
-
+payagan
 kaakit-akit
 kaakit-akit aura
 kaakit-akit perfume
@@ -972,7 +972,7 @@ Sige tapos
 din
 din gawin
 din2
-
+alt na karakter
 alt account
 alt karakter
 alt palakaibigan
@@ -1000,9 +1000,9 @@ binago kaldero lason
 binago anyo
 alternate kapangyarihan dagdagan
 alternating bukal
+bilang alternatibo
 
-
-
+bagaman
 alumeth's labi
 palagi
 palagi dito
@@ -1023,7 +1023,7 @@ ay
 ay ako patay
 amakkar's kidney putok
 amakkar's bulsa inumin
-
+amalgama
 amani labanan oso
 amani dragonhawk
 amani kapangyarihan
@@ -1090,7 +1090,7 @@ amberfly idolo
 ambermill mahikero baguhin
 amberseed patayin kredito
 amberstill depensa kredito
-
+kakayahan sa dalawang kamay
 kapaligiran bangkay angkla lumitaw
 kapaligiran bangkay gagamba lumitaw
 kapaligiran fx
@@ -1103,7 +1103,7 @@ tambang misyon kredito
 tinambangan
 tinambangan ni thisalee
 tinambangan kalagayan
-
+Amerika
 amatista sobrang karga
 amatista petrification
 amatista tubig
@@ -1112,7 +1112,7 @@ ammen lambak lashling
 bala
 bala kariton rockets
 amnennar's poot
-
+amnesya
 
 maibigin
 maibigin rooster
@@ -1134,7 +1134,7 @@ isang windfur kasama aura
 anachronos pangitain simulan
 anachronos pangitain musika
 Sobrang isip walang aksyon
-
+suriin nang mabuti
 
 anatomical manika
 ninuno pagkadi-nakikita
@@ -1163,7 +1163,7 @@ angkla dito bago
 angkla lubid
 angkla sa skulls
 angkla biswal
-
+nakaangkla
 
 sinaunang
 sinaunang amber
@@ -1229,13 +1229,13 @@ anduin's basag binti
 anemone kemikal pagkuha
 anemone isda tagapag-alaga
 anemone amoy ulap
-
-
-
+pampamanhid
+mga pampamanhid
+anghel
 angel ng kamatayan
 angelic muog
 angelic balahibo
-
+mga anghel
 galit
 galit sinag
 galit kampo susi
@@ -1293,20 +1293,20 @@ animation kanselahin
 bukong-bukong kagat
 bukong-bukong bitak
 anklet kasama ginto bells
-
+lipulin
 annihilate demonyo
-
+nilipol
 pagkalipol
+tagapuksa
 
-
-
+anibersaryo
 ihayag
 ihayag akkokoz lumitaw
 ihayag shoxtik lumitaw
 ihayag lagim lumitaw
 ihayag zul'farrak zombie
 announcer kontrol aura
-
+inis
 
 nakakainis
 nakakainis buzz
@@ -1325,11 +1325,11 @@ sagot hindi mali
 sagot oo tama
 sagot oo mali
 
-
-
+mga sagot
+langgam
 Kontrabida
 antechamber teleport
-
+himno
 anti mahika kabibe
 anti mahika sona
 anti-hangin kanyon
@@ -1351,8 +1351,8 @@ anti-personnel kanyon
 anti-pirata bomba
 anti-kamandag
 
-
-
+antibiotiko
+pag-asam
 anticipation ng digmaan
 antimagic pintig
 antlers ng malorne
@@ -1368,8 +1368,8 @@ anuniaq's lambat
 anveena enerhiya ubusin
 anveena's bilangguan
 palihan i-click manika
-
-
+pagkabalisa
+balisa
 anxious dagsa
 kahit ano
 anuman dps
@@ -1381,7 +1381,7 @@ anuman skips dito
 anuman tanks
 anuman tips para ito boss
 anuman tips para ito piitan
-
+kahit sino
 sinuman
 sinuman isang panday
 sinuman buhay
@@ -1394,11 +1394,11 @@ may tao ba
 Kahit ano
 kahit ano kaya mangyari
 Kahit ano bago
-
+kahit kailan
 kahit paano
 kahit paano2
 
-
+kahit saan
 
 aod espesyal
 aod espesyal - vegard
@@ -1417,7 +1417,7 @@ aoe pagsubok
 aoe ang adds
 hiwalay
 
-
+kawalang-interes
 apexis kristal pagbuhos
 apexis emanations
 apexis kaliwanagan
@@ -1426,7 +1426,7 @@ apexis paghihiganti
 apexis pagtawag
 apexis vibrations
 
-
+apokalipsis
 apollo's tali
 
 apothecary's nasusunog tubig
@@ -1434,7 +1434,7 @@ apothecary's lason
 apparatus ng khaz'goroth
 
 apparently sila sabihin
-
+mga multo
 
 
 appearance - horde mangkukulam
@@ -1446,7 +1446,7 @@ mansanas durugin
 mansanas nahuhulog sa lupa
 mansanas-berry hooch
 apples sa oranges
-
+aplikante
 ilapat
 ilapat anemone chemicals
 ilapat argent kabayo
@@ -1493,7 +1493,7 @@ applying ang pain
 pahalagahan
 pahalagahan ito
 pahalagahan ang anyayahan
-
+nadakip
 aprentis
 aprentis alchemist
 aprentis arkeologo
@@ -1795,7 +1795,7 @@ pamamana target manika sakay sasakyan
 pamamana target manika sasakyan itala
 archimonde apoy
 archimonde's kadiliman
-
+pang-arkibo
 archivist's emblema
 
 archmage altaeric baguhin
@@ -1922,13 +1922,13 @@ argent karunungan
 Mas maganda nga siguro
 maaaring ang pinakamahusay
 maaaring ang pinakamasama
-
+makipagtalo
 pagtatalo
 argus anino mahikero baguhin
 argus' talaarawan
 
 aria ng masama luckydo
-
+bumangon
 arlokk baguhin
 braso
 braso patay pinsala kologarn
@@ -1939,13 +1939,13 @@ braso shado-pan tusok bitag
 braso walisin
 braso ikaw mismo
 armadillo tuta
-
+armagedon
 armed at delikado
 pag-aarmas lupa minahin
 pag-aarmas biswal kahel
 pag-aarmas biswal pula
 pag-aarmas biswal dilaw
-
+tigil-putukan
 armoire kamera
 armoire di-nakikita
 baluti
@@ -1974,8 +1974,8 @@ nakabaluti pula dragonhawk
 nakabaluti skyscreamer
 nakabaluti Maniyebe gryphon
 nakabaluti titanium salamin
-
-
+mga baluti
+panday ng baluti
 braso
 braso likod likod
 braso mandirigma
@@ -1988,15 +1988,15 @@ arngrim's ngipin
 aronus custom sakay
 paligid
 paligid tatlumpu
-
-
+ayusin ang pagkakasunod
+arestuhin
 arrest kultista
 pagdating
 pagdating ng ang naaru
 
 
-
-
+kayabangan
+mayabang
 palaso
 palaso pagsalakay
 palaso channel kono pagsubok
@@ -2100,13 +2100,13 @@ Sa lalong madaling panahon
 asaq conversation kredito
 
 ascend sa ang langit
-
+pangingibabaw
 ascendant hampas
 pag-akyat
 abo
 abo elemental lumitaw
 abo bagyo
-
+nahihiya
 ashbringer
 ashbringer buzzsaw
 ashbringer vo
@@ -2174,8 +2174,8 @@ aspeto ng thekal
 aspeto ng venoxis
 aspeto yugto orasyon
 aspeto
-
-
+sakalin
+pagkasakal
 pwet
 puwit payaso
 umaatake putok ng pana
@@ -2194,7 +2194,7 @@ ng mamamatay-tao saplot
 ng mamamatay-tao paningin
 ng mamamatay-tao paningin pampaganda
 ng mamamatay-tao gumapang
-
+paslangin
 assassinate magpahingamas kaunti lookout
 pagpaslang
 pagpaslang kaganapan simulan
@@ -2224,11 +2224,11 @@ Takdang-aralin
 tulong
 tulong kampeon
 tulong ang tank
-
+katulong
 
 Kung sakaling
-
-
+asteroyd
+hika
 
 astral pagkakahanay
 astral baluti
@@ -2290,13 +2290,13 @@ atal'ai lason
 atal'ai kalansay totem
 kumain na
 kumain at kaliwa hindi crumbs
-
+atletika
 atiesh biswal
 
-
+pagbabayad-sala
 atrophic suntok
 atrophic lason
-
+pagkasayang ng kalamnan
 ikabit baterya 1
 ikabit baterya 2
 ikabit kanyon bola 1
@@ -2468,7 +2468,7 @@ attacked manlalaro
 umaatake pagalingin sipsipin bug
 umaatake lamang kaliwa
 umaatake sa ako
-
+umaatake
 attacking manlalaro
 pagtatangka
 
@@ -2477,8 +2477,8 @@ pansin
 pansin saklaw
 pansin saklaw pagkawala
 pansin saklaw nawala
-
-
+nagpapahina
+pagpapahina
 ugali
 akitin
 akitin eel
@@ -2498,12 +2498,12 @@ naka-tono sa kalikasan 10 dose pagbawas
 naka-tono sa kalikasan 2 dose pagbawas
 naka-tono sa kalikasan 25 dose pagbawas
 pagtutono sa ang ubod
-
+umaayon
 Paalam
 subasta
 subasta bahay
 
-
+ugh
 palakasin sakit
 palakasin rune
 palakasin paningin
@@ -2576,7 +2576,7 @@ mahigpit earthsiege brilyante
 mahigpit primal brilyante
 mahigpit anino brilyante
 Australya
-
+awtor
 auto atake
 auto apoy
 auto lumaki
@@ -2587,7 +2587,7 @@ Auto translate
 auto tungkod
 auto-ayusin
 Autobiograpiya
-
+awtomatikong kanyon
 
 Kasalanan ng autocorrect
 autokill lawin
@@ -2607,7 +2607,7 @@ avatar ng kawalan ng pag-asa
 avatar ng liyab
 avatar ng hakkar ay tinawag
 avatar ng jade
-
+ipaghiganti
 tagapaghiganti paghatol bonus
 ng tagapaghiganti kalasag
 ng tagapaghiganti trillium panangga sa binti
@@ -2625,7 +2625,7 @@ iwasan ito
 iwasan ang sinag
 iwasan ang sinag
 iwasan ang mekaniko
-
+maiiwasan
 
 avoidance ng ang ahas
 avruu's bilog
@@ -2699,7 +2699,7 @@ axis model - kaban dugo likod
 aynasha palaso
 aynasha pana
 aynasha ugat
-
+yo
 aysa binabati kita timer
 aysa bumagsak barko tagapag-alaga aura
 aysa tagapag-alaga aura
@@ -2752,7 +2752,7 @@ sanggol paligo
 sanggol pampalasa
 babysitting raptor
 
-
+mga binata
 likod
 likod at forth
 likod sa ang simula muli
@@ -2789,14 +2789,14 @@ likod sa ang pangunahing puntos parirala
 likod sa ang puntos
 Balik bukas
 likod pataas
-
-
+sakit sa likod
+pambali ng likod
 
 sumabog
 background aura
 likodkamay
 
-
+pagbalik
 backpack
 backpack kalagayan
 backpack biswal
@@ -2805,9 +2805,9 @@ backslash pagtutok
 likodsaksakin
 backup
 backup mananalakay
+paatras
 
-
-
+bakterya
 masama
 masama pwet
 masama ugali
@@ -2839,13 +2839,13 @@ masama panahon
 masama winner
 masama2
 masama3
-
+masamang tao
 tsapa ng kypari zar
 tsapa ng ang tagapagtanggol
 tsapa ng ang swarmguard
 badger medalyon
 
-
+nang masama
 
 bael'gar's maapoy esensya
 baelog's valhalla putok
@@ -2862,8 +2862,8 @@ pain ito dito
 pain orca
 pain ang boss
 pain sila
-
-
+nagpapain
+maghurno
 bake mulgore pampalasa tinapay
 inihurno manta sinag
 inihurno rockfish
@@ -2921,7 +2921,7 @@ balnazzar baguhin
 balnazzar baguhin tulala
 
 bambina's paghihiganti
-
+naloko
 
 ban ito
 ban taunts isang mogu
@@ -2949,8 +2949,8 @@ banda ng ang walang hanggan restorer
 banda ng ang walang hanggan sage
 banda ng tapang
 benda
-
-
+nabendahan
+pagbebenda
 bandaito ay guile
 bandit's insignia
 salot
@@ -2974,7 +2974,7 @@ itaboy sarili
 itaboy kalagayan malaki dilaw
 itaboy kalagayan maliit dilaw
 itaboy thundering pagkakatapon
-
+ipinatapon
 banished mula shattrath lungsod
 pagpapatapon
 pagpapatapon ng kaliskis
@@ -3005,7 +3005,7 @@ banshee banta
 
 banshee's mahika salamin
 banshee's kalasag
-
+biruan
 bar
 baradin paggaling inumin
 baradin hawakan closure babala
@@ -3031,7 +3031,7 @@ tinik karayom
 tinik lambat
 tinik putok
 tinik kagat
-
+mga tinik
 halos hindi
 halos hindi buhay
 Muntik na hindi umabot
@@ -3070,9 +3070,9 @@ bariles ng isda sa likod
 bariles sarado
 bariles pagtutok
 bariles ihagis
-
+humaharurot
 barreled kontrol aura
-
+mga bariles
 barrens mamukadkad
 barrens bilis
 barrens toughness
@@ -3082,7 +3082,7 @@ harang channel
 harang ng liwanag
 harang tindig
 barrrage ng apoy
-
+pakikipagpalitan
 
 
 base kampo marka
@@ -3301,7 +3301,7 @@ hayop pagsubaybay
 beast's marka
 beastcaller ihagis
 hayop baraha
-
+mamamatay ng hayop
 talunin
 talunin isang patay kabayo
 talunin pababa
@@ -3319,7 +3319,7 @@ dahil
 dahil ng
 beckon ng anachronos
 beckon pabo
-
+kumaway
 
 maging
 maging boss anino
@@ -3329,8 +3329,8 @@ maging stormwind harbor tagapagtanggol
 maging2
 kama
 
-
-
+bubuyog
+karne ng baka
 beehive kalagayan
 naging
 naging isang habang
@@ -3347,7 +3347,7 @@ serbesa basted baboy-ramo tadyang
 serbesa paghahatid
 serbesa salamin
 serbesa-basted buwaya
-
+salagubang
 beetle lungga
 
 bago
@@ -3370,7 +3370,7 @@ simulan namuong hamog hininga atake
 simulan korrah's tour
 beginner palakaibigan
 simula
-
+linlangin
 behemoth salakay
 likod
 likod sa episodes
@@ -3391,7 +3391,7 @@ Maniwala ka sa sarili mo
 maniwala ito o hindi
 maniwala ako
 maniwala kami kaya manalo
-
+naniwala
 
 kampana
 kampana channel
@@ -3402,7 +3402,7 @@ tiyan pagsabog
 tiyan harangin
 tiyan expelly
 tiyan flop
-
+mapabilang
 ibaba
 Below freezing
 ibaba sero
@@ -3425,11 +3425,11 @@ sinturon ng ang titan
 bangko
 bangko ang manlalaro
 bangko warmer
+naupo sa bangko
 
-
-
-
-
+pagbabasbas
+pakinabang
+mga benepisyo
 nagwawala
 nagwawala vo pumutok
 berserker aura
@@ -3452,7 +3452,7 @@ berzerker apoy pagsabog
 besalt kuneho orasyon tagalikha
 beseech basbas
 
-
+kubkubin
 pinakamahusay
 pinakamahusay kaso senaryo
 pinakamahusay deals anywhere
@@ -3482,7 +3482,7 @@ bestial sigaw
 bestial pagmamalaki
 bestial atungal
 bestial poot
-
+matalik na kaibigan
 bestie kilos
 bestow dugo
 pagkakaloob ng angerforge
@@ -3493,7 +3493,7 @@ pagkakaloob ng ironstar
 pagkakaloob ng moltenfist
 pagkakaloob ng shadowforge
 pagkakaloob ng thaurissan
-
+pusta
 
 beta lalaki
 bethekk's basbas
@@ -3529,9 +3529,9 @@ bfgc kumpleto
 bg pumutok
 bg reprospuwersa - ondeath proc aura
 
-
+pagkiling
 bisikleta
-
+tawad
 bidding ginto
 malaki
 malaki sanggol
@@ -3641,8 +3641,8 @@ gapos ng kidlat reflexes
 gapos ng pagpapasakop
 binge nanonood
 bio basagin
-
-
+talambuhay
+biyolohiya
 
 
 bipsi's guwantes
@@ -3661,11 +3661,11 @@ kaarawan
 kaarawan keyk
 Handaan sa kaarawan
 birthing liyab
-
+pinakamahusay na gear
 bis kagamitan
 puta
-
-
+pagrereklamo
+masungit
 
 kagat
 kagat knut
@@ -3907,7 +3907,7 @@ blanche boomer inumin kapangyarihan bar
 blanche boomer inumin kapangyarihan pindutan
 blanche eliksir ng replenishment
 blanched karayom kabute
-
+kumot
 pagsabog
 pagsabog nova
 pagsabog ng hangin
@@ -3919,7 +3919,7 @@ pagsabog alon
 pagsabog-brewed
 blastbarrel tripulante pundasyon
 
-
+sinabog
 blasted lumalapag
 blasterboot talon 01
 blasterboot talon 02
@@ -4023,7 +4023,7 @@ pinagpala trillium sinturon
 pinagpala trillium greaves
 pinagpala sandata coating
 pinagpala salamangkero langis
-
+pagpapala
 basbas
 basbas ng a'dal
 basbas ng aessina
@@ -4149,9 +4149,9 @@ bulag bantay
 bulag lugar
 bulag hampas
 bulag batang dragon
-
+nabulag
 blinded ni galit
-
+piring
 blindfold larawan
 nakakasilaw dumi
 nakakasilaw alikabok
@@ -4166,7 +4166,7 @@ nakakasilaw kuyog
 nakakasilaw lason
 nakakasilaw sapot
 bulaggilid
-
+nabigla
 
 blingtron musika
 kurap
@@ -4248,8 +4248,8 @@ harangin halaga 93
 harangin2
 blockade pagsabog kuneho - apoy
 blockade pagsabog kuneho - tubig
-
-
+naharang
+pagharang
 blonde nakasakay yak
 dugo
 dugo at kulog
@@ -4362,7 +4362,7 @@ dugo tigre panangga sa dibdib
 dugo tigre balikat
 dugo uod
 dugo-soaked invitation
-
+madugong labanan
 bloodbath pindutan
 bloodbathed frostbrood tagalupig
 
@@ -4422,7 +4422,7 @@ duguan wyrmhide guwantes
 duguan wyrmhide helmet
 duguan wyrmhide binti
 duguan wyrmhide balikat
-
+pagpapadugo
 bloodlord's aura
 uhaw sa dugo
 uhaw sa dugo kalagayan
@@ -4461,7 +4461,7 @@ bloodstone
 bloodstone banda
 bloodstone teleport
 dugobagyo
-
+daluyong ng dugo
 bloodtalon inakay aura
 bloodtalon pito
 uhaw sa dugo
@@ -4548,7 +4548,7 @@ uhaw sa dugo wyrmhide balikat
 
 
 
-
+lason ng dugo
 bloodvine bota
 bloodvine salamin
 bloodvine pantalon
@@ -4581,7 +4581,7 @@ madugo pagpapakamatay
 madugo tubig pampaganda
 mamukadkad
 mamukadkad buwan lotus
-
+namumulaklak
 bulaklak
 bulaklak pagtutok
 namumukadkad sinaunang
@@ -4703,7 +4703,7 @@ bluetip medalyon
 pagsisinungaling
 pagsisinungaling misyon kredito
 Prangka
-
+labo
 blurred bilis
 blurring hiwa
 blushleaf latak
@@ -4733,7 +4733,7 @@ bangka pagtutok manika
 bangka teleport
 bobbing para apples
 bodacious pinto knocker
-
+tinalo nang husto
 bodily linisin
 katawan
 katawan at kaluluwa
@@ -4742,7 +4742,7 @@ katawan ng bato
 katawan hilahin
 katawan bagsak
 katawan ilipat
-
+suntok sa katawan
 
 bog latigo
 bogblossom tulak
@@ -4779,7 +4779,7 @@ matapang matingkad na pula rubi
 matapang ng ahas mata
 
 
-
+pagpapatibay
 bolstering presensya
 kidlat
 kidlat salakay dawag
@@ -4871,8 +4871,8 @@ buto-puti primal raptor
 bonechewer kagat
 bonechewer bulok
 bonechilling blizzard
-
-
+pambali ng buto
+gilingan ng buto
 bonereaver's gilid
 buto ng bwonsamdi
 buto ng bwonsamdi aura
@@ -4880,7 +4880,7 @@ buto ng pagbabago
 bonescythe bracer
 bonescythe panangga sa dibdib
 bonescythe kaban
-
+tinik ng buto
 
 siga pagbabalatkayo
 siga superbuff
@@ -4898,7 +4898,7 @@ bonus igulong
 bonus igulong pagsubok
 bonus runic kapangyarihan
 bony baluti
-
+suso
 boogaloo pagsabog
 aklat
 libro artifact
@@ -4911,7 +4911,7 @@ libro ng bituin
 libro ng kaligtasan
 libro ng ang ages
 
-
+naka-bookmark
 aklattindahan
 pagsabog
 pagsabog bota
@@ -4935,7 +4935,7 @@ biyaya ng buhay
 biyaya ng ang loa
 palakas
 dala lang
-
+mga booster
 boosting serbisyo
 bota heel kasama scrollwork
 bota sa ang ulo
@@ -4957,8 +4957,8 @@ bota ng bigkasin kadiliman
 bota ng wintry tibay
 
 booze lumura
-
-
+binatukan
+hangganan ng bansa
 borderline posible
 inipin
 borean baluti kit
@@ -4969,7 +4969,7 @@ naiinip
 naiinip ng laro
 borer barena
 nakakabore
-
+humiram
 hiniram walis
 hiniram oras
 boss
@@ -5195,7 +5195,7 @@ lumulundag kidlat
 lumulundag kidlat bounced
 lumulundag kidlat pumutok
 lumulundag salakay
-
+matalbog
 nakatali
 nakatali liyab
 nakatali servant
@@ -5213,11 +5213,11 @@ bounty ng ang ani
 pana
 pana sa ako
 mangkok
-
+mga mangkok
 bowmen manika
 
 bowmen lumalamon mantis
-
+mga pana
 putok ng pana
 putok ng pana epekto liyab patch
 kahon
@@ -5226,7 +5226,7 @@ boxed pagsabog pagsabog
 Boksing
 lalaki
 lalaki2
-
+nobyo
 
 
 bracelet ng jade at coins
@@ -5281,13 +5281,13 @@ brann paglipad yugto marka
 brann kalusugan tagasuri
 brann senyales sa sarili
 brann baguhin
-
+kayabangan sa tapang
 matapang
 brave's sinag
 brave's sinag epekto
 bravo kumpanya pagsahimpapawid
 bravo kumpanya bukid kit
-
+away
 brawl boss manalo kontra
 basagulero pagsabog
 basagulero bahagi 00
@@ -5391,7 +5391,7 @@ hininga ng sargeras
 hininga ng ang itim prinsipe
 hininga ng ang dragon
 hininga ng y'shaarj
-
+huminga
 breathe malalim
 paghinga Ehersisyo
 paghinga apoy
@@ -5493,7 +5493,7 @@ brewfest toast
 brewfestive pista sasakyan
 
 timplahelmet
-
+pagtitimpla
 brewing biswal
 brewmaiden mawala kontrol aura
 brewmaiden spotlight
@@ -5512,7 +5512,7 @@ brewmoon Pistang teleport
 
 
 brianna's experimental orasyon
-
+suhol
 tulay
 tulay kaganapan
 bridges nasunog
@@ -5608,13 +5608,13 @@ tol tiwala
 tol ano
 tol2
 pagsahimpapawid kristal mensahe
-
+pambobomba sa gilid
 brogg's totem
 inihaw bloodfin
 inihaw dragon handaan
 inihaw bundok trout
 broiling lava aura
-
+walang pera
 broke ang itala
 basag
 basag bilang impyerno
@@ -5705,12 +5705,12 @@ kayumanggi ahas
 kayumanggi lobo
 
 bruh sandali
-
+pasa
 bruiser natutulog
 bruising suntok
 brunnhildar pagbabalatkayo
 brunnhildar pre-pagpapalabas
-
+sipilyo
 sunog
 sunog sunugin aura
 sunog nasunog lugar visualization
@@ -5768,7 +5768,7 @@ bula iwisik
 bula bitag kamatayan aura
 bula pataas
 
-
+nakabula
 bula
 bumubula
 bumubula amber
@@ -5778,7 +5778,7 @@ bumubula inumin
 bumubula halo
 bumubula uhog
 bumubula pus
-
+mabula
 bubbly pampalamig
 buck kaliwa babala
 buck kanan babala
@@ -5787,7 +5787,7 @@ timba ulo
 timba lumalapag
 timba listahan
 timba ng meaty aso pagkain
-
+nagsisipa
 budd manika 01
 budd tulak
 budd nedreck - ihagis botelya
@@ -5850,7 +5850,7 @@ gusali apoy
 gusali bilis
 gusali bilis epekto
 gusali bilis pumutok
-
+mga build
 
 bulging bag ng charms
 bulging ng basagulero purse
@@ -5878,7 +5878,7 @@ bungie talon 01
 kuneho pagsunog
 kuneho sakay sasakyan
 
-
+boya
 
 burd sticker epekto
 pasanin ng kawalang-hanggan
@@ -6033,7 +6033,7 @@ nasusunog sugat
 nasusunog poot
 
 burnt puno biswal
-
+dumighay
 lungga
 lungga atake
 lungga palayo
@@ -6045,7 +6045,7 @@ lungga kredito sa amo
 lungga sa sa paghahari puntos
 lungga paghahanda
 lungga biswal
-
+naghuhukay
 pagputok
 pagputok sa ang seams
 pagputok pinsala
@@ -6067,7 +6067,7 @@ pagputok ng liwanag
 pagputok ng bilis
 pagputok ng bilis - permanent
 pagputok shoot
-
+pumuputok
 bursting pagmamalaki
 bursting binhi
 buru baguhin
@@ -6077,7 +6077,7 @@ ilibing samuel's labi
 ilibing ang hatchet
 
 bus tigil
-
+palumpong
 
 
 
@@ -6092,9 +6092,9 @@ butcher biyakin
 butcher ubusin
 
 
-
-
-
+puwit
+mantikilya
+paru-paro
 pindutan 1
 pindutan 10
 pindutan 2
@@ -6118,7 +6118,7 @@ buying isang takbo
 
 buzzard kagat
 buzzer sapilitang paggawa
-
+lagari
 bwemba pagsahimpapawid
 bwemba's tulong
 bwonsamdi buto dot
@@ -6144,7 +6144,7 @@ c'est la vie mahaba
 
 caber epekto
 caber ihagis
-
+halakhak
 
 cackling alulong
 bangkay collage hover
@@ -6152,11 +6152,11 @@ bangkay tulala
 bangkay ihagis
 bangkay uod
 
-
+kapihan
 hawla hulihin pagkawala ng ilaw aura
 hawla bitag
 hawla bitag - tawagin
-
+nakakulong
 
 caimas paganahin itlog
 caimas pana-panahon
@@ -6164,13 +6164,13 @@ cairne pyre kredito
 
 keyk
 caladis brightspear pagkadi-nakikita
-
+kalamidad
 calcinder apoy biswal
+kalkulahin
 
-
-
+kinalkula
 calculated pagalingin
-
+kalkulasyon
 
 caledis's pagbabalatkayo
 calen humanoid baguhin
@@ -6355,7 +6355,7 @@ tawag workers
 tawag wyrmrest tagalupig
 tawag xink's pandurog
 tawag2
-
+tinawag
 Sabi ko na nga ba
 tawag blaithe
 tawag para hangin suporta
@@ -6370,7 +6370,7 @@ tawag ang ibon
 tawag ang karaban
 tawag wildhammer gryphon mananakay
 tawag punasan
-
+kalupitan
 tawag
 tawag para tulong
 kalmado
@@ -6384,8 +6384,8 @@ kalmado repleksyon
 kalmado ang bagyo
 calming pababa
 calming awit ng ang mang-aawit
-
-
+kaloriya
+dumating na
 came mula wala
 kamelyo estatwa orasyon epekto
 kamelyo durugin
@@ -6616,17 +6616,17 @@ kanselahin whirly-hangin tagapag-alaga aura
 kanselahin wrynn aura
 kanselahin zazzo's auras
 kanselahin sona aura
+kinansela
 
 
-
-
+kandidato
 candied matamis potato
 kandila
 kandila pagsabog
 
 canh's kayamanan
 canned init
-
+kanibalisahin
 cannibalize karne biswal
 cannibalize biswal
 kanyon
@@ -6683,7 +6683,7 @@ limitasyon ng ang hilaga
 limitasyon ang bandila
 limitasyon ang node
 limitasyon iyong tama
-
+may kakayahan
 
 kapasitor paglabas
 kapasitor sobrang karga
@@ -6739,7 +6739,7 @@ nabihag totem kredito amo
 nabihag totem pana-panahon
 nabihag mabangis kamelyo
 nabihag yak
-
+nanghuhuli ng
 
 
 kotse
@@ -6772,7 +6772,7 @@ alaga
 mag-ingat
 mag-ingat tumutok
 mag-ingat humihila
-
+nang maingat
 carefully nangongolekta
 alagamas kaunti
 caress ng kamatayan
@@ -6941,9 +6941,9 @@ hulihin ako
 hulihin ang tubig espiritu
 salo sila
 Usap tayo mamaya
-
-
-
+kategorya
+hito
+katedral
 catseye eliksir
 catseye ultra salamin
 nahuli isang plainshawk
@@ -6977,12 +6977,12 @@ kaldero purification
 kaldero lubid
 kaldero selector
 kaldero stir
-
+sanhi
 cause at epekto
 
-
-
-
+naging sanhi
+nagiging sanhi
+nagdudulot
 nakakalason amber
 nakakalason dugo
 nakakalason gas
@@ -7000,7 +7000,7 @@ tuyuin
 tuyuin amo
 tuyuin ang sugat
 tuyuin sugat
-
+sinunog ang sugat
 pagpapaso ubod
 pagpapaso liyab
 pagpapaso liyab karga
@@ -7008,7 +7008,7 @@ pagpapaso liyab
 pagpapaso sinag
 pagpapaso pagalingin
 pagpapaso hampas
-
+mapag-ingat
 kuweba
 kuweba discovery pumutok
 kuweba pagsabog
@@ -7016,7 +7016,7 @@ kuweba sa
 kuweba ng scrolls kredito
 kuweba-sa
 cavernous atungal
-
+uwak na huni
 cayden tambang misyon kredito
 
 cc dito
@@ -7028,7 +7028,7 @@ cc ang adds
 
 
 
-
+itigil
 cease teleport
 celebras naghihintay
 Ipagdiwang
@@ -7087,19 +7087,19 @@ cenarion pananggalang
 cenarius pasukan manika
 cenarius kaganapan amo
 censer ng walang hanggan paghihirap
-
+pagsaway
 censure ng paghihirap
 censure ng walang hanggan paghihirap
 gitna
 gitna aoi
-
+nakasentro
 central liyab proteksyon kalasag
 centrifuge ubod pasibo
 centrifuge ubod biswal
 centrifuge kalasag
 ceramic libing urn
 
-
+tiyak na
 certificate ng ownership
 certified basura
 
@@ -7107,8 +7107,8 @@ cerulean regalo ng ang tagak
 cerulean spellthread
 chabal's fetish
 
-
-
+ipa
+pagkapahiya
 kadena
 kadena kidlat
 kadena sunugin
@@ -7140,7 +7140,7 @@ nakakadena pagalingin
 nakakadena isip
 nakakadena sparks
 nakakadena sa stables
-
+machine gun
 pagkakadena
 pagkakadena pagluluto
 pagkakadena delivering
@@ -7197,7 +7197,7 @@ ng manghahamon sulo
 Mapaghamon
 Mapaghamon sigaw
 
-
+hunyango
 kampeon
 kampeon ng hellscream
 kampeon ng ramkahen
@@ -7241,7 +7241,7 @@ palitan2
 palitan3
 binago
 binago aking isip
-
+mga pagbabago
 changing ang subject
 channel
 channel hangin kalasag
@@ -7409,7 +7409,7 @@ pang-akit bato higante
 pang-akit sully
 pang-akit taylor
 pang-akit woodland nilalang
-
+nabighani
 nasunog oso kabobs
 nasunog lupa
 nasunog lobo karne
@@ -7418,9 +7418,9 @@ charscale binti baluti
 habulin
 habulin pababa
 habulin sila
-
-
-
+humahabol
+pagsabihan
+pinagsabihan
 chat
 chat bula
 chat emote aura
@@ -7437,7 +7437,7 @@ mandaya kamatayan
 mandaya piliin
 cheated kamatayan
 daya
-
+pandaraya
 cheating kamatayan
 suriin
 suriin labanan
@@ -7466,24 +7466,24 @@ suriin iyong messages
 checking account
 
 suriinpuntos
-
-
+siyap
+hiyaw ng suporta
 cheer pataas yi-mo iwanan
-
-
+masayahin
+tagay
 keso
 keso ulo
 keso ito
 keso estratehiya
 cheetah takbo
-
+kusinero
 chef's sombrero
 cheiftain hampas
 kemikal bomba
 kemikal ulap
 kemikal liyab
 kemikal peel
-
+kimika
 chen carries isang bariles
 chen's Pistang inumin
 chen's kuwento
@@ -7532,7 +7532,7 @@ chieftain's totem kalagayan
 chieftan's tawag
 chihozen binono - kostyum
 chihozen binono bariles aura
-
+pamumula sa lamig
 bata
 bata ng tortolla
 bata2
@@ -7576,8 +7576,8 @@ nakakatakot hipo
 nakakatakot alon
 nakakatakot hangin
 nakakatakot salita
-
-
+panginginig
+malamig-lamig
 chimaeron kakayahan
 chimaeron malapitan atake
 chimera putok
@@ -7587,7 +7587,7 @@ chimeric guwantes
 chimeric pantalon
 chimeric tsaleko
 china bansa
-
+Intsik
 
 
 chirping kahon
@@ -7600,7 +7600,7 @@ cho paputok
 cho kamay kanyon
 cho teapot amo
 chocking buhangin
-
+tsokolate
 chocolate pagdiriwang keyk
 chocolate biskwit
 chocolate halimbawa
@@ -7646,10 +7646,10 @@ pumili yalia sagewhisper
 tagain
 tagain shadra
 tagain puno
-
+koro ng kanta
 chosen ng elune
 chosen isa
-
+Pasko
 makulay kaguluhan
 makulay balabal
 makulay guwantes
@@ -7707,7 +7707,7 @@ cinderweb supot
 cinderweb supot pinsala
 cinderweb itlog hatch
 cinderweb filament
-
+sinehan
 cinematic - isip kontrol
 cinematic timer
 cinnabar bijou
@@ -7722,7 +7722,7 @@ bilog ng buhay paghahanda
 bilog target
 circlet ng mahiwaga lakas
 circular blizzard
-
+sirko
 citation kailangan
 cities sa alikabok
 citizen kostyum
@@ -7732,7 +7732,7 @@ citrine singsing ng mabilis paggaling
 lungsod
 lungsod atake tagapagtanggol onspawn
 ck linya pinsala pagsubok
-
+angkinin
 claim dalampasigan gilid tunay estate
 claiming labi
 claiming tubig
@@ -7740,10 +7740,10 @@ kabibe bar
 kabibe chowder
 
 clamshell banda
-
+angkan
 palakpak
 palakpak 'em sa irons
-
+pumalakpak na
 banggaan
 klase
 klase kredito epekto
@@ -7924,7 +7924,7 @@ nalinis para teleport
 nalinis ito silid
 clearing nilalaman
 clearing sa boss
-
+malinaw
 clearly ang pinakamahusay
 clearly ang pinakamasama
 linisinmisyon
@@ -7937,10 +7937,10 @@ biyakin ang adds
 biyak trigger
 panghiwa bmrglbrm's whale dissection
 panghiwa ihagis
-
+pagtaga
 clefthide binti baluti
-
-
+awa
+ikuyom
 
 clever ashyo's paggaling globo
 clever plant pagbabalatkayo
@@ -7950,7 +7950,7 @@ i-click ako
 i-click ang lever
 i-click ang bilog
 i-click sa sakay pumutok
-
+kliyente
 
 Cliffhanger
 cliffwalker apoy
@@ -8017,8 +8017,8 @@ nakatago hakbang
 pagkukubli
 pagkukubli manok
 pagkukubli manok balabal
-
-
+bugbugin
+orasan
 
 orasan kahon
 orasan gnome
@@ -8052,13 +8052,13 @@ sarado circuit
 sarado minded
 sarado recruitment
 sarado tesseract epekto
-
-
+nagsasara
+pagsasara
 closing ang portal
 tela
 damit
 clothing tindahan
-
+pamumuo ng dugo
 ulap
 ulap aura
 ulap pagputok
@@ -8088,7 +8088,7 @@ payaso fiesta
 payasomundo
 pamalo
 pamalo epekto
-
+pinalo ng pamalo
 Walang alam
 clump suriin
 clumsy putok
@@ -8105,7 +8105,7 @@ Clutch sa dulo
 clutches ng masama
 
 Coach
-
+mamuo
 
 
 coalescing anino
@@ -8143,7 +8143,7 @@ kobalt kalansay susi
 kobalt tenderizer
 kobalt triangle kalasag
 kobalt digmaan talbuk
-
+kobra
 cobra inakay
 cobra putok
 cobra hampas
@@ -8155,7 +8155,7 @@ cobrascale talukbong
 titi
 
 supot
-
+nakabalot sa cocoon
 
 kape
 Coffee break
@@ -8179,7 +8179,7 @@ barya ng suwerte
 barya ng serendipity
 barya kislap
 barya ihagis
-
+nagkataon
 malamig
 malamig linisin
 malamig mata
@@ -8218,7 +8218,7 @@ gumuguho takipsilim portal
 kwelyo kalagayan
 collateral pinsala aura
 collateral pinsala kredito
-
+kasamahan
 tipunin
 tipunin pinagpala tubig
 tipunin blushleaf kunin
@@ -8316,7 +8316,7 @@ combo puntos naantala
 combo puntos
 combo suntok
 combobulating iwisik
-
+magliyab
 
 pagkasunog
 pagkasunog epekto
@@ -8331,11 +8331,11 @@ halika sa mga tsong tayo na pumunta
 halika kasama ako
 halikalikod
 comeback hari
-
+komedya
 dumarating
 kometa
 comet's bakas
-
+komportable
 
 comfortable katad sombrero
 comfy raccoonskin sombrero
@@ -8351,11 +8351,11 @@ utos argent skytalon
 utos demonyo
 utos presensya
 commandeered kanyon epekto
-
+komandante
 commander tumayo handa
 commanders' lakas
 commanding sigaw
-
+komento
 comment ibaba
 commentator's utos
 
@@ -8369,21 +8369,21 @@ commune kasama ang ninuno
 komunikasyon pagkasira
 komunikasyon broke pababa
 komunikasyon ay susi
-
+komunyon
 communique - tawagin iba pa target
 komunidad
-
+komposisyon ng team
 compact ani mangaani
 compact ani mangaani kit
-
+siksik
 kasama
 kasama chat orasyon
 kasama pana-panahon pagalingin
 kumpanya
 Ihambing
 Ihambing runes
-
-
+kompas
+napilitan
 compelling pangitain
 compelling pangitain bahagi 02
 Mapagkumpitensya
@@ -8421,12 +8421,12 @@ pagkumpleto aura
 pagkumpleto suriin
 pagkumpleto kaganapan - alyansa
 pagkumpleto kaganapan - horde
-
-
-
+masalimuot
+komposisyon
+pag-compost
 compound mata
-
-
+i-compress
+kompromiso
 kompyuter
 kompyuter overheating
 kompyuter Agham
@@ -8436,7 +8436,7 @@ concealing hamog
 concentrated kaakit-akit perfume tapon
 concentrated irresistible pabango tapon
 concentrated mutasyon
-
+konsentrasyon
 concentration aura
 
 Konsiyerto
@@ -8456,15 +8456,15 @@ nakabibingi apakan
 nakabibingi hampas
 nakabibingi ihagis
 nakabibingi alon
-
-
-
+pagkondena
+kondensasyon
+i-condense
 
 
 condesned mana pulbura
 conductive kalasag
 conductive tubig
-
+konduktibidad
 daluyan antas
 daluyan sobrang karga
 daluyan sa ang espiritu kaharian
@@ -8475,23 +8475,23 @@ kono ng apoy
 kono ng kidlat
 kono orasyon
 cones basag
-
-
+magtapat
+pagtatapat
 confessor tagumpay
 confessor's poot
 confidence ng kros
-
+kumpiyansa
 
 configure pagsalakay
 configure pagsalakay - malinis pataas
-
-
+kumpirmahin
+kumpirmasyon
 confirmation prompt pumutok
 
 
 conflagrate sarili proc
 conflagrated sandata
-
+malaking sunog
 conflagration pagsabog
 confounding suntok
 confounding liyab
@@ -8506,7 +8506,7 @@ namuo kawalan ng pag-asa
 namuo kawalan ng pag-asa biswal
 namuo lagim
 namuo lagim biswal
-
+namumuo
 congealing dugo
 binabati kita
 binabati kita sa
@@ -8553,7 +8553,7 @@ conjured pagkain
 conjured tubig
 conjuring pagkain
 conjuring tubig
-
+nakakonekta
 connected kaharian
 koneksyon
 May problema sa connection
@@ -8565,28 +8565,28 @@ pananakop ng ang sinauna
 pananakop puntos
 
 consecrated sandata
-
+konsagrasyon
 consecration diskwento
-
+dahil dito
 conservator's hawak
 conservatory teleport
-
-
+isaalang-alang
+pare-pareho
 console
 constant rune
 constellation yugto epekto
 constellation yugto pumutok
-
-
-
+pagtitibi
+saligang batas
+sakalin nang mahigpit
 constricting tanikala
 
-
+paghigpit
 constriction totem aura
 constrictor galamay
 itayo harang
 itayo hittin' ya
-
+nagtatayo
 konstruksyon bar movement
 konstruksyon ulap
 lamunin
@@ -8636,12 +8636,12 @@ lumalamon hangin
 pagkonsumo
 pagkonsumo epekto
 pagkonsumo pana-panahon
-
+kontak
 
 contagion ng bulok
 container ng rats
 containment sinag
-
+pagmumuni-muni
 ng manlalaban depensa
 ng manlalaban kaliskis ng dragon sinturon
 ng manlalaban kaliskis ng dragon bota
@@ -8712,8 +8712,8 @@ Tapos na ang content
 Content creator
 nilalaman drought
 
-
-
+konteksto
+kontinente
 
 contributing wala
 kontrol
@@ -8753,7 +8753,7 @@ controversial paksa
 convalescence ng hangin
 conventional karunungan
 conversing kasama anduin
-
+pagpapalit
 conversion sinag
 gawing
 gawing rune pagsubok
@@ -8806,7 +8806,7 @@ cooling hininga
 cooling pababa
 cooling sarado
 coolup sampal
-
+i-coordinate
 coordinate mas mabuti
 tanggapin mo
 tanggapin mo at seethe
@@ -8860,14 +8860,14 @@ corehound bota
 corlok's bungo barahe
 corlok's bungo barahe knockdown
 
-
-
+sulok
+nasukol
 cornish rex pusa
 coronet ng verdant liyab
-
+kabo
 Korporasyon
 corporeal balik
-
+pagkamaterial
 bangkay pagputok
 bangkay sumabog
 bangkay pagsabog
@@ -9263,7 +9263,7 @@ kosmiko durugin
 kosmiko durugin biswal kalagayan
 kosmiko hampas
 costs isang braso at isang binti
-
+ubo
 maaari
 Pwede pang gumanda
 Pwede pang lumala
@@ -9295,13 +9295,13 @@ kontrahampas
 bansa
 Country music
 coup de biyaya
-
+kupon
 tapang
 
 kurso mapa
 korte ng buto yugto ilipat
 korte ng buto paghahanda
-
+pinsan
 takpan
 takpan ang manggagamot
 covered sa watermelon
@@ -9310,12 +9310,12 @@ baka
 baka innards visible
 duwag
 coward's daan labas
-
-
+kaduwagan
+pagkaduwag
 cowardly citizen pumutok
 cowardly paglipad
 cowardly magsasaka pumutok
-
+mangilabot
 cower sa takot
 cowering atungal
 coyote espiritu depawn aura
@@ -9330,7 +9330,7 @@ alimango pagbabalatkayo
 alimango entrails
 alimango ningning
 alimango bitag biswal
-
+mga alimango
 bitak coconut
 bitak knuckles
 bitak putok
@@ -9342,7 +9342,7 @@ basag mogu runestone
 basag kabibe
 cracking suntok
 cracking bato
-
+lagitik
 lumalagitik liyab
 lumalagitik liyab
 lumalagitik galit
@@ -9388,7 +9388,7 @@ tuso lava koral
 tuso orasyon
 tuso tigre opal
 tuso pula oniks
-
+pagsisiksik ng aral
 
 
 cranberry server
@@ -9429,7 +9429,7 @@ kahon kalagayan
 kahon biswal
 crates dinala
 crates patayin kredito
-
+maduwag
 gumagapang minahin
 gumagapang minahin pagsabog
 gumagapang minahin kontrolador pana-panahon
@@ -9452,7 +9452,7 @@ baliw salamin
 baliw mana regen
 baliw isipan
 baliw2
-
+krema
 likhain
 likhain aberration
 likhain kasuklam-suklam
@@ -9890,7 +9890,7 @@ likhain zul'drak daga
 likhain zul's aura
 likhain2
 likhaintotem
-
+malikhain
 lumikha gawin tingnan di-nakikita
 lumikha sakay pating
 lumikha tingnan di-nakikita
@@ -9945,13 +9945,13 @@ nakakatakot kahon hanapin target
 nakakatakot kahon agawin
 nakakatakot kahon pasibo
 nakakatakot hop
-
-
+i-cremate
+kremasyon
 
 crescendo ng pagdurusa
 tuktok ng paghihiganti
 tripulante
-
+krimen
 pulang-pula
 pulang-pula asido
 pulang-pula itaboy
@@ -9994,7 +9994,7 @@ nakakahiya behaviour
 nakakahiya lords
 nakakahiya meme
 nakakahiya worthy
-
+lumpuhin
 cripple kalagayan
 nakakalumpo kagat
 nakakalumpo suntok
@@ -10029,7 +10029,7 @@ maliit na hayop-killer
 maliit na hayop-killer atake
 
 croc meryenda
-
+buwaya
 buwaya au gratin
 buwaya frag
 buwaya gumbo
@@ -10045,10 +10045,10 @@ Cross realm
 krus server
 krus na tulay
 krus sa pamamagitan
-
-
+pana na makina
+mga crossbow
 crossed sa ibabaw
-
+yumuko
 uwak
 uwak diskwento
 uwak handaan
@@ -10076,7 +10076,7 @@ magaspang takipsilim pagbabalatkayo
 magaspang takipsilim pagbabalatkayo 2
 
 
-
+paglalayag
 gumuguho
 gumuguho arko
 gumuguho ruin
@@ -10222,7 +10222,7 @@ kristal tulog
 kristal pagsulpot
 kristal tangler
 kristal tali
-
+mag-kristal
 kristal hangin
 kristal lupa
 kristal apoy
@@ -10274,7 +10274,7 @@ cult pagbabalatkayo
 kultista talukbong
 cultivate packet ng binhi
 cultivated kapangyarihan
-
+paglilinang
 pepe
 tasa
 tasa ng kafa
@@ -10301,8 +10301,8 @@ mausisa wolvar tuta
 
 curling itim cord
 curling usok
-
-
+masungit na matanda
+pera ng bansa
 
 current kalagayan ng ang laro
 curruption ng digmaan malinis-pataas
@@ -10405,7 +10405,7 @@ isinumpa swabby helmet
 isinumpa sa maging masama
 isinumpa veil
 isinumpa pangitain ng sargeras
-
+mga sumpa
 curtain tawag
 curtain ng namuong hamog kalagayan
 custodian ng oras
@@ -10417,7 +10417,7 @@ custom error
 custom epekto 06
 custom epekto 07
 custom maglakad
-
+adwana
 
 putulin
 putulin at tuyo
@@ -10431,7 +10431,7 @@ putulin scrap metal
 putulin ang paggaling
 putulin sa itim
 putulin sa ang habulin
-
+bawas oras
 
 cutter laser
 cutter laser target
@@ -10441,8 +10441,8 @@ cutting laser
 
 
 cyanigosa baguhin
-
-
+siklo
+pagbibisikleta
 cycling Isport
 buhawi
 buhawi aggro
@@ -10477,9 +10477,9 @@ punyal hampas iii
 punyal hampas iv
 punyal hampas v
 punyal itapon
+mga punyal
 
-
-
+mga daily
 araw-araw
 araw-araw na misyon
 
@@ -10532,7 +10532,7 @@ shet
 dampen pinsala
 dampen pinsala pampaganda
 dampen mahika
-
+pagpapahina ng epekto
 dampening bukid
 dampening alon
 dalaga ni ang shore patayin kredito
@@ -10568,7 +10568,7 @@ delikado tubig
 dangle mabangis karot
 
 
-
+mapangahas na
 daring i-defuse
 madilim
 madilim animus
@@ -10754,7 +10754,7 @@ darkbrand balikat
 madilimtimpla lager
 darkcrest taskmaster buhay
 
-
+padilimin
 darken tagabantay
 darken pangitain
 
@@ -10896,7 +10896,7 @@ pagkalito
 pagkalito kaligtasan
 pagkalito kaligtasan kanselahin
 pagkalito sarili
-
+nahilo
 dazed - ng tagapaghiganti kalasag
 dazed at nalilito
 dazing kalasag
@@ -10922,10 +10922,10 @@ i-deactivate lahat anvils
 i-deactivate lakas bukid
 i-deactivate gabi elf buwan kristal
 i-deactivate runes
-
+na-deactivate
 deactivated lumitaw tagapangasiwa
 deactivated turret kamatayan ulat
-
+nagde-deactivate
 deactivating kapangyarihan source
 patay
 patay at buried
@@ -10952,8 +10952,8 @@ patay hangin
 patay sona
 patay-eye's intuition
 patay2
-
-
+pamanhirin
+asintado
 pataylinya
 nakamamatay asido
 nakamamatay tumutok
@@ -11008,7 +11008,7 @@ deadmines dinamita
 pataytimbang
 deadwind web
 pataysona
-
+nabingi
 nakabibingi alulong
 nakabibingi atungal
 nakabibingi tili
@@ -11111,7 +11111,7 @@ kamatayan-warmed sinturon
 deathblade rocket barahe
 deathblood kamandag
 kamatayanmamukadkad
-
+nakamamatay na hampas
 deathblow x11 salamin
 kamatayankidlat
 
@@ -11164,7 +11164,7 @@ deathwing's pader ng apoy
 
 debatably mas mabuti
 debate pamalo
-
+pahinain
 nakakapanghina sinag
 nakakapanghina salakay
 nakakapanghina talupan
@@ -11174,7 +11174,7 @@ nakakapanghina iwisik
 nakakapanghina hampas
 nakakapanghina hipo
 nakakapanghina kamandag
-
+panghihina
 debit baraha
 guho
 panghina
@@ -11186,16 +11186,16 @@ panghina sarili
 panghina spam pagsubok
 panghina uber pagalingin sa ibabaw oras
 panghina2
-
+na-debuff
 
 debug - aura kalagayan kit bug
 debug - console isulat
 debug likhain samophlange manual
-
+pugutan
 decapitating suntok
 decapitating hampas
 decapitating sipa
-
+pagpugot
 
 pagkabulok
 pagkabulok laman
@@ -11205,13 +11205,13 @@ decayed lakas
 deceitful pagsabog
 deceptively madali
 deceptively mahirap
-
-
+magpasya
+lipulin nang lubos
 decimate kalagayan
 decimating hampas
-
+pagpuksa
 decimation talim
-
+i-decipher
 desisyon
 baraha apoy
 baraha apoy pinsala pana-panahon
@@ -11221,16 +11221,16 @@ baraha ng trades
 
 declined ang anyayahan
 declined ang rez
-
-
-
+pag-decode
+mabulok
+nagbabaklas
 decontaminate entablado 1
 decontaminate entablado 2
 decontaminate entablado 3
-
+dekontaminasyon
 pain
 pain pasabog
-
+pagbaba
 decrease mana halaga - mahiwaga
 decrease mana halaga - apoy
 decrease mana halaga - namuong hamog
@@ -11243,7 +11243,7 @@ decree ng ang madilim ginang
 
 decrepit lagnat
 
-
+nagde-decrypt
 
 Dedikado
 malalim
@@ -11344,8 +11344,8 @@ defiant at galit na galit
 defias pagbabalatkayo
 defias tore ii
 defias tore iii
-
-
+i-defibrillate
+dungisan
 defile uther's libingan
 defiled lupa
 defiling aura
@@ -11354,7 +11354,7 @@ defiling aura
 definitely huli laro
 definitely gumagana
 deflecting hangin
-
+paglihis
 deforestation kredito
 maliksi ametrine
 maliksi baga topaz
@@ -11364,13 +11364,13 @@ maliksi lava koral
 maliksi hari topaz
 maliksi tigre opal
 maliksi pula oniks
-
+nabubulok
 
 degenerative kagat
-
-
+pagbaba ng kalidad
+digri
 degreelessness mode
-
+mga digri
 
 
 
@@ -11386,7 +11386,7 @@ naantala pipe rejection talon
 burahin initial sandata
 burahin plans
 burahin ang laro
-
+binura
 deleted mula ang server
 marupok arcanite converter
 marupok dugo garnet
@@ -11414,9 +11414,9 @@ Masarap mangisda
 Masarap karne
 masarap roasted baboy-ramo
 masarap sagefish buntot
-
-
-
+natutuwa
+kaaya-aya
+nagdedeliryo
 delirious hiwa
 ihatid
 ihatid lasing usa
@@ -11439,17 +11439,17 @@ delora sigaw pagbubukod 4
 baha
 baha aura kanselahin
 baha ng anino
-
+nagdedeliryo sa ilusyon
 delusions ng jin'do
 deluxe pansit kariton
 deluxe pansit kariton kit
 deluxe pansit sopas
 
 dematerialize baluti
-
+demensya
 demo sigaw sensor
 Demokrasya
-
+gibain
 demolish baluti
 
 tagawasak kanyon
@@ -11554,15 +11554,15 @@ demonyo pananggalang
 demonology mangkukulam
 demonyo baraha
 demonyo ng ang nakaraan
-
+pahinain ang loob
 nakakapanghina bandila
 nakakapanghina mmmrrrggglll
 nakakapanghina atungal
 nakakapanghina tili
 nakakapanghina sigaw
-
+na-demote
 denouement multo
-
+tuligsain
 makapal pagsabog pulbura
 makapal dinamita
 makapal embersilk benda
@@ -11571,7 +11571,7 @@ makapal paghahasa bato
 makapal bato estatwa
 makapal weightstone
 dented kalasag ng horuz killcrow
-
+dentista
 
 
 
@@ -11580,10 +11580,10 @@ dependable pinsala
 
 
 deplete ang susi
-
+naubos
 depleted totem kredito
 depleted-kyparium rocket
-
+pagkaubos
 ipadala bomba-bot
 ipadala pagsabog kahon
 ipadala butcherbot
@@ -11599,9 +11599,9 @@ ipadala troop
 depositing jungle hops
 depositing likido apoy
 depositing espiritu-kissed tubig
-
-
-
+kasamaan
+nalulumbay
+depresyon
 depsawn frostborn axemaster
 lalim salakay
 lalim salakay pagbibilang pintig
@@ -11609,33 +11609,33 @@ lalim salakay pagsabog
 deputize ahente ng nozdormu
 deputy clunky lakas gawin
 der'izu pokus
-
+nadiskaril
 
 dertrok isip kontrol
-
+bawasan ang kulay
 
 descent sa loob kabaliwan teleport
-
-
-
+ilarawan
+paglalarawan
+lapastanganin
 nilapastangan
 nilapastangan palaso
 nilapastangan lupa
 nilapastangan langis
 nilapastangan sandata
-
+paglapastangan
 desecration braso
 
 deselect sarili
 disyerto
 disyerto soro interact
 tumakas
-
+patuyuin
 designate target
 
 
 
-
+pagkatiwangwang
 kawalan ng pag-asa
 kawalan ng pag-asa stricken
 mawala
@@ -11736,17 +11736,17 @@ desperado galit
 desperado paninindigan
 desperado bilis
 desperado tumayo
+sa kabila ng
 
-
-
+panghimagas
 dest alikabok pagsabog
+destabilisasyon
 
-
-
+i-destabilize
 destabilize asul dragonshrine
+na-destabilize
 
-
-
+tadhana
 
 wasakin
 wasakin lahat drakes
@@ -11838,7 +11838,7 @@ mapanira pananggalang
 mapanira pananggalang patayin kredito
 mapanira pananggalang powerup
 
-
+detalye
 
 
 detained kultista kredito
@@ -11876,13 +11876,13 @@ tuklasin bulong
 detected pintig
 pagtuklas
 pagtuklas epekto
-
+lumala
 determinasyon
 determinado
 determinado gore
 determinado shuffle
 determinado saksakin
-
+pagpigil
 deth metal
 deth hampas
 pasabugin
@@ -11905,7 +11905,7 @@ pagsabog misyon kredito
 pagsabog pagkakasunod
 
 
-
+wasak
 mapangwasak arko
 mapangwasak earthblow
 mapangwasak lundag
@@ -11916,7 +11916,7 @@ mapangwasak ihagis
 mapangwasak saksak
 pagkawasak
 pagkawasak pumutok
-
+bumuo
 devestating suntok
 devestating durugin
 lumihis isda
@@ -11959,15 +11959,15 @@ lumalamon hamog
 lumalamon salot
 devout pananampalataya
 dew ng walang hanggan umaga
-
+mahusay ang kamay
 dgk tali placeholder
-
+diyabetis
 
 diabolic lunas
 diagnostic pagkakasunod
 diagonal dausdos
 diagonal dausdos epekto
-
+diyalogo
 
 
 
@@ -11983,11 +11983,11 @@ brilyante marka
 brilyante singsing
 brilyante kaluluwa
 brilyante-putulin refractor saklaw
-
+pagtatae
 titi
 titiulo
-
-
+nagdidikta
+diktadura
 ginawa
 ginawa sinuman mamatay doon
 ginawa hindi
@@ -12008,8 +12008,8 @@ mamatay galit
 namatay
 namatay takot
 diemetradon alulong
-
-
+namamatay
+diyeta
 
 
 iba
@@ -12071,19 +12071,19 @@ dimensional ripper - lugar 52
 
 dimensional sipsipin
 dimensius pagpapakain
-
+bawasan
 diminish kapangyarihan
 diminish kaluluwa
 diminsh kapangyarihan
 diminutive supot
 dinah manika orasyon
 dingy salamangkero sombrero
-
+hapunan
 dinner oras
 dino anyo
 dino karne kredito
 dino-pagkumpuni
-
+diplomasya
 diplomatic kaligtasan
 nakakatakot hayop
 nakakatakot hayop pokus tsuper
@@ -12102,7 +12102,7 @@ direbrew salakay
 direbrew's agawan ng armas
 direct pinsala
 direksyon
-
+mga direksyon
 Direktor
 direhorn salakay
 direhorn salakay epekto
@@ -12110,7 +12110,7 @@ direhorn pagbabalatkayo
 direhorn pasibo
 direhorn pasibo epekto
 direhorn runt
-
+panaghoy
 
 dirk's rememberin' lason
 dumi
@@ -12151,11 +12151,11 @@ nakakabaldado epekto
 nakakabaldado lason
 nakakabaldado transporter misyon kredito
 Kahinaan
-
+hindi sang-ayon
 disallow demonyo bilog tawagin
+maglaho na
 
-
-
+nakakadismaya
 agawan ng armas
 agawan ng armas bomba bot
 agawan ng armas tagal pagbawas
@@ -12165,7 +12165,7 @@ agawan ng armas sarili
 agawan ng armas kalasag pagsubok
 agawan ng armas pagsubok
 agawan ng armas bitag
-
+dinisarmahan
 disarming apoy
 disarming galit
 disarming galit epekto
@@ -12180,27 +12180,27 @@ disciple ng elune pagkadi-nakikita q1
 disciplinary aksyon
 disciplinary tungkod
 disiplina
-
+disiplinado
 disciplined mangkukulam
 disciplined kapangyarihan
 disciplines excluded aura
 disciplining tungkod
 disco bola
 discolored paggaling inumin
-
+lituhin
 discombobulator sinag
 Disconnect
-
+nadiskonekta
 disconnected muli
 disconnected mula server
 
 discordant pagsulpot biswal
 diskwento
 Tuklasin
-
+natuklasan
 discreet mahika
-
-
+pag-usapan
+paghamak
 sakit
 sakit hininga
 sakit latigo
@@ -12222,14 +12222,14 @@ disembodied jormungar patayin kredito
 
 disenchant biswal
 
-
-
+umaatras
+pagkalas
 disgustado
 disgustado galit
 pagbabalatkayo
 disguised marmot
-
-
+pagkasuklam
+nasusuklam
 kadiri
 nakakadiri oozeling
 nakakadiri spora
@@ -12238,19 +12238,19 @@ nakakapanghina suntok iii
 nakakapanghina suntok iv
 nakakapanghina suntok v
 nakakapanghina tawa
-
-
+walang dangal
+nadismaya
 pagkawatak-watak
 pagkawatak-watak sinag
 pagkawatak-watak sinag precast
 pagkawatak-watak laser
+pagkakahiwalay
 
-
-
+baklasin
 dismantle baluti
 dismantled baluti
-
-
+putul-putulin
+pumuputol
 dismembering bangkay
 pauwiin
 pauwiin gargoyle
@@ -12274,7 +12274,7 @@ pagbaba pagsabog
 pagbaba suntok
 pagbaba putok
 pagbaba sumibol
-
+lituhin ang direksyon
 
 disorienting atungal
 disorienting tili
@@ -12300,9 +12300,9 @@ iwaksi bitag
 dispell dugongipin
 dispelling pagsusuri
 
-
+ikalat
 disperse neutralizing ahente
-
+kumakalat na
 pagkalat
 pagkalat bomba biswal
 pagkalat takbo
@@ -12338,13 +12338,13 @@ gumagambala ang artifact
 pagkagambala
 pagkagambala sinag
 disruptor pagsabog
-
+disertasyon
 
 
 dissolve baluti
 dissolve mineral
 dissonance bukid
-
+distansya
 distance tagatunton
 distant liyab
 distillation kumpleto
@@ -12424,12 +12424,12 @@ pagsisid walisin
 
 divining balumbon orasyon
 divining trance
-
-
-
-
-
-
+pagka-diyos
+dibisyon
+pagkakawatak-watak
+diborsyo
+pagkahilo sa ulo
+nahihilo
 dizzying ulap
 dizzying ulap pampaganda
 
@@ -12491,7 +12491,7 @@ docks bandila neutral i-click
 docks bantay puntos tagatunton aura
 doktor
 
-
+dokumentaryo
 iwasan
 iwasan likod
 iwasan salakay
@@ -12538,10 +12538,10 @@ ginagawa dailies
 dojani eel kuryente
 manika
 Dolphin
-
+paamuin
 kapangyarihan
 kapangyarihan offensive dakila parangal
-
+nangingibabaw
 dominant isip
 maghari
 maghari nilalang
@@ -12549,7 +12549,7 @@ maghari demonyo
 maghari dakila pating - triggered
 maghari isip
 maghari isip proteksyon
-
+dinomina
 dominated pandaren kalayaan kredito
 dominating hampas
 paghahari
@@ -26428,4 +26428,7702 @@ bawatkatawan
 
 ginang
 
+
+ginamit
+kailanman
+
+
+pampubliko
+mga babae
+kaso
+kasama ang
+mga lalaki
+
+serbisyo
+gumagamit
+
+kurso
+pinakakaunti
+ibig sabihin
+balita
+
+
+panlipunan
+
+
+
+
+
+nakaraan
+dahil sa
+kinabukasan
+
+
+
+sining
+
+dating
+mga bata
+
+kasalukuyan
+narinig
+mag-aral
+sarili
+mga estudyante
+mga salita
+
+gastos
+parang
+isyu
+
+
+termino
+petsa
+
+isama
+mga magulang
+kabuuan
+nangyari
+
+seguridad
+mag-asawa
+mangyari
+
+pribado
+mga problema
+karapatan
+
+tanawin
+disenyo
+
+interes
+mas matagal
+sulit
+mga lugar
+
+mga libro
+
+mga tanong
+relasyon
+pinagmulan
+halaga
+opisyal
+
+modelo
+larawan
+mga grupo
+
+iba't iba
+pinamunuan
+mas mababa
+kalidad
+kasangkot
+wika
+
+
+mga tuntunin
+ipinanganak
+nagpasya
+itinuring
+sa ngayon
+mga event
+banyaga
+lahi
+tila
+
+
+
+pigura
+
+mga bahagi
+mga patakaran
+
+patungo
+mga paraan
+
+sinundan
+propesyonal
+inilabas
+panganib
+bola
+
+mga kaso
+
+porsyento
+
+diretso
+bisitahin
+pinapayagan
+mga fan
+paglago
+
+
+
+pamantayan
+limitado
+
+ginastos
+
+nanonood
+dagdag
+pagkakaiba
+mga plano
+presyon
+teksto
+
+indibidwal
+nangunguna
+milya
+partikular
+rehiyon
+seksyon
+
+sa buong
+
+lampas
+mga kondisyon
+mga puwersa
+mga numero
+makabuluhan
+paborito
+mga level
+
+litrato
+nag-post
+kaligtasan
+parang maganda
+mga team
+inanunsyo
+nagtatanong
+koleksyon
+nagpatuloy
+nagkakahalaga
+dinisenyo
+inaasahan
+nangyayari
+kasama na
+lalo na
+magkasya
+
+mga layunin
+kailangan ko
+interesado
+hukom
+mga linya
+materyal
+pinangalanan
+
+produkto
+
+
+mga manggagawa
+mga feature
+lumalaki
+imahe
+karamihan
+
+pagbubukas
+opinyon
+pisikal
+maabot
+pinakamalaki
+mga dahilan
+
+nagtataka
+kumpara
+pagsisikap
+natapos
+
+
+
+kakulangan
+pinakabago
+maramihan
+mas matanda
+pumasa
+mga larawan
+mga aktibidad
+kompetisyon
+direkto
+engrande
+tumaas
+swerte
+mga pangalan
+mga resources
+
+nahuli
+direktang
+nagmamaneho
+
+pinakamalaking
+makina
+mapansin
+pagpaplano
+ipinakita
+
+mga kotse
+mga epekto
+ganap
+
+hawak
+
+realidad
+
+mga karakter
+napakarami
+mga presyo
+
+ipinapakita
+gumagamit ng
+mga komento
+kahulugan
+
+aktibidad
+
+
+kondisyon
+init
+pinakamataas
+matatagpuan
+inalok
+naglalagay
+
+mga bituin
+naglalakad
+
+paghahanap
+inilagay
+proteksyon
+naabot
+sumakay
+
+pinirmahan
+mga uri
+suot
+mga hayop
+lumalabas
+mga ideya
+pinapanatili
+mga tala
+itinaas
+solusyon
+mga kanta
+
+nagiging
+natatakpan
+
+nabanggit
+karamihan ay
+may-ari
+mga litrato
+dati
+mapagtanto
+
+sukat
+
+mga pananaw
+umaarte
+mga aksyon
+henerasyon
+mas malaking
+
+bumalik
+upuan
+tila naman
+pag-unawa
+ahente
+awtoridad
+nagiging ganap
+memorya
+pagtaas
+nagsilbi
+
+sayang
+nangyayari ngayon
+paraan
+
+nananatili
+mga user
+ligaw
+dumating
+nagpapatuloy
+pinakadakila
+
+mga pelikula
+pigilan
+tinanggal
+hanggang
+gulo
+mga video
+mga customer
+impluwensya
+
+pagbaril
+
+
+mga klase
+
+
+
+mga aso
+mga pagsisikap
+
+patunayan
+libu-libo
+mga unit
+
+mga card
+nagbabago
+
+nagawa
+
+patpat
+kagandahan
+usapan
+nagtatapos
+umiiral
+mga imahe
+
+
+responsibilidad
+bahagya
+magmungkahi
+mga iniisip
+gamutin
+iba't ibang uri
+mga armas
+
+mga alok
+nag-order
+
+sanggunian
+mga account
+manonood
+mas malapit
+
+tapat
+mga kasinungalingan
+banggitin
+mga utos
+mga panig
+mga hakbang
+
+lasa
+mga desisyon
+
+
+
+panimula
+mga link
+
+pares
+mga piraso
+
+itaas na
+pinanood
+handang
+aksidente
+alternatibo
+nagdadala
+kapasidad
+talakayan
+tungkulin
+damdamin
+lumilipad
+ihalo
+mga opsyon
+alisin
+mga palatandaan
+gumagastos
+sumusuporta
+ginamot
+lumiliko
+karamihan ng tao
+mga elemento
+
+nilayon
+mga kapangyarihan
+kita
+amerikana
+pag-uugali
+mga katawan
+mga kapatid
+lumilikha
+
+nakalista
+
+
+nakaplano
+mga set
+
+mas bata
+mga atake
+pinagsama
+naglalaman
+daloy
+tumataas
+
+pinili
+ibinahagi
+naipit
+iminungkahi
+sinuportahan
+itinuro
+nagdadagdag
+pinapayagan ang
+inilapat
+kumpirmado
+
+mga ulo
+umaasa
+nagsisinungaling
+
+na-pull
+ruta
+na-save
+
+mga halaga
+naglakad
+
+
+umuunlad
+mga baril
+butas
+mga interes
+panloob
+mga sulat
+nakikinig
+
+kawan
+naitala
+medyo
+nagbabahagi
+
+tiwala sa sarili
+mga tama
+pagkakakilanlan
+
+sukatin
+
+mga may-ari
+mga post
+ibinunyag
+hatiin
+gawain
+apektado
+inaprubahan
+inangkin
+isinasaalang-alang
+pinalawig
+mga salik
+kasalanan
+humiga
+mga ilaw
+milyon-milyon
+halo-halo
+nang maayos
+nabawasan
+mga kinakailangan
+siguraduhin
+bukod dito
+sisihin
+nakolekta
+tukuyin
+
+mga halimbawa
+tinanggal sa trabaho
+natukoy
+inilunsad
+
+napansin
+dumadaan
+mga posisyon
+natitira
+nakapuntos
+mga tira
+bisyon
+
+nag-aalala
+pinapahintulutan
+
+krisis
+naihatid
+tinantya
+
+mga sandali
+kabila
+mga pahina
+nanatili
+
+naghahain
+pakikibaka
+tema
+karaniwan na
+nakasanayan
+dala-dala
+napili
+kombinasyon
+kostumer
+pinuputol
+pagnanais
+ipinagkaloob
+
+daan-daan
+pinabuti
+sa malaking bahagi
+tumatawa
+
+irekomenda
+tinukoy
+
+
+
+nainis
+pakpak
+mga ibon
+hinaharap
+dinirekta
+libangan
+mga bukid
+mga kalakal
+isabit
+
+pangunahin
+
+nag-aalok
+reserba
+mga pagbabalik
+hilera
+mga bahagi ng stock
+mga tiket
+sa tabi
+
+suntok
+ugnayan
+kontrolado
+mga deal
+paghahatid
+
+mga device
+mga pangarap
+nag-enjoy
+ipinaliwanag
+mga mukha
+mga laban
+isang milya
+galaw
+napagtanto
+magparehistro
+nag-iipon
+kumakanta
+mga kasangkapan
+
+mga digmaan
+dekada
+guhit
+pabor
+bisita
+
+banghay
+posibilidad
+
+kumatawan
+mga review
+mga eksena
+
+pangungusap
+mga tip
+sinanay
+bungkos
+paborito ko
+kalat
+
+naganap
+magulang
+permanente
+kasiyahan
+
+imbakan
+may hilig
+masikip
+
+hindi tulad ng
+
+
+umiiyak
+depende sa
+dahilan
+eksperto
+madalas
+biyaya
+sana
+kilalanin
+kahalagahan
+inilatag
+ang huli
+
+mga kasosyo
+nagtatanghal
+pananaw
+i-promote
+mga kuwarto
+malubha
+ipagpalagay
+
+mga biktima
+mga ahente
+dumalo
+
+lalim
+kinita
+pag-iral
+mga karanasan
+ekspresyon
+nagtungo
+
+
+mga kasanayan
+ginhawa
+pinalitan
+paglaban
+mga kalsada
+medyo naman
+
+
+
+na-update
+nasuri
+palagian
+mga petsa
+mga pinto
+hinihimok
+imperyo
+nakakatuwa
+
+insidente
+naka-link
+mga mensahe
+i-print
+tumigil
+tumanggi
+nag-uulat
+
+
+
+mga edad
+
+
+malapad
+
+
+paligsahan
+mga pagkamatay
+depende
+iginuhit
+mga bayarin
+taas
+hinahayaan
+opisyal na
+
+hilaw
+mga rehiyon
+kinakatawan
+
+mga upuan
+pagdurusa
+
+hindi kilala
+
+nakalakip
+inatake
+awtomatiko
+
+asal
+isang dekada
+mga pagkakaiba
+mga eksperto
+ipinahayag
+pantasya
+agaran
+pagpapakilala
+makilala
+kinilala
+nakarehistro
+regular na
+
+mga panahon
+
+saksi
+mga pagkakataon
+pagkabata
+paghahambing
+sumasaklaw
+detalyado
+
+nasugatan
+
+musikal
+mga bagay
+tutol
+organisado
+protektado
+
+sipi
+mga pahayag
+suspek
+manumpa
+mga teknik
+kurbata
+uso
+yarda
+pag-apruba
+mga pagtatangka
+mga kampeon
+maglaman
+mga itlog
+katumbas
+medyo rin
+itinatag
+mga function
+nakabitin
+panloob na
+mga isla
+
+minarkahan
+mga alaala
+mga bundok
+patakbuhin
+karera
+inirerekomenda
+
+
+mga solusyon
+mga anak na lalaki
+tradisyon
+binisita
+biswal
+nakamit
+inamin
+mga hamon
+epektibo
+malawakan
+hinarap
+
+manghuli
+pagpapabuti
+sa simula
+mga marka
+natamo
+nangako
+ulitin
+bumabalik
+amoy
+pinag-aralan
+nagmumungkahi
+nakapalibot
+tono
+paksa
+napakalawak
+mga bisita
+
+
+
+
+kinasasangkutan
+mga pulong
+kinakailangan
+praktikal
+pangunahin na
+pinatunayan
+anuman
+kumakatawan
+pagsagip
+nagresulta
+
+mga supply
+nasubok
+
+dumalo sa
+tsart
+kumplikado
+mga kahihinatnan
+hinati
+
+lawak
+
+sumasali
+mamamatay-tao
+aral
+mga limitasyon
+mapagmahal
+mga gabi
+
+panukala
+pagkilala
+gumugulong
+di nagtagal
+mga sitwasyon
+luha
+
+inakusahan
+kapaligiran
+paniniwala
+mga pusa
+mga pagpipilian
+mga kulay
+kaibahan
+mga kurso
+gumuhit
+sa ibang lugar
+itatag
+mga file
+tagapagtatag
+mga burol
+tumatama
+tumataas pa
+mga lokasyon
+maluwag
+mga makina
+
+pakete
+
+mga proseso
+umaabot
+mga tagasuporta
+inihagis
+tonelada
+asido
+katabi ng
+mga sanggol
+mga bar
+mga kliyente
+naglalaman ng
+tinatakpan
+
+tinalakay
+hikayatin
+tampok
+mga finals
+pormal
+pormula
+mga kabayo
+ipinaalam
+inosente
+mga pagkalugi
+mga isip
+mga pagkakamali
+mga pasa
+mga telepono
+
+sumangguni
+naka-iskedyul
+sinalita
+matagumpay
+magdusa
+mga track
+
+kakahuyan
+estado
+mga estado
+pambansa
+nagkakaisa
+korte
+unibersidad
+internasyonal
+
+mga serbisyo
+
+
+pampulitika
+edukasyon
+kolehiyo
+programa
+departamento
+
+militar
+
+industriya
+mga isyu
+mga kumpanya
+mas mataas
+patakaran
+lipunan
+idinagdag
+medikal
+
+produksyon
+mga bansa
+pederal
+pamamahala
+sentral
+
+ari-arian
+pang-ekonomiya
+artikulo
+teknolohiya
+
+konseho
+pinansyal
+unyon
+
+inilathala
+mga sistema
+mga paaralan
+distrito
+ministro
+mga produkto
+kultura
+siglo
+
+
+benta
+
+samahan
+kabisera
+komite
+kumperensya
+populasyon
+radyo
+istasyon
+paggamot
+kanluranin
+kampanya
+inilarawan
+mga trabaho
+pag-aaral
+konstruksyon
+
+pahayag
+sentro
+binuo
+kalihim
+mga kuwento
+taunan
+kontrata
+mga pamilya
+administrasyon
+kanser
+sibil
+
+komersyal
+operasyon
+organisasyon
+pagsusuri
+komisyon
+kasal
+mga pasyente
+
+mga programa
+mga rekord
+mga ulat
+
+mga batas
+mga partido
+
+
+
+mga rate
+ahensya
+selula
+baybayin
+droga
+ehekutibo
+bulwagan
+masa
+mga opisyal
+mga operasyon
+
+
+aplikasyon
+panayam
+
+hilagang
+nauna
+relihiyoso
+uri ng hayop
+talumpati
+mga lungsod
+
+
+mga mapagkukunan
+
+
+sentimo
+
+lupain
+moda
+pondo
+sekswal
+batayan
+mga empleyado
+pundasyon
+mga indibidwal
+mga pinuno
+
+mga proyekto
+tagapangulo
+edisyon
+instituto
+mga bansa ng mundo
+kompanya
+telebisyon
+dolyar
+
+
+
+mga materyales
+
+konsepto
+mga droga
+pabahay
+
+paggawa
+pamumuno
+
+sasakyan
+mga selula
+kriminal
+pangkultura
+imbestigasyon
+nagpapatakbo
+iniharap
+karahasan
+kabataan
+mga pondo
+magasin
+mga modelo
+relihiyon
+mga site
+
+mga guro
+
+look
+
+
+mga form
+
+medisina
+nukleyar
+daungan
+presensya
+mga mamamayan
+elektrikal
+mga bahay
+ipinakilala
+
+rehiyonal
+pagtuturo
+mga bintana
+mga artikulo
+mga parangal
+klima
+mga komunidad
+gobernador
+pang-industriya
+magkasanib
+mga halaman
+
+
+pagbili
+bise
+
+pakikipag-date
+tiyakin
+pangkapaligiran
+katalinuhan
+
+mga sundalo
+abogado
+mga bangko
+mga gusali
+utang
+domestiko
+makasaysayan
+mga tahanan
+paglulunsad
+katutubo
+kataas-taasan
+
+
+mga puno
+manunulat
+mga paratang
+komunikasyon
+
+nabuo
+mga opisyal ng gobyerno
+isinagawa
+mga relasyon
+transportasyon
+mga gawain
+apela
+mga artista
+
+
+
+
+abugado
+
+mga organisasyon
+
+nangangailangan
+siyentipiko
+mga pagsusulit
+pang-aabuso
+mga negosyo
+halalan
+mga pasilidad
+
+sektor
+mga kalye
+
+
+pananalapi
+mga katangian
+mga buwis
+mga gawa
+sasakyang panghimpapawid
+mga application
+inaresto
+
+
+
+pamamahagi
+mga dokumento
+
+mga ginang
+mga residente
+kita ng gobyerno
+mga tropa
+trak
+mga boto
+mga awtoridad
+
+nahalal
+pagpopondo
+ministeryo
+istadyum
+mga tindahan
+
+kulungan
+pagpapakamatay
+mga sasakyan
+bumoto
+pagboto
+mga pader
+alak
+kapulungan
+konserbatibo
+mga merkado
+
+mga oportunidad
+mga papel
+
+pang-edukasyon
+pasilidad
+pahayagan
+pagpipinta
+republika
+estadistika
+teritoryo
+mga nasa hustong gulang
+makaapekto
+hinirang
+armado
+mga pangyayari
+mga komunikasyon
+mga alalahanin
+dolyar na pera
+kasarian
+kanayunan
+isinagawa ang
+
+
+mga institusyon
+akademiko
+akademya
+kemikal
+
+oposisyon
+programming
+kinatawan
+pamamaraan
+transportasyon pampubliko
+bakuran
+mga ari-arian
+mga kandidato
+mamimili
+paglikha
+
+mga drayber
+trabaho pang-empleyo
+eksklusibo
+pagmamanupaktura
+tauhan
+punong ministro
+rebolusyon
+
+
+kinatawan ng pinuno
+mga doktor
+elektroniko
+pabrika
+
+batas pambatasan
+
+personalidad
+tingi
+mga barko
+mga manunulat
+
+mga ahensya
+kable
+mga pulitiko
+sa buong mundo
+pandagat
+de-motor
+libra
+reporma
+
+
+panlabas
+lisensya
+pampanguluhan
+mga kinatawan
+pagpapadala
+paninigarilyo
+singaw
+nagdusa
+teatro
+inampon
+kampus
+klinikal
+mga club
+
+may karapatan
+tara
+mga pautang
+plastik
+
+luma na
+kombensyon
+dokumento
+empleyado
+
+buwanan
+kapitbahayan
+mga regulasyon
+mga siyentipiko
+mga istasyon
+mga awtor
+gabinete
+uling
+
+kontemporaryo
+pagpuna
+
+isinampa
+sa kasaysayan
+pulgada
+hurado
+olimpiko
+pamayanan
+hinahanap
+unibersal
+gitara
+mga opisina
+pakikipagtulungan
+mga bayad
+
+bulsa
+mga sesyon
+mga istruktura
+mga sintomas
+
+silid
+
+
+
+pangangalagang pangkalusugan
+sambahayan
+mga tagapamahala
+pagiging miyembro
+probinsya
+binili
+pagtatasa
+
+mga korte
+
+balakang
+imprastraktura
+pagproseso
+riles
+mga botante
+administratibo
+kawanggawa
+mga direktor
+pagpapatupad
+kuta
+mga pamahalaan
+
+mga network
+olimpiyada
+palasyo
+potograpiya
+protesta
+publikasyon
+ayon sa pagkakabanggit
+mga katubigan
+pananakit
+kamalayan
+paliguan
+
+kongkreto
+
+mga inaasahan
+pagkakalantad
+itinampok
+garantiya
+kaligayahan
+mga puso
+perpekto para
+mga pinsala
+tenyente
+
+pagnanasa
+namimitas
+nalulugod
+pamamaraan ng proseso
+nagtutulak
+
+retirado
+mga papel na ginagampanan
+ipon
+naayos
+mga walang asawa
+
+
+bumibisita
+sahod
+mga pakpak
+abenida
+mga bag
+pambubugbog
+mga bloke
+sinusuri
+komisyoner
+
+
+mga kopya
+mga krimen
+kaugalian
+tinanggihan
+mesa
+
+mga episode
+mga magsasaka
+bakuran ng lupa
+nakakatulong
+katatakutan
+
+nakakandado
+hubad
+
+
+payak
+itinulak
+itinataas
+likuran
+ibunyag
+romantiko
+mga iskor
+mga kapatid na babae
+mga yugto
+estratehiko
+kapakanan
+mga nanalo
+manggagawa
+
+arkitektura
+tinangka
+sa ngalan ng
+mga sentro
+seremonya
+komiks
+mga pulis
+mga bawas
+taga-disenyo
+nakabihis
+
+
+
+pumapasok
+establisimyento
+
+nagpapaliwanag
+
+iniabot
+pangangaso
+mga industriya
+mga hukom
+
+
+mga wika
+mga mapa
+bagong
+
+lumahok
+mga prinsipyo
+rasista
+mga sanggunian
+seksi
+lutasin
+tinamaan
+
+
+kawanihan
+koronel
+
+mga kontrol
+bitak
+
+mga hinihingi
+mga inhinyero
+mga pagkain
+
+
+inspirasyon
+institusyon
+mga hari
+
+pinakamababa
+alaala
+minorya
+mga opinyon
+mga pattern
+mga regalo
+
+mga mambabasa
+santo
+magnakaw
+ninakaw
+
+mga pamagat
+mga taas
+mga aktor
+inilibing
+nagmamalasakit
+konklusyon
+mga kontrata
+kumbinsido
+disente
+naglalarawan
+sentro ng lungsod
+
+
+mga diyos
+umupa
+lumukso
+naka-install
+paglapag
+
+namamahala
+nars
+makuha
+organiko
+pagmamay-ari
+mga kalahok
+tula
+palayok
+nakalimbag
+
+
+alang-alang
+pahina
+pumipirma
+espirituwal
+tali
+itinapon
+sa ibang bansa
+itinalaga
+
+inakala
+abalahin
+
+mamamayan
+
+makipagkumpitensya
+binubuo
+mga mamimili
+nag-ambag
+kuliglig
+mga kritiko
+sakuna
+pantay
+naisip
+pagkakaibigan
+paghawak
+mga susi
+mga abogado
+habambuhay
+likido
+
+salaysay
+naobserbahan
+paminsan-minsan
+kawali
+pag-post
+posibleng
+pagbawas
+sumalamin
+mga mananaliksik
+mapagkukunan
+mga agham
+nagsisilbi
+kabibe
+hangal
+kasunod
+mga bayan
+pagsasalin
+
+susog
+anggulo
+obispo
+mga channel
+karaniwang
+ikonekta
+mga disenyo
+negosyo
+eksperimento
+mga babaeng hayop
+mga natuklasan
+mga kompanya
+
+mga handog
+lalong
+
+mamamahayag
+mga aralin
+mga listahan
+pinananatili
+gilingan
+okasyon
+
+pasahero
+pag-aari
+mga karera
+
+regulasyon
+residente
+mga bato
+hinubog
+
+mga istilo
+mga asignatura
+
+angkop
+balido
+agrikultura
+umano
+mga banda
+komersyo
+
+sapa
+mga emosyon
+eksibisyon
+panloloko
+libing
+pulot
+
+kawit
+mga imigrante
+
+mga tagubilin
+ipakilala
+mga lupain
+pamana
+
+mga bilanggo
+
+paglalathala
+pagsisihan
+
+paalalahanan
+
+
+baligtarin
+nakagawian
+
+manirahan
+
+buod
+
+
+mga alon
+nangatwiran
+tulog
+
+nasimulan
+
+
+
+komprehensibo
+pahintulot
+
+mga sakit
+
+nagmaneho
+dalas
+
+punong-tanggapan
+pamanang kultural
+inisyatiba
+mga panayam
+
+lohika
+
+
+mga pamamaraan
+mga tubo
+binabawasan
+pagsasaalang-alang
+
+
+humigit-kumulang
+pag-iskor
+mga seksyon
+
+napapalibutan
+nanganganib
+inilipat
+tubo
+mga unibersidad
+embahador
+ginawaran
+pagbabangko
+dibdib
+nagtapos
+bulak
+tumawid
+dosena
+
+eksepsiyon
+palawakin
+magarbo
+napakaganda
+mga bayani
+mga butas
+impresyon
+mga pulgada
+
+kumatok
+luho
+mga tagagawa
+mga kilusan
+pinapatakbo
+pininturahan
+
+ginusto
+niranggo
+tumutukoy
+pag-alis
+pag-uulit
+
+mga panganib
+pagkakasunod-sunod
+banatin
+
+terorista
+
+mga ugnayan
+mga bersyon
+mga tinig
+mga hiling
+
+pang-agrikultura
+mga atleta
+mga oso
+
+mga kahon
+toro
+mga kamera
+mag-ambag
+kontribusyon
+mga kontribusyon
+mga mag-asawa
+tanggihan
+nararapat
+kadalian
+pahabain
+
+genetiko
+salamin sa mata
+humanga
+ipinahiwatig
+mga mamumuhunan
+nagsasangkot
+
+mga ministro
+pagsubaybay
+
+mga pasahero
+
+prinsipyo
+mga prodyuser
+progresibo
+rali
+mabilis na
+mambabasa
+representasyon
+mga restawran
+ibinubunyag
+mga ugat
+mga sample
+
+
+duyan
+buntot
+mga teksto
+
+paparating
+mga beterano
+mga argumento
+inaangkin
+kolum
+
+kompensasyon
+mga kompyuter
+konserbasyon
+konstitusyonal
+tawiran
+densidad
+nalalaglag
+mga patak
+elementarya
+etniko
+mga gastos
+plota
+ampon
+pundamental
+henyo
+lubha
+
+mga ospital
+intensyon
+mga biro
+mekanikal
+mga parke
+paglahok
+
+
+naghahanda
+magkunwari
+kilala
+napatunayan
+hiniling
+tirahan pang-residensyal
+mga singsing
+
+yugyugin
+pampang
+mga batik
+nahihirapan
+
+tinedyer
+mga temperatura
+transmisyon
+uniporme
+
+mga ad
+
+
+mga buto
+mga tatak
+mga siglo
+komunista
+reklamo
+
+mga koneksyon
+pagkakaiba-iba
+mga tungkulin
+bisperas
+
+
+mga bantay
+nagtatago
+sangkatauhan
+inobasyon
+mga instrumento
+mamuhunan
+pambatasan
+
+manwal
+mga ina
+
+pag-aalaga
+okupado
+patuloy
+
+
+
+riles ng tren
+pagpaparehistro
+mga release
+romansa
+isinumite
+
+nakaligtas
+sinuspinde
+mga teknolohiya
+tisyu
+mga uso
+mga paglilitis
+ilalim ng lupa
+
+mga paglalakad
+sugatan
+anunsyo
+isinaayos
+dumadalo
+naakit
+biyolohikal
+mga tabla
+mga kategorya
+mga tseke
+
+tungkol sa
+mangahas
+
+
+diskriminasyon
+karamdaman
+ipinamahagi
+mga distrito
+
+galugarin
+
+
+
+mga higante
+libingan
+
+imbestigahan
+laboratoryo
+pampanitikan
+siksikan
+piyano
+papuri
+
+mga paghihigpit
+
+sirain
+mga lihim
+alipin
+katatagan
+
+simbolo
+
+kubeta
+mga update
+tiningnan
+relasyon lihim
+adyenda
+kalendaryo
+kapa
+kolektibo
+mga usapan
+kooperasyon
+mas malalim
+diyablo
+i-edit
+
+mga tantya
+nabibigo
+tinatapos
+
+mga tarangkahan
+
+intelektwal
+pakikilahok
+mani
+bahagyang
+petisyon
+parirala
+
+pinoprotektahan
+panlahi
+na-rate
+rehimen
+mga ilog
+mga round
+namuno
+sarsa
+
+katulad
+padulasan
+tangkay
+
+lalamunan
+naantig
+mga pagbisita
+mga mandirigma
+
+
+halimaw
+tagadala
+sikat na tao
+sertipiko
+sinipi
+luwad
+
+mga kasamahan
+itinayo
+
+hinango
+natatangi
+kaladkarin
+edukado
+kwalipikado
+umiral
+mga tagasunod
+
+balangkas
+prangkisa
+pinondohan
+muwebles
+mga henerasyon
+garantisado
+pinagsama-sama
+
+
+mga mamamahayag
+pamumuhay
+ilaw
+
+
+sa ibayong dagat
+mga pagtatanghal
+mga rekomendasyon
+itinuring na
+umasa
+kapansin-pansin
+mga tugon
+
+sakripisyo
+
+mga estratehiya
+mga mesa
+
+mga target
+tiyempo
+
+mga boluntaryo
+
+pagsamba
+
+kumilos
+
+
+paghinga
+
+kolaborasyon
+
+konsiderasyon
+binibilang
+
+
+mga anak na babae
+mga talakayan
+mga drive
+
+nilagyan
+pinalawak
+eksperimental
+globo
+mga grado
+golpo
+mga highlight
+
+isangkot
+
+tsansa
+potograpo
+aspili
+
+paglilimbag
+nagpo-promote
+sa publiko
+
+inulit
+sumagot
+mga kahilingan
+mga buto ng halaman
+mga signal
+madulas
+mga espasyo
+ekstra
+espesyalista
+mga stock
+isumite
+i-tap
+mga banta
+boluntaryo
+katanggap-tanggap
+
+mga bono
+mga simbahan
+
+korps
+nagbibilang
+mga kredito
+alitan
+
+pag-edit
+
+kasya
+
+mga hardin
+nagtipon
+hindi pinansin
+mga pagpapabuti
+mga pamumuhunan
+
+
+mekanismo
+
+paralel
+daanan
+hukay
+sikolohikal
+mga publikasyon
+radyasyon
+
+nakamamangha
+mga tangke
+mga paksa
+mga tren
+naglalakbay
+ginagamot
+himig
+
+sasakyang-dagat
+
+saanman
+
+tinugunan
+
+
+mga hangganan
+pumipili
+klasiko
+
+
+mga coach
+mga barya
+mga konsepto
+sabwatan
+kontrobersiya
+kumbinsihin
+nawala
+
+
+pederasyon
+piskal
+tagapag-alaga
+walang tirahan
+instrumento
+interbensyon
+mangingibig
+
+
+nakakabit
+
+mga okasyon
+pagkakasala
+pasalita
+
+ituloy
+
+mga refugee
+inaalis
+tumugon
+nasira
+
+
+
+
+pakikipagsapalaran
+
+gamit na
+sinamahan
+mga tulong
+tinutukan
+mga diskarte
+nagtatalo
+kaayusan
+mga paniniwala
+mga bangka
+mga hangganan ng
+laryo
+mga kolehiyo
+malaki-laki
+kumbensyonal
+
+
+emperador
+mga employer
+mga error
+patawarin
+mga pakinabang
+garahe
+mga alituntunin
+hinawakan
+pinangunahan
+pagsisiyasat
+inspektor
+
+kargado
+
+sinukat
+gayunpaman
+mga pahayagan
+panlabas na bahagi
+
+pulbos
+
+mga pangako
+mga quote
+rasismo
+mga rating
+nakarekober
+
+turnilyo
+silungan
+lagda
+mas maaga
+mga welga
+
+mga terno
+mga laruan
+
+parangal
+mag-iba
+
+mga sahod
+mga balon
+mga gulong
+aborsyon
+nag-aaplay
+artipisyal
+nabibilang
+
+mga paso
+ipinagdiwang
+tuloy-tuloy
+
+mga county
+demokrata
+deposito
+destinasyon
+magkakaiba
+mga email
+
+eksport
+pinakamabilis
+
+
+
+nagpapahiwatig
+nakahiwalay
+
+lumapag
+tumawa
+
+munisipal
+pandagat militar
+mga kapitbahay
+
+pinakamatanda
+kasikatan
+mga propesyonal
+mga reaksyon
+maiugnay
+
+mga seguridad
+
+mga speaker
+mga bukal
+espiya
+mga mungkahi
+
+suspensyon
+terorismo
+ingat-yaman
+lagusan
+mga unyon
+
+mas malawak
+
+nalalapat
+mga kaayusan
+
+
+
+pasanin
+
+sertipikado
+karta
+sibilyan
+koalisyon
+magreklamo
+mga reklamo
+kontrobersyal
+
+naiiba
+tinatalakay
+kumikita
+
+
+pagkuha ng tao
+mga host
+ipinatupad
+agad
+pagsalakay
+tumatalon
+
+mga kalaban
+
+palma
+
+
+
+mga tirahan
+mga ranggo
+pagtanggap
+
+sinuri
+mga rolyo
+goma
+sinigurado
+serye
+mga setting
+kubo
+nagnanakaw
+pagkatapos nito
+sangkap
+mungkahi
+sindrom
+
+mga biyahe
+
+paggamit
+mga mundo
+hindi sinasadya
+abot-kaya
+baguhan
+mga apela
+
+mga beat
+basurahan
+
+kanal
+mas mura
+nakikipagkumpitensya
+kustodiya
+burahin
+
+mga developer
+mga pag-unlad
+maghukay
+mga agila
+
+
+
+guwapo
+mga holiday
+mga hotel
+imahinasyon
+integrasyon
+integridad
+interpretasyon
+lehitimo
+mga karga
+pinakamahaba
+mga gilingan
+motibasyon
+kasuotan
+pensiyon
+
+mga plato
+larawang guhit
+produktibo
+nagpapaalala
+mga reserba
+
+mga kamiseta
+mas maikli
+bahagya lang
+sosyalista
+tinarget
+tensyon
+mga teorya
+nakakaantig
+mga transaksyon
+
+kawalan ng trabaho
+pagkakaisa
+mga manonood
+mga hangin
+nagising
+tagapagtaguyod
+
+arko
+
+hinipan
+mga sanga
+mga kampanya
+mga chips
+klinika
+pinakamalapit
+mga koleksyon
+tuloy-tuloy na
+na-convert
+
+lumikha
+mga nilalang
+
+detektib
+mga paghihirap
+kapansanan
+ulam
+pato
+ebalwasyon
+labis
+bakod
+mga mandirigma ng laban
+mga flight
+pinipilit
+bumubuo
+unti-unti
+mga gawi
+i-highlight
+may hawak
+talukbong
+
+magkapareho
+imperyal
+mga imbestigasyon
+legal
+nagsinungaling
+nakinig
+mga lalaking hayop
+tagagawa
+mga metro
+pako
+mga negosasyon
+
+operasyonal
+nagmamay-ari
+
+makata
+
+may kaugnayan
+paulit-ulit
+gumulong
+
+lababo
+pang-aalipin
+pitik
+
+
+nagnakaw
+transaksyon
+pagbabago
+beterano
+mayaman
+
+umiihip
+maalaga
+nanghuhuli
+talamak
+makipag-usap
+nahatulan
+mga kultura
+
+
+mga departamento
+
+diyagnosis
+
+
+dosis
+mga eksperimento
+
+
+mapagbigay
+ipatupad
+isinama
+naimpluwensyahan
+nagbibiro ka
+
+
+
+sa pag-iisip
+mga misyon
+hanapbuhay
+kalaban
+mga pinta
+
+tumuturo
+bilanggo
+pribilehiyo
+mga panukala
+mga protesta
+
+
+pagbati
+mga kamag-anak
+tanging
+humakbang
+
+mga terorista
+
+mga trak
+pinagkakatiwalaan
+mga sasakyang-dagat
+
+mga tomo
+mga website
+
+nagtaka
+balutin
+mag-ampon
+mga airline
+mga album
+
+
+mga bote
+
+
+mga kampo
+kargamento
+senso
+
+may kulay
+komentaryo
+kongresyonal
+umiyak
+
+
+
+
+umuusbong
+
+diin
+etika
+pananabik
+paggalugad
+pagkuha ng pelikula
+
+katatawanan
+
+namuhunan
+
+
+
+mga operator
+magdamag
+
+lumalahok
+
+mga plataporma
+mga populasyon
+
+
+pangalagaan
+
+maging kwalipikado
+
+
+
+
+kani-kanilang
+pinaghihigpitan
+mga ruta
+nakalagay
+mga alipin
+
+kumakalat
+napapanatili
+mga tema
+nagbabanta
+tabako
+
+nakulong
+nasayang
+laganap
+tumatanggap ng
+naa-access
+
+pinayuhan
+pagpapayo
+
+
+silong
+mga base
+mga labanan
+
+kanselahin
+alpombra
+kisame
+seresa
+klasipikasyon
+palatandaan
+mga code
+
+may malay
+magkakasunod
+
+
+tapat na tapat
+
+walang katapusan
+
+
+ebanghelyo
+butil
+
+
+pagpainit
+
+mga tuhod
+kandungan
+mga leon
+atay
+
+
+mga minahan
+halo
+nominado
+
+parlyamentaryo
+patente
+persepsyon
+
+magpatuloy
+
+mga mag-aaral
+nakareserba
+ibalik
+riple
+karibal
+mananakbo
+nakalulungkot
+
+mga sukat
+sabon
+
+nakaimbak
+
+istruktural
+
+tropikal
+
+
+nagbabala
+ektarya
+inangkop
+pag-aampon
+
+papalapit
+masining
+pagdalo
+abyasyon
+mga kama
+minamahal
+basbasan
+nagdiriwang
+mga kemikal
+kolonyal
+
+pagsunod
+salungat
+kumokontrol
+mga korporasyon
+sopa
+
+
+lumalawak
+mga sunog
+gramatika
+may larawan
+naimbento
+
+mga patong
+upa
+lente
+lisensyado
+katapatan
+magnetiko
+metro kuwadrado
+mga halimaw
+
+
+
+paglalagay
+
+repleksyon
+pinaalalahanan
+
+rebolusyonaryo
+iskandalo
+kuminang
+pagmamanman
+mga taktika
+patotoo
+
+pinagbabatayan
+mga nayon
+
+mga aksidente
+nakakaapekto
+taun-taon
+humingi ng paumanhin
+pinahahalagahan
+lumapit
+
+
+
+mga chart
+mga ulap
+kumokonekta
+
+
+nakamamatay
+nagpapasya
+ninanais
+yakapin
+
+eksibit
+
+ginoo
+nagho-host
+
+ipinataw
+
+
+pag-install
+
+mga interaksyon
+ipinakikilala
+sumisipa
+
+lehislatura
+pananagutan
+mga gumagawa
+
+
+parada
+paraiso
+
+
+mga eroplano
+pulitiko
+paunang
+
+pagkapangulo
+
+makatotohanan
+mga puna
+panatilihin
+mabato
+mga santo
+
+kamutin
+lilim
+mga kumot
+
+mahiyain
+
+mga espiritu
+pampalakasan
+mahigpit
+sikat ng araw
+mga tinedyer
+
+
+bokal
+
+ani
+
+pagpasok
+mga pakikipagsapalaran
+
+
+naniniwala
+mga sumbrero
+
+silid-aralan
+
+maginhawa
+mga kriminal
+pananim
+matatanda
+
+
+mga gawad
+mga insidente
+ipaalam
+
+magkasintahan
+matematika
+may pag-iisip
+
+
+
+pagiging produktibo
+
+
+pinapalitan
+mga responsibilidad
+
+nakangiti
+timog-silangan
+taya
+nagsasaad
+pilay
+pinaghihinalaan
+harapin
+mga tigre
+
+pagpapahirap
+ipinagpalit
+mga trick
+
+
+patayo
+paglabag
+pitaka
+
+nakabalot
+
+abstrakto
+punto
+adiksyon
+mga kasama
+
+
+may bisa
+blangko
+pampublikong lupa
+mga konserbatibo
+mga contact
+
+kurba
+
+kainan
+mga karamdaman
+tagal
+nakapagpapalakas-loob
+
+mga daloy
+mga gene
+
+
+sungay
+mga sangkap
+inspeksyon
+i-install
+tagubilin
+tindi
+imbentaryo
+inimbestigahan
+imbitasyon
+panghukuman
+bigyang-katwiran
+mga lawa
+payat
+mga aklatan
+misayl
+mga kalamnan
+hilagang-kanluran
+mga nars
+
+kapantay
+tambak
+
+probisyon
+naglalabas
+
+
+baras
+sumigaw
+nakatitig
+istatistika
+mga patpat
+mga estranghero
+nagtagumpay
+lumipat
+
+pambinata
+mga tour
+trahedya
+
+
+alinsunod
+
+aktibista
+mga aktibista
+mga address
+
+naaangkop
+
+baluktot
+hangganan
+paglabag sa
+
+hawla
+
+mga bilog
+aparador
+naghahambing
+
+
+
+kagandahang-loob
+
+mapaghingi
+
+mga putahe
+dose-dosenang
+embahada
+nakakaengganyo
+
+
+
+nakakakuha
+mga ginoo
+kabutihan
+helikopter
+mga sambahayan
+nahawahan
+masigasig
+
+mga liberal
+sapilitan
+
+mga mekaniko
+
+putik
+obserbasyon
+
+may utang
+pinahintulutan
+penomena
+
+
+proteksiyon
+mga tagapagbigay
+tagapaglathala
+ayon sa ulat
+
+
+mga pangungusap
+paghihiwalay
+sa sekswal na paraan
+
+siruhano
+pagnanakaw
+balbula
+paghuhugas ng damit
+katabi
+mga kasunduan
+pagpapahalaga
+
+matipuno
+awtorisado
+
+
+
+
+kolonya
+nagrereklamo
+mga biskwit
+kurikulum
+
+hiningi
+
+panghalalan
+entidad
+
+mga ehersisyo
+peminista
+
+
+alahas
+pamamahayag
+
+
+
+mga piloto
+mga dasal
+hinulaan
+pinindot
+pumipigil
+mga probisyon
+paghabol
+naipakita
+paalala
+naibalik
+ipagpatuloy
+tagaytay
+mga iskolar
+selyado
+tumunog
+mga sapa
+pinakamalakas
+
+tribu
+
+
+nakababahala
+mga sona
+alas
+inayos
+salitan
+
+likhang-sining
+atleta
+beybi
+pagkabangkarote
+kanon
+mga kakayahan
+nagmalasakit
+mga kadena
+
+kognitibo
+mga kakumpitensya
+mga tasa
+
+tagapagtanggol
+pang-ngipin
+diplomatiko
+mga dibisyon
+
+editoryal
+
+nakakaaliw
+nagtatatag
+walang hanggan na
+
+dakot
+
+harmonya
+
+mga intensyon
+namumuhunan
+pangmatagalan
+sa lokal
+paghahalo
+molekular
+
+sa panahon ngayon
+hayagan
+pangkalahatang-ideya
+mga pares
+Palestino
+parokya
+mga tula
+mga posibilidad
+magpapalayok
+kagustuhan
+
+proporsyon
+mga binili
+sumasalamin
+iginagalang
+pagpapanumbalik
+makasarili
+sarhento
+seda
+selyo
+udyok
+botante
+nagsasayang
+mga arkibo
+hanay
+tinulungan
+mga likod
+
+
+mga tulay
+
+
+mga kabanata
+pagkamamamayan
+mga sibilyan
+mga tunggalian
+konsensus
+deklarasyon
+
+mga donasyon
+mga dragon
+gumuguhit
+
+pangmukha
+
+nakamamatay na
+igos
+
+
+pinakamahirap
+
+
+mga implikasyon
+angkat
+makabago
+hurisdiksyon
+tawanan
+limon
+
+
+tugma
+makapangyarihan
+
+mga nobela
+nutrisyon
+mineral
+mga kinalabasan
+pino
+mga survey
+nang mahina
+mag-pose
+ibuhos
+mga protina
+
+ilathala
+purong
+upahan
+nalutas
+mga gantimpala
+kumanta
+
+mga senador
+
+timog-kanluran
+mga studio
+mga nakaligtas
+
+pinamagatang
+mga tradisyon
+walang limitasyon
+hinugasan
+mga relo
+payuhan
+mga paglabas
+
+hinamon
+mga sigarilyo
+binubuo ng
+kulto
+gatas na produkto
+mahal ko
+naghahatid
+sinisira
+talaarawan
+pinakamaaga
+mga gilid
+mga entry
+
+nag-ebolb
+mga export
+nag-aayos
+
+
+pinainit
+higit sa lahat
+
+
+maimpluwensya
+balak
+maong
+mga jet
+tumagal
+demanda
+tagas
+
+mga pagbanggit
+mga daga
+mga musikero
+
+patatas
+pinigilan
+
+rekomendasyon
+
+mas ligtas
+nagbebenta
+hinatulan
+
+bungo
+puwang
+estatwa
+pagsuko
+
+malambing
+
+mga paggamot
+nag-tweet
+
+mga baryasyon
+
+mga pagsulong
+sumasang-ayon
+
+
+aprubahan
+arkitekto
+palanggana
+
+
+pagpaparami
+nobya
+usbong
+mayordomo
+
+mga sikat
+sisiw
+kola
+maihahambing
+kontratista
+nag-aambag
+diyametro
+
+
+tambakan
+
+dinamika
+pinahusay
+mga sanaysay
+
+
+diwata
+mga ama
+nakatuon sa
+tiklupin
+kakatwang tao
+sugal
+marahan
+ayon sa kasaysayan
+
+hindi maiiwasan
+nag-iimbestiga
+mga label
+kulang
+
+
+may linya
+
+mga panginoon
+merito
+
+
+nahuhumaling
+
+mga partikulo
+
+mga parusa
+
+mga alagang hayop
+mga bulsa
+hulaan
+
+mga pangulo
+apurahan
+mga print
+panlalawigan
+
+rebelde
+mga pagkukumpuni
+
+nanginginig
+mga lipunan
+nilutas
+pinagbibidahan ni
+mga pakikibaka
+banayad
+mga panlasa
+naghahagis
+
+punit
+
+nabago
+
+baryante
+panonood
+
+bodega
+nagsusuot
+balo
+mga asawang babae
+administrador
+
+
+
+sumasagot
+tasahin
+palagay
+siniguro
+iniwasan
+umiiwas
+
+balbas
+mga utak
+
+kaakit-akit na
+
+nagkomento
+
+
+nagsasagawa
+kahihinatnan
+mga display
+mga emisyon
+etikal
+
+mga kagubatan
+malaya
+mga prutas
+hinablot
+inisip
+mga naninirahan
+mga sipa
+mga alamat
+mga magasin
+
+sumusukat
+
+motorsiklo
+
+
+nominasyon
+
+obligasyon
+optikal
+
+maliit na bagay
+mga daungan
+napanatili
+
+mga prospect
+mga publisher
+dami
+
+mga rebelde
+kinilala niya
+tambo
+
+tumutugon
+pinanatili
+
+nagliligtas
+i-scan
+takutin
+mga sektor
+
+
+dalubhasa
+pagsusumite
+tagasuporta
+tipan
+daliri sa paa
+mga pang-itaas
+
+
+mga sugat
+
+tinutugunan
+di-umano
+ambulansya
+
+balota
+mga baterya
+
+mga silid
+sigarilyo
+
+kinukumpleto
+pagkonsulta
+pagpapalamig
+mga sulok
+
+
+pagpapakita
+
+
+
+nakatatanda
+nakatagpo
+ginagalugad
+hibla
+kinunan
+
+ginabayan
+
+kalahati ng daan
+mas masaya
+takong
+katawan ng barko
+nang malaya
+indikasyon
+iginiit
+masinsinan
+interaktibo
+matalik
+labahin
+pagbubuhat
+
+
+hilagang-silangan
+obserbahan
+pag-iimpake
+mga panel
+sa pulitika
+
+nagkukunwari
+mga priyoridad
+binibigkas
+pag-uusig
+nagpapatunay
+pulso
+
+
+mga reyna
+makatwiran
+mga reporma
+mga kita
+mga sakay
+pinunit
+mga anino
+
+sunod-sunod na panalo
+paglipat
+teknolohikal
+
+pagpaparaya
+mga turista
+ayon sa tradisyon
+naglakbay
+
+
+isakatuparan
+
+baguhin
+
+iniuugnay
+magmakaawa
+pagkakabilang
+naka-book
+
+
+tanso dilaw
+ugong
+mga pananim
+ideklara
+mga taga-disenyo
+na-diagnose
+
+
+isawsaw
+nakakabahala
+tuldok
+mga damit pambabae
+pagiging epektibo
+na-eliminate
+pambihira
+pag-file
+
+tapatang sinasabi
+grap
+i-hack
+pagkapoot
+mga impluwensya
+makipag-ugnayan
+sa paghusga
+mga kabalyero
+
+kamahalan
+
+mga sukatan
+
+medyebal
+kadaliang kumilos
+mga pagpatay
+oryentasyon
+
+mga tableta
+mga planeta
+mga nalikom
+
+mga saklaw
+
+magretiro
+ritmo
+
+mga server
+niyugyog
+mamamaril
+magkakapatid
+balang araw
+sopistikado
+
+mga bilis
+tindig
+
+
+pang-opera
+mga simbolo
+pagtaas ng tubig
+mga paglalakbay
+
+pag-init
+mga katapusan ng linggo
+bawiin
+pag-atras
+pinakabata
+pagtanda
+
+mga alternatibo
+nangangatwiran
+pag-audit
+tunay na tunay
+paurong
+
+mga suntok
+mga insekto
+
+bakanteng lote
+mga clip
+kuwelyo
+sumunod
+binilang
+
+diborsiyado
+mag-donate
+mga guhit
+pinatuyo
+alingawngaw
+mga editor
+sa damdamin
+pagandahin
+nararanasan
+pinapahaba
+
+mga palapag
+pesteng
+kamangmangan
+binabalewala
+imigrante
+sanhi ng
+nakaka-inspire
+panggitna
+imbensyon
+
+matematikal
+
+mga kuko
+
+gayunpaman pa rin
+
+kalaban na
+mga pinagmulan
+
+
+itinanim
+pagpepresyo
+
+
+
+nagbitiw
+mga kasalanan
+
+
+pagkamuhi
+
+
+mga kuwerdas
+
+mga kalakalan
+ibahin ang anyo
+nasaksihan
+lugar ng trabaho
+
+nakakamit
+mga alien
+analista
+Arabe
+arktiko
+mga assist
+
+
+
+mga kampeonato
+kapilya
+mga kumperensya
+
+lalagyan
+mga koboy
+dinurog
+idineploy
+magkaiba
+dimensyonal
+ihalal
+nakataas
+esensya
+mga ehekutibo
+balahibo
+
+
+tinutukoy
+
+igiit
+basura lumang
+bato sa katawan
+
+mga mekanismo
+mineral na
+
+mga motor
+nabigasyon
+talata
+tangway
+pildoras
+
+mga lalawigan
+rantso
+mga sinag
+makatwirang paraan
+
+
+mga pakana
+mga screen
+kinumpiska
+
+mga katulong
+
+medyas
+angkop para
+nabubuhay
+sa gayon
+hangganan na antas
+
+pantribu
+mga tribo
+baul ng kotse
+kawalan ng katiyakan
+bampira
+iba-iba
+hatol
+
+alinsunod dito
+binago na
+
+mga samahan
+
+aksis
+tsapa
+
+pagsasahimpapawid
+mga bala
+mga bus
+mga tagapagdala
+
+nilinis
+pagiging kumplikado
+nakakalito
+konsultasyon
+kontinental
+kaginhawahan
+sinasadya
+mga diyamante
+diksyunaryo
+dignidad
+dimensyon
+pagsisid
+
+sigasig
+mga kapaligiran
+ekwasyon
+
+mga paborito
+
+dumadaloy
+refrigerator
+
+panukat
+mga nagtapos
+bituka
+mga may-hawak
+ideolohiya
+mga tanga
+pagsasama
+mga inisyatiba
+mga kulisap
+tagapagturo
+
+goalkeeper
+batang tupa
+sinungaling
+makinarya
+mansyon
+asoge
+
+mga nerbiyos
+mga obserbasyon
+pag-order
+mga landas
+mga kapantay
+nakabinbin
+
+
+pinuri
+
+probabilidad
+tinanong
+tumatanggi
+pagbibitiw
+
+ritwal
+istante
+mga taya
+pampagana
+dumidikit
+mag-subscribe
+mga ibabaw
+mga teritoryo
+pagurin
+mga tore
+mga paglilipat
+lubos na
+boltahe
+balaan
+lapad
+tagapayo
+aluminyo
+mga apartment
+mga saloobin
+
+piyansa
+mga hadlang
+pag-aari ni
+
+lalaking usa
+nailalarawan
+sibilisasyon
+mga kontratista
+pagkamalikhain
+mga dealer
+maselan
+
+mga hangarin
+pagkadismaya
+
+
+suriin nang husto
+
+mga frame
+panliligalig
+
+ipasok
+alak na matapang
+masahe
+tinugma
+ginulo
+musikero
+
+orkestra
+mga pakete
+
+
+
+pangangalaga
+mga pari
+nang pribado
+mga premyo
+hinihila
+pagkwalipika
+pangangatwiran
+mga reporter
+mga rosas
+mga tsismis
+maglayag
+
+palihim
+
+
+mga shift
+pinakamaliit
+lalo na para
+nagpumiglas
+simpatya
+mga kabataan
+teoretikal
+
+mga tweet
+
+hinimok
+
+
+kusang-loob
+trigo
+latigo
+mga lobo
+pulso ng kamay
+inabuso
+matinding
+almirante
+kumilos nang maayos
+pagtaya
+baba
+sibiko
+klerk
+mga konklusyon
+nang malaki
+kinontak
+
+kudeta
+binatikos
+krudo
+
+ipinagtanggol
+mga demonyo
+mga deposito
+pagsisiwalat
+pagtatapon
+
+nakadokumento
+donasyon
+kinaladkad
+
+mga engkwentro
+tinitiyak
+
+eskort
+
+matatag
+harina
+
+mga hawak
+
+hindi direkta
+magbigay-inspirasyon
+institusyonal
+pansamantalang
+kinapanayam
+mabait na
+kabaitan
+na-leak
+mga lokal
+loterya
+laki
+
+napapansin
+mga organo
+saksakan
+
+mga parameter
+
+mga nagpoprotesta
+nagpapatunay na
+publisidad
+pinarusahan
+tuta
+patay na
+mga lilim
+silikon
+
+pagbaybay
+mga subscriber
+
+nakaligtas na tao
+telegrapo
+bakuna
+
+
+mga kababalaghan
+nang tumpak
+kaakibat
+
+
+
+sugnay
+kumpol
+nagreklamo
+mga compound
+pagkakapare-pareho
+silindro
+mananayaw
+bingi
+mga utang
+pagtanggi
+daungan ng barko
+
+
+ekspedisyon
+nagpapahayag
+
+padaliin
+mga kabiguan
+gawa
+
+pagtatatag
+kargamento ng barko
+
+mga gabay
+
+hindi naaangkop
+sanggol na
+sinimulan
+iniksyon
+
+insulto
+panghihimasok
+
+
+pagkagusto
+
+
+maayos
+makipag-ayos
+mga obligasyon
+ibawi
+kasakdalan
+mga baboy
+mga pirata
+mga poster
+nagsasanay
+nagdarasal
+pansiyasat
+ipinagbabawal
+inaasahang
+imungkahi
+kada tatlong buwan
+mga resipe
+tumatanggi na
+rehabilitasyon
+matibay laban
+
+mga rocket
+
+paglalayag sa bangka
+mga hugis
+nadulas
+pumuslit
+nilulutas
+masakit
+haka-haka
+matarik
+dayami
+kahalili
+tinatarget
+
+
+mga paglabag
+timbangin
+
+
+akustiko
+mga ninuno
+arkibo
+atomiko
+bitsuwelas
+bukol
+mga pindutan
+
+nakakakumbinsi
+tinipon
+mga komplikasyon
+
+kurdon
+
+mga debate
+nasasakdal
+mga pagkaantala
+siksik na
+desperado na
+doktrina
+ilantad
+sa pananalapi
+raket
+
+
+
+nagpapahiwatig na
+
+
+walang kaugnayan
+panga
+kuting
+damuhan
+gumawa ng produkto
+mga medalya
+nagkamali
+hugis-itlog
+
+
+kargador
+
+propeta
+naalala
+
+reperendum
+
+kinokontrol
+bilugan
+nagmadali
+bigyang-kasiyahan
+timbangan
+pana-panahon
+mga segment
+
+
+naglilipat
+nagniningning
+umiikot
+tumatapak
+mga kakampi
+mga haplos
+bayan
+nakapaglakbay
+pinilipit
+mga sulatin
+
+bukung-bukong
+awtismo
+binata
+
+bilyun-bilyon
+mga toro
+pambu-bully
+kapitalismo
+pag-iingat
+sertipikasyon
+katangian ng
+mga hanay
+
+mga konsiyerto
+
+pagsasaayos
+
+nakakumbinsing argumento
+
+pagkamausisa
+kagalakan
+tinutukoy na
+mga entidad
+mga eksepsiyon
+pagbaha
+mapalad
+mga pundasyon
+
+heograpikal
+maunawaan
+madaling gamitin
+insentibo
+inklusibo
+mga impeksyon
+naghahalikan
+mga linya ng daan
+
+
+mandato
+di-malilimutan
+
+mga minorya
+
+nag-oorganisa
+
+
+
+may presyo
+random
+
+napagtatanto
+magbitiw
+
+pagnanakaw sa bangko
+
+mga mananakbo
+nakakalat
+iskawt
+hinalughog
+sekswalidad
+sumisigaw nang malakas
+sampal
+
+paghalili
+superintendente
+hinala
+walisin
+taktikal
+
+masusi
+matrikula
+
+mga variable
+nag-iiba-iba
+pakyawan
+
+kaanib
+mga mansanas
+pang-arkitektura
+artilerya
+
+mga dalampasigan
+mga bubuyog
+pagsakay
+naabala
+kanbas
+
+pisngi
+pabilog
+sirkulasyon
+
+komedyante
+
+kinomisyon
+nakatuon nang husto
+konsensiya
+
+di-mabilang
+kari
+yumao
+dedikasyon
+nagtatakda
+detensyon
+mga alitan
+empleyuhin
+
+tahasan
+nang tahasan
+may mata
+trangkaso
+bawal
+praksyon
+impanterya
+
+mamumuhunan
+hinusgahan
+kinidnap
+mga lektura
+
+nag-uugnay
+nagpapanatili
+marmol
+
+matunaw
+mga mode
+nominado na
+panunumpa
+
+
+mga makabayan
+pirata
+
+hula
+
+naproseso
+hinahabol
+palaisipan
+muling pagtatayo
+tanyag
+paghahayag
+iskolar
+mga pating
+bumabaril
+palda
+sa lipunan
+
+tusok
+haluin
+pinalamanan
+nang malaki-laki
+mga suburb
+tendensiya
+mga daliri sa paa
+
+
+paglalakbay nang malayo
+
+
+panloob na damit
+
+baywang
+
+
+
+mga aksesorya
+mga tagapagtaguyod
+
+mga tipanan
+mga palagay
+
+baratilyo
+
+
+mga blog
+preno
+negosyante
+taksi
+habag
+itinama
+pagwawasto
+mga pinsan
+kritiko
+mga depensa
+tinatanggihan
+
+
+dokumentasyon
+mga pagdududa
+nang dramatiko
+mga pare
+elegante
+
+mga palitan
+
+mga pabrika
+tagapagbalita
+paglalakad sa bundok
+hungkag
+tinubuang-bayan
+inangkat
+
+hinalikan
+
+paglilisensya
+nililimitahan
+
+
+pagmamarka
+mensahero
+mga metal
+mga misil
+lapis
+pilosopiko
+
+
+
+parusahan
+pitaka ng babae
+
+
+retorika
+mga karibal
+nagmamadali
+kaligtasan ng kaluluwa
+
+sekular
+pagiging sensitibo
+soberano
+mga detalye
+
+
+superbisor
+sintetiko
+nagtuturo
+nakakakilabot
+sinubaybayan
+mga mangangalakal
+
+gumigising
+
+umaamin
+tagapayo sa
+
+anatomiya
+nag-aanunsyo
+mga aplikante
+
+semento
+
+sinisipi
+mga kolonya
+
+
+mga konseho
+pinalamutian
+mga delegado
+nananaginip
+nagbibigay-daan
+pamasahe
+makaluma
+
+nanghuhula
+chewing gum
+libangan na gawain
+mga mangangaso
+idolo
+ilusyon
+
+sangandaan
+
+lundag
+
+mga kandado
+
+
+pagmomodelo
+motibo
+
+
+mas bago
+tutulan
+pinakamainam
+
+mga permit
+
+pang-koreo
+mga hula
+
+
+tagausig
+paghihimagsik
+tatanggap
+inaalala
+nailigtas
+matatag na
+mga shareholder
+
+simulasyon
+hindi lasing
+pampalasa
+pigain
+mga bagyo
+pangangasiwa
+mga suspek
+tinangay
+
+takot na takot
+may tema
+magbanta
+tuwang-tuwa
+tuwalya
+
+mga tubo maliit
+walang malay
+nag-iiba
+birtud
+nagnanais
+lakas-paggawa
+ektaryang maliit
+mga paliparan
+
+
+pang-sasakyan
+larangan ng digmaan
+nagmamakaawa
+
+bumibili
+mga nasawi
+nahuhuli
+mga komite
+pagkakasabay
+magastos
+mga baka
+mga iyak
+mga siklo
+mas madilim
+
+
+i-dial
+direktoryo
+mga kapansanan
+
+mga pagbagsak
+pagbabarena
+eliminasyon
+nasisiyahan
+luya
+mga gobernador
+paghinto
+
+
+
+kawalan ng kakayahan
+garapon
+paglilitis
+
+mga paninda
+mga mineral
+mga minero
+mga kapitbahayan
+nakukuha
+sakupin
+
+
+pintor
+pistola
+
+madaling kapitan
+mga mandarambong
+
+nagmumuni-muni
+rehimyento
+muling pagkikita
+santuwaryo
+satanas
+mga dagat
+
+mga sensor
+mga kabibe
+pagkubkob
+manggas
+sonik
+
+mga talumpati
+gulugod
+pagmamaneho
+
+
+panunungkulan
+tekstura
+
+tatsulok
+hindi malinaw
+nasipsip
+pagmamahal
+altitud
+
+inihurno
+pagbe-bake
+
+biblikal
+buu
+
+
+
+
+bumibitak
+tagak
+delegasyon
+demograpiko
+mga paglalarawan
+
+pinakamadali
+turuan
+
+nakatala
+pagpapatala
+lumampas
+hindi kasama
+mga ekspresyon
+nakakalimot
+pasasalamat
+
+adik
+ilustrasyon
+ipataw
+tagapagpahiwatig
+binigyang-kahulugan
+mga dyornal
+paglilibang
+mga haba
+
+manuskrito
+mga marine
+
+mga molekula
+
+mga produksyon
+mga propesor
+mas mabilis
+
+pagiging maaasahan
+mananaliksik
+mga tindero
+
+
+eskultura
+mga pandama
+detektor
+pagtatanghal
+pinausukan
+
+teolohiya
+nanguna
+mga daanan
+ilalim ng tubig
+na-upload
+
+
+
+yehey
+
+alkoholiko
+namangha
+ambisyon
+
+mga arkitekto
+
+
+hiniram
+katalogo
+
+mapagkawanggawa
+nagki-click
+kolektor
+
+
+
+koordinador
+nakapipinsala
+Danes
+pagpapakalat
+binalangkas
+eksotiko
+
+pambabae
+
+
+henosidyo
+sulyap
+
+
+mga headline
+Hebreo
+bayang sinilangan
+makatao
+imyunidad
+ipinapatupad
+minana
+mga mamamatay-tao
+may label
+pagpapalaya
+
+
+masaker
+nasyonalista
+
+pangangailangan
+palayaw
+tagamasid
+malayo sa pampang
+opsyonal
+
+nakaparada
+i-paste
+tagapanguna
+
+inireseta
+mga presyon
+kasaganaan
+panlibangan
+kanlungan
+mga relihiyon
+nababago
+
+sako
+mga pamayanan
+
+mga kalangitan
+mas matalino
+mga ngiti
+
+mga sponsor
+mga selyo
+tumitig
+
+inawit
+mga supplier
+
+napakasama
+teritoryal
+ikatlong bahagi
+hagis
+nababagabag
+berbal
+nilabag
+
+lana
+may pananagutan
+adbokasiya
+
+
+mga anggulo
+
+mga hukbo
+tinasa
+mga atraksyon
+
+mga serbesa
+mga kampana
+sinisi
+
+brigada
+
+
+kardinal
+
+
+
+
+kalinawan
+mga klasiko
+panlinis
+pinagsasama
+
+kumpidensyal
+koordinasyon
+mga bitak
+mga mananayaw
+nagdidirekta
+pagpapasya
+
+simboryo
+tagtuyot
+mga pato
+
+elebasyon
+mga negosyante
+
+ginalugad
+
+mga pagtatapos
+naka-frame
+
+mananalaysay
+pahalang
+pagkamapagpatuloy
+bihag
+pinakamainit
+
+
+tumatagal
+mga liga
+
+literasiya
+mga kasal
+mga migrante
+nakaliligaw
+halumigmig
+pagkamatay
+mga paunawa
+pagkahumaling
+
+partikulo
+
+matiyaga
+mga personalidad
+petrolyo
+parmasyutiko
+patungan
+muling itayo
+mga recording
+
+imbakan ng tubig
+
+
+sensasyon
+
+pastol
+
+dalisdis
+tumutunog
+mga espesyalista
+
+sinaksak
+
+
+
+kinasuhan
+
+nanumpa
+mga kamatis
+
+
+trinidad
+walang trabaho
+magkaisa
+i-unlock
+
+binawi
+na-access
+
+nakatutok
+mga alumni
+
+mga pag-uugali
+mga bisikleta
+
+
+ilibing
+
+
+bakalaw
+
+kumokonsumo
+kinontrata
+mga kasuotan
+
+mga tripulante
+mga anak ng hayop
+
+nagdidisenyo
+mapanira
+nagpapaunlad
+dinoble
+
+mga ekonomiya
+naka-embed
+hindi isinama
+
+nagpapakain
+kamao
+mahilig
+may talento
+pag-hack
+mga lawin
+tagapagmana
+naka-highlight
+
+pagkakulong
+
+
+kasero
+mga paglulunsad
+nakasandal
+mananagot
+
+
+
+mga museo
+
+
+mga parirala
+
+mga kapatagan
+positibo
+pinipigilan
+mga profile
+hinabol
+mga pagsalakay
+
+nakaupo
+
+mga shower
+taos-puso
+
+
+espesyalidad
+
+mga sorpresa
+sampu-sampu
+
+naglilibot
+mga bakas
+
+gupitin
+payong
+mga utilidad
+
+mga ani
+abadiya
+
+
+mga takdang-aralin
+kalakip
+
+bla
+sinisisi
+inukit
+niyog
+
+
+pasilyo
+kredibilidad
+
+
+mga dolphin
+
+mga filter
+mga hangal
+heometriya
+
+tsismis
+mga lolo at lola
+hakutin
+
+mga highway
+
+mga import
+mga insentibo
+makialam
+mga imbestigador
+
+kumakatok
+mga tagas
+
+
+
+pagmamapa
+mga maskara
+metriko
+milisya
+pagpapangalan
+
+
+pambukas
+nalulula
+mga tagapagtanghal
+walang saysay
+mga polo
+mga kagustuhan
+nag-udyok
+kalapitan
+kwalipikasyon
+mga kwalipikasyon
+
+na-render
+inupahan
+binaligtad
+ninakawan
+kalungkutan
+mga senaryo
+mapili
+mga nakatatanda
+sosyalismo
+nakaka-stress
+binatak
+sumisipsip
+mga nangungupahan
+terasa
+
+
+walang duda
+mga uniporme
+i-verify
+
+mga workshop
+
+mapang-abuso
+
+gana
+
+mga bid
+
+
+mga kable
+mga kalkulasyon
+mga sisiw
+ipinaglihi
+kumonsulta
+mga banggaan
+mga pulutong
+sumpain
+natunaw
+
+dinastiya
+ekonomista
+inendorso
+mga Europeo
+
+mga pista
+noo
+mga dayuhan
+mga puntod
+pinagmumultuhan
+ilegal
+
+hilig
+impormal
+natuto
+pagpapahiram
+
+latian
+marsiyal
+kahinugan
+kalapit
+
+
+
+pagiging magulang
+mga tuktok
+mga pool
+mga paghahanda
+may problema
+
+
+pang-promosyon
+
+magiging
+saykayatriko
+
+
+pawalang-bisa
+mga kaguluhan
+inihaw
+
+
+mga kalasag
+dumudulas
+
+
+lunukin
+sistematiko
+mga teatro
+
+tinono
+walang kamalay-malay
+isinasagawa
+pinag-isa
+hindi matatag
+maliit na maliit
+wuu
+zipper
+
+kasaganahan
+sumusulong
+antigo
+awtonomiya
+
+pang-asal
+simoy
+karnabal
+kalakal
+kongresista
+mga lalagyan
+kooperatiba
+korelasyon
+koresponsal
+mga krus
+kurtina
+mga kurba
+
+
+
+
+hinukay
+
+sobre
+itinanghal
+pagsasamahan
+kathang-isip
+
+
+tuparin
+mga puwang
+
+mga gulay
+
+matibay
+
+mga kaalaman
+
+nakakaakit
+paghuhusga
+hudikatura
+mga talon
+
+lehiyon
+
+masigla
+lohistika
+ibinaba
+
+
+
+pag-iisip
+kalaguyo
+mga nanay
+mga unggoy
+moralidad
+
+
+mga langis
+
+inutang
+mga tagpi
+
+mga portrait
+nagbubuhos
+prestihiyoso
+
+mga dami
+
+
+
+
+
+mga paghahanap
+ngumiti
+mga meryenda
+mga ahas
+soberanya
+
+
+isinailalim
+sinipsip
+
+mag-surf
+simboliko
+i-sync
+nagbabayad ng buwis
+natukso
+
+trilohiya
+mga pabigat
+
+
+
+mga asido
+mga administrador
+ipinalabas
+
+mga paumanhin
+arbitraryo
+awtonomo
+inaverage
+
+balat ng puno
+
+
+
+kapatiran
+Budista
+tagapagtayo
+mga keyk
+karwahe
+mga pagdiriwang
+sensura
+linawin
+
+kompilasyon
+kompositor
+
+
+korespondensiya
+koboy
+mga nasasakdal
+kanais-nais
+mapangwasak
+
+mga edisyon
+
+mas malayo
+paborable
+peminismo
+mga depekto
+mga forum
+pinalaya
+mga galeriya
+
+heograpiko
+pinamamahalaan
+pampamahalaan
+apo
+mga bulwagan
+mga hawakan
+mas mabigat
+mga pahiwatig
+hindi kumpleto
+
+
+
+singil
+manipulasyon
+
+kutyain
+
+
+balkonahe
+
+sinasapian
+
+mga riles
+mga pagbasa
+
+
+
+mga pagkakasunod-sunod
+nanirahan
+panggulugod
+ispiral
+dumura
+tilamsik
+sunud-sunod
+
+panterapiya
+mga sinulid
+napapanahon
+batya
+
+
+
+bigkasin
+
+mga kawad
+
+mga analista
+atmosperiko
+pagpalo
+
+may tatak
+pampuso
+mga Katoliko
+namumuno
+kinukumpirma
+
+
+liwanag ng araw
+
+hinihikayat
+mga establisyimento
+pagsasamantala
+
+
+henetika
+gansa
+
+kinamumuhian
+sakong
+
+
+inutusan
+mga kutsilyo
+
+mga margin
+banig
+monopolyo
+
+
+
+
+
+papeles
+
+mga makata
+pagkalason
+
+mga ulan
+nagpapagaling
+pagpapanibago
+inuulit
+mga riple
+
+mga sigaw
+mga nagbebenta
+mga tanawin
+
+pagkakatay
+
+tapon
+tuluy-tuloy
+hinubaran
+tagapagtustos
+sisne
+mga switch
+sintesis
+mga tattoo
+tumestigo
+tiisin
+mga paligsahan
+mga manlalakbay
+pagtataksil
+mga katiwala
+ihi
+banilya
+tinitimbang
+
+
+
+inilaan
+umapela
+palakpakan
+kalbo
+
+pambihirang tagumpay
+mga kawanggawa
+nagsasaya
+
+mga kombinasyon
+nagkokomento
+mga kompetisyon
+nagkokonekta
+iparating
+
+dumudurog
+kurbado
+bumababa
+nakapanlulumo
+mga destinasyon
+diyagnostiko
+diperensyal
+diskurso
+mga distansya
+mga nag-ambag
+na-download
+ekonomiko
+aliwin
+na-evaluate
+
+mga tagapagtatag
+mga garantiya
+halumigmig ng hangin
+
+
+ipahiwatig
+mga indikasyon
+likas
+sa looban
+
+kawalang-kasalanan
+imbestigador
+pulo
+katwiran
+mga lisensya
+
+
+
+
+misyonero
+nasyonalismo
+pilyo
+naabisuhan
+kilalang-kilala
+
+pang-organisasyon
+mga damit
+
+labis-labis
+
+
+
+mga potograpo
+botohan
+
+mga bilangguan
+prototipo
+kalabasa
+mga bomba
+sinuntok
+rampa
+reaktor
+bahura
+
+nakakapresko
+pag-ayaw
+pinatibay
+mga lunas
+
+mag-ahit
+
+mas simple
+lumulubog
+mga slot
+
+isinadula
+
+mga tangkay
+tuwiran
+mga lakas
+nagdurusa
+
+telekomunikasyon
+mga magnanakaw
+maalalahanin
+mga tisyu
+paslit
+
+
+mga tagumpay
+
+
+di-sinasadya
+
+lulong
+mga pag-aangkop
+arsobispo
+mga batayan
+mga paniki
+bibliograpiya
+sa malawak na paraan
+
+mga kandila
+bawat tao
+katiyakan
+mga pisngi
+mga manok
+
+
+sama-sama
+mga komersyal
+mga komisyon
+kompresyon
+nabuo mula
+
+kongregasyon
+
+mga koordinado
+kubiko
+nagdedeklara
+dekorasyon
+dekreto
+mga kahulugan
+sinadya
+natutuklasan
+dibidendo
+kinakaladkad
+anod
+tina
+mga tagapagturo
+
+
+ebolusyonaryo
+mga eksibit
+mga ekstensyon
+mga fellow
+mga pira-piraso
+mga panggatong
+heolohiko
+
+gramo
+
+na-hack
+mapisa
+
+mga mananalaysay
+
+
+kawalang-hanggan
+sadyang
+mga kasukasuan
+kilometro
+mga laboratoryo
+puntas
+mga talunan
+mas malakas
+dalaga
+nagmamartsa
+pamilihan
+lamad
+nangangalikot
+
+metodolohiya
+
+mga monitor
+
+idlip
+nikel
+mga nominasyon
+may numero
+mga alay
+hindi napansin
+mga pakikipagsosyo
+
+pantalan
+ibinuhos
+
+hinalinhan
+premisa
+
+dami ng ulan
+mga tatanggap
+
+
+
+
+rebisyon
+bango
+pisara
+pampasigla
+
+nakaayos
+pagdagsa
+na-tag
+mga tag
+mga teyp
+
+nagpatotoo
+mga himig
+mga lagusan
+
+mga talata
+bokabularyo
+pagpayag
+makahoy
+yate
+
+
+
+mga algorithm
+mamamana
+pagtitiyak
+barbero
+batalyon
+pag-bid
+boykot
+mga ladrilyo
+mga barkada
+
+karpintero
+
+pag-code
+kakumpitensya
+mga lumikha
+lutuin
+ikinulong
+
+mga manika
+dinub
+mga elepante
+
+tambutso
+nag-expire
+mga forward
+french fries
+pangangalap ng pondo
+
+silip
+mas malusog
+lutong-bahay
+nakakahawa
+
+kawalang-katarungan
+
+
+bigyang-kahulugan
+
+mga dyaket
+pag-alabin
+takip
+mansiyon
+obra maestra
+
+mga salamin
+tagapagsalaysay
+mga lambat
+labis na katabaan
+partisano
+pagtatanim
+
+nag-pose
+mga pag-aari
+may pribilehiyo
+matagal
+Protestante
+pagbomba
+mag-aaral
+na-recruit
+pagdepende
+
+umaasa sa
+panghinga
+pagpapanatili
+ginantimpalaan
+laso
+kasama sa kuwarto
+bulok
+mga buhangin
+mga iskedyul
+humihirang
+
+mga mang-aawit
+nagbulyaw
+
+
+layaw
+submarino
+labas ng lungsod
+mga siruhano
+nakikiramay
+pagbubuwis
+init ng ulo
+sumailalim
+
+tinimbang
+
+mga karagdagan
+
+nakahanay
+mga palaso
+
+pagkamangha
+binabalanse
+
+mga obispo
+mga tagabuo
+mga lata
+kabalyerya
+kabaong
+mga kolektor
+komunismo
+konduktor
+
+
+mapagpasya
+pandekorasyon
+
+isiniwalat
+nawalan ng tirahan
+nabagabag
+epidemya
+
+umunlad
+
+
+
+
+pandikit
+mabalbon
+
+mga sungay
+
+
+kabalintunaan
+nagkulang
+
+natutunaw
+pagmemensahe
+
+mga organismo
+nagmula
+onsa
+balatan
+mga pensiyon
+tagapagtanghal
+piknik
+mga aspile
+mga practitioner
+
+probidensiya
+saykiko
+sikologo
+papet
+reproduktibo
+humihiling
+
+higpitan
+nagreretiro
+
+mga tadyang
+matuwid
+
+
+longganisa
+
+malagkit
+kagat ng insekto
+
+salamat na lang
+mga trono
+tsek
+natunton
+mga trust
+tutoryal
+ikadalawampu
+hindi kanais-nais
+
+bakante
+bentilasyon
+
+gumagala
+
+
+mga kahinaan
+mga alak
+naka-wire
+mga susog
+mga pagsusuri
+mga pagtatasa
+tumutulong
+
+mga kagat
+mga bomber
+mga bonus
+pinalaki
+
+
+kapitalista
+mga klinika
+
+
+mga paghahambing
+
+makipagtulungan
+naka-coordinate
+kinopya
+
+
+mga sayaw
+
+itinakda
+
+
+mga diskwento
+ipamahagi
+mahusay
+
+
+mga pampasabog
+pasista
+mga balahibo
+mga kagamitan
+binaha
+mas puno
+
+
+mga apo
+mga tagapag-alaga
+hindi nakakapinsala
+mga pagdinig
+mag-atubili
+itinago
+mga balakang
+
+kalinisan
+
+nabilanggo
+hindi pare-pareho
+
+
+kapabayaan
+
+mga nagkasala
+pang-aapi
+makabayan
+nasa larawan
+
+palaruan
+may nakatira
+
+nakaposisyon
+pagtatangi
+malamang
+probasyon
+
+nagtataguyod
+binomba
+
+
+pag-render
+
+mga reserbasyon
+hipon
+pagkakatulad
+mga balat
+mga dalisdis
+binaybay
+tagapagsalita
+may mantsa
+puwesto
+nagugutom
+
+subhetibo
+palibutan
+
+nagwawalis
+umiindayog
+pinupunit
+nakaka-trauma
+trilyon
+
+mga akademiko
+umaampon
+pagkakahanay
+alerdyik
+
+aparato
+ipinapalagay
+balkon
+bangkero
+pangkatawan
+
+tinadtad
+kolaboratibo
+
+
+nakompromiso
+nakabubuti
+mga kumbensiyon
+kosmiko
+mga kristal
+tahas
+mga demonstrasyon
+
+kalaliman
+pangkaunlaran
+
+mga dosis
+
+mga drone
+ekolohikal
+euro
+ibukod
+eksento
+inilalantad
+pagkamayabong
+mga multa
+mga baha
+
+nakatiklop
+
+
+nakakarinig
+hirarkiya
+mga mithiin
+mga pagkakakilanlan
+mga instalasyon
+hindi wasto
+
+magkasamang
+mga kit
+magaan
+binababa
+
+metabolismo
+napabayaan
+napag-usapan
+nakikipag-ayos
+negosasyon
+mga node
+bingaw
+
+mga sibuyas
+ipinares
+pang-magulang
+parodya
+parol
+kalahok
+aparisyon
+
+
+
+mga promosyon
+sawa
+
+pinagsisisihan
+i-render
+mga respondent
+
+marino
+
+mga slide
+
+paghahati
+
+umuupa
+mga tensiyon
+pinahirapan
+traksyon
+traktora
+
+
+
+mga upgrade
+
+mga babala
+mga uod
+sagana
+mga Aprikano
+alhebra
+antena
+iugnay
+
+mga bangkero
+nangangagat
+
+
+mga kardinal
+mga sertipiko
+nakikipagkuwentuhan
+mga circuit
+nag-utos
+mga komisyoner
+nakikipag-usap
+pahambing
+kumpletuhin
+lupigin
+pananakop
+pinagtatalunan
+pagpapatuloy
+gumapang
+kapani-paniwala
+pinakamalalim
+mga sira
+isinalarawan
+
+
+dinosauro
+tiyak na mapapahamak
+
+mga equation
+
+
+pagiging patas
+
+mga flat
+batong-pingkian
+mabulaklak
+natupad
+sa panimula
+dinadakma
+lakas ng loob
+mga buhok
+iniaabot
+mga asawang lalaki
+ideolohikal
+nanunungkulan
+tagaloob
+
+
+
+pagkidnap
+
+mga lente
+dilaan
+
+panlunar
+pang-ina
+mga gamot
+
+modipikasyon
+amag
+ipinako
+
+obligado
+mga tagamasid
+pangyayari
+supling
+
+mga pad
+mga patente
+
+milokoton
+nahikayat
+mga banghay
+
+tagapagpakilala
+
+pagbabawal
+
+kinikilala
+nagrerekomenda
+rehistro
+ibsan
+
+
+
+mga sandwich
+mga satelayt
+mga iskawt
+kasulatan
+
+
+mga baybayin
+kasimplehan
+kahit kaunti
+
+mga ispesimen
+
+mga suplemento
+simponya
+aklat-aralin
+teolohikal
+mangangalakal
+
+
+
+pelus
+
+
+magiliw
+mga balyena
+mga zombie
+akawntant
+
+
+mga biga
+masdan
+ipinagkanulo
+kiling
+bilyonaryo
+mga blogger
+lampasan
+pagkansela
+baston
+katalista
+sedro
+
+mga konsentrasyon
+
+
+bangkay
+mga dekorasyon
+nagpapakita
+pagtatalaga
+dais
+
+mga sakuna
+pinalabas
+
+mga tuldok
+dukesa
+mga ekonomista
+
+
+mga paliwanag
+
+mga paksyon
+palara
+mga format
+heolohiya
+nagtatapos ng pag-aaral
+
+
+mga hormone
+
+
+
+
+mga elebeytor
+nagkakandado
+pagtotroso
+
+kaisipan
+metro
+mga himala
+
+
+ikalabinsiyam
+nitroheno
+mga pamantayan
+mga karagatan
+
+
+
+potograpiko
+kurot
+pinakintab
+mga palayok
+mga pribilehiyo
+propesyonal na paraan
+nagpoprotesta
+mga protokol
+tinutulak
+mga rebound
+palagay ko
+paghihigpit
+ipinagpatuloy
+
+mga peklat
+mga iskolarsip
+mga istante
+
+mga kislap
+pang-espasyo
+di-kinakalawang
+ayon sa batas
+pambituin
+
+ipinatawag
+mga espada
+arnibal
+mga tackle
+tumatapik
+mga aral
+
+mga tono
+paglilipat ng organ
+mga bitag
+
+na-unlock
+di-pangkaraniwan
+inilantad
+mga bakuna
+
+
+
+mga pangitain
+
+mas mainit
+
+
+
+inianunsyo
+mga patalastas
+arka
+
+sinalakay
+mga atomo
+ilakip
+
+mga pagpapala
+kumukulo
+nanghihiram
+palaboy
+magkakatay
+pinakamura
+mga komunista
+ikinukumpara
+paglilihi
+mga katapat
+hudyat
+kasulatan ng pag-aari
+pandisiplina
+nangarap
+pagiging karapat-dapat
+niyakap
+isinabatas
+pag-endorso
+nagpatala
+mga kilay
+may hangganan
+pangunahing barko
+
+
+galon
+mga hiyas
+glukosa
+
+sa perpektong paraan
+kinikilala ang
+pinapabuti
+kilalang masama
+
+
+panggilid
+ipinahiram
+panghabambuhay
+apog
+barkong pampasahero
+mga medyor
+nagmartsa
+nagpapakasal
+math
+mga meme
+binabanggit
+
+
+migrante
+binantayan
+
+
+mga ingay
+kapansin-pansing
+nagmamasid
+
+mga panulat
+
+
+
+mga premium
+prestihiyo
+
+piramide
+
+kaugnayan
+
+mga resort
+
+
+mga mandaragat
+pagsa-sample
+
+nabasag
+mga pirma
+sasakyang pangkalawakan
+espesipikasyon
+mga gagamba
+
+mga stroke
+mga tagumpay na nakamit
+mga tag-init
+mga Linggo
+nagsusuplay
+teleskopyo
+inalagaan
+tinapos
+
+kapal
+
+
+hindi sigurado
+
+
+
+beterinaryo
+mga taganayon
+labagin
+kumakaway
+nag-aakusa
+
+alokasyon
+mga Amerika
+
+mga antibiotiko
+nang naaangkop
+mga pag-aresto
+tinatasa
+awtorisasyon
+pantulong
+bagahe
+parola
+mga sinturon
+pabuya
+boksingero
+
+mga badyet
+mga kartun
+seramiko
+
+
+klero
+mga amerikana
+
+koma
+nang komportable
+mga kumander
+mga konsiderasyon
+mga konsultant
+
+
+mga kredensyal
+
+
+
+nalunod
+nagpapatuyo
+
+nakapaloob
+
+erotiko
+paglikas
+
+
+gastusin
+palkon
+mga pabor
+polder
+mga dalas
+
+bakod na halaman
+homoseksuwalidad
+mga icon
+
+ipinasok
+mga interbensyon
+sinakop
+
+
+mga halik
+puno ng
+mga paa't kamay
+tumango
+kuwaderno
+sobra sa timbang
+paleta
+mga penomena
+pulmonya
+
+ipinagpaliban
+
+
+mga mandaragit
+
+mga lalaking tupa
+nakikilala
+
+reberendo
+
+
+masusing pagsusuri
+
+
+isahan
+mag-skate
+
+
+kabayong lalaki
+mga subsidiya
+lumubog
+
+
+
+
+niyon
+
+hindi nagbago
+naiintindihan
+
+pag-aalsa
+mapagmataas
+
+biyolin
+
+
+
+
+analitikal
+
+
+
+
+nagkukuwenta ng average
+bakteryal
+bangkarote
+mas maliwanag
+mga seremonya
+sili
+mas malinaw
+likaw
+
+
+umamin
+
+
+nagko-convert
+
+mga gawaing-kamay
+itinatanggi
+dilema
+mga tuklas
+kahihiyan
+
+nag-eempleyo
+tumatakas
+etnisidad
+kalaunan
+mangibabaw
+nag-eehersisyo
+una sa lahat
+
+mga likido
+mga gang
+mga gas
+
+
+
+mga ubas
+batiin
+
+naapektuhan
+nagpapataw
+
+mga inobasyon
+mga lampara
+matagal na
+
+metapora
+milyonaryo
+mga motibo
+mga misteryo
+mga bangungot
+
+
+
+
+
+pinakamahalaga
+
+
+
+
+pagpoposisyon
+
+
+kuwantitatibo
+mabawi
+
+kahawig
+
+pag-aalsa ng bayan
+nang tama
+
+
+
+sinibak
+
+dambana
+
+
+pighati
+mga parisukat
+mga pampagana
+mas matangkad
+pagwawakas
+hita
+
+
+isagawa
+hindi bayad
+hindi matagumpay
+tsaleko
+baging
+lumalabag
+mga virus
+nagbababala
+
+
+hinangaan
+
+
+makapangyarihan sa lahat
+
+mga langgam
+
+arbitrasyon
+lumilitaw
+mga artifact
+atomo
+paggising
+mga silid-tulugan
+
+
+mga burger
+
+
+mabulunan
+kolesterol
+klasi
+mga click
+
+kondenahin
+komprontasyon
+
+tagapag-ambag
+marangya
+mga dinosauro
+pagkatanggal
+mga domain
+grupo ng musikero
+
+may depekto
+pinanday
+mga heneral
+mga genre
+mga kambing
+grasa
+mga Griyego
+
+pasilyo ng bahay
+kalangitan
+mga helikopter
+homosekswal
+haydroliko
+
+walang kakayahan
+nagpapamaga
+
+mga instituto
+
+
+dyip
+buhol
+
+
+lektor
+mga marker
+maliit na bersyon
+mga monghe
+
+mga bibig
+pumapatay
+nasyonalidad
+mga katutubo
+pang-hanapbuhay
+
+
+
+
+
+pilosopo
+kinunan ng larawan
+mga hukay
+
+plantasyon
+sa kasalukuyan
+mga gamit sa entablado
+prosa
+prostitusyon
+
+radyoaktibo
+
+labaha
+pagkaunawa
+pagkakasundo
+
+nagpapanumbalik
+muling nagkita
+umuuga
+mga maharlika
+
+mga sakripisyo
+pag-scan
+tumili
+humuhubog
+islogan
+
+
+
+
+mga strain
+magsikap
+salaming pang-araw
+tukso
+kilig
+baldosa
+
+
+mga tagasanay
+mga salin
+nagtitiwala
+mga pagong
+walang armas
+
+hindi tapos
+hindi malusog
+labag sa batas
+hindi sikat
+naglaho
+pandiwa
+pabagu-bago
+
+
+
+akreditado
+akusahan
+
+
+analohiya
+nagsusuri
+
+mga kasangkapan sa bahay
+ipinagbawal
+
+
+guya
+patong
+mga komentarista
+konsolidasyon
+
+mga hatol
+kumboy
+
+kosmetiko
+
+idinedeklara
+mga pagkatalo
+
+
+mga inapo
+
+
+direktiba
+disbentaha
+
+binigyang-diin
+
+pinupuno
+
+nakasisiyang
+
+kadakilaan
+inihaw sa grill
+gumagabay
+mga hacker
+mapanganib
+kada oras
+
+mga impresyon
+
+induksyon
+
+iginigiit
+kawalang-tatag
+nag-i-install
+nag-iimbita
+
+pangwika
+mga tagapakinig
+
+
+mahistrado
+marhinal
+panlalaki
+milyahe
+
+munisipalidad
+mga kabute
+mga neuron
+mga sustansya
+obserbatoryo
+mga bukana
+tagalakad
+
+nagpo-pose
+
+naka-program
+mga projection
+propesiya
+buong pagmamalaki
+
+rekorder
+
+pagpapahinga
+kahawig ng
+kagalang-galang
+
+mas mayaman
+regular
+kinukuskos
+naglayag
+mga script
+kalubhaan
+kahina-hinala
+isinasara
+mga sketch
+
+
+bumabagal
+kusang-loob na
+pinagbidahan
+nakatalaga
+
+kalan
+mga isinumite
+
+teorema
+mga tile
+
+
+mga tratado
+tribuno
+sumasailalim
+hindi inaasahan
+paitaas
+
+
+ligaw na ligaw
+paliku-liko
+
+naipon
+
+alpabeto
+mga anunsyo
+magtalaga
+
+
+
+
+bisekswal
+bulebar
+pulseras
+kapsula
+
+kronika
+kanela
+maintindihan
+
+kompederado
+kontaminado
+kontaminasyon
+
+pagharap
+katapat
+kredo
+malutong
+
+pamutol
+delegado
+ipakalat
+pandiyeta
+mga dibidendo
+emisyon
+nagtatasa
+pinatalsik
+palikpik
+pinagmulta
+natitiklop
+
+
+mga bakla
+
+mga butil
+graba
+gupit
+may buhok
+
+kabundukan
+mga kasaysayan
+pinarangalan
+mga yakap
+pagsusumikap
+walang ginagawa
+sakdal
+nakakainsulto
+iregular
+makatas
+dyamper
+mga mahistrado
+tumutulo
+
+mga mamalya
+mano-mano
+walang kabuluhan
+milenyo
+
+mga module
+madaling magtampo
+mga karayom
+nagkasala
+orakulo
+pagsasapawan
+mga parokyano
+
+
+palayok na gawa
+
+
+wala sa panahon
+saykayatrista
+kuwarts
+tumitigil
+paninirahan
+mga resolusyon
+
+pinakamayaman
+atungal
+
+
+lumubog na
+mga manggas
+manunulat ng kanta
+mga espiya
+mantsa
+
+naiwan
+mga kahabaan
+naka-istilo
+tinikman
+tekniko
+mga templo
+pang-tubig
+
+mga kayamanan
+trinsera
+
+
+bisa
+mga variant
+koponan ng unibersidad
+pagpapatunay
+mga panata
+binati
+
+
+mga pang-aabuso
+mga pagbili
+katuwang
+
+
+umaakit
+mga pagbabawal
+nakikipaglaban
+mga kuwintas
+
+
+binully
+
+mga paru-paro
+mga kuweba
+tisa
+roller coaster
+nababalutan
+distrito ng halalan
+kontingente
+mga pagwawasto
+
+konsehal
+mga siklista
+pinagkaitan
+
+mga disiplina
+panganay
+bigyang-diin
+
+eksodo
+mga pagsabog
+
+
+inaalam
+
+
+pangisdaan
+mga flyer
+manlalaro ng putbol
+mga yabag
+panggugubat
+
+
+walang magawa
+hemispero
+itinatago
+nakatira
+
+isinasama
+itinurok
+nakaseguro
+
+mga pagitan
+nakakaintriga
+
+irigasyon
+
+panghuli
+mga kalayaan
+
+manipulahin
+kalagitnaan
+mga menor de edad
+mamasa-masa
+monarka
+mga monumento
+mga sangla
+mustasa
+negatibo
+kapitbahay
+mga pagtutol
+
+plake
+patula
+mangaral
+pangangaral
+mga prinsipe
+
+kadalisayan
+realismo
+mga resibo
+kunin muli
+pag-iiskedyul
+panalok
+
+naghihiwalay
+pananahi
+
+lulod
+mga pamamaril
+pinasimple
+
+
+
+
+iskwadron
+ardilya
+mga sticker
+
+
+
+pagkuha ng kontrol
+tinapik
+mga hinlalaki
+
+katangian
+taksil
+
+mga katotohanan
+maliitin
+
+
+
+tumitimbang
+
+arkeolohiko
+
+kumakalabog
+naliligo
+
+
+pinakuluan
+pagbubuklod
+
+mga lahi
+kardiyobaskular
+
+mga kumpol
+pangkomunidad
+mga papuri
+konsorsiyum
+mga controller
+kinokopya
+kuryer
+sumayaw
+nagdedebate
+
+depekto
+
+
+malunod
+
+
+
+
+pagbubukod
+mga eksibisyon
+pinagsamantalahan
+
+mga mali
+Pilipino
+kumikislap
+
+
+mga kasintahan
+pagbibigay
+
+
+mga sakit ng ulo
+ignisyon
+may kapansanan
+
+imbestigatibo
+
+
+kapwa
+mag-navigate
+napakataba
+
+tinatanaw
+pandemya
+mga sipi
+
+perimetro
+isdang pike
+mangangaral
+nauna sa
+pagbili ng gobyerno
+
+
+mga kuneho
+pantubos
+mga rekrut
+ensayo
+
+mahigpit na mahigpit
+
+bandana
+tanawin ng kalikasan
+
+pandama
+mga silungan
+bangketa
+mapag-alinlangan
+inaantok
+
+nagpapatulin
+pangunahing pagkain
+mga stereotype
+hinahalo
+
+pagsupil
+
+suspindihin
+pamamaga ng balat
+mga buntot
+terminolohiya
+pandulaan
+
+
+katiwala
+bilang ng bumoto
+tinatali
+
+
+
+paghihiganti
+
+nagigising
+
+aktibismo
+
+nasa himpapawid
+
+panaderya
+kuwartel
+mga banyo
+mga paliguan
+mananampalataya
+nakinabang
+
+
+mga broker
+
+
+nilimitahan
+magulo
+mga charger
+
+mga silid-aralan
+komentarista
+pangkomersiyo
+
+
+
+mga kosmetiko
+yupi
+
+winawasak
+mga detektib
+
+nawawala
+biguin
+kalapati
+
+niyayakap
+nagtatagal
+hibla ng pagkain
+
+
+mga pagkakaibigan
+
+
+paghahalaman
+garison
+mga gear
+
+buong galak
+mabuting kalooban
+pamahalaan
+
+mga grocery
+
+tibok ng puso
+itinatampok
+
+
+nalalapit
+pasinaya
+insulasyon
+
+iresponsable
+nangingitlog
+mga nagpapautang
+lokalidad
+
+malisyoso
+kutson
+
+mga merito
+ambon
+nunal
+molekula
+monarkiya
+maskulado
+neutralidad
+parsela
+partisyon
+
+mga penguin
+nanalangin
+mas gusto
+nagmumungkahi ng
+
+
+sumusuntok
+mga tuta
+pagngangawa
+pantal
+mga realidad
+naaalala
+mga receiver
+
+mga repleksyon
+
+replika
+mga representasyon
+
+hinog
+mga ritwal
+isinakripisyo
+matino
+tagapagligtas
+magandang tanawin
+higop
+sinampal
+
+umikot
+sa estadistika
+pasiglahin
+sinurbey
+madaling tamaan
+mga hita
+tumagilid
+mga palikuran
+isinasalin
+tagasalin
+
+mga tropeo
+pag-tune
+bingit
+
+gumala
+lebadura
+tagihawat
+mag-anunsyo
+humingi ng tawad
+
+
+italaga
+
+mga mananampalataya
+serbeserya
+bombilya
+karton
+kaswal
+
+ngumuya
+
+mga bangin
+kolateral
+pagsisikip
+nasakop
+mga pinagkakautangan
+pinuna
+
+
+lagutok
+mga kurtina
+mga paghahatid
+pagbagsak
+
+diktador
+mga diyeta
+nagkakaiba
+mga digit
+sampung sentimo
+
+hindi pagkakasundo
+mga alagad
+pagwawalang-bahala
+
+pababang lugar
+pagbalangkas
+nakasisindak
+
+taimtim
+
+inilikas
+naubos na lahi
+ipagbawal
+pinatawad
+
+sa henetika
+binati na
+liebre
+
+
+
+hindi epektibo
+nakikipag-ugnayan
+maggantsilyo
+mga ikot
+panlalaking-panlalaki
+panganganak
+
+maling asal
+mga umaga
+
+
+mga nominado
+mga notification
+bagong bagay
+optimismo
+optimisasyon
+oksido
+mga pintura
+
+mga sili
+periperal
+naka-pin
+
+nagmakaawa
+
+paglaganap
+
+
+mga proporsyon
+
+
+mga uwak
+
+
+mga lubid
+pamula
+mga sabi-sabi
+puspos
+tinatakot
+sinala
+inahitan
+mga mamamaril
+
+nilaktawan
+
+mga kuha
+basang-basa
+
+
+mga sibat
+mga espesyal
+mga manonood ng laro
+udyok ng
+natisod
+katangahan
+sugpuin
+mga duyan
+nahahawakan
+mga aklat-aralin
+mas matigas
+walang kuwenta
+hindi opisyal
+belo
+maraming gamit
+ikinasal
+kinikilala na
+antropolohiya
+arterya
+kawayan
+balanoy
+
+humuhugong
+kalibre
+
+kuwerdas
+mga konsesyon
+kumokontrata
+mga kusinero
+patyo
+taluktok
+kinoronahan
+panlilinlang
+dekorasyon sa bahay
+tinatalo
+
+hindi komportable
+
+daanan ng kotse
+pantay-pantay
+eksempsiyon
+naka-uso
+mga mangingisda
+
+kakila-kilabot na lakas
+may kagamitan
+
+
+
+granada
+mga gitara
+nayon
+mga kabundukan
+
+mga kawit
+
+pagkukunwari
+
+hindi tumpak
+pasimula
+walang kakayahang
+walang katiyakan
+mga jersey
+kamag-anak
+mga mambabatas
+ulang
+naka-log
+mga loop
+malarya
+manipesto
+mga manuskrito
+nakamaskara
+
+monasteryo
+mga moralidad
+mga mutasyon
+
+
+
+mas maganda
+
+numerikal
+
+optiko
+
+pantera
+gisantes
+
+
+mga receptor
+i-refresh
+resonansya
+walang awa
+
+
+satira
+pagkaing-dagat
+inuuga
+pagsenyas
+pinakasimple
+
+
+pang-eespiya
+
+
+mga estatwa
+ugoy
+pagtikim
+nakakatukso
+wakasan
+
+mga tuwalya
+mga trailer
+
+labag sa konstitusyon
+
+
+
+beto
+mga kontrabida
+bokasyonal
+
+
+sink
+sanay
+sapat na sapat
+
+mga ambisyon
+tinatayang
+buuin
+mga average
+mga balota
+pakikipagtawaran
+
+mga simula
+mga kapanganakan
+hiwalayan
+
+charger ng telepono
+mga chef
+mga salaysay
+
+mga kaklase
+kakaw
+kompartamento
+mga komposisyon
+nakakondisyon
+
+korpus
+mga kupon
+
+maaliwalas
+sa kultura
+mga agos
+
+
+idineposito
+mga derivative
+
+walang galang
+pangamba
+pag-dub
+mga botante ng bansa
+pagpapahusay
+naaliw
+erosyon
+
+
+
+mga hibla
+tagiliran
+
+nanliligaw
+mga galon
+mga generator
+gawang-kamay
+
+mga bihag
+insidensya
+pagkamalapit
+
+nagpapautang
+pingga
+ibinenta
+
+mga munisipyo
+
+mutasyon
+mitolohiya
+
+
+
+madre
+nutrisyonal
+
+
+peste
+haligi
+mga pitch
+
+
+polimer
+pag-ulan
+mga piskal
+mga proteksyon
+tuta ng hayop
+kuwarentenas
+
+mga rali
+mga agos ng ilog
+
+pagpipigil
+nagpapahinga
+
+binuhay muli
+lamat
+tindero
+mga turnilyo
+pagdama
+imburnal
+mga padala
+
+
+pinaligtas
+
+pang-i-stalk
+istandardisado
+tahi
+substrato
+
+
+nilunok
+pamamaga ng tiyan
+sintomas
+nagpasalamat
+sa teorya
+
+transisyonal
+
+hindi nagamit
+mga lambak
+punto de bista
+suka
+mga ward
+mga warrant
+peluka
+aksesorya
+mga tagapayo
+
+kaugnayan sa grupo
+
+ihanay
+amnestiya
+
+paninindigan
+astronomiya
+
+atiko
+umaakit ng
+
+nang-iistorbo
+
+Budismo
+mga usbong
+
+mga karot
+pagnguya
+magkakaugnay
+
+
+pumayag
+
+nagkakasalungat
+kinonsulta
+punahin
+baluktot na
+bumababa ang
+
+itinigil
+kawalang-galang
+baluktot ang anyo
+mga maninisid
+hinahati
+mga download
+matindi
+nakakain
+i-endorso
+pagpapaganda
+
+
+mga bumbero
+
+
+
+
+napakalaki ng
+hasang
+
+binabantayan
+gitarista
+
+
+inilalarawan
+hindi aktibo
+mga input
+siyasatin
+mga inspeksyon
+mga inspektor
+mga likas na hilig
+mga interpretasyon
+mga buhol
+
+
+makakaliwa
+lehitimidad
+liriko
+sa moralidad
+kabute ng kagubatan
+sumasakop
+mga organisador
+
+mapayapa
+
+magsumamo
+podyum
+ilarawan ang
+praktisyoner
+umusad
+
+mga ratio
+muling pag-isipan
+mga pagbawas
+umiwas
+
+magparami
+nagsasaliksik
+
+
+tagapuntos
+bihira
+
+ibinabagsak
+mga hiwa
+toyo
+natapon
+
+nakasalansan
+buong estado
+nakatigil
+inayos ang istilo
+subdibisyon
+humahalili
+sumuko
+alkitran
+mga taripa
+
+
+turbina
+hindi available
+pangkalahatan
+ginagamit
+nagboluntaryo
+kiwal
+wiski
+mga taglamig
+sinapupunan
+
+inalis
+inaabuso
+alpino
+nakapaligid
+pantubig
+
+ateista
+mga balanse
+
+ihaw-ihaw
+bago pa
+
+pantog
+mga perno
+
+nangangampanya
+de-lata
+mga kapitan
+karaban
+umaawit nang paulit-ulit
+siniksik
+
+pangkompyuter
+konseptwal
+pinakaastig
+mga pera
+basa-basa
+mga database
+
+demolisyon
+pagdedetalye
+ibahin
+pinanghinaan ng loob
+
+asno
+pababa ng ilog
+mga hikaw
+mga lindol
+mga elitista
+empirikal
+pinalaki ang
+mga enzyme
+mga pantasya
+
+mataba ang lupa
+
+mga pormasyon
+mga kapalaran
+mga kalayaang sibil
+pugon
+abala ng gulo
+
+pagkabukas-palad
+
+inani
+
+
+humanidades
+
+nag-iinterbyu
+
+
+naaayon sa batas
+mga gumagawa ng batas
+inupahan na
+maluwag na
+
+
+
+maskot
+metaboliko
+
+militante
+mga misyonero
+
+sementado
+pabilyon
+
+mga pilosopo
+mga haligi
+
+pagpupulis
+hinuhulaan
+
+ipinagpalagay
+mga printer
+tumutugon sa
+muling itinayo
+parihaba
+tagapag-regula
+
+restrukturasyon
+sinakyan
+sabotahe
+
+sarkasmo
+mga scan
+mga naghahanap
+pagsentensiya
+seksista
+pag-aahit
+
+ibinagsak
+mga stress
+nalampasan
+mga matamis
+
+
+
+naka-time
+nauuso
+mga troll
+isiniksik
+mga tumor
+nagkakaisang boto
+hindi natatalo
+hindi pamilyar
+nag-a-upgrade
+lubhang
+kasuklam-suklam
+marahas na
+kalang
+
+mga salamangkero
+nakakaadik
+pagkakahilig
+haluang metal
+
+nagmumula
+artritis
+
+bigkis
+
+ipinagmamalaki
+tumatawag
+nasawi
+lukab
+
+binabanggit ang
+
+bulwagan ng hukuman
+pihitan
+hay naku
+mga kubyerta
+mga talaarawan
+nagkakaibang
+ipinadala na
+pagbuwag
+
+pagdodoble
+lumilitaw na
+
+ebanghelikal
+mga eksaminasyon
+lumalampas
+
+napakaganda ng
+
+nang mali
+taggutom
+mga pamasahe
+mga peminista
+mga lasa
+mapanlinlang
+haywey
+sariwang-sariwa
+gaseta
+
+lola
+
+pagpupugay
+
+
+
+nagbibigay-kaalaman
+paglabag sa karapatan
+
+lusubin
+
+
+lino
+bantayan
+liwanag ng buwan
+
+lamok
+
+mga salaysay na kuwento
+pangngalan
+nobelista
+mga roble
+
+pagpapatalsik
+paradigma
+simento
+araw ng sweldo
+
+pisyolohiya
+kalapating bahay
+talampas
+nagtataglay
+nagtataglay ng
+presinto
+
+mga presentasyon
+paglaganap nang mabilis
+inusig
+huwad
+puding
+nireporma
+repridyereytor
+pagbabagong-buhay
+paggunita
+nagpapaalala sa
+mga kinatawan ng benta
+hinanakit
+dagta
+
+umiikot na makina
+kalawangin
+kakaunti
+kapatid
+
+madulas na madulas
+mga pagkadulas
+
+pag-uuri
+panoorin
+
+nagbabalak magpakamatay
+
+simposyum
+mga tab
+mga terminal
+nakakapanabik
+pinakamatigas
+
+mga trigger
+
+kaguluhang sibil
+hindi nakikita
+
+
+mga testamento
+mga mangkukulam
+
+paratang
+
+naaayos
+pagkamaygulang
+mga adbiser
+itinaguyod
+mga kaanib
+alerhiya
+
+
+tagapag-asikaso
+pagiging tunay
+likod ng entablado
+mga banner
+pamantayang sukat
+mga inumin
+labis na pagkain
+
+bloke
+tumatalbog
+
+
+nakamamanghang
+pag-browse
+
+mga umbok
+
+mga kanser
+mga kabisera
+kasta
+
+serebral
+
+
+sinematiko
+kasukdulan
+
+mga cocktail
+kolon
+konsul
+
+nilinang
+kulot
 ]==])

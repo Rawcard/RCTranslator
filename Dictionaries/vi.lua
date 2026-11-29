@@ -101,15 +101,15 @@ bỏ rơi Bị trúng độc mind
 bỏ rơi thử thách
 bỏ rơi phương tiện
 bỏ rơi phương tiện trên đa
-
+bị bỏ rơi
 abandoned bloodwash thùng giết tín dụng
-
+sự lệch lạc
 kỹ năng
 
 ability bộ điều khiển
-
-
-
+bốc cháy
+sự tẩy rửa
+nghi thức tẩy rửa
 aboard krom'gar xe ngựa
 
 abom tín dụng
@@ -150,8 +150,8 @@ tuyệt đối
 tuyệt đối rinsed
 tuyệt đối choáng
 tuyệt đối stunning
-
-
+sự xá tội
+tha tội
 
 
 absorb máu
@@ -220,9 +220,9 @@ chấp nhận surrender
 được chấp nhận mời
 
 accepting tinh thần người chữa
-
+quyền truy cập
 access điều khiển bảng điều khiển
-
+sự thích nghi khí hậu
 
 theo
 theo đến
@@ -310,7 +310,7 @@ axit vết thương
 quả sồi
 quả sồi tăng trưởng
 quả sồi ném
-
+đã có được
 acquiring mục tiêu
 acrid bão
 
@@ -393,7 +393,7 @@ hoạt động buff
 hoạt động trò chuyện
 hoạt động ô
 
-
+nữ diễn viên
 thực tế
 thực tế sát thương
 thực tế dps
@@ -404,7 +404,7 @@ thực ra điên
 thực ra laughed
 Thật ra cũng không tệ
 thực ra2
-
+châm cứu
 
 
 adamantine vỏ
@@ -424,7 +424,7 @@ adamantite mài đá
 adamantite vũ khí xích
 adamantite trọng lượngđá
 
-
+sự thích ứng
 thích nghi
 thích nghi trang bị
 thích nghi bảo hộ
@@ -463,7 +463,7 @@ addicted đến này trò chơi
 addle nhân hình
 
 addon từ
-
+tiện ích bổ sung
 
 address vấn đề
 
@@ -486,12 +486,12 @@ adjunct sha xuất hiện hình ảnh
 điều chỉnh gears
 
 admiral's mũ
-
+ngưỡng mộ
 thừa nhận
 
 adopt một puppy
 
-
+được yêu mến
 adorned sceptre trùm emote
 adornment của shells
 
@@ -508,11 +508,11 @@ nâng cao mục tiêu dummy - sự kiện 003
 nâng cao mục tiêu dummy bị động
 nâng cao mục tiêu dummy xuất hiện hiệu ứng
 lợi thế
-
-
+các lợi thế
+phiêu lưu
 adventurer's đến
 adventurer's lao tới
-
+thích phiêu lưu
 adverse phản ứng
 lời khuyên
 lời khuyên phòng ngừa hào quang
@@ -550,23 +550,23 @@ aerialist's đá
 aerie quyết tâm
 aery linh hồn bị bắt
 aery linh hồn bị bắt tín dụng
-
+thẩm mỹ
 aetha giết tín dụng
 aether burst
 aether khiên
 aether tầm nhìn
-
+theo tôi biết
 Xác nhận
-
+phụ tố
 affixes này tuần
 affliction phù thủy
-
+đủ tiền
 vắng mặt
 vắng mặt check
 vắng mặt cày
 
 
-
+châu Phi
 
 after một nghìn cố gắng
 after tất cả
@@ -578,10 +578,10 @@ after kéo
 after bạn
 
 
-
+bộ đốt sau
 kiếp sau
 hậu quả
-
+buổi chiều
 
 
 lại
@@ -651,12 +651,12 @@ agogridon giết tín dụng
 đau đớn và tra tấn
 đau đớn của sa ngã kẻ sùng bái
 đồng ý
-
+đã đồng ý
 khiêu khích drones
 khiêu khích người bảo vệ
 khiêu khích người bảo vệ hào quang
 khiêu khích người bảo vệ script
-
+à
 À há
 
 
@@ -664,7 +664,7 @@ phía trước
 phía trước của của anh ấy time
 phía trước của curve
 phía trước của của bạn time
-
+ôi
 ahh ok
 ahn'kahet lò than hiệu ứng
 ahn'kahet lò than giết tín dụng
@@ -703,7 +703,7 @@ nhắm
 nhắm cho
 nhắm của sắt dwarves
 nhắm đến vết thương
-
+dùng hack ngắm
 
 không khí
 không khí vụ nổ
@@ -738,7 +738,7 @@ airborne độc tố
 airdrop một tu sĩ
 Máy bay
 máy bay da
-
+sân bay
 airport cờ trung lập nhấp
 khinh khí cầu đại bác
 khinh khí cầu va chạm 1
@@ -755,7 +755,7 @@ airy pale bia
 airy linh hồn
 aiyu hình ảnh hào quang
 
-
+còn gọi là
 akali's miễn nhiễm
 akali's ritual của hủy diệt
 akali's choáng
@@ -773,7 +773,7 @@ al'chukla tín dụng
 al'chukla sét quả bóng
 al'chukla sét tay
 alabaster khiên
-
+sự nhanh nhạy
 alacrity của nguyên tố
 báo động
 Chuông báo thức kêu rồi
@@ -824,11 +824,11 @@ alexstrasza's quà tia
 alexstrasza's quà hình ảnh
 alexstrasza's sự hiện diện
 alexstrasza's nước mắt
-
+tảo
 algalon sự kiện tia
 algalon sự kiện tia climax
 algar giết tín dụng
-
+thuật toán
 alicite mặt dây chuyền
 align đĩa aggro
 liên kết hoàn thành
@@ -875,7 +875,7 @@ tất cả cùng nhau
 tất cả cuối tuần
 tất cả2
 allergic phản ứng
-
+dị ứng
 liên minh
 liên minh đại sứ
 liên minh bóng bay
@@ -972,7 +972,7 @@ alpha đòn đánh
 cũng
 cũng làm
 cũng2
-
+nhân vật phụ
 alt tài khoản
 alt nhân vật
 alt thân thiện
@@ -1000,7 +1000,7 @@ thay đổi vạc độc tố
 thay đổi hình dạng
 alternate sức mạnh tăng
 alternating mạch nước phun
-
+hoặc là
 
 
 alumeth's tàn tích
@@ -1023,7 +1023,7 @@ là
 là tôi chết
 
 amakkar's túi thuốc
-
+hỗn hống
 amani trận chiến gấu
 amani rồngdiều hâu
 amani sức mạnh
@@ -1090,7 +1090,7 @@ amberfly thần tượng
 ambermill pháp sư biến đổi
 amberseed giết tín dụng
 amberstill phòng thủ tín dụng
-
+thuận cả hai tay
 môi trường xác chết neo xuất hiện
 môi trường xác chết nhện xuất hiện
 môi trường fx
@@ -1103,7 +1103,7 @@ phục kích nhiệm vụ tín dụng
 bị phục kích
 bị phục kích bởi thisalee
 bị phục kích trạng thái
-
+nước Mỹ
 thạch anh tím quá tải
 thạch anh tím petrification
 thạch anh tím hồ
@@ -1112,12 +1112,12 @@ ammen thung lũng lashling
 đạn dược
 đạn dược xe kéo rockets
 amnennar's cơn thịnh nộ
-
+mất trí nhớ
 
 đa tình
 đa tình rooster
-
-
+số lượng
+sự khuếch đại
 bộ khuếch đại
 khuếch đại sát thương
 khuếch đại ngọn lửa
@@ -1135,7 +1135,7 @@ anachronos thị giác khởi tạo
 anachronos thị giác nhạc
 Phân tích quá hóa tê liệt
 
-
+điều đáng ghét
 
 tổ tiên tàng hình
 tổ tiên hình ảnh
@@ -1163,7 +1163,7 @@ neo đây mới
 neo dây thừng
 neo đến skulls
 neo hình ảnh
-
+thả neo
 
 cổ đại
 cổ đại amber
@@ -1229,13 +1229,13 @@ anduin's vỡ chân
 hải quỳ hóa chất chiết xuất
 hải quỳ câu cá người bảo vệ
 hải quỳ mùi hương mây
-
-
-
+thuốc gây mê
+các thuốc gây tê
+thiên thần
 angel của cái chết
 angelic thành lũy
 angelic lông vũ
-
+các thiên thần
 cơn giận
 cơn giận tia
 cơn giận trại chìa khóa
@@ -1295,19 +1295,19 @@ mắt cá chân nứt
 anklet với vàng bells
 
 annihilate quỷ
-
+bị hủy diệt
 hủy diệt
+kẻ hủy diệt
 
-
-
+ngày kỷ niệm
 thông báo
 thông báo akkokoz xuất hiện
 thông báo shoxtik xuất hiện
 thông báo khủng bố xuất hiện
 thông báo zul'farrak zombie
 announcer điều khiển hào quang
-
-
+sự phiền toái
+bực mình
 khó chịu
 khó chịu buzz
 khó chịu tiểu quỷ
@@ -1325,11 +1325,11 @@ trả lời không sai
 trả lời vâng đúng
 trả lời vâng sai
 
-
-
+câu trả lời
+con kiến
 Nhân vật phản diện
 antechamber dịch chuyển
-
+bài ca
 anti phép thuật vỏ
 anti phép thuật zone
 anti-không khí đại bác
@@ -1351,8 +1351,8 @@ anti-personnel đại bác
 anti-cướp biển bom
 anti-nọc độc
 
-
-
+kháng sinh
+sự mong đợi
 anticipation của chiến tranh
 antimagic nhịp
 antlers của malorne
@@ -1369,7 +1369,7 @@ anveena năng lượng rút cạn
 anveena's nhà tù
 đe nhấp dummy
 
-
+lo lắng bồn chồn
 anxious lao tới
 bất kỳ
 bất kỳ dps
@@ -1381,7 +1381,7 @@ bất kỳ skips đây
 bất kỳ tanks
 bất kỳ tips cho này trùm
 bất kỳ tips cho này hầm ngục
-
+bất kỳ ai
 
 anyone một thợ rèn
 anyone sống
@@ -1394,15 +1394,15 @@ anyone đó
 Bất cứ thứ gì
 Bất cứ thứ gì có thể xảy ra
 Bất cứ thứ gì mới
-
+bất cứ lúc nào
 dù sao
 dù sao2
-
-
+dẫu sao
+bất cứ đâu
 
 aod đặc biệt
 aod đặc biệt - vegard
-
+sát thương diện rộng
 aoe giới hạn
 aoe sát thương
 aoe chữa lành
@@ -1416,8 +1416,8 @@ aoe triệu hồi người chơi máy quay bộ lạc
 
 aoe adds
 tách rời
-
-
+căn hộ
+sự thờ ơ
 apexis pha lê truyền
 
 apexis giác ngộ
@@ -1426,15 +1426,15 @@ apexis trả đũa
 apexis triệu hồi
 
 
-
+ngày tận thế
 apollo's dây xích
 
 apothecary's cháy nước
 
 apparatus của khaz'goroth
-
+hình như
 apparently họ nói
-
+bóng ma
 
 
 appearance - bộ lạc pháp sư
@@ -1446,7 +1446,7 @@ táo nghiền nát
 táo rơi đến mặt đất
 táo-berry hooch
 apples đến oranges
-
+người nộp đơn
 áp dụng
 áp dụng hải quỳ chemicals
 áp dụng argent ngựa con
@@ -1488,12 +1488,12 @@ apples đến oranges
 áp dụng quyến rũ gland
 áp dụng đến hội
 applying dụ
-
-
+cuộc hẹn
+thẩm định
 trân trọng
 trân trọng nó
 trân trọng mời
-
+bị bắt giữ
 học việc
 học việc nhà giả kim
 học việc archaeologist
@@ -1516,8 +1516,8 @@ học việc thợ may
 học việc yufi
 tiếp cận
 tiếp cận cautiously
-
-
+thích hợp
+xấp xỉ
 
 aqua bom
 aqua tia
@@ -1795,12 +1795,12 @@ bắn cung mục tiêu dummy cưỡi phương tiện
 bắn cung mục tiêu dummy phương tiện ghi
 archimonde lửa
 archimonde's bóng tối
-
+lưu trữ tài liệu
 archivist's biểu tượng
 
 đại pháp sư altaeric biến đổi
 đại pháp sư vargoth's ritual
-
+cổng vòm
 hình cung vụ nổ
 hình cung đốt
 hình cung năng lượng
@@ -1939,13 +1939,13 @@ cánh tay shado-pan gai bẫy
 cánh tay quét
 cánh tay chính bạn
 armadillo chó con
-
+ngày tận diệt
 armed và nguy hiểm
 vũ trang đất khai thác
 vũ trang hình ảnh cam
 vũ trang hình ảnh đỏ
 vũ trang hình ảnh vàng
-
+đình chiến
 armoire máy quay
 
 giáp
@@ -1974,8 +1974,8 @@ bọc giáp đỏ dragonhawk
 bọc giáp skyscreamer
 bọc giáp Có tuyết sư điểu
 bọc giáp titanium kính bảo hộ
-
-
+áo giáp
+thợ rèn giáp
 cánh tay
 cánh tay phía sau back
 cánh tay chiến binh
@@ -1989,14 +1989,14 @@ aronus tùy chỉnh cưỡi
 
 around ba mươi
 
-
+bắt giữ
 arrest kẻ sùng bái
 đến
 đến của naaru
+đến nơi
 
-
-
-
+sự kiêu ngạo
+kiêu ngạo
 mũi tên
 mũi tên tấn công
 mũi tên kênh nón test
@@ -2098,15 +2098,15 @@ Cũng như
 như bạn ước
 Càng sớm càng tốt
 asaq conversation tín dụng
-
+đi lên
 ascend đến thiên đường
-
+sự thống trị
 ascendant đòn đánh
 thăng thiên
 tro
 tro nguyên tố xuất hiện
 tro bão
-
+xấu hổ
 kẻ mang tro
 kẻ mang tro buzzsaw
 kẻ mang tro vo
@@ -2174,8 +2174,8 @@ khía cạnh của thekal
 khía cạnh của venoxis
 khía cạnh giai đoạn phép thuật
 khía cạnh
-
-
+làm ngạt thở
+sự ngạt thở
 mông
 mông chú hề
 kẻ tấn công phát bắn
@@ -2224,12 +2224,12 @@ Nhiệm vụ được giao
 hỗ trợ
 hỗ trợ nhà vô địch
 hỗ trợ tank
-
+trợ lý
 
 Giả sử rằng
-
-
-
+tiểu hành tinh
+hen suyễn
+đáng kinh ngạc
 astral liên kết
 astral giáp
 astral giáp hình ảnh
@@ -2290,13 +2290,13 @@ atal'ai xác chết ăn
 atal'ai bộ xương vật tổ
 đã ăn
 đã ăn và trái không crumbs
-
+điền kinh
 atiesh hình ảnh
-
-
+máy ATM
+sự chuộc tội
 atrophic cú đánh
 
-
+teo cơ
 gắn pin 1
 gắn pin 2
 gắn đại bác quả bóng 1
@@ -2468,7 +2468,7 @@ attacked người chơi
 kẻ tấn công chữa lành absorb lỗi
 kẻ tấn công chỉ trái
 kẻ tấn công trên tôi
-
+đang tấn công
 attacking người chơi
 thử
 
@@ -2477,8 +2477,8 @@ chú ý
 chú ý khoảng
 chú ý khoảng mất mát
 chú ý khoảng lost
-
-
+làm suy giảm
+sự suy giảm
 thái độ
 thu hút
 thu hút eel
@@ -2498,12 +2498,12 @@ hòa hợp đến thiên nhiên 10 dose giảm
 hòa hợp đến thiên nhiên 2 dose giảm
 hòa hợp đến thiên nhiên 25 dose giảm
 hòa hợp đến lõi
-
+đang hòa hợp
 Tạm biệt
 
 auction nhà
-
-
+sách nói
+ặc
 tăng cường đau
 tăng cường rune
 tăng cường tầm nhìn
@@ -2587,8 +2587,8 @@ Dịch tự động
 tự động đũa phép
 tự động-sửa
 Tự truyện
-
-
+pháo tự động
+tự động sửa lỗi
 Tại tính năng tự sửa
 autokill diều hâu
 automated máy nghiền cái chết notify
@@ -2601,13 +2601,13 @@ mùa thu
 mùa thu hoa nở sapling hình ảnh
 mùa thu hoa pháo hoa
 av nhiệm vụ invis loại một
-
-
+tuyết lở
+hình đại diện
 avatar của tuyệt vọng
 avatar của ngọn lửa
 avatar của hakkar là được triệu hồi
 avatar của jade
-
+báo thù
 kẻ báo thù phán xét bonus
 của kẻ báo thù khiên
 của kẻ báo thù trillium giáp chân
@@ -2625,7 +2625,7 @@ tránh nó
 tránh tia
 tránh tia
 tránh thợ máy
-
+có thể tránh được
 
 avoidance của rắn
 avruu's quả cầu
@@ -2673,7 +2673,7 @@ giải thưởng dũng cảm 100
 giải thưởng dũng cảm 1000
 giải thưởng dũng cảm 500
 giải thưởng ysondre giết tín dụng
-
+nhận biết
 Tránh xa
 away từ trùm
 tuyệt vời
@@ -2682,7 +2682,7 @@ tuyệt vời thuốc
 tuyệt vời2
 tồi tệ
 Ngại quá
-
+đã thức tỉnh
 
 rìu
 rìu cú đánh
@@ -2699,12 +2699,12 @@ axis model - rương máu back
 aynasha's mũi tên
 aynasha's cung
 
-
+yo
 aysa chúc mừng đồng hồ
 aysa đã sập tàu người bảo vệ hào quang
 aysa người bảo vệ hào quang
 aysa gió chamber người bảo vệ hào quang
-
+ây
 
 azeroth cháy
 azil hình ảnh
@@ -2789,25 +2789,25 @@ back đến chính điểm cụm từ
 back đến điểm
 Mai quay lại
 back lên
-
-
-
+đau lưng
+kẻ bẻ lưng
+lửa phản ngược
 phản tác dụng
 background hào quang
 
 
-
+phản ứng dữ dội
 ba lô
 ba lô trạng thái
 ba lô hình ảnh
 
 backslash nhắm mục tiêu
-
+đâm sau lưng
 dự phòng
 dự phòng kẻ đột kích
 
 
-
+vi khuẩn
 xấu
 xấu mông
 xấu thái độ
@@ -2839,13 +2839,13 @@ xấu thời tiết
 xấu winner
 xấu2
 xấu3
-
+kẻ xấu
 huy hiệu của kypari zar
 huy hiệu của người bảo vệ
 huy hiệu của swarmguard
 badger huy chương
 
-
+tệ hại
 
 bael'gar's rực lửa tinh chất
 
@@ -2862,8 +2862,8 @@ mồi nó đây
 mồi orca
 mồi trùm
 mồi họ
-
-
+nhử mồi
+nướng
 bake mulgore gia vị bánh mì
 nướng manta tia
 nướng rockfish
@@ -2890,7 +2890,7 @@ cân bằng tiên tộc peridot
 cân bằng trillium thỏi
 cân bằng trillium thỏi và của nó uses
 cân bằng hoang dã jade
-
+chuyện tào lao
 bale đòn đánh
 baleful đòn đánh
 baleroc biến đổi
@@ -2916,12 +2916,12 @@ ballista lửa - cảnh
 bóng bay xe kéo contents
 bóng bay giết tín dụng
 bóng bay dây
-
+quả bóng
 balnazzar biến đổi
 balnazzar biến đổi choáng
 
 bambina's báo thù
-
+bị lừa
 
 ban nó
 ban taunts một mogu
@@ -2949,8 +2949,8 @@ dải của vĩnh cửu restorer
 dải của vĩnh cửu sage
 dải của dũng cảm
 băng gạc
-
-
+được băng bó
+băng bó
 dảinó là guile
 bandit's phù hiệu
 tai ương
@@ -2974,7 +2974,7 @@ trục xuất bản thân
 trục xuất trạng thái lớn vàng
 trục xuất trạng thái nhỏ vàng
 trục xuất thundering lưu đày
-
+bị trục xuất
 banished từ shattrath city
 trục xuất
 trục xuất của vảy
@@ -3005,7 +3005,7 @@ banshee mối đe dọa
 
 banshee's phép thuật gương
 banshee's khiên
-
+nói đùa
 thanh
 baradin chữa lành thuốc
 baradin giữ closure cảnh báo
@@ -3031,7 +3031,7 @@ có ngạnh kim
 có ngạnh lưới
 có ngạnh shot
 có ngạnh chích
-
+gai nhọn
 
 barely sống
 Suýt không kịp
@@ -3039,7 +3039,7 @@ barely chơi được
 vỏ cây của diệt vong
 vỏ cây của kẻ đi bộ
 barking lên sai cây
-
+vỏ cây
 barkskin duration tăng
 
 barnacle phi hành đoàn despawn
@@ -3070,9 +3070,9 @@ barrel của câu cá trên back
 barrel tắt
 barrel nhắm mục tiêu
 barrel ném
-
+lao vút
 barreled điều khiển hào quang
-
+thùng
 vùng hoang nở
 vùng hoang nhanh nhẹn
 vùng hoang toughness
@@ -3082,13 +3082,13 @@ rào cản kênh
 rào cản của ánh sáng
 rào cản tư thế
 barrrage của lửa
-
+trao đổi hàng
 
 
 base trại dấu
 base tàng hình
 base hình ảnh
-
+bóng chày
 dựa trên
 dựa trên và redpilled
 dựa trên trên
@@ -3107,7 +3107,7 @@ basilisk da
 basilisk dấu vết
 giỏ vụ nổ
 giỏ của crocs
-
+bóng rổ
 bassgut thở
 
 đồ khốn
@@ -3121,9 +3121,9 @@ dơi lưới
 bataari đuốc
 bathed trong ánh sáng
 bathed trong cơn giận
-
+phòng tắm
 bathroom phá
-
+bột nhão
 
 battering cừu đực
 pin
@@ -3253,7 +3253,7 @@ tia test
 tia đến zelfrax
 tia hình ảnh
 beaming earthsiege kim cương
-
+đậu
 gấu
 gấu animal
 gấu giáp
@@ -3301,7 +3301,7 @@ quái thú theo dõi
 beast's dấu
 beastcaller ném
 quái thú bộ bài
-
+kẻ diệt thú
 đánh bại
 đánh bại một chết ngựa
 đánh bại xuống
@@ -3319,7 +3319,7 @@ vì
 vì của
 beckon của anachronos
 beckon gà tây
-
+vẫy gọi
 
 trở thành
 trở thành trùm bóng tối
@@ -3328,9 +3328,9 @@ trở thành stormhoof
 trở thành stormwind harbor người phòng thủ
 trở thành2
 giường
-
-
-
+phòng ngủ
+con ong
+thịt bò
 beehive trạng thái
 đã
 đã một trong khi
@@ -3347,7 +3347,7 @@ bia basted lợn rừng xương sườn
 bia giao hàng
 bia kính bảo hộ
 bia-basted cá sấu
-
+bọ cánh cứng
 
 
 
@@ -3356,7 +3356,7 @@ before bản vá
 
 befouled nước
 befriend xanh da trời whelping
-
+sự bối rối
 bắt đầu
 bắt đầu tiếp cận một
 bắt đầu tiếp cận b
@@ -3370,14 +3370,14 @@ bắt đầu sương giá hơi thở tấn công
 bắt đầu korrah's tour
 beginner thân thiện
 khởi đầu
-
+mê hoặc
 behemoth xung phong
 phía sau
 phía sau trên episodes
 Sau cây cột
 Lỗi thời rồi
 phía sau bạn
-
+màu be
 
 
 
@@ -3385,14 +3385,14 @@ phía sau bạn
 bejeweled wizard's bọc tay
 ợ
 ợ vụ nổ
-
+tin
 believe trong tốt hơn ngày
 Hãy tin vào bản thân
 believe nó hoặc không
 believe tôi
 believe chúng tôi có thể thắng
-
-
+đã tin
+tin rằng
 chuông
 chuông kênh
 chuông lắc
@@ -3425,11 +3425,11 @@ belt của titan
 ghế dài
 ghế dài người chơi
 ghế dài warmer
+bị cho ngồi dự bị
 
+lời chúc phúc
 
-
-
-
+các phúc lợi
 cuồng loạn
 cuồng loạn vo kích hoạt
 berserker hào quang
@@ -3452,7 +3452,7 @@ berzerker ngọn lửa vụ nổ
 besalt thỏ phép thuật nguồn sinh
 beseech phước lành
 
-
+bao vây
 tốt nhất
 tốt nhất trường hợp kịch bản
 tốt nhất deals anywhere
@@ -3493,8 +3493,8 @@ ban tặng của ironstar
 ban tặng của moltenfist
 ban tặng của shadowforge
 ban tặng của thaurissan
-
-
+cá cược
+bản beta
 beta nam
 bethekk's phước lành
 bethod's kiếm thử thách
@@ -3529,9 +3529,9 @@ bfgc dọn dẹp
 bg bật
 bg quân tiếp viện - ondeath proc hào quang
 
+thiên vị
 
-
-
+giá thầu
 bidding vàng
 to
 lớn em bé
@@ -3641,9 +3641,9 @@ xiềng xích của sét reflexes
 xiềng xích của phục tùng
 binge đang xem
 bio phá
+tiểu sử
 
-
-
+phát quang sinh học
 
 
 chim
@@ -3661,10 +3661,10 @@ sinh nhật
 sinh nhật bánh
 Tiệc sinh nhật
 birthing ngọn lửa
-
+đồ tốt nhất
 bis trang bị
 con điếm
-
+cằn nhằn
 
 
 cắn
@@ -3819,7 +3819,7 @@ blackhorn nghỉ tự do
 blackhowl's cơn giận
 blackhowl's sẽ
 đenmiệng oil
-
+mất điện
 blackout đồ uống
 blackout say
 blackout tức thời
@@ -3907,7 +3907,7 @@ blanche's boomer đồ uống sức mạnh thanh
 blanche's boomer đồ uống sức mạnh nút
 blanche's thuốc tiên của replenishment
 blanched kim nấm
-
+chăn
 vụ nổ
 vụ nổ nova
 vụ nổ của không khí
@@ -3918,8 +3918,8 @@ vụ nổ tape
 vụ nổ sóng
 vụ nổ-brewed
 blastbarrel phi hành đoàn lớp lót
-
-
+pháo nổ
+bị nổ tung
 blasted hạ cánh
 blasterboot nhảy 01
 blasterboot nhảy 02
@@ -3998,7 +3998,7 @@ chảy máu cắn
 chảy máu tim
 chảy máu ra
 chảy máu vết thương
-
+ôi chao
 ban phước
 ban phước đe
 ban phước bọc tay
@@ -4023,7 +4023,7 @@ ban phước trillium belt
 ban phước trillium greaves
 ban phước vũ khí coating
 ban phước phù thủy oil
-
+phúc lành
 phước lành
 phước lành của a'dal
 phước lành của aessina
@@ -4149,9 +4149,9 @@ mù lính gác
 mù điểm
 mù đòn đánh
 mù rồng con
-
+bị mù
 blinded bởi cơn giận
-
+bịt mắt
 blindfold hình ảnh
 chói mắt bụi bẩn
 chói mắt bụi
@@ -4166,7 +4166,7 @@ chói mắt bầy đàn
 chói mắt độc tố
 chói mắt mạng nhện
 mùbên
-
+bị bất ngờ
 
 blingtron nhạc
 chớp
@@ -4185,7 +4185,7 @@ phồng rộp poison
 phồng rộp thối rữa
 phồng rộp xúc tu cưỡi phương tiện
 phồng rộp vết thương
-
+tấn công chớp nhoáng
 blitz triệu hồi
 blitz triệu hồi kích hoạt
 blitzkrieg khởi tạo
@@ -4248,8 +4248,8 @@ block giá trị 93
 
 blockade vụ nổ thỏ - lửa
 blockade vụ nổ thỏ - nước
-
-
+bị chặn
+đỡ đòn
 blonde riding bò tây tạng
 máu
 máu và sấm
@@ -4362,10 +4362,10 @@ máu hổ giáp ngực
 máu hổ vai
 máu giun
 máu-soaked invitation
-
+cuộc tắm máu
 bloodbath nút
 bloodbathed frostbrood kẻ chinh phục
-
+quả mọng máu
 máuđun sôi
 máutia sét
 bloodbolt bắn tóe
@@ -4422,7 +4422,7 @@ bloodhilt giết tín dụng
 đẫm máu wyrmhide mũ giáp
 đẫm máu wyrmhide chân
 đẫm máu wyrmhide vai
-
+trích máu
 bloodlord's hào quang
 khát máu
 khát máu trạng thái
@@ -4461,7 +4461,7 @@ máuđá
 bloodstone dải
 bloodstone dịch chuyển
 máubão
-
+dâng máu
 bloodtalon con non hào quang
 bloodtalon còi
 
@@ -4548,7 +4548,7 @@ bloodthirsty wyrmhide vai
 
 
 
-
+nọc máu
 
 bloodvine kính bảo hộ
 bloodvine quần
@@ -4581,7 +4581,7 @@ máugiun
 đẫm máu nước trang trí
 nở
 nở mặt trăng hoa sen
-
+nở hoa
 hoa nở
 hoa nở targetting
 nở rộ cổ đại
@@ -4612,7 +4612,7 @@ thổi lên quân đoàn antenna
 thổi bay chướng ngại
 thổi bay cổng
 
-
+dùi cui
 bludgeoning đòn đánh
 xanh dương
 xanh dương hào quang
@@ -4703,7 +4703,7 @@ bluetip huy chương
 lừa gạt
 lừa gạt nhiệm vụ tín dụng
 Thẳng thừng
-
+mờ nhòe
 blurred tốc độ
 blurring chém
 blushleaf cặn
@@ -4733,7 +4733,7 @@ thuyền nhắm mục tiêu dummy
 thuyền dịch chuyển
 bobbing cho apples
 bodacious cửa knocker
-
+bị đánh bẹp
 bodily thanh trừng
 cơ thể
 cơ thể và linh hồn
@@ -4742,7 +4742,7 @@ cơ thể của đá
 cơ thể kéo
 cơ thể đập mạnh
 cơ thể đổi
-
+đấm vào thân
 
 bog quất
 bogblossom đẩy lùi
@@ -4777,9 +4777,9 @@ táo bạo primordial ruby
 táo bạo của nữ hoàng ngọc hồng lựu
 táo bạo đỏ tươi ruby
 táo bạo của rắn mắt
+được củng cố
 
-
-
+củng cố
 bolstering sự hiện diện
 tia sét
 tia sét xung phong bụi gai
@@ -4871,8 +4871,8 @@ xương-trắng nguyên thủy raptor
 bonechewer cắn
 bonechewer thối rữa
 bonechilling bão tuyết
-
-
+kẻ bẻ xương
+máy nghiền xương
 bonereaver's cạnh
 xương của bwonsamdi
 xương của bwonsamdi hào quang
@@ -4880,14 +4880,14 @@ xương của biến hình
 
 bonescythe giáp ngực
 bonescythe rương
-
+gai xương
 
 lửa trại ngụy trang
 lửa trại superbuff
 bonfire's phước lành
 bonfire's phước lành hủy
-
-
+cốc đầu
+điên rồ
 
 bonus burial trove chìa khóa
 
@@ -4910,8 +4910,8 @@ sách của glyph tinh thông
 sách của ngôi sao
 sách của sinh tồn
 sách của ages
-
-
+đặt chỗ
+đã đánh dấu
 sáchcửa hàng
 bùng nổ
 bùng nổ boots
@@ -4935,7 +4935,7 @@ boomshroom vụ nổ
 ân huệ của loa
 tăng
 
-
+thuốc tăng lực
 boosting dịch vụ
 ủng heel với scrollwork
 ủng đến đầu
@@ -4957,7 +4957,7 @@ boots của thốt ra bóng tối
 boots của wintry sức bền
 
 booze nhổ
-
+bị đánh
 
 borderline khả thi
 làm chán
@@ -4969,7 +4969,7 @@ chán
 chán của trò chơi
 borer khoan
 
-
+mượn
 đã mượn chổi
 đã mượn time
 trùm
@@ -5195,7 +5195,7 @@ nảy tia sét
 nảy tia sét bounced
 nảy tia sét kích hoạt
 nảy xung phong
-
+nảy tưng
 bị trói
 bị trói ngọn lửa
 bị trói servant
@@ -5213,22 +5213,22 @@ bounty của thu hoạch
 cung
 cung đến tôi
 bát
-
+những cái bát
 
 
 bowmen nhấn chìm bọ ngựa
-
+cung tên
 phát bắn
 phát bắn tác động ngọn lửa bản vá
 hộp
 hộp của bom
 boxed bùng nổ bùng nổ
 Quyền anh
+cậu bé
 
-
-
-
-
+bạn trai
+các chàng trai
+đồ ngốc
 bracelet của jade và coins
 bọc tay
 bọc tay của tàn phá sức mạnh
@@ -5268,7 +5268,7 @@ braised rùa
 bụi gai giết
 bụi gai snatch
 bramblescar tăng trưởng triệu hồi
-
+gậy gai
 
 
 bramblewood mũ giáp
@@ -5281,13 +5281,13 @@ brann chuyến bay giai đoạn điểm đánh dấu
 brann sức khỏe người kiểm tra
 brann tín hiệu đến bản thân
 brann biến đổi
-
+sự khoác lác
 dũng cảm
 brave's pháo sáng
 brave's pháo sáng hiệu ứng
 bravo đại đội phát sóng
 bravo đại đội cánh đồng bộ dụng cụ
-
+ẩu đả
 brawl trùm thắng phản đòn
 đấu sĩ vụ nổ
 đấu sĩ bộ phận 00
@@ -5310,7 +5310,7 @@ lò than lit
 lò than của nhảy múa ngọn lửa
 lò than khói
 Brazil
-
+người Brazil
 chờ tí
 chờ tí hai phút
 lỗ hổng giáp
@@ -5391,7 +5391,7 @@ hơi thở của sargeras
 hơi thở của đen hoàng tử
 hơi thở của rồng
 hơi thở của y'shaarj
-
+thở
 breathe sâu
 thở Tập thể dục
 thở lửa
@@ -5493,7 +5493,7 @@ brewfest bánh mì nướng
 brewfestive kỳ nghỉ thú cưỡi
 
 đồ uốngmũ giáp
-
+ủ bia
 brewing hình ảnh
 brewmaiden despawn điều khiển hào quang
 
@@ -5512,7 +5512,7 @@ brewmoon Lễ hội dịch chuyển
 
 
 brianna's experimental phép thuật
-
+hối lộ
 cầu
 cầu sự kiện
 bridges cháy
@@ -5608,13 +5608,13 @@ anh bạn tin tưởng
 anh bạn gì
 anh bạn2
 phát sóng pha lê tin nhắn
-
+loạt đạn mạn tàu
 brogg's vật tổ
 nướng bloodfin
 nướng rồng tiệc
 nướng núi trout
 broiling lava hào quang
-
+cháy túi
 broke ghi
 vỡ
 vỡ như địa ngục
@@ -5679,10 +5679,10 @@ bầy của onyxia
 bầy bệnh dịch
 bầy cơn giận
 broomstick biến hình
+anh trai
 
 
-
-
+đã mang
 nâu
 nâu rồng rùa
 nâu elekk
@@ -5703,14 +5703,14 @@ nâu riding bò tây tạng
 nâu bộ xương ngựa
 nâu rắn
 nâu sói
-
+trời ạ
 bruh khoảnh khắc
-
+vết bầm
 bruiser ngủ
 bruising cú đánh
 brunnhildar ngụy trang
 brunnhildar pre-đẩy ra
-
+bàn chải
 cháy rừng
 cháy rừng đốt hào quang
 cháy rừng cháy area visualization
@@ -5741,7 +5741,7 @@ kẻ tàn bạo đập mạnh
 brutusk phát bắn
 brutusk xích sét
 brutusk triệu hồi hào quang
-
+nhân tiện
 bong bóng
 bong bóng và abscess triệu hồi - bậc thầy
 bong bóng tia
@@ -5767,8 +5767,8 @@ bong bóng khiên hào quang canceller
 bong bóng phun
 bong bóng bẫy cái chết hào quang
 bong bóng lên
-
-
+tia bong bóng
+được bọc bong bóng
 bong bóng
 sủi bọt
 sủi bọt amber
@@ -5787,7 +5787,7 @@ bucket đầu
 bucket hạ cánh
 bucket danh sách
 bucket của meaty chó thức ăn
-
+chồm lên
 
 budd đẩy lùi
 budd nedreck - ném lọ
@@ -5850,8 +5850,8 @@ tòa nhà lửa
 tòa nhà tốc độ
 tòa nhà tốc độ hiệu ứng
 tòa nhà tốc độ kích hoạt
-
-
+bản build
+đã xây dựng
 bulging túi của charms
 bulging của đấu sĩ purse
 bull lao tới
@@ -5861,7 +5861,7 @@ bulldozer trừ tà giết tín dụng
 đạn bộ điều khiển periodic
 đạn bộ điều khiển triệu hồi hiệu ứng tối
 đạn triệu hồi kích hoạt
-
+cứng đầu
 vớ vẩn
 thành lũy
 thành lũy ngụy trang
@@ -5878,7 +5878,7 @@ bungie nhảy 01
 thỏ thiêu đốt
 thỏ cưỡi phương tiện
 
-
+phao
 
 burd sticker tác động
 gánh nặng của vĩnh cửu
@@ -6045,7 +6045,7 @@ burrow tín dụng đến bậc thầy
 burrow trong đến thống trị điểm
 burrow chuẩn bị
 burrow hình ảnh
-
+đào hang
 
 burst tại seams
 burst sát thương
@@ -6075,12 +6075,12 @@ chôn lưỡi kiếm
 chôn mặt dây chuyền
 chôn samuel's tàn tích
 chôn hatchet
-
+xe buýt
 bus dừng
-
-
-
-
+bụi cây
+kinh doanh
+đỉnh của chóp
+bị bắt quả tang
 bận
 bận bận
 bận sau
@@ -6093,8 +6093,8 @@ butcher rút cạn
 
 
 
-
-
+bơ
+con bướm
 nút 1
 nút 10
 nút 2
@@ -6115,10 +6115,10 @@ mua2
 
 buying một chạy
 
-
+mua đứt
 buzzard vết cắn
 buzzer lựctung
-
+cưa máy
 bwemba phát sóng
 bwemba's trợ giúp
 bwonsamdi xương dot
@@ -6144,7 +6144,7 @@ c'est la vie dài
 
 caber tác động
 caber ném
-
+cười khúc khích
 
 cackling tru
 tử thi collage hover
@@ -6152,11 +6152,11 @@ tử thi choáng
 tử thi ném
 tử thi giun
 
-
+quán cà phê
 lồng chiếm blackout hào quang
 lồng bẫy
 lồng bẫy - triệu hồi
-
+bị nhốt
 
 caimas kích hoạt trứng
 
@@ -6166,12 +6166,12 @@ bánh
 caladis brightspear tàng hình
 
 calcinder lửa hình ảnh
+tính toán
 
-
-
+có tính toán
 calculated chữa lành
-
-
+phép tính
+máy tính bỏ túi
 caledis's ngụy trang
 calen nhân hình biến đổi
 calico mèo
@@ -6355,7 +6355,7 @@ call wintergarde sư điểu
 call wyrmrest kẻ chinh phục
 call xink's máy nghiền
 
-
+đã gọi
 Đã bảo mà
 tiếng gọi blaithe
 tiếng gọi cho không khí hỗ trợ
@@ -6370,7 +6370,7 @@ tiếng gọi chim
 tiếng gọi đoàn lữ hành
 tiếng gọi wildhammer sư điểu kỵ sĩ
 tiếng gọi xóa
-
+sự nhẫn tâm
 cuộc gọi
 cuộc gọi cho trợ giúp
 bình tĩnh
@@ -6384,7 +6384,7 @@ bình tĩnh phản chiếu
 bình tĩnh bão
 calming xuống
 calming bài hát của ca sĩ
-
+calo
 
 came từ không đâu
 lạc đà tượng nhỏ phép thuật hiệu ứng
@@ -6425,7 +6425,7 @@ trại
 trại aparaje skybox
 trại bầy
 trại receives communique
-
+người cắm trại
 
 camping nghĩa địa
 camping chuyến đi
@@ -6616,7 +6616,7 @@ hủy whirly-gió người bảo vệ hào quang
 hủy wrynn hào quang
 hủy zazzo's auras
 hủy zone hào quang
-
+đã hủy
 
 
 
@@ -6626,7 +6626,7 @@ nến vụ nổ
 
 canh's kho báu
 canned nhiệt
-
+ăn thịt đồng loại
 cannibalize thịt hình ảnh
 cannibalize hình ảnh
 đại bác
@@ -6684,7 +6684,7 @@ giới hạn flag
 giới hạn nút
 giới hạn của bạn hit
 
-
+điện dung
 tụ điện phóng
 tụ điện quá tải
 tụ điện vật tổ
@@ -6739,7 +6739,7 @@ bị bắt vật tổ tín dụng bậc thầy
 bị bắt vật tổ periodic
 bị bắt hoang dã lạc đà
 bị bắt bò tây tạng
-
+đang bắt giữ
 
 
 xe hơi
@@ -6763,7 +6763,7 @@ mai của mặt trời và bóng tối
 đoàn lữ hành sẵn sàng
 đoàn lữ hành hình ảnh
 
-
+sự sục khí
 Tinh bột
 carcanet của trăm magi
 
@@ -6772,7 +6772,7 @@ chăm sóc
 cẩn thận
 cẩn thận nhắm
 cẩn thận kéo
-
+một cách cẩn thận
 carefully thu thập
 chăm sócít hơn
 caress của cái chết
@@ -6861,7 +6861,7 @@ xe kéo điều khiển
 xe kéo điều khiển chiếm điểm đơn vị đông
 xe kéo điều khiển chiếm điểm đơn vị bắc
 xe kéo điều khiển chiếm điểm đơn vị nam
-
+phim hoạt hình
 khắc gấu bên sườn
 khắc thịt
 khắc thịt
@@ -6874,7 +6874,7 @@ thác nước
 thác nước của ebon petals
 thác nước của petals
 thác nước của roses
-
+tiền mặt
 cash dòng chảy
 
 thùng của già dalaran đỏ
@@ -6942,8 +6942,8 @@ bắt nước tinh thần
 bắt họ
 Gặp lại sau nhé
 
-
-
+cá trê
+nhà thờ lớn
 catseye thuốc tiên
 catseye ultra kính bảo hộ
 bị bắt một plainshawk
@@ -6977,12 +6977,12 @@ vạc purification
 vạc dây thừng
 vạc selector
 vạc stir
-
+nguyên nhân
 cause và hiệu ứng
 
-
-
-
+đã gây ra
+gây ra
+đang gây ra
 ăn da amber
 ăn da máu
 ăn da gas
@@ -7000,7 +7000,7 @@ cause và hiệu ứng
 đốt bậc thầy
 đốt vết thương
 đốt vết thương
-
+đã được đốt
 đốt lõi
 đốt ngọn lửa
 đốt ngọn lửa điện tích
@@ -7008,7 +7008,7 @@ cause và hiệu ứng
 đốt pháo sáng
 đốt chữa lành
 đốt đòn đánh
-
+thận trọng
 hang động
 hang động discovery kích hoạt
 hang động vụ nổ
@@ -7016,7 +7016,7 @@ hang động trong
 hang động của scrolls tín dụng
 hang động-trong
 cavernous gầm
-
+quạ kêu
 cayden phục kích nhiệm vụ tín dụng
 
 cc đây
@@ -7028,7 +7028,7 @@ cc adds
 
 
 
-
+chấm dứt
 cease dịch chuyển
 celebras chờ đợi
 Ăn mừng
@@ -7087,12 +7087,12 @@ cenarion bùa hộ
 cenarius lối vào dummy
 cenarius sự kiện bậc thầy
 censer của vĩnh cửu đau đớn
-
+sự khiển trách
 censure của đau đớn
 censure của vĩnh cửu đau đớn
 trung tâm
 trung tâm aoi
-
+ở giữa
 central ngọn lửa bảo vệ khiên
 centrifuge lõi bị động
 centrifuge lõi hình ảnh
@@ -7107,8 +7107,8 @@ cerulean quà của sếu
 cerulean chỉ phép
 chabal's bùa
 
-
-
+trấu
+sự bực bội
 xích
 xích tia sét
 xích đốt
@@ -7140,7 +7140,7 @@ bị xích chữa lành
 bị xích mind
 bị xích sparks
 bị xích đến stables
-
+súng máy
 nối chuỗi
 nối chuỗi nấu ăn
 nối chuỗi delivering
@@ -7166,9 +7166,9 @@ xích của tai họa
 xích của torture
 xích của woe
 chainsaw lưỡi kiếm
-
-
-
+cái ghế
+đã chủ trì
+luân xa
 chakra rút cạn
 chakra dòng chảy
 chalice của núi vua
@@ -7197,7 +7197,7 @@ challenger's đuốc
 Đầy thử thách
 Đầy thử thách hét
 
-
+tắc kè hoa
 nhà vô địch
 nhà vô địch của hellscream
 nhà vô địch của ramkahen
@@ -7241,7 +7241,7 @@ thay đổi2
 thay đổi3
 đã thay đổi
 đã thay đổi của tôi mind
-
+những thay đổi
 changing subject
 kênh
 kênh không khí khiên
@@ -7409,7 +7409,7 @@ bùa đá khổng lồ
 bùa sully
 bùa taylor
 bùa woodland sinh vật
-
+bị mê hoặc
 cháy đen gấu kabobs
 cháy đen đất
 cháy đen sói thịt
@@ -7418,9 +7418,9 @@ charscale chân giáp
 đuổi theo
 đuổi theo xuống
 đuổi theo họ
-
-
-
+đang đuổi theo
+trừng phạt
+bị trừng phạt
 trò chuyện
 trò chuyện bong bóng
 trò chuyện emote hào quang
@@ -7436,8 +7436,8 @@ gian lận
 gian lận cái chết
 gian lận chọn
 cheated cái chết
-
-
+kẻ gian lận
+sự gian lận
 cheating cái chết
 
 check chiến đấu
@@ -7466,17 +7466,17 @@ check của bạn messages
 checking tài khoản
 
 
-
-
+chiếp chiếp
+cổ vũ
 cheer lên yi-mo bỏ rơi
-
-
+vui vẻ
+cạn ly
 phô mai
 phô mai đầu
 phô mai nó
 phô mai chiến thuật
 báo gêpa chạy nước rút
-
+đầu bếp
 chef's mũ
 cheiftain đòn đánh
 hóa chất bom
@@ -7502,7 +7502,7 @@ chests invisible tia
 chewing máu splatters
 chewing ra
 chewy tà ác taffy
-
+khí
 chi loạt đạn
 chi vụ nổ
 chi đồ uống
@@ -7526,13 +7526,13 @@ gà nhảy
 gà vị trí ping
 gà lưới
 gà khác
-
+tù trưởng
 
 chieftain's vật tổ trạng thái
 
 chihozen binono - trang phục
 chihozen binono thùng hào quang
-
+cước
 trẻ em
 đứa trẻ của tortolla
 trẻ em2
@@ -7576,8 +7576,8 @@ lạnh lẽo chạm
 lạnh lẽo sóng
 lạnh lẽo gió
 lạnh lẽo từ
-
-
+ớn lạnh
+se lạnh
 chimaeron kỹ năng
 chimaeron melee đòn tấn công
 
@@ -7587,20 +7587,20 @@ chimera shot - rắn
 chimeric quần
 chimeric áo gi lê
 china đất nước
-
+tiếng Trung
 
 
 chirping hộp
 chiseling tia
 vỏ kitin gai nhọn
-
+thuốc mê cloroform
 
 cho's vụ nổ
 cho's pháo hoa
 cho's tay đại bác
 cho's teapot bậc thầy
 chocking cát
-
+sô cô la
 chocolate lễ kỷ niệm bánh
 chocolate bánh quy
 chocolate mẫu
@@ -7646,10 +7646,10 @@ chọn yalia sagewhisper
 chặt
 chặt shadra
 chặt cây
-
+điệp khúc
 chosen của elune
 chosen một
-
+Giáng sinh
 đa sắc hỗn loạn
 đa sắc cloak
 đa sắc găng tay
@@ -7707,7 +7707,7 @@ cinderweb kén
 cinderweb kén sát thương
 cinderweb trứng hatch
 
-
+rạp chiếu phim
 điện ảnh - mind điều khiển
 điện ảnh đồng hồ
 
@@ -7722,7 +7722,7 @@ vòng tròn của cuộc sống chuẩn bị
 vòng tròn mục tiêu
 circlet của bí ẩn sức mạnh
 circular bão tuyết
-
+rạp xiếc
 citation cần
 cities trong bụi
 citizen trang phục
@@ -7740,10 +7740,10 @@ nghêu thanh
 nghêu chowder
 
 clamshell dải
-
+thị tộc
 vỗ tay
 vỗ tay 'em trong irons
-
+đã vỗ tay
 đụng độ
 lớp
 lớp tín dụng hiệu ứng
@@ -7917,7 +7917,7 @@ clear hoang dã loạt đạn
 
 
 
-
+niệm miễn phí
 clearcasting kích hoạt
 đã dọn
 đã dọn cho dịch chuyển
@@ -7939,8 +7939,8 @@ dao phay bmrglbrm's whale dissection
 dao phay ném
 
 clefthide chân giáp
-
-
+sự khoan hồng
+nghiến chặt
 khôn ngoan
 khôn ngoan ashyo's chữa lành quả cầu
 khôn ngoan plant ngụy trang
@@ -8017,8 +8017,8 @@ cloak biến hình phép thuật 06
 ẩn thân
 ẩn thân gà
 ẩn thân gà cloak
-
-
+nện
+đồng hồ
 
 cơ khí hộp
 cơ khí tiểu yêu
@@ -8052,13 +8052,13 @@ Suýt nữa
 đóng minded
 đóng recruitment
 đóng tesseract hiệu ứng
-
-
+đóng lại
+đóng cửa
 closing cổng
 vải
 
 clothing cửa hàng
-
+đông máu
 mây
 mây hào quang
 mây burst
@@ -8079,7 +8079,7 @@ clouded tác động
 clouded phản chiếu
 mâyđòn đánh
 cloudstrike gia đình mũ giáp
-
+nhiều mây
 
 
 chú hề
@@ -8088,7 +8088,7 @@ chú hề fiesta
 chú hềthế giới
 chùy
 chùy tác động
-
+bị đánh bằng gậy
 Mù tịt
 
 
@@ -8105,7 +8105,7 @@ Gánh vào phút chót
 clutches của tà ác
 
 Huấn luyện viên
-
+đông lại
 
 
 coalescing bóng tối
@@ -8143,7 +8143,7 @@ cobalt bộ xương chìa khóa
 
 cobalt triangle khiên
 cobalt chiến tranh talbuk
-
+rắn hổ mang
 cobra con non
 
 cobra đòn đánh
@@ -8152,11 +8152,11 @@ cobrahide chân giáp
 cobrahn rắn hình dạng
 
 cobrascale mũ trùm
-
-
+gà trống
+vẹt mào
 kén
-
-
+bị bọc kén
+mã nguồn
 cà phê
 Nghỉ giải lao cà phê
 rương kích hoạt hình ảnh
@@ -8179,7 +8179,7 @@ xu của may mắn
 xu của serendipity
 xu lấp lánh
 xu ném
-
+tình cờ
 lạnh
 lạnh thanh tẩy
 lạnh mắt
@@ -8317,7 +8317,7 @@ combo điểm
 combo đấm
 combobulating phun
 
-
+dễ cháy
 đốt cháy
 đốt cháy tác động
 đốt cháy periodic
@@ -8331,11 +8331,11 @@ nào
 đến với tôi
 
 comeback vua
-
+hài kịch
 đến
 sao chổi
 comet's dấu vết
-
+thoải mái
 
 comfortable da mũ
 comfy raccoonskin mũ
@@ -8351,11 +8351,11 @@ lệnh argent skytalon
 lệnh quỷ
 lệnh sự hiện diện
 commandeered đại bác hiệu ứng
-
+chỉ huy
 commander đứng sẵn sàng
 commanders' sức mạnh
 commanding hét
-
+bình luận ngắn
 comment dưới
 commentator's lệnh
 
@@ -8369,21 +8369,21 @@ commune với tổ tiên
 giao tiếp hỏng hóc
 giao tiếp broke xuống
 giao tiếp là chìa khóa
-
+thánh lễ
 communique - triệu hồi khác mục tiêu
 cộng đồng
-
+đội hình
 compact thu hoạch thần chết
 compact thu hoạch thần chết bộ dụng cụ
-
+nén chặt
 đồng hành
 đồng hành trò chuyện phép thuật
 đồng hành periodic chữa lành
 đại đội
 So sánh
 So sánh cổ ngữ
-
-
+la bàn
+bị buộc
 compelling thị giác
 compelling thị giác phần 02
 Mang tính cạnh tranh
@@ -8422,12 +8422,12 @@ hoàn thành check
 hoàn thành sự kiện - liên minh
 hoàn thành sự kiện - bộ lạc
 
-
-
+bố cục
+ủ phân
 compound mắt
-
-
-
+nén
+thỏa hiệp
+máy vi tính
 
 computer Khoa học
 
@@ -8436,9 +8436,9 @@ concealing sương mù
 concentrated quyến rũ perfume đổ
 concentrated irresistible nước hoa đổ
 concentrated đột biến
-
+sự tập trung
 concentration hào quang
-
+quan ngại
 Buổi hòa nhạc
 
 conclusion đồng hồ hào quang
@@ -8456,15 +8456,15 @@ chấn động giẫm
 chấn động đòn đánh
 chấn động ném
 chấn động sóng
-
-
-
+sự lên án
+sự ngưng tụ
+ngưng tụ
 
 
 condesned mana bột
 conductive khiên
 conductive nước
-
+độ dẫn điện
 ống dẫn cấp độ
 ống dẫn quá tải
 ống dẫn đến tinh thần vương quốc
@@ -8475,8 +8475,8 @@ nón của lửa
 nón của sét
 nón phép thuật
 cones vỡ
-
-
+thú nhận
+lời thú tội
 confessor thành tựu
 confessor's cơn thịnh nộ
 confidence của kros
@@ -8485,13 +8485,13 @@ confidence của kros
 configure vây hãm
 configure vây hãm - sạch lên
 
-
+sự xác nhận
 confirmation prompt kích hoạt
 
-
+thiêu đốt
 conflagrate bản thân proc
 conflagrated vũ khí
-
+đám cháy lớn
 conflagration vụ nổ
 confounding cú đánh
 confounding ngọn lửa
@@ -8499,14 +8499,14 @@ bối rối
 bối rối cansis
 bối rối cảm giác
 bối rối quỷ khổng lồ
-
+sự bối rối khó hiểu
 congeal máu
 đông đặc máu
 đông đặc tuyệt vọng
 đông đặc tuyệt vọng hình ảnh
 đông đặc khủng bố
 đông đặc khủng bố hình ảnh
-
+đông đặc
 congealing máu
 chúc mừng
 chúc mừng trên
@@ -8553,7 +8553,7 @@ conjured thức ăn
 conjured nước
 conjuring thức ăn
 conjuring nước
-
+đã kết nối
 connected vương quốc
 kết nối
 Sự cố kết nối
@@ -8565,28 +8565,28 @@ chinh phục của cổ nhân
 chinh phục điểm
 
 consecrated vũ khí
-
+sự thánh hiến
 consecration giảm giá
-
+do đó
 conservator's nắm
 conservatory dịch chuyển
-
+cân nhắc
 
 bảng điều khiển
 constant rune
 constellation giai đoạn hiệu ứng
 constellation giai đoạn kích hoạt
+táo bón
 
-
-
+siết chặt
 constricting xích
 
-
+sự siết chặt
 constriction vật tổ hào quang
 constrictor xúc tu
 cấu trúc chướng ngại
 cấu trúc hittin' ya
-
+đang xây dựng
 xây dựng thanh movement
 xây dựng mây
 tiêu thụ
@@ -8636,12 +8636,12 @@ nuốt chửng gió
 tiêu thụ
 tiêu thụ hiệu ứng
 tiêu thụ periodic
-
+liên lạc
 
 contagion của thối rữa
 container của rats
 containment tia
-
+sự suy ngẫm
 contender's phòng thủ
 
 
@@ -8712,8 +8712,8 @@ nội dung
 Nhà sáng tạo nội dung
 nội dung drought
 
-
-
+ngữ cảnh
+lục địa
 
 contributing không có gì
 điều khiển
@@ -8753,7 +8753,7 @@ controversial chủ đề
 convalescence của gió
 conventional trí tuệ
 conversing với anduin
-
+sự chuyển đổi
 conversion tia
 chuyển đổi
 chuyển đổi rune test
@@ -8801,14 +8801,14 @@ cooldown đặt lại
 đỉnhxuống2
 
 thời gian hồi lên
-
+đã nguội
 cooling hơi thở
 cooling xuống
 cooling tắt
 coolup tát
-
+phối hợp
 coordinate tốt hơn
-
+đương đầu
 cope và seethe
 
 
@@ -8861,13 +8861,13 @@ corlok's hộp sọ loạt đạn
 corlok's hộp sọ loạt đạn knockdown
 
 
-
+bị dồn vào góc
 cornish rex mèo
 coronet của verdant ngọn lửa
-
+hạ sĩ
 Tập đoàn
 corporeal trở về
-
+tính vật chất
 xác chết burst
 xác chết nổ
 xác chết vụ nổ
@@ -9263,7 +9263,7 @@ vũ trụ đập
 vũ trụ đập hình ảnh trạng thái
 vũ trụ đòn đánh
 costs một cánh tay và một chân
-
+ho
 có thể
 Cũng có thể tốt hơn
 Cũng có thể tệ hơn
@@ -9295,27 +9295,27 @@ phản đònđòn đánh
 đất nước
 Nhạc đồng quê
 coup de ân sủng
-
+phiếu giảm giá
 lòng dũng cảm
 
 khóa học map
 tòa án của xương giai đoạn dịch chuyển
 tòa án của xương chuẩn bị
-
+anh em họ
 che
 che người chữa
 covered trong watermelon
 covering bạn
 bò
 bò innards visible
-
+kẻ hèn nhát
 coward's đường ra
-
-
+sự hèn
+sự hèn nhát
 cowardly citizen kích hoạt
 cowardly chuyến bay
 cowardly nông dân kích hoạt
-
+co rúm
 cower trong sợ hãi
 cowering gầm
 coyote tinh thần depawn hào quang
@@ -9342,7 +9342,7 @@ nứt mogu đá cổ ngữ
 nứt vỏ
 cracking cú đánh
 cracking đá
-
+tiếng lách tách
 lách tách ngọn lửa
 lách tách ngọn lửa
 lách tách cơn thịnh nộ
@@ -9388,7 +9388,7 @@ xảo quyệt lava san hô
 xảo quyệt phép thuật
 xảo quyệt hổ opal
 xảo quyệt đỏ son đá mã não
-
+học nhồi nhét
 
 
 cranberry máy chủ
@@ -9429,7 +9429,7 @@ thùng trạng thái
 thùng hình ảnh
 crates mang
 crates giết tín dụng
-
+hèn hạ
 kẻ bò khai thác
 kẻ bò khai thác vụ nổ
 kẻ bò khai thác bộ điều khiển periodic
@@ -9890,7 +9890,7 @@ create zul'drak chuột
 create zul's hào quang
 
 
-
+sáng tạo
 người tạo tung thấy invis
 người tạo cưỡi cá mập
 người tạo thấy invis
@@ -9945,8 +9945,8 @@ rùng rợn thùng tìm mục tiêu
 rùng rợn thùng chộp
 rùng rợn thùng bị động
 rùng rợn hop
-
-
+hỏa táng
+sự hỏa táng
 
 crescendo của đau khổ
 mào của trả thù
@@ -9994,7 +9994,7 @@ ngượng behaviour
 ngượng lords
 ngượng meme
 ngượng worthy
-
+làm tàn phế
 cripple trạng thái
 làm tê liệt cắn
 làm tê liệt cú đánh
@@ -10029,7 +10029,7 @@ sinh vật nhỏ-killer
 sinh vật nhỏ-killer tấn công
 
 croc đồ ăn vặt
-
+cá sấu
 cá sấu au gratin
 cá sấu frag
 cá sấu gumbo
@@ -10045,10 +10045,10 @@ Liên máy chủ
 chéo máy chủ
 chéo rằng cầu
 chéo through
-
-
+nỏ
+những cây nỏ
 crossed trên
-
+ngồi xổm
 quạ
 quạ giảm giá
 quạ tiệc
@@ -10074,9 +10074,9 @@ thô chà xát bộ dụng cụ
 thô phạm vi
 thô hoàng hôn ngụy trang
 thô hoàng hôn ngụy trang 2
-
-
-
+tàn nhẫn
+sự tàn ác
+du thuyền
 vụn nát
 vụn nát cung
 vụn nát ruin
@@ -10153,7 +10153,7 @@ cryomatic 16 đóng băng thấu kính
 crypt bọ hung ghét
 crypt bọ hung bầy đàn
 
-
+tiền điện tử
 pha lê
 pha lê absorb kênh
 pha lê barbs
@@ -10222,7 +10222,7 @@ pha lê giấc ngủ
 pha lê dâng trào
 pha lê tangler
 pha lê dây buộc
-
+kết tinh
 kết tinh không khí
 kết tinh đất
 kết tinh lửa
@@ -10274,7 +10274,7 @@ cult ngụy trang
 kẻ sùng bái mũ trùm
 cultivate packet của hạt giống
 cultivated sức mạnh
-
+canh tác
 lồn
 cốc
 cốc của kafa
@@ -10301,8 +10301,8 @@ tò mò wolvar chó con
 
 curling đen cord
 curling khói
-
-
+ông già khó tính
+tiền tệ
 
 current trạng thái của trò chơi
 curruption của chiến tranh sạch-lên
@@ -10417,7 +10417,7 @@ tùy chỉnh error
 tùy chỉnh tác động 06
 tùy chỉnh tác động 07
 tùy chỉnh đi bộ
-
+hải quan
 
 cắt
 cắt và khô
@@ -10431,18 +10431,18 @@ cắt scrap kim loại
 cắt chữa lành
 cắt đến đen
 cắt đến đuổi theo
-
-
+giảm thời gian
+dễ thương
 cutter laze
 cutter laze mục tiêu
 cutting cạnh
 cutting nó đóng
 cutting laze
 
-
+màu lục lam
 cyanigosa biến đổi
-
-
+chu kỳ
+đạp xe
 cycling Thể thao
 
 
@@ -10479,7 +10479,7 @@ dao găm đòn đánh v
 dao găm ném
 
 
-
+nhiệm vụ hằng ngày
 hằng ngày
 hằng ngày nhiệm vụ
 
@@ -10532,7 +10532,7 @@ chết tiệt nó
 dampen làm hại
 dampen làm hại trang trí
 dampen phép thuật
-
+giảm chấn
 dampening cánh đồng
 dampening sóng
 thiếu nữ bởi shore giết tín dụng
@@ -10568,7 +10568,7 @@ nguy hiểm nước
 dangle hoang dã cà rốt
 
 
-
+liều lĩnh
 daring tháo ngòi
 tối
 tối animus
@@ -10754,7 +10754,7 @@ darkbrand vai
 tốiđồ uống lager
 darkcrest taskmaster sống
 
-
+làm tối
 darken kẻ rình rập
 darken thị giác
 
@@ -10864,7 +10864,7 @@ dữ liệu limit
 dữ liệu miner's delight
 dữ liệu scan
 dữ liệu dòng suối
-
+lỗi thời
 
 daughter của ngọn lửa
 daunting gầm gừ
@@ -10891,12 +10891,12 @@ ngày một người chơi
 ngày2
 
 ngày
-
+ban ngày
 choáng váng
 choáng váng miễn nhiễm
 choáng váng miễn nhiễm hủy
 choáng váng bản thân
-
+bị choáng
 dazed - của kẻ báo thù khiên
 dazed và bối rối
 dazing khiên
@@ -10922,10 +10922,10 @@ vô hiệu hóa tất cả anvils
 vô hiệu hóa lực cánh đồng
 vô hiệu hóa đêm tiên tộc mặt trăng pha lê
 vô hiệu hóa cổ ngữ
-
+đã tắt
 deactivated xuất hiện người điều khiển
 deactivated tháp pháo cái chết báo cáo
-
+đang tắt
 deactivating sức mạnh source
 chết
 chết và buried
@@ -10952,8 +10952,8 @@ chết gió
 chết zone
 chết-eye's intuition
 chết2
-
-
+làm tê
+xạ thủ
 chếtdòng
 deadly axit
 deadly nhắm
@@ -11008,7 +11008,7 @@ deadly đỏ son đá mã não
 chếttrọng lượng
 deadwind mạng nhện
 
-
+bị điếc
 điếc tai tru
 điếc tai gầm
 điếc tai rít
@@ -11111,7 +11111,7 @@ cái chết-warmed belt
 deathblade tên lửa loạt đạn
 deathblood nọc độc
 cái chếtnở
-
+đòn chí mạng
 deathblow x11 kính bảo hộ
 cái chếttia sét
 
@@ -11164,7 +11164,7 @@ deathwing's tường của lửa
 
 debatably tốt hơn
 debate chùy
-
+làm suy yếu
 debilitating tia
 debilitating xung phong
 debilitating lột da
@@ -11174,7 +11174,7 @@ debilitating phun
 debilitating đòn đánh
 debilitating chạm
 debilitating nọc độc
-
+sự suy nhược
 debit thẻ
 mảnh vụn
 
@@ -11186,16 +11186,16 @@ debuff bản thân
 
 debuff uber chữa lành trên time
 
-
-
+bị debuff
+gỡ lỗi
 debug - hào quang trạng thái bộ dụng cụ lỗi
 debug - bảng điều khiển viết
 
-
+chặt đầu
 decapitating đấm
 decapitating đòn đánh
 decapitating vuốt
-
+sự chặt đầu
 
 phân hủy
 phân hủy thịt
@@ -11205,13 +11205,13 @@ decayed sức mạnh
 deceitful vụ nổ
 deceptively dễ
 deceptively khó
-
+quyết định làm
 
 decimate trạng thái
 decimating đòn đánh
-
+sự tàn sát
 decimation lưỡi kiếm
-
+giải mã
 quyết định
 bộ bài lửa
 bộ bài lửa sát thương periodic
@@ -11221,13 +11221,13 @@ bộ bài của trades
 
 declined mời
 declined rez
+đang giải mã
 
-
-
+đang tháo dỡ
 decontaminate sân khấu 1
 decontaminate sân khấu 2
 decontaminate sân khấu 3
-
+khử nhiễm
 mồi nhử
 mồi nhử chất nổ
 
@@ -11243,8 +11243,8 @@ decree của tối quý bà
 
 decrepit sốt
 
-
-
+đang giải mật
+chết rồi
 Tận tâm
 sâu
 sâu gầm
@@ -11344,8 +11344,8 @@ defiant và nổi giận
 defias ngụy trang
 
 
-
-
+khử rung tim
+làm ô uế
 defile uther's lăng mộ
 defiled mặt đất
 defiling hào quang
@@ -11354,7 +11354,7 @@ defiling hào quang
 definitely cuối cùng trò chơi
 definitely hoạt động
 deflecting gió
-
+sự làm lệch
 deforestation tín dụng
 khéo léo ametrine
 khéo léo than hồng hoàng ngọc
@@ -11364,16 +11364,16 @@ khéo léo lava san hô
 khéo léo quân vương hoàng ngọc
 khéo léo hổ opal
 khéo léo đỏ son đá mã não
-
-
+thoái hóa
+sự thoái hóa
 degenerative cắn
-
-
+sự xuống cấp
+độ
 degreelessness chế độ
+các độ
 
 
-
-
+mất nước
 Sự trì hoãn
 Sự trì hoãn hào quang
 trì hoãn đồng hồ
@@ -11386,7 +11386,7 @@ trì hoãn pipe rejection nhảy
 xóa initial vũ khí
 xóa plans
 xóa trò chơi
-
+đã xóa bỏ
 deleted từ máy chủ
 mong manh arcanite converter
 mong manh máu ngọc hồng lựu
@@ -11414,9 +11414,9 @@ Ngon quá câu cá
 ngon thịt
 ngon roasted lợn rừng
 ngon sagefish đuôi
+vui mừng
 
-
-
+mê sảng
 delirious chém
 
 deliver say hươu đực
@@ -11428,7 +11428,7 @@ deliver cuộc sống-tên lửa
 deliver hoa sen hạt giống
 deliver súp
 deliver stolen ngựa
-
+sự giải thoát
 delivering một thùng bom
 giao hàng học việc
 giao hàng xe kéo bắt đầu kích hoạt
@@ -11439,14 +11439,14 @@ delora hét loại trừ 4
 đại hồng thủy
 đại hồng thủy hào quang hủy
 đại hồng thủy của bóng tối
-
+ảo tưởng
 delusions của jin'do
 deluxe mì xe kéo
 deluxe mì xe kéo bộ dụng cụ
 deluxe mì súp
-
+phi vật chất hóa
 dematerialize giáp
-
+chứng mất trí
 demo hét sensor
 Dân chủ
 
@@ -11554,15 +11554,15 @@ ma quỷ bảo hộ
 demonology phù thủy
 quỷ bộ bài
 quỷ của quá khứ
-
+làm mất tinh thần
 làm nhụt chí cờ
 làm nhụt chí mmmrrrggglll
 làm nhụt chí gầm
 làm nhụt chí rít
 làm nhụt chí hét
-
+bị giáng chức
 denouement đốm sáng
-
+tố cáo
 dày đặc nổ bột
 dày đặc dynamite
 dày đặc embersilk băng gạc
@@ -11571,19 +11571,19 @@ dày đặc mài đá
 dày đặc đá tượng
 dày đặc weightstone
 dented khiên của horuz killcrow
-
+nha sĩ
 đéo
-
-
+sự khởi hành
+phụ thuộc
 dependable sát thương
+lệ thuộc
 
-
-
+làm cạn kiệt
 deplete chìa khóa
-
+cạn kiệt
 depleted vật tổ tín dụng
 depleted-kyparium tên lửa
-
+sự cạn kiệt
 triển khai bom-bot
 triển khai bùng nổ hộp
 triển khai butcherbot
@@ -11599,9 +11599,9 @@ triển khai troop
 depositing rừng rậm nhảy
 depositing chất lỏng lửa
 depositing tinh thần-kissed nước
-
-
-
+sự sa đọa
+chán nản
+trầm cảm
 
 độ sâu xung phong
 độ sâu xung phong đếm ngược nhịp
@@ -11609,33 +11609,33 @@ depositing tinh thần-kissed nước
 deputize đặc vụ của nozdormu
 deputy clunky lực tung
 
-
+trật bánh
 
 dertrok mind điều khiển
-
-
+khử bão hòa
+đi xuống
 descent vào điên loạn dịch chuyển
 
-
+sự mô tả
 
 báng bổ
 báng bổ mũi tên
 báng bổ mặt đất
 báng bổ oil
 báng bổ vũ khí
-
+sự báng bổ
 desecration cánh tay
 
 deselect bản thân
 sa mạc
 sa mạc cáo interact
 kẻ đào ngũ
-
+làm khô
 designate mục tiêu
 
+ngừng lại
 
-
-
+sự hoang tàn
 tuyệt vọng
 tuyệt vọng stricken
 
@@ -11736,17 +11736,17 @@ tuyệt vọng cơn giận
 tuyệt vọng quyết tâm
 tuyệt vọng tốc độ
 tuyệt vọng đứng
+bất chấp
 
-
-
+món tráng miệng
 dest bụi vụ nổ
+sự bất ổn
 
-
-
+gây bất ổn
 destabilize xanh da trời dragonshrine
+bị mất ổn định
 
-
-
+định mệnh
 
 phá hủy
 phá hủy tất cả drakes
@@ -11876,13 +11876,13 @@ phát hiện tiếng thì thầm
 detected nhịp
 phát hiện
 phát hiện hiệu ứng
-
+xấu đi
 quyết tâm
 quyết đoán
 quyết đoán gore
 quyết đoán shuffle
 quyết đoán đâm
-
+sự răn đe
 deth kim loại
 deth đòn đánh
 kích nổ
@@ -11903,9 +11903,9 @@ kích nổ
 kích nổ bậc thầy
 kích nổ nhiệm vụ tín dụng
 kích nổ chuỗi
+thải độc
 
-
-
+suy sụp
 tàn phá cung
 tàn phá earthblow
 tàn phá nhảy
@@ -11949,7 +11949,7 @@ nuốt chửng mana
 nuốt chửng murloc
 nuốt chửng nước
 nuốt chửng gió
-
+bị nuốt chửng
 devoured bởi ngọn lửa
 devourer's dạ dày
 nuốt chửng bò
@@ -11959,15 +11959,15 @@ nuốt chửng sương mù
 nuốt chửng bệnh dịch
 devout đức tin
 dew của vĩnh cửu buổi sáng
-
+khéo tay
 dgk dây placeholder
-
+tiểu đường
 
 diabolic phương thuốc
 diagnostic chuỗi
 diagonal trượt
 diagonal trượt hiệu ứng
-
+đối thoại
 
 
 
@@ -11983,11 +11983,11 @@ kim cương dấu
 kim cương nhẫn
 kim cương linh hồn
 kim cương-cắt refractor phạm vi
-
+tiêu chảy
 cặc
 cặcđầu
-
-
+ra lệnh
+chế độ độc tài
 
 did anyone chết đó
 did không
@@ -12009,9 +12009,9 @@ chết điên
 đã chết afraid
 diemetradon tru
 
+chế độ ăn
 
-
-
+chênh lệch
 khác
 Cách tiếp cận khác
 khác năng lượng
@@ -12078,12 +12078,12 @@ diminsh sức mạnh
 diminutive kén
 dinah dummy phép thuật
 dingy phù thủy mũ
-
+bữa tối
 
 dino hình dạng
 dino thịt tín dụng
 dino-hàn gắn
-
+ngoại giao
 diplomatic miễn nhiễm
 khủng khiếp quái thú
 khủng khiếp quái thú focus tài xế
@@ -12102,7 +12102,7 @@ direbrew xung phong
 direbrew's tước vũ khí
 direct sát thương
 hướng
-
+chỉ đường
 Đạo diễn
 sừng dữ xung phong
 sừng dữ xung phong tác động
@@ -12110,7 +12110,7 @@ sừng dữ ngụy trang
 sừng dữ bị động
 sừng dữ bị động hiệu ứng
 sừng dữ runt
-
+bài ai ca
 
 
 bụi bẩn
@@ -12151,11 +12151,11 @@ vô hiệu hóa tác động
 vô hiệu hóa poison
 vô hiệu hóa máy vận chuyển nhiệm vụ tín dụng
 Nhược điểm
-
+không đồng ý
 disallow ma quỷ vòng tròn triệu hồi
 
-
-
+thất vọng
+đáng thất vọng
 tước vũ khí
 tước vũ khí bom bot
 tước vũ khí duration giảm
@@ -12165,7 +12165,7 @@ tước vũ khí bản thân
 tước vũ khí khiên test
 tước vũ khí test
 tước vũ khí bẫy
-
+bị tước vũ khí
 disarming ngọn lửa
 disarming cơn thịnh nộ
 disarming cơn thịnh nộ hiệu ứng
@@ -12180,27 +12180,27 @@ disciple của elune tàng hình q1
 disciplinary hành động
 disciplinary gậy
 kỷ luật
-
+có kỷ luật
 disciplined pháp sư
 disciplined sức mạnh
 disciplines excluded hào quang
 disciplining gậy
 disco quả bóng
 discolored chữa lành thuốc
-
+làm rối trí
 discombobulator tia
 Mất kết nối
 
 disconnected lại
 disconnected từ máy chủ
-
+bất hòa
 discordant dâng trào hình ảnh
 giảm giá
 Khám phá
-
+đã được khám phá
 discreet phép thuật
 
-
+khinh bỉ
 
 disease hơi thở
 
@@ -12219,17 +12219,17 @@ bệnh tật applied
 bệnh tật rơi
 bệnh tật rơi tắt
 disembodied jormungar giết tín dụng
-
+phân giải phép
 disenchant hình ảnh
 
-
-
+đang rút lui
+sự gỡ rối
 bất mãn
 bất mãn cơn giận
 ngụy trang
 
-
-
+sự ghê tởm
+ghê tởm
 kinh tởm
 kinh tởm oozeling
 kinh tởm bào tử
@@ -12238,19 +12238,19 @@ nản lòng cú đánh iii
 nản lòng cú đánh iv
 nản lòng cú đánh v
 nản lòng cười
-
-
+đáng hổ thẹn
+vỡ mộng
 tan rã
 tan rã tia
 tan rã tia niệm trước
 tan rã laze
-
-
-
+sự tách rời
+không thích
+tháo dỡ
 dismantle giáp
 dismantled giáp
-
-
+phanh thây
+đang phanh thây
 dismembering xác chết
 giải tán
 giải tán quỷ đá
@@ -12274,12 +12274,12 @@ xuống ngựa vụ nổ
 xuống ngựa cú đánh
 xuống ngựa shot
 xuống ngựa lao xuống
-
-
+làm mất phương hướng
+mất phương hướng
 disorienting gầm
 disorienting tiếng thét
 disorienting đập
-
+điều phái
 xua tan
 xua tan 2
 xua tan bão tuyết
@@ -12299,15 +12299,15 @@ xua tan poison
 xua tan bẫy
 dispell máurăng
 dispelling phân tích
-
+sự phân tán
 
 disperse neutralizing đặc vụ
-
+đang phân tán
 phân tán
 phân tán bom hình ảnh
 phân tán chạy nước rút
 phân tán hình ảnh
-
+thay chỗ
 displace rễ
 displaced năng lượng
 dịch chuyển
@@ -12338,13 +12338,13 @@ gây rối cổ vật
 gián đoạn
 gián đoạn tia
 disruptor vụ nổ
-
-
-
+luận án
+tiêu tan
+sự tiêu tan
 dissolve giáp
 dissolve quặng
 dissonance cánh đồng
-
+khoảng cách
 distance kẻ theo dấu
 distant ngọn lửa
 
@@ -12424,11 +12424,11 @@ lặn quét
 
 divining cuộn giấy phép thuật
 divining xuất thần
-
-
-
-
-
+thần tính
+sự phân chia
+sự chia rẽ
+ly hôn
+chóng mặt
 
 dizzying khói mù
 dizzying khói mù trang trí
@@ -12491,7 +12491,7 @@ docks cờ trung lập nhấp
 docks lính gác điểm kẻ theo dấu hào quang
 bác sĩ
 
-
+phim tài liệu
 
 
 dodge xung phong
@@ -12538,7 +12538,7 @@ chó đến vị trí
 dojani eel giật
 búp bê
 Cá heo
-
+thuần hóa
 thống trị
 thống trị offensive vĩ đại khen thưởng
 
@@ -12549,7 +12549,7 @@ thống trị quỷ
 thống trị tuyệt cá mập - triggered
 thống trị mind
 thống trị mind bảo vệ
-
+bị áp đảo
 dominated pandaren tự do tín dụng
 dominating đòn đánh
 thống trị
@@ -26428,4 +26428,7702 @@ mỗicơ thể
 
 quý bà
 
+tắt
+đã dùng
+từng
+đi xa
+
+công cộng
+
+trường hợp
+bao gồm
+
+công việc
+dịch vụ
+đang dùng
+
+khóa học
+ít nhất
+
+tin tức
+
+những người khác
+xã hội
+
+đơn
+
+
+một chút
+quá khứ
+do
+
+liệu
+xa hơn
+
+nghệ thuật
+có sẵn
+cựu
+
+
+hiện tại
+đã nghe
+
+bản thân
+sinh viên
+từ ngữ
+bảng
+chi phí
+có vẻ
+sự cố
+
+
+thuật ngữ
+
+trang web
+bao gồm cả
+bố mẹ
+tổng
+đã xảy ra
+cá nhân
+bảo mật
+cặp đôi
+xảy ra
+trực tuyến
+riêng tư
+các vấn đề
+quyền
+
+góc nhìn
+thiết kế
+chắc là
+sở thích
+lâu hơn
+đáng
+khu vực
+đã trở thành
+
+cung cấp
+
+mối quan hệ
+nguồn
+giá trị
+chính thức
+
+mô hình
+hình ảnh
+
+
+nhiều loại
+đã dẫn
+thấp hơn
+chất lượng
+
+ngôn ngữ
+lãnh chúa
+có liên quan
+điều khoản
+sinh ra
+đã quyết định
+được coi là
+hiện nay
+
+nước ngoài
+chủng tộc
+dường như
+đơn giản
+siêu
+
+hình dáng
+
+bộ phận
+
+thành công
+về phía
+cách
+đã tạo
+đã theo
+chuyên nghiệp
+đã phát hành
+rủi ro
+bóng
+thẻ
+các trường hợp
+ghi chú
+phần trăm
+
+thẳng
+thăm
+được phép
+người hâm mộ
+tăng trưởng
+đã bao gồm
+phản hồi
+cụ thể
+tiêu chuẩn
+
+bắt buộc
+đã tiêu
+
+đang xem
+bổ sung
+sự khác biệt
+kế hoạch
+áp lực
+văn bản
+nữ
+cá thể
+dẫn đầu
+dặm
+
+vùng
+
+
+khắp nơi
+chuyến lưu diễn
+vượt ra ngoài
+điều kiện
+lực lượng
+con số
+đáng kể
+yêu thích
+
+quản lý
+ảnh
+đã đăng
+
+nghe có vẻ
+các đội
+đã thông báo
+đang hỏi
+bộ sưu tập
+đã tiếp tục
+tốn
+được thiết kế
+dự kiến
+xảy ra thường
+bao gồm có
+nhất là
+vừa
+
+
+
+quan tâm
+thẩm phán
+
+vật liệu
+tên là
+cộng
+sản phẩm
+thường
+đơn vị
+công nhân
+tính năng
+đang phát triển
+hình
+đa số
+ý là
+khai mạc
+ý kiến
+thể chất
+đạt tới
+lớn nhất
+lý do
+cuối tuần
+tự hỏi
+so với
+nỗ lực
+đã kết thúc
+
+tưởng tượng
+tác động
+thiếu
+mới nhất
+nhiều cái
+già hơn
+đã qua
+ảnh chụp
+
+cuộc thi
+trực tiếp
+lớn lao
+đã tăng
+may mắn
+
+tài nguyên
+lẽ ra
+
+một cách trực tiếp
+lái xe
+
+lớn nhất cả
+máy
+để ý
+lập kế hoạch
+đã hiển thị
+cơ bản
+
+
+
+
+đang cầm
+
+
+chỗ
+
+rất nhiều
+
+mục đích
+đang cho xem
+
+bình luận
+ý nghĩa
+
+hoạt động riêng
+ứng dụng
+tuyên bố
+tình trạng
+nhiệt
+cao nhất
+nằm ở
+đã đề nghị
+đang đặt
+giây
+
+đang đi bộ
+trao đổi
+
+đã đặt
+
+đã đạt
+cưỡi
+hoàng gia
+đã ký
+kiểu
+đang mặc
+động vật
+xuất hiện
+
+đang giữ
+ghi chép
+đã nâng
+giải pháp
+
+đã xuất hiện
+
+được che
+
+đã nhắc đến
+chủ yếu
+chủ sở hữu
+các bức ảnh
+trước đây
+nhận ra
+
+quy mô
+riêng biệt
+quan điểm
+diễn
+
+thế hệ
+to hơn
+hồ sơ
+đã trở lại
+ghế
+
+sự hiểu biết
+đặc vụ
+thẩm quyền
+đang trở thành
+trí nhớ
+tăng lên
+đã phục vụ
+nguồn cung
+lãng phí
+đang xảy ra
+phương pháp
+cung cấp cho
+vẫn còn
+người dùng
+hoang dã
+
+tiếp tục
+vĩ đại nhất
+quả thật
+
+ngăn chặn
+đã xóa
+cho đến
+rắc rối
+video
+khách hàng
+ảnh hưởng
+sản xuất
+bắn
+
+nền
+
+đã hoàn thành
+
+thân mến
+
+những nỗ lực
+chủ nhà
+chứng minh
+hàng nghìn
+các đơn vị
+
+các thẻ
+đang thay đổi
+đồng đội
+đã xoay xở
+yêu cầu
+cây gậy
+vẻ đẹp
+cuộc trò chuyện
+
+hiện có
+các hình ảnh
+đang trả
+nâng lên
+trách nhiệm
+hơi
+gợi ý
+
+
+đa dạng
+
+chấn thương
+ưu đãi
+đã đặt hàng
+đã chuẩn bị
+tham khảo
+
+khán giả
+gần hơn
+cốt lõi
+thành thật
+lời nói dối
+nhắc đến
+
+các bên
+các bước
+căng thẳng
+vị
+
+đã vào
+hoàn toàn luôn
+
+ban đầu
+
+
+
+
+phiên
+phía trên
+đã xem
+sẵn lòng
+tai nạn
+lựa chọn khác
+đang mang
+sức chứa
+thảo luận
+nghĩa vụ
+cảm xúc
+đang bay
+trộn
+tùy chọn
+gỡ bỏ
+dấu hiệu
+đang tiêu
+đang hỗ trợ
+
+đang rẽ
+đám đông
+yếu tố
+đã đầy
+dự định
+
+lợi nhuận
+bộ vest
+hành vi
+
+anh em
+đang tạo
+đã lớn lên
+được liệt kê
+tối thiểu
+ban đầu là
+đã lên kế hoạch
+bộ
+người sử dụng
+trẻ hơn
+các đòn tấn công
+
+chứa
+dòng chảy
+đang tăng
+các phương pháp
+đã chọn
+được chia sẻ
+bị kẹt
+được gợi ý
+được hỗ trợ
+đã dạy
+đang thêm
+cho phép
+đã áp dụng
+đã xác nhận
+
+
+
+đang nói dối
+hồ bơi
+đã kéo
+tuyến đường
+đã lưu
+đang thử
+
+đã đi bộ
+
+lo lắng
+
+
+lỗ
+sở thích riêng
+nội bộ
+
+đang nghe
+tối đa
+bầy
+đã ghi âm
+tương đối
+chia sẻ
+
+tự tin
+cú đánh
+danh tính
+manh mối
+đo
+vô số
+các chủ sở hữu
+bài đăng
+đã tiết lộ
+chia ra
+nhiệm vụ riêng
+bị ảnh hưởng
+đã phê duyệt
+đã tuyên bố
+xét đến
+đã gia hạn
+
+
+nằm
+đèn
+hàng triệu
+hỗn hợp
+đúng cách
+đã giảm
+yêu cầu bắt buộc
+bảo đảm
+ngoài ra
+đổ lỗi
+đã thu thập
+xác định
+
+ví dụ
+bị sa thải
+đã xác định
+đã ra mắt
+chế độ
+đã để ý
+đi ngang qua
+
+còn lại
+đã ghi bàn
+
+tầm nhìn
+bất cứ khi nào
+lo âu
+cho phép làm
+bắt đầu rồi
+khủng hoảng
+đã giao
+
+
+
+đối diện
+trang
+vẫn ở lại
+
+phục vụ
+đấu tranh
+chủ đề
+thông thường
+như mọi khi
+
+được chọn
+
+
+đang cắt
+mong muốn
+được cấp
+
+hàng trăm
+
+phần lớn
+đang cười
+
+giới thiệu
+được nhắc đến
+
+
+
+buồn bực
+cánh
+
+đang xử lý
+
+giải trí
+
+hàng hóa
+treo
+
+
+tối đa hóa
+đang cung cấp
+dự trữ
+trả hàng
+hàng
+cổ phần
+vé
+sang một bên
+
+cú đòn
+mối liên kết
+được kiểm soát
+
+giao hàng
+
+thiết bị
+
+đã thích
+đã giải thích
+khuôn mặt
+trận đấu
+dặm đường
+chuyển động
+đã nhận ra
+đăng ký
+tiết kiệm
+đang hát
+công cụ
+cảnh báo
+
+thập kỷ
+bản vẽ
+ân huệ
+khách
+thiên đường
+cốt truyện
+khả năng
+ngẫu nhiên
+đại diện
+đánh giá
+
+đang tìm
+câu
+mẹo
+được huấn luyện
+đống
+yêu thích nhất
+bừa bộn
+bình thường
+đã xảy ra rồi
+phụ huynh
+vĩnh viễn
+niềm vui
+ca làm
+lưu trữ
+có xu hướng
+
+
+không giống như
+nút
+
+đang khóc
+tùy thuộc vào
+lý do bào chữa
+chuyên gia
+thường xuyên
+ân sủng
+hy vọng là
+nhận dạng
+tầm quan trọng
+đã đặt xuống
+cái sau
+vật thể
+đối tác
+đang biểu diễn
+góc độ
+quảng bá
+
+nghiêm trọng
+giả sử
+nạn nhân
+các nạn nhân
+
+tham dự
+
+độ sâu
+đã kiếm được
+sự tồn tại
+trải nghiệm
+biểu cảm
+hướng tới
+cách thức
+nguồn gốc
+thực hành
+nhẹ nhõm
+đã thay thế
+kháng cự
+đường sá
+hơi hơi
+đang ở lại
+
+tiền boa
+đã cập nhật
+đã kiểm tra
+liên tục
+ngày tháng
+
+được thúc đẩy
+đế chế
+thú vị
+nặng nề
+
+đã liên kết
+
+in
+bỏ cuộc
+đã từ chối
+đang báo cáo
+cảnh tượng
+
+rộng rãi
+thời đại
+hấp dẫn
+xe đạp
+rộng
+chặt chẽ
+không ngừng
+
+
+tùy
+đã vẽ
+phí
+chiều cao
+để cho
+
+khẩu phần
+
+các vùng
+được đại diện
+mẫu
+chỗ ngồi
+
+tối thượng
+không rõ
+đang tự hỏi
+đính kèm
+bị tấn công
+tự động
+ngắn gọn
+hạnh kiểm
+thập niên
+khác biệt
+các chuyên gia
+đã bày tỏ
+giả tưởng
+
+giới thiệu chung
+
+được công nhận
+đã đăng ký
+thường xuyên đều
+
+
+sống sót
+
+
+tuổi thơ
+
+bao phủ
+chi tiết
+lệ phí
+bị thương
+các loại
+âm nhạc
+
+phản đối
+có tổ chức
+được bảo vệ
+
+trích dẫn
+tuyên bố chính thức
+nghi phạm
+thề
+
+cà vạt
+xu hướng
+thước Anh
+sự chấp thuận
+nỗ lực thử
+
+chứa đựng
+
+tương đương
+khá
+được thành lập
+chức năng
+treo lơ lửng
+bên trong
+đảo
+nâng
+được đánh dấu
+kỷ niệm
+
+vận hành
+đua xe
+được khuyến nghị
+loại bỏ
+tắm vòi sen
+
+
+
+đã thăm
+trực quan
+đã đạt được
+đã thừa nhận
+
+
+rộng lớn
+đã đối mặt
+đã giành được
+săn
+cải tiến
+lúc đầu
+
+có được
+đã hứa
+lặp lại
+đang trở về
+mùi
+
+gợi ý rằng
+xung quanh
+giọng điệu
+chủ đề bàn luận
+bao la
+khách tham quan
+
+
+tồn tại
+đang hướng tới
+liên quan đến
+
+nhất thiết
+
+chủ yếu là
+đã chứng minh
+bất kể
+đại diện cho
+giải cứu
+dẫn đến
+
+tiếp tế
+đã thử nghiệm
+mánh khóe
+đã tham dự
+biểu đồ
+phức tạp
+
+bị chia
+hàng ngày
+mức độ
+tổn hại
+
+kẻ giết người
+bài học
+
+yêu thương
+
+
+đề xuất
+sự công nhận
+
+sớm thôi
+tình huống
+nước mắt
+
+bị buộc tội
+bầu không khí
+niềm tin
+
+các lựa chọn
+màu sắc
+tương phản
+
+đã vẽ ra
+ở nơi khác
+
+tập tin
+người sáng lập
+đồi
+
+
+địa điểm
+lỏng
+máy móc
+đạo đức
+gói hàng
+đã chỉ
+quy trình
+đang đạt tới
+người ủng hộ
+đã ném
+tấn
+axit
+bên cạnh
+
+
+khách hàng dịch vụ
+đã chứa
+che phủ
+
+đã thảo luận
+khuyến khích
+có sự góp mặt
+chung kết
+trang trọng
+
+
+được thông báo
+vô tội
+tổn thất
+tâm trí
+sai lầm
+đường chuyền
+
+đang sản xuất
+tham chiếu
+đã lên lịch
+
+thành công rồi
+chịu đựng
+bản nhạc
+đường mòn
+
+nhà nước
+các bang
+quốc gia
+thống nhất
+tòa án
+đại học
+quốc tế
+phát triển
+
+truyền thông
+phi
+chính trị
+giáo dục
+cao đẳng
+chương trình
+
+tình dục
+quân sự
+hạt
+công nghiệp
+
+công ty
+cao hơn
+chính sách
+
+đã thêm
+y tế
+hóa đơn
+
+các nước
+liên bang
+
+
+
+tài sản
+kinh tế
+bài báo
+công nghệ
+
+hội đồng
+tài chính
+
+sự nghiệp
+đã xuất bản
+
+trường học
+quận
+bộ trưởng
+
+văn hóa
+thế kỷ
+mạng lưới
+được cung cấp
+doanh số
+chống
+hiệp hội
+thủ đô
+ủy ban
+hội nghị
+dân số
+đài phát thanh
+nhà ga
+điều trị
+phương Tây
+chiến dịch
+được mô tả
+việc làm
+nghiên cứu
+xây dựng
+thu nhập
+
+trung tâm thành phố
+đã phát triển
+thư ký
+
+hàng năm
+hợp đồng
+
+chính quyền
+ung thư
+dân sự
+cổ phiếu
+thương mại
+ca phẫu thuật
+tổ chức
+phân tích
+hoa hồng
+hôn nhân
+bệnh nhân
+
+các chương trình
+
+
+
+luật pháp
+đảng phái
+
+
+dân tộc
+
+cơ quan
+tế bào
+bờ biển
+ma túy
+giám đốc điều hành
+hội trường
+khối lượng
+sĩ quan
+
+nhạc pop
+được sản xuất
+đơn xin
+phỏng vấn
+vụ giết người
+phía bắc
+trước đó
+tôn giáo
+loài
+bài phát biểu
+thành phố
+nhu cầu
+động cơ
+
+phía nam
+thương hiệu
+
+kỹ thuật số
+bất động sản
+thời trang
+quỹ
+
+
+nhân viên
+quỹ từ thiện
+
+lãnh đạo
+hàng đầu
+dự án
+chủ tịch
+phiên bản
+viện
+các quốc gia
+hãng
+truyền hình
+đô la
+phía đông
+
+tiếp thị
+
+
+khái niệm
+các loại ma túy
+nhà ở
+tạp chí khoa học
+lao động
+khả năng lãnh đạo
+phần mềm
+phương tiện
+các tế bào
+tội phạm
+
+điều tra
+đang vận hành
+được trình bày
+
+thanh niên
+quỹ tiền
+tạp chí
+
+tôn giáo học
+các trang
+đã nêu
+giáo viên
+
+vịnh
+
+số liệu
+biểu mẫu
+được ban hành
+y học
+hạt nhân
+cảng
+sự hiện diện
+công dân
+điện
+nhà cửa
+được giới thiệu
+
+
+giảng dạy
+cửa sổ
+các bài báo
+
+khí hậu
+
+thống đốc
+công nghiệp hóa
+chung
+thực vật
+các chính sách
+được đề xuất
+mua hàng
+phó
+
+hẹn hò
+đảm bảo
+môi trường
+trí thông minh
+nhân công
+binh lính
+luật sư
+
+
+nợ
+trong nước
+lịch sử
+tổ ấm
+ra mắt
+bản địa
+tối cao
+khảo sát
+công nghệ cao
+cây cối
+nhà văn
+cáo buộc
+giao tiếp
+tốc hành
+được hình thành
+quan chức
+được thực hiện
+các mối quan hệ
+vận tải
+sự vụ
+kháng cáo
+
+
+kỷ nguyên
+tài trợ
+trưởng thành
+luật gia
+biện pháp
+các tổ chức
+quan hệ
+đòi hỏi
+
+bài kiểm tra
+lạm dụng
+doanh nghiệp
+bầu cử
+cơ sở vật chất
+
+lĩnh vực
+đường phố
+phòng thu
+phụ
+tài chính học
+thuộc tính
+thuế
+đạo luật
+
+
+
+xung đột
+doanh nghiệp lớn
+tranh luận
+phân phối
+tài liệu
+phim ảnh
+các quý bà
+cư dân
+doanh thu
+
+xe tải
+phiếu bầu
+chính quyền địa phương
+phạm vi phủ sóng
+được bầu
+tài trợ vốn
+
+sân vận động
+
+biên tập viên
+
+tự sát
+xe cộ
+đã bỏ phiếu
+
+bức tường
+rượu bia
+hội đồng nhân dân
+bảo thủ
+thị trường
+trung bình
+
+giấy tờ
+
+mang tính giáo dục
+cơ sở
+báo
+hội họa
+cộng hòa
+thống kê
+lãnh thổ
+người lớn
+ảnh hưởng đến
+được bổ nhiệm
+vũ trang
+hoàn cảnh
+thông tin liên lạc
+mối lo ngại
+đồng đô la
+giới tính
+nông thôn
+đã tiến hành
+định nghĩa
+độc lập
+thể chế
+học thuật
+học viện
+hóa học
+
+phe đối lập
+lịch phát sóng
+người đại diện
+
+giao thông
+sân
+tài sản công ty
+ứng cử viên
+người tiêu dùng
+sự sáng tạo
+được định nghĩa
+
+việc làm ổn định
+độc quyền
+
+nhân sự
+thủ tướng
+cách mạng
+các-bon
+tuyên bố rằng
+phó chức
+
+điện tử
+nhà máy
+nội thất
+pháp luật
+hội đồng chuyên gia
+tính cách
+bán lẻ
+
+các nhà văn
+quảng cáo
+đại lý
+cáp
+chính trị gia
+toàn thế giới
+hàng hải
+có động cơ
+bảng Anh
+cải cách
+năng lượng mặt trời
+ra mắt lần đầu
+bên ngoài
+giấy phép
+tổng thống
+các đại biểu
+vận chuyển
+hút thuốc
+hơi nước
+đã chịu
+nhà hát
+được nhận nuôi
+khuôn viên
+lâm sàng
+câu lạc bộ
+quốc phòng
+được hưởng
+chúng ta hãy
+khoản vay
+nhựa
+
+lâu năm
+công ước
+văn kiện
+người lao động
+
+hàng tháng
+khu phố
+quy định
+nhà khoa học
+các nhà ga
+tác giả
+nội các
+
+
+đương đại
+phê bình
+ADN
+đã nộp
+về mặt lịch sử
+
+bồi thẩm đoàn
+
+khu định cư
+được tìm kiếm
+phổ quát
+đàn guitar
+văn phòng
+quan hệ đối tác
+
+tỷ lệ phần trăm
+
+buổi
+cấu trúc
+triệu chứng
+
+phòng họp
+mạch điện
+quần áo
+định dạng
+chăm sóc sức khỏe
+hộ gia đình
+các quản lý
+tư cách thành viên
+tỉnh
+đã mua
+
+
+các tòa án
+phần mở rộng
+hông
+cơ sở hạ tầng
+xử lý
+đường sắt
+cử tri
+hành chính
+từ thiện
+giám đốc
+thực thi
+pháo đài
+các chính phủ
+
+các mạng
+Thế vận hội
+cung điện
+nhiếp ảnh
+biểu tình
+ấn phẩm
+lần lượt
+vùng nước
+hành hung
+nhận thức
+bồn tắm
+linh kiện
+bê tông
+sâu sắc
+kỳ vọng
+sự tiếp xúc
+nổi bật
+bảo hành
+hạnh phúc
+trái tim
+lý tưởng
+chấn thương nặng
+trung úy
+
+đam mê
+đang hái
+hài lòng
+thủ tục
+đang đẩy
+sự thay thế
+đã nghỉ hưu
+
+tiền tiết kiệm
+đã giải quyết
+người độc thân
+
+băng dính
+đang thăm
+tiền lương
+đôi cánh
+đại lộ
+túi xách
+đánh đập
+khối
+đang kiểm tra
+ủy viên
+cam kết
+có chứa
+bản sao chép
+tội ác
+phong tục
+bị từ chối
+bàn làm việc
+điện năng
+tập phim
+
+khuôn viên đất
+hữu ích
+kinh dị
+nhãn
+bị khóa
+khỏa thân
+
+cao độ
+
+bị đẩy
+
+
+tiết lộ
+lãng mạn
+
+
+
+
+phúc lợi
+người chiến thắng
+
+
+kiến trúc
+đã cố gắng
+thay mặt
+các trung tâm
+buổi lễ
+truyện tranh
+cớm
+cắt giảm
+nhà thiết kế
+mặc đồ
+thuộc về điện
+được tuyển dụng
+đang tận hưởng
+đang bước vào
+
+đang mong đợi
+
+khách mời
+trao tay
+săn bắn
+các ngành
+giám khảo
+bộ dụng cụ
+phòng thí nghiệm
+
+bản đồ
+mới đây
+
+
+nguyên tắc
+phân biệt chủng tộc
+tài liệu tham khảo
+gợi cảm
+giải quyết
+đánh trúng
+ủng hộ
+số tiền
+
+đại tá
+sự thoải mái
+
+vết nứt
+boong
+
+
+thực phẩm
+được thuê
+
+cảm hứng
+
+các vị vua
+
+thấp nhất
+đài tưởng niệm
+thiểu số
+
+
+quà tặng
+đường ray
+độc giả
+thánh
+ăn cắp
+bị đánh cắp
+
+tiêu đề
+thăng trầm
+diễn viên
+được chôn
+
+kết luận
+
+bị thuyết phục
+
+mô tả
+
+bị lãng quên
+về phía trước
+các vị thần
+thuê
+nhảy lò cò
+đã cài đặt
+hạ cánh
+
+
+y tá
+đạt được
+hữu cơ
+quyền sở hữu
+người tham gia
+thơ ca
+nồi
+đã in
+nhớ lại
+
+vì lợi ích
+tờ
+ký
+tâm linh
+sợi dây
+bị ném
+ở nước ngoài
+được giao
+cộng sự
+giả định
+làm phiền
+phát sóng
+
+dọn dẹp
+cạnh tranh
+
+
+đã đóng góp
+
+nhà phê bình
+thảm họa
+như nhau
+đã hiểu ra
+tình bạn
+
+
+
+cả đời
+chất lỏng
+trang điểm
+câu chuyện kể
+được quan sát
+thỉnh thoảng
+chảo
+đăng bài
+có khả năng
+giảm
+phản ánh
+nhà nghiên cứu
+
+
+
+vỏ
+ngớ ngẩn
+
+thị trấn
+bản dịch
+có thể nhìn thấy
+sửa đổi
+góc
+giám mục
+
+
+
+
+
+thí nghiệm
+con cái
+
+
+diễn đàn
+
+ngày càng
+cực kỳ
+nhà báo
+
+
+được duy trì
+cối xay
+dịp
+nhịp độ
+hành khách
+sở hữu
+cuộc đua
+nhanh chóng
+
+
+
+có hình dạng
+
+phong cách
+môn học
+tệ
+phù hợp
+hợp lệ
+nông nghiệp
+bị cáo buộc
+ban nhạc
+
+cảnh sát
+con lạch
+
+triển lãm
+
+đám tang
+mật ong
+danh dự
+móc
+người nhập cư
+
+
+
+vùng đất
+di sản
+chỉ đơn thuần
+tù nhân
+lập trình
+xuất bản
+hối tiếc
+
+nhắc nhở
+khu nghỉ dưỡng
+
+đảo ngược
+thói quen
+đáng sợ
+định cư
+tội lỗi
+tóm tắt
+sự sống còn
+phòng bệnh
+
+lập luận
+đang ngủ
+
+
+cách cư xử
+
+
+toàn diện
+sự đồng ý
+bố
+các bệnh
+
+đã lái
+tần số
+chơi game
+trụ sở
+di sản văn hóa
+sáng kiến
+các cuộc phỏng vấn
+phong cảnh
+
+
+quyền riêng tư
+
+
+giảm bớt
+
+
+nơi cư trú
+khoảng
+ghi bàn
+các phần
+
+bị bao quanh
+bị đe dọa
+được chuyển
+ống
+các trường đại học
+đại sứ
+được trao giải
+
+ngực
+đã kết luận
+bông
+đã băng qua
+tá
+
+ngoại lệ
+mở rộng
+sang trọng
+
+
+
+
+inch
+đầu vào
+gõ cửa
+xa xỉ
+nhà sản xuất
+phong trào
+được vận hành
+được sơn
+thăm dò ý kiến
+được ưa thích
+được xếp hạng
+đề cập đến
+
+sự lặp lại
+phóng viên
+
+trình tự
+kéo dài
+
+khủng bố
+
+
+
+
+
+sự vắng mặt
+thuộc nông nghiệp
+vận động viên
+
+nhạc blues
+
+bò đực
+máy ảnh
+đóng góp
+sự đóng góp
+khoản đóng góp
+
+phủ nhận
+
+sự dễ dàng
+gia hạn
+được tạo ra
+di truyền
+kính
+ấn tượng sâu sắc
+được chỉ ra
+nhà đầu tư
+
+
+các bộ trưởng
+giám sát
+
+các hành khách
+bức ảnh
+nguyên lý
+nhà sản xuất phim
+tiến bộ
+cuộc mít tinh
+một cách nhanh chóng
+người đọc
+sự đại diện
+nhà hàng
+
+rễ
+mẫu thử
+
+
+xích đu
+đuôi
+
+sinh đôi
+sắp tới
+cựu chiến binh
+
+
+
+phạm tội
+bồi thường
+máy tính
+bảo tồn
+hiến pháp
+băng qua
+mật độ
+làm rơi
+giọt
+
+
+
+hạm đội
+nuôi dưỡng
+
+thiên tài
+
+chỉ dẫn
+bệnh viện
+ý định
+chuyện cười
+cơ khí
+công viên
+sự tham gia
+thời kỳ
+quý giá
+
+giả vờ
+nổi tiếng
+đã được chứng minh
+được yêu cầu
+khu dân cư
+
+vệ tinh
+lắc
+bờ
+đốm
+vật lộn
+
+thiếu niên
+nhiệt độ
+hộp số
+đồng phục
+bằng gỗ
+
+
+bùm
+
+nhãn hiệu
+nhiều thế kỷ
+cộng sản
+khiếu nại
+thành phần
+kết nối mạng
+sự đa dạng
+
+đêm trước
+khoa
+
+lính gác
+đang trốn
+nhân loại
+đổi mới
+nhạc cụ
+đầu tư
+lập pháp
+danh mục
+sách hướng dẫn
+các bà mẹ
+bị sát hại
+điều dưỡng
+bị chiếm đóng
+đang diễn ra
+nhà điều hành
+
+cú đấm
+
+
+phát hành
+chuyện tình
+
+đủ
+đã sống sót
+bị đình chỉ
+
+mô
+
+phiên tòa
+dưới lòng đất
+ảo
+đi dạo
+
+
+được sắp xếp
+
+bị thu hút
+sinh học
+tấm ván
+danh mục loại
+kiểm tra
+
+
+dám
+cơ sở dữ liệu
+
+phân biệt đối xử
+rối loạn
+được phân phối
+các quận
+miền
+
+
+
+cảnh quay
+người khổng lồ
+ngôi mộ
+triển khai
+
+phòng nghiên cứu
+văn học
+chật kín
+đàn piano
+lời khen
+
+hạn chế
+tên lửa
+phá hỏng
+
+nô lệ
+sự ổn định
+đá cuội
+biểu tượng
+thiết bị đầu cuối
+nhà vệ sinh
+
+
+ngoại tình
+chương trình nghị sự
+lịch
+
+tập thể
+các cuộc trò chuyện
+hợp tác
+sâu hơn
+quỷ dữ
+chỉnh sửa
+vốn chủ sở hữu
+
+đang thất bại
+đang hoàn thành
+vận may
+
+phần cứng
+trí thức
+
+các loại hạt
+một phần
+kiến nghị
+cụm từ
+về thể chất
+đang bảo vệ
+về chủng tộc
+được đánh giá
+
+các con sông
+
+đã cai trị
+nước sốt
+tách biệt
+tương tự
+cầu trượt
+thân cây
+hội nghị thượng đỉnh
+cổ họng
+cảm động
+chuyến thăm
+
+kế toán
+người ngoài hành tinh
+quái thú
+hãng vận chuyển
+người nổi tiếng
+chứng chỉ
+được trích dẫn
+đất sét
+huấn luyện
+đồng nghiệp
+được xây dựng
+mặc định
+bắt nguồn
+
+kéo lê
+có học thức
+đủ điều kiện
+đã tồn tại
+người theo dõi
+kẻ ngốc
+khuôn khổ
+nhượng quyền
+
+đồ nội thất
+các thế hệ
+được đảm bảo
+tích hợp
+
+máy bay phản lực
+các nhà báo
+lối sống
+
+vòng lặp
+trung tâm mua sắm
+hải ngoại
+các buổi biểu diễn
+khuyến nghị
+
+dựa vào
+đáng chú ý
+
+phán quyết
+hy sinh
+duy nhất
+
+bàn
+câu chuyện cổ
+
+thời điểm
+
+tình nguyện viên
+đã mặc
+thờ phụng
+
+đã hành động
+âm trầm
+
+
+đặc điểm
+cộng tác
+
+sự cân nhắc
+
+tạo ra
+
+con gái
+
+ổ đĩa
+kép
+được trang bị
+
+thử nghiệm
+quả địa cầu
+
+
+điểm nổi bật
+
+
+
+tỷ lệ cược
+nhiếp ảnh gia
+ghim
+phòng ngừa
+in ấn
+thúc đẩy
+công khai
+máy bơm
+lặp đi lặp lại
+đã trả lời
+
+
+
+trượt chân
+không gian
+
+
+
+nộp
+
+
+tình nguyện
+chấp nhận được
+đang cố gắng
+trái phiếu
+
+được sáng tác
+quân đoàn
+đang đếm
+danh đề
+tranh chấp
+
+biên tập
+bị hành quyết
+vừa vặn
+
+khu vườn
+tụ tập
+bị phớt lờ
+
+
+lề
+sao Hỏa
+cơ chế
+
+song song
+
+hố
+tâm lý
+
+bức xạ
+có kích thước
+
+xe tăng
+
+tàu hỏa
+đang du lịch
+đang điều trị
+giai điệu
+tiện ích
+tàu thuyền
+cỏ
+bất cứ nơi nào
+mua lại
+được giải quyết
+được hậu thuẫn
+táo bạo
+biên giới
+đang chọn
+cổ điển
+mật
+
+
+tiền xu
+
+âm mưu
+
+thuyết phục
+
+
+
+liên đoàn
+tài khóa
+người giám hộ
+vô gia cư
+dụng cụ
+can thiệp
+người yêu
+chính thống
+thực đơn
+được gắn
+lẫn nhau
+các dịp
+hành vi phạm tội
+bằng miệng
+các dân tộc
+theo đuổi
+nhận thấy
+người tị nạn
+đang loại bỏ
+đã phản hồi
+bị hủy hoại
+phạm vi
+phân khúc
+quang phổ
+
+liên doanh
+hầu như
+đã mòn
+đi kèm
+viện trợ
+nhắm vào
+cách tiếp cận
+đang cãi nhau
+sự sắp xếp
+
+
+ranh giới
+gạch
+các trường cao đẳng
+
+
+được chỉ định
+
+hoàng đế
+nhà tuyển dụng
+
+tha thứ
+lợi ích
+nhà để xe
+
+đã xử lý
+được tổ chức
+cuộc điều tra
+thanh tra
+đã nhảy
+đã tải
+duy trì
+đã đo
+tuy nhiên
+báo chí
+
+oxy
+bột
+được cung cấp năng lượng
+
+
+
+xếp hạng
+đã hồi phục
+
+ốc vít
+nơi trú ẩn
+chữ ký
+sớm hơn
+đình công
+đang gợi ý
+bộ com lê
+
+theo dõi
+tưởng nhớ
+
+
+tiền công
+
+
+phá thai
+đang áp dụng
+nhân tạo
+thuộc về
+bên dưới
+bỏng
+được tôn vinh
+nhất quán
+bản quyền
+
+đảng viên Dân chủ
+tiền gửi
+điểm đến
+
+email
+
+xuất khẩu
+nhanh nhất
+
+
+
+cho thấy
+bị cô lập
+đã gõ
+đã hạ cánh
+đã cười
+đã sửa đổi
+
+hải quân
+hàng xóm
+cao quý
+lâu đời nhất
+sự nổi tiếng
+
+
+liên hệ
+
+chứng khoán
+giày
+loa
+suối
+gián điệp
+
+
+hệ thống treo
+chủ nghĩa khủng bố
+kho bạc
+đường hầm
+công đoàn
+lệnh bắt
+rộng hơn
+tích cực
+
+
+
+
+hậu thuẫn
+gánh nặng
+mang theo
+được chứng nhận
+hiến chương
+dân thường
+
+phàn nàn
+
+gây tranh cãi
+đang mô tả
+
+đang thảo luận
+kiếm được
+chi tiêu
+đang giải thích
+tuyển dụng
+người dẫn chương trình
+được triển khai
+
+xâm lược
+đang nhảy
+
+đối thủ
+ngoài trời
+cây cọ
+
+
+quán rượu
+khu nhà
+cấp bậc
+lễ tân
+
+được xem xét
+cuộn
+cao su
+được bảo đảm
+nối tiếp
+cài đặt
+nhà kho
+đang ăn cắp
+
+chất
+
+hội chứng
+
+
+
+cách sử dụng
+các thế giới
+vô tình
+giá cả phải chăng
+nghiệp dư
+
+ổ trục
+nhịp
+thùng rác
+
+kênh đào
+rẻ hơn
+
+quyền nuôi con
+
+
+nhà phát triển
+sự phát triển
+
+
+người sử dụng lao động
+
+dân gian
+đẹp trai
+ngày lễ
+khách sạn
+trí tưởng tượng
+hội nhập
+chính trực
+
+hợp pháp
+tải
+dài nhất
+
+động lực
+trang phục
+lương hưu
+
+đĩa
+chân dung
+năng suất
+
+
+
+áo sơ mi
+ngắn hơn
+nhẹ
+xã hội chủ nghĩa
+được nhắm mục tiêu
+
+
+cảm động lòng
+
+
+thất nghiệp
+đoàn kết
+người xem
+
+đã thức dậy
+
+
+
+
+bị thổi bay
+
+
+khoai tây chiên
+phòng khám
+gần nhất
+
+
+được chuyển đổi
+
+người sáng tạo
+sinh vật
+tiêu chí
+thám tử
+khó khăn
+khuyết tật
+món ăn
+vịt
+
+dư thừa
+hàng rào
+đấu sĩ
+
+ép buộc
+hình thành
+dần dần
+thói quen hàng ngày
+làm nổi bật
+người giữ
+mũ trùm
+bị treo
+giống hệt
+đế quốc
+các cuộc điều tra
+hợp pháp hóa
+đã nói dối
+đã lắng nghe
+con đực
+
+mét
+móng tay
+đàm phán
+vô nghĩa
+
+
+vòng loại trực tiếp
+nhà thơ
+
+
+nhiều lần
+
+
+bồn rửa
+chế độ nô lệ
+bẻ gãy
+
+
+đã lấy trộm
+
+sự biến đổi
+
+giàu có
+
+thổi
+chu đáo
+
+mãn tính
+
+bị kết án
+các nền văn hóa
+
+
+các phòng ban
+
+chẩn đoán
+
+xuất chúng
+liều lượng
+
+da thịt
+lật
+hào phóng
+
+được kết hợp
+
+đùa à
+tia laze
+trung thành
+cần sa
+về mặt tinh thần
+
+nghề nghiệp
+
+tranh vẽ
+
+chỉ tay
+
+đặc quyền
+
+
+nhạc punk
+ra đa
+lời chào
+họ hàng
+
+
+
+
+quá cảnh
+
+
+
+biệt thự
+tập sách
+
+không dây
+
+gói
+nhận nuôi
+hãng hàng không
+
+
+ủng
+
+
+số lượng lớn
+
+
+điều tra dân số
+ven biển
+có màu
+
+thuộc quốc hội
+đã khóc
+
+
+xa xôi
+đồ điện tử
+mới nổi
+
+sự nhấn mạnh
+
+sự phấn khích
+
+quay phim
+đồ họa
+hài hước
+sự thấu hiểu
+đã đầu tư
+
+bữa ăn
+thần kinh
+
+qua đêm
+
+
+bánh nướng
+
+quần thể
+áp phích
+thực tế là
+
+
+
+
+dao động
+
+nhận được
+tương ứng
+bị hạn chế
+
+
+
+
+lan rộng
+bền vững
+
+đe dọa
+thuốc lá
+dấu vết
+bị mắc kẹt
+
+
+
+dễ tiếp cận
+
+đã khuyên
+tư vấn
+hoạt hình
+trần trụi
+tầng hầm
+căn cứ
+trận chiến
+mảnh nhỏ
+hủy bỏ
+thảm
+trần nhà
+anh đào
+phân loại
+
+mã
+hợp chất
+có ý thức
+liên tiếp
+
+
+
+được hiển thị
+bất tận
+
+
+phúc âm
+ngũ cốc
+
+phát triển lên
+sưởi ấm
+
+đầu gối
+lòng
+
+gan
+tàu điện ngầm
+đô thị
+mỏ
+
+được đề cử
+cây sồi
+nghị viện
+bằng sáng chế
+
+
+tiến hành
+thủ tục tố tụng
+học trò
+đã đặt trước
+khôi phục
+súng trường
+đối thủ cạnh tranh
+người chạy
+thật đáng buồn
+
+kích cỡ
+xà phòng
+bình xịt
+được lưu trữ
+
+
+phòng hạng sang
+nhiệt đới
+không cần thiết
+
+đã cảnh báo
+mẫu Anh
+chuyển thể
+việc nhận con nuôi
+ẩn danh
+đang đến gần
+
+sự tham dự
+hàng không
+
+yêu dấu
+
+
+hóa chất
+thuộc địa
+
+tuân thủ
+trái ngược
+kiểm soát
+
+
+
+
+
+đám cháy
+ngữ pháp
+có minh họa
+được phát minh
+mứt
+
+hợp đồng thuê
+ống kính
+được cấp phép
+lòng trung thành
+từ tính
+
+quái vật
+
+
+từng phần
+
+tuyên truyền
+sự phản chiếu
+đã nhắc nhở
+
+
+vụ bê bối
+tỏa sáng
+
+chiến thuật
+lời khai
+
+tiềm ẩn
+làng mạc
+sự chấp nhận
+
+
+
+
+được đánh giá cao
+đã tiếp cận
+
+người mua
+sòng bạc
+
+
+
+luật sư tư vấn
+sinh vật sống
+chết người
+
+
+ôm lấy
+
+
+đã bay
+quý ông
+
+
+áp đặt
+
+vô hạn
+lắp đặt
+
+
+
+
+
+cơ quan lập pháp
+trách nhiệm pháp lý
+
+
+
+cuộc diễu hành
+
+được nhận thấy
+những bức ảnh
+
+
+sơ bộ
+buổi ra mắt
+nhiệm kỳ tổng thống
+
+
+nhận xét
+giữ lại
+nhiều đá
+các vị thánh
+sự hài lòng
+gãi
+bóng râm
+ga trải giường
+cảnh sát trưởng
+nhút nhát
+lúc nào đó
+
+
+nghiêm ngặt
+ánh nắng
+
+
+đi du lịch
+thanh nhạc
+
+sản lượng
+thành đạt
+sự nhập học
+cuộc phiêu lưu
+xuất hiện trong
+thịt xông khói
+
+mũ lưỡi trai
+gia súc
+lớp học
+
+thuận tiện
+
+cây trồng
+người cao tuổi
+
+
+
+
+
+
+những người yêu nhau
+toán học
+có đầu óc
+
+
+danh mục đầu tư
+
+giao thức
+lặng lẽ
+thay thế
+trách nhiệm công việc
+sàng lọc
+mỉm cười
+đông nam
+
+nêu rõ
+sự căng
+bị nghi ngờ
+giải quyết vấn đề
+
+dòng thời gian
+tra tấn
+đã giao dịch
+
+
+rau củ
+thẳng đứng
+vi phạm
+ví
+hội thảo
+được gói
+trên tàu
+trừu tượng
+giọng
+nghiện
+
+tỉnh táo
+chùm tia
+ràng buộc
+
+đất công
+người bảo thủ
+danh bạ
+
+đường cong
+
+ăn uống
+
+thời lượng
+đáng khích lệ
+trang trại
+
+gen
+đã tốt nghiệp
+độ cao
+sừng
+nguyên liệu
+kiểm định
+
+
+cường độ
+hàng tồn kho
+bị điều tra
+lời mời
+tư pháp
+biện minh
+hồ
+gầy
+thư viện
+
+cơ bắp
+tây bắc
+
+
+bạn đồng trang lứa
+
+phích cắm
+
+
+
+
+cái que
+hét lên
+nhìn chằm chằm
+
+que
+người lạ
+đã thành công
+đã chuyển đổi
+hình xăm
+tuổi teen
+
+bi kịch
+chấn thương tâm lý
+sở thú
+sự phù hợp
+giành được
+nhà hoạt động
+các nhà hoạt động
+địa chỉ
+
+áp dụng được
+tính sẵn có
+uốn cong
+
+vi phạm hợp đồng
+
+lồng
+
+
+tủ quần áo
+
+ý thức
+chuyên gia tư vấn
+tương ứng với
+phép lịch sự
+thiệt hại
+khắt khe
+
+
+hàng chục
+đại sứ quán
+
+
+
+
+giành
+các quý ông
+lòng tốt
+trực thăng
+
+bị nhiễm
+háo hức
+kém hơn
+những người theo chủ nghĩa tự do
+
+
+
+chỉ là
+bùn
+quan sát
+
+
+
+hiện tượng
+
+triển vọng
+
+nhà cung cấp
+nhà xuất bản
+theo báo cáo
+
+
+
+sự chia ly
+về mặt tình dục
+
+bác sĩ phẫu thuật
+trộm cắp
+van
+giặt giũ
+liền kề
+các thỏa thuận
+sự trân trọng
+Ả Rập
+
+được ủy quyền
+Bắc Kinh
+đã thổi
+vùng Caribe
+leo núi
+
+
+
+chương trình giảng dạy
+đồng bằng
+đã yêu cầu
+chia
+
+thực thể
+quá mức
+các bài tập
+nữ quyền
+cầm quyền
+giăm bông
+trang sức
+
+tuyến tính
+
+định hướng
+
+
+được dự đoán
+bị nhấn
+
+các điều khoản
+sự theo đuổi
+được phản ánh
+lời nhắc
+được khôi phục
+tiếp tục lại
+sống núi
+học giả
+niêm phong
+
+
+mạnh nhất
+
+
+biến số
+thời Victoria
+đáng lo ngại
+các khu vực
+át chủ bài
+được điều chỉnh
+luân phiên
+
+tác phẩm nghệ thuật
+
+cưng ơi
+phá sản
+
+năng lực
+đã quan tâm
+dây xích
+sự đóng cửa
+
+
+
+đang quyết định
+hậu vệ
+nha khoa
+
+sư đoàn
+
+bài xã luận
+đã bật
+
+thành lập
+vĩnh cửu
+độ bám
+một nắm
+
+sự hài hòa
+lai
+
+
+lâu dài
+tại địa phương
+sự pha trộn
+phân tử
+
+ngày nay
+
+tổng quan
+cặp
+Palestine
+giáo xứ
+bài thơ
+
+thợ gốm
+
+đầy hứa hẹn
+
+các giao dịch mua
+
+được tôn trọng
+sự phục hồi
+ích kỷ
+trung sĩ
+lụa
+tem
+sự thôi thúc
+
+
+kho lưu trữ
+mảng
+
+lưng
+bụng
+gian hàng
+những cây cầu
+tàn bạo
+
+các chương
+quyền công dân
+
+
+sự đồng thuận
+tuyên ngôn
+sự phân biệt
+quyên góp
+
+vẽ
+được kiểm tra
+
+
+
+quả sung
+
+thực lòng
+khó nhất
+Hà Lan
+cơn đói
+hàm ý
+nhập khẩu
+
+quyền tài phán
+tiếng cười
+chanh
+được nâng lên
+phổi
+phù hợp nhau
+hùng mạnh
+
+tiểu thuyết
+dinh dưỡng
+quặng
+
+cây thông
+thăm dò dư luận
+kém
+tạo dáng
+rót
+chất đạm
+nhà cung cấp dịch vụ
+
+thuần túy
+cho thuê
+
+phần thưởng
+đã hát
+
+thượng nghị sĩ
+
+tây nam
+hãng phim
+người sống sót
+truyện kể
+có tựa đề
+
+
+đã rửa
+đồng hồ đeo tay
+khuyên
+sự xuất hiện
+đánh bom
+bị thách thức
+
+
+giáo phái
+sản phẩm từ sữa
+em yêu
+
+
+
+sớm nhất
+
+mục nhập
+đồng euro
+đã tiến hóa
+
+sửa chữa
+
+quản trị
+được sưởi ấm
+quan trọng hơn
+chỉ ra
+
+có ảnh hưởng
+
+quần jean
+
+
+vụ kiện
+rò rỉ
+bật lửa
+đề cập
+
+nhạc sĩ
+
+
+đã ngăn chặn
+bộ thu
+
+bạo loạn
+an toàn hơn
+
+bị kết án tù
+người hầu
+hộp sọ
+khe
+bức tượng
+đầu hàng
+thanh thiếu niên
+dịu dàng
+kỹ lưỡng
+phương pháp điều trị
+đã tweet
+chân không
+các biến thể
+được thừa nhận
+những tiến bộ
+
+các cáo buộc
+được dự đoán trước
+phê duyệt
+kiến trúc sư
+lưu vực
+có lợi
+
+chăn nuôi
+cô dâu
+nụ
+quản gia
+
+
+gà con
+cola
+có thể so sánh
+nhà thầu
+
+đường kính
+
+
+bãi rác
+bộ đôi
+động lực học
+được tăng cường
+bài luận
+
+
+nàng tiên
+những người cha
+tập trung vào
+gấp
+kẻ quái dị
+cờ bạc
+nhẹ nhàng
+
+trung tâm kết nối
+không thể tránh khỏi
+đang điều tra
+
+
+
+
+được lót
+
+các lãnh chúa
+công lao
+vi mô
+
+bị ám ảnh
+
+
+mục sư
+
+
+
+
+dự đoán
+trình bày
+các tổng thống
+cấp bách
+bản in
+cấp tỉnh
+
+kẻ nổi loạn
+sửa chữa lớn
+
+run rẩy
+các xã hội
+đã giải
+đóng vai chính
+cuộc đấu tranh
+tinh tế
+khẩu vị
+
+phí cầu đường
+bị xé
+bi thảm
+được biến đổi
+
+biến thể
+
+lan truyền
+
+mặc
+góa phụ
+các bà vợ
+quản trị viên
+
+đồng minh
+
+đang trả lời
+
+
+
+đã tránh
+đang tránh
+giỏ
+râu
+bộ não
+khả năng chứa
+
+các tù trưởng
+đã bình luận
+điện toán
+
+
+hệ quả
+màn hình hiển thị
+khí thải
+có đạo đức
+sự xuất sắc
+
+
+
+đã chộp lấy
+
+
+cú đá
+
+
+ma trận
+đo lường
+
+xe máy
+toàn quốc
+một cách đẹp đẽ
+đề cử
+
+
+quang học
+
+nhỏ nhen
+
+được bảo tồn
+chương trình truyền hình
+viễn cảnh
+các nhà xuất bản
+
+lượng tử
+quân nổi dậy
+đã công nhận
+cây sậy
+triều đại
+đang phản hồi
+được giữ lại
+
+
+quét
+làm sợ
+các lĩnh vực
+quần short
+
+chuyên biệt
+bài nộp
+
+di chúc
+ngón chân
+
+to lớn
+được coi trọng
+
+chỗ ở
+
+được cho là
+xe cứu thương
+cam đoan
+lá phiếu
+
+nghĩa trang
+các phòng
+một điếu thuốc
+nhỏ gọn
+
+
+làm mát
+các góc
+thâm hụt
+bản demo
+cuộc biểu tình
+được phát hiện
+được quyên góp
+công phu
+trưởng lão
+gặp phải
+
+sợi
+được quay phim
+tạp hóa
+có hướng dẫn
+
+nửa đường
+hạnh phúc hơn
+gót giày
+thân tàu
+một cách độc lập
+
+đã khăng khăng
+chuyên sâu
+
+thân mật
+đồ giặt
+
+võ thuật
+Nigeria
+đông bắc
+
+đóng gói
+
+về mặt chính trị
+
+
+
+rõ rệt
+truy tố
+
+mạch
+
+phẩm chất
+các nữ hoàng
+
+
+
+
+đã xé
+
+
+chuỗi
+chuyển đổi qua lại
+
+
+lòng khoan dung
+khách du lịch
+theo truyền thống
+đã đi du lịch
+món ăn vặt
+không vui
+
+đầy đủ
+
+lời xin lỗi
+được cho là của
+van xin
+cảm giác thuộc về
+đã đặt chỗ
+
+
+đồng thau
+tiếng vo ve
+mùa màng
+
+
+được chẩn đoán
+dầu diesel
+kích thước
+nhúng
+đáng lo
+dấu chấm
+
+
+bị loại
+đặc biệt xuất sắc
+nộp hồ sơ
+đã chạy trốn
+nói thẳng ra
+
+
+lòng căm thù
+
+
+xét theo
+
+
+bệ hạ
+phép đo
+số đo
+trung vị
+thời trung cổ
+tính di động
+các vụ giết người
+
+lò nướng
+thuốc viên
+các hành tinh
+tiền thu được
+
+
+chuột cống
+nghỉ hưu
+nhịp điệu
+man rợ
+
+đã lắc
+
+anh chị em
+một ngày nào đó
+tinh vi
+thư rác
+
+tư thế
+tĩnh
+
+phẫu thuật
+
+thủy triều
+những chuyến đi
+
+sự nóng lên
+
+
+sự rút quân
+nhỏ tuổi nhất
+lão hóa
+hãng bay
+các lựa chọn thay thế
+
+kiểm toán
+đích thực
+
+tóc vàng
+những cú đánh
+bọ
+vụ bố ráp
+khoảng trống
+đoạn clip
+cổ áo
+
+đã đếm
+rùng rợn
+đã ly hôn
+hiến tặng
+
+
+tiếng vọng
+
+về mặt cảm xúc
+
+đang trải qua
+kéo dài thêm
+hương vị
+các tầng
+
+sự thiếu hiểu biết
+
+
+gây ra bởi
+truyền cảm hứng
+trung cấp
+phát minh
+
+
+trong khi đó
+
+
+
+
+đối lập
+
+các bác sĩ
+đường ống
+đã trồng
+định giá
+đặt câu hỏi
+
+được gia hạn
+đã từ chức
+
+bản phác thảo
+có mùi
+sự hằn học
+nhà tài trợ
+
+dây đàn
+
+các ngành nghề
+biến đổi
+đã chứng kiến
+nơi làm việc
+
+
+
+nhà phân tích
+tiếng Ả Rập
+bắc cực
+kiến tạo
+bị cháy
+
+
+giải vô địch
+nhà nguyện
+
+
+thùng chứa
+cao bồi
+bị nghiền nát
+
+khác nhau
+chiều
+bầu
+được nâng cao
+bản chất
+
+lông thú
+thu hoạch
+
+
+
+nhất quyết
+đồ bỏ đi
+thận
+sảnh
+
+khoáng chất
+
+
+điều hướng
+đoạn văn
+bán đảo
+viên thuốc
+có lãi
+các tỉnh
+
+tia
+một cách hợp lý
+từ chối
+phần còn lại
+
+
+bị tịch thu
+tình cảm
+
+đã vận chuyển
+tất
+
+
+nhờ đó
+ngưỡng
+lốp xe
+bộ tộc
+các bộ lạc
+cốp xe
+sự không chắc chắn
+ma cà rồng
+
+
+
+theo đó
+
+vòm
+
+
+trục
+huy hiệu
+
+
+
+
+hãng vận tải
+
+đã dọn sạch
+độ phức tạp
+khó hiểu
+tham vấn
+
+sự tiện lợi
+cố ý
+
+từ điển
+phẩm giá
+chiều không gian
+lặn
+cái tôi
+sự nhiệt tình
+các môi trường
+phương trình
+chiết xuất
+mục yêu thích
+phà
+chảy
+tủ lạnh
+đang hoạt động
+đồng hồ đo
+sinh viên tốt nghiệp
+ruột
+người nắm giữ
+hệ tư tưởng
+những kẻ ngốc
+sự hòa nhập
+
+côn trùng
+người hướng dẫn
+sự cô lập
+thủ môn
+cừu non
+kẻ nói dối
+
+biệt thự lớn
+thủy ngân
+cụ thể là
+dây thần kinh
+các quan sát
+đặt hàng
+con đường
+bạn đồng lứa
+đang chờ xử lý
+bạch kim
+
+được khen ngợi
+
+xác suất
+bị chất vấn
+từ chối làm
+đơn từ chức
+người cưỡi
+nghi lễ
+kệ
+tiền cược
+món khai vị
+dính
+đăng ký theo dõi
+bề mặt
+
+làm mệt
+tháp
+chuyển khoản
+
+điện áp
+
+chiều rộng
+cố vấn
+nhôm
+
+
+
+tiền bảo lãnh
+
+đã thuộc về
+
+hươu đực
+được đặc trưng
+nền văn minh
+nhà thầu phụ
+
+đại lý bán
+
+hang
+
+sự thất vọng
+
+bước vào
+
+
+
+
+
+chèn
+rượu mạnh
+mát-xa
+đã ghép
+làm hỏng
+nhạc công
+đặc biệt là
+dàn nhạc
+bưu kiện
+miếng đệm
+đã tham gia
+
+
+các linh mục
+
+
+
+vòng loại
+lập luận logic
+
+
+tin đồn
+chèo thuyền
+cá hồi
+
+
+
+ca làm việc
+nhỏ nhất
+đặc biệt dành riêng
+
+sự cảm thông
+các thiếu niên
+
+gỗ xây dựng
+các tweet
+mặt tốt
+thúc giục
+
+
+tự nguyện
+lúa mì
+roi
+
+cổ tay
+bị ngược đãi
+cấp tính
+đô đốc
+cư xử
+
+cằm
+
+
+
+
+đã liên hệ
+nhà tranh
+cuộc đảo chính
+bị chỉ trích
+
+giảm đi
+
+ác quỷ
+
+công bố
+xử lý rác
+đặc trưng
+được ghi chép
+khoản quyên góp
+bị kéo lê
+máy bay không người lái
+cuộc chạm trán
+
+các doanh nghiệp
+hộ tống
+
+kiên quyết
+bột mì
+
+cổ phần nắm giữ
+
+gián tiếp
+truyền cảm hứng cho
+
+lâm thời
+được phỏng vấn
+vui lòng
+
+bị rò rỉ
+người dân địa phương
+xổ số
+
+trừ
+lưu ý
+nội tạng
+ổ cắm
+cửa hàng bán lẻ
+tham số
+lời cam kết
+người biểu tình
+chứng tỏ
+sự công khai
+
+chó con
+toang rồi
+sắc thái
+silic
+lát
+chính tả
+người đăng ký
+
+người sống sót duy nhất
+điện báo
+vắc-xin
+đĩa than
+đã ước
+kỳ quan
+
+chi nhánh
+tị nạn
+bị cong
+
+
+cụm
+đã phàn nàn
+
+tính nhất quán
+xi lanh
+vũ công
+điếc
+nợ nần
+sự phủ nhận
+bến tàu
+hiển nhiên
+
+cuộc thám hiểm
+bày tỏ
+kéo dài đến
+tạo điều kiện
+
+kỳ tích
+hóa thạch
+sự thành lập
+hàng hóa vận chuyển
+
+hướng dẫn viên
+sự trung thực
+không phù hợp
+trẻ sơ sinh
+đã khởi xướng
+tiêm
+
+sự xúc phạm
+sự can thiệp
+
+
+sự yêu thích
+
+Địa Trung Hải
+gọn gàng
+
+
+bù đắp
+sự hoàn hảo
+lợn
+cướp biển
+áp phích quảng cáo
+
+cầu nguyện
+tàu thăm dò
+bị cấm
+
+
+hàng quý
+công thức nấu ăn
+
+phục hồi chức năng
+chịu đựng được
+người lái
+tên lửa đẩy
+con lăn
+đi thuyền buồm
+
+
+lẻn
+
+đau nhức
+suy đoán
+dốc
+rơm
+người kế nhiệm
+nhắm mục tiêu
+
+vectơ
+những vi phạm
+cân nặng
+
+độc ác
+âm thanh học
+tổ tiên
+
+nguyên tử
+hạt đậu
+cục u
+nút bấm
+
+
+được biên soạn
+biến chứng
+
+dây
+đông đúc
+các cuộc tranh luận
+bị cáo
+sự chậm trễ
+dày đặc
+một cách tuyệt vọng
+học thuyết
+vạch trần
+về mặt tài chính
+buổi diễn
+bến cảng
+mối nguy
+hydro
+ngụ ý
+nguyên vẹn
+lượng hấp thụ
+không liên quan
+hàm
+mèo con
+bãi cỏ
+
+
+nhầm lẫn
+hình bầu dục
+lòng thương hại
+ao
+người khuân vác
+
+nhà tiên tri
+đã nhớ lại
+
+trưng cầu dân ý
+
+được quy định
+làm tròn
+vội vã
+làm hài lòng
+cái cân
+theo mùa
+phân đoạn
+
+bị dịch chuyển
+đang dịch chuyển
+sáng chói
+xoay tròn
+bước đi
+
+những cái chạm
+thị trấn nhỏ
+đã đi xa
+xoắn
+tác phẩm viết
+hổ phách
+mắt cá chân
+tự kỷ
+người độc thân nam
+quả mọng
+hàng tỷ
+
+bắt nạt
+chủ nghĩa tư bản
+sự thận trọng
+chứng nhận
+đặc trưng của
+
+tương thích
+các buổi hòa nhạc
+bị lên án
+cấu hình
+
+lập luận thuyết phục
+được ghép nối
+sự tò mò
+niềm vui thích
+
+
+
+lũ lụt
+
+nền móng
+biên cương
+
+nắm bắt
+tiện dụng
+
+bao trùm
+
+hôn nhau
+làn đường
+
+sự điên rồ
+
+đáng nhớ
+sáp nhập
+dân tộc thiểu số
+
+tổ chức sự kiện
+biểu diễn
+
+
+được định giá
+
+
+
+từ chức
+
+vụ cướp
+chà xát
+những người chạy
+rải rác
+trinh sát
+bị lục soát
+
+la lối
+cái tát
+bít tết
+sự kế vị
+
+sự nghi ngờ
+
+
+
+kỹ càng
+học phí
+khối u
+các biến số
+khác nhau tùy
+bán buôn
+
+
+
+
+pháo binh
+được lắp ráp
+
+ong
+lên tàu
+bị làm phiền
+vải canvas
+hẻm núi
+má
+hình tròn
+tuần hoàn
+sự trùng hợp
+diễn viên hài
+các lệnh
+được ủy thác
+tập trung cao
+lương tâm
+thùng giữ lạnh
+
+cà ri
+đã qua đời
+sự cống hiến
+
+giam giữ
+
+thuê mướn
+thi hành
+rõ ràng minh bạch
+một cách rõ ràng
+có mắt
+cúm
+cấm kỵ
+phân số
+bộ binh
+không thể thiếu
+
+bị đánh giá
+bị bắt cóc
+bài giảng
+
+liên kết với
+
+đá cẩm thạch
+
+tan chảy
+
+ứng cử viên được đề cử
+lời thề
+
+bao bì
+những người yêu nước
+tên cướp biển
+địa cực
+
+xem trước
+đã qua xử lý
+
+câu đố
+tái thiết
+
+sự mặc khải
+học giả uyên bác
+
+
+váy ngắn
+về mặt xã hội
+
+gai
+khuấy
+nhồi
+đáng kể về
+ngoại ô
+
+
+chạm bóng ghi điểm
+
+chuyến đi bộ dài
+khó nhằn
+chiến thắng vẻ vang
+đồ lót
+khả thi
+eo
+được chào đón
+sự hóm hỉnh
+xác tàu
+phụ kiện
+người ủng hộ mạnh mẽ
+
+các cuộc hẹn
+
+ba lê
+món hời
+nhị phân
+hỗn hợp pha
+blog
+phanh
+doanh nhân
+xe taxi
+lòng trắc ẩn
+đã sửa
+sự sửa chữa
+anh chị em họ
+
+
+
+kho bãi
+sự đau khổ
+
+
+một cách ngoạn mục
+mấy anh
+thanh lịch
+thang máy
+
+lời bào chữa
+
+sứ giả báo tin
+
+rỗng
+quê hương
+
+trên trường quốc tế
+đã hôn
+dở tệ
+cấp phép
+
+tủ khóa
+đất liền
+đánh dấu
+người đưa tin
+
+
+bút chì
+
+
+
+lời khẩn cầu
+trừng trị
+ví nữ
+tiền vệ
+
+tu từ học
+
+
+sự cứu rỗi
+lệnh trừng phạt
+thế tục
+độ nhạy cảm
+có chủ quyền
+thông số kỹ thuật
+
+vợ hoặc chồng
+giám sát viên
+tổng hợp
+dạy học
+
+được theo dõi
+thương nhân
+giống cây
+
+vùng hoang dã
+
+cố vấn chuyên môn
+tổng thể
+giải phẫu học
+
+ứng viên
+ô tô
+xi măng
+cờ vua
+
+
+
+
+
+được trang trí
+đại biểu
+mơ mộng
+
+giá vé
+kiểu cũ
+máy phát điện
+đoán
+kẹo cao su
+
+
+thần tượng
+ảo ảnh
+không chính xác
+ngã ba
+ngọn giáo
+cú nhảy
+định vị
+ổ khóa
+
+quần chúng
+mô hình hóa
+động cơ phạm tội
+
+kết nối mạng lưới
+mới hơn
+
+tối ưu
+
+giấy phép hoạt động
+bật ra
+bưu chính
+những dự đoán
+
+
+công tố viên
+cuộc nổi loạn
+người nhận
+ghi nhớ
+được giải cứu
+vững chắc
+cổ đông
+
+mô phỏng
+tỉnh táo không say
+gia vị
+vắt
+những cơn bão
+sự giám sát
+
+bị cuốn đi
+địa hình
+kinh hãi
+theo chủ đề
+
+vui mừng khôn xiết
+khăn tắm
+bộ ba
+
+bất tỉnh
+
+đức tính
+mong ước
+lực lượng lao động
+mẫu đất
+
+
+tro tàn
+ô tô công nghiệp
+
+van nài
+bó
+
+thương vong
+bắt được
+các ủy ban
+sự kết hợp
+tốn kém
+bò cái
+tiếng khóc
+chu trình
+tối hơn
+sự đi xuống
+màn hình nền
+quay số
+thư mục
+
+thảo luận về
+những lúc sa sút
+
+loại trừ
+tận hưởng
+gừng
+
+sự dừng lại
+chẩn đoán hình ảnh
+ngầm hiểu
+gây ấn tượng
+sự bất lực
+
+vụ kiện tụng
+người cố vấn
+hàng hóa buôn bán
+khoáng sản
+
+
+
+chiếm đóng
+
+chi phí chung
+họa sĩ
+súng lục
+máy in
+dễ bị
+kẻ cướp
+
+suy ngẫm
+trung đoàn
+đoàn tụ
+thánh địa
+quỷ satan
+biển cả
+
+cảm biến
+vỏ sò
+cuộc vây hãm
+tay áo
+
+nhạc phim
+
+cột sống
+
+
+
+nhiệm kỳ
+kết cấu
+thủ quỹ
+tam giác
+không rõ ràng
+
+
+
+
+
+làm bánh
+đẹp đẽ
+thuộc kinh thánh
+la ó
+
+
+có năng lực
+
+
+sếu
+phái đoàn
+nhân khẩu học
+
+người hiến tặng
+dễ nhất
+
+
+đã ghi danh
+ghi danh
+vượt quá
+ngoại trừ
+
+
+lòng biết ơn
+
+
+minh họa
+
+
+được diễn giải
+
+
+độ dài
+phòng chờ
+bản thảo
+lính thủy đánh bộ
+bạc hà
+
+dàn ý
+tác phẩm
+các giáo sư
+nhanh hơn
+
+độ tin cậy
+
+nhà bán lẻ
+xem xét
+đường băng
+tác phẩm điêu khắc
+giác quan
+bộ dò
+trưng bày
+hun khói
+công ty con
+thần học
+đứng đầu
+
+dưới nước
+đã tải lên
+vận tốc
+
+sáp
+yeah
+trách nhiệm giải trình
+người nghiện rượu
+kinh ngạc
+tham vọng
+
+
+
+lô
+
+
+
+
+nhấp chuột
+nhà sưu tập
+
+
+
+điều phối viên
+gây hại
+Đan Mạch
+
+soạn thảo
+
+
+nữ tính
+súng ống
+đài phun nước
+diệt chủng
+cái liếc
+ánh sáng rực
+cỏ khô
+
+tiếng Do Thái
+
+nhân đạo
+miễn dịch
+thực hiện
+thừa kế
+
+được dán nhãn
+giải phóng
+
+cô độc
+thảm sát
+dân tộc chủ nghĩa
+
+sự cần thiết
+biệt danh
+người quan sát
+ngoài khơi
+
+
+đã đỗ
+dán
+người tiên phong
+quảng trường
+được kê đơn
+
+thịnh vượng
+tiêu khiển
+
+
+tái tạo
+
+bao tải
+
+thiếu hụt
+
+thông minh hơn
+nụ cười
+quả cầu
+
+
+
+
+được hát
+
+
+
+
+một phần ba
+
+
+bằng lời
+bị vi phạm
+giọng hát
+len
+chịu trách nhiệm
+vận động
+sự hung hăng
+được phân tích
+
+có thể nói
+
+
+điểm tham quan
+bóng bay
+
+
+bị đổ lỗi
+
+lữ đoàn
+chôn cất
+bị hủy
+hồng y
+
+sâm panh
+
+crôm
+sự rõ ràng
+
+chất tẩy rửa
+
+
+
+
+
+
+chỉ đạo
+quyền quyết định
+mương
+mái vòm
+hạn hán
+
+bị vứt bỏ
+độ nâng
+
+lòng kính trọng
+được khám phá
+
+lớp hoàn thiện
+đóng khung
+cử chỉ
+nhà sử học
+nằm ngang
+lòng hiếu khách
+con tin
+nóng nhất
+riêng lẻ
+
+
+
+
+biết chữ
+
+người di cư
+gây hiểu lầm
+độ ẩm
+tỷ lệ tử vong
+
+nỗi ám ảnh
+
+
+đậu phộng
+dai dẳng
+
+dầu mỏ
+dược phẩm
+giá đỡ
+xây dựng lại
+bản ghi âm
+sự từ chối
+hồ chứa
+
+phế liệu
+
+
+người chăn cừu
+tàu con thoi
+
+nghe như
+
+ánh đèn sân khấu
+bị đâm
+nghiêm khắc
+cứng
+tiền đạo
+bị kiện
+khoản tiền
+tuyên thệ
+cà chua
+buôn bán người
+minh bạch
+chúa ba ngôi
+người thất nghiệp
+
+mở khóa
+hầm
+
+được truy cập
+bất lợi
+
+cựu sinh viên
+một lúc
+
+
+người môi giới
+trình duyệt
+chôn
+
+
+cá tuyết
+điều hòa
+
+ký hợp đồng
+
+
+
+thú con
+mối nguy hiểm
+
+
+
+tăng gấp đôi
+đánh đôi
+các nền kinh tế
+
+bị loại trừ
+
+
+nắm đấm
+
+có năng khiếu
+tấn công mạng
+
+người thừa kế
+được làm nổi bật
+
+sự giam cầm
+Indonesia
+
+
+vụ phóng
+nghiêng người
+chịu trách nhiệm pháp lý
+
+
+mô-đun
+viện bảo tàng
+nhà trẻ
+
+
+bệnh dịch
+
+
+
+
+
+cuộc đột kích
+
+
+mạnh mẽ
+vòi sen
+chân thành
+hát
+tình đoàn kết
+đặc sản
+siêu nhiên
+
+
+lăng mộ
+lưu diễn
+
+
+tỉa
+cái ô
+
+chuyến đi biển
+lợi suất
+tu viện
+
+
+bài tập
+tệp đính kèm
+nam tước
+bla bla
+
+chạm khắc
+dừa
+phạm
+gồm có
+hành lang
+uy tín
+được ghi nhận
+một cách phê phán
+
+điền trang
+bộ lọc
+
+hình học
+ma quỷ
+
+ông bà
+
+tiêu đề trang
+đường cao tốc
+
+
+
+
+điều tra viên
+vị thành niên
+
+
+đòn bẩy
+lớp lót
+
+lập bản đồ
+
+hệ mét
+dân quân
+đặt tên
+
+
+cái mở
+choáng ngợp
+người biểu diễn
+
+cực
+
+
+sự gần gũi
+bằng cấp
+trình độ
+kiểm lâm
+kết xuất
+
+
+bị cướp
+nỗi buồn
+
+chọn lọc
+
+chủ nghĩa xã hội
+
+kéo căng
+mút
+người thuê nhà
+sân thượng
+
+
+
+
+xác minh
+còi
+
+
+ngược đãi
+
+sự thèm ăn
+sân sau
+
+bảng quảng cáo
+kẻ bắt nạt
+dây cáp
+
+
+
+
+vụ tai nạn
+
+
+hòa tan
+phân biệt
+
+nhà kinh tế học
+được tán thành
+người châu Âu
+
+
+trán
+người nước ngoài
+mồ mả
+bị ma ám
+
+hình minh họa
+có khuynh hướng
+không chính thức
+
+cho vay
+bút đánh dấu
+đầm lầy
+thống chế
+sự trưởng thành
+lân cận
+
+
+được phác thảo
+nuôi dạy con
+đỉnh núi
+
+sự chuẩn bị
+có vấn đề
+
+bộ xử lý
+
+dân chuyên nghiệp
+
+tâm thần
+điều tiết
+thời Phục Hưng
+bãi bỏ
+
+thịt quay
+câu chuyện dài
+tiệm làm đẹp
+
+
+natri
+thặng dư
+nuốt
+có hệ thống
+
+được truyền
+
+không biết
+
+
+không ổn định
+bé tí
+u hu
+khóa kéo
+cơ bụng
+sự phong phú
+
+cổ
+quyền tự chủ
+tín đồ Báp-tít
+thuộc hành vi
+làn gió nhẹ
+lễ hội hóa trang
+
+nghị sĩ
+
+
+mối tương quan
+
+thánh giá
+rèm
+
+
+
+
+bột nhào
+
+có nguy cơ tuyệt chủng
+phong bì
+được trưng bày
+tình bằng hữu
+
+mong manh
+rìa
+
+
+đá granit
+rau xanh
+sổ tay
+cứng cáp
+
+hiểu biết sâu sắc
+bản năng
+mời gọi
+sự phán xét
+ngành tư pháp
+
+
+
+
+sôi nổi
+hậu cần
+hạ thấp
+người hầu gái
+bố trí nhân sự
+cây phong
+tư duy
+tình nhân
+
+
+
+phàm nhân
+gia tăng
+dầu
+tác chiến
+
+miếng vá
+đón
+
+
+danh giá
+
+
+bán kính
+chạy tiếp sức
+giàn khoan
+trỗi dậy
+
+
+đã mỉm cười
+
+
+chủ quyền
+
+pha nguy hiểm
+bị đặt vào
+bị hút
+
+lướt sóng
+mang tính biểu tượng
+đồng bộ
+người nộp thuế
+bị cám dỗ
+lực đẩy
+
+tạ
+xe lăn
+
+
+
+
+đã phát sóng
+trợ cấp
+
+tùy tiện
+tự trị
+lấy trung bình
+mồi
+
+
+
+áo ngực
+tình huynh đệ
+Phật giáo
+thợ xây
+bánh ngọt
+
+
+kiểm duyệt
+làm rõ
+đã leo
+tuyển tập
+nhà soạn nhạc
+gồm
+cấu thành
+thư từ
+
+các bị cáo
+đáng mong muốn
+tàn khốc
+
+ấn bản
+được dựng lên
+
+thuận lợi
+
+khuyết điểm
+
+được giải thoát
+phòng trưng bày
+xăng
+
+được cai trị
+thuộc chính phủ
+cháu trai
+
+
+nặng hơn
+
+chưa hoàn chỉnh
+đưa vào
+bị gián đoạn
+dài dòng
+tiền thuế
+thao túng
+
+chế giễu
+thị trường ngách
+ít người biết
+hiên nhà
+được miêu tả
+bị ám
+
+
+
+vành
+
+thứ hai là
+
+
+thuộc cột sống
+xoắn ốc
+khạc nhổ
+tiếng té nước
+
+
+trị liệu
+sợi chỉ
+kịp thời
+
+sinh viên đại học
+
+urani
+thốt ra
+tiếng Việt
+dây điện
+
+
+khí quyển
+đánh bóng
+dấu ngoặc
+có thương hiệu
+tim mạch
+người Công giáo
+
+
+
+đâm sầm
+ánh sáng ban ngày
+
+
+
+sự bóc lột
+hợp đồng tương lai
+
+di truyền học
+ngỗng
+bị cấm túc
+
+gót chân
+túp lều
+
+được hướng dẫn
+
+Malaysia
+biên lợi nhuận
+tấm thảm
+
+trên toàn quốc
+giải Nobel
+sự phẫn nộ
+
+cơn đau
+
+
+các nhà thơ
+ngộ độc
+
+những cơn mưa
+đang hồi phục
+sự đổi mới
+
+
+người cai trị
+tiếng hét
+
+cảnh đẹp
+trượt băng
+
+đập vỡ
+tràn
+đều đặn
+bị lột
+nhà cung ứng
+thiên nga
+công tắc
+
+
+làm chứng
+
+các giải đấu
+du khách
+tội phản quốc
+người được ủy thác
+nước tiểu
+vani
+cân
+Afghanistan
+
+
+được phân bổ
+
+tràng pháo tay
+hói
+
+bước đột phá
+tổ chức từ thiện
+hoan hô
+
+tổ hợp
+
+
+
+truyền đạt
+bài phê bình
+
+cong
+đang giảm
+đáng buồn
+
+
+vi sai
+diễn ngôn
+
+người quyên góp
+đã tải về
+về mặt kinh tế
+làm vui
+được thẩm định
+
+
+bảo lãnh
+độ ẩm không khí
+sự hài hước
+
+
+chỉ báo
+vốn có
+vào nội địa
+hiệp
+sự vô tội
+
+hòn đảo
+sự biện minh
+
+
+
+
+
+nhà truyền giáo
+chủ nghĩa dân tộc
+hư
+
+khét tiếng
+vâng lời
+thuộc tổ chức
+bộ quần áo
+
+
+
+Ba Tư
+
+các nhiếp ảnh gia
+
+nổ lốp bốp
+
+nguyên mẫu
+bí ngô
+
+bị đấm
+đường dốc
+lò phản ứng
+rạn san hô
+tinh chế
+sảng khoái
+sự khước từ
+được gia cố
+phương thuốc
+cây xô thơm
+cạo râu
+
+đơn giản hơn
+đang chìm
+
+đã sắp xếp
+được dàn dựng
+
+
+thẳng thắn
+điểm mạnh
+chịu khổ
+siêu sao
+viễn thông
+kẻ trộm
+
+khăn giấy
+trẻ mới biết đi
+được tận dụng
+hung ác
+
+trọn vẹn
+phóng to
+
+được hạch toán
+nghiện ngập
+sự điều chỉnh
+tổng giám mục
+kiến thức cơ bản
+
+thư mục tham khảo
+
+canxi
+
+bình quân đầu người
+sự chắc chắn
+
+
+
+
+
+quảng cáo truyền hình
+
+
+được cấu thành
+bị giam hãm
+giáo đoàn
+
+tọa độ
+khối lập phương
+
+trang trí
+sắc lệnh
+các định nghĩa
+có chủ ý
+
+cổ tức
+lê bước
+trôi dạt
+thuốc nhuộm
+nhà giáo dục
+
+
+tiến hóa
+hiện vật trưng bày
+
+nghiên cứu sinh
+mảnh vỡ
+
+địa chất
+toàn cầu
+gam
+đạo sư
+bị hack
+
+tiếng Hindi
+các nhà sử học
+
+không đầy đủ
+vô cực
+
+khớp
+ki-lô-mét
+
+ren
+
+
+thiếu nữ
+diễu hành
+chợ
+màng
+nghịch ngợm
+bằng kim loại
+phương pháp luận
+
+
+kẻ sát nhân
+giấc ngủ ngắn
+niken
+
+được đánh số
+lễ vật
+bị bỏ qua
+
+
+
+được đổ
+đã luyện tập
+người tiền nhiệm
+tiền đề
+
+lượng mưa
+
+
+đã dựa vào
+biện pháp khắc phục
+phát lại
+bản sửa đổi
+mùi hương
+đá phiến
+kích thích
+
+có cấu trúc
+sự tăng vọt
+được gắn thẻ
+
+băng
+
+đã làm chứng
+
+
+
+câu thơ
+từ vựng
+sự sẵn lòng
+nhiều cây cối
+
+đi cùng
+hiệp định
+sự thăng tiến
+
+cung thủ
+sự đảm bảo
+thợ cắt tóc
+tiểu đoàn
+đấu thầu
+tẩy chay
+
+
+Bulgaria
+thợ mộc
+đã ngừng
+
+
+
+ẩm thực
+bị giam giữ
+điôxít
+
+lồng tiếng
+voi
+sự thích thú
+ống xả
+hết hạn
+hàng công
+
+gây quỹ
+cô gái
+cái nhìn thoáng qua
+lành mạnh hơn
+tự làm
+truyền nhiễm
+
+bất công
+thắc mắc
+
+
+phần mở đầu
+
+nhóm lửa
+nắp
+trang viên
+kiệt tác
+bản ghi nhớ
+
+người kể chuyện
+
+béo phì
+
+trồng cây
+ngựa con
+
+
+
+kéo dài lâu
+Tin Lành
+bơm
+
+được tuyển mộ
+sự phụ thuộc
+
+đang dựa vào
+hô hấp
+sự giữ lại
+được thưởng
+ruy băng
+bạn cùng phòng
+thối rữa
+
+lịch trình
+đang lựa chọn
+súng săn
+
+cáu kỉnh
+ghế sofa
+
+
+tàu ngầm
+vùng ngoại ô
+
+thông cảm
+đánh thuế
+tính khí
+trải qua
+sao Kim
+đã cân
+
+
+
+thẳng hàng
+
+tập bản đồ
+sự kính sợ
+
+cấm
+
+người xây dựng
+lon
+kỵ binh
+quan tài
+người sưu tập
+chủ nghĩa cộng sản
+nhạc trưởng
+đối đầu
+
+
+mang tính trang trí
+dứt khoát
+được tiết lộ
+di dời
+bị quấy rầy
+
+
+phát triển dần
+
+
+phông chữ
+bơi tự do
+keo
+nhiều lông
+
+
+quyền thừa kế
+
+mỉa mai
+đã thiếu
+
+đang tan chảy
+nhắn tin
+lò vi sóng
+
+
+aoxơ
+gọt vỏ
+
+
+dã ngoại
+
+người hành nghề
+
+thiên ý
+nhà ngoại cảm
+nhà tâm lý học
+con rối
+sinh sản
+
+
+
+sắp nghỉ hưu
+được lấy lại
+xương sườn
+
+sự kình địch
+tiền bản quyền
+xúc xích
+chiếm giữ
+
+vết đốt
+
+may mắn thay
+
+dấu tích
+được truy vết
+quỹ tín thác
+bài hướng dẫn
+thứ hai mươi
+
+
+
+lỗ thông hơi
+vùng lân cận
+lang thang
+
+sự ấm áp
+
+rượu vang
+có dây
+sửa đổi bổ sung
+các phân tích
+các đánh giá
+
+lý lịch
+vết cắn
+
+tiền thưởng
+được nhân giống
+Đức Phật
+bản tin
+tư bản
+
+
+bạn đồng hành
+
+cảnh sát viên
+
+được phối hợp
+đã sao chép
+
+kiềm chế
+các điệu nhảy
+
+
+
+
+
+
+
+
+được thi hành
+
+phát xít
+lông vũ
+đồ đạc cố định
+bị ngập
+đầy đặn hơn
+đánh bạc
+
+các cháu
+
+vô hại
+phiên điều trần
+
+đã giấu
+
+Hungary
+vệ sinh
+
+bị bỏ tù
+không nhất quán
+mẫu giáo
+ầm ĩ
+sự bỏ bê
+
+người phạm tội
+áp bức
+yêu nước
+trong ảnh
+người ném bóng
+sân chơi
+có dân cư
+đặt ra
+được định vị
+thành kiến
+
+quản chế
+phép chiếu
+xúc tiến
+được bơm
+
+thụ thể
+sự kết xuất
+sự sinh sản
+
+tôm
+điểm tương đồng
+
+sườn dốc
+được đánh vần
+người phát ngôn
+bị vấy bẩn
+quầy hàng
+chết đói
+dây đeo
+chủ quan
+bao quanh
+môi trường xung quanh
+quét sạch
+đung đưa
+
+gây chấn thương
+nghìn tỷ
+thổ dân
+giới học thuật
+
+sự căn chỉnh
+
+được sửa đổi
+bộ máy
+
+ban công
+chủ ngân hàng
+thuộc thân thể
+bộ đệm
+thái nhỏ
+mang tính hợp tác
+
+
+bị xâm phạm
+mang tính xây dựng
+
+vũ trụ
+tinh thể
+
+
+đã ra đi
+chiều sâu
+thuộc phát triển
+
+
+ngăn kéo
+
+sinh thái
+
+
+được miễn
+phơi bày
+khả năng sinh sản
+tiền phạt
+
+bọt
+gấp lại
+
+nhà kính
+nghe thấy
+thứ bậc
+
+bản sắc
+các cài đặt
+không hợp lệ
+ngọc bích
+
+
+
+
+
+sự trao đổi chất
+bị bỏ bê
+đã đàm phán
+đang đàm phán
+cuộc đàm phán
+các nút
+vết khía
+
+hành tây
+ghép đôi
+thuộc cha mẹ
+nhại
+tạm tha
+
+
+tiền lệ
+
+dạ hội
+khuyến mãi
+trăn
+đáng ngờ
+
+dựng hình
+người trả lời
+
+thủy thủ
+đã hét lên
+trang trình chiếu
+chỉ rõ
+tách
+áo len
+khách thuê
+những căng thẳng
+bị tra tấn
+lực kéo
+máy kéo
+cá hồi suối
+
+không mong muốn
+
+
+
+
+dồi dào
+người châu Phi
+đại số
+ăng-ten
+quy cho
+buổi thử giọng
+các chủ ngân hàng
+
+xây dựng thương hiệu
+
+
+
+tán gẫu
+
+đã chỉ huy
+
+
+mang tính so sánh
+bổ trợ
+chinh phục
+cuộc chinh phạt
+
+tính liên tục
+
+đáng tin
+sâu nhất
+khiếm khuyết
+được khắc họa
+định đoạt
+chữ số
+khủng long
+tiêu vong
+thoát nước
+
+đang tiến hóa
+phát nổ
+sự công bằng
+trọng tội
+
+đá lửa
+hoa văn hoa
+được đáp ứng
+
+chộp lấy
+gan dạ
+sợi tóc
+trao
+các ông chồng
+thuộc hệ tư tưởng
+đương nhiệm
+người trong cuộc
+không đủ
+khoảng thời gian
+thạch
+bắt cóc
+
+thấu kính
+liếm
+nghĩa đen
+
+thuộc mẹ
+thuốc men
+hồi ký
+sự sửa đổi
+nấm mốc
+đóng đinh
+kế cận
+có nghĩa vụ
+các quan sát viên
+
+
+gói tin
+
+
+
+quả đào
+
+
+
+
+
+lệnh cấm
+đạo cụ
+
+
+cơ quan đăng ký
+xoa dịu
+
+đã sửa chữa
+
+
+
+
+kinh thánh
+
+
+
+sự đơn giản
+
+
+mẫu vật
+âm thanh nổi
+thực phẩm bổ sung
+bản giao hưởng
+sách giáo khoa
+
+
+
+thảm thực vật
+tĩnh mạch
+nhung
+người bán hàng
+
+niềm nở
+cá voi
+thây ma
+
+tuyển sinh
+vui nhộn
+
+kìa
+bị phản bội
+
+tỷ phú
+người viết blog
+
+sự hủy bỏ
+
+chất xúc tác
+cây tuyết tùng
+
+nồng độ
+
+
+xác chết
+đồ trang trí
+
+sự chỉ định
+xúc xắc
+bằng tốt nghiệp
+
+xuất viện
+
+
+nữ công tước
+các nhà kinh tế
+
+
+lời giải thích
+sự tuyệt chủng
+phe phái
+giấy bạc
+
+địa chất học
+tốt nghiệp
+
+
+nội tiết tố
+kinh hoàng
+
+mống mắt
+
+
+khóa lại
+khai thác gỗ
+
+
+
+phép màu
+
+
+thứ mười chín
+nitơ
+chuẩn mực
+
+ồ
+bảng lương
+phi thường
+
+nhúm
+bóng loáng
+
+
+
+
+
+
+bắt bóng bật bảng
+cho rằng
+sự hạn chế
+
+xe tự hành
+vết sẹo
+
+
+lô hàng
+
+
+thép không gỉ
+theo luật định
+thuộc về sao
+sọc
+được triệu tập
+những thanh kiếm
+xi-rô
+pha tắc bóng
+gõ nhẹ
+lời dạy
+
+âm sắc
+cấy ghép
+cạm bẫy
+
+đã mở khóa
+bất thường
+
+
+mạch máu
+
+khách VIP
+khải tượng
+lên tiếng
+ấm hơn
+đám cưới
+
+
+được quảng cáo
+
+con tàu
+
+
+
+
+đang chờ
+
+sôi
+vay mượn
+kẻ lang thang
+người bán thịt
+rẻ nhất
+người cộng sản
+
+sự thụ thai
+
+
+chứng thư
+
+mơ thấy
+tính đủ điều kiện
+
+
+sự tán thành
+nhập ngũ
+lông mày
+hữu hạn
+
+pháp y
+
+
+
+
+
+lý tưởng nhất
+
+
+
+
+
+
+cho mượn
+suốt đời
+đá vôi
+tàu biển
+chuyên ngành
+
+kết hôn
+toán
+meme
+
+
+
+
+được giám sát
+súng cối
+
+tiếng động
+
+
+
+bút
+
+ném bóng
+dễ chịu
+phí bảo hiểm
+
+
+kim tự tháp
+nhận ra rằng
+sự liên quan
+từ xa
+
+
+cứng nhắc
+
+lấy mẫu
+người định cư
+vỡ tan
+
+tàu vũ trụ
+
+
+lộng lẫy
+đột quỵ
+
+những mùa hè
+chủ nhật
+
+kính thiên văn
+
+bị chấm dứt
+dệt may
+độ dày
+
+
+không chắc
+hướng lên
+tận dụng
+
+thú y
+dân làng
+
+vẫy tay
+buộc tội
+
+phân bổ
+châu Mỹ
+
+thuốc kháng sinh
+
+vụ bắt giữ
+
+ủy quyền
+phụ trợ
+hành lý
+đèn hiệu
+thắt lưng
+
+võ sĩ quyền anh
+buổi họp báo
+
+
+gốm sứ
+
+bị truy đuổi
+giới tăng lữ
+
+
+hôn mê
+
+
+những cân nhắc
+
+sự khinh miệt
+
+thông tin xác thực
+đã chữa khỏi
+
+sự biến mất
+
+phơi khô
+nơi ở
+
+bằng
+khiêu dâm
+sơ tán
+
+
+
+chim ưng
+
+
+
+
+hàng rào cây
+đồng tính
+
+
+được chèn
+
+bị xâm lược
+
+
+nụ hôn
+chất đầy
+tứ chi
+gật đầu
+
+thừa cân
+bảng màu
+các hiện tượng
+viêm phổi
+
+hoãn lại
+
+
+kẻ săn mồi
+kẻ tâm thần
+cừu đực
+nhận diện
+cải tạo
+
+bổ ích
+gỉ sét
+sự giám sát kỹ
+cơn co giật
+huyết thanh
+số ít
+trượt ván
+
+đi lạc
+ngựa giống
+
+bị chìm
+
+
+toàn thân
+
+
+chuyển giao
+không thay đổi
+dễ hiểu
+
+cuộc nổi dậy
+kiêu căng
+sự phù phiếm
+vĩ cầm
+đáng giá
+hàng không vũ trụ
+
+
+
+
+khu trò chơi
+nảy sinh
+cực quang
+tính trung bình
+
+
+sáng hơn
+
+ớt
+rõ ràng hơn
+cuộn dây
+
+
+
+
+sự tranh cãi
+
+giao ước
+đồ thủ công
+
+tình thế khó xử
+
+ô nhục
+sử dụng
+
+
+sắc tộc
+
+
+
+trước hết
+
+
+băng đảng
+
+chi
+găng tay
+
+nho
+chào đón
+vòi
+
+
+viêm
+
+
+
+nam châm
+ẩn dụ
+triệu phú
+
+
+
+
+
+phương Đông
+
+hiệp ước
+tối quan trọng
+hoang tưởng
+người yêu nước
+người bảo trợ
+bỏng ngô
+
+
+ủy nhiệm
+định lượng
+lấy lại
+
+
+
+cuộc khởi nghĩa
+đúng đắn
+rang
+
+
+
+việc học
+đền thờ
+lính bắn tỉa
+
+
+hình vuông
+
+
+sự chấm dứt
+đùi
+phát triển mạnh
+
+đảm nhận
+chưa thanh toán
+không thành công
+áo gi-lê
+cây nho
+vi phạm luật
+vi-rút
+
+
+yên
+
+
+
+toàn năng
+
+kiến
+
+
+phát sinh
+hiện vật
+
+sự thức tỉnh
+
+song phương
+nẹp
+bánh burger
+chú thích
+
+
+
+
+lượt nhấp
+che giấu
+lên án
+cuộc đối đầu
+
+người đóng góp
+hạng sang
+
+sự sa thải
+tên miền
+
+
+thiếu sót
+rèn
+các tướng
+
+
+dầu mỡ
+người Hy Lạp
+
+
+thiên đàng
+máy bay trực thăng
+người đồng tính
+thủy lực
+xung lực
+không có khả năng
+gây viêm
+
+
+
+
+xe jeep
+nút thắt
+
+
+giảng viên
+
+thu nhỏ
+
+phương châm
+
+giết người
+quốc tịch
+người bản địa
+
+khởi phát
+
+
+sự đàn áp
+
+triết gia
+được chụp ảnh
+
+điểm ảnh
+đồn điền
+
+đồ dùng sân khấu
+văn xuôi
+mại dâm
+
+phóng xạ
+reo
+dao cạo
+sự nhận thức
+hòa giải
+
+
+
+
+
+
+sự hy sinh
+
+
+định hình
+khẩu hiệu
+
+
+
+
+chủng
+phấn đấu
+kính râm
+cám dỗ
+cảm giác hồi hộp
+gạch lát
+
+kéo xe
+
+
+
+
+không vũ trang
+
+dang dở
+không lành mạnh
+
+không được ưa chuộng
+
+động từ
+dễ bay hơi
+
+
+bất bình thường
+
+
+
+
+phép loại suy
+
+
+thiết bị gia dụng
+
+trò bingo
+nồi hơi
+bê
+lớp phủ
+bình luận viên
+
+sự tiếp tục
+bản án
+đoàn xe
+nút bần
+mỹ phẩm
+
+
+
+hàng phòng thủ
+
+con cháu
+máy dò
+
+chỉ thị
+
+
+nhấn mạnh
+
+
+ma sát
+viên mãn
+nhạc funk
+sự vĩ đại
+
+
+tin tặc
+
+hàng giờ
+
+
+
+cảm ứng
+hồng ngoại
+khăng khăng
+
+
+
+
+ngôn ngữ học
+thính giả
+
+cục
+
+bên lề
+nam tính
+cột mốc
+
+
+nấm
+tế bào thần kinh
+chất dinh dưỡng
+đài quan sát
+lỗ hổng
+người đi bộ
+vỏ quả
+
+tốt hơn là
+được lập trình
+
+lời tiên tri
+
+
+máy ghi âm
+định kỳ
+thư giãn
+giống như
+
+
+giàu hơn
+
+
+đi thuyền
+
+mức độ nghiêm trọng
+mờ ám
+
+
+lỏng lẻo
+bóng bẩy
+chậm lại
+tự phát
+
+đóng quân
+nhãn dán
+bếp lò
+
+mẫu biểu
+định lý
+
+
+
+
+quan bảo dân
+
+
+
+quang cảnh
+thời thượng
+
+quanh co
+được hoan nghênh
+tích lũy
+tương tự như
+bảng chữ cái
+thông báo chung
+bổ nhiệm
+đường cơ sở
+
+
+
+song tính
+
+vòng tay
+viên nang
+bị giam cầm
+biên niên sử
+quế
+thấu hiểu
+
+liên minh miền Nam
+bị nhiễm bẩn
+sự ô nhiễm
+
+đối phó
+người tương ứng
+tín điều
+
+vỏ bánh
+máy cắt
+
+
+ăn kiêng
+
+
+đánh giá lại
+
+vây cá
+bị phạt
+
+
+
+người đồng tính nam
+bộ gen
+
+sỏi
+kiểu tóc
+có tóc
+
+cao nguyên
+
+
+cái ôm
+hối hả
+nhàn rỗi
+cáo trạng
+xúc phạm
+không đều
+mọng nước
+
+thẩm phán tối cao
+
+
+động vật có vú
+thủ công
+
+thiên niên kỷ
+
+
+ủ rũ
+
+
+
+chồng chéo
+khách quen
+nhìn trộm
+Lầu Năm Góc
+đồ gốm
+thảo nguyên
+
+
+bác sĩ tâm thần
+thạch anh
+
+
+nghị quyết
+nhạy bén
+giàu nhất
+tiếng gầm
+
+nhà cai trị
+chìm
+
+
+
+vết bẩn
+sự kích thích
+mắc kẹt
+đoạn đường
+
+nếm
+kỹ thuật viên
+
+
+bản ghi
+
+chiến hào
+quần dài
+
+hiệu lực
+
+đội tuyển trường
+
+
+đánh bông
+nhân dân tệ
+
+sự lạm dụng
+thâu tóm
+phụ tá
+
+thích đáng
+
+
+
+hạt cườm
+
+băng thông rộng
+bị bắt nạt
+cản xe
+bươm bướm
+
+phấn viết
+tàu lượn siêu tốc
+được phủ
+khu vực bầu cử
+đội ngũ
+
+
+ủy viên hội đồng
+người đi xe đạp
+bị tước đoạt
+nhà ngoại giao
+các môn học
+con cả
+nhấn mạnh rằng
+
+cuộc di cư
+
+bụi phóng xạ
+
+tìm ra
+
+
+nghề cá
+tờ rơi
+cầu thủ bóng đá
+tiếng bước chân
+lâm nghiệp
+khu ổ chuột
+nghiệt ngã
+bất lực
+bán cầu
+che giấu đi
+được đặt
+sự bất tiện
+kết hợp vào
+được tiêm
+được bảo hiểm
+
+
+
+xâm lấn
+thủy lợi
+
+cuối cùng là
+quyền tự do
+son môi
+
+giữa chừng
+trẻ vị thành niên
+ẩm
+quốc vương
+di tích
+khoản thế chấp
+mù tạt
+tiêu cực
+
+sự phản đối
+hình tượng
+tấm biển
+thơ mộng
+thuyết giảng
+giảng đạo
+
+
+sự tinh khiết
+chủ nghĩa hiện thực
+biên lai
+lấy về
+lên lịch
+cái muỗng
+rượu scotch
+
+may vá
+
+ống quyển
+vụ xả súng
+đơn giản hóa
+
+
+
+
+phi đội
+con sóc
+miếng dán
+sự kỳ thị
+
+bánh taco
+tiếp quản
+
+ngón tay cái
+
+
+kẻ phản bội
+
+
+đánh giá thấp
+
+giấy dán tường
+oát
+nặng
+người nghiện
+
+
+
+tắm
+
+sự phản bội
+luộc
+gắn kết
+giới hạn ràng buộc
+giống loài
+
+
+
+
+
+
+
+sao chép
+người chuyển phát
+
+
+giảm dần
+
+thảm khốc
+hiển thị
+chết chìm
+tay trống
+bền
+hiệu quả điều trị
+phóng đại
+sự loại trừ
+
+bị bóc lột
+
+lỗi lầm
+người Philippines
+nhấp nháy
+
+rượu gin
+bạn gái
+cấp
+
+người Hawaii
+đau đầu
+đánh lửa
+bị suy giảm
+
+
+viên ngọc
+biểu hiện
+
+
+
+tiếp cận cộng đồng
+nhìn ra
+đại dịch
+
+nhận thức chung
+chu vi
+cá chó
+người thuyết giáo
+đi trước
+mua sắm công
+người bảo vệ
+bột giấy
+thỏ
+tiền chuộc
+
+buổi diễn tập
+củng cố thêm
+
+tiếng chuông
+khăn quàng cổ
+cảnh sắc
+tuyển chọn
+
+
+vỉa hè
+hoài nghi
+buồn ngủ
+trơn tru
+chạy quá tốc độ
+lương thực chính
+định kiến
+
+
+
+
+đình chỉ
+sưng tấy
+
+
+
+bộ hẹn giờ
+lữ khách
+
+tỷ lệ cử tri
+buộc
+nhất trí
+thúc giục ai
+
+
+
+
+có trọng số
+chủ nghĩa hoạt động
+sự ra đời
+
+than ôi
+tiệm bánh
+doanh trại
+
+
+tín đồ
+được hưởng lợi
+
+gánh chịu
+
+boong-ke
+
+có giới hạn
+
+bộ sạc
+trích
+
+bình luận viên thể thao
+về mặt thương mại
+xác nhận lại
+làm bối rối
+những người đóng góp
+mỹ phẩm các loại
+vết lõm
+khởi hành
+
+
+giảm sút
+biến mất đi
+làm thất vọng
+chim bồ câu
+bán phá giá
+đón nhận
+bền bỉ
+chất xơ
+đồ gá
+tiêu điểm
+
+
+dạ tiệc
+làm vườn
+đồn binh
+bánh răng
+
+
+thiện chí
+cai quản
+
+hàng tạp hóa
+dây nịt
+nhịp tim
+
+đáng tôn kính
+
+sắp xảy ra
+
+vật liệu cách nhiệt
+thực tập sinh
+vô trách nhiệm
+đẻ
+người cho vay
+địa phương
+
+
+nệm
+
+
+
+nốt ruồi
+
+chế độ quân chủ
+
+tính trung lập
+
+vách ngăn
+
+chim cánh cụt
+đã cầu nguyện
+
+
+
+tuyến tiền liệt
+đấm
+
+lời than phiền
+phát ban
+
+
+máy thu
+được tham chiếu
+
+
+
+
+cư trú
+
+nghi thức
+đã hy sinh
+
+vị cứu tinh
+đẹp như tranh
+nhấm nháp
+tát
+ốc sên
+quay tròn
+về mặt thống kê
+
+
+
+đùi non
+
+
+dịch sang
+người phiên dịch
+truyền
+cúp
+điều chỉnh âm
+bờ vực
+sôi động
+
+men
+mụn trứng cá
+
+
+khát vọng
+
+giao
+
+các tín đồ
+nhà máy bia
+bóng đèn
+bìa các-tông
+
+
+
+
+vách đá
+tài sản thế chấp
+tắc nghẽn
+
+chủ nợ
+
+những lời chỉ trích
+giao thoa
+tiếng giòn
+rèm cửa
+
+sự sụp đổ
+
+nhà độc tài
+
+
+
+đồng mười xu
+thảm khốc tột cùng
+bất đồng
+môn đồ
+coi thường
+nhà phân phối
+xuống dốc
+
+khủng khiếp
+say rượu
+
+
+được sơ tán
+tuyệt chủng
+cấm đoán
+được tha thứ
+tủ đông
+về mặt di truyền
+chào hỏi
+thỏ rừng
+ở đây
+
+
+không hiệu quả
+
+đan
+vòng chạy
+nam tính mạnh mẽ
+thai sản
+
+hành vi sai trái
+
+
+mọt sách
+
+thông báo đẩy
+sự mới lạ
+lạc quan
+tối ưu hóa
+oxit
+
+
+ớt chuông
+ngoại vi
+
+panh
+
+
+sự phổ biến
+
+phát âm
+
+
+
+
+
+trả nợ
+
+phấn hồng
+tin đồn thất thiệt
+bão hòa
+
+được sàng lọc
+cạo
+
+xô đẩy
+bỏ qua bước
+
+chụp nhanh
+ướt sũng
+bóng mềm
+
+
+món đặc biệt
+
+
+vấp ngã
+sự ngu ngốc
+đè nén
+
+hữu hình
+sách giáo khoa các loại
+khó khăn hơn
+tầm thường
+
+mạng che mặt
+đa năng
+cưới
+
+nhân học
+động mạch
+tre
+húng quế
+
+vo ve
+cỡ nòng
+điện thoại di động
+hợp âm
+nhượng bộ
+
+
+sân trong
+
+đăng quang
+sự lừa dối
+trang trí nội thất
+
+phái sinh
+sự khó chịu
+quyết liệt
+đường lái xe vào nhà
+đồng đều
+miễn trừ
+hợp thời trang
+ngư dân
+
+đáng gờm
+được trang bị nội thất
+
+kiểu gô-tích
+hình vẽ graffiti
+lựu đạn
+đàn ghi-ta
+thôn xóm
+vùng cao
+vinh dự lớn
+
+vô cùng
+đạo đức giả
+
+
+
+bất tài
+vô thời hạn
+áo đấu
+
+nhà lập pháp
+tôm hùm
+đã đăng nhập
+
+sốt rét
+
+
+đeo mặt nạ
+mê cung
+
+luân lý
+đột biến
+suýt soát
+sơ suất
+mối liên hệ
+đẹp hơn
+hộp đêm
+số học
+tội phạm nhẹ
+
+gấu trúc
+báo đen
+đậu Hà Lan
+
+tiền mùa giải
+
+làm mới
+cộng hưởng
+
+trục vớt
+võ sĩ đạo
+châm biếm
+hải sản
+
+báo hiệu
+đơn giản nhất
+mì Ý
+
+do thám
+dàn dựng
+
+tượng
+lắc lư
+nếm thử
+hấp dẫn đầy cám dỗ
+
+mô-men xoắn
+
+đoạn giới thiệu
+
+vi hiến
+
+đã trải qua
+vị trí trống
+quyền phủ quyết
+
+dạy nghề
+
+rừng cây
+kẽm
+quen thuộc
+
+thật đáng kinh ngạc
+
+
+lắp ráp
+mức trung bình
+
+mặc cả
+
+sự khởi đầu
+ca sinh
+chia tay
+phục vụ ăn uống
+củ sạc
+các đầu bếp
+ký sự
+khúc
+
+ca cao
+ngăn
+sáng tác
+được điều hòa
+thí sinh
+ngữ liệu
+
+vịnh nhỏ
+ấm cúng
+về mặt văn hóa
+dòng hải lưu
+sự thiếu hụt
+bị trục xuất khỏi nước
+
+các phái sinh
+hoang vắng
+vô lễ
+nỗi sợ hãi
+
+đơn vị bầu cử
+
+được giải trí
+xói mòn
+khám phá ra
+hội chợ
+món yêu thích
+sợi tổng hợp
+sườn
+
+tán tỉnh
+ga-lông
+
+
+
+
+tỷ lệ mắc
+sự thân mật
+
+bên cho vay
+
+được tiếp thị
+số dặm
+các đô thị
+dị nhân
+đột biến gen
+thần thoại học
+đèn neon
+
+
+nữ tu
+
+lộ trình
+bàn đạp
+sâu bệnh
+cây cột
+cú ném
+
+
+polyme
+
+
+biện pháp bảo vệ
+chó sói con
+cách ly
+truy vấn
+
+ghềnh
+
+sự kiềm chế
+nghỉ ngơi
+
+
+rạn nứt
+người bán hàng rong
+
+cảm nhận
+cống
+các lô hàng
+đánh đét
+
+tha cho
+
+rình rập
+tiêu chuẩn hóa
+mũi khâu
+chất nền
+vua Hồi giáo
+quyền tối cao
+
+phình ra
+
+đã cảm ơn
+về mặt lý thuyết
+cơn khát
+chuyển tiếp
+cá ngừ
+chưa sử dụng
+
+
+giấm
+phường
+
+tóc giả
+
+
+
+sự liên kết
+
+căn chỉnh
+ân xá
+đã xin lỗi
+sự khẳng định
+thiên văn học
+trên đỉnh
+gác mái
+thu hút được
+
+
+đài truyền hình
+
+chồi
+bộ nhớ đệm
+
+nhai nhóp nhép
+mạch lạc
+êm ái
+đồng chí
+thừa nhận thua
+căn hộ chung cư
+mâu thuẫn
+đã tham khảo
+chỉ trích
+quanh co gian dối
+
+đinh
+ngừng sản xuất
+thiếu tôn trọng
+méo mó
+thợ lặn
+chia rẽ
+lượt tải xuống
+mạnh tay
+ăn được
+tán thành
+sự nâng cấp
+
+máy fax
+lính cứu hỏa
+búng
+
+bịt miệng
+chà
+
+mang cá
+chú rể
+được canh gác
+nghệ sĩ ghi-ta
+giờ nghỉ giữa hiệp
+băm
+minh họa cho
+không hoạt động
+
+kiểm tra kỹ
+các cuộc thanh tra
+thanh tra viên
+
+cách diễn giải
+những nút thắt
+vòng nguyệt quế
+
+cánh tả
+tính chính danh
+
+về mặt đạo đức
+cây nấm
+
+ban tổ chức
+nghịch lý
+
+định kỳ tuần hoàn
+biện hộ
+bục
+khắc họa
+
+
+bóng khúc côn cầu
+tỷ số
+xem xét lại
+
+
+
+
+
+lễ nghi
+rượu rum
+cầu thủ ghi bàn
+hiếm khi
+
+đóng sầm
+lát cắt
+đậu nành
+
+bí
+xếp chồng
+toàn tiểu bang
+đứng yên
+tạo kiểu
+phân khu
+kế nhiệm
+
+nhựa đường
+thuế quan
+thời gian tính
+bộ theo dõi
+tua-bin
+không có sẵn
+phổ biến khắp nơi
+sử dụng triệt để
+
+bẻ cong
+
+
+tử cung
+sữa chua
+
+
+vùng núi cao
+
+
+khẳng định
+người vô thần
+số dư
+băng thông
+tiệc nướng
+trước đó rồi
+lưỡng cực
+bàng quang
+bu lông
+bị đánh bom
+vận động tranh cử
+đóng hộp
+đội trưởng
+đoàn lữ hành
+tụng
+
+
+
+
+ngầu nhất
+
+ẩm ướt
+
+ghi nợ
+phá dỡ
+chi tiết hóa
+
+nản lòng
+khám phá thấy
+con lừa
+hạ lưu
+bông tai
+
+giới tinh hoa
+thực nghiệm
+
+enzym
+tưởng tượng viển vông
+bị lỗi
+màu mỡ
+nhà làm phim
+
+
+các quyền tự do
+lò sưởi
+ồn ào
+game thủ
+sự hào phóng
+
+
+hạng nặng
+
+khoa học nhân văn
+
+
+hành trình
+
+
+nhà làm luật
+
+
+hoa sen
+
+
+linh vật
+trao đổi chất
+tuyến giữa
+
+
+sách bìa mềm
+lát đá
+
+đặc quyền phụ
+các triết gia
+trụ cột
+con trỏ
+công tác trị an
+dự đoán trước
+cho là
+
+
+phản ứng lại
+xây dựng lại xong
+hình chữ nhật
+cơ quan quản lý
+thuê nhà
+tái cấu trúc
+
+phá hoại
+
+
+bản quét
+người tìm kiếm
+tuyên án
+phân biệt giới tính
+
+đóng cửa hoàn toàn
+đóng sầm lại
+
+vượt qua
+kẹo
+kiểm đếm
+được gọi là
+
+hẹn giờ
+thịnh hành
+kẻ troll
+nhét
+
+nhất trí hoàn toàn
+bất bại
+xa lạ
+
+
+đê hèn
+
+cái nêm
+
+
+gây nghiện
+mối quan hệ gắn bó
+hợp kim
+chế độ phân biệt chủng tộc
+phát sinh ra
+viêm khớp
+
+kiện
+hải ly
+tự hào có
+người gọi
+
+khoang
+
+trích dẫn ra
+an ủi
+
+tay quay
+
+boong tàu
+
+
+cử đi
+giải thể
+sự xáo trộn
+nhân đôi
+
+
+truyền giáo
+các kỳ thi
+vượt mức
+
+tinh xảo
+thực tế khách quan
+một cách sai lệch
+nạn đói
+
+nhà nữ quyền
+hương liệu
+
+
+tươi mới
+công báo
+người đam mê công nghệ
+bà
+cản trở
+sự tôn kính
+sự thù địch
+thánh ca
+
+nhiều thông tin
+vi phạm bản quyền
+kỳ thực tập
+xâm chiếm
+hạ đo ván
+đèn lồng
+vải lanh
+trạm canh
+ánh trăng
+nai sừng tấm
+muỗi
+
+
+danh từ
+tiểu thuyết gia
+
+trở đi
+lật đổ
+mô hình tư duy
+mặt đường
+ngày lĩnh lương
+
+sinh lý học
+bồ câu
+
+
+đang sở hữu
+khu vực cảnh sát
+giải ngoại hạng
+bài thuyết trình
+sự gia tăng nhanh
+bị truy tố
+
+bánh pudding
+được cải cách
+
+
+tưởng niệm
+gợi nhớ
+đại diện bán hàng
+sự oán giận
+
+
+
+gỉ
+khan hiếm
+anh chị em ruột
+trình mô phỏng
+trơn
+tờ phiếu
+
+
+
+thời gian ngắn
+muốn tự tử
+xe thể thao đa dụng
+hội nghị chuyên đề
+thẻ tab
+
+ly kỳ
+
+quỹ đạo
+
+chưa xác định
+bất ổn
+không nhìn thấy
+tột độ
+
+
+phù thủy nữ
+
+lời buộc tội
+bộ chuyển đổi
+điều chỉnh được
+tuổi trưởng thành
+các cố vấn
+đã ủng hộ
+công ty liên kết
+
+phi hành gia
+
+tiếp viên
+tính xác thực
+hậu trường
+biểu ngữ
+điểm chuẩn
+đồ uống các loại
+ăn uống vô độ
+
+khối liên minh
+
+rượu bourbon
+cầu dao
+
+duyệt web
+sự tàn bạo
+vết sưng
+giải tích
+bệnh ung thư
+
+đẳng cấp
+hầm rượu
+
+
+
+điện ảnh
+cao trào
+buồng lái
+cocktail
+đại tràng
+lãnh sự
+ứng cử viên nặng ký
+được trồng trọt
+xoăn
 ]==])

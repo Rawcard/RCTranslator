@@ -101,15 +101,15 @@ abacus ของ violent odds
 ละทิ้ง การทดสอบ
 ละทิ้ง ยานพาหนะ
 ละทิ้ง ยานพาหนะ เปิด poly
-
+ถูกทิ้ง
 abandoned bloodwash ลัง สังหาร เครดิต
-
+ความผิดเพี้ยน
 ความสามารถ
 ความสามารถ
 ความสามารถ ตัวควบคุม
 
-
-
+การชำระล้าง
+พิธีล้าง
 aboard ที่ krom'gar wagon
 abolish พิษ
 abom เครดิต
@@ -131,7 +131,7 @@ abort ภารกิจ
 เหนือ น้ำ
 เหนือ ศูนย์
 
-
+ขาด
 
 
 
@@ -150,8 +150,8 @@ absolute ศูนย์
 
 absolutely มึนงง
 
-
-
+การอภัยบาป
+ยกโทษ
 ดูดซับ
 ดูดซับ anima
 ดูดซับ เลือด
@@ -183,7 +183,7 @@ absolutely มึนงง
 absorbed เลือด
 
 absorption โล่
-
+ไร้สาระ
 abuse มัน
 นรกลึก กระเป๋า
 นรกลึก clam
@@ -201,14 +201,14 @@ abuse มัน
 นรกลึก จู่โจม
 นรกลึก โยน
 นรกลึก transformation
-
-
+เร่ง
+ถูกเร่ง
 
 accelerated สวรรค์ ผ้า
 accelerated hardened magnificent ซ่อน
 
 
-
+ความเร่ง
 
 ยอมรับ
 ยอมรับ มัน
@@ -220,16 +220,16 @@ accelerated hardened magnificent ซ่อน
 accepted ที่ เชิญ
 accepting ฟื้นคืนชีพ
 accepting วิญญาณ ฮีลเลอร์
-
+การเข้าถึง
 access ควบคุม console
+การปรับตัวกับสภาพ
 
-
-
+ตามที่
 according ไป
 according ไป ที่ guide
 
 
-
+ความแม่นยำ
 
 
 
@@ -307,10 +307,10 @@ aching กระดูก
 เป็นกรด จู่โจม
 เป็นกรด sweat
 เป็นกรด บาดแผล
-
+ลูกโอ๊ก
 
 acorn โยน
-
+ได้มาแล้ว
 acquiring เป้าหมาย
 acrid พายุ
 
@@ -393,19 +393,19 @@ activating ที่ beacon
 ใช้งาน แชท
 ใช้งาน tile
 
-
-
+นักแสดงหญิง
+แท้จริง
 actual ความเสียหาย
 actual ดาเมจ
 actual การรักษา
-
+จริงๆ แล้ว
 
 
 
 actually ไม่ ไม่ดี
 
-
-
+การฝังเข็ม
+โฆษณา
 adam ทดสอบ
 
 adamantite ลูกธนู maker
@@ -423,9 +423,9 @@ adamantite เกราะโลหะ ถุงมือ
 adamantite sharpening หิน
 adamantite อาวุธ โซ่
 
-
-
-
+ปรับตัว
+การดัดแปลง
+ที่ปรับตัวได้
 adaptive อุปกรณ์
 adaptive ป้องกัน
 adarrah ฟองอากาศ
@@ -459,12 +459,12 @@ adarrah's ลมหายใจ
 เพิ่ม อัญเชิญ ภาพ
 เพิ่ม ไป participating percentage
 addicted ไป นี้ เกม
-
+เพิ่มเติม
 
 ปลั๊กอิน
 ปลั๊กอิน word
-
-
+แอดออน
+ที่อยู่ติดต่อ
 address ที่ issue
 ศัตรูเสริม
 ศัตรูเสริม กำลังมา
@@ -481,40 +481,40 @@ adept's ยาอายุวัฒนะ
 
 adjules chow เวลา
 adjunct sha ปรากฏ ภาพ
-
+ปรับ
 
 adjust ที่ gears
 
 admiral's หมวก
-
-
+ชื่นชม
+ยอมรับผิด
 
 adopt หนึ่ง puppy
-
-
+น่ารัก
+เป็นที่ชื่นชอบ
 adorned sceptre บอส emote
 adornment ของ shells
-
+อะดรีนาลีน
 adrenaline ระเบิด
 adrenaline พุ่ง
 
-
+รุกคืบ
 advance ไป step 3
-
+ขั้นสูง
 advanced deepdive หมวกเกราะ
 
 advanced เป้าหมาย หุ่นฝึก
 advanced เป้าหมาย หุ่นฝึก - อีเวนต์ 003
 advanced เป้าหมาย หุ่นฝึก พาสซีฟ
 advanced เป้าหมาย หุ่นฝึก ปรากฏ เอฟเฟกต์
-
-
-
+ข้อได้เปรียบ
+ข้อดี
+การผจญภัยครั้งนี้
 
 adventurer's พุ่ง
+ชอบผจญภัย
 
-
-
+คำแนะนำดีๆ
 advice prevention ออร่า
 ae เครื่องราง
 ae mirror ไอเทม เลเวล
@@ -540,7 +540,7 @@ aeonaxx ตก animation
 aeonaxx whelp ความเสียหาย reduction ออร่า
 aeonaxx whelp อัญเชิญ
 aeosera สังหาร เครดิต
-
+ทางอากาศ
 aerial จู่โจม auto-load
 
 aerial กระโดด
@@ -550,23 +550,23 @@ aerialist's เตะออก
 
 aery วิญญาณ ถูกยึด
 aery วิญญาณ ถูกยึด เครดิต
-
+สุนทรียะ
 aetha สังหาร เครดิต
 aether ระเบิด
 aether โล่
 
-
-
-
+เท่าที่รู้
+ยืนยัน
+คำต่อท้าย
 affixes นี้ สัปดาห์
 affliction พ่อมด
-
+มีเงินพอ
 ไม่อยู่
 ไม่อยู่ ตรวจสอบ
 ไม่อยู่ การฟาร์ม
 
 
-
+แอฟริกา
 หลังจาก
 หลังจาก หนึ่ง พัน tries
 หลังจาก ทั้งหมด
@@ -578,10 +578,10 @@ affliction พ่อมด
 หลังจาก คุณ
 หลังจาก-market burners
 หลังจากเผา
-
+เครื่องเผาไหม้ท้าย
 หลังจากชีวิต
 
-
+ตอนบ่าย
 หลังจากช็อก
 
 อีกครั้ง
@@ -593,7 +593,7 @@ affliction พ่อมด
 agamaggan's ความคล่องตัว
 agamaggan's พลัง
 
-
+อายุ
 age ของ
 aged dalaran คม wheel
 agent townsley เครดิต
@@ -601,7 +601,7 @@ agent townsley เครดิต
 aggra เทเลพอร์ต
 
 aggresive กระโดด
-
+ก้าวร้าว
 
 aggressive พิษ
 ดึงความสนใจ
@@ -624,7 +624,7 @@ aggressive พิษ
 ดึงความสนใจ thrall
 ดึงความสนใจ ขยะ
 
-
+คล่องแคล่ว
 
 agile สมาธิ
 agile ดึกดำบรรพ์ เพชร
@@ -640,7 +640,7 @@ agile shadowspirit เพชร
 ความคล่องตัว viii
 
 Icefang Prep Aura
-
+ที่แล้ว
 agogridon สังหาร เครดิต
 agonizing เกราะ
 agonizing เปลวไฟ
@@ -650,21 +650,21 @@ agonizing จู่โจม
 agony และ anima
 agony และ torment
 agony ของ ที่ ล่มสลาย cultist
-
-
+เห็นด้วย
+ตกลงแล้ว
 ดึงความสนใจ drones
 ดึงความสนใจ protectors
 ดึงความสนใจ protectors ออร่า
 ดึงความสนใจ protectors script
-
-
+อา
+อ๋อ
 
 
 ข้างหน้า
 ข้างหน้า ของ ของเขา เวลา
 ข้างหน้า ของ ที่ curve
 ข้างหน้า ของ ของคุณ เวลา
-
+อ๊ะ
 ahh โอเค
 ahn'kahet brazier เอฟเฟกต์
 ahn'kahet brazier สังหาร เครดิต
@@ -703,7 +703,7 @@ aid ของ ที่ frostwolf กล้อง
 เล็ง สำหรับ
 เล็ง ของ ที่ เหล็ก dwarves
 เล็ง ไป บาดแผล
-
+ใช้โปรแกรมเล็ง
 aimed ยิง
 อากาศ
 อากาศ ระเบิด
@@ -732,13 +732,13 @@ aimed ยิง
 อากาศ vent
 อากาศ เครื่องราง
 อากาศ-ไป-อากาศ rockets
-
+แอร์บีเอ็นบี
 
 
 airdrop หนึ่ง นักบวช
+เครื่องบินโดยสาร
 
-
-
+สนามบิน
 airport ธง neutral click
 airship ปืนใหญ่
 
@@ -755,7 +755,7 @@ airship เทเลพอร์ต
 airy วิญญาณ
 aiyu ภาพ ออร่า
 ak ทดสอบ
-
+หรือที่รู้จักว่า
 akali's ภูมิคุ้มกัน
 akali's ritual ของ annihilation
 akali's ทำให้มึน
@@ -773,9 +773,9 @@ al'chukla เครดิต
 al'chukla ฟ้าผ่า ลูก
 al'chukla ฟ้าผ่า มือ
 alabaster โล่
-
+ความว่องไว
 alacrity ของ ที่ elements
-
+สัญญาณเตือน
 alarm went ปิด
 
 albatross พุ่งชาร์จ
@@ -784,7 +784,7 @@ albino มังกร
 albino การขี่ นกกระเรียน
 albino งู
 
-
+อัลบั้มเพลง
 alcaz island สำรวจ
 alcaz สำรวจ ออร่า
 alcaz สำรวจ เครดิต
@@ -824,11 +824,11 @@ alexstrasza's ของขวัญ ลำแสง
 alexstrasza's ของขวัญ ภาพ
 
 
-
+สาหร่าย
 algalon อีเวนต์ ลำแสง
 algalon อีเวนต์ ลำแสง climax
 algar สังหาร เครดิต
-
+อัลกอริทึม
 
 align disk ดึงความสนใจ
 
@@ -875,7 +875,7 @@ alignment skybox เอฟเฟกต์
 ทั้งหมด weekend
 ทั้งหมด2
 
-
+ภูมิแพ้
 พันธมิตร
 พันธมิตร ambassador
 พันธมิตร balloon
@@ -932,7 +932,7 @@ alignment skybox เอฟเฟกต์
 พันธมิตร wins
 พันธมิตร
 
-
+ยั่วยวน
 alluring ออร่า
 
 alluring perfume พ่น
@@ -953,16 +953,16 @@ alluring perfume พ่น
 เกือบ ที่นั่น
 เกือบ worked
 เกือบ2
+คนเดียว
 
 
-
-
+อัลฟา
 
 alpha จางหาย ออก
 
 alpha ตนเอง
 alpha จู่โจม
-
+แล้ว
 already เสร็จ
 already invested ดังนั้น มาก
 already ที่นั่น
@@ -972,7 +972,7 @@ alright แล้วก็
 ด้วย
 ด้วย ทำ
 ด้วย2
-
+ตัวละครรอง
 
 alt ตัวละคร
 
@@ -1000,9 +1000,9 @@ altered อสูรกาย
 altered ร่าง
 alternate พลัง increase
 alternating น้ำพุร้อน
+อีกทางหนึ่ง
 
-
-
+แม้ว่า
 
 เสมอ
 เสมอ ที่นี่
@@ -1023,7 +1023,7 @@ alysrazor เริ่ม สเปล
 am ฉัน ตาย
 amakkar's kidney ยิง
 amakkar's pocket ยา
-
+ส่วนผสมผสาน
 amani การต่อสู้ หมี
 
 amani พลัง
@@ -1090,20 +1090,20 @@ amberfly รูปเคารพ
 ambermill จอมเวทย์ แปลงร่าง
 amberseed สังหาร เครดิต
 amberstill การป้องกัน เครดิต
-
+ความถนัดสองมือ
 ambient ศพ anchor ปรากฏ
 ambient ศพ แมงมุม ปรากฏ
 
-
-
+ทะเยอทะยาน
+ซุ่มโจมตี
 ambush สะอาด-บน หายไป
 ambush อีเวนต์ กระตุ้น
 ambush override ออร่า
 ambush เควส เครดิต
-
+ถูกซุ่มโจมตี
 ambushed โดย thisalee
 ambushed สถานะ
-
+อเมริกา
 amethyst โหลดเกิน
 
 
@@ -1112,13 +1112,13 @@ ammen หุบเขา lashling
 
 
 amnennar's พิโรธ
+ความจำเสื่อม
 
+เจ้าชู้
 
-
-
-
-
-
+จำนวน
+การขยายเสียง
+เครื่องขยายเสียง
 amplify ความเสียหาย
 amplify เปลวไฟ
 amplify เวทมนตร์
@@ -1134,8 +1134,8 @@ amulet ของ truesight
 
 
 
-
-
+วิเคราะห์
+คำสาปแช่ง
 anatomical หุ่นฝึก
 ancestor ล่องหน
 ancestor ภาพ
@@ -1163,7 +1163,7 @@ anchor ที่นี่ ใหม่
 
 anchor ไป skulls
 anchor ภาพ
-
+ทอดสมอ
 
 โบราณ
 โบราณ amber
@@ -1229,13 +1229,13 @@ anduin's แตกหัก ขา
 
 anemone ปลา ผู้พิทักษ์
 anemone scent เมฆ
-
-
-
+ยาชา
+ยาระงับความรู้สึก
+นางฟ้า
 angel ของ ความตาย
 angelic ปราการ
 
-
+เหล่านางฟ้า
 โกรธ
 โกรธ ลำแสง
 โกรธ ค่าย กุญแจ
@@ -1263,7 +1263,7 @@ anglers ตกปลา raft
 โกรธ ทำให้มึน
 โกรธ turkey
 โกรธ2
-
+ความทุกข์ทรมาน
 anim ชุด - injured ออร์ก
 anim ชุด ตาย
 anim ชุด replacement
@@ -1284,38 +1284,38 @@ anima ภาพ
 animate กระดูก
 
 
-
+เคลื่อนไหวได้
 
 animated จู่โจม
 animation ยกเลิก
-
+อนิเมะ
 
 ankle กัด
 
 anklet กับ golden bells
+ทำลายล้าง
 
+ถูกทำลายล้าง
+การทำลายล้าง
+ผู้ทำลายล้าง
 
-
-
-
-
-
+วันครบรอบ
 
 announce akkokoz ปรากฏ
 announce shoxtik ปรากฏ
 announce ความสยองขวัญ ปรากฏ
 
 announcer ควบคุม ออร่า
+ความรำคาญ
+รำคาญ
+น่ารำคาญ
 
 
 
 
-
-
-
-
+ความผิดปกติแปลกๆ
 anomaly ภาพ
-
+อีกอัน
 another หนึ่ง
 
 
@@ -1324,12 +1324,12 @@ answer ไม่ correct
 answer ไม่ incorrect
 answer ใช่ correct
 answer ใช่ incorrect
+ตอบแล้ว
 
-
-
-
+มด
+ตัวร้าย
 antechamber เทเลพอร์ต
-
+เพลงชาติ
 anti เวทมนตร์ shell
 anti เวทมนตร์ โซน
 anti-อากาศ ปืนใหญ่
@@ -1351,8 +1351,8 @@ anti-personnel ปืนใหญ่
 anti-pirate ระเบิด
 anti-พิษ
 
-
-
+ยาปฏิชีวนะ
+การคาดหวัง
 anticipation ของ สงคราม
 antimagic สั่น
 antlers ของ malorne
@@ -1368,8 +1368,8 @@ anuniaq's ตาข่าย
 anveena พลังงาน ดูด
 anveena's คุก
 ทั่ง click หุ่นฝึก
-
-
+ความวิตกกังวล
+วิตก
 anxious พุ่ง
 ใดๆ
 ใดๆ ดาเมจ
@@ -1381,7 +1381,7 @@ anxious พุ่ง
 ใดๆ tanks
 ใดๆ tips สำหรับ นี้ บอส
 ใดๆ tips สำหรับ นี้ ดันเจี้ยน
-
+ใครก็ได้
 ใครก็ตาม
 ใครก็ตาม หนึ่ง ช่างตีเหล็ก
 ใครก็ตาม มีชีวิต
@@ -1391,18 +1391,18 @@ anxious พุ่ง
 ใครก็ตาม ปลดปล่อย
 ใครก็ตาม online
 ใครก็ตาม ที่นั่น
-
+อะไรก็ได้
 anything ได้ happen
 anything ใหม่
+เมื่อไหร่ก็ได้
+ยังไงก็ตาม
+
+อย่างไรก็ดี
+ที่ไหนก็ได้
 
 
 
-
-
-
-
-
-
+ดาเมจวงกว้าง
 
 aoe ความเสียหาย
 aoe รักษา
@@ -1416,8 +1416,8 @@ aoe อัญเชิญ ผู้เล่น กล้อง ฝ่ายม�
 aoe ทดสอบ
 aoe ที่ ศัตรูเสริม
 
-
-
+อพาร์ตเมนต์
+ความเฉยเมย
 apexis คริสตัล infusion
 
 
@@ -1426,7 +1426,7 @@ apexis mob faction ตรวจสอบ
 
 
 
-
+วันสิ้นโลก
 
 
 apothecary's เผาไหม้ น้ำ
@@ -1434,8 +1434,8 @@ apothecary's พิษ
 apparatus ของ khaz'goroth
 
 apparently พวกเขา พูด
-
-
+ภูตผี
+ปรากฏตัวขึ้น
 
 appearance - ฝ่ายมาร ผู้ร่าย
 appearance - ฝ่ายมาร ประชิด
@@ -1488,9 +1488,9 @@ apples ไป oranges
 ใช้ seduction gland
 ใช้ ไป กิลด์
 applying ที่ lure
-
-
-
+นัดหมาย
+การประเมินราคา
+ขอบคุณที่
 appreciate มัน
 appreciate ที่ เชิญ
 
@@ -1514,7 +1514,7 @@ appreciate ที่ เชิญ
 ลูกศิษย์ skinner
 ลูกศิษย์ tailor
 ลูกศิษย์ yufi
-
+เข้าใกล้
 
 
 
@@ -1780,7 +1780,7 @@ arcanum ของ vicious ปัญญา
 arcanum ของ vicious พลัง
 
 archaeology ลัง
-
+อัครทูตสวรรค์
 archeology ล้าง
 archeology distance - เย็น
 archeology distance - ร้อน
@@ -1795,12 +1795,12 @@ archery เป้าหมาย หุ่นฝึก ขี่ ยานพา
 archery เป้าหมาย หุ่นฝึก ยานพาหนะ บันทึก
 archimonde ไฟ
 archimonde's ความมืด
-
+เกี่ยวกับจดหมายเหตุ
 archivist's ตรา
 
 archmage altaeric แปลงร่าง
 
-
+ซุ้มประตู
 arcing ระเบิด
 arcing เผา
 arcing พลังงาน
@@ -1922,13 +1922,13 @@ argent vanguard chapter ฉัน
 arguably ดีกว่า
 arguably ที่ ดีที่สุด
 arguably ที่ แย่ที่สุด
-
+เถียง
 
 argus เงา จอมเวทย์ แปลงร่าง
 
 
 aria ของ ไม่ดี luckydo
-
+ลุกขึ้น
 arlokk แปลงร่าง
 แขน
 แขน ตาย ความเสียหาย kologarn
@@ -1939,13 +1939,13 @@ arlokk แปลงร่าง
 แขน กวาด
 แขน ตัวคุณเอง
 
-
+อาร์มาเกดดอน
 armed และ dangerous
 arming ผืนดิน ทุ่นระเบิด
 arming ภาพ ส้ม
 arming ภาพ แดง
 arming ภาพ เหลือง
-
+การสงบศึก
 armoire กล้อง
 armoire ล่องหน
 เกราะ
@@ -1963,7 +1963,7 @@ armoire ล่องหน
 เกราะ ค่า
 เกราะ2
 armore กล้อง
-
+หุ้มเกราะ
 
 armored น้ำเงิน dragonhawk
 armored น้ำเงิน ลม ผู้ขี่
@@ -1974,8 +1974,8 @@ armored แดง dragonhawk
 
 
 
-
-
+ชุดเกราะ
+ช่างทำเกราะ
 
 arms หลัง ข้างหลัง
 arms นักรบ
@@ -1988,15 +1988,15 @@ arngrim's ฟัน
 aronus custom ขี่
 รอบ
 รอบ thirty
+จัดเตรียม
+จับกุม
 
-
-
-
+การมาถึง
 arrival ของ ที่ naaru
 
 
-
-
+ความหยิ่งยโส
+หยิ่ง
 ลูกศร
 ลูกธนู จู่โจม
 ลูกธนู ร่ายต่อเนื่อง กรวย ทดสอบ
@@ -2096,17 +2096,17 @@ aryna เทเลพอร์ต
 เป็น ดี
 เป็น ดี เป็น
 เป็น คุณ wish
-
+ด่วนที่สุด
 asaq conversation เครดิต
-
+ขึ้นสู่
 ascend ไป ที่ heavens
-
+อำนาจเหนือกว่า
 ascendant จู่โจม
-
+การเสด็จขึ้นสวรรค์
 
 ash ธาตุ ปรากฏ
 ash พายุ
-
+ละอายใจ
 
 
 
@@ -2140,7 +2140,7 @@ ashtongue คลื่น b
 
 
 
-
+เอเชีย
 
 asira มังกร พลัง asira ไป dismount
 
@@ -2152,8 +2152,8 @@ ask hakmud ไป ออก
 ask mojodishu ไป ออก
 ask mystic birdhat ไป ออก
 
-
-
+ถามแล้ว
+ถาม
 asleep เปิด ที่ job
 แง่มุม
 แง่มุม ของ arlokk
@@ -2174,8 +2174,8 @@ asleep เปิด ที่ job
 แง่มุม ของ venoxis
 แง่มุม เฟส สเปล
 
-
-
+ทำให้หายใจไม่ออก
+การขาดอากาศหายใจ
 ก้น
 ก้น clown
 
@@ -2194,9 +2194,9 @@ assassin's ห่อหุ้ม
 
 assassin's sight เครื่องตกแต่ง
 
+ลอบสังหาร
 
-
-
+การลอบสังหาร
 assassination อีเวนต์ initialize
 assassination ระเบิด
 assassination สังหาร เครดิต และ ผลักถอย
@@ -2220,16 +2220,16 @@ assign geist สังหาร เครดิต ไป นายท่าน
 assign ปีศาจซอมบี้ สังหาร เครดิต ไป นายท่าน
 assign สังหาร เครดิต ไป นายท่าน
 assign skeleton สังหาร เครดิต ไป นายท่าน
-
+งานที่ได้รับมอบหมาย
 
 assist แชมป์เปี้ยน
 assist ที่ แทงค์
-
+ผู้ช่วย
 
 assuming นั้น
-
-
-
+ดาวเคราะห์น้อย
+โรคหอบหืด
+น่าประหลาดใจ
 
 astral เกราะ
 astral เกราะ ภาพ
@@ -2288,15 +2288,15 @@ atal'ai ศพ กิน
 atal'ai พิษ
 
 atal'ai skeleton โทเทม
-
+กินแล้ว
 ate และ ซ้าย ไม่ crumbs
-
+กรีฑา
 atiesh ภาพ
-
-
+ตู้เอทีเอ็ม
+การไถ่บาป
 atrophic ระเบิด
 atrophic พิษ
-
+การฝ่อ
 
 
 attach ปืนใหญ่ ลูก 1
@@ -2468,7 +2468,7 @@ attacked ผู้เล่น
 attacker รักษา ดูดซับ บั๊ก
 attacker แค่ ซ้าย
 attacker เปิด ฉัน
-
+กำลังโจมตี
 attacking ผู้เล่น
 
 
@@ -2477,17 +2477,17 @@ attacking ผู้เล่น
 
 
 attention span หลงทาง
-
-
-
+ที่ลดทอน
+การลดทอน
+ทัศนคติ
 
 
 attract โกรธเกรี้ยว kodo
 attract ปีศาจซอมบี้
 attract เวทมนตร์
 attract rift ปรากฏ
-
-
+สิ่งดึงดูดใจ
+ปรับจูน
 
 attune ไป kypari vos
 
@@ -2498,18 +2498,18 @@ attuned ไป ธรรมชาติ 10 dose reduction
 attuned ไป ธรรมชาติ 2 dose reduction
 attuned ไป ธรรมชาติ 25 dose reduction
 attunement ไป ที่ แกนกลาง
-
+กำลังปรับจูน
 
 ประมูล
 ประมูล บ้าน
-
-
+หนังสือเสียง
+อ๊าก
 
 augment รูน
 
 
 
-
+ป้า
 auntie stormstout เครื่องตกแต่ง
 ออร่า
 ออร่า ลำแสง ทดสอบ
@@ -2575,8 +2575,8 @@ aural ช็อก
 austere earthsiege เพชร
 austere ดึกดำบรรพ์ เพชร
 austere shadowspirit เพชร
-
-
+ออสเตรเลีย
+ผู้เขียน
 auto โจมตี
 auto ไฟ
 
@@ -2586,14 +2586,14 @@ auto ความเร็ว boost
 
 auto ไม้กายสิทธิ์
 auto-ซ่อม
-
-
-
+อัตชีวประวัติ
+ปืนใหญ่อัตโนมัติ
+แก้คำอัตโนมัติ
 autocorrect ได้รับ ฉัน
 
 automated shredder ความตาย notify
 automatic ซ่อม ลำแสง
-
+ระบบอัตโนมัติ
 automation ทำ friendlies ส้ม
 automation mechanic ภูมิคุ้มกัน
 automation ตรึง สเปล
@@ -2601,13 +2601,13 @@ automation ตรึง สเปล
 ฤดูใบไม้ร่วง ดอกไม้บาน sapling ภาพ
 ฤดูใบไม้ร่วง ดอกไม้ พลุ
 av เควส ล่องหน type หนึ่ง
-
-
+หิมะถล่ม
+อวตาร
 avatar ของ สิ้นหวัง
 avatar ของ เปลวไฟ
 avatar ของ hakkar คือ summoned
 avatar ของ jade
-
+ล้างแค้น
 avenger judgment โบนัส
 avenger's โล่
 
@@ -2616,16 +2616,16 @@ avenging ความเดือดดาล
 avenging เดือดดาล
 avenging วิญญาณ
 avenging พิโรธ
-
+ค่าเฉลี่ย
 
 
 aviana's จะ
-
+หลีกเลี่ยง
 avoid มัน
 avoid ที่ ลำแสง
 avoid ที่ beams
 avoid ที่ mechanic
-
+หลีกเลี่ยงได้
 
 avoidance ของ ที่ งู
 avruu's ลูกแก้ว
@@ -2681,7 +2681,7 @@ awakening คทา
 สุดยอด ยา
 สุดยอด2
 
-
+อึดอัด
 
 
 ขวาน
@@ -2699,12 +2699,12 @@ axis model - หีบ เลือด ข้างหลัง
 aynasha's ลูกธนู
 aynasha's ธนู
 aynasha's ตรึง
-
+โย่
 aysa ยินดีด้วย ตัวจับเวลา
 aysa crashed ship ผู้พิทักษ์ ออร่า
 aysa ผู้พิทักษ์ ออร่า
 aysa ลม chamber ผู้พิทักษ์ ออร่า
-
+เฮ้ย
 
 azeroth เผาไหม้
 azil ภาพ
@@ -2789,25 +2789,25 @@ baby murloc พาสซีฟ
 ข้างหลัง ไป ที่ จุด
 ข้างหลัง พรุ่งนี้
 ข้างหลัง บน
-
-
-
+ปวดหลัง
+ผู้หักหลัง
+ไฟย้อนกลับ
 ข้างหลังไฟ
 background ออร่า
 ข้างหลังมือ
 
-
-
+ผลสะท้อนกลับ
+กระเป๋าเป้
 backpack สถานะ
 backpack ภาพ
 ข้างหลังฟัน
 ข้างหลังฟัน targeting
+แทงข้างหลัง
 
 
+ถอยหลัง
 
-
-
-
+แบคทีเรีย
 ไม่ดี
 ไม่ดี ก้น
 ไม่ดี attitude
@@ -2839,13 +2839,13 @@ backpack ภาพ
 ไม่ดี winner
 ไม่ดี2
 ไม่ดี3
-
+คนเลว
 เหรียญตรา ของ kypari zar
 เหรียญตรา ของ ที่ protector
 เหรียญตรา ของ ที่ swarmguard
 badger เหรียญ
 
-
+อย่างแย่
 
 bael'gar's เพลิง แก่นสาร
 baelog's valhalla ยิง
@@ -2862,8 +2862,8 @@ bait มัน ที่นี่
 
 bait ที่ บอส
 bait พวกเขา
-
-
+ล่อเหยื่อ
+อบ
 bake mulgore spice ขนมปัง
 baked manta ลำแสง
 baked หินปลา
@@ -2890,7 +2890,7 @@ balance pole ภาพ
 
 balanced trillium ingot และ its uses
 balanced ป่าเถื่อน jade
-
+เหลวไหล
 bale จู่โจม
 baleful จู่โจม
 baleroc แปลงร่าง
@@ -2921,12 +2921,12 @@ balnazzar แปลงร่าง
 balnazzar แปลงร่าง ทำให้มึน
 
 
-
+ถูกหลอก
 แบน
 แบน มัน
 แบน taunts หนึ่ง mogu
 ban's ระเบิด
-
+กล้วย
 banana แถบ
 banana แถบ remove
 banana ระดมยิง
@@ -2936,7 +2936,7 @@ banana ระดมยิง
 banana โยน
 
 
-
+กล้วยหลายลูก
 Hate Dummy
 
 แถบ
@@ -2949,11 +2949,11 @@ Hate Dummy
 แถบ ของ ที่ นิรันดร์ sage
 แถบ ของ valor
 
-
-
+พันแผลแล้ว
+การพันแผล
 แถบมัน guile
 bandit's เครื่องหมาย
-
+หายนะ
 bane ของ doom
 bane ของ infinity
 bane ของ treachery
@@ -2974,9 +2974,9 @@ banging ที่ gong
 เนรเทศ สถานะ ใหญ่ เหลือง
 เนรเทศ สถานะ เล็ก เหลือง
 เนรเทศ thundering exile
-
+ถูกเนรเทศ
 banished จาก shattrath เมือง
-
+การเนรเทศ
 banishment ของ เกล็ด
 ธนาคาร
 ธนาคาร errand
@@ -3005,7 +3005,7 @@ banshee คุกคาม
 
 banshee's เวทมนตร์ mirror
 banshee's โล่
-
+การหยอกล้อ
 แถบ
 baradin การรักษา ยา
 baradin ถือ closure คำเตือน
@@ -3031,15 +3031,15 @@ baradin's wardens การต่อสู้ มาตรฐาน
 barbed ตาข่าย
 barbed ยิง
 
-
-
+หนาม
+แทบจะไม่
 barely มีชีวิต
 barely made มัน
 
 bark ของ doom
 bark ของ ที่ walkers
 barking บน ที่ wrong ต้นไม้
-
+เปลือกไม้
 Berserk Duration Increase
 
 barnacle ลูกเรือ หายไป
@@ -3070,7 +3070,7 @@ baroque ดาบ scabbard
 ถัง ปิด
 ถัง targeting
 ถัง โยน
-
+พุ่งไป
 barreled ควบคุม ออร่า
 
 barrens เบ่งบาน
@@ -3082,14 +3082,14 @@ barricade ระเบิด
 กำแพงกั้น ของ แสง
 กำแพงกั้น stance
 barrrage ของ ไฟ
-
+การแลกเปลี่ยน
 
 
 base ค่าย ทำเครื่องหมาย
 base ซ่อนตัว
 base ภาพ
-
-
+เบสบอล
+อิงจาก
 based และ redpilled
 based เปิด
 
@@ -3100,14 +3100,14 @@ based เปิด
 bash'ir phasing อุปกรณ์
 basic โจมตี สมาธิ cost modifier
 basic อีหน้าหี
-
+โดยพื้นฐาน
 
 
 
 
 basket ระเบิด
 basket ของ crocs
-
+บาสเกตบอล
 
 
 ไอ้ชาติชั่ว
@@ -3123,10 +3123,10 @@ bathed ใน แสง
 bathed ใน เดือดดาล
 
 bathroom ทำลาย
+แป้งทอด
 
 
-
-
+แบตเตอรี่
 การต่อสู้
 การต่อสู้ ออร่า
 การต่อสู้ กล้อง custom ขี่
@@ -3301,7 +3301,7 @@ beaming earthsiege เพชร
 beast's ทำเครื่องหมาย
 beastcaller ขว้าง
 
-
+นักล่าสัตว์ร้าย
 
 beat หนึ่ง ตาย ม้า
 beat ล่าง
@@ -3315,11 +3315,11 @@ beautiful chalcedony สร้อยคอ
 
 
 
-
+เพราะ
 because ของ
 beckon ของ anachronos
 
-
+กวักมือเรียก
 
 
 become บอส เงา
@@ -3327,10 +3327,10 @@ become ของฉัน spar buddy
 
 become stormwind harbor ผู้ป้องกัน
 
-
-
-
-
+เตียงนอน
+ห้องนอน
+ผึ้ง
+เนื้อวัว
 beehive สถานะ
 เคย
 เคย หนึ่ง while
@@ -3347,7 +3347,7 @@ beehive สถานะ
 beer การส่งมอบ
 
 
-
+ด้วง
 
 
 ก่อน
@@ -3356,7 +3356,7 @@ beer การส่งมอบ
 ก่อน2
 
 
-
+ความงุนงง
 เริ่ม
 เริ่ม approach หนึ่ง
 เริ่ม approach b
@@ -3369,21 +3369,21 @@ beer การส่งมอบ
 เริ่ม น้ำแข็ง ลมหายใจ โจมตี
 เริ่ม korrah's tour
 
-
-
+จุดเริ่มต้น
+หลอกล่อ
 behemoth พุ่งชาร์จ
 หลัง
 หลัง เปิด episodes
 หลัง ที่ เสา
 หลัง ที่ ครั้ง
 หลัง คุณ
-
-
+สีเบจ
+การเป็น
 
 
 
 bejeweled wizard's สนับแขน
-
+เรอ
 belch ระเบิด
 
 believe ใน ดีกว่า วัน
@@ -3391,8 +3391,8 @@ believe ใน ตัวคุณเอง
 believe มัน หรือ ไม่
 believe ฉัน
 believe เรา ได้ ชนะ
-
-
+เชื่อแล้ว
+เชื่อว่า
 ระฆัง
 ระฆัง ร่ายต่อเนื่อง
 ระฆัง shake
@@ -3403,7 +3403,7 @@ belly บล็อก
 
 
 
-
+ข้างล่าง
 below เยือกแข็ง
 below ศูนย์
 
@@ -3422,14 +3422,14 @@ below ศูนย์
 เข็มขัด ของ ที่ ยาว ถนน
 เข็มขัด ของ ที่ กลางคืน ท้องฟ้า
 เข็มขัด ของ ที่ titans
-
+ม้านั่ง
 bench ที่ ผู้เล่น
 
+ถูกพักตัว
 
-
-
-
-
+การให้พร
+ผลประโยชน์
+สิทธิประโยชน์
 
 berserk vo กระตุ้น
 berserker ออร่า
@@ -3441,7 +3441,7 @@ berserker เดือดดาล เอฟเฟกต์
 berserker พุ่ง
 
 berserker stance พาสซีฟ
-
+การคลั่ง
 berserking พุ่งชาร์จ
 berserking หีบ
 berserking หอน
@@ -3452,7 +3452,7 @@ berzerker blaze ระเบิด
 besalt bunny สเปล spawner
 beseech พร
 
-
+ปิดล้อม
 ดีที่สุด
 ดีที่สุด case scenario
 ดีที่สุด deals anywhere
@@ -3482,7 +3482,7 @@ bestial ร้อง
 
 bestial คำราม
 bestial พิโรธ
-
+เพื่อนสนิท
 
 bestow เลือด
 bestowal ของ angerforge
@@ -3493,8 +3493,8 @@ bestowal ของ ironstar
 bestowal ของ moltenfist
 bestowal ของ shadowforge
 bestowal ของ thaurissan
-
-
+เดิมพันไว้
+เบต้า
 
 bethekk's พร
 bethod's ดาบ ความท้าทาย
@@ -3529,7 +3529,7 @@ bfgc สำเร็จ
 
 bg reinforcements - ondeath ทำงาน ออร่า
 
-
+อคติ
 
 
 bidding ทอง
@@ -3581,7 +3581,7 @@ bidding ทอง
 ใหญ่ voodoo เสื้อคลุม
 ใหญ่ น้ำ ฟองอากาศ ออร่า
 ใหญ่-ปาก clam
-
+ใหญ่กว่า
 bigger คือ ดีกว่า
 
 
@@ -3595,7 +3595,7 @@ bilgewater cartel ธง
 bilgewater แชมป์เปี้ยน
 
 bilious เบียร์ ลมหายใจ
-
+พันล้าน
 
 billy goat ระเบิด
 ผูก
@@ -3641,9 +3641,9 @@ bindings ของ ฟ้าผ่า reflexes
 bindings ของ submission
 
 bio ทำลาย
-
-
-
+ชีวประวัติ
+ชีววิทยา
+การเรืองแสงทางชีวภาพ
 
 bipsi's ถุงมือ
 นก
@@ -3653,20 +3653,20 @@ bipsi's ถุงมือ
 นก วิญญาณ illusion
 นก โฉบ
 
-
+การเกิด
 birth ร่าย
 birth ตาย ภาพ
 birth หุ่นฝึก ร่าย
-
+วันเกิด
 birthday เค้ก
 birthday ปาร์ตี้
 birthing เปลวไฟ
-
+ของดีที่สุด
 bis อุปกรณ์
 อีหน้าหี
 
-
-
+ขี้วีน
+บิตคอยน์
 กัด
 กัด knut
 กัด ฉัน
@@ -3675,7 +3675,7 @@ bis อุปกรณ์
 กัด ที่ มือ นั้น feeds คุณ
 biting หนาวเย็น
 biting เย็น
-
+ขม
 bitter ระเบิด
 bitter เบียร์
 bitter เบียร์ ออร่า
@@ -3819,7 +3819,7 @@ blackhorn breaks ปลดปล่อย
 blackhowl's เดือดดาล
 blackhowl's จะ
 blackmouth น้ำมัน
-
+ไฟดับ
 blackout เบียร์
 
 blackout ทันที
@@ -3907,7 +3907,7 @@ blanche's boomer เบียร์ พลัง แถบ
 blanche's boomer เบียร์ พลัง ปุ่ม
 blanche's ยาอายุวัฒนะ ของ replenishment
 blanched needle เห็ด
-
+ผ้าห่ม
 ระเบิด
 ระเบิด โนวา
 ระเบิด ของ อากาศ
@@ -3918,8 +3918,8 @@ blanched needle เห็ด
 ระเบิด คลื่น
 ระเบิด-brewed
 blastbarrel ลูกเรือ primer
-
-
+ประทัด
+ระเบิดแล้ว
 
 blasterboot กระโดด 01
 blasterboot กระโดด 02
@@ -3998,7 +3998,7 @@ bleakwood คำสาป
 เลือดไหล หัวใจ
 เลือดไหล ออก
 เลือดไหล บาดแผล
-
+แหวะ
 ได้รับพร
 ได้รับพร ทั่ง
 ได้รับพร สนับแขน
@@ -4023,7 +4023,7 @@ bleakwood คำสาป
 ได้รับพร trillium greaves
 ได้รับพร อาวุธ coating
 ได้รับพร พ่อมด น้ำมัน
-
+ความเป็นสุข
 พร
 พร ของ a'dal
 พร ของ aessina
@@ -4133,7 +4133,7 @@ blew ของฉัน expectations
 
 โรคร้ายเลือด infusion
 
-
+ติดโรคระบาด
 blighted ลูกธนู
 blighted กรีดร้อง
 blighted สปอร์
@@ -4149,9 +4149,9 @@ blind ยาม
 
 blind จู่โจม
 
-
+ตาบอด
 blinded โดย เดือดดาล
-
+ผ้าปิดตา
 
 ทำให้ตาพร่า dirt
 ทำให้ตาพร่า ฝุ่น
@@ -4166,10 +4166,10 @@ blinded โดย เดือดดาล
 ทำให้ตาพร่า toxin
 ทำให้ตาพร่า webs
 
+ถูกเล่นงานไม่ทันตั้งตัว
 
 
-
-
+กะพริบ
 blink คูลดาวน์ reduction
 blink กระแทก
 blink จู่โจม
@@ -4185,16 +4185,16 @@ blistering พิษ
 blistering เน่า
 blistering tentacle ขี่ ยานพาหนะ
 blistering บาดแผล
-
+สายฟ้าแลบ
 blitz อัญเชิญ
 blitz อัญเชิญ กระตุ้น
 
 blitzkrieg initialize prevent สเปล 01
-
+พายุหิมะ
 blizzard หิน
 
-
-
+ท้องอืด
+บวม
 bloated สิ่งน่าขยะแขยง feign ความตาย
 bloating เบียร์
 บล็อก
@@ -4248,8 +4248,8 @@ bloating เบียร์
 บล็อก2
 blockade ระเบิด bunny - ไฟ
 blockade ระเบิด bunny - น้ำ
-
-
+ถูกบล็อก
+การบล็อก
 blonde การขี่ yak
 เลือด
 เลือด และ ฟ้าร้อง
@@ -4362,10 +4362,10 @@ blonde การขี่ yak
 เลือด เสือ ไหล่
 เลือด worms
 เลือด-soaked invitation
-
+การนองเลือด
 bloodbath ปุ่ม
 
-
+เบอร์รี่เลือด
 เลือดต้ม
 เลือดสายฟ้า
 เลือดสายฟ้า splash
@@ -4422,7 +4422,7 @@ bloodhilt สังหาร เครดิต
 เปื้อนเลือด wyrmhide หมวกเกราะ
 เปื้อนเลือด wyrmhide legs
 เปื้อนเลือด wyrmhide ไหล่
-
+การปล่อยเลือด
 bloodlord's ออร่า
 
 bloodlust สถานะ
@@ -4461,7 +4461,7 @@ bloodspore พิษ
 bloodstone แถบ
 bloodstone เทเลพอร์ต
 เลือดพายุ
-
+เลือดพุ่ง
 bloodtalon ลูกมังกร ออร่า
 
 
@@ -4548,7 +4548,7 @@ bloodthirst รักษา
 
 
 
-
+พิษเลือด
 bloodvine รองเท้าบู้ต
 
 bloodvine เกราะขา
@@ -4700,10 +4700,10 @@ bludgeoning จู่โจม
 น้ำเงิน wyrmrest warden ลำแสง
 น้ำเงิน2
 bluetip เหรียญ
-
+การบลัฟ
 bluff เควส เครดิต
 
-
+ความเบลอ
 blurred ความเร็ว
 blurring ฟัน
 
@@ -4727,13 +4727,13 @@ board ช่วยเหลือ คราฟต์
 board ภาพ
 boarded ช่วยเหลือ คราฟต์
 boarding sub สังหาร เครดิต
-
+เรือลำเล็ก
 boat ไฟ
 boat targeting หุ่นฝึก
 boat เทเลพอร์ต
 bobbing สำหรับ apples
 bodacious ประตู knocker
-
+โดนอัด
 
 ร่างกาย
 ร่างกาย และ วิญญาณ
@@ -4742,7 +4742,7 @@ bodacious ประตู knocker
 ร่างกาย ดึง
 ร่างกาย กระแทก
 ร่างกาย switch
-
+หมัดเข้าลำตัว
 
 bog โบย
 bogblossom ผลักถอย
@@ -4777,9 +4777,9 @@ bold dragon's ตา
 
 
 bold serpent's ตา
+ได้รับการเสริม
 
-
-
+การเสริมกำลัง
 
 สายฟ้า
 สายฟ้า พุ่งชาร์จ bramble
@@ -4821,10 +4821,10 @@ bomb's ไกล
 
 bombard การปกป้อง
 
-
+การทิ้งระเบิด
 bombay แมว
 bombed มัน
-
+เครื่องบินทิ้งระเบิด
 
 bomber ถูกฆ่า
 
@@ -4871,8 +4871,8 @@ bond ของ ที่ val'kyr
 bonechewer กัด
 bonechewer เน่า
 กระดูกเยือกเย็น blizzard
-
-
+ผู้หักกระดูก
+เครื่องบดกระดูก
 bonereaver's คม
 กระดูก ของ bwonsamdi
 กระดูก ของ bwonsamdi ออร่า
@@ -4880,14 +4880,14 @@ bonereaver's คม
 
 bonescythe เกราะอก
 bonescythe หีบ
-
+หนามกระดูก
 
 bonfire ปลอมตัว
 
 bonfire's พร
 bonfire's พร ยกเลิก
-
-
+โป๊ก
+บ้าบอ
 โบนัส
 โบนัส burial trove กุญแจ
 โบนัส หลบ
@@ -4910,9 +4910,9 @@ boogaloo บูม
 หนังสือ ของ stars
 หนังสือ ของ survival
 หนังสือ ของ ที่ ages
-
-
-
+การจอง
+บุ๊กมาร์กแล้ว
+ร้านหนังสือ
 บูม
 บูม รองเท้าบู้ต
 บูม รองเท้าบู้ต bunny ออร่า
@@ -4923,9 +4923,9 @@ boogaloo บูม
 บูม fuse
 บูม ยิง
 บูม ภาพ
-
+คนรุ่นบูมเมอร์
 boomer เบียร์ จู่โจม
-
+บูมเมอแรง
 boomerang ฟ้าผ่า สายฟ้า
 
 boomshroom ระเบิด
@@ -4933,9 +4933,9 @@ boon ของ bwonsamdi
 boon ของ bwonsamdi - พลัง ร่าย
 boon ของ ชีวิต
 boon ของ ที่ loa
-
-
-
+บูสต์
+ถูกบูสต์
+บูสเตอร์
 
 boot heel กับ scrollwork
 boot ไป ที่ หัว
@@ -4957,10 +4957,10 @@ boot โยน
 รองเท้าบู้ต ของ wintry endurance
 
 booze ถ่มน้ำลาย
+โดนตี
+ชายแดน
 
-
-
-
+น่าเบื่อหน่าย
 borean เกราะ ชุด
 borean ลำแสง กระแทก
 borean หนัง
@@ -4969,7 +4969,7 @@ borean หนัง
 เบื่อ ของ เกม
 
 
-
+ยืม
 
 borrowed เวลา
 บอส
@@ -5144,8 +5144,8 @@ borrowed เวลา
 บอส
 บอส3
 
-
-
+บอท
+ทั้งสอง
 both และ
 
 botm - ฟองอากาศ เบียร์ - pop
@@ -5161,7 +5161,7 @@ botm - flowery เบียร์ - grow
 ขวด ของ พิษ
 ขวด ของ wildfire
 ขวด toad
-
+บรรจุขวด
 bottled โกรธ
 ล่าง
 ล่าง fragging
@@ -5186,7 +5186,7 @@ boulder โยน
 boulder โยน เครดิต
 boulder ระดมยิง
 bouldercrag's ระเบิด
-
+เด้ง
 bounce ความสำเร็จ ใช้ ออร่า
 bounce ความสำเร็จ ออร่า
 bouncer ลูก
@@ -5195,7 +5195,7 @@ bouncing สายฟ้า
 bouncing สายฟ้า bounced
 bouncing สายฟ้า กระตุ้น
 bouncing พุ่งชาร์จ
-
+เด้งดึ๋ง
 
 bound เปลวไฟ
 
@@ -5212,22 +5212,22 @@ bountiful อาหาร
 bounty ของ ที่ เก็บเกี่ยว
 ธนู
 ธนู ไป ฉัน
-
-
+ชาม
+ชามหลายใบ
 bowmen หุ่นฝึก
 
 bowmen กลืนกิน mantid
-
-
+คันธนู
+การยิงธนู
 bowshot กระแทก เปลวไฟ อัปเดต
 กล่อง
 กล่อง ของ bombs
 boxed บูม บูม
+มวย
+เด็กผู้ชาย
 
-
-
-
-
+แฟนหนุ่ม
+พวกผู้ชาย
 
 bracelet ของ jade และ coins
 สนับแขน
@@ -5268,7 +5268,7 @@ braided eternium โซ่
 bramble สังหาร
 
 bramblescar growth อัญเชิญ
-
+ไม้เท้าหนาม
 bramblewood เข็มขัด
 bramblewood รองเท้าบู้ต
 bramblewood หมวกเกราะ
@@ -5281,13 +5281,13 @@ brann การบิน เฟส เครื่องหมาย
 brann พลังชีวิต checker
 brann สัญญาณ ไป ตนเอง
 brann แปลงร่าง
-
+ความกล้าบ้าบิ่น
 กล้าหาญ
 brave's พลุไฟ
 brave's พลุไฟ เอฟเฟกต์
 
 bravo company สนาม ชุด
-
+การตะลุมบอน
 brawl บอส ชนะ ตอบโต้
 brawler ระเบิด
 brawler ชิ้นส่วน 00
@@ -5309,8 +5309,8 @@ brazier ไฟ
 
 brazier ของ dancing เปลวไฟ
 brazier ควัน
-
-
+บราซิล
+ชาวบราซิล
 รอสักครู่
 รอสักครู่ สอง นาที
 breach เกราะ
@@ -5361,13 +5361,13 @@ breadth ของ น้ำแข็ง กระตุ้น
 ทำลายล่าง
 ทำลายเร็ว
 
-
+การแตก
 breaking และ entering
 breaking ถัง
 
 breaking ที่ โซ่ตรวน
 breaking ที่ rules
-
+ช่วงพัก
 breaks ที่ mold
 เกราะอก ของ โบราณ steel
 เกราะอก ของ kings
@@ -5391,7 +5391,7 @@ breaks ที่ mold
 ลมหายใจ ของ ที่ ดำ เจ้าชาย
 ลมหายใจ ของ ที่ มังกร
 ลมหายใจ ของ y'shaarj
-
+หายใจ
 breathe ลึก
 
 breathing ไฟ
@@ -5493,7 +5493,7 @@ brewfest setup ลูกเรือ - โกบลิน
 brewfestive holiday พาหนะ
 
 เบียร์หมวกเกราะ
-
+การหมักเบียร์
 brewing ภาพ
 brewmaiden หายไป ควบคุม ออร่า
 
@@ -5512,11 +5512,11 @@ brewmoon festival เทเลพอร์ต
 
 
 brianna's experimental สเปล
-
+สินบน
 สะพาน
 สะพาน อีเวนต์
 
-
+บังเหียน
 Bridle Channe
 brief explanation กรุณา
 brief ทำให้มึน
@@ -5540,7 +5540,7 @@ brightleaf ความผันผวน cd 2
 brightleaf's แก่นสาร
 brightleaf's แก่นสาร ร่ายต่อเนื่อง
 brightly colored ไข่
-
+ความเจิดจ้า
 brilliance ออร่า
 เจิดจ้า
 เจิดจ้า เลือด garnet
@@ -5579,7 +5579,7 @@ brilliance ออร่า
 เจิดจ้า titansteel treads
 เจิดจ้า พ่อมด น้ำมัน
 brinescale พิษ
-
+นำมา
 bring ใน ที่ sub
 bring มัน
 bring เปิด ที่ เกลียด
@@ -5587,7 +5587,7 @@ bring เปิด ที่ เกลียด
 
 
 bringing คุณ ใน
-
+นำมาให้
 brings ข้างหลัง memories
 briny cutter ล่องหน ตนเอง
 
@@ -5601,20 +5601,20 @@ brittle กระดูก
 brittle ราก บอส emote
 
 brittle สัมผัส
-
+พี่ชาย
 bro คว้า
 bro คว้า ไม่ used
 
 bro อะไร
 
 broadcast คริสตัล ข้อความ
-
+การยิงกราด
 brogg's โทเทม
 
 broiled มังกร feast
 broiled ภูเขา trout
 broiling lava ออร่า
-
+ถังแตก
 broke ที่ บันทึก
 แตกหัก
 แตกหัก เป็น นรก
@@ -5682,7 +5682,7 @@ brood เดือดดาล
 
 
 
-
+นำมาแล้ว
 น้ำตาล
 น้ำตาล มังกร turtle
 น้ำตาล elekk
@@ -5703,15 +5703,15 @@ brood เดือดดาล
 น้ำตาล skeletal ม้า
 น้ำตาล งู
 น้ำตาล หมาป่า
-
+เฮ้อ
 bruh ชั่วขณะ
-
+รอยฟกช้ำ
 
 bruising ระเบิด
 brunnhildar ปลอมตัว
 
-
-
+แปรง
+ไฟป่า
 brushfire เผา ออร่า
 brushfire burned พื้นที่ visualization
 brushfire ตรวจสอบ valid location
@@ -5741,7 +5741,7 @@ brute กระแทก
 
 brutusk โซ่ ฟ้าผ่า
 brutusk อัญเชิญ ออร่า
-
+อ้อ
 ฟองอากาศ
 ฟองอากาศ และ abscess อัญเชิญ - นายท่าน
 ฟองอากาศ ลำแสง
@@ -5767,8 +5767,8 @@ brutusk อัญเชิญ ออร่า
 ฟองอากาศ พ่น
 ฟองอากาศ กับดัก ความตาย ออร่า
 ฟองอากาศ บน
-
-
+ลำแสงฟอง
+อยู่ในฟอง
 ฟองอากาศ
 เดือดปุด
 เดือดปุด amber
@@ -5778,7 +5778,7 @@ brutusk อัญเชิญ ออร่า
 เดือดปุด mixture
 เดือดปุด ooze
 เดือดปุด pus
-
+ซ่า
 
 buck ซ้าย คำเตือน
 buck ขวา คำเตือน
@@ -5787,15 +5787,15 @@ buck ขวา คำเตือน
 ถัง lands
 ถัง รายการ
 ถัง ของ meaty หมา อาหาร
-
+พยศ
 budd หุ่นฝึก 01
 budd ผลักถอย
 budd nedreck - ขว้าง ขวดเล็ก
 
 
 buddied บน
-
-
+เพื่อนยาก
+งบประมาณ
 
 บัฟ
 บัฟ อาหาร
@@ -5804,7 +5804,7 @@ buddied บน
 บัฟ ที่ บุก
 บัฟ บน
 บัฟ2
-
+ถูกบัฟ
 buffed บน
 buffeting สายลม ของ susurrus
 บั๊ก
@@ -5850,7 +5850,7 @@ building ไฟ
 building ความเร็ว
 building ความเร็ว เอฟเฟกต์
 building ความเร็ว กระตุ้น
-
+บิลด์
 
 bulging กระเป๋า ของ charms
 
@@ -5861,7 +5861,7 @@ bulldozer exorcism สังหาร เครดิต
 กระสุน ตัวควบคุม เป็นระยะ
 กระสุน ตัวควบคุม อัญเชิญ เอฟเฟกต์ มืด
 กระสุน อัญเชิญ กระตุ้น
-
+หัวดื้อ
 พูดไร้สาระ
 ปราการ
 ปราการ ปลอมตัว
@@ -5878,14 +5878,14 @@ bungie กระโดด 01
 
 bunny ขี่ ยานพาหนะ
 
-
+ทุ่นลอย
 
 burd sticker กระแทก
 burden ของ eternity
 burden ของ guilt
 burden ของ proof
 burden ของ ที่ crown
-
+เบอร์เกอร์
 burgy blackheart's handsome หมวก
 burgy blackheart's pirate หมวก
 burlap trail ambush ดึง
@@ -6031,9 +6031,9 @@ burninate สังหาร เครดิต
 เผาไหม้ บาดแผล
 เผาไหม้ wounds
 เผาไหม้ พิโรธ
-
+ภาวะหมดไฟ
 burnt ต้นไม้ ภาพ
-
+เรอออกมา
 
 burrow โจมตี
 burrow ไกล
@@ -6045,7 +6045,7 @@ burrow เครดิต ไป นายท่าน
 burrow ใน ไป การครอบงำ จุด
 
 burrow ภาพ
-
+ขุดโพรง
 ระเบิด
 ระเบิด ที่ ที่ seams
 ระเบิด ความเสียหาย
@@ -6067,7 +6067,7 @@ burrow ภาพ
 ระเบิด ของ ความเร็ว
 ระเบิด ของ ความเร็ว - permanent
 ระเบิด ยิง
-
+ปะทุ
 
 bursting เมล็ด
 buru แปลงร่าง
@@ -6075,13 +6075,13 @@ bury ใบมีด
 
 
 bury ที่ hatchet
-
+รถบัส
 bus หยุด
+พุ่มไม้
 
+เจ๋งมาก
 
-
-
-
+ยุ่ง
 
 busy ทีหลัง
 busy วันนี้
@@ -6093,8 +6093,8 @@ butcher ดูด
 
 butchering สัตว์
 
-
-
+เนย
+ผีเสื้อ
 ปุ่ม 1
 ปุ่ม 10
 ปุ่ม 2
@@ -6115,10 +6115,10 @@ buttress กับดัก
 ซื้อ
 ซื้อ หนึ่ง วิ่ง
 ซื้อ materials
-
+ซื้อขาด
 
 buzzer พลังร่ายมนตร์
-
+เลื่อยวงเดือน
 
 
 bwonsamdi กระดูก dot
@@ -6144,7 +6144,7 @@ c'est la vie ยาว
 
 caber กระแทก
 caber โยน
-
+หัวเราะคิกคัก
 
 cackling หอน
 
@@ -6152,11 +6152,11 @@ cadaver ทำให้มึน
 cadaver โยน
 
 
-
+คาเฟ่
 กรง ยึด blackout ออร่า
 กรง กับดัก
 กรง กับดัก - อัญเชิญ
-
+ถูกขัง
 
 caimas เปิดใช้งาน ไข่
 caimas เป็นระยะ
@@ -6166,12 +6166,12 @@ cairne pyre เครดิต
 caladis brightspear ล่องหน
 
 calcinder ไฟ ภาพ
+คำนวณ
 
-
-
+คำนวณไว้แล้ว
 calculated รักษา
-
-
+การคำนวณ
+เครื่องคิดเลข
 caledis's ปลอมตัว
 calen humanoid แปลงร่าง
 calico แมว
@@ -6355,7 +6355,7 @@ calico แมว
 เรียก wyrmrest vanquisher
 เรียก xink's shredder
 เรียก2
-
+เรียกแล้ว
 called มัน
 
 calling สำหรับ อากาศ สนับสนุน
@@ -6370,8 +6370,8 @@ calling ที่ birds
 calling ที่ caravan
 calling wildhammer gryphon ผู้ขี่
 calling ไวป์
-
-
+ความใจดำ
+การโทร
 calls สำหรับ aid
 สงบ
 สงบ ก่อน ที่ พายุ
@@ -6384,8 +6384,8 @@ calls สำหรับ aid
 สงบ ที่ พายุ
 calming ล่าง
 calming song ของ ที่ singer
-
-
+แคลอรี่
+มาแล้ว
 came จาก nowhere
 camel รูปปั้นเล็ก สเปล เอฟเฟกต์
 camel ทุบ
@@ -6425,7 +6425,7 @@ Camoflague Impact
 ค่าย aparaje skybox
 ค่าย ฝูง
 ค่าย receives communique
-
+คนตั้งแคมป์
 
 camping ที่ สุสาน
 
@@ -6479,7 +6479,7 @@ camping ที่ สุสาน
 ไม่ได้ type เร็ว
 ไม่ได้ ทำงาน
 ได้2
-
+แคนาดา
 ยกเลิก 85149
 ยกเลิก การเปิดใช้
 ยกเลิก agatha
@@ -6616,17 +6616,17 @@ camping ที่ สุสาน
 ยกเลิก wrynn ออร่า
 ยกเลิก zazzo's auras
 ยกเลิก โซน ออร่า
+ยกเลิกแล้ว
 
 
-
-
+ผู้สมัครเลือกตั้ง
 candied sweet มันฝรั่ง
 
 candle ระเบิด
 
 canh's สมบัติ
 canned ความร้อน
-
+กินพวกเดียวกัน
 cannibalize เนื้อ ภาพ
 cannibalize ภาพ
 ปืนใหญ่
@@ -6683,8 +6683,8 @@ cap ของ ที่ เหนือ
 cap ที่ ธง
 cap ที่ node
 cap ของคุณ ตี
-
-
+มีความสามารถ
+ความจุไฟฟ้า
 
 capacitor โหลดเกิน
 capacitor โทเทม
@@ -6739,11 +6739,11 @@ capper บอส กระโดด
 ถูกยึด โทเทม เป็นระยะ
 ถูกยึด ป่าเถื่อน camel
 ถูกยึด yak
+การจับ
 
 
 
-
-
+กระดองแข็ง
 carapace ของ พระอาทิตย์ และ เงา
 caravan ออร่า
 caravan cart เริ่ม กระตุ้น
@@ -6763,18 +6763,18 @@ caravan ผู้พิทักษ์ ออร่า
 caravan พร้อม
 caravan ภาพ
 
-
-
+การอัดก๊าซ
+คาร์บ
 carcanet ของ ที่ ร้อย magi
 cardboard นักฆ่า
-
-
-
+คาร์ดิโอ
+การดูแล
+ระมัดระวัง
 careful เล็ง
 
-
+อย่างระมัดระวัง
 carefully การเก็บ
-
+สะเพร่า
 caress ของ ความตาย
 
 
@@ -6798,7 +6798,7 @@ carriage ขี่
 
 
 carrion รุมล้อม
-
+แครอท
 carrot ลมหายใจ
 carrot ลมหายใจ อัญเชิญ
 carrot ขุด
@@ -6861,7 +6861,7 @@ cart ควบคุม
 cart ควบคุม ยึด จุด unit ตะวันออก
 cart ควบคุม ยึด จุด unit เหนือ
 cart ควบคุม ยึด จุด unit ใต้
-
+การ์ตูนแอนิเมชัน
 carve หมี flank
 carve เนื้อหนัง
 carve เนื้อ
@@ -6874,7 +6874,7 @@ carving หิน ภาพ
 น้ำตก ของ ebon petals
 น้ำตก ของ petals
 น้ำตก ของ roses
-
+เงินสด
 
 
 cask ของ aged dalaran แดง
@@ -6894,12 +6894,12 @@ cask ของ peaked dalaran แดง
 ร่าย2
 ร่าย3
 ผู้ร่าย
-
+การร่ายเวท
 
 
 ปราสาท
 ปราสาท ของ ทราย
-
+สบายๆ
 
 casual กิลด์
 casual ผู้เล่น
@@ -6913,7 +6913,7 @@ casual ผู้เล่น
 แมว knocked บางอย่าง เหนือ
 แมว รูปปั้น กับ emerald ดวงตา
 แมว2
-
+มหันตภัย
 cataclysm ลมหายใจ
 
 cataclysm พลังร่ายมนตร์
@@ -6942,8 +6942,8 @@ catalyst หนึ่ง
 จับ พวกเขา
 จับ คุณ ทีหลัง
 
-
-
+ปลาดุก
+มหาวิหาร
 catseye ยาอายุวัฒนะ
 
 caught หนึ่ง plainshawk
@@ -6955,7 +6955,7 @@ caught ใน 8k
 caught ปิด ยาม
 caught แดง handed
 caught บน
-
+หม้อต้มยา
 cauldron deposit ตรวจสอบ
 cauldron diluted เอฟเฟกต์
 cauldron อีเวนต์ สำเร็จ
@@ -6977,12 +6977,12 @@ cauldron พิษ ตรวจสอบ
 
 
 
-
+สาเหตุ
 cause และ เอฟเฟกต์
 
-
-
-
+ทำให้เกิดแล้ว
+เป็นเหตุให้
+ก่อให้เกิด
 กัดกร่อน amber
 กัดกร่อน เลือด
 กัดกร่อน gas
@@ -6996,11 +6996,11 @@ cause และ เอฟเฟกต์
 กัดกร่อน พ่น
 กัดกร่อน tar
 กัดกร่อน tar ล้าง บอส บัฟ
-
+จี้ด้วยความร้อน
 cauterize นายท่าน
 cauterize ที่ บาดแผล
 cauterize บาดแผล
-
+ถูกจี้แผล
 cauterizing แกนกลาง
 cauterizing เปลวไฟ
 cauterizing เปลวไฟ charges
@@ -7008,7 +7008,7 @@ cauterizing เปลวไฟ
 cauterizing พลุไฟ
 cauterizing รักษา
 cauterizing จู่โจม
-
+รอบคอบ
 ถ้ำ
 ถ้ำ discovery กระตุ้น
 ถ้ำ ระเบิด
@@ -7016,7 +7016,7 @@ cauterizing จู่โจม
 ถ้ำ ของ scrolls เครดิต
 ถ้ำ-ใน
 
-
+กาเหว่า
 cayden ambush เควส เครดิต
 
 cc ที่นี่
@@ -7028,13 +7028,13 @@ cc ที่ ศัตรูเสริม
 
 
 
-
+ยุติ
 cease เทเลพอร์ต
 
-
+ฉลอง
 
 celebration ระยะเวลา
-
+ความรวดเร็ว
 
 สวรรค์ alignment
 สวรรค์ ลำแสง
@@ -7071,7 +7071,7 @@ celebration ระยะเวลา
 สวรรค์ พายุ
 สวรรค์ ทัวร์นาเมนต์
 สวรรค์ สายลม
-
+เหล่าเทพสวรรค์
 celestials โบนัส
 celestials โบนัส ของดรอป
 celestials ผลัก ของดรอป
@@ -7087,12 +7087,12 @@ cenarion เครื่องราง
 cenarius ทางเข้า หุ่นฝึก
 cenarius อีเวนต์ นายท่าน
 censer ของ นิรันดร์ agony
-
+การตำหนิ
 censure ของ agony
 censure ของ นิรันดร์ agony
+ศูนย์กลาง
 
-
-
+อยู่ตรงกลาง
 central เปลวไฟ การปกป้อง โล่
 centrifuge แกนกลาง พาสซีฟ
 centrifuge แกนกลาง ภาพ
@@ -7107,8 +7107,8 @@ cerulean ของขวัญ ของ ที่ นกกระเรีย�
 
 
 
-
-
+แกลบ
+ความผิดหวังอับอาย
 โซ่
 โซ่ สายฟ้า
 โซ่ เผา
@@ -7133,14 +7133,14 @@ cerulean ของขวัญ ของ ที่ นกกระเรีย�
 โซ่ กับดัก
 โซ่ ภาพ
 โซ่ ภาพ 2
-
+ถูกล่ามโซ่
 chained สายฟ้า
 chained กำ
 chained รักษา
 chained จิตใจ
 
 chained ไป stables
-
+ปืนกล
 
 chaining การปรุง
 
@@ -7166,9 +7166,9 @@ chaining การปรุง
 โซ่ตรวน ของ torture
 โซ่ตรวน ของ woe
 chainsaw ใบมีด
-
-
-
+เก้าอี้
+เป็นประธาน
+จักระ
 chakra ดูด
 
 chalice ของ ที่ ภูเขา kings
@@ -7190,14 +7190,14 @@ chalice ของ ที่ ภูเขา kings
 ความท้าทาย โหมด เริ่ม - ร่ายต่อเนื่อง
 ความท้าทาย โหมด เริ่ม - send อีเวนต์
 ความท้าทาย veraku
-
+ผู้ท้าชิง
 challenger คือ dazed
 challenger's ทาง
 challenger's คบเพลิง
-
+ท้าทาย
 challenging ตะโกน
 
-
+กิ้งก่าเปลี่ยนสี
 แชมป์เปี้ยน
 แชมป์เปี้ยน ของ hellscream
 แชมป์เปี้ยน ของ ramkahen
@@ -7218,7 +7218,7 @@ champion's ใหญ่โต citrine
 
 champion's เสือ opal
 
-
+การแข่งขันชิงแชมป์
 
 
 chance ไป คืนค่า พลังชีวิต เปิด ตี
@@ -7239,9 +7239,9 @@ chance ไป คืนค่า มานา เปิด spellcast
 เปลี่ยน ที่ strat
 เปลี่ยน2
 เปลี่ยน3
-
+เปลี่ยนไปแล้ว
 changed ของฉัน จิตใจ
-
+การเปลี่ยนแปลงต่างๆ
 changing ที่ subject
 ช่องทาง
 ร่ายต่อเนื่อง อากาศ โล่
@@ -7301,7 +7301,7 @@ chao ผู้พิทักษ์ ออร่า
 วุ่นวาย temperament
 chapel เครดิต
 chapel ล่องหน
-
+บท
 chapter 1 completion อีเวนต์
 chapter 2 completion อีเวนต์
 chapter และ verse
@@ -7373,7 +7373,7 @@ charbroiled เสือ steak
 อัดประจุ stormhammer บอส emote
 อัดประจุ titanium specs
 อัดประจุ สัมผัส
-
+กำลังชาร์จ
 
 charging ox คลื่น
 charging ox คลื่น v2
@@ -7409,7 +7409,7 @@ charging บน
 เครื่องราง sully
 เครื่องราง taylor
 เครื่องราง woodland สิ่งมีชีวิต
-
+ถูกมนต์สะกด
 charred หมี kabobs
 charred ดิน
 charred หมาป่า เนื้อ
@@ -7418,26 +7418,26 @@ charscale ขา เกราะ
 
 chase ล่าง
 chase พวกเขา
-
-
-
+กำลังไล่ล่า
+ลงโทษ
+ถูกลงโทษ
 แชท
 แชท ฟองอากาศ
 แชท emote ออร่า
 แชท คือ ตาย
 chaz's ทดสอบ
-
+ถูก
 
 cheap ยิง
 
 cheaper คอมโบ moves
 cheaper ดรูอิด shapeshifting
-
+โกง
 cheat ความตาย
 cheat หยิบ
 cheated ความตาย
-
-
+คนขี้โกง
+การโกง
 cheating ความตาย
 ตรวจสอบ
 ตรวจสอบ การต่อสู้
@@ -7464,26 +7464,26 @@ cheating ความตาย
 ตรวจสอบ ของคุณ mail
 ตรวจสอบ ของคุณ messages
 
-
+ชำระเงิน
 ตรวจสอบจุด
-
-
+จิ๊บๆ
+เชียร์
 cheer บน yi-mo ละทิ้ง
-
-
+ร่าเริง
+ไชโย
 ชีส
 ชีส หัว
 ชีส มัน
 ชีส strat
 
-
+เชฟ
 chef's หมวก
 cheiftain จู่โจม
 chemical ระเบิด
 chemical เมฆ
 chemical เปลวไฟ
 
-
+เคมี
 chen carries หนึ่ง ถังเบียร์
 chen's festival เบียร์
 
@@ -7502,7 +7502,7 @@ chests invisible ลำแสง
 chewing เลือด splatters
 chewing ออก
 
-
+ชี่
 chi ระดมยิง
 chi ระเบิด
 chi เบียร์
@@ -7519,24 +7519,24 @@ chi-ji สิ้นหวัง beams กระตุ้น
 
 chi-ji's ความท้าทาย
 chi-ji's ความหวัง
-
+ไก่
 chicken อาหาร
 chicken ความเดือดดาล
 chicken กระโดด
 
 chicken ตาข่าย
 chicken อื่น
-
+หัวหน้า
 
 chieftain's โทเทม สถานะ
 chieftan's เรียก
 
 chihozen binono ถังเบียร์ ออร่า
-
+ผื่นเหตุหนาว
 เด็ก
 เด็ก ของ tortolla
 เด็ก2
-
+เป็นเด็ก
 เด็กชอบ wonder
 
 children ของ deathwing
@@ -7576,8 +7576,8 @@ chilled ไป ที่ กระดูก
 เยือกเย็น คลื่น
 เยือกเย็น สายลม
 เยือกเย็น words
-
-
+หนาวสั่น
+หนาวนิดๆ
 chimaeron ความสามารถ
 chimaeron ประชิด attacks
 chimera ยิง
@@ -7587,25 +7587,25 @@ chimeric ถุงมือ
 chimeric เกราะขา
 chimeric เสื้อกั๊ก
 
-
+ภาษาจีน
 
 
 chirping กล่อง
 chiseling ลำแสง
 
-
+คลอโรฟอร์ม
 
 cho's ระเบิด
 
 cho's มือ ปืนใหญ่
 cho's teapot นายท่าน
 
-
+ช็อกโกแลต
 chocolate celebration เค้ก
 
 
 
-
+คณะนักร้อง
 รัดคอ 'em ออก
 สำลัก
 สำลัก เมฆ
@@ -7643,13 +7643,13 @@ choose วิญญาณ
 
 
 
-
+สับ
 
 chop ต้นไม้
-
+ท่อนฮุก
 chosen ของ elune
 chosen หนึ่ง
-
+คริสต์มาส
 chromatic ความโกลาหล
 chromatic เสื้อคลุม
 chromatic ถุงมือเหล็ก
@@ -7700,14 +7700,14 @@ cindercloth เสื้อคลุม
 cindercloth เสื้อกั๊ก
 
 cindergut เผา
-
+ถ่านไฟ
 
 cinderslither ออร่า
 
 cinderweb cocoon ความเสียหาย
 cinderweb ไข่ hatch
 
-
+โรงภาพยนตร์
 cinematic - จิตใจ ควบคุม
 cinematic ตัวจับเวลา
 
@@ -7722,7 +7722,7 @@ cinematic ตัวจับเวลา
 วงกลม เป้าหมาย
 circlet ของ เวทลึกลับ พลัง
 
-
+ละครสัตว์
 
 cities ใน ฝุ่น
 
@@ -7732,7 +7732,7 @@ citrine แหวน ของ rapid การรักษา
 เมือง
 เมือง attacks ผู้ป้องกัน onspawn
 ck line ดาเมจ ทดสอบ
-
+อ้างสิทธิ์
 claim ชายหาด ด้าน real estate
 
 
@@ -7740,11 +7740,11 @@ clam แถบ
 
 
 clamshell แถบ
-
-
+เผ่า
+ตบมือ
 clap 'em ใน irons
-
-
+ปรบมือแล้ว
+การปะทะ
 คลาส
 คลาส เครดิต เอฟเฟกต์
 คลาส dismissed
@@ -7756,7 +7756,7 @@ clap 'em ใน irons
 คลาส training เครดิต เป็นระยะ
 
 
-
+เพื่อนร่วมชั้น
 
 กรงเล็บ
 กรงเล็บ และ rake ความเสียหาย โบนัส
@@ -7916,15 +7916,15 @@ cleanup กัดกร่อน tar
 
 
 
-
-
+การอนุญาต
+ร่ายฟรี
 clearcasting กระตุ้น
-
+เคลียร์แล้ว
 cleared สำหรับ เทเลพอร์ต
 cleared นี้ room
 clearing เนื้อหา
 clearing ไป บอส
-
+อย่างชัดเจน
 clearly ที่ ดีที่สุด
 clearly ที่ แย่ที่สุด
 เคลียร์เควสต์
@@ -7937,10 +7937,10 @@ clearquests ออร่า
 ออก กระตุ้น
 
 cleaver โยน
-
+การผ่า
 clefthide ขา เกราะ
-
-
+ความเมตตา
+กำแน่น
 
 clever ashyo's การรักษา ทรงกลม
 clever plant ปลอมตัว
@@ -7952,7 +7952,7 @@ click ที่ ลูกแก้ว
 click ไป ขี่ กระตุ้น
 
 
-
+ตอนจบค้างคา
 cliffwalker ไฟ
 cliffwalker post เฟส เควส 05
 cliffwalker post เฟส เควส 06
@@ -8018,7 +8018,7 @@ clip นั้น ขวา ตอนนี้
 พรางตัว chicken
 พรางตัว chicken เสื้อคลุม
 
-
+นาฬิกา
 
 clockwork กล่อง
 clockwork โนม
@@ -8053,12 +8053,12 @@ clone แปลงร่าง prep
 ปิด recruitment
 ปิด tesseract เอฟเฟกต์
 
-
+การปิด
 closing ที่ พอร์ทัล
 ผ้า
 
 
-
+การแข็งตัวของเลือด
 เมฆ
 เมฆ ออร่า
 เมฆ ระเบิด
@@ -8079,23 +8079,23 @@ clouded จิตใจ
 
 เมฆตี
 cloudstrike ครอบครัว หมวกเกราะ
+มีเมฆมาก
 
 
 
 
 
-
-
-
+ตัวตลก
+คลับ
 club กระแทก
-
-
+ถูกกระบองตี
+ไม่รู้เรื่อง
 clump ตรวจสอบ
 clumsy ยิง
 
 cluster จรวด
 cluster ยิง
-
+ช่วงชี้ขาด
 clutch คือ ใน ของเรา เลือด
 clutch ชั่วขณะ
 clutch ของ ความตาย
@@ -8105,7 +8105,7 @@ clutched มัน
 clutches ของ ชั่วร้าย
 
 
-
+แข็งตัว
 
 
 coalescing เงา
@@ -8143,7 +8143,7 @@ cobalt skeleton กุญแจ
 
 cobalt triangle โล่
 cobalt สงคราม talbuk
-
+งูเห่า
 cobra ลูกมังกร
 cobra ยิง
 cobra จู่โจม
@@ -8152,11 +8152,11 @@ cobrahide ขา เกราะ
 cobrahn อสรพิษ ร่าง
 cobrascale ถุงมือ
 
-
-
-
-
-
+ไก่ตัวผู้
+นกค็อกคาเทล
+รังไหม
+ถูกห่อในรังไหม
+โค้ด
 กาแฟ
 กาแฟ ทำลาย
 หีบ การเปิดใช้ ภาพ
@@ -8179,7 +8179,7 @@ coilfang นักล่า พาสซีฟ
 เหรียญ ของ serendipity
 เหรียญ sparkle
 เหรียญ โยน
-
+บังเอิญ
 เย็น
 เย็น ชำระล้าง
 เย็น ตา
@@ -8208,7 +8208,7 @@ coliseum 5 ผู้ร่ายเครื่องประดับ
 coliseum 5 ฮีลเลอร์ เครื่องประดับ
 coliseum 5 ประชิด เครื่องประดับ
 coliseum 5 แทงค์ เครื่องประดับ
-
+การล่มสลาย
 collapse เปิด แทงค์
 collapsing ถ้ำ
 
@@ -8245,9 +8245,9 @@ collateral ความเสียหาย เครดิต
 การเก็บ fallout
 การเก็บ strange ore
 collection สำเร็จ
+การชน
 
-
-
+โคโลญ
 
 cologne เป็นระยะ ออร่า
 
@@ -8255,7 +8255,7 @@ cologne เป็นระยะ ออร่า
 
 color ฉัน impressed
 
-
+มีสีสัน
 
 
 colossal ออก
@@ -8264,7 +8264,7 @@ colossal เดือดดาล
 colossal ทุบ
 colossal จู่โจม
 colossal กวาด
-
+ยักษ์ใหญ่
 colossus ทุบ
 column ของ น้ำแข็ง
 column ของ แสง
@@ -8316,9 +8316,9 @@ combining untainted วิญญาณ
 คอมโบ แต้ม
 คอมโบ ต่อย
 combobulating พ่น
-
-
-
+ลุกไหม้
+ติดไฟได้
+การเผาไหม้
 combustion กระแทก
 combustion เป็นระยะ
 มา
@@ -8331,9 +8331,9 @@ combustion เป็นระยะ
 มา กับ ฉัน
 มาข้างหลัง
 มาข้างหลัง kings
+ตลก
 
-
-
+ดาวหาง
 
 
 
@@ -8351,7 +8351,7 @@ comfy racoonskin หมวก
 command ปีศาจ
 
 commandeered ปืนใหญ่ เอฟเฟกต์
-
+ผู้บัญชาการ
 commander ยืน พร้อม
 commanders' พลัง
 commanding ตะโกน
@@ -8369,24 +8369,24 @@ commune กับ ที่ ancestors
 communication ทำลายล่าง
 communication broke ล่าง
 communication คือ กุญแจ
-
+ศีลมหาสนิท
 communique - อัญเชิญ another เป้าหมาย
 
-
+การจัดทีม
 compact เก็บเกี่ยว reaper
 compact เก็บเกี่ยว reaper ชุด
-
+อัดแน่น
 เพื่อน
 เพื่อน แชท สเปล
 เพื่อน เป็นระยะ รักษา
 
+เปรียบ
 
-
-
-
+เข็มทิศ
+ถูกบังคับ
 
 compelling vision ส่วน 02
-
+แข่งขันสูง
 
 เสร็จสิ้น
 สำเร็จ alterac หุบเขา รายวัน เควส
@@ -8412,7 +8412,7 @@ compelling vision ส่วน 02
 สำเร็จ warsong gulch รายวัน เควส
 สำเร็จ warsong gulch เควส
 completed การทดสอบ
-
+โดยสิ้นเชิง
 
 
 
@@ -8423,10 +8423,10 @@ completion อีเวนต์ - พันธมิตร
 completion อีเวนต์ - ฝ่ายมาร
 
 
-
+การหมักปุ๋ย
 compound ตา
-
-
+บีบอัด
+การประนีประนอม
 
 
 
@@ -8438,8 +8438,8 @@ concealing หมอก
 
 
 concentration ออร่า
-
-
+เป็นห่วง
+คอนเสิร์ต
 
 conclusion ตัวจับเวลา ออร่า
 concoction กระแทก
@@ -8456,15 +8456,15 @@ concussive กระทืบ
 concussive จู่โจม
 concussive ขว้าง
 concussive คลื่น
-
-
-
+การประณาม
+การควบแน่น
+ควบแน่น
 
 
 condesned มานา powder
 conductive โล่
 conductive น้ำ
-
+การนำไฟฟ้า
 conduit เลเวล
 conduit โหลดเกิน
 conduit ไป ที่ วิญญาณ อาณาจักร
@@ -8475,8 +8475,8 @@ conduit ไป ที่ วิญญาณ อาณาจักร
 กรวย ของ ฟ้าผ่า
 กรวย สเปล
 cones แตกหัก
-
-
+สารภาพ
+คำสารภาพ
 confessor ความสำเร็จ
 confessor's พิโรธ
 confidence ของ kros
@@ -8485,13 +8485,13 @@ confidence ของ kros
 
 configure siege - สะอาด บน
 
-
+การยืนยัน
 confirmation prompt กระตุ้น
 
-
+จุดไฟ
 conflagrate ตนเอง ทำงาน
 conflagrated อาวุธ
-
+เพลิงไหม้ใหญ่
 conflagration ระเบิด
 confounding ระเบิด
 confounding เปลวไฟ
@@ -8499,14 +8499,14 @@ confounding เปลวไฟ
 สับสน cansis
 สับสน feeling
 สับสน ogre
-
+ความสับสน
 congeal เลือด
 congealed เลือด
 congealed สิ้นหวัง
 congealed สิ้นหวัง ภาพ
 congealed ความสยองขวัญ
 congealed ความสยองขวัญ ภาพ
-
+จับตัวเป็นก้อน
 congealing เลือด
 ยินดีด้วย
 ยินดีด้วย เปิด
@@ -8553,7 +8553,7 @@ congealing เลือด
 เสก น้ำ
 conjuring อาหาร
 conjuring น้ำ
-
+เชื่อมต่อแล้ว
 connected อาณาจักร
 
 
@@ -8565,23 +8565,23 @@ conquest ของ ที่ ancients
 conquest แต้ม
 
 consecrated อาวุธ
-
+การถวาย
 
 
 conservator's กำ
 conservatory เทเลพอร์ต
-
-
-
+พิจารณา
+สม่ำเสมอ
+คอนโซล
 constant รูน
 constellation เฟส เอฟเฟกต์
 constellation เฟส กระตุ้น
-
-
-
+ท้องผูก
+รัฐธรรมนูญ
+รัด
 constricting โซ่ตรวน
 
-
+การรัด
 constriction โทเทม ออร่า
 
 
@@ -8636,12 +8636,12 @@ consumed ความหวัง
 
 consumption เอฟเฟกต์
 consumption เป็นระยะ
-
+ติดต่อ
 
 contagion ของ เน่า
 container ของ rats
 containment ลำแสง
-
+การไตร่ตรอง
 contender's การป้องกัน
 contender's dragonscale เข็มขัด
 contender's dragonscale รองเท้าบู้ต
@@ -8712,8 +8712,8 @@ contender's wyrmhide ไหล่
 เนื้อหา ผู้สร้าง
 เนื้อหา drought
 
-
-
+บริบท
+ทวีป
 
 contributing ไม่มีอะไร
 ควบคุม
@@ -8753,9 +8753,9 @@ controlled pandaren freedom เครดิต
 convalescence ของ สายลม
 
 conversing กับ anduin
-
+การแปลง
 conversion ลำแสง
-
+แปลง
 convert รูน ทดสอบ
 convert ไป เกม เวลา
 convert ไป ทอง
@@ -8801,14 +8801,14 @@ cookie's หมวก
 คูลดาวน์2
 
 คูลดาวน์ บน
-
+เย็นลงแล้ว
 cooling ลมหายใจ
 cooling ล่าง
 cooling ปิด
 
-
+ประสานงาน
 coordinate ดีกว่า
-
+รับมือได้
 cope และ seethe
 
 ทองแดง
@@ -8861,13 +8861,13 @@ corlok's กะโหลก ระดมยิง
 corlok's กะโหลก ระดมยิง knockdown
 
 
-
+จนมุม
 cornish rex แมว
 coronet ของ verdant เปลวไฟ
+สิบโท
+บรรษัท
 
-
-
-
+ความเป็นรูปธรรม
 ศพ ระเบิด
 ศพ ระเบิด
 ศพ ระเบิด
@@ -8888,7 +8888,7 @@ corrode เนื้อหนัง
 corroded จิตใจ
 corroded saronite คม
 
-
+การกัดกร่อน
 กัดกร่อน กรด
 กัดกร่อน กรด ลมหายใจ
 กัดกร่อน กรด ถ่มน้ำลาย
@@ -9263,7 +9263,7 @@ cosmic ทุบ
 cosmic ทุบ ภาพ สถานะ
 cosmic จู่โจม
 costs หนึ่ง แขน และ หนึ่ง ขา
-
+ไอ
 
 could เป็น ดีกว่า
 could เป็น แย่กว่า
@@ -9288,34 +9288,34 @@ countdown ไป ดึง
 ตอบโต้ ยิง
 ตอบโต้โจมตี
 ตอบโต้พุ่งชาร์จ
-
+ถูกโต้กลับ
 ตอบโต้หยิบ
 ตอบโต้สเปล
 ตอบโต้ตี
+ประเทศ
 
 
-
-
+คูปอง
 
 
 course แผนที่
 court ของ กระดูก เฟส shift
 court ของ กระดูก prep
-
+ลูกพี่ลูกน้อง
 
 cover ที่ ฮีลเลอร์
 covered ใน watermelon
 covering คุณ
 วัว
 วัว innards visible
-
+คนขี้ขลาด
 coward's ทาง ออก
-
-
+ความขลาด
+ความขี้ขลาด
 cowardly citizen กระตุ้น
 cowardly การบิน
 cowardly peasant กระตุ้น
-
+หดตัวด้วยความกลัว
 cower ใน ทำให้กลัว
 cowering คำราม
 coyote วิญญาณ depawn ออร่า
@@ -9330,19 +9330,19 @@ crab ปลอมตัว
 
 
 crab กับดัก ภาพ
-
+ปู
 
 
 crack ยิง
 crack ที่ whip
-
+แตกร้าว
 cracked คริสตัล ขวดเล็ก
 cracked ดิน ภาพ
 cracked mogu รูนหิน
 
 cracking ระเบิด
 cracking หิน
-
+เสียงแตกเปรี๊ยะ
 แตกประกาย เปลวไฟ
 แตกประกาย เปลวไฟ
 แตกประกาย ความเดือดดาล
@@ -9388,7 +9388,7 @@ crafty ระเบิด
 crafty สเปล
 crafty เสือ opal
 
-
+การท่องจำ
 
 
 cranberry เซิร์ฟเวอร์
@@ -9409,7 +9409,7 @@ crane's พร
 
 crash ของ เดือดดาล
 crash ของ waves
-
+ชน
 
 crashin' thrashin' racer ตัวควบคุม
 
@@ -9429,7 +9429,7 @@ crashing คลื่น
 ลัง ภาพ
 crates ถือ
 crates สังหาร เครดิต
-
+ขี้ขลาด
 crawler ทุ่นระเบิด
 crawler ทุ่นระเบิด ระเบิด
 crawler ทุ่นระเบิด ตัวควบคุม เป็นระยะ
@@ -9452,7 +9452,7 @@ crazy alchemist's ยา
 crazy มานา regen
 
 
-
+ครีม
 สร้าง
 สร้าง aberration
 สร้าง สิ่งน่าขยะแขยง
@@ -9923,8 +9923,8 @@ crazy มานา regen
 เครดิต การ์ด
 เครดิต สำหรับ arresting slaghammer
 เครดิต ที่ไหน เครดิต คือ due
-
-
+คืบคลาน
+ไม้เลื้อย
 creeper ไข่
 creeper ไข่ anim replace ชุด
 
@@ -9945,14 +9945,14 @@ creepy ลัง หา เป้าหมาย
 creepy ลัง คว้า
 creepy ลัง พาสซีฟ
 
-
-
+เผาศพ
+การเผาศพ
 crepuscular ม่าน
 crescendo ของ suffering
 crest ของ retribution
 ลูกเรือ
 
-
+สีแดงเข้ม
 crimson กรด
 crimson เนรเทศ
 crimson เลือด ของ shu'ma
@@ -9989,12 +9989,12 @@ crimson พายุคลั่ง
 crimson กำแพง
 crimson น้ำ strider
 
+น่าอาย
 
 
 
 
-
-
+ทำให้พิการ
 cripple สถานะ
 crippling กัด
 crippling ระเบิด
@@ -10021,7 +10021,7 @@ criteria สำเร็จ
 
 
 
-
+สัตว์ตัวเล็ก
 critter กัด
 
 
@@ -10029,7 +10029,7 @@ critter กัด
 critter-killer โจมตี
 
 
-
+จระเข้
 
 
 
@@ -10037,7 +10037,7 @@ critter-killer โจมตี
 crocolisk นอน
 
 crocolisk แปลงร่าง
-
+กากบาท
 
 cross แผนที่
 cross เหนือ
@@ -10045,11 +10045,11 @@ cross อาณาจักร
 cross เซิร์ฟเวอร์
 cross นั้น สะพาน
 cross ผ่าน
-
-
+หน้าไม้
+หน้าไม้หลายคัน
 crossed เหนือ
-
-
+หมอบ
+อีกา
 
 
 crow ความเร็ว
@@ -10074,10 +10074,10 @@ crude rubbing ชุด
 
 crude twilight ปลอมตัว
 crude twilight ปลอมตัว 2
-
-
-
-
+โหดร้าย
+ความโหดร้าย
+ล่องเรือ
+พังทลาย
 crumbling ส่วนโค้ง
 
 crumbling หิน
@@ -10099,7 +10099,7 @@ crusader's spire ชัยชนะ
 crusader's ขาว warhorse
 crusader's พิโรธ
 
-
+บดขยี้
 crush เกราะ
 
 crush กระตุ้น
@@ -10142,7 +10142,7 @@ crusher's เรียก
 ร้อง ของ ที่ ตาย
 ร้อง ของ ที่ ท้องฟ้า
 ร้อง ออก ใน สิ้นหวัง
-
+ขี้แย
 
 
 crying ที่ นี้
@@ -10153,7 +10153,7 @@ cryomatic 16 แช่แข็ง lens
 crypt scarab เกลียด
 crypt scarab รุมล้อม
 
-
+สกุลเงินดิจิทัล
 คริสตัล
 คริสตัล ดูดซับ ร่ายต่อเนื่อง
 คริสตัล barbs
@@ -10222,7 +10222,7 @@ crystalized มานา residue
 ผลึก พุ่งพล่าน
 ผลึก tangler
 ผลึก tether
-
+ตกผลึก
 crystallized อากาศ
 crystallized ดิน
 crystallized ไฟ
@@ -10274,9 +10274,9 @@ cult ปลอมตัว
 
 cultivate packet ของ เมล็ด
 cultivated พลัง
-
+การเพาะปลูก
 หี
-
+ถ้วย
 cup ของ kafa
 cupid's ลูกธนู
 
@@ -10294,15 +10294,15 @@ cured กลาง ซ่อน
 cured rugged ซ่อน
 cured thick ซ่อน
 
-
+อยากรู้อยากเห็น
 curious bronze เวลาชิ้น
 curious oracle ลูกมังกร
 
 
 curling ดำ cord
 curling ควัน
-
-
+คนขี้บ่น
+สกุลเงิน
 
 current สถานะ ของ ที่ เกม
 curruption ของ สงคราม สะอาด-บน
@@ -10417,9 +10417,9 @@ custom 08 สถานะ
 custom กระแทก 06
 custom กระแทก 07
 custom เดิน
+ศุลกากร
 
-
-
+ตัด
 cut และ dry
 cut azerothian เพชร
 
@@ -10431,18 +10431,18 @@ cut ปิด
 cut ที่ การรักษา
 cut ไป ดำ
 cut ไป ที่ chase
-
-
+ลดคูลดาวน์
+น่ารักจัง
 
 cutter laser เป้าหมาย
 cutting คม
 cutting มัน ปิด
 
 
-
+สีฟ้าอมเขียว
 cyanigosa แปลงร่าง
 
-
+ปั่นจักรยาน
 
 พายุหมุน
 พายุหมุน ดึงความสนใจ
@@ -10467,7 +10467,7 @@ cyrukh ไฟ ชุด
 
 d'uuurps เครื่องตกแต่ง
 
-
+พ่อ
 dadanga's พร
 
 
@@ -10477,9 +10477,9 @@ dadanga's พร
 มีด จู่โจม iv
 มีด จู่โจม v
 มีด ขว้าง
+มีดสั้น
 
-
-
+ภารกิจรายวัน
 รายวัน
 รายวัน เควส
 
@@ -10521,7 +10521,7 @@ dalaran พ่อมด ปลอมตัว
 ความเสียหาย ทดสอบ
 ดาเมจ
 ความเสียหาย3
-
+เสียหาย
 damaged building รางวัล
 damaged ดำดิ่ง หมวกเกราะ
 damaged คุกคาม copy
@@ -10532,7 +10532,7 @@ damaging tunnel bore กระดูก พาสซีฟ
 
 dampen harm เครื่องตกแต่ง
 dampen เวทมนตร์
-
+การลดทอนพลัง
 dampening สนาม
 dampening คลื่น
 damsel โดย ที่ shore สังหาร เครดิต
@@ -10568,7 +10568,7 @@ dangerous น้ำ
 dangle ป่าเถื่อน carrot
 
 
-
+กล้าเสี่ยง
 
 มืด
 มืด animus
@@ -10754,7 +10754,7 @@ darkbrand ไหล่
 มืดเบียร์ lager
 darkcrest taskmaster มีชีวิต
 
-
+ทำให้มืด
 
 
 
@@ -10849,12 +10849,12 @@ darting carp ความตาย
 darting เปลวไฟ
 darting ลูกมังกร
 dartol's คทา
-
+พุ่งตัว
 
 
 dash n' สังหาร
 dash ของ spice
-
+หล่อเท่
 
 dashing จู่โจม
 dashing จู่โจม ไม่ used
@@ -10864,13 +10864,13 @@ dashing จู่โจม การปกป้อง
 ข้อมูล miner's delight
 ข้อมูล scan
 ข้อมูล ลำธาร
-
+ล้าสมัย
 
 daughter ของ เปลวไฟ
 daunting ขู่คำราม
 
 
-
+ไปกันเถอะ
 รุ่งอรุณ
 รุ่งอรุณ treaders
 dawn's ดอกไม้บาน conversation starter 1
@@ -10891,12 +10891,12 @@ dawnsteel ไหล่
 วัน2
 
 วัน
-
+กลางวัน
 
 daze ภูมิคุ้มกัน
 daze ภูมิคุ้มกัน ยกเลิก
 daze ตนเอง
-
+งุนงง
 dazed - avenger's โล่
 dazed และ สับสน
 dazing โล่
@@ -10922,10 +10922,10 @@ deactivate ทั้งหมด anvils
 deactivate พลัง สนาม
 deactivate กลางคืน เอลฟ์ พระจันทร์ คริสตัล
 
-
+ปิดใช้งาน
 deactivated ปรากฏ ผู้ดูแล
 deactivated ป้อมปืน ความตาย รายงาน
-
+กำลังปิดใช้งาน
 deactivating พลัง source
 ตาย
 ตาย และ buried
@@ -10952,9 +10952,9 @@ deactivating พลัง source
 ตาย โซน
 ตาย-eye's intuition
 ตาย2
-
-
-
+ทำให้ชา
+มือแม่นปืน
+กำหนดส่ง
 ร้ายแรง กรด
 ร้ายแรง เล็ง
 ร้ายแรง ametrine
@@ -11008,7 +11008,7 @@ deadmines ไดนาไมต์
 
 ตายลม web
 ตายโซน
-
+หูอื้อ
 deafening หอน
 deafening คำราม
 deafening กรีดร้อง
@@ -11111,7 +11111,7 @@ death's ผลัก
 deathblade จรวด ระดมยิง
 deathblood พิษ
 ความตายเบ่งบาน
-
+ฟาดดับ
 
 ความตายสายฟ้า
 
@@ -11164,7 +11164,7 @@ deathwing's กำแพง ของ ไฟ
 
 debatably ดีกว่า
 
-
+ทำให้อ่อนแอ
 debilitating ลำแสง
 debilitating พุ่งชาร์จ
 
@@ -11174,9 +11174,9 @@ debilitating พ่น
 debilitating จู่โจม
 debilitating สัมผัส
 debilitating พิษ
-
+ความอ่อนเพลีย
 debit การ์ด
-
+เศษซาก
 ดีบัฟ
 ดีบัฟ ทั้งหมด resist
 ดีบัฟ expired
@@ -11186,16 +11186,16 @@ debit การ์ด
 ดีบัฟ spam ทดสอบ
 ดีบัฟ uber รักษา เหนือ เวลา
 ดีบัฟ2
-
-
+ติดดีบัฟ
+ดีบัก
 debug - ออร่า สถานะ ชุด บั๊ก
 debug - console เขียน
 debug สร้าง samophlange manual
-
+ตัดหัว
 decapitating ต่อย
 decapitating จู่โจม
 decapitating ตวัด
-
+การตัดหัว
 
 ผุพัง
 ผุพัง เนื้อหนัง
@@ -11205,13 +11205,13 @@ decayed พลัง
 deceitful ระเบิด
 deceptively ง่าย
 deceptively ยาก
-
-
+ตัดสิน
+ทำลายย่อยยับ
 decimate สถานะ
 decimating จู่โจม
-
+การทำลายล้างครั้งใหญ่
 decimation ใบมีด
-
+ถอดรหัส
 
 deck ไฟ
 deck ไฟ ความเสียหาย เป็นระยะ
@@ -11221,14 +11221,14 @@ deck ของ trades
 
 declined ที่ เชิญ
 declined ที่ ฟื้นคืนชีพ
-
-
-
+การถอดรหัส
+ย่อยสลาย
+กำลังรื้อถอน
 decontaminate ด่าน 1
 decontaminate ด่าน 2
 decontaminate ด่าน 3
-
-
+การฆ่าเชื้อ
+เป้าล่อ
 decoy ระเบิด
 
 decrease มานา cost - เวทลึกลับ
@@ -11243,9 +11243,9 @@ decree ของ ที่ มืด lady
 
 
 
-
-
-
+กำลังถอดรหัส
+ตายแล้ว
+ทุ่มเทให้
 ลึก
 ลึก bellow
 ลึก ลมหายใจ
@@ -11344,8 +11344,8 @@ defiant และ โกรธเกรี้ยว
 defias ปลอมตัว
 defias หอคอย ii
 defias หอคอย iii
-
-
+กระตุกหัวใจ
+ทำให้แปดเปื้อน
 
 defiled พื้น
 defiling ออร่า
@@ -11354,7 +11354,7 @@ defiling ออร่า
 definitely สุดท้าย เกม
 
 deflecting สายลม
-
+การเบี่ยงเบน
 deforestation เครดิต
 
 deft ถ่านไฟ topaz
@@ -11365,15 +11365,15 @@ deft ใหญ่โต citrine
 deft เสือ opal
 
 
-
+การเสื่อม
 degenerative กัด
-
-
+การลดระดับ
+องศา
 degreelessness โหมด
+หลายองศา
 
 
-
-
+ขาดน้ำ
 ล่าช้า
 ล่าช้า ออร่า
 ล่าช้า ตัวจับเวลา
@@ -11415,8 +11415,8 @@ delicious เนื้อ
 
 
 
-
-
+น่ายินดี
+เพ้อ
 delirious ฟัน
 ส่งมอบ
 ส่งมอบ drunk stag
@@ -11428,7 +11428,7 @@ delirious ฟัน
 ส่งมอบ lotus เมล็ด
 ส่งมอบ soup
 ส่งมอบ stolen ม้า
-
+การปลดปล่อย
 delivering หนึ่ง ถังเบียร์ ระเบิด
 การส่งมอบ ลูกศิษย์
 การส่งมอบ cart เริ่ม กระตุ้น
@@ -11436,20 +11436,20 @@ delora ตะโกน exclusion 1
 delora ตะโกน exclusion 2
 delora ตะโกน exclusion 3
 delora ตะโกน exclusion 4
-
+น้ำท่วมใหญ่
 deluge ออร่า ยกเลิก
 deluge ของ เงา
-
+หลงผิด
 delusions ของ jin'do
 
 deluxe noodle cart ชุด
 
-
+สลายร่าง
 dematerialize เกราะ
-
+ภาวะสมองเสื่อม
 demo ตะโกน sensor
-
-
+ประชาธิปไตย
+รื้อถอน
 demolish เกราะ
 
 demolisher ปืนใหญ่
@@ -11554,15 +11554,15 @@ demolisher ยิง
 demonology พ่อมด
 
 demons ของ ที่ past
-
+ทำให้หมดกำลังใจ
 demoralizing ธง
 
 demoralizing คำราม
 demoralizing กรีดร้อง
 demoralizing ตะโกน
+ถูกลดตำแหน่ง
 
-
-
+ประณาม
 หนาแน่น blasting powder
 หนาแน่น ไดนาไมต์
 หนาแน่น embersilk bandage
@@ -11571,19 +11571,19 @@ demoralizing ตะโกน
 หนาแน่น หิน รูปปั้น
 หนาแน่น weightstone
 dented โล่ ของ horuz killcrow
+ทันตแพทย์
 
-
-
+การออกเดินทาง
 
 dependable ความเสียหาย
+ที่พึ่งพา
 
-
-
+ทำให้หมด
 deplete ที่ กุญแจ
-
+หมดเกลี้ยง
 depleted โทเทม เครดิต
 depleted-kyparium จรวด
-
+การหมดลง
 deploy ระเบิด-bot
 deploy บูม กล่อง
 
@@ -11599,9 +11599,9 @@ deploy tactical มานา ระเบิด
 depositing ป่าดงดิบ hops
 depositing liquid ไฟ
 depositing วิญญาณ-kissed น้ำ
-
-
-
+ความเลวทราม
+ซึมเศร้า
+โรคซึมเศร้า
 
 depth พุ่งชาร์จ
 depth พุ่งชาร์จ countdown สั่น
@@ -11609,33 +11609,33 @@ depth พุ่งชาร์จ การระเบิด
 deputize agent ของ nozdormu
 deputy clunky พลัง ร่าย
 der'izu สมาธิ
-
+ตกราง
 
 dertrok จิตใจ ควบคุม
-
-
+ลดความอิ่มสี
+ลงมา
 descent เข้าสู่ madness เทเลพอร์ต
 
-
-
-
+คำอธิบาย
+ลบหลู่
+ถูกลบหลู่
 desecrated ลูกธนู
 desecrated พื้น
 desecrated น้ำมัน
 desecrated อาวุธ
-
+การลบหลู่
 desecration แขน
 
 deselect ตนเอง
 ทะเลทราย
 ทะเลทราย สุนัขจิ้งจอก interact
-
-
+ผู้หนีทัพ
+ทำให้แห้ง
 designate เป้าหมาย
 
+หยุดกระทำ
 
-
-
+ความรกร้าง
 สิ้นหวัง
 สิ้นหวัง stricken
 หายไป
@@ -11736,17 +11736,17 @@ desperate เดือดดาล
 
 desperate ความเร็ว
 desperate ยืน
+ถึงแม้
 
-
-
+ของหวาน
 dest ฝุ่น ระเบิด
+การทำให้ไม่มั่นคง
 
+ทำให้ไม่มั่นคง
 
+ไม่มั่นคงแล้ว
 
-
-
-
-
+โชคชะตา
 
 ทำลาย
 ทำลาย ทั้งหมด drakes
@@ -11838,7 +11838,7 @@ destroying พวกเขา
 ทำลายล้าง เครื่องราง สังหาร เครดิต
 ทำลายล้าง เครื่องราง powerup
 
-
+รายละเอียด
 
 
 detained cultist เครดิต
@@ -11876,13 +11876,13 @@ detaunt ทดสอบ
 detected สั่น
 การตรวจจับ
 การตรวจจับ เอฟเฟกต์
-
-
+เสื่อมลง
+ความมุ่งมั่น
 
 determined เลือดนอง
 
 
-
+การยับยั้ง
 
 deth จู่โจม
 จุดระเบิด
@@ -11903,9 +11903,9 @@ detonating รูน stones
 การระเบิด นายท่าน
 การระเบิด เควส เครดิต
 การระเบิด sequence
-
-
-
+ดีท็อกซ์
+ทำลายราบ
+เสียใจมาก
 devastating ส่วนโค้ง
 
 devastating กระโดด
@@ -11914,9 +11914,9 @@ devastating กระแทก
 devastating ทุบ
 devastating ขว้าง
 
-
+ความหายนะ
 devastation กระตุ้น
-
+พัฒนา
 devestating ระเบิด
 devestating ทุบ
 deviate ปลา
@@ -11936,7 +11936,7 @@ devilsaur ฟัน
 devilsaur's กระทืบ
 devious จิตใจ
 
-
+ความศรัทธา
 devotion เกราะ increased
 devotion ออร่า
 กลืนกิน
@@ -11949,7 +11949,7 @@ devotion ออร่า
 กลืนกิน murloc
 กลืนกิน น้ำ
 กลืนกิน ลม
-
+ถูกกลืนกิน
 devoured โดย เปลวไฟ
 
 กลืนกิน creep
@@ -11959,10 +11959,10 @@ devoured โดย เปลวไฟ
 กลืนกิน โรคระบาด
 
 dew ของ นิรันดร์ เช้า
+คล่องมือ
 
-
-
-
+เบาหวาน
+ดิอาโบล
 
 
 
@@ -11983,11 +11983,11 @@ diagonal slide เอฟเฟกต์
 เพชร แหวน
 เพชร วิญญาณ
 เพชร-cut refractor scope
-
+ท้องเสีย
 ควย
 ควยหัว
-
-
+สั่งการ
+เผด็จการ
 ทำ
 ทำ ใครก็ตาม ตาย ที่นั่น
 ทำ ไม่
@@ -12009,10 +12009,10 @@ didgeridoo ของ contemplation
 
 diemetradon หอน
 
+อาหารการกิน
 
-
-
-
+ความต่าง
+แตกต่าง
 
 different พลังงาน
 different กลุ่ม
@@ -12020,9 +12020,9 @@ different อินสแตนซ์
 
 
 
-
+ความยาก
 diffuse เวทมนตร์
-
+การแพร่
 diffusion โซ่
 ขุด สำหรับ artifacts
 ขุด สำหรับ สมบัติ
@@ -12059,7 +12059,7 @@ digestive หน้าจอ เอฟเฟกต์ 3
 
 dilute โรคร้าย cauldron
 diluted ethereum แก่นสาร
-
+สลัว
 dim location เป็นระยะ
 
 
@@ -12071,19 +12071,19 @@ dimensional ripper - พื้นที่ 52
 
 dimensional ดูด
 dimensius ให้อาหาร
-
+ลดน้อยลง
 diminish พลัง
 diminish วิญญาณ
 diminsh พลัง
 
 dinah หุ่นฝึก สเปล
 dingy พ่อมด หมวก
-
+อาหารเย็น
 dinner เวลา
 dino ร่าง
 dino เนื้อ เครดิต
 
-
+การทูต
 diplomatic ภูมิคุ้มกัน
 dire อสูรกาย
 dire อสูรกาย สมาธิ driver
@@ -12101,16 +12101,16 @@ dire หมาป่า ภาพ
 direbrew พุ่งชาร์จ
 direbrew's ปลดอาวุธ
 direct ความเสียหาย
-
-
-
+ทิศทาง
+เส้นทางนำทาง
+ผู้กำกับ
 direhorn พุ่งชาร์จ
 direhorn พุ่งชาร์จ กระแทก
 direhorn ปลอมตัว
 direhorn พาสซีฟ
 direhorn พาสซีฟ เอฟเฟกต์
 
-
+เพลงไว้อาลัย
 
 dirk's rememberin' พิษ
 
@@ -12151,11 +12151,11 @@ disabling กระแทก
 disabling พิษ
 disabling transporter เควส เครดิต
 
-
+ไม่เห็นด้วย
 disallow ปีศาจ วงกลม อัญเชิญ
 
-
-
+ผิดหวัง
+น่าผิดหวัง
 ปลดอาวุธ
 ปลดอาวุธ ระเบิด bot
 ปลดอาวุธ ระยะเวลา reduction
@@ -12165,7 +12165,7 @@ disallow ปีศาจ วงกลม อัญเชิญ
 ปลดอาวุธ โล่ ทดสอบ
 ปลดอาวุธ ทดสอบ
 ปลดอาวุธ กับดัก
-
+ถูกปลดอาวุธ
 
 disarming ความเดือดดาล
 disarming ความเดือดดาล เอฟเฟกต์
@@ -12179,28 +12179,28 @@ discharged พลังงาน
 disciple ของ elune ล่องหน q1
 
 disciplinary คทา
-
-
+วินัย
+มีวินัย
 disciplined ผู้ร่าย
 disciplined พลัง
 disciplines excluded ออร่า
 disciplining คทา
 disco ลูก
 discolored การรักษา ยา
-
+ทำให้งง
 discombobulator ลำแสง
 
-
+ถูกตัดการเชื่อมต่อ
 disconnected อีกครั้ง
 disconnected จาก เซิร์ฟเวอร์
 
 discordant พุ่งพล่าน ภาพ
-
-
-
+ส่วนลด
+ค้นพบ
+ถูกค้นพบ
 discreet เวทมนตร์
-
-
+อภิปราย
+ความดูหมิ่น
 โรค
 โรค ลมหายใจ
 โรค buffet
@@ -12219,18 +12219,18 @@ diseased อาวุธ
 
 diseases ตกลงมา ปิด
 disembodied jormungar สังหาร เครดิต
-
+สลายเวท
 disenchant ภาพ
-
-
-
-
+ถอนตัว
+กำลังถอนตัว
+การคลายปม
+ไม่พอใจ
 disgruntled โกรธ
 ปลอมตัว
 
-
-
-
+ความรังเกียจ
+รังเกียจ
+น่าขยะแขยง
 
 disgusting สปอร์
 disheartening ระเบิด ii
@@ -12238,19 +12238,19 @@ disheartening ระเบิด iii
 disheartening ระเบิด iv
 disheartening ระเบิด v
 
-
-
-
+น่าอับอาย
+หมดศรัทธา
+การสลายตัว
 disintegration ลำแสง
 disintegration ลำแสง precast
 
-
-
-
+การแยกจากกัน
+ไม่ชอบ
+รื้อ
 dismantle เกราะ
 dismantled เกราะ
-
-
+ตัดแขนขา
+กำลังหั่น
 dismembering ศพ
 
 
@@ -12259,7 +12259,7 @@ dismiss ลูกแก้ว ของ ascension
 
 dismiss สัตว์เลี้ยง
 dismiss รูน อาวุธ
-
+ลงจากพาหนะ
 dismount หมี
 
 
@@ -12274,12 +12274,12 @@ dismounting ระเบิด
 dismounting ระเบิด
 dismounting ยิง
 dismounting โฉบ
-
-
+ทำให้สับสน
+สับสนทิศทาง
 disorienting คำราม
 disorienting กรีดร้อง
 disorienting ทุบ
-
+ส่งไป
 ขับไล่
 ขับไล่ 2
 ขับไล่ blizzard
@@ -12299,18 +12299,18 @@ disorienting ทุบ
 ขับไล่ กับดัก
 dispell เลือดฟัน
 
+การกระจาย
 
 
-
-
+กำลังกระจาย
 กระจาย
 กระจาย ระเบิด ภาพ
 กระจาย sprint
 กระจาย ภาพ
-
+แทนที่ตำแหน่ง
 displace ราก
 displaced พลังงาน
-
+การเคลื่อนที่
 displacement อุปกรณ์
 
 displacer อสูรกาย
@@ -12323,7 +12323,7 @@ displacer อสูรกาย spree ออร่า
 แสดง transport globe
 แสดง young ironjaw
 dispose ของ ผู้พิทักษ์
-
+ขัดขวาง
 disrupt มืด conclave ritual
 disrupt ประตู
 disrupt เวทมนตร์
@@ -12335,23 +12335,23 @@ disrupting คำราม
 disrupting เงา
 disrupting ตะโกน
 disrupting ที่ สิ่งประดิษฐ์
-
+การหยุดชะงัก
 disruption ลำแสง
 disruptor ระเบิด
-
-
-
+วิทยานิพนธ์
+สลายไป
+การสลาย
 dissolve เกราะ
 
 dissonance สนาม
-
+ระยะทาง
 distance ตัวติดตาม
 distant เปลวไฟ
 distillation สำเร็จ
 
 
 distortion ระเบิด
-
+เบี่ยงเบนความสนใจ
 distract ปีศาจ ขีปนาวุธ
 
 
@@ -12360,7 +12360,7 @@ distract ทดสอบ
 
 distract-o-matic 9000 - กระดูก ภาพ
 distract-o-matic 9000 สะอาด บน
-
+วอกแวก
 distracted โดย
 distracted ขวา ตอนนี้
 
@@ -12368,7 +12368,7 @@ distracting เหรียญ
 
 distracting ยิง
 distracting ถ่มน้ำลาย
-
+สิ่งรบกวน
 distraction ภาพ
 distribute ของดรอป
 
@@ -12424,12 +12424,12 @@ divided เรา ตก
 
 divining ม้วนคัมภีร์ สเปล
 
-
-
-
-
-
-
+ความเป็นเทพ
+การแบ่ง
+ความแตกแยก
+การหย่าร้าง
+อาการเวียนหัว
+เวียนหัว
 dizzying หมอกควัน
 dizzying หมอกควัน เครื่องตกแต่ง
 
@@ -12491,7 +12491,7 @@ docks ธง neutral click
 docks ยาม จุด ตัวติดตาม ออร่า
 หมอ
 
-
+สารคดี
 หลบ
 หลบ ข้างหลัง
 หลบ พุ่งชาร์จ
@@ -12533,12 +12533,12 @@ does นี้ กิลด์ บุก
 doggie ดำดิ่ง หมวกเกราะ
 dogs เกลียด ฉัน
 dogs ไป location
+กำลังทำ
 
 
-
-
-
-
+ตุ๊กตา
+โลมา
+ทำให้เชื่อง
 ความเหนือกว่า
 ความเหนือกว่า offensive grand commendation
 
@@ -12549,7 +12549,7 @@ dominant จิตใจ
 ครอบงำ ยอดเยี่ยม shark - triggered
 ครอบงำ จิตใจ
 ครอบงำ จิตใจ การปกป้อง
-
+ถูกครอบงำ
 dominated pandaren freedom เครดิต
 dominating จู่โจม
 การครอบงำ
@@ -12652,7 +12652,7 @@ doomweed หมอกควัน
 ประตู ไฟ
 ประตูยาม
 
-
+ตัวแฝด
 doren สังหาร เครดิต
 doren เฟส shift
 dormus ถือ camels anim
@@ -12676,16 +12676,16 @@ dos และ don'ts
 สองเท่า-ใบมีด lunge
 สองเท่า-คม thrash
 สองเท่า-stitched woolen ไหล่
-
-
+ความสงสัย
+น่าสงสัย
 doubting จิตใจ
 
 douse นิรันดร์ เปลวไฟ
 douse ไฟ
 douse เปลวไฟ
 douse roof ไฟ
-
-
+ราดน้ำแล้ว
+การราดน้ำ
 
 dousing เปลวไฟ
 ล่าง
@@ -12694,15 +12694,15 @@ dousing เปลวไฟ
 ล่าง ไป ดิน
 ล่าง ไป ที่ wire
 downhill ตั้งแต่
-
-
-
-
+ดาวน์โหลด
+กำลังดาวน์โหลด
+การลดขนาดองค์กร
+ชั้นล่าง
 ล่างเวลา
 downwind ของ altairus
 dowse นิรันดร์ เปลวไฟ
-
-
+การหาน้ำใต้ดิน
+งีบหลับ
 dozing ออร่า ล่าช้า
 ดาเมจ
 ดาเมจ ผู้ร่าย คริติคอล ความเสียหาย โบนัส
@@ -12861,7 +12861,7 @@ dragonstrike เกราะขา
 ดูด ที่ อ่อนแอ
 ดูด โลก ต้นไม้ ภาพ
 ดูด โลก ต้นไม้ ภาพ 2
-
+หมดแรง
 
 drained ของ พลัง
 ดูดกลืน ระเบิด
@@ -12902,10 +12902,10 @@ drakuru ความตาย
 drakuru หายไป blightblood
 drakuru แปลงร่าง
 drakuru's กะโหลก ขีปนาวุธ
+ดราม่า
 
-
-
-
+น่าตื่นเต้นเร้าใจ
+ดื่มแล้ว
 draught ของ สงคราม
 ดึง
 ดึง โบราณ glyphs
@@ -12928,7 +12928,7 @@ draught ของ สงคราม
 ดึง sports
 ดึง vita
 ดึง น้ำ sample
-
+ข้อด้อย
 drawing ชุด
 drawn เวทมนตร์
 drawn วิญญาณ
@@ -13018,9 +13018,9 @@ dreamweave เสื้อกั๊ก
 dreamwraps ของ ที่ แสง
 
 
-
+เปียกโชก
 drenched ใน mojo
-
+ชุดเดรส
 
 
 dressed ไป impress เครดิต
@@ -13030,7 +13030,7 @@ dressed ไป สังหาร
 dried needle เห็ด
 
 drifting vapors ของ ที่ หิมะ lily
-
+สว่าน
 drill เกราะ
 drill พุ่งชาร์จ
 
@@ -13067,9 +13067,9 @@ drill พุ่งชาร์จ
 ดื่ม ขวดเล็ก
 ดื่ม น้ำ
 ดื่ม wine
+การดื่ม
 
-
-
+เครื่องดื่ม
 
 
 
@@ -13132,9 +13132,9 @@ drone ยั่วยุ
 ทิ้ง zanzil's ยาอายุวัฒนะ
 ทิ้ง-ปิด เป็นระยะ
 ทิ้ง2
-
+หยดน้ำ
 droplet ของ y'shaarj
-
+คนออกกลางคัน
 
 dropped อาวุธ
 
@@ -13147,7 +13147,7 @@ drostan เปิด ปรากฏ
 drowned gilnean วิญญาณ การบิน
 drowned หน้าจอ เอฟเฟกต์
 drowned สถานะ
-
+จมน้ำ
 drowning ความตาย
 drowning militia หุ่นฝึก
 drowning ยานพาหนะ ทางออก หุ่นฝึก
@@ -13195,7 +13195,7 @@ drunken กะโหลก crack
 drunken sleeping นอน
 
 
-
+แห้ง
 
 
 dryad พรางตัว
@@ -13205,27 +13205,27 @@ dual ใบมีด
 
 dual wield 2h ทดสอบ
 ducal's ม้า กระตุ้น
-
+เพื่อนเอ๊ย
 due ไป
-
+การดวล
 duel ออร่า ตรวจสอบ
 duel ออร่า ตรวจสอบ 01
 duel ธง
 duel ชัยชนะ
-
-
+นักดวล
+น่าเบื่อ
 dull chitinous สมาธิ
 dull emberstone สมาธิ
 dull pyreshell สมาธิ
 dull rhyolite สมาธิ
 
-
+คนทึ่ม
 
 
 dumb ก้น
 dumb เหี้ย
 
-
+ไอ้งั่ง
 หุ่นฝึก
 หุ่นฝึก - lab
 หุ่นฝึก ดึงความสนใจ
@@ -13360,12 +13360,12 @@ dwarven ขวาน
 
 
 
-
+ลดน้อยลงเรื่อยๆ
 dyamite ระเบิด
 
 dying ลมหายใจ
 dying คำสาป
-
+มีพลวัต
 ไดนาไมต์
 ไดนาไมต์ ออร่า
 ไดนาไมต์ ระเบิด
@@ -13375,7 +13375,7 @@ dynasty ของ steel
 แต่ละ
 แต่ละ อื่น
 eadric ความสำเร็จ
-
+กระตือรือร้นมาก
 นกอินทรี
 นกอินทรี กรงเล็บ
 นกอินทรี ตา
@@ -13393,8 +13393,8 @@ eaglebane สนับแขน
 เช้า เกม
 เช้า เช้า พรุ่งนี้
 เช้า แสดง
-
-
+หาเงิน
+หูฟัง
 
 ดิน
 ดิน ลำแสง
@@ -13480,7 +13480,7 @@ earthliving เมล็ด
 earthliving ภาพ
 earthliving อาวุธ
 earthpeace เกราะอก
-
+แผ่นดินไหว
 earthquake กล้อง shake
 
 earthquake กระตุ้น
@@ -13490,10 +13490,10 @@ earthshadow แหวน
 earthsoul รองเท้าบู้ต
 ดินตี
 
-
+ง่ายกว่า
 easier said than เสร็จ
 easier said than เสร็จ phrase
-
+อย่างง่ายดาย
 ตะวันออก
 ตะวันออก frostwolf warmaster
 ตะวันออก ด้าน
@@ -13501,7 +13501,7 @@ easier said than เสร็จ phrase
 ตะวันออก สำรวจ สำเร็จ
 ตะวันออก วัด arrival scene
 ตะวันออก วัด ควัน ระเบิด
-
+อีสเตอร์
 easter lay noblegarden ไข่ ออร่า
 eastern ไฟ ออร่า
 
@@ -13539,8 +13539,8 @@ eastern ไฟ ออร่า
 กิน ผ่าน ตาข่าย
 กิน trog
 กิน2
-
-
+ถูกกินแล้ว
+กำลังกิน
 
 
 
@@ -13572,7 +13572,7 @@ ebonsteel เข็มขัด buckle
 
 ebonweave ถุงมือ
 ebonweave เสื้อคลุม
-
+อีบุ๊ก
 
 echo ระเบิด
 echo ของ archimonde
@@ -13585,7 +13585,7 @@ echoes จาก ที่ past
 echoes ของ แสง
 echoes ของ lordaeron
 echoes ของ memory
-
+ก้องสะท้อน
 echoing การต่อสู้ ตะโกน
 echoing คำราม
 
@@ -13594,16 +13594,16 @@ eck กัด
 
 eck ถ่มน้ำลาย
 
-
+สุริยุปราคา
 eclipse พลังงาน
 eclipse เครื่องหมาย
 eclipse รีเซ็ต
 eclipse ภาพ
 
+นิเวศวิทยา
+เศรษฐศาสตร์
 
-
-
-
+ระบบนิเวศ
 
 
 
@@ -13618,14 +13618,14 @@ eerie หมอก
 eerie กะโหลก
 eerie smolderthorn รูปเคารพ
 เอฟเฟกต์
-
+ได้ผล
 effective ทีม
-
-
+ฟองฟู่
+ประสิทธิภาพ
 efficiency คือ กุญแจ
-
+มีประสิทธิภาพ
 efficient การฟาร์ม
-
+การผลิบาน
 
 effulgent ดึกดำบรรพ์ เพชร
 effulgent shadowspirit เพชร
@@ -13654,14 +13654,14 @@ effulgent ป่าเถื่อน jade
 ไข่-splosive ระดมยิง
 
 
-
+เอ๊ะ
 ei เฟส
 eidolon คุก
 แปด
-
-
-
-
+สิบแปด
+ที่แปด
+แปดสิบ
+อย่างใดอย่างหนึ่ง
 either หรือ
 
 eject ทั้งหมด ผู้โดยสาร
@@ -13689,7 +13689,7 @@ ejection สเปล
 
 
 
-
+ข้อศอก
 elder เครื่องราง
 
 elder shu bandage ภาพ
@@ -13720,7 +13720,7 @@ electrical โหลดเกิน primer
 electrical ช็อก
 electrical พายุ
 electrical พายุ pre-เป้าหมาย
-
+มีไฟฟ้า
 electrified โซ่ตรวน
 
 electrified พื้น
@@ -13735,8 +13735,8 @@ electro-magnetic สั่น
 electro-ช็อก
 electro-ช็อก therapy
 electro-จู่โจม
-
-
+ช็อตไฟฟ้า
+การถูกไฟช็อต
 
 electromagnetic กำแพงกั้น
 
@@ -13744,7 +13744,7 @@ electromagnetic กำแพงกั้น
 electromagnetic สั่น
 electromancer ju'le เครดิต
 
-
+การช็อตไฟฟ้า
 electrostatic พุ่งชาร์จ
 
 
@@ -13845,11 +13845,11 @@ elementium ความสยองขวัญ
 
 elements แถบ
 elendilad อัญเชิญ script
-
+ช้าง
 elevator ผลักถอย
-
+สิบเอ็ด
 เอลฟ์
-
+ระดับหัวกะทิ
 
 ยาอายุวัฒนะ
 ยาอายุวัฒนะ นายท่าน
@@ -13951,11 +13951,11 @@ elune's response เอฟเฟกต์
 elune's ritual ของ สงคราม
 elune's สัมผัส
 elune's พิโรธ
-
+หลบเลี่ยงเก่ง
 elusive เบียร์
 elusive เบียร์ เครื่องตกแต่ง
 elusive พลัง
-
+ความลื่นไหลหลบหลีก
 elven อุปกรณ์ การเปิดใช้ ping
 
 elwynn ป่า
@@ -13965,12 +13965,12 @@ elwynn ป่า หมาป่า
 
 embalming เมฆ
 embarrass เขา
-
-
+อาย
+น่าอับอายขายหน้า
 
 embarrassing เล่น
 embarrassing ตัวคุณเอง
-
+ความอับอาย
 embedded ใบมีด
 embedded หอก
 ถ่านไฟ ระเบิด
@@ -14037,7 +14037,7 @@ embrace ของ ที่ shale แมงมุม
 embrace ของ ที่ แมงมุม
 embrace ของ ที่ twisting nether
 embrace ของ ที่ vampyr
-
+มรกต
 emerald acorn เอฟเฟกต์
 emerald กระเป๋า
 emerald ระดมยิง
@@ -14058,13 +14058,13 @@ emerald ฝน
 
 
 
-
+โผล่ออกมา
 emerge จาก หิมะ
 emerge จาก หิมะ - kun lai
 emerge สถานะ
 emerge อัญเชิญ
 emerge ภาพ
-
+การปรากฏขึ้น
 
 
 
@@ -14084,7 +14084,7 @@ emergency จรวด ฝูง
 emergency จรวด-ฝูง
 emergency จรวด-ฝูง xtreme
 emergency เทเลพอร์ต
-
+ความโดดเด่นสูงส่ง
 
 emissary ของ สิ้นหวัง เครดิต
 emissary ของ หวาดกลัว เครดิต
@@ -14114,12 +14114,12 @@ emote ทำให้มึน
 
 
 emote ทำงาน
-
+อารมณ์อ่อนไหว
 emotional กำแพงกั้น
 
+อีเอ็มพี
 
-
-
+ความเห็นอกเห็นใจ
 empathy ของ หิน
 
 
@@ -14205,10 +14205,10 @@ enable unit เฟรม
 enable ยานพาหนะ ความสามารถ
 enable worgen altered ร่าง
 
+ขังกรง
 
 
-
-
+ห่อหุ้ม
 
 
 encase ใน amber
@@ -14610,11 +14610,11 @@ enchantment พาสซีฟ ทดสอบ
 เผชิญหน้า
 เผชิญหน้า อีเวนต์
 เผชิญหน้า ปรากฏ
-
-
+ได้รับกำลังใจ
+กำลังใจ
 encroaching weed buddy ออร่า
 
-
+มีภาระหนัก
 encumbered คำเตือน
 จบ
 จบ ambush
@@ -14631,7 +14631,7 @@ encumbered คำเตือน
 จบ ที่ โจมตี
 จบ2
 
-
+ตอนจบ
 
 endless ความฝัน walkers
 endless คลั่ง
@@ -14645,7 +14645,7 @@ endless พิโรธ
 
 endurance ของ niuzao
 
-
+อดทน
 endure ที่ transformation
 
 enduring ยาอายุวัฒนะ ของ wisdom
@@ -14662,7 +14662,7 @@ enduring วิญญาณ
 ศัตรู เปิด ของคุณ ซ้าย
 ศัตรู เปิด ของคุณ ขวา
 ศัตรู spotted
-
+กระฉับกระเฉง
 
 เติมพลัง
 เติมพลัง เลือด รูน
@@ -14733,18 +14733,18 @@ energizing สปอร์
 พลังงาน usage
 พลังงาน วังวน
 พลังงาน2
+ทำให้อ่อนล้า
+อ่อนล้า
 
-
-
-
-
+ทำให้อ่อนแรง
+อ่อนแรง
 enfeebling ระเบิด
 
 enforcers พร้อม
-
+เข้าปะทะ
 engage ที่ จะ
-
-
+หมั้นแล้ว
+การหมั้น
 engaging ใน สาม
 เครื่องยนต์ efficiency
 เครื่องยนต์ ไฟ
@@ -14753,14 +14753,14 @@ engaging ใน สาม
 วิศวกร
 วิศวกรรม
 วิศวกรรม ความชำนาญ
-
+ภาษาอังกฤษ
 english กรุณา
 
 
 
 engraved truesilver แหวน
 engulf ใน เปลวไฟ
-
+ถูกกลืน
 engulfed ระเบิด
 engulfed ใน เปลวไฟ
 กลืนกิน ความมืด
@@ -14788,7 +14788,7 @@ enhanced ปัญญา
 enhanced พลัง
 enhanced sunder เกราะ
 enhancement หมอผี
-
+ปริศนา
 enigma blizzard โบนัส
 enigma resist โบนัส
 
@@ -14798,13 +14798,13 @@ enigmatic shadowspirit เพชร
 enigmatic skyfire เพชร
 enigmatic skyflare เพชร
 
-
+น่าสนุก
 enjoying หนึ่ง เย็น หนึ่ง
 
 
 
-
-
+รู้แจ้ง
+การตรัสรู้
 enohar's ระเบิด ลูกธนู
 
 enormous gyreworm สถานะ
@@ -14841,17 +14841,17 @@ enrapping ราก
 enriched lasher ตรึง
 
 
-
+ทำให้เป็นทาส
 enslave ปีศาจ
 enslave gronn เครื่องตกแต่ง
 
 enslaved วิญญาณ พาสซีฟ
-
-
+วางกับดัก
+ติดกับดัก
 
 ensnaring กับดัก
 ensorcelled nerubian เกราะอก
-
+พันเกี่ยว
 entangliing ตรึง ภาพ
 entangling คว้า
 entangling ตาข่าย
@@ -14876,14 +14876,14 @@ entangling ยิง
 เข้า2
 entering ออร่า
 entering สมรภูมิ
+กระตือรือร้นสุดๆ
+ล่อใจ
 
-
-
-
+ฝังทั้งเป็น
 entrails แปลงร่าง
 ทางเข้า
-
-
+การล่อให้ติดกับ
+ติดกับดักแล้ว
 entrapping ราก
 entrapping ราก อัญเชิญ
 
@@ -14897,14 +14897,14 @@ enveloping หมอก
 
 
 enveloping สายลม
-
+ใส่พิษ
 envenomed มีด ขว้าง
 
 envenomed ยิง
-
+สิ่งแวดล้อม
 
 envoker's โล่
-
+ความอิจฉา
 
 
 eoin's ถังเบียร์
@@ -14914,13 +14914,13 @@ ephemeral พลัง
 อีพิค ล้มเหลว
 อีพิค ม่วง shirt flex
 อีพิคเข้า
+ผู้รักการกิน
 
+การรู้แจ้งฉับพลัน
 
+เท่ากัน
 
-
-
-
-
+ความเท่าเทียม
 
 สวมใส่
 สวมใส่ flamethrower
@@ -14929,13 +14929,13 @@ ephemeral พลัง
 สวมใส่ อาวุธ
 สวมใส่2
 อุปกรณ์
-
+ถอนรากถอนโคน
 eranikus ที่ chained invisiibility
 eric's พุ่งชาร์จ
 eric's pocket ยา
-
+เอ่อ
 eroding ฝน
-
+ผิดพลาด
 
 error - ไม่ while mounted
 
@@ -14956,9 +14956,9 @@ erupting pool ของ โกรธ
 
 
 erupting น้ำ
-
+การปะทุ
 escalating พลัง
-
+การยกระดับ
 หนี
 หนี artist
 หนี claws
@@ -14983,9 +14983,9 @@ escaping arthas สังหาร เครดิต
 eskhandar's เดือดดาล
 
 
-
+อีสปอร์ต
 espresso ฝุ่น
-
+เรียงความ
 แก่นสาร flow
 แก่นสาร infused mushroom
 แก่นสาร mango
@@ -15022,11 +15022,11 @@ espresso ฝุ่น
 แก่นสาร ของ y'shaarj
 แก่นสาร ของ yu'lon
 
+โดยสาระสำคัญ
 
 
-
-
-
+เวลาถึงโดยประมาณ
+ฯลฯ
 
 
 
@@ -15088,32 +15088,32 @@ eternium runed ใบมีด
 ไร้รูป shatter
 ไร้รูป วิญญาณ-trader
 ไร้รูป เทเลพอร์ต
-
+ถูกทำให้เป็นอีเธอร์
 
 ettin's ปาก
 etymidian ทางออก หุ่นฝึก
 etymidian ผู้ขี่ ภูมิคุ้มกัน
-
-
+ความรู้สึกเคลิบเคลิ้ม
+ยุโรป
 evacuee หายไป
 
 evacuee reaches มังกรโรคร้าย
-
-
+หลบหลีก
+การเผยแผ่ศาสนา
 evanor's คุก โซ่ตรวน
-
-
-
-
+ระเหย
+การระเหย
+การหลบ
+หลบเลี่ยง
 
 evasive ออร่า
 
 
 
+แม้แต่
 
 
-
-
+ตอนเย็น
 evening แบน
 
 อีเวนต์
@@ -15126,7 +15126,7 @@ evening แบน
 อีเวนต์ success
 อีเวนต์ ตัวจับเวลา บัฟ
 
-
+ในที่สุด
 ever heard ของ thinking
 ever-เผาไหม้ คบเพลิง
 evergrove ดรูอิด แปลงร่าง crow
@@ -15161,7 +15161,7 @@ eversong battered ลัง กับดัก หุ่นฝึก
 ทุกที่ไหน
 evict วิญญาณ
 evicted วิญญาณ
-
+หลักฐาน
 evidence เครื่องหมาย
 evidence เครื่องหมาย ล่องหน
 ชั่วร้าย
@@ -15174,7 +15174,7 @@ evidence เครื่องหมาย ล่องหน
 ชั่วร้าย คือ หนึ่ง จุด ของ view
 ชั่วร้าย เทเลพอร์ต ภาพ เท่านั้น
 ชั่วร้าย twin
-
+ควักไส้
 eviscerate และ envenom โบนัส ความเสียหาย
 eviscerate และ envenom discount
 
@@ -15185,12 +15185,12 @@ eviscerator's ถุงมือเหล็ก
 
 
 
-
+การอัญเชิญ
 
 evoker คลาส
-
+วิวัฒนาการ
 ewer ของ jormungar เลือด
-
+แม่นยำทุกประการ
 ถูกต้อง
 ถูกต้อง correct
 ถูกต้อง ขวา
@@ -15212,7 +15212,7 @@ exceeded ที่ hype
 
 excellent ทำงาน
 
-
+ยกเว้น
 exception ไป ที่ rule
 exceptional พลังชีวิต
 exceptional มานา
@@ -15224,7 +15224,7 @@ exchange ไอเทม
 
 ขอโทษนะ
 excuse ฉัน กรุณา
-
+ประหาร
 execute forsaken นักโทษ
 
 execute เฟส
@@ -15233,22 +15233,22 @@ execute นักโทษ
 
 execute ที่ plan
 
+การประหารชีวิต
 
-
-
-
-
-
+เพชฌฆาต
+ผู้จัดการมรดก
+การออกกำลังกาย
+หายใจออก
 
 exhausted แต่ ยังคง กำลังไป
 
 
+เหนื่อยมาก
+ความเหนื่อยล้า
 
-
-
-
-
-
+ทำให้ชุ่มชื่น
+ความเบิกบาน
+การเนรเทศถิ่น
 
 ทางออก
 ทางออก deathmatch
@@ -15272,13 +15272,13 @@ exodar valiant's ธงชาย
 
 exorcise วิญญาณ
 exorcising manifestation ของ โกรธ
+การไล่ผี
 
-
-
+หมอผีไล่ผี
 
 
 expanded จิตใจ
-
+ภาคเสริม
 expansive จิตใจ
 expansive วิญญาณ
 
@@ -15294,12 +15294,12 @@ expedition พลุไฟ
 ขับออก miasma
 expelled ความเสื่อม
 Prophet of the Flame Transform 02
-
+แพง
 
 ประสบการณ์
 ประสบการณ์ คือ ที่ ดีที่สุด teacher
 ประสบการณ์2
-
+มีประสบการณ์
 experienced guide หายไป กระตุ้น
 experienced ผู้เล่น
 
@@ -15329,7 +15329,7 @@ experiment ร่ายต่อเนื่อง
 
 explain ที่ สู้
 explain ตัวคุณเอง
-
+คำอธิบายเหตุผล
 
 
 ระเบิด
@@ -15386,11 +15386,11 @@ exploded ปลา
 ระเบิด ฟ้าร้อง หิน
 
 explodo-rockets ซ้าย
+การใช้ช่องโหว่
 
 
-
-
-
+ใช้ประโยชน์
+นักสำรวจ
 
 ระเบิด
 ระเบิด จางหาย ไกล
@@ -15442,15 +15442,15 @@ expose razorthorn ตรึง
 expose ตนเอง
 
 
-
+ถูกเปิดเผย
 exposed หัวใจ
 
 
 expunge พิษ
 
 
-
-
+ดูดเลือด
+การเสียเลือด
 
 extending ของเรา coverage - ละทิ้ง
 extending ที่ บุก
@@ -15458,13 +15458,13 @@ extermination ลำแสง
 external combustion เครื่องยนต์
 external คูลดาวน์
 
-
+ดับไฟ
 extinguish ทั้งหมด ชีวิต
 extinguish ไฟ
 extinguish ไฟ attempt
 extinguish เปลวไฟ
-
-
+กำลังดับไฟ
+พิเศษ
 extra action ปุ่ม cover สเปล
 extra ความเสียหาย ดีบัฟ
 extra ใหญ่ หมวกเกราะ sparkle
@@ -15479,19 +15479,19 @@ extract ของ ที่ afterlife
 extract น้ำมัน
 extract น้ำมัน เอฟเฟกต์
 
+นอกหลักสูตร
 
 
 
-
-
-
+งานแสดงยิ่งใหญ่
+สุดขั้ว
 extreme การปรุง
 
 extreme hozen-fu เอฟเฟกต์
 
 
 extreme-กระแทก หลุม puncher
-
+อย่างยิ่ง
 
 
 ตา
@@ -15605,10 +15605,10 @@ Corrupting Crash Targeting
 ใบหน้า2
 faceless รีเซ็ต
 ใบหน้าน้อยกว่า transformation
-
+เอามือตบหน้าผาก
 faces ของ doom
 facet ของ eternity
-
+หันหน้าไปทาง
 facing ร่ายต่อเนื่อง
 facing ร่ายต่อเนื่อง ลำแสง
 
@@ -15661,10 +15661,10 @@ failed เทเลพอร์ต
 failed การทดสอบ
 
 failure ตัวจับเวลา ออร่า
-
-
+เป็นลม
+กำลังเป็นลม
 faintly-เรืองแสง สมุนไพร
-
+ยุติธรรม
 fair และ square
 fair พอ
 fair ไกล clip
@@ -15673,7 +15673,7 @@ fair จุด
 
 fair คำเตือน
 
-
+ปลอม
 fake เลือด spurt
 fake ความตาย
 fake ยิง
@@ -15726,22 +15726,22 @@ falcon's เรียก
 ตกลงมา แกะ
 ตกลงมา ดาว
 ตกลงมา vase ระเบิด
-
+ตกลงไป
 falls ปิด
-
+เท็จ
 false เริ่ม
 
-
-
-
-
+ลังเล
+ครอบครัวกู
+ชื่อเสียง
+คุ้นเคย
 ครอบครัว
 ครอบครัว เกม เวลา
 ครอบครัว กิลด์
 ครอบครัว issue
 ครอบครัว jewels
 ครอบครัว2
-
+มีชื่อเสียง
 fan ของ bananas
 fan ของ ใบมีด
 fan ของ feathers
@@ -15752,7 +15752,7 @@ fanatic ใบมีด
 fanatic ใบมีด เอฟเฟกต์
 
 fanatical จู่โจม
-
+ความคลั่งไคล้
 
 fancy บน หมวก
 fandral ผู้สร้าง ออร่า
@@ -15762,7 +15762,7 @@ fandral's เปลวไฟ
 เขี้ยว ของ ที่ คริสตัล แมงมุม
 fanged เสื้อคลุม pin
 fangs ของ ที่ พระจันทร์
-
+ยอดเยี่ยมมาก
 fantasy หนังสือ
 ไกล
 ไกล ไกล
@@ -15776,7 +15776,7 @@ fantasy หนังสือ
 ไกล sight โทเทม
 ไกล เหนือกว่า
 ไกล-seeing ดวงตา
-
+อำลา
 fargo flintlocke เควส ล่องหน หนึ่ง
 fargo flintlocke เควส ล่องหน b
 ฟาร์ม
@@ -15784,7 +15784,7 @@ fargo flintlocke เควส ล่องหน b
 ฟาร์ม สังหาร
 ฟาร์ม เวทมนตร์ ฝุ่น poof
 ฟาร์ม วิ่ง
-
+ชาวนา
 
 
 การฟาร์ม
@@ -15805,7 +15805,7 @@ fargo flintlocke เควส ล่องหน b
 fastening โซ่
 
 faster regrowth ร่าย
-
+อ้วน
 fat ก้น
 fat ยาว-fat
 fat ยาว-flop
@@ -15829,16 +15829,16 @@ fate รูน ของ กองเรือ feet
 fate รูน ของ nigh invincibility
 fate รูน ของ ดึกดำบรรพ์ พลังงาน
 fate รูน ของ unsurpassed vigor
-
+พ่อของฉัน
 father winter's ผู้ช่วย
 father winter's ผู้ช่วย unsummon
 
-
-
+ความเหนื่อยอ่อน
+เหนื่อยอ่อน
 
 favor ของ ที่ kings
 favorable สายลม
-
+ได้รับความโปรดปราน
 favorite แถบ
 
 
@@ -15894,13 +15894,13 @@ feathered ความเดือดดาล
 feathered ทอง earring
 
 feathered raptor แขน
-
+เบาราวขนนก
 feathers ของ ความเดือดดาล
 feathery พายุหมุน ระเบิด
 feathery การระเบิด
 
-
-
+ความอุดมสมบูรณ์
+อิ่ม
 feeble ร่างกาย
 
 ให้อาหาร
@@ -15934,13 +15934,13 @@ feeble ร่างกาย
 ให้อาหาร young
 ให้อาหารข้างหลัง
 feedback ทำงาน
-
+คนป้อนคิล
 ให้อาหาร
 ให้อาหาร คลั่ง
 ให้อาหาร หิน falcon
 ให้อาหาร ที่ อสูรกาย
 ให้อาหาร ที่ brood
-
+รู้สึก
 feel ดีกว่า
 feel ที่ เผา
 feel ที่ flavor
@@ -15954,7 +15954,7 @@ feeling ดี เกี่ยวกับ นี้ หนึ่ง
 feeling laid ข้างหลัง
 feeling เหนื่อย
 feeling แย่กว่า
-
+รู้สึกว่า
 feels ชอบ
 feels ชอบ เมื่อวาน
 
@@ -15963,8 +15963,8 @@ feet ของ ความเดือดดาล
 fei li ผู้พิทักษ์ ออร่า
 feign และ drown
 feign ความตาย
-
-
+แสร้ง
+การหลอกล่อ
 
 
 
@@ -16131,7 +16131,7 @@ feline พร
 
 
 
-
+ล้มลง
 fell คำสาป เอฟเฟกต์
 fell ปิด
 
@@ -16156,7 +16156,7 @@ felsteel โล่ หนามแหลม
 
 
 felsworn gas หน้ากาก
-
+รู้สึกแล้ว
 
 
 
@@ -16194,7 +16194,7 @@ fengir's ออร่า
 ดุร้าย vermling
 
 
-
+หมัก
 fern feeder ขีปนาวุธ
 fern feeder ขีปนาวุธ เอฟเฟกต์
 fern feeder ภาพ
@@ -16202,11 +16202,11 @@ ferocious กัด
 
 ferocious กรงเล็บ
 ferocious โกรธ
-
+ความดุร้าย
 fertile พื้น
 
-
-
+ปุ๋ย
+ความร้อนแรง
 fester เลือด
 festered เลือด
 festering กัด
@@ -16258,10 +16258,10 @@ fetid เน่า
 fetish พันธนาการ
 fetish ของ hir'eek
 fetish หมอผี
-
+ความบาดหมาง
 feugen โซ่
 feugen tesla พาสซีฟ
-
+ไข้
 fever กัด
 feverbite หายไป
 fevered เลือด
@@ -16275,7 +16275,7 @@ feverish ความตายกัด
 
 
 fiasco's ฝูง
-
+นิยาย
 สนาม
 สนาม disruption
 สนาม goal
@@ -16384,10 +16384,10 @@ fieroclast ระดมยิง
 เพลิง web spin
 เพลิง wings
 เพลิง พิโรธ
-
+สิบห้า
 fifteen ชั้น
-
-
+ที่ห้า
+ห้าสิบ
 
 fifty เปอร์เซ็นต์
 สู้
@@ -16401,12 +16401,12 @@ fifty เปอร์เซ็นต์
 สู้ ที่ jade warlord
 สู้ wyrm
 สู้2
-
+การต่อสู้กัน
 fighting ปลา
 fighting ฮีลเลอร์ rescued ออร่า
 
 
-
+การทะเลาะ
 
 figment ของ doubt
 figments ของ longing
@@ -16442,7 +16442,7 @@ figure ออก
 รูปปั้นเล็ก - truesilver crab
 รูปปั้นเล็ก - twilight อสรพิษ
 
-
+เนื้อสันใน
 filet ของ redgill
 
 fill 15 วงกลม
@@ -16468,14 +16468,14 @@ fillet blind ถ้ำปลา
 fillet ยักษ์ catfish
 fillet ของ คลั่ง
 fillet royal พระปลา
-
+ไส้
 filling ถัง
 filling ว่าง jar
 filling ขวด
 filling ถังเบียร์
 filling marmot หลุม
 
-
+ตัวกรอง
 
 filthling พาสซีฟ
 
@@ -16497,10 +16497,10 @@ filthling พาสซีฟ
 สุดท้าย ระดมยิง
 สุดท้าย word
 สุดท้าย พิโรธ
-
+ฉากจบ
 finale completion เฟส
 finale ระเบิด
-
+ในที่สุดก็
 finally เสร็จ สำหรับ tonight
 
 
@@ -16533,7 +16533,7 @@ finally ได้รับ ใน
 หา2
 finding jaina เครดิต
 finding sylvanas เครดิต
-
+หาเจอ
 สบายดี
 สบายดี bloodscalp dinnerware
 สบายดี คริสตัล candelabra
@@ -16734,18 +16734,18 @@ fiona's ขวา มือ rope
 ไฟเบ่งบาน
 ไฟสายฟ้า
 ไฟระเบิด
-
+การพ่นไฟ
 ไฟระเบิด
 
-
+ประทัดหลายลูก
 firefighting อุปกรณ์
-
+หิ่งห้อย
 ไฟร่าง
 ไฟยาม
 
 firegut ทำให้กลัว พายุ
 firegut ogre ปลอมตัว
-
+สายดับเพลิง
 Firelands Object Visual
 
 fireproof ตาข่าย
@@ -16773,7 +16773,7 @@ fireweave ไหล่
 พลุ เอฟเฟกต์ 1
 พลุ launcher
 พลุ launcher inactive
-
+ดอกไม้ไฟ
 fireworks ระเบิด
 
 firey มือ
@@ -16813,7 +16813,7 @@ firing สนาม ปืนใหญ่
 ปลา snack
 ปลา tails
 ปลา โยน
-
+ชาวประมง
 
 fisherman's หมวก สถานะ
 ตกปลา
@@ -16824,9 +16824,9 @@ fisherman's หมวก สถานะ
 ตกปลา poles
 ตกปลา raft
 fishliver น้ำมัน
+ทะแม่งๆ
 
-
-
+รอยแยก
 หมัด ออก
 หมัด ของ cho'gall
 หมัด ของ ความเดือดดาล range โบนัส
@@ -16837,8 +16837,8 @@ fishliver น้ำมัน
 หมัด ทุบ
 หมัด อาวุธ
 หมัด weapons
-
-
+การชกต่อย
+การต่อยตี
 หมัด ของ เวทลึกลับ ความเดือดดาล
 หมัด ของ เปลวไฟ
 หมัด ของ flurry
@@ -16848,7 +16848,7 @@ fishliver น้ำมัน
 หมัด ของ ฟ้าผ่า
 หมัด ของ หิน
 fitful ความฝัน
-
+ความฟิต
 ห้า
 ห้า สี่ สาม สอง หนึ่ง
 ห้า ไป
@@ -16869,16 +16869,16 @@ fixate เปิด ส้ม carrier
 fixate onhit พาสซีฟ
 
 fixate กระตุ้น
-
+หมกมุ่น
 fixated กระโดด
 fixated เดือดดาล
 fixated เดือดดาล primer
-
+ซ่อมแล้ว
 fixing ที่ issue
 fizzcrank parachute เทเลพอร์ต เป้าหมาย
 fizzcrank pilot - gett ปิด plane
 
-
+ล้มเหลวแป้ก
 
 fizzy เบียร์
 fizzy ฟองอากาศ
@@ -16900,7 +16900,7 @@ flak ระดมยิง กระแทก
 flak ปืนใหญ่
 flak ไฟ
 flak ไฟ กระแทก
-
+ไม่น่าเชื่อถือ
 เปลวไฟ
 เปลวไฟ เกราะ ชุด
 เปลวไฟ ลูกธนู
@@ -17129,10 +17129,10 @@ flameward เปิดใช้
 flammable น้ำมัน
 flank ที่ บอส
 flank พวกเขา
+การโจมตีด้านข้าง
 
 
-
-
+กระพือ
 พลุไฟ
 พลุไฟ ปืน
 พลุไฟ บน
@@ -17201,12 +17201,12 @@ flashback หน้าจอ เอฟเฟกต์
 ขวด ของ titanic พลัง
 ขวด ของ winter's กัด
 ขวด บน
-
+ขวดยา
 
 flat ความเสียหาย reduction
 flat spin สถานะ
 flattery จะ รับ คุณ nowhere
-
+ผายลม
 flawless aquatic การต่อสู้-หิน
 
 flawless การต่อสู้-หิน
@@ -17222,7 +17222,7 @@ flawless ผีดิบ การต่อสู้-หิน
 
 flayed มีชีวิต
 flayed เนื้อหนัง
-
+ผู้ถลกหนัง
 
 
 
@@ -17251,12 +17251,12 @@ fleshbeast แปลงร่าง
 fleshwerks เฟส
 fletcher's ถุงมือ
 fletcher's ถุงมือ ของ ที่ phoenix
-
+อวดกล้าม
 flex หยิบ
 flex บุก
-
-
-
+ความยืดหยุ่น
+ยืดหยุ่น
+กำลังอวดกล้าม
 
 flickering เปลวไฟ
 flickering เปลวไฟ
@@ -17276,7 +17276,7 @@ flickering เปลวไฟ
 การบิน ไป sholazar
 การบิน ไป sholazar เป็นระยะ
 การบิน ภาพ สถานะ
-
+เหวี่ยง
 fling ใบมีด
 
 
@@ -17298,15 +17298,15 @@ flip ไป light's ความหวัง
 
 
 flitterling ฝุ่น
-
-
+ลอย
+ลอยอยู่
 floating ความตาย
 
 floating วิญญาณ
 floating วังวน เอฟเฟกต์
 
 flock เรียก
-
+น้ำท่วม
 flood ที่ แชท
 พื้น
 พื้น คือ lava
@@ -17317,7 +17317,7 @@ flooz กระแทก
 flooz ขัดจังหวะ
 
 flour ระเบิด
-
+เจริญรุ่งเรือง
 flow ของ gratitude
 flow ของ knowledge
 flow ของ ที่ elements
@@ -17334,7 +17334,7 @@ flowers ของ ที่ ตาย
 
 fluid ชอบ น้ำ
 fluid ตัวจับเวลา บัฟ
-
+ความลื่นไหล
 fluorescent เขียว mechanostrider
 
 flurry ขวาน
@@ -17344,9 +17344,9 @@ flurry ของ claws
 flurry ของ หมัด
 flurry ของ teeth
 flurry ของ xuen
-
+กดชักโครก
 flute ของ ที่ ancients
-
+กระพือปีก
 
 ความผันผวน
 
@@ -17450,16 +17450,16 @@ foaming เดือดดาล
 จดจ่อ จู่โจม
 จดจ่อ จะ
 จดจ่อ พิโรธ
-
+กำลังโฟกัส
 หมอก
 หมอก ของ ความเสื่อม
 หมอก ของ ที่ kualdir
 หมอก ของ เวลา
-
+มีหมอก
 folded ผี เหล็ก
 
 
-
+ผู้คนทั้งหลาย
 ตาม
 ติดตาม เธอ
 ติดตาม เขา
@@ -17478,7 +17478,7 @@ folded ผี เหล็ก
 following นั้น
 
 ตามผ่าน
-
+กลัวตกเทรนด์
 อาหาร
 อาหาร ทำลาย
 อาหาร บัฟ
@@ -17494,9 +17494,9 @@ fool's คำสาป
 
 fool's ทอง
 
-
-
-
+โง่เขลา
+เท้า
+ฟุตบอล
 
 foothold จู่โจม song
 
@@ -17525,11 +17525,11 @@ footwraps ของ quenched ไฟ
 สำหรับ คุณ
 สำหรับ ของคุณ information
 สำหรับ2
-
-
+หาอาหาร
+ความอดกลั้น
 forbidden เวทมนตร์
 forbidding ทะเล ออร่า
-
+ลางร้าย
 forbosi throws ไป tayemba
 พลัง
 พลัง และ verve
@@ -17627,7 +17627,7 @@ forced ไป choose
 รุนแรง ขว้าง
 รุนแรง ป่าเถื่อน jade
 
-
+พยากรณ์
 foreman's ต้องมนตร์ หมวกเกราะ
 
 foreman's reinforced หมวกเกราะ
@@ -17639,7 +17639,7 @@ foreman's reinforced หมวกเกราะ
 ป่า step
 ป่า sup
 
-
+ตลอดไป
 เตาหลอม
 เตาหลอม เครดิต
 เตาหลอม ถ่านไฟ
@@ -17662,21 +17662,21 @@ forgemaster ปรากฏ เครื่องตกแต่ง
 forgemaster's ขวาน
 forgemaster's ค้อน
 forgemaster's ไม้เท้า
-
+ลืม
 forget เกี่ยวกับ มัน
 forget มัน
-
+ลืมเสมอ
 forgewire ขวาน
-
+การตีเหล็ก
 forgive ฉัน
-
-
+การให้อภัย
+ลืมไปแล้ว
 forgotten ออร่า
 forgotten depths ระเบิด
 
 
 
-
+ส้อม
 forked ใบมีด ภาพ
 forked ไฟ-ยิง
 
@@ -17693,7 +17693,7 @@ forlorn spire กล้อง blackout
 ร่าง ของ rokkaram
 ร่าง ของ ที่ moonstalker
 formal ขาว shirt
-
+รูปขบวน
 formation grounds เทเลพอร์ต
 forming เฟรม ของ atiesh
 forming กลุ่ม
@@ -17707,9 +17707,9 @@ forsaken โรคระบาด เมฆ
 
 
 fort grookin สงคราม prep
-
+จุดแข็ง
 fortification ของ shattrath
-
+ป้อมปราการแน่นหนา
 fortified สัปดาห์
 fortify หิน ออร่า
 fortifying เบียร์
@@ -17720,18 +17720,18 @@ fortifying เบียร์
 ความอดทน ของ ที่ scourge
 ความอดทน ของ ที่ sin'dorei
 ความอดทน กระตุ้น
+ป้อมปราการ
 
+โชคดีที่
 
-
-
-
+สี่สิบ
 ข้างหน้า
 ข้างหน้า thrust
 
 fossil ตัวค้นหา 3000
 fossilized ลูกมังกร
 
-
+ต่อสู้แล้ว
 โสโครก
 โสโครก ระเบิด
 โสโครก หนาวเย็น
@@ -17746,9 +17746,9 @@ fossilized ลูกมังกร
 โสโครก ลำธาร
 โสโครก พิษ
 โสโครก waters
-
+ความชั่วร้าย
 foulstream โทเทม
-
+พบแล้ว
 found ศัตรู
 found เป้าหมาย
 foundations ของ courage
@@ -17759,8 +17759,8 @@ foundations ของ courage
 สี่ ชั่วโมง บุก
 สี่ ชิ้น โบนัส
 สี่ senses เบียร์
-
-
+สิบสี่
+ที่สี่
 สุนัขจิ้งจอก
 สุนัขจิ้งจอก ชุด
 
@@ -17769,7 +17769,7 @@ foundations ของ courage
 fps ทิ้ง
 fps เกม
 
-
+กระดูกร้าว
 
 
 fractured chimera's ตา
@@ -17785,15 +17785,15 @@ fragmentation ระเบิด
 fragrant อากาศ analysis
 
 frail วิญญาณ
-
+ความเปราะบาง
 
 เฟรม
-
-
+ฝรั่งเศส
+ร้อนรน
 
 frantic กระโดด
 
-
+หลุดลุ่ย
 freak ออก
 freakin' laser ลำแสง
 ปลดปล่อย
@@ -17838,10 +17838,10 @@ freed warsong จอมเวทย์
 
 freed warsong หมอผี
 freed warsong นักรบ
+อิสรภาพ
 
 
-
-
+ฟรีแลนซ์
 freewind กล้าหาญ
 แช่แข็ง
 แช่แข็ง anim
@@ -17876,7 +17876,7 @@ freewind กล้าหาญ
 เยือกแข็ง ลม
 เยือกแข็ง สายลม
 freezya ระเบิด
-
+ภาษาฝรั่งเศส
 frenetic พุ่ง
 บ้าคลั่ง จู่โจม
 บ้าคลั่ง bloodthirst
@@ -17916,22 +17916,22 @@ frenzying สปอร์
 สด lockout
 สด pine scent
 สด เริ่ม
-
+นักศึกษาปีหนึ่ง
 freya หุ่นฝึก
 freya หุ่นฝึก น้ำเงิน
 freya หุ่นฝึก เขียว
 freya หุ่นฝึก เหลือง
 freya อัญเชิญ หีบ
 freya's เครื่องราง
-
+วันศุกร์
 friday's แขน ของ law
-
+ทอด
 เพื่อน
 เพื่อน เพิ่ม
 เพื่อน ของ ที่ blackmaw
 เพื่อน request sent
 เพื่อน2
-
+เป็นมิตร
 friendly พันธมิตร spectators
 
 friendly กิลด์
@@ -17939,9 +17939,9 @@ friendly ฝ่ายมาร spectators
 friendly npc ตั้งรับ สเปล
 
 เพื่อนๆ
+ความตกใจ
 
-
-
+ทำให้กลัว
 
 
 frightened provincial ทหาร
@@ -17962,7 +17962,7 @@ frigid frostling infrigidate ออร่า
 frigid คว้า
 
 frill ระเบิด
-
+กบ
 
 
 frog รัก
@@ -17977,7 +17977,7 @@ frog รัก
 จาก2
 หน้า
 หน้า ปืนใหญ่
-
+ด้านหน้า
 น้ำแข็ง
 น้ำแข็ง absorption
 น้ำแข็ง เกราะ
@@ -18173,7 +18173,7 @@ frostwoven เกราะขา
 frostwoven เสื้อคลุม
 frostwoven ไหล่
 
-
+เย็นเยือก
 frosty บินได้ carpet
 
 frosty สถานะ
@@ -18226,18 +18226,18 @@ frozengore's ผลักถอย
 frs เควส เครดิต
 ผลไม้
 ผลไม้ bowl
-
-
+หงุดหงิด
+น่าหงุดหงิด
 frustratingly ยาก
-
-
+ความหงุดหงิด
+ทอดในน้ำมัน
 frying pan จู่โจม
 เหี้ย
 ไปให้พ้น
 เหี้ย นั้น
 เหี้ย นี้
 ไอ้สัตว์
-
+ซวยแล้ว
 fucked บน
 อีสัตว์
 อีสัตว์ ของเสีย
@@ -18246,7 +18246,7 @@ fucked บน
 อีสัตว์ ออก ฉัน alone
 อีสัตว์ ทึ่ม
 อีสัตว์ useless
-
+เชื้อเพลิง
 fuel ถัง
 fuel แทงค์ ดึงความสนใจ
 เต็ม
@@ -18279,8 +18279,8 @@ fuel แทงค์ ดึงความสนใจ
 
 
 fully weaponized mechanical เพื่อน
-
-
+การระเบิดรุนแรง
+ทำพลาด
 fumper กับดัก
 
 สนุก
@@ -18337,8 +18337,8 @@ furbolg medicine ถุง
 เตาเผา ไฟ c
 เตาเผา ไฟ ภาพ
 เตาเผา หิน
-
-
+มีขน
+ยิ่งไปกว่านั้น
 ความเดือดดาล
 ความเดือดดาล ของ al'akir
 ความเดือดดาล ของ cho'gall
@@ -18371,7 +18371,7 @@ furbolg medicine ถุง
 ความเดือดดาล นักรบ
 ความเดือดดาลค้อน
 furyhammer's ภูมิคุ้มกัน
-
+ฟิวส์
 fuse เกราะ
 fuse เกราะ channeling
 fuse ฟ้าผ่า
@@ -18381,14 +18381,14 @@ fuse ฟ้าผ่า
 fused เกราะ
 
 
-
+การหลอมรวม
 fusion แกนกลาง
 fusion แกนกลาง trample
 fusion ต่อย
 fusion ฟัน
 fusion ความเร็ว
 future เปิด ไฟ
-
+แจ้งให้ทราบ
 
 
 ga'trul เฟส shift
@@ -18416,7 +18416,7 @@ gahz'rilla หนามแหลม เป้าหมาย picker
 gain solar พลัง
 gain whirlwind อาวุธ
 gaining ความเร็ว
-
+กาแล็กซี
 galaxy สมอง
 ลมกระโชก
 ลมกระโชก พลัง
@@ -18426,9 +18426,9 @@ galaxy สมอง
 ลมกระโชก ลม
 ลมกระโชก สายลม
 gall's ระเบิด
-
-
-
+เรือใบสเปน
+แกลเลอรี
+ควบม้า
 เกม
 เกม changer
 เกม crashed
@@ -18458,12 +18458,12 @@ gamon โซ่ 2
 
 
 
-
+แก๊ง
 
 gank หมู่
-
-
-
+โดนแกงค์
+การแกงค์
+ช่องว่าง
 gap กระโดด
 
 gaping บาดแผล
@@ -18482,7 +18482,7 @@ gargoyle ระเบิด
 gargoyle ร่าง
 gargoyle ถ่มน้ำลาย ออร่า
 gargoyle จู่โจม
-
+กระเทียม
 garok's การต่อสู้
 garr เกราะ ดีบัฟ
 garrosh รัดคอ
@@ -18493,7 +18493,7 @@ garrosh กระโดด
 garrosh แปลงร่าง
 
 garrosh's zeppelin เปิด ไฟ
-
+รัดคอ
 garrote - ปิดปาก
 
 
@@ -18508,9 +18508,9 @@ gaseous โรคร้าย
 
 gaseous bloat การปกป้อง
 
-
+แผลลึก
 gasping สำหรับ ลมหายใจ
-
+มีลมในท้อง
 
 gastric ระเบิด
 ประตู
@@ -18546,7 +18546,7 @@ gateways murket และ shaadraz
 เก็บรวบรวม น้ำ
 gathered เบียร์
 
-
+ผู้เก็บรวบรวม
 การรวบรวม
 การรวบรวม amber
 การรวบรวม doubt
@@ -18564,10 +18564,10 @@ gathered เบียร์
 ถุงมือเหล็ก ของ ที่ เหล็ก หอคอย
 ถุงมือเหล็ก ของ ที่ ทะเล
 ถุงมือเหล็ก ของ unbound devotion
-
+ให้แล้ว
 gavis greyshield เครดิต
 
-
+เกย์
 gazban น้ำ ร่าง
 จ้องมอง
 จ้องมอง ของ occu'thar
@@ -18576,7 +18576,7 @@ gazban น้ำ ร่าง
 จ้องมอง ของ ที่ ดำ เจ้าชาย
 
 gdkp วิ่ง
-
+จีดีพี
 อุปกรณ์
 อุปกรณ์ ตรวจสอบ
 อุปกรณ์ icon
@@ -18605,36 +18605,36 @@ geist กำแพง เดิน
 อัญมณี perfection
 อัญมณี studded แถบ
 อัญมณี-studded หนัง เข็มขัด
-
+การเจียระไนพลอย
 
 gemmed และ ต้องมนตร์
 gemmed ทองแดง ถุงมือเหล็ก
 
 
-
+ทั่วไป
 general แชท
 
 
 
 generate เดือดดาล
-
-
+ธรรมดาสามัญ
+ปฐมกาล
 genesis rebirth โบนัส
 
 
 genn greymane worgen แปลงร่าง
 
 
-
+อ่อนโยน
 
 gentleman สังหาร เครดิต
-
+ของแท้
 genuinely สนุก
 
-
+ภูมิศาสตร์
 geosynchronous โลก spinner
-
-
+ภาษาเยอรมัน
+เยอรมนี
 รับ
 รับ หนึ่ง กำ
 รับ หนึ่ง hogtied razormane
@@ -18738,9 +18738,9 @@ ghastly คำราม
 ผี-forged legplates
 ผี-forged ไหล่
 ghostbusters ลำแสง
-
+โดนเท
 ผีร่าง
-
+การหายเงียบ
 ดั่งผี
 ดั่งผี backfire
 ดั่งผี กรงเล็บ
@@ -18792,7 +18792,7 @@ giantmaim set โบนัส
 
 giantstalker หนึ่ง
 
-
+ฮึ้ย
 
 gidwin's อาวุธ น้ำมัน
 giest โยน
@@ -18825,7 +18825,7 @@ giest โยน
 ของขวัญ ของ ที่ xavian
 ของขวัญ ของ twilight
 ของขวัญ turn-ใน
-
+กิกะบิต
 gigantic ระเบิด
 
 gigantic หมวกเกราะ sparkle
@@ -18845,17 +18845,17 @@ gilneas แชมป์เปี้ยน
 gilneas อัญเชิญ นายท่าน ออร่า
 
 ginseng ชา
-
+ยีราฟ
 giraffe ร่าง
 
 
 girdle ของ insight
 girdle ของ ruination
 girdle ของ ที่ รุ่งอรุณ
+เด็กผู้หญิง
 
-
-
-
+แฟนสาว
+พวกผู้หญิง
 giselda แปลงร่าง dnd
 
 ให้
@@ -18898,11 +18898,11 @@ giselda แปลงร่าง dnd
 ให้ ฤดูร้อน scorchling incense
 ให้ น้ำ ถัง
 ให้2
-
+ได้รับให้
 given ขวา click instruction
 given นั้น
 
-
+การให้
 giving หนึ่ง มือ
 
 gizlock's หุ่นฝึก
@@ -18929,16 +18929,16 @@ gjalerbron นักโทษ วิญญาณ relay
 ธารน้ำแข็ง เสื้อกั๊ก
 ธารน้ำแข็ง waistband
 ธารน้ำแข็ง wrists
-
-
-
+ทำให้เป็นน้ำแข็ง
+ธารน้ำแข็ง
+ดีใจ
 glad ไป เป็น ข้างหลัง
 glad ไป ช่วย
 glad คุณ ที่นี่
 
 glade singer เหรียญ
 
-
+ใบดาบคู่
 glaive ระดมยิง
 glaive กระแทก
 
@@ -18948,7 +18948,7 @@ glaive โยน
 
 จ้องเขม็ง
 จ้องเขม็ง ของ ที่ tribunal
-
+แก้ว
 glass ตกปลา bobber
 glass ซ่อน
 
@@ -18981,7 +18981,7 @@ global thermonuclear สงคราม
 gloom แถบ
 
 glopgut ช่วยเหลือ เฟส
-
+รุ่งโรจน์
 
 glory ของ ที่ ancestors
 glory ของ ที่ jouster
@@ -19501,14 +19501,14 @@ glutinous พิษ
 สัญลักษณ์ ของ zen การบิน
 สัญลักษณ์ ของ zen meditation
 สัญลักษณ์ ของ zen posture
-
+จีเอ็ม
 
 
 gnarl's bough หุ่นฝึก
 
+ขบเขี้ยว
 
-
-
+แทะ
 gnaw กระดูก
 
 
@@ -19605,9 +19605,9 @@ gnomish x-ลำแสง specs
 ไป ตะวันตก
 ไป2
 
+แพะ
 
-
-
+เทพมาก
 gob หมู่ พลุไฟ
 gob หมู่ นายท่าน heartbeat
 gob หมู่ นายท่าน อัญเชิญ
@@ -19661,10 +19661,10 @@ gob หมู่ สเปล override
 โกบลิน nurse การรักษา สเปล
 
 
+เทพธิดา
+ราวกับเทพ
 
-
-
-
+ไปๆๆ
 กำลังไป
 กำลังไป ไม่อยู่
 กำลังไป backwards
@@ -19686,9 +19686,9 @@ gob หมู่ สเปล override
 ทอง การฟาร์ม
 ทอง เหรียญ
 ทอง2
+สีทอง
 
-
-
+กอล์ฟ
 
 
 ดี
@@ -19730,7 +19730,7 @@ gob หมู่ สเปล override
 ลาก่อน2
 
 gorefiend's คว้า
-
+กอริลลา
 ได้รับ
 ได้รับ หนึ่ง idea
 ได้รับ buffed
@@ -19741,37 +19741,37 @@ gorefiend's คว้า
 ได้รับ sidetracked
 ได้รับ ทำงาน ใน ที่ เช้า
 ได้รับ คุณ
-
+จับได้แล้ว
 
 gotta วิ่ง
 gotta ทำงาน พรุ่งนี้
+รัฐบาล
 
-
-
+จีพีเอส
 คว้า
 คว้า บางอย่าง ไป กิน
 คว้า ที่ chance
 grabbing หนึ่ง ดื่ม
 grabbing อาหาร
+สง่างาม
+
+จบการศึกษา
+พิธีรับปริญญา
+
+ปู่
+ย่า
+ยาย
 
 
+องุ่น
 
-
-
-
-
-
-
-
-
-
-
+หญ้า
 
 ยินดีด้วย
 สุสาน
 สุสาน วิ่ง
-
-
+แรงโน้มถ่วง
+สีเทา
 
 
 ยอดเยี่ยม
@@ -19788,16 +19788,16 @@ grabbing อาหาร
 ยอดเยี่ยม2
 ยิ่งใหญ่ ล่องหน
 
-
+โลภ
 เขียว
 เขียว ไฟ คือ ไม่ดี
 เขียว ธง
-
+สวัสดีครับ
 เทา
 
-
-
-
+การป่วนผู้เล่น
+สาหัส
+เตาย่าง
 ฟาร์ม
 ฟาร์ม สำหรับ hours
 ฟาร์ม pays ปิด
@@ -19817,12 +19817,12 @@ grabbing อาหาร
 กลุ่ม project
 กลุ่ม บน
 กลุ่ม2
-
+เติบโตขึ้น
 grow จาก มัน
 grow บน
 
 
-
+ต้องไปแล้ว
 ยาม
 ผู้พิทักษ์ ดรูอิด
 ผู้พิทักษ์ ของ โบราณ kings
@@ -19855,47 +19855,47 @@ guess อะไร
 กิลด์ vote
 กิลด์ website
 กิลด์2
+เพื่อนกิลด์
+สมาชิกกิลด์
 
-
-
-
-
+ความรู้สึกผิด
+มีความผิด
 ปืน
 
 
 พวกนาย
 พวกนาย เรา ได้ ทำ นี้
-
-
+ยิม
+ยิมนาสติก
 ยินดีด้วย
 
 
-
-
+ถิ่นที่อยู่
+แฮกเกอร์
 มี
 มี หนึ่ง feeling
 มี หนึ่ง ดี ความฝัน
 มี หนึ่ง nightmare
 มี ไม่
-
-
-
-
+ฮ่าๆ
+ฮ่าๆๆ
+ฮ่าๆๆๆ
+ลูกเห็บ
 ผม
 ครึ่ง
 ครึ่ง asleep
 ครึ่ง พลังชีวิต
 ครึ่ง มานา
 halfway ที่นั่น
-
+ฮาโลวีน
 halls ของ ฟ้าผ่า
 halls ของ หิน
-
+รัศมี
 ค้อน
 ค้อน ของ justice
 ค้อน ของ พิโรธ
-
-
+หนูแฮมสเตอร์
+เอ็นร้อยหวาย
 มือ
 มือ ใน มือ
 มือ ของ freedom
@@ -19904,7 +19904,7 @@ halls ของ หิน
 มือ ของ sacrifice
 มือ ของ salvation
 มือ son
-
+ด้ามจับ
 handle มัน
 handle ที่ ศัตรูเสริม
 
@@ -19935,20 +19935,20 @@ hang เปิด
 ยาก ครั้ง
 ยาก ทำงาน pays ปิด
 ยาก2
-
+ฮาร์ดคอร์
 
 hardcore กิลด์
 hardcore ผู้เล่น
+ยากกว่า
+แทบไม่
+ติดแรงก์
 
-
-
-
-
+เป็นอันตราย
 
 มี
 มี ไม่ ชีวิต
 มี ไม่
-
+แฮชแท็ก
 เร็วขึ้น
 เร็วขึ้น makes waste
 ความเร็ว
@@ -19956,10 +19956,10 @@ hardcore ผู้เล่น
 เกลียด
 เกลียด นี้ เกม
 เกลียด2
-
+ถูกเกลียด
 
 hating นี้
-
+หลอกหลอน
 มี
 มี หนึ่ง ดี วัน
 มี หนึ่ง ดี หนึ่ง
@@ -19974,7 +19974,7 @@ havent cleared นี้ room
 havent played ใน years
 
 having สนุก
-
+เหยี่ยว
 เขา
 เขา believes
 เขา brings
@@ -20030,12 +20030,12 @@ having สนุก
 หัว
 หัว และ ไหล่ เหนือ
 หัว ไป หัว
-
+ปวดหัว
 heading ที่นั่น ตอนนี้
-
+หูฟังครอบหู
 heads บน
 heads บน information
-
+ชุดหูฟัง
 รักษา
 รักษา ฉัน
 รักษา เหนือ เวลา
@@ -20044,7 +20044,7 @@ heads บน information
 รักษา ตัวคุณเอง
 รักษา
 รักษา3
-
+หายดีแล้ว
 ฮีลเลอร์
 ฮีลเลอร์ died
 ฮีลเลอร์ needed
@@ -20065,12 +20065,12 @@ heads บน information
 พลังชีวิต2
 พลังชีวิตหิน
 healthstone ตอนนี้
-
+สุขภาพดี
 
 
 hear ฉัน ออก
 
-
+การได้ยิน
 หัวใจ
 หัวใจ และ วิญญาณ
 หัวใจ โจมตี
@@ -20081,10 +20081,10 @@ hear ฉัน ออก
 
 ความร้อน คลื่น
 หนัก
-
-
+อิอิ
+ของตกทอด
 heirloom อุปกรณ์
-
+ถือไว้
 นรก
 นรกไฟ peninsula
 สวัสดี
@@ -20102,18 +20102,18 @@ heirloom อุปกรณ์
 ช่วย ตัวคุณเอง ไป อาหาร
 ช่วย2
 ช่วย3
-
+ช่วยแล้ว
 helpful เป็น เสมอ
+กำลังช่วย
 
-
-
+ด้วยเหตุนี้
 
 เธอ
 สมุนไพร
 เก็บสมุนไพร
+นักสมุนไพร
 
-
-
+ฝูงสัตว์
 ที่นี่
 ที่นี่ ไป ช่วย
 ที่นี่ เรา ไป
@@ -20133,12 +20133,12 @@ here's ที่ thing
 วีรบุรุษ บุก
 วีรบุรุษ scenario
 วีรบุรุษ จู่โจม
-
+ความกล้าหาญ
 heroism ตอนนี้
+ของเธอ
+ตัวเธอเอง
 
-
-
-
+คำสาปเฮ็กซ์
 hex มัน
 เฮ้
 เฮ้ ทุกคน
@@ -20150,8 +20150,8 @@ hex มัน
 หวัดดี
 หวัดดี เพื่อน
 เหี้ย
-
-
+การจำศีล
+ซ่อนอยู่
 hidden อัญมณี
 ซ่อน
 ซ่อน หลัง ที่ เสา
@@ -20166,23 +20166,23 @@ hidden อัญมณี
 สูง pop
 สูง ทักษะ
 สูง ชั้น
+จริงๆนะ
 
-
-
-
-
-
+ทางหลวง
+ฮิฮิ
+เดินป่า
+ฮามาก
 
 
 เขา
-
-
+ตัวเขาเอง
+คำใบ้
 
 
 ของเขา
 ของเขา hers
 ของเขา son
-
+ประวัติศาสตร์
 โดน
 ตี capped
 ตี chance
@@ -20197,11 +20197,11 @@ hidden อัญมณี
 ตี2
 hits ปิด ไป home
 
-
-
-
-
-
+อืม
+อืมม
+ฮอกกี้
+จอบ
+เรื่องไร้สาระสิ้นดี
 ถือ
 ถือ ดาเมจ
 ถือ ไม่มีอะไร ข้างหลัง
@@ -20232,51 +20232,51 @@ holiday สมรภูมิ
 ศักดิ์สิทธิ์ ช็อก
 ศักดิ์สิทธิ์ พิโรธ
 
+คิดถึงบ้าน
+การบ้าน
+เพื่อนซี้
+พวกเพื่อนๆ
+
+พูดตรงๆ
 
 
-
-
-
-
-
-
-
+ฮันนีมูน
 เกียรติยศ
 เกียรติยศ สังหาร
 เกียรติยศ แต้ม
 เกียรติยศ roll
-
-
+มีเกียรติ
+เป็นเกียรติ
 honored กับ
 ความหวัง
 ความหวัง สำหรับ ที่ ดีที่สุด
-
-
+หวังไว้
+มีความหวัง
 ความหวังน้อยกว่า
-
-
+ความหวังทั้งหลาย
+ความหวังลมๆ
 ฝ่ายมาร
 ฝ่ายมาร หรือ พันธมิตร
 ฝ่ายมาร ผู้เล่น
-
+ขอบฟ้า
 แตร ของ ฤดูหนาว
-
-
+เงี่ยน
+น่ากลัวมาก
 
 
 ม้า
 ม้า2
 
-
-
+โฮสเทล
+เป็นศัตรู
 ร้อน
 ร้อน ชมพู
 ร้อน2
 
 
-
+แพตช์ด่วน
 hotfix กำลังมา
-
+ปุ่มลัด
 ชั่วโมง
 ชั่วโมง ยาว คิว
 
@@ -20328,45 +20328,45 @@ how's ที่ weather
 
 อย่างไร2
 อย่างไร3
-
+หวัดดีเพื่อน
 
 หอน ของ ความสยองขวัญ
 howling ระเบิด
 
 
-
+กอด
 ใหญ่โต
-
+หา?
 
 มนุษย์
 มนุษย์ ของเสีย
-
-
+ถ่อมตัว
+ชื้น
 ร้อย
 hundreds ของ hours
 hungering เย็น
-
+หิว
 hungry ตอนนี้
 hunt พวกเขา ล่าง
 นักล่า
 นักล่า คลาส
 hunter's ทำเครื่องหมาย
 
-
-
+พายุเฮอริเคน
+รีบ
 hurry บน
 
 
 
-
-
-
-
+เจ็บอยู่
+เจ็บ
+สามี
+ดื่มน้ำ
 hymn ของ ความหวัง
-
-
+กระแส
+ตื่นเต้นสุดๆ
 hyped บน
-
+สมมติฐาน
 ฉัน
 ฉัน agree
 ฉัน เกือบ forgot
@@ -20728,21 +20728,21 @@ i've เคย ที่นั่น
 น้ำแข็ง ใน ของพวกเขา veins
 น้ำแข็ง ทวน
 น้ำแข็ง กับดัก
-
+บล็อกน้ำแข็ง
 icebound ความอดทน
 
 
-
+เป็นสัญลักษณ์
 icy สัมผัส
 
 
 id rather ไม่
-
+ไม่สน
 
 identify ที่ problem
-
+ไม่แคร์เลย
 โง่
-
+ไม่รู้
 ถ้า
 ถ้า คุณ ask ฉัน
 ถ้า คุณ insist
@@ -20755,38 +20755,38 @@ identify ที่ problem
 เพิกเฉย ผู้เล่น
 เพิกเฉย นั้น
 เพิกเฉย ที่ ศัตรูเสริม
-
+ถ้าจำไม่ผิด
 
 ill ทำ มัน พรุ่งนี้
-
-
-
+ผิดกฎหมาย
+ไม่สมเหตุสมผล
+ระดับไอเทม
 
 
 im สบายดี กับ นั้น
 im ไม่ เหนื่อย
 
+โกงเกิน
+ในความเห็นต่ำต้อย
+ยังไม่โต
 
+การอพยพเข้าเมือง
 
+อมตะ
 
-
-
-
-
-
-
+ในความเห็นฉัน
 
 impending ชัยชนะ
 
 
 important จุด
 
-
-
+เป็นไปไม่ได้
+น่าประทับใจ
 
 improved อัปมงคล presence
 improving ของฉัน skills
-
+ด้นสด
 improvise หนึ่ง plan
 improvise adapt เหนือมา
 ใน
@@ -20833,49 +20833,49 @@ improvise adapt เหนือมา
 ใน3
 
 incanter's เครื่องราง
-
-
-
-
+ทำให้หมดสภาพ
+ร่างอวตาร
+อินเซล
+เผาเป็นเถ้า
 
 กำลังมา
 กำลังมา ศัตรู
 incomparably ดีกว่า
 
+เหลือเชื่อ
+แก้ตัวไม่ได้
+อิสระ
 
-
-
-
-
-
-
-
+สีคราม
+ในร่ม
+ความเหลื่อมล้ำ
+ให้อภัยไม่ได้
 
 inferno ระเบิด
+เงินเฟ้อ
+อินฟลูเอนเซอร์
 
 
-
-
-
+หมึก
 โรงแรม
 inner ไฟ
 inner จะ
-
+เติมมานา
 innervate ฉัน
 
 insane ฟาร์ม สำหรับ มัน
 insane เล่น
 
-
-
+แมลง
+ไม่มั่นใจในตัวเอง
 
 inside ออก
 inside ที่ วงกลม
 inside ที่ ดันเจี้ยน
 inspect ฉัน
-
+ได้แรงบันดาลใจ
 insta สังหาร
-
+ผ่อนชำระ
 อินสแตนซ์
 อินสแตนซ์ เต็ม
 อินสแตนซ์ ไม่ รีเซ็ต
@@ -20884,56 +20884,56 @@ insta สังหาร
 ทันที
 ทันที ร่าย
 ทันที classic
-
-
+แทนที่จะ
+ประกันภัย
 ปัญญา
+เข้มข้น
 
+การโต้ตอบ
 
+น่าสนใจ
 
+อินเทอร์เฟซ
+พักครึ่ง
 
-
-
-
-
-
-
+อินเทอร์เน็ต
 internet คือ ข้างหลัง
 internet went ล่าง
 ขัดจังหวะ
 ขัดจังหวะ ลำดับการใช้สกิล
 ขัดจังหวะ ที่ ร่าย
-
-
-
-
+สี่แยก
+แทรกแซง
+การข่มขู่
+ตายโดยเจตนา
 เข้าสู่
 inv ฉัน
 invalid จุด
 
-
+อยู่ยงคงกระพัน
 ล่องหน
 
 เชิญ
 เชิญ ฉัน ไป กิลด์
 เชิญ sent
 เชิญ ไป ปาร์ตี้
-
+ได้รับเชิญ
 invited ไป กิลด์
 invites กำลังไป ออก
+การภาวนา
+ใบแจ้งหนี้
 
-
-
-
+ในชีวิตจริง
 irl เพื่อน
 
 
 เหล็ก
 เหล็ก qon
 เหล็กเตาหลอม
+อย่างย้อนแย้ง
 
-
-
-
+ความย้อนแย้ง
+น่ารำคาญใจ
 คือ
 คือ ใครก็ตาม ที่นั่น
 คือ ทุกอย่าง โอเค
@@ -21008,40 +21008,40 @@ irl เพื่อน
 มัน windy
 มัน worth มัน
 มัน ของคุณ decision
-
-
+อิตาลี (ภาษา)
+อิตาลี
 ไอเทม
 ไอเทม เลเวล
 ไอเทม
-
+ของมัน
 its หนึ่ง surprise
 its หนึ่ง tie
 its หนึ่ง อัปเกรด
 its ไม่ หนึ่ง อัปเกรด
 its ไม่ จรวด science
-
-
-
-
-
+ตัวมันเอง
+งาช้าง
+หมัดแย็บ
+ไอ้บ้า
+แจ็คเก็ต
 jade ป่า
 
 
+แจ๊ส
+อิจฉา
+ความริษยา
 
-
-
-
-
+คนงี่เง่า
 jerk ปิด
 ช่างเพชรพลอย
+ช่างอัญมณี
 
 
 
 
 
 
-
-
+วิ่งเหยาะๆ
 เข้าร่วม
 เข้าร่วม ของเรา discord
 เข้าร่วม ของเรา กิลด์
@@ -21049,12 +21049,12 @@ jerk ปิด
 
 joining ใหม่ กิลด์
 
+มุก
+ล้อเล่นอยู่
 
 
 
-
-
-
+จอยสติ๊ก
 
 
 กระโดด
@@ -21062,7 +21062,7 @@ joining ใหม่ กิลด์
 กระโดด ไป ที่ อื่น ด้าน
 jumping ผ่าน ที่ พอร์ทัล
 ป่าดงดิบ
-
+รุ่นน้อง
 แค่
 แค่ หนึ่ง heads บน
 แค่ หนึ่ง little มากกว่า
@@ -21093,13 +21093,13 @@ jumping ผ่าน ที่ พอร์ทัล
 แค่3
 
 justice แต้ม
-
+ชอบธรรม
 justify นั้น
 
 
+ตูม
 
-
-
+กรรม
 
 
 
@@ -21112,7 +21112,7 @@ keep ของคุณ หัว บน
 
 
 ถังเบียร์ ทุบ
-
+รักษาไว้เรื่อย
 
 kept ของพวกเขา เจ๋ง
 กุญแจ
@@ -21129,7 +21129,7 @@ kept ของพวกเขา เจ๋ง
 เตะออก ที่ ร่าย
 เตะออก ที่ ผู้ร่าย
 เตะออก2
-
+ถูกเตะ
 kicked จาก กลุ่ม
 kicked จาก กิลด์
 kicked จาก บุก
@@ -21156,27 +21156,27 @@ killing เครื่องจักร
 
 killing ขยะ
 
-
+ใจดี
 kind ของ
 kind ของ หนึ่ง ใหญ่ deal
 kind ของ ไม่ดี
 kind ของ ดี
 
 กษัตริย์
-
-
+ราชอาณาจักร
+จูบ
 kiss ของฉัน ก้น
-
+ห้องครัว
 
 kite มัน
 kite ที่ เพิ่ม
 kite ที่ ศัตรูเสริม
 kite พวกเขา
+ไคต์
 
-
-
-
-
+เข่า
+คุกเข่า
+รู้แล้ว
 มีด
 อัศวิน
 knock มัน ปิด
@@ -21187,9 +21187,9 @@ knocked ข้างหลัง
 รู้
 รู้ นี้ สู้
 รู้2
+การรู้
 
-
-
+เป็นที่รู้จัก
 
 
 
@@ -21201,7 +21201,7 @@ knocked ข้างหลัง
 
 
 
-
+ฉีกขาด
 
 หน่วง
 หน่วง หนามแหลม
@@ -21209,12 +21209,12 @@ knocked ข้างหลัง
 
 
 ทะเลสาบ
-
-
+ขี้แพ้
+ตะเกียง
 ผืนดิน
 ผืนดินทำเครื่องหมาย
 language กำแพงกั้น
-
+แล็ปท็อป
 ใหญ่
 larger than ชีวิต
 สุดท้าย
@@ -21247,16 +21247,16 @@ laughing ออก loud
 
 lava ระเบิด
 lava โบย
-
+ลาเวนเดอร์
 
 lay เปิด hands
-
-
+แวะพักเครื่อง
+ขี้เกียจ
 lazy ก้น
 
 ผู้นำ
-
-
+ใบไม้
+ลีก
 กระโดด ของ faith
 เรียน
 เรียน จาก มัน
@@ -21264,14 +21264,14 @@ lazy ก้น
 เรียน ที่ เกม
 เรียน ไป แพ้
 เรียน2
-
+เรียนรู้แล้ว
 learned ของฉัน lesson
-
+การเรียนรู้
 learning ประสบการณ์
 learning วิ่ง
-
+เรียนรู้
 หนัง
-
+ช่างเครื่องหนัง
 ช่างหนัง
 ออก
 ออก กลุ่ม
@@ -21282,9 +21282,9 @@ learning วิ่ง
 ออก ไม่มีอะไร เปิด ที่ table
 ออก ปาร์ตี้ และ rejoin
 ออก2
+คนออกกลางเกม
 
-
-
+กำลังออก
 leaving กลุ่ม
 leaving กลุ่ม ตอนนี้
 
@@ -21297,17 +21297,17 @@ leaving กลุ่ม ตอนนี้
 ซ้าย turn
 ขา
 ขา กวาด
-
+ถูกกฎหมาย
 
 ในตำนาน
 ในตำนาน เสื้อคลุม
 ในตำนาน เล่น
 ในตำนาน เควส
+ของจริง
 
 
-
-
-
+ให้ยืม
+ความยาว
 น้อยกว่า
 น้อยกว่า คือ มากกว่า
 น้อย เครื่องราง
@@ -21355,10 +21355,10 @@ lets ไป อีกครั้ง
 เลเวล cap
 เลเวลอัพ
 leveling หนึ่ง อาชีพ
-
+ลอยตัว
 หาปาร์ตี้
 
-
+ห้องสมุดประชาชน
 library หนังสือ
 
 
@@ -21391,11 +21391,11 @@ light's ค้อน
 ชอบ comparing
 ชอบ สำหรับ example
 ชอบ ฉัน said
+ชอบแล้ว
+น่าจะ
 
-
-
-
-
+เช่นเดียวกัน
+มะนาว
 
 
 
@@ -21405,20 +21405,20 @@ link มัน
 link มัน ใน แชท
 
 สิงโต
-
+ริมฝีปาก
 
 ฟัง
 ฟัง ไป ฉัน
 ฟัง ไป ที่ strategy
 ฟัง บน
 listening ไป music
-
-
-
+สุดเหวี่ยง
+ตามตัวอักษร
+วรรณกรรม
 
 little อีหน้าหี
 little โดย little
-
+อาศัยอยู่
 live และ เรียน
 live และ let live
 live ใน ที่ ชั่วขณะ
@@ -21426,33 +21426,33 @@ live ใน ที่ ชั่วขณะ
 live กับ มัน
 
 
-
+เคยอาศัย
 lived บน ไป ที่ hype
-
-
+ชีวิตหลายชีวิต
+การดำรงชีวิต
 living ระเบิด
 living ใน หนึ่ง fantasy
 living rent ปลดปล่อย
 
 living ใต้ หนึ่ง หิน
+จิ้งจก
 
+5555
 
-
-
-
-
+โหลด
+กำลังโหลด
 loading ใน
 loading หน้าจอ
 
-
+ท้องถิ่น
 
 local อาหาร
 
 
-
+ล็อก
 
 locked ออก ของ อินสแตนซ์
-
+ติดล็อกเอาต์
 บันทึก
 บันทึก ตกปลา
 บันทึก ใน
@@ -21463,19 +21463,19 @@ logging ปิด
 logging เปิด
 logging เปิด เร็วๆนี้
 logging ออก
-
-
-
+มีเหตุผล
+เข้าสู่ระบบ
+ออกจากระบบ
 
 555
 5552
+ฮาฮา
 
-
-
+ลอนดอน
 lone หมาป่า
 lone หมาป่า strategy
-
-
+ความเหงา
+เหงา
 ยาว
 ยาว ร่าย
 ยาว วัน ที่ ทำงาน
@@ -21491,8 +21491,8 @@ look เปิด ที่ สว่าง ด้าน
 look ออก
 look ที่ อื่น ทาง
 
-
-
+มองแล้ว
+กำลังมอง
 looking สำหรับ หนึ่ง กิลด์
 looking สำหรับ กลุ่ม
 looking สำหรับ ฮีลเลอร์
@@ -21510,7 +21510,7 @@ looks ชอบ
 ของดรอป ที่ บอส
 ของดรอป verbing
 ของดรอป2
-
+การปล้นของ
 los ดึง
 แพ้
 แพ้ ดึงความสนใจ
@@ -21523,7 +21523,7 @@ los ดึง
 losing ของฉัน จิตใจ
 losing ของฉัน sanity
 losing ที่ node
-
+ความสูญเสีย
 หลงทาง
 หลงทาง ดึงความสนใจ
 หลงทาง สำหรับ words
@@ -21531,7 +21531,7 @@ losing ที่ node
 หลงทาง ของฉัน flow
 หลงทาง ของฉัน ฝึก ของ thought
 หลงทาง ติดตาม
-
+เสียงดัง
 loud และ ล้าง
 
 รัก
@@ -21540,7 +21540,7 @@ loud และ ล้าง
 รัก นี้ เกม
 รัก2
 
-
+น่ารักมาก
 
 loving นี้
 ต่ำ
@@ -21561,24 +21561,24 @@ loving นี้
 ต่ำ2
 lower คลาส
 
+แอบๆ
 
+โชคดีจัง
+โชคดี
+กระเป๋าเดินทาง
 
-
-
-
-
-
-
-
+อาหารกลางวัน
+ปอด
+ตัณหา
 lynx พุ่ง
-
+เนื้อเพลง
 กระบอง
 เครื่องจักร learning
 มาโคร
 
 
 
-
+ทำแล้ว
 made หนึ่ง typo
 made มัน
 made มัน ใน เวลา
@@ -21588,14 +21588,14 @@ made ฉัน laugh
 จอมเวทย์ คลาส
 จอมเวทย์ อาหาร
 จอมเวทย์ พอร์ทัล
-
+สีบานเย็น
 เวทมนตร์
 เวทมนตร์ ภูมิคุ้มกัน
-
-
-
+มหัศจรรย์
+งดงามตระการตา
+จดหมายไปรษณีย์
 mail ฉัน
-
+ตู้ไปรษณีย์
 หลัก
 หลัก account
 หลัก argument
@@ -21621,20 +21621,20 @@ mail ฉัน
 ทำ ฉัน
 ทำ หรือ ทำลาย
 ทำ ที่ ส่วนใหญ่ ของ มัน
-
+ทำให้
 makes ไม่ sense
 
 makes sense ตอนนี้
 makes คุณ คิด
-
+การทำ
 making หนึ่ง comeback
 making หนึ่ง พอร์ทัล
 making อาหาร
 
 
 
-
-
+หัวร้อน
+กำลังหัวร้อน
 
 ผู้ชาย
 ผู้ชาย บน
@@ -21646,7 +21646,7 @@ making อาหาร
 มานา2
 
 mandatory แบน
-
+ทำให้เละ
 
 หลาย
 หลาย2
@@ -21660,10 +21660,10 @@ marked สำหรับ ความตาย
 
 
 marksmanship นักล่า
+สีน้ำตาลแดง
+แต่งงานแล้ว
 
-
-
-
+ยอดเยี่ยมสุดๆ
 หน้ากาก
 mass ขับไล่
 
@@ -21675,21 +21675,21 @@ mass สเปล reflection
 นายท่าน
 นายท่าน looter
 นายท่าน ของ ghouls
-
+ปรมาจารย์
 ความเชี่ยวชาญ
 ความเชี่ยวชาญ สถิติ
-
-
+การแข่ง
+เพื่อนร่วมทีม
 
 mathematically ดีกว่า
-
+ผิวด้าน
 matter ของ fact
-
+เป็นผู้ใหญ่
 ขย้ำ
 สูงสุด instances
 สูงสุด เลเวล
 maxed ออก professions
-
+เพิ่มให้สูงสุด
 
 maximum ชั้น
 
@@ -21706,19 +21706,19 @@ may ฉัน
 ฉัน neither
 ฉัน ด้วย
 ฉัน2
+ทุ่งหญ้า
+มื้อ
 
-
-
-
-
+มีความหมาย
+ในขณะเดียวกัน
 เนื้อ
-
+ช่างกล
 mechanic กำลังมา
 mechanical ทักษะ
 เหรียญ
-
-
-
+ยารักษา
+การทำสมาธิ
+พบ
 meet ที่ ทางเข้า
 meet ที่ ที่ บอส
 meet ที่ ที่ ดันเจี้ยน
@@ -21728,16 +21728,16 @@ meet ใน ที่ กลาง
 
 
 meeting หิน
+พบกับ
 
-
-
-
-
+เมกะเซิร์ฟเวอร์
+เฉยๆ
+ความเศร้าสร้อย
 ประชิด
 ประชิด ดาเมจ
 สมาชิก
 สมาชิก
-
+มีม
 mend สัตว์เลี้ยง
 mental ทำลายล่าง
 mental ความอดทน
@@ -21760,12 +21760,12 @@ meta หยิบ
 
 
 
+เมตาเวิร์ส
 
-
-
+เม็กซิโก
 mic ตรวจสอบ
-
-
+ไมโครโฟน
+กลางๆ
 mid สู้
 mid เกม
 
@@ -21773,20 +21773,20 @@ mid เกม
 กลาง คลาส
 กลาง พื้น
 กลาง ของ story
-
-
+เที่ยงคืน
+สอบกลางภาค
 พลัง
 พลัง เป็น ดี
 พลัง เป็น ดี keep กำลังไป
 พลัง เป็น ดี ลอง
 พลัง ทำงาน ตอนนี้
 ทรงพลัง ฟาด
-
-
+การอพยพ
+อ่อนๆ
 miles ดีกว่า
 miles แย่กว่า
 นม
-
+มิลเลนเนียล
 
 
 จิตใจ
@@ -21800,92 +21800,92 @@ miles แย่กว่า
 จิตใจ ถ้า ฉัน เข้าร่วม
 จิตใจ sear
 จิตใจ หนามแหลม
-
+เกมจิตวิทยา
 ทุ่นระเบิด
+คนงานเหมือง
 
-
-
+ย่อให้เล็กสุด
 minimum ไอเทม เลเวล
 
 ขุดแร่
 ลูกน้อง
 นาที
 นาที
+ปาฏิหาริย์
+กระจก
 
-
-
-
-
-
+การสื่อสารผิดพลาด
+ชี้ผิดทาง
+การหลอกให้หลงทาง
 misdirection เปิด ที่ แทงค์
-
-
+ทุกข์ระทม
+อ่านผิด
 พลาด
 พลาด ที่ boat
 พลาด ที่ เก่า วัน
 
 
 missed นี้ เกม
-
+พลาดเป้า
 
 missing ที่ ป่า สำหรับ ที่ trees
 ภารกิจ accomplished
 ภารกิจ briefing
 ภารกิจ สำเร็จ
 ภารกิจ failed
-
+สะกดผิด
 
 
 
 หมอก ของ pandaria
 mistweaver พระ
+ความเข้าใจผิด
+ถูกเข้าใจผิด
 
 
 
-
-
-
-
-
-
+เกมออนไลน์หลายผู้เล่น
+มอนสเตอร์ในเกม
+โมบา
+มือถือ
 
 mobile ซ่อม
+ม็อด
+การม็อดเกม
+ปานกลาง
+การควบคุมดูแล
+ทันสมัย
 
-
-
-
-
-
-
+ดัดแปลงแก้ไข
 
 mogu รูน
 
 molten แกนกลาง
-
+แม่
 ชั่วขณะ
 ชั่วขณะ ของ ปิดปาก
 ชั่วขณะ ของ ที่ ปี
-
+แรงส่ง
 momentum คือ ours
-
+วันจันทร์
 เงิน
 เงิน2
-
+จอภาพ
 พระ
 พระ คลาส
 
-
-
+ลิง
+มอนสเตอร์
 เดือน
 
-
+อนุสาวรีย์
 
 พระจันทร์
 พระจันทร์ ทำเครื่องหมาย
 พระจันทร์ไฟ
 
 moonkin ร่าง
-
+ขวัญกำลังใจ
 มากกว่า
 มากกว่า คือ มากกว่า
 มากกว่า หรือ น้อยกว่า
@@ -21895,21 +21895,21 @@ moonkin ร่าง
 เช้า2
 ทึ่ม
 mortal จู่โจม
-
-
-
+สินเชื่อบ้าน
+มอสโก
+มัสยิด
 ส่วนใหญ่
 ส่วนใหญ่ ของ ที่ เวลา
 ส่วนใหญ่ valuable ผู้เล่น
-
+มารดา
 
 
 ไอ้หน้าหี
-
+มีแรงจูงใจ
 พาหนะ
 พาหนะ เก็บแล้ว
 ภูเขา
-
+การไว้ทุกข์
 
 mouse สัตว์
 ปาก
@@ -21932,10 +21932,10 @@ mouse สัตว์
 เคลื่อนที่ ไป position
 เคลื่อนที่ ไป ที่ เครื่องหมาย
 เคลื่อนที่2
+ย้ายแล้ว
 
 
-
-
+ท่า
 
 
 moving ข้างหน้า
@@ -21953,21 +21953,21 @@ ms ก่อน os
 มาก แย่กว่า than
 
 multi-ยิง
+ผู้เล่นหลายคน
+ทำหลายอย่างพร้อมกัน
 
 
 
-
-
-
+พิพิธภัณฑ์
 
 
 must ไม่
 
 
 mute ที่ music
-
-
-
+ปิดเสียง
+ทำลายร่าง
+ผู้เล่นยอดเยี่ยม
 mvp ของ ที่ กลางคืน
 ของฉัน
 ผิดที่ฉัน
@@ -21984,7 +21984,7 @@ mvp ของ ที่ กลางคืน
 ของฉัน จุด คือ
 ของฉัน sides
 ของฉัน sides hurt
-
+ตัวฉันเอง
 
 mystery หนังสือ
 
@@ -21997,37 +21997,37 @@ mystery หนังสือ
 
 
 nail biting จบ
-
+ไร้เดียงสา
 
 ชื่อ
 ชื่อ เปลี่ยน
 ชื่อ2
 
-
+แคบ
 narrow หนี
+น่ารังเกียจ
 
-
-
-
+เป็นธรรมชาติ
+โดยธรรมชาติ
 ธรรมชาติ
 ธรรมชาติ calls
 ธรรมชาติ reserve
 
-
-
+คลื่นไส้
+กองทัพเรือ
 
 
 ใกล้
 ใกล้ ที่ บอส
 ใกล้2
-
-
+ใกล้เคียง
+เกือบจะ
 
 nearly spat ของฉัน ดื่ม
-
-
+จำเป็นอย่างยิ่ง
+คอ
 สร้อยคอ
-
+เนื้อตาย
 necrotic โรคระบาด
 ต้องการ
 ต้องการ หนึ่ง bandage
@@ -22070,29 +22070,29 @@ necrotic โรคระบาด
 ต้องการ สอง ดาเมจ
 ต้องการ น้ำ
 ต้องการ2
+จำเป็นต้องใช้
+ต้องการอยู่
+เข็ม
 
 
 
 
 
 
+ไม่ทั้งสอง
 
-
-
-
-
-
+หลานชาย
 
 nerf กำลังมา
 nerf มัน
 nerves ของ steel
-
-
+ประหม่า
+รัง
 ตาข่าย
-
+เน็ตฟลิกซ์
 nether พายุคลั่ง
 
-
+เป็นกลาง
 ไม่เคย
 ไม่เคย เคย
 ไม่เคย นับ พวกเรา ออก
@@ -22125,7 +22125,7 @@ nether พายุคลั่ง
 ใหม่ ปี
 ใหม่ york
 ใหม่2
-
+ทารกแรกเกิด
 ต่อไป
 ต่อไป attempt จะ เป็น ที่ หนึ่ง
 ต่อไป บอส
@@ -22135,8 +22135,8 @@ nether พายุคลั่ง
 ต่อไป topic
 ต่อไป สัปดาห์
 ต่อไป weekend
-
-
+เอ็นเอฟที
+ไม่โกหกนะ
 ดีจัง
 ดีจัง แชท
 ดีจัง community
@@ -22150,7 +22150,7 @@ nether พายุคลั่ง
 ดีจัง ทำงาน
 ดีจัง2
 nicely เสร็จ
-
+หลานสาว
 กลางคืน
 กลางคืน และ วัน
 เอลฟ์กลางคืน
@@ -22158,14 +22158,14 @@ nicely เสร็จ
 กลางคืน shift
 กลางคืน2
 
-
+นักล่ายามค่ำคืน
 nighty กลางคืน
 เก้า
+สิบเก้า
+เก้าสิบ
 
-
-
-
-
+นินเทนโด
+ที่เก้า
 
 
 ไม่
@@ -22221,34 +22221,34 @@ nighty กลางคืน
 ไม่ worries
 ไม่2
 ไม่3
-
+ไม่มีใคร
 
 nobody's ยอดเยี่ยม
 
 
 node กำลังมา
 
-
-
-
-
+อึกทึก
+ไม่มีเลย
+สารคดีหนังสือ
+ไม่แสวงหากำไร
 นูบ
 นูบ2
 
-
-
-
-
+ก๋วยเตี๋ยว
+เที่ยงวัน
+ไม่เอา
+และไม่
 ปกติ
 ปกติ ดันเจี้ยน
 ปกติ โหมด
 ปกติ บุก
-
+คนธรรมดา
 เหนือ
 เหนือ ด้าน
 
 จมูก
-
+ความคิดถึงอดีต
 nostalgia ตี ยาก
 ไม่
 ไม่ หนึ่ง ใหญ่ deal
@@ -22332,17 +22332,17 @@ nostalgia ตี ยาก
 ไม่มีอะไร คือ สบายดี
 ไม่มีอะไร ไป ทำ
 ไม่มีอะไร2
-
-
-
+การแจ้งเตือน
+บำรุง
+นวนิยาย
 ตอนนี้
 ตอนนี้ หรือ ไม่เคย
 ตอนนี้ นั้น คุณ mention มัน
 ตอนนี้2
-
+ไม่มีที่ไหน
 ไม่มีปัญหา
-
-
+เอ็นพีซี
+มือใหม่
 nuclear พลังงาน
 nuke ที่ ศัตรูเสริม
 nuke พวกเขา
@@ -22351,22 +22351,22 @@ nuke พวกเขา
 number หนึ่ง
 number สอง
 ไม่เป็นไร
-
+การคัดค้าน
 เป้าหมาย
 เป้าหมาย achieved
 เป้าหมาย2
 objectively ดีกว่า
+ลบล้าง
+ถูกลบล้าง
+ไม่รู้ตัว
+ล้าสมัยแล้ว
+อุปสรรค
 
 
-
-
-
-
-
-
+เห็นได้ชัด
 obviously ใช่
 มหาสมุทร
-
+ปลาหมึกยักษ์
 odd หนึ่ง ออก
 
 ของ
@@ -22380,20 +22380,20 @@ odd หนึ่ง ออก
 ปิด ที่ beaten ทาง
 ปิด ที่ บันทึก
 ปิด-มือ
-
-
-
-
+ขุ่นเคือง
+ไม่เหมาะสม
+ข้อเสนอพิเศษ
+มือรอง
 
 เจ้าหน้าที่
 เจ้าหน้าที่ แชท
 เจ้าหน้าที่ drama
 offline สำหรับ หนึ่ง while
-
+ล้ำหน้า
 บ่อย
 บ่อย2
 og ผู้เล่น
-
+โอ้
 oh มา เปิด
 
 oh ผู้ชาย
@@ -22423,7 +22423,7 @@ oh ใช่
 เก่า โรงเรียน
 เก่า2
 
-
+มะกอก
 
 โอ้พระเจ้า
 
@@ -22510,8 +22510,8 @@ oh ใช่
 หนึ่ง thing ที่ หนึ่ง เวลา
 หนึ่ง trick
 หนึ่ง-handed
-
-
+ตนเอง
+หัวหอม
 online เพื่อน
 online ใน หนึ่ง bit
 online ตอนนี้
@@ -22523,7 +22523,7 @@ online เมื่อไหร่ ฉัน รับ home
 เท่านั้น เวลา จะ tell
 เท่านั้น ตัวคุณเอง ไป blame
 เท่านั้น2
-
+อุ๊ฟ
 
 
 
@@ -22537,15 +22537,15 @@ op ตัวละคร
 เปิด โลก พีวีพี
 เปิด ของคุณ ดวงตา
 เปิด2
-
+เปิดแล้ว
 opening หนึ่ง พอร์ทัล
 
 operation สำเร็จ
-
+โอกาสดี
 
 optimal ลำดับการใช้สกิล
-
-
+มองโลกในแง่ดี
+ปรับให้เหมาะ
 optimize ของคุณ เวลา
 
 optional บอส
@@ -22556,7 +22556,7 @@ optional บอส
 ส้ม
 ส้ม color
 ส้ม parse
-
+วงโคจร
 ออร์ก
 
 ordering อาหาร
@@ -22565,15 +22565,15 @@ ordering อาหาร
 organic อาหาร
 
 
-
+ต้นฉบับ
 อื่น
+มิฉะนั้น
 
 
-
-
+โอ๊ย
 ของเรา
 
-
+พวกเราเอง
 ออก
 ออก และ ออก
 ออก ใน ที่ โลก
@@ -22589,23 +22589,23 @@ organic อาหาร
 ออก ของ ของพวกเขา league
 ออก ของ เวลา
 ออก ของ สัมผัส
+การระบาด
 
-
-
+ตกยุค
 
 
 outlaw โจร
 outmaneuver พวกเขา
 outnumber พวกเขา
-
-
-
-
+เล่นเหนือกว่า
+ผลผลิตออก
+อุกอาจ
+ข้างนอก
 
 outside ที่ วงกลม
 outside ที่ ดันเจี้ยน
 outsmart พวกเขา
-
+โดดเด่นมาก
 
 เหนือ
 เหนือ และ ออก
@@ -22615,60 +22615,60 @@ outsmart พวกเขา
 เหนือ ของฉัน ตาย ร่างกาย
 เหนือ ที่ บน
 เหนือ ที่นั่น
-
+โดยรวม
 เหนือร่ายมนตร์
 เหนือมา
 เหนือการรักษา
-
+ถูกโหมเกินจริง
 
 เหนือพลัง
-
-
-
-
-
+แรงเกินไป
+ถูกประเมินสูงเกิน
+ถูกปัดตก
+นอนเลยเวลา
+คิดมากเกินไป
 เหนือเวลา
 overtime ทำงาน
 
-
+ท่วมท้น
 overwhelming พลัง
-
-
-
+โอ๊ะ
+นกฮูก
+เป็นเจ้าของเอง
 own ของคุณ mistakes
-
+ถูกครอบครอง
 ฝูง ของ wolves
 
 
 
 
+จ่ายแล้ว
 
 
 
+เจ็บปวด
 
+ยาแก้ปวด
 
-
-
-
-
+เพื่อนเก่า
 พาลาดิน
 พาลาดิน คลาส
+ซีด
 
 
 
-
-
+ตื่นตระหนก
 panic โจมตี
 กางเกง
 
+อัมพาต
+ความสัมพันธ์ฝ่ายเดียว
 
+ปารีส
 
-
-
-
-
-
-
+ที่จอดรถ
+รัฐสภาอังกฤษ
+นกแก้ว
 ปัดป้อง
 ปัดป้อง2
 
@@ -22676,7 +22676,7 @@ panic โจมตี
 ส่วน
 ส่วน และ parcel
 ส่วน เวลา
-
+คู่หู
 ปาร์ตี้
 ปาร์ตี้ แชท
 
@@ -22684,10 +22684,10 @@ passed การทดสอบ
 passing ที่ ดีบัฟ
 พาสซีฟ
 พาสซีฟ เครื่องประดับ
-
-
+หนังสือเดินทาง
+รหัสผ่าน
 past ของคุณ prime
-
+พาสต้า
 pat กำลังมา
 อัปเดต
 อัปเดต ทิ้ง
@@ -22702,51 +22702,51 @@ patience pays ปิด
 
 ลาดตระเวน
 ลาดตระเวน ที่นี่
+พวกแก
+รูปแบบซ้ำ
+หยุดชั่วคราว
 
-
-
-
-
+จ่าย
 
 pay ไป ชนะ
 
 
 
-
+จ่ายเงิน
 
 pea สมอง
 สันติภาพ
 สันติภาพ และ quiet
 สันติภาพ ออก
-
-
+สงบสุข
+จุดสูงสุด
 peak เนื้อหา
 
 peak ของ ที่ เกม เคย
 peaked ด้วย เช้า
 peaking ขวา ตอนนี้
-
-
+ไข่มุก
+ชาวนาจน
 peel สำหรับ ฉัน
 peel ที่ นักรบ
-
-
-
+ปากกา
+บทลงโทษ
+การสำนึกผิด
 pending เชิญ
 
+เพนกวิน
+ผู้คน
 
 
 
-
-
-
+พริกไทย
 เปอร์เซ็นต์ นับ
 ยอดเยี่ยม
 ยอดเยี่ยม timing
 
-
-
-
+แสดงผลงาน
+ผลงาน
+บางที
 
 
 
@@ -22756,31 +22756,31 @@ personal ดีที่สุด
 personal คูลดาวน์
 personal ของดรอป
 คนพันธมิตร
-
-
-
-
+ประกาศหาคู่
+คนวิตถาร
+มองโลกในแง่ร้าย
+โรคระบาดร้ายแรง
 สัตว์เลี้ยง
 สัตว์เลี้ยง เก็บแล้ว
 สัตว์เลี้ยง sacrifice
-
+ร้านขายยา
 เฟส
 เฟส หนึ่ง
 เฟส สาม
 เฟส สอง
-
-
-
-
+ปริญญาเอก
+เฮ้อออ
+ปรัชญา
+ฟีนิกซ์
 
 phone เรียก
 
 
 photo จบ
-
+ตัดต่อรูป
 
 physical ภูมิคุ้มกัน
-
+ฟิสิกส์
 หยิบ
 หยิบ และ choose
 หยิบ lock
@@ -22788,40 +22788,40 @@ physical ภูมิคุ้มกัน
 หยิบ บน
 หยิบ บน ที่ ธง
 
-
+หยิบแล้ว
 
 ชิ้น
 ชิ้น ของ เค้ก
 ชิ้น ของ ของเสีย
 ชิ้น ของ ชิบหาย
-
+เจาะทะลุ
 หมู
-
+พิลาทิส
 เสา ของ น้ำแข็ง
-
-
+หมอน
+นักบิน
 pinch ฉัน
-
+ปิง
 ping คือ สูง
 ping คือ ต่ำ
 ping มัน
 
 ชมพู
-
+ท่อ
 piss ปิด
+โมโหมาก
 
+พิซซ่า
 
-
-
-
+การจัดอันดับ
 
 โรคระบาด leech
 โรคระบาด จู่โจม
 
 
 
-
-
+เครื่องบินโดยสารลำนี้
+ดาวเคราะห์
 
 เกราะโลหะ
 
@@ -22836,12 +22836,12 @@ piss ปิด
 เล่น แทงค์
 เล่น ที่ trump การ์ด
 เล่น2
-
+เล่นแล้ว
 played ผ่าน ที่ pressure
 ผู้เล่น
 ผู้เล่น ของ ที่ match
 ผู้เล่น
-
+กำลังเล่น
 playing ทั้งหมด วัน
 
 playing สกปรก
@@ -22850,11 +22850,11 @@ playing ของฉัน alt
 playing ปิด meta
 playing ไป improve
 playing ไป ชนะ
-
-
-
-
-
+เพลย์ลิสต์
+รอบตัดเชือก
+เล่นอยู่
+เพลย์สเตชัน
+น่าพอใจ
 
 กรุณา
 กรุณา ช่วย
@@ -22863,7 +22863,7 @@ playing ไป ชนะ
 กรุณา2
 กรุณา3
 pleased ไป meet คุณ
-
+ชาวบ้านธรรมดา
 
 plenty ของ เวลา
 
@@ -22875,7 +22875,7 @@ plus สอง กุญแจ
 
 pm ฉัน
 pocket หยิบ
-
+บทกวี
 
 
 
@@ -22883,15 +22883,15 @@ pocket หยิบ
 จุด ของ ไม่ return
 พิษ
 
+อาวุธด้ามยาว
 
-
-
+สุภาพ
 political ปาร์ตี้
-
-
-
+การเมือง
+มลพิษ
+รักหลายคน
 แปลงร่าง
-
+ยากจน
 
 
 pop คูลดาวน์
@@ -22900,39 +22900,39 @@ pop วัตถุระเบิด
 pop ภูมิคุ้มกัน
 
 
-
+แตกออก
 popping ที่ ดึง
-
-
+ไร้สาระทั้งเพ
+เป็นที่นิยม
 population คือ ตาย
 population คือ สูง
 population คือ ต่ำ
 
-
+เนื้อหมู
 port ไป
 
 พอร์ทัล
 พอร์ทัล ไป
 portals เป็น บน
-
-
-
-
-
-
+การย้ายข้อมูล
+ภาษาโปรตุเกส
+ตำแหน่งที่อยู่
+เชิงบวก
+เป็นไปได้
+อาจเป็นไปได้
 
 post นั้น
 
 มันฝรั่ง
-
+ศักยภาพ
 ยา
 ยา เปิด ดึง
 ยาชูกำลัง
-
+ยาวิเศษ
 ถุง
 pour หนึ่ง ออก
-
-
+ความยากจน
+ปั้ง
 พลัง
 พลัง เขา
 พลัง infusion
@@ -22948,39 +22948,39 @@ pour หนึ่ง ออก
 
 practically ดีกว่า
 
-
+ฝึกซ้อม
 practice makes ยอดเยี่ยม
 practice มากกว่า
 practice วิ่ง
 
-
+อธิษฐาน
 
 prayer ของ การรักษา
 prayer ของ mending
 
 
-
+อย่างแม่นยำ
 
 predict ของพวกเขา เคลื่อนที่
-
-
+คาดเดาได้
+ชอบมากกว่า
 prefer ไม่ ไป
+การตั้งครรภ์
+ตั้งครรภ์
 
-
-
-
-
-
+พรีเมียม
+สั่งจองล่วงหน้า
+การเตรียมตัว
 
 prepare สำหรับ anything
 prepare สำหรับ ที่ แย่ที่สุด
-
-
+ภาคก่อน
+ใบสั่งยา
 presence ของ จิตใจ
 
+การนำเสนอ
 
-
-
+กด
 
 press ที่ advantage
 press ที่ ปุ่ม
@@ -22988,7 +22988,7 @@ pretend คุณ ไม่ได้ เห็น นั้น
 
 pretty ไม่ดี
 pretty ดี
-
+ก่อนหน้า
 
 
 
@@ -22997,15 +22997,15 @@ pretty ดี
 ดึกดำบรรพ์ elementalist
 
 
-
+ดั้งเดิม
 
 เจ้าชาย
-
-
+เจ้าหญิง
+ครูใหญ่
 prio เปิด ฮีลเลอร์
 prio เปิด แทงค์
 prior ไป
-
+จัดลำดับความสำคัญ
 prioritize การต่อสู้ ฟื้นคืนชีพ เปิด
 
 priority เป้าหมาย
@@ -23014,19 +23014,19 @@ priority เป้าหมาย
 โปร
 โปร ผู้เล่น
 โปร2
-
+น่าจะเป็น
 
 
 ทำงาน
 proceed กับ caution
 
-
-
-
+การผัดวันประกันพรุ่ง
+คนชอบผัดวัน
+โปรดิวเซอร์
 
 อาชีพ
-
-
+ศาสตราจารย์
+ความคืบหน้า
 progress ไม่ perfection
 ความก้าวหน้า
 ความก้าวหน้า สังหาร
@@ -23035,27 +23035,27 @@ progress ไม่ perfection
 ความก้าวหน้า ทีม
 
 
-
-
-
-
+ได้เลื่อนตำแหน่ง
+การเลื่อนตำแหน่ง
+หลักฐานยืนยัน
+เหมาะสมดี
 
 props ไป คุณ
 pros และ cons
-
+ตัวเอก
 ปกป้อง
 การปกป้อง พาลาดิน
 การปกป้อง นักรบ
-
-
+โปรตีน
+ภูมิใจ
 proud ของ คุณ
 prove มัน
 
 provided นั้น
 
+ด้อมๆมองๆ
 
-
-
+จิตวิทยา
 pug วิ่ง
 ดึง
 ดึง ใหญ่
@@ -23072,15 +23072,15 @@ pug วิ่ง
 pulling ล่าง ที่ ทีม
 pulling ใน
 pulling ของคุณ weight
-
-
+ดึงข้อ
+รัวหมัด
 pumped บน
 punching เหนือ weight
 
+การลงโทษ
 
-
-
-
+แดนชำระ
+การกวาดล้าง
 purge ที่ บัฟ
 ม่วง
 ม่วง parse
@@ -23088,7 +23088,7 @@ purge ที่ บัฟ
 ผลัก และ ดึง
 ผลัก ผ่าน
 ผลัก ผ่าน ที่ pain
-
+วิดพื้น
 
 
 put ล่าง
@@ -23101,23 +23101,23 @@ put มัน หลัง คุณ
 
 puts things ใน context
 puts things ใน perspective
-
+พีวีอี
 พีวีพี
 พีวีพี gaming
 พีวีพี พลัง
-
-
+ลูกไฟระเบิด
+สั่นสะเทือน
 
 quality เหนือ quantity
-
+หนึ่งในสี่
 quarter พลังชีวิต
-
+รอบก่อนรองชนะเลิศ
 ราชินี
 เควสต์
 เควส สำเร็จ
 เควส failed
 เควส giver
-
+การทำเควสต์
 
 
 เควส
@@ -23142,15 +23142,15 @@ quit ที่ เกม
 quit ที่ เกม สำหรับ ตอนนี้
 ค่อนข้าง
 ค่อนข้าง ยาก
-
-
+กระบอกลูกธนู
+กระต่าย
 race เปลี่ยน
-
+หัวรุนแรง
 ความโกรธ
 เดือดดาล quit
 เดือดดาล quitting
 เดือดดาล2
-
+ออกเกมเพราะโมโห
 
 
 เรด
@@ -23175,45 +23175,45 @@ race เปลี่ยน
 บุก2
 ฝน
 ฝน ของ ไฟ
-
-
-
+รุ้ง
+ฝนตกอยู่
+ฝนตกชุก
 raise หนึ่ง glass
 raise พันธมิตร
 raise ตาย
 raise ใน salary
 raise ที่ ตาย
-
+คราด
 
 rally เปิด ฉัน
-
+การรวมพล
 rallying ร้อง
 ram usage สูง
-
+วิ่งแล้ว
 random สมรภูมิ
 
-
+ระยะ
 ระยะไกล
 ระยะไกล ดาเมจ
 อันดับ
 อันดับ ล่าง
 อันดับ บน
-
+แร็พ
 rapid ไฟ
-
+แร็ปเปอร์
 หายาก
 หายาก พาหนะ
-
+ไม่ค่อย
 
 rated สมรภูมิ
 
 rather ไม่
 คะแนน
-
+อัตราส่วน
 ratio ยาก
 
-
-
+โดนตอบกลับมากกว่า
+นกเรเวน
 
 
 
@@ -23227,14 +23227,14 @@ reaction เวลา
 อ่าน พวกเขา
 อ่าน2
 อ่าน3
-
+การอ่าน
 
 พร้อม
 พร้อม ตรวจสอบ
 พร้อม ไป ไป
 พร้อม ไป บุก
 พร้อม เมื่อไหร่ คุณ เป็น
-
+จริง
 real ชีวิต stuff
 
 reality ตรวจสอบ
@@ -23245,94 +23245,94 @@ reality ตรวจสอบ
 อาณาจักร
 อาณาจักร อันดับ
 
-
-
-
-
+สมเหตุสมผล
+การเกิดใหม่
+รีบูต
+ปัดตก
 rebuilding ที่ กิลด์
+ใบเสร็จ
 
 
-
-
-
-
-
-
-
-
-
-
+ได้รับแล้ว
+กำลังรับ
+เมื่อเร็วๆนี้
+ช่วงพักเที่ยง
+ภาวะถดถอย
+สูตรอาหาร
+บ้าบิ่น
+เชื่อมต่อใหม่
+กำลังเชื่อมต่อใหม่
 บันทึก
+การบันทึกเสียง
 
 
+การฟื้นตัว
 
-
-
-
+กำลังรับสมาชิก
 recruiting สำหรับ กิลด์
 recruiting ผู้เล่น
-
-
-
+การรับสมัคร
+พักฟื้น
+การรีไซเคิล
 แดง
 แดง aka
 แดง ธง
+การไถ่ถอน
 
+ลด
+รอก
 
-
-
-
-
+ตีบวกใหม่
 reforming ที่ กลุ่ม
 
+สดชื่น
+การคืนเงิน
 
 
-
-
-
+กำลังฟื้นฟู
 regret มัน
-
-
+รวมกลุ่มใหม่
+การงอกใหม่
 reinvite ฉัน
-
+การฟื้นฟูวัย
 พัง
 
+เข้าถึงได้ง่าย
 
 
 
-
-
+ผ่อนคลาย
 relax และ เล่น
-
+ผ่อนคลายแล้ว
 relaxed เกม
-
+น่าผ่อนคลาย
 ปล่อย
 ปล่อย และ วิ่ง
 ปล่อย และ วิ่ง ข้างหลัง
 releasing วิญญาณ
 
-
-
-
-
-
-
-
+เชื่อถือได้
+โล่งใจ
+ล็อกอินใหม่
+กำลังล็อกอินใหม่
+ไม่เต็มใจ
+รีเมค
+จำ
 remember ไป
 remember เมื่อไหร่
 
-
+จำได้เสมอ
 remind ฉัน ทีหลัง
 reminds ฉัน ของ
 remorseless ฤดูหนาว
-
+รีโมท
 remote ทำงาน
 removed จาก กิลด์
-
-
+ฉีกเนื้อ
+ต่ออายุ
 renewable พลังงาน
 renewing หมอก
-
+ค่าเช่า
 rent ปลดปล่อย
 rep ฟาร์ม
 ซ่อม
@@ -23341,26 +23341,26 @@ rep ฟาร์ม
 ซ่อม ของคุณ อุปกรณ์
 ซ่อม2
 ซ่อม3
-
+การซ่อมแซม
 repairs ที่นี่
 
-
+ตอบกลับ
 รายงาน
 รายงาน เขา
 รายงาน paper
 
 repositioning บอส
-
-
+ชื่อเสียงความน่าเชื่อถือ
+ต้องการให้มี
 
 requirements ไป เข้าร่วม
 rerolled ไป
-
+รีโรลตัวละคร
 ฟื้นคืนชีพ
 ฟื้นคืนชีพ ฉัน
 ฟื้นคืนชีพ ฉัน กรุณา
-
-
+การวิจัย
+การจองห้อง
 
 รีเซ็ต
 รีเซ็ต มัน
@@ -23370,51 +23370,51 @@ rerolled ไป
 รีเซ็ต ที่ เผชิญหน้า
 รีเซ็ต ที่ สู้
 รีเซ็ต2
+กำลังรีเซ็ต
 
-
-
+ต้านทาน
 
 resolve ที่ conflict
 เกิดใหม่
+กำลังเกิดใหม่
+เปลี่ยนสาย
+กำลังเปลี่ยนสาย
 
+ตอบสนองกลับ
+รับผิดชอบ
+ชุบชีวิต
+พักผ่อน
+เริ่มใหม่
+กำลังเริ่มใหม่
 
-
-
-
-
-
-
-
-
-
-
+กำลังพักผ่อน
 resto ดรูอิด
 resto หมอผี
 
 restock เปิด อาหาร
-
+ผล
 results อย่า lie
 ฟื้นฟู
 ชุบชีวิต ฉัน
 
 
 
-
+การเกษียณ
 
 retribution พาลาดิน
-
+กลับมา
 
 return ที่ ธง
 
 returned ไป ที่ เกม
 returning ผู้เล่น
-
-
-
+รีทวีต
+การแก้แค้น
+เป็นที่เคารพ
 revered กับ
 
 reviewing นั้น ไวป์
-
+การฟื้นคืน
 ปลุกคืนชีพ
 ชุบชีวิต สัตว์เลี้ยง
 รางวัล
@@ -23423,12 +23423,12 @@ reviewing นั้น ไวป์
 ฟื้นคืนชีพ ฉัน
 rezzing ใน order
 ข้าว
+รวย
 
 
-
-
+น่าขัน
 การขี่
-
+ถูกโกง
 ขวา
 ขวา หลัง คุณ
 ขวา beside คุณ
@@ -23440,17 +23440,17 @@ rezzing ใน order
 ขวา ด้าน
 ขวา turn
 ขวา2
-
+น้ำค้างแข็ง
 แหวน
-
+ขอให้ไปสู่สุคติ
 rip ปิด
 rip ที่ bandaid ปิด
-
+กระแสน้ำย้อนกลับ
 rise และ ตก
 rising พระอาทิตย์ เตะออก
-
+เสี่ยง
 แม่น้ำ
-
+ชีวิตจริงนะ
 
 
 
@@ -23464,7 +23464,7 @@ rng hates ฉัน
 หิน
 หิน music
 
-
+รับทราบครับ
 
 roger นั้น
 โจร
@@ -23473,14 +23473,14 @@ roger นั้น
 
 rolling เปิด ที่ พื้น
 
-
+หลังคา
 
 หยุด
 ตรึง มัน
 ตรึง ที่ ศัตรูเสริม
+หยั่งราก
 
-
-
+รายชื่อทีม
 roster บอส
 
 
@@ -23501,10 +23501,10 @@ rotating ออก
 
 
 
+เกมสวมบทบาท
 
-
-
-
+ทับทิม
+หยาบคาย
 ซากปรักหักพัง
 
 rules เป็น rules
@@ -23533,7 +23533,7 @@ rumor มี มัน
 runic ความเสื่อม
 
 runic พลัง
-
+การวิ่ง
 running ที่ 144 fps
 running ที่ 60 fps
 running มัน เปิด multiple characters
@@ -23541,12 +23541,12 @@ running สาย
 running ออก ของ เวลา
 running ไป ที่ ร่างกาย
 runny จมูก
-
-
+วิ่งอยู่
+การแตกออก
 rushing jade ลม
 rushing ไป สูงสุด เลเวล
-
-
+รัสเซีย
+ภาษารัสเซีย
 rusty วันนี้
 
 
@@ -23556,25 +23556,25 @@ rusty วันนี้
 ศักดิ์สิทธิ์ โล่
 เศร้า
 เศร้า2
+อานม้า
 
 
-
-
+ปลอดภัย
 safe และ sound
 safe ตอนนี้
 safe ดึง
 safety ใน numbers
 
 
-
-
-
+สลัด
+เงินเดือน
+ลดราคา
 เกลือ
-
+ขุ่นเคืองใจ
 salty ผู้เล่น
 
-
-
+สวัสดีทุกท่าน
+ทำความเคารพ
 
 เหมือนกัน
 เหมือนกัน เป็น เสมอ
@@ -23586,21 +23586,21 @@ salty ผู้เล่น
 เหมือนกัน อินสแตนซ์ เป็น คุณ
 เหมือนกัน เก่า
 เหมือนกัน strat เป็น ก่อน
-
+การคว่ำบาตร
 ทราย
-
-
-
-
+คนแกล้งอ่อน
+แซนด์บ็อกซ์
+แซนด์วิช
+ร่าเริงสดใส
 
 สนุก
-
+ยางไม้
 sap มัน
-
-
-
-
-
+ไพลิน
+นั่งแล้ว
+พอใจ
+น่าพึงพอใจ
+วันเสาร์
 โหดเหี้ยม การป้องกัน
 โหดเหี้ยม คำราม
 ช่วยชีวิต
@@ -23616,7 +23616,7 @@ saved ไป ที่ บุก
 saving คูลดาวน์
 saving บน สำหรับ pc
 
-
+เห็นแล้ว
 saw นั้น กำลังมา
 พูด
 พูด หวัดดี
@@ -23624,21 +23624,21 @@ saw นั้น กำลังมา
 พูด บางอย่าง
 พูด นั้น อีกครั้ง
 พูด2
-
-
+คำพูด
+พูดว่า
 says ใน google translate
-
-
-
+การปรับขนาด
+การหลอกลวง
+อื้อฉาว
 
 กลัว
-
+สีแดงสด
 
 scatter ยิง
+สถานการณ์จำลอง
 
-
-
-
+ตารางเวลา
+ทุนการศึกษา
 
 โรงเรียน
 โรงเรียน แถบ
@@ -23647,21 +23647,21 @@ scatter ยิง
 โรงเรียน ปี
 sci-fi หนังสือ
 
+เผาไหม้ผิว
 
-
-
+แมงป่อง
 scourge จู่โจม
-
+กรีดร้องอยู่
 
 
 หน้าจอ
 หน้าจอยิง
-
-
-
+อาลักษณ์
+การซ้อมแข่ง
+สคริปต์
 ม้วนคัมภีร์
 
-
+มือใหม่ห่วยๆ
 scuba ดำดิ่ง
 ทะเล
 ตรา
@@ -23670,7 +23670,7 @@ scuba ดำดิ่ง
 ตรา ของ truth
 ค้นหา
 ค้นหา2
-
+กำลังค้นหา
 
 
 
@@ -23704,26 +23704,26 @@ secrets ของ ที่ empire
 เห็น คุณ พรุ่งนี้
 เห็น2
 เมล็ด
-
+กำลังเห็น
 seeing ที่ ใหญ่ picture
 seems ชอบ
-
+เคยเห็น
 seen นี้ ทำงาน ก่อน
 
-
+เดือดดาล
 seize ที่ ชั่วขณะ
-
+เลือก
 ตนเอง employed
 ตนเอง-conscious
-
+เซลฟี่
 ขาย
 ขาย price
 ขาย2
 ขาย
 ขาย เปิด ประมูล
 ขาย runs
-
-
+ภาคเรียน
+รอบรองชนะเลิศ
 
 send ช่วย
 send ฉัน หนึ่ง ข้อความ
@@ -23731,17 +23731,17 @@ send ฉัน หนึ่ง กระซิบ
 
 
 
-
+กำลังส่ง
 sending มัน
 
 
-
-
+รุ่นพี่
+อ่อนไหว
 
 
 sent ไป ที่ เงา อาณาจักร
-
-
+ภาคต่อ
+ซีรีส์
 
 
 อสรพิษ sting
@@ -23761,9 +23761,9 @@ set โบนัส
 
 
 เจ็ด
-
-
-
+สิบเจ็ด
+ที่เจ็ด
+เจ็ดสิบ
 seventy ห้า เปอร์เซ็นต์
 
 
@@ -23789,18 +23789,18 @@ shackle มัน
 เงาร่าง
 เงาความเดือดดาล
 shadowmoon หุบเขา
-
+ก้าวเงา
 
 shall เรา
-
+ตื้น
 หมอผี
 หมอผี คลาส
+ความอับอายขายหน้า
+ไร้ยางอาย
 
-
-
-
+แชร์
 share นี้
-
+ฉลาม
 
 คม
 shattrath เมือง
@@ -23820,20 +23820,20 @@ shattrath เมือง
 โล่ กำแพง
 โล่2
 เป็นประกาย
-
+เรือใหญ่
 
 ชิบหาย
 ชิบหาย happens
-
+ห่วยแตก
 ช็อก
 ตกใจ
-
+น่าตกใจ
 ช็อกคลื่น
 
 sholazar แอ่ง
 ยิง
 
-
+ช้อปปิ้ง
 
 
 
@@ -23853,19 +23853,19 @@ shortcut ไป success
 
 ไหล่
 
-
+ไม่ควร
 ตะโกน
 แสดง
 แสดง บน เปิด เวลา
 แสดง2
 
 
-
+ฉีกเป็นชิ้น
 shrine ของ เจ็ด stars
 shrine ของ สอง moons
-
+หดตัว
 ห่อหุ้ม ของ concealment
-
+ยักไหล่
 shuriken โยน
 shut ที่ หน้า ประตู
 shut ที่ เหี้ย บน
@@ -23877,9 +23877,9 @@ shut ของคุณ ปาก
 ด้าน เควส
 ด้าน2
 siege ของ orgrimmar
-
-
-
+ถอนหายใจ
+การเที่ยวชมสถานที่
+ซิกมา
 
 
 sign บน
@@ -23890,9 +23890,9 @@ significantly ดีกว่า
 significantly แย่กว่า
 เงียบ
 ปิดปาก เขา
-
+ถูกใบ้
 silencing ยิง
-
+เงียบงัน
 
 เงิน
 เงิน color
@@ -23907,44 +23907,44 @@ sim มัน
 
 sim ตัวคุณเอง
 
+ตัวจำลอง
+คล้ายกัน
 
-
-
-
-
-
-
+ซิมป์
+การเอาใจเกินเหตุ
+เรียบง่าย
+พร้อมกัน
 ตั้งแต่
 ตั้งแต่ classic
 ตั้งแต่ ที่ beginning
 ตั้งแต่ vanilla
+จริงใจ
 
-
-
-
+นักร้อง
+เล่นคนเดียว
 sinister จู่โจม
+น้องสาวจ๋า
+พี่สาว
 
 
 
-
-
-
+นั่ง
 sit ล่าง
-
-
+นั่งลง
+กำลังนั่ง
 sitting ออก
 
-
+ซิทอัพ
 หก
+สิบหก
+ที่หก
+หกสิบ
+ขนาดตัว
 
+สเก็ตบอร์ด
 
-
-
-
-
-
-
-
+ไม่น่าไว้ใจ
+สกี
 ทักษะ
 ทักษะ ceiling
 ทักษะ diff
@@ -23953,12 +23953,12 @@ sitting ออก
 ทักษะ issue เป็น เสมอ
 ทักษะ issue สำหรับ real
 ทักษะ issue ใช่
+มีทักษะ
 
 
-
-
+คนถลกหนังสัตว์
 ถลกหนัง
-
+ผอม
 
 skip ทุกอย่าง
 skip ถ้า possible
@@ -23978,16 +23978,16 @@ skip ขยะ ที่นี่
 นอน คือ สำหรับ ที่ อ่อนแอ
 นอน ดี
 นอน เมื่อไหร่ youre ตาย
-
-
-
+กำลังหลับ
+หลับ
+หลับไปแล้ว
 slept ดี
 slice และ dice
 slide เข้าสู่ dms
 slide เข้าสู่ ของฉัน dms
 slightly ดีกว่า
 slightly แย่กว่า
-
+ผอมเพรียว
 slipped ของฉัน จิตใจ
 
 ช้า
@@ -24000,8 +24000,8 @@ slipped ของฉัน จิตใจ
 ชะลอ มัน
 ชะลอ2
 ชะลอ3
-
-
+ถูกชะลอ
+ช้ากว่า
 
 
 
@@ -24009,36 +24009,36 @@ slipped ของฉัน จิตใจ
 เล็ก สมอง
 เล็ก details
 เล็ก โลก
-
-
+เล็กกว่า
+ฉลาดเฉลียว
 smart ก้น
 
 ทุบ
+ส่ายหัว
 
-
-
+ฟาดด้วยพลังศักดิ์สิทธิ์
 ควัน
 ควัน ระเบิด
 ควัน ทำลาย
-
+ราบรื่น
 smooth สมอง
 smooth วิ่ง
 
-
-
+สมูร์ฟ
+ขนม
 งู
 งู กับดัก
 snap ออก ของ มัน
-
-
-
-
+ติดบ่วง
+ถูกฉก
+จาม
+ดำน้ำตื้น
 หิมะ
-
-
-
-
-
+ก้อนหิมะ
+ยิ่งเก่งยิ่งนำ
+สโนว์บอร์ด
+หิมะตก
+มีหิมะ
 ดังนั้น
 ดังนั้น และ ดังนั้น
 ดังนั้น anyway
@@ -24065,21 +24065,21 @@ soak มัน
 soak หรือ ตาย
 soak ที่ puddle
 soaking ที่ mechanic
-
+ฟุตบอลโลก
 social กิลด์
 social อันดับ
-
+สังคมวิทยา
 
 socket ที่ gems
-
-
-
+ฝังอัญมณี
+น้ำอัดลม
+นุ่ม
 soft ตอบโต้
 
 solar ลำแสง
 solar พลังงาน
 
-
+ขายแล้ว
 sold ออก
 ทหาร
 แข็ง
@@ -24088,9 +24088,9 @@ solo ถือ
 บางส่วน
 บางส่วน ของ ที่ เวลา
 บางส่วนร่างกาย
-
+ยังไงก็ไม่รู้
 somehow even แย่กว่า
-
+ใครบางคน
 someone ที่ ที่ ประตู
 someone ฟื้นคืนชีพ ฉัน
 
@@ -24109,7 +24109,7 @@ son ของ อีหน้าหี
 เร็วๆนี้2
 sooner หรือ ทีหลัง
 soothing หมอก
-
+ปีสอง
 sore คนแพ้
 
 ขอโทษ
@@ -24135,15 +24135,15 @@ sounds ยอดเยี่ยม
 sounds ชอบ
 sounds ชอบ หนึ่ง plan
 
-
+เปรี้ยว
 source กรุณา
 ใต้
 ใต้ ด้าน
-
-
-
+ของที่ระลึก
+อวกาศ
+สเปน
 spam ที่ แชท
-
+ภาษาสเปน
 
 พูด
 พูด french
@@ -24151,7 +24151,7 @@ spam ที่ แชท
 พูด2
 พูด3
 
-
+กำลังพูด
 speaking จาก ประสบการณ์
 speaking ของ อันไหน
 speaking ของ อันไหน phrase
@@ -26428,4 +26428,7702 @@ zoned ออก
 
 
 
+
+ใช้แล้ว
+
+ไปไกล
+เยอะ
+สาธารณะ
+
+กรณี
+รวมถึง
+
+งาน
+บริการ
+กำลังใช้
+ต่อ
+คอร์ส
+น้อยที่สุด
+หมายความว่า
+ข่าว
+สามารถ
+คนอื่น
+สังคม
+ข้อเท็จจริง
+เดี่ยว
+
+เรื่อง
+นิดหน่อย
+อดีต
+เนื่องจาก
+อนาคต
+ว่าจะ
+
+
+ศิลปะ
+มีให้
+อดีตที่เคย
+เด็กๆ
+รายการ
+ปัจจุบัน
+ได้ยิน
+
+ตัวเอง
+นักเรียน
+คำ
+กระดาน
+ค่าใช้จ่าย
+ดูเหมือน
+ปัญหา
+
+ผลลัพธ์
+ศัพท์
+วันที่
+เว็บไซต์
+รวม
+พ่อแม่
+
+เกิดขึ้นแล้ว
+ส่วนตัว
+ความปลอดภัย
+คู่
+เกิดขึ้น
+ออนไลน์
+ส่วนบุคคล
+ปัญหาต่างๆ
+สิทธิ
+ความรู้สึก
+มุมมอง
+การออกแบบ
+คิดว่า
+ความสนใจ
+นานกว่า
+คุ้มค่า
+
+กลายเป็น
+
+จัดหา
+คำถาม
+ความสัมพันธ์
+แหล่งที่มา
+คุณค่า
+อย่างเป็นทางการ
+อัตรา
+รุ่น
+รูปภาพ
+
+
+หลากหลาย
+นำ
+ต่ำกว่า
+คุณภาพ
+เกี่ยวข้อง
+ภาษา
+ท่านลอร์ด
+ที่เกี่ยวข้อง
+เงื่อนไข
+เกิด
+ตัดสินใจแล้ว
+ถือว่า
+ขณะนี้
+กิจกรรม
+ต่างประเทศ
+เผ่าพันธุ์
+ดูเหมือนว่า
+
+
+เริ่มแล้ว
+รูปร่าง
+
+ชิ้นส่วน
+กฎ
+
+ไปทาง
+วิธี
+สร้างแล้ว
+ตามไป
+มืออาชีพ
+ปล่อยออกมา
+ความเสี่ยง
+ลูกบอล
+การ์ด
+คดี
+โน้ต
+เปอร์เซ็นต์
+ล่าสุด
+ตรง
+เยี่ยม
+อนุญาต
+แฟนๆ
+การเติบโต
+รวมอยู่
+คำตอบ
+เฉพาะ
+มาตรฐาน
+จำกัด
+จำเป็น
+ใช้ไป
+
+กำลังดู
+การเพิ่ม
+ความแตกต่าง
+แผน
+ความกดดัน
+
+เพศหญิง
+รายบุคคล
+ชั้นนำ
+ไมล์
+โดยเฉพาะ
+ภูมิภาค
+
+ประเภท
+ทั่วทั้ง
+ทัวร์
+เกินกว่า
+สภาพ
+กองกำลัง
+ตัวเลข
+สำคัญ
+ที่ชอบ
+
+ผู้จัดการ
+รูปถ่าย
+โพสต์แล้ว
+ความปลอดภัยทั่วไป
+ฟังดู
+
+ประกาศ
+กำลังถาม
+คอลเลกชัน
+ดำเนินต่อ
+ราคา
+ออกแบบแล้ว
+คาดหวัง
+เกิดขึ้นบ่อย
+รวมไปถึง
+โดยเฉพาะอย่างยิ่ง
+พอดี
+โดยทั่วไป
+
+ต้อง
+สนใจ
+ผู้พิพากษา
+เส้น
+วัสดุ
+ชื่อว่า
+บวก
+สินค้า
+
+หน่วย
+คนงาน
+ฟีเจอร์
+กำลังเติบโต
+ภาพ
+
+ตั้งใจจะพูด
+การเปิด
+ความคิดเห็น
+ทางกาย
+ไปถึง
+ใหญ่ที่สุด
+เหตุผล
+สุดสัปดาห์
+สงสัย
+เมื่อเทียบ
+ความพยายาม
+จบแล้ว
+แฟน
+จินตนาการ
+ผลกระทบ
+การขาด
+ล่าสุดเลย
+
+แก่กว่า
+ผ่านแล้ว
+รูปๆ
+กิจกรรมต่างๆ
+การแข่งขัน
+โดยตรง
+ยิ่งใหญ่
+เพิ่มขึ้น
+โชค
+
+ทรัพยากร
+ควรจะ
+ถูกจับ
+ตรงๆ
+ขับรถ
+
+ใหญ่สุด
+เครื่องจักร
+สังเกต
+การวางแผน
+แสดงแล้ว
+พื้นฐาน
+รถยนต์
+
+อย่างสมบูรณ์
+อย่างมาก
+ถืออยู่
+เพศชาย
+ความจริง
+
+
+เยอะมาก
+ราคาต่างๆ
+จุดประสงค์
+กำลังแสดง
+
+ความเห็น
+ความหมาย
+ภารกิจ
+กิจกรรมหนึ่ง
+แอป
+อ้าง
+สภาพการณ์
+ความร้อน
+สูงสุด
+ตั้งอยู่
+เสนอแล้ว
+กำลังวาง
+วินาที
+
+กำลังเดิน
+แลกเปลี่ยน
+การค้นหา
+วางไว้
+
+ถึงแล้ว
+ขี่
+ราชวงศ์
+เซ็นแล้ว
+ชนิด
+ใส่อยู่
+
+ปรากฏ
+ไอเดีย
+เก็บไว้
+
+ยกขึ้น
+
+เพลง
+ปรากฏตัว
+กลายเป็นว่า
+ปกคลุม
+ทางจิตใจ
+กล่าวถึง
+ส่วนมาก
+เจ้าของ
+ภาพถ่าย
+ก่อนหน้านี้
+ตระหนัก
+อยู่ต่อ
+ขนาด
+แยก
+ทัศนะ
+
+การกระทำ
+รุ่นคน
+ใหญ่ขึ้น
+โปรไฟล์
+กลับมาแล้ว
+ที่นั่ง
+ดูเหมือนจะ
+ความเข้าใจ
+ตัวแทน
+อำนาจ
+กำลังกลายเป็น
+ความจำ
+การขึ้น
+รับใช้
+เสบียง
+
+กำลังเกิดขึ้น
+วิธีการ
+จัดให้
+ยังคงอยู่
+ผู้ใช้
+
+มาถึงแล้ว
+ดำเนินต่อไป
+ยิ่งใหญ่ที่สุด
+
+
+
+ลบแล้ว
+จนถึง
+ปัญหาใหญ่
+วิดีโอ
+ลูกค้า
+อิทธิพล
+ผลิต
+การยิง
+ปิดเลย
+พื้นหลัง
+
+เสร็จแล้ว
+สำเนา
+ที่รัก
+
+ความพยายามต่างๆ
+เจ้าภาพ
+พิสูจน์
+หลายพัน
+หน่วยต่างๆ
+สมดุล
+การ์ดต่างๆ
+กำลังเปลี่ยน
+
+ทำได้
+คำขอ
+ไม้
+ความงาม
+บทสนทนา
+
+ที่มีอยู่
+ภาพต่างๆ
+กำลังจ่าย
+ยก
+ความรับผิดชอบ
+เล็กน้อย
+แนะนำ
+ความคิด
+
+
+
+การบาดเจ็บ
+ข้อเสนอ
+สั่งแล้ว
+เตรียมแล้ว
+อ้างอิง
+บัญชี
+ผู้ชม
+ใกล้กว่า
+แกนกลาง
+ซื่อสัตย์
+คำโกหก
+พูดถึง
+คำสั่ง
+ฝ่าย
+ขั้นตอน
+ความเครียด
+รสชาติ
+การตัดสินใจ
+เข้าไปแล้ว
+ทั้งหมดเลย
+ป่วย
+เริ่มต้น
+ลิงก์
+สำคัญนะ
+คู่หนึ่ง
+
+เซสชัน
+ด้านบน
+ดูแล้ว
+เต็มใจ
+อุบัติเหตุ
+ทางเลือก
+กำลังนำมา
+ความจุ
+การอภิปราย
+หน้าที่
+ความรู้สึกต่างๆ
+กำลังบิน
+ผสม
+ตัวเลือก
+เอาออก
+
+กำลังใช้จ่าย
+
+รักษาแล้ว
+กำลังเลี้ยว
+ฝูงชน
+องค์ประกอบ
+
+ตั้งใจ
+
+กำไร
+ชุดสูท
+พฤติกรรม
+
+พี่น้อง
+กำลังสร้าง
+โตขึ้น
+อยู่ในรายการ
+ขั้นต่ำ
+แต่เดิม
+วางแผนไว้
+ชุด
+ผู้ใช้งาน
+อายุน้อยกว่า
+การโจมตี
+รวมกัน
+ประกอบด้วย
+การไหล
+เพิ่มมากขึ้น
+วิธีต่างๆ
+เลือกแล้ว
+แชร์แล้ว
+ติดอยู่
+แนะนำแล้ว
+ได้รับการสนับสนุน
+สอนแล้ว
+กำลังเพิ่ม
+อนุญาตให้
+นำไปใช้
+ยืนยันแล้ว
+
+
+หวังว่า
+โกหก
+สระว่ายน้ำ
+ดึงแล้ว
+เส้นทาง
+บันทึกแล้ว
+กำลังทดสอบ
+ค่า
+เดินแล้ว
+
+ความกังวล
+กำลังพัฒนา
+
+รู
+ความสนใจส่วนตัว
+ภายใน
+จดหมาย
+กำลังฟัง
+
+ฝูง
+บันทึกเสียง
+
+แบ่งปัน
+มุ่งมั่น
+ความมั่นใจ
+การโจมตีที่โดน
+ตัวตน
+เบาะแส
+
+มากมาย
+เจ้าของหลายคน
+โพสต์
+เปิดเผย
+
+งานที่ได้รับ
+ได้รับผลกระทบ
+อนุมัติ
+อ้างว่า
+เมื่อพิจารณา
+ขยายเวลา
+ปัจจัย
+ความผิด
+
+
+หลายล้าน
+
+อย่างถูกต้อง
+ลดลง
+ข้อกำหนด
+รักษาความปลอดภัย
+นอกจากนี้
+โทษ
+รวบรวม
+กำหนด
+จอแสดงผล
+ตัวอย่าง
+ถูกไล่ออก
+ระบุตัว
+เปิดตัว
+โหมด
+สังเกตเห็น
+ผ่านไป
+
+ที่เหลือ
+ทำประตู
+
+วิสัยทัศน์
+เมื่อไหร่ก็ตาม
+กังวลใจ
+อนุญาตให้ทำ
+เริ่มต้นขึ้น
+วิกฤต
+ส่งแล้ว
+โดยประมาณ
+เล็กน้อยมาก
+ช่วงเวลา
+ตรงข้าม
+
+ยังคงอยู่ที่
+การเลือก
+เสิร์ฟ
+การต่อสู้ดิ้นรน
+ธีม
+โดยปกติ
+ตามปกติ
+กำลังแบก
+ที่ถูกเลือก
+การผสมผสาน
+ลูกค้าคนหนึ่ง
+กำลังตัด
+ความปรารถนา
+ได้รับอนุญาต
+
+หลายร้อย
+ปรับปรุงแล้ว
+ส่วนใหญ่แล้ว
+กำลังหัวเราะ
+อย่างสมบูรณ์แบบ
+แนะนำให้
+อ้างถึง
+แสวงหา
+โซโล่
+ไม่สามารถ
+อารมณ์เสีย
+ปีก
+
+กำลังจัดการ
+กำกับ
+ความบันเทิง
+ทุ่ง
+สินค้าต่างๆ
+แขวน
+
+เป็นหลัก
+สูงสุดได้
+กำลังเสนอ
+สำรอง
+การคืนสินค้า
+แถว
+หุ้น
+ตั๋ว
+ไว้ข้างๆ
+ความช่วยเหลือ
+
+สายสัมพันธ์
+
+ดีล
+การจัดส่ง
+สมควรได้รับ
+
+
+
+อธิบาย
+
+แมตช์
+ไมล์เดียว
+การเคลื่อนไหว
+ตระหนักแล้ว
+ลงทะเบียน
+ประหยัด
+ร้องเพลง
+เครื่องมือ
+คำเตือน
+
+หลายทศวรรษ
+ภาพวาด
+ความกรุณา
+แขก
+สวรรค์
+พล็อต
+ความเป็นไปได้
+สุ่ม
+เป็นตัวแทน
+รีวิว
+ฉาก
+กำลังหา
+ประโยค
+เคล็ดลับ
+ผ่านการฝึก
+กอง
+ที่ชอบที่สุด
+รก
+ตามปกติแล้ว
+เกิดขึ้นมา
+ผู้ปกครอง
+ถาวร
+ความยินดี
+กะ
+พื้นที่เก็บ
+มีแนวโน้ม
+แน่น
+ท้ายที่สุด
+ต่างจาก
+ปุ่ม
+
+กำลังร้องไห้
+ขึ้นอยู่กับ
+ข้ออ้าง
+ผู้เชี่ยวชาญ
+บ่อยครั้ง
+พระคุณ
+หวังว่าจะ
+ระบุ
+ความสำคัญ
+วางลง
+อย่างหลัง
+วัตถุ
+พาร์ทเนอร์
+กำลังแสดงอยู่
+มุมมองต่อ
+โปรโมท
+ห้อง
+รุนแรง
+สมมติ
+เหยื่อ
+เหยื่อหลายคน
+สายลับ
+
+
+ความลึก
+หามาได้
+การมีอยู่
+
+การแสดงออก
+มุ่งหน้า
+ลักษณะ
+ต้นกำเนิด
+แนวปฏิบัติ
+ความโล่งใจ
+ถูกแทนที่
+การต่อต้าน
+
+ค่อนข้างจะ
+กำลังพัก
+แน่นอน
+ทิป
+อัปเดตแล้ว
+ตรวจแล้ว
+คงที่
+วันต่างๆ
+
+ขับเคลื่อน
+จักรวรรดิ
+น่าตื่นเต้น
+อย่างหนัก
+เหตุการณ์
+เชื่อมโยง
+ข้อความต่างๆ
+พิมพ์
+เลิก
+ปฏิเสธแล้ว
+กำลังรายงาน
+ภาพที่เห็น
+อย่างมีนัยสำคัญ
+อย่างกว้างขวาง
+ยุค
+น่าดึงดูด
+จักรยาน
+กว้าง
+อย่างใกล้ชิด
+อย่างต่อเนื่อง
+การประกวด
+การเสียชีวิต
+แล้วแต่
+วาดแล้ว
+ค่าธรรมเนียม
+ความสูง
+ปล่อยให้
+อย่างเป็นทางการแล้ว
+ส่วนแบ่ง
+ดิบ
+ภูมิภาคต่างๆ
+ถูกแทน
+ตัวอย่างทดสอบ
+ที่นั่งต่างๆ
+ความทุกข์
+ขั้นสุดยอด
+ไม่ทราบ
+สงสัยอยู่
+แนบมา
+ถูกโจมตี
+โดยอัตโนมัติ
+สั้นๆ
+ความประพฤติ
+ทศวรรษ
+ความแตกต่างต่างๆ
+ผู้เชี่ยวชาญหลายคน
+แสดงความ
+แฟนตาซี
+
+บทนำ
+จำได้
+ได้รับการยอมรับ
+ลงทะเบียนแล้ว
+เป็นประจำ
+กำลังสูงขึ้น
+ฤดูกาล
+เอาตัวรอด
+พยาน
+โอกาส
+วัยเด็ก
+การเปรียบเทียบ
+ครอบคลุม
+ละเอียด
+ค่าบริการ
+ได้รับบาดเจ็บ
+ชนิดต่างๆ
+ทางดนตรี
+สิ่งของ
+คัดค้าน
+จัดระเบียบ
+ได้รับการปกป้อง
+วัตถุประสงค์
+คำพูดอ้างอิง
+แถลงการณ์
+ผู้ต้องสงสัย
+สาบาน
+เทคนิค
+เน็คไท
+เทรนด์
+หลา
+การอนุมัติ
+ความพยายามหลายครั้ง
+แชมป์
+บรรจุ
+
+เทียบเท่า
+ค่อนข้างดี
+ก่อตั้ง
+ฟังก์ชัน
+ห้อยอยู่
+ข้างใน
+เกาะ
+
+
+ความทรงจำ
+
+ดำเนินการ
+การแข่งรถ
+
+กำจัด
+ฝักบัว
+วิธีแก้
+ลูกชาย
+ประเพณี
+ไปเยี่ยมแล้ว
+ด้านภาพ
+บรรลุ
+
+
+อย่างมีประสิทธิภาพ
+ครอบคลุมกว้าง
+เผชิญ
+ได้มา
+ล่า
+การปรับปรุง
+ในตอนแรก
+เกรด
+ได้รับมา
+สัญญาแล้ว
+ทำซ้ำ
+กำลังกลับ
+กลิ่น
+ศึกษา
+บ่งบอกว่า
+รอบๆ
+น้ำเสียง
+หัวข้อ
+กว้างใหญ่
+ผู้มาเยือน
+ออโต้
+ต่อเนื่อง
+มีอยู่
+กำลังมุ่งหน้า
+เกี่ยวข้องกับ
+การประชุม
+จำเป็นต้อง
+ใช้ได้จริง
+เป็นหลักเลย
+พิสูจน์แล้ว
+ไม่ว่า
+แสดงถึง
+การช่วยชีวิต
+ที่เป็นผล
+ความรีบ
+เสบียงอาหาร
+ทดสอบแล้ว
+กลเม็ด
+เข้าร่วมแล้ว
+แผนภูมิ
+ซับซ้อน
+ผลที่ตามมา
+แบ่งแล้ว
+ในชีวิตประจำวัน
+ขอบเขต
+อันตราย
+เข้าร่วมด้วย
+ฆาตกร
+บทเรียน
+ขีดจำกัด
+ที่รักใคร่
+คืน
+
+ข้อเสนอแนะ
+การยอมรับ
+กลิ้ง
+เร็วๆ นี้
+สถานการณ์
+น้ำตา
+ผูกไว้
+ถูกกล่าวหา
+บรรยากาศ
+ความเชื่อ
+
+ทางเลือกต่างๆ
+สี
+ความคมชัด
+หลักสูตร
+วาดไว้
+ที่อื่น
+ก่อตั้งขึ้น
+ไฟล์
+ผู้ก่อตั้ง
+เนินเขา
+กำลังตี
+เพิ่มขึ้นเรื่อยๆ
+สถานที่
+หลวม
+เครื่องจักรต่างๆ
+ศีลธรรม
+พัสดุ
+ชี้
+กระบวนการ
+กำลังไปถึง
+ผู้สนับสนุน
+โยน
+ตัน
+กรด
+ข้างๆ
+ทารก
+บาร์
+ลูกค้าหลายราย
+บรรจุไว้
+ครอบคลุมอยู่
+การค้นพบ
+หารือแล้ว
+สนับสนุนให้
+ร่วมกับ
+รอบชิงชนะเลิศ
+เป็นทางการ
+สูตร
+
+ได้รับแจ้ง
+บริสุทธิ์
+การสูญเสีย
+
+ความผิดพลาด
+การส่งบอล
+โทรศัพท์
+กำลังผลิต
+อ้างอิงถึง
+กำหนดไว้
+พูดแล้ว
+สำเร็จแล้ว
+ทนทุกข์
+แทร็ก
+ทางเดิน
+ป่าไม้
+รัฐ
+รัฐต่างๆ
+แห่งชาติ
+
+ศาล
+มหาวิทยาลัย
+ระหว่างประเทศ
+การพัฒนา
+บริการต่างๆ
+สื่อ
+ไม่ใช่
+ทางการเมือง
+การศึกษา
+วิทยาลัย
+โปรแกรม
+แผนก
+เซ็กส์
+
+เคาน์ตี
+อุตสาหกรรม
+ประเด็น
+บริษัท
+สูงกว่า
+นโยบาย
+
+เพิ่มแล้ว
+ทางการแพทย์
+บิล
+การผลิต
+ประเทศต่างๆ
+รัฐบาลกลาง
+การจัดการ
+ส่วนกลาง
+
+ทรัพย์สิน
+เศรษฐกิจ
+บทความ
+เทคโนโลยี
+
+สภา
+การเงิน
+สหภาพ
+
+เผยแพร่แล้ว
+ระบบ
+
+เขต
+รัฐมนตรี
+ผลิตภัณฑ์
+วัฒนธรรม
+ศตวรรษ
+เครือข่าย
+จัดให้แล้ว
+ยอดขาย
+
+สมาคม
+เมืองหลวง
+คณะกรรมการ
+การประชุมใหญ่
+ประชากร
+วิทยุ
+สถานี
+
+
+แคมเปญ
+อธิบายแล้ว
+งานต่างๆ
+การศึกษาวิจัย
+การก่อสร้าง
+รายได้
+แถลง
+
+พัฒนาแล้ว
+เลขานุการ
+เรื่องราว
+ประจำปี
+สัญญา
+
+การบริหาร
+มะเร็ง
+พลเรือน
+สต็อก
+เชิงพาณิชย์
+การผ่าตัด
+องค์กร
+การวิเคราะห์
+ค่าคอมมิชชั่น
+การแต่งงาน
+ผู้ป่วย
+ก่อตั้งแล้ว
+โครงการต่างๆ
+บันทึกต่างๆ
+
+ที่เกี่ยวข้องกัน
+กฎหมาย
+พรรค
+พืช
+ข้อตกลง
+ชาติ
+
+หน่วยงาน
+เซลล์
+ชายฝั่ง
+ยาเสพติด
+ผู้บริหาร
+ห้องโถง
+มวล
+
+การดำเนินงาน
+ป๊อป
+ผลิตแล้ว
+ใบสมัคร
+สัมภาษณ์
+ฆาตกรรม
+ภาคเหนือ
+
+ทางศาสนา
+สายพันธุ์
+สุนทรพจน์
+
+อุปสงค์
+เครื่องยนต์
+แหล่ง
+ภาคใต้
+แบรนด์
+เซนต์
+ดิจิทัล
+ที่ดิน
+แฟชั่น
+กองทุน
+ทางเพศ
+ฐาน
+พนักงาน
+มูลนิธิ
+บุคคล
+
+หลักๆ
+โครงการ
+ประธาน
+ฉบับ
+สถาบัน
+ประชาชาติ
+บริษัทห้างร้าน
+โทรทัศน์
+ดอลลาร์
+ภาคตะวันออก
+ฟังก์ชันการทำงาน
+การตลาด
+
+มาตรฐานต่างๆ
+แนวคิด
+ยาเสพติดต่างๆ
+ที่อยู่อาศัย
+วารสาร
+แรงงาน
+ภาวะผู้นำ
+ซอฟต์แวร์
+ยานพาหนะ
+เซลล์ต่างๆ
+อาชญากรรม
+ทางวัฒนธรรม
+การสืบสวน
+ดำเนินการอยู่
+นำเสนอ
+ความรุนแรง
+เยาวชน
+เงินทุน
+นิตยสาร
+โมเดล
+ศาสนา
+ไซต์
+ระบุไว้
+ครู
+เว็บ
+อ่าว
+
+
+แบบฟอร์ม
+ออกให้
+การแพทย์
+นิวเคลียร์
+ท่าเรือ
+การปรากฏตัว
+พลเมือง
+ไฟฟ้า
+
+นำมาใช้
+จัดหาให้
+ระดับภูมิภาค
+การสอน
+หน้าต่าง
+บทความต่างๆ
+
+ภูมิอากาศ
+ชุมชน
+ผู้ว่าการ
+ทางอุตสาหกรรม
+ร่วม
+พืชต่างๆ
+นโยบายต่างๆ
+ที่เสนอ
+การซื้อ
+รอง
+ศิลปะต่างๆ
+การออกเดท
+รับประกัน
+ด้านสิ่งแวดล้อม
+ข่าวกรอง
+แรงงานคน
+ทหารต่างๆ
+ทนายความ
+
+อาคาร
+หนี้
+ภายในประเทศ
+ทางประวัติศาสตร์
+บ้านเรือน
+การเปิดตัว
+พื้นเมือง
+สูงสุดของ
+แบบสำรวจ
+เทค
+
+นักเขียน
+ข้อกล่าวหา
+การสื่อสาร
+ด่วน
+ก่อตัว
+เจ้าหน้าที่รัฐ
+ดำเนินการแล้ว
+ความสัมพันธ์ต่างๆ
+การขนส่ง
+กิจการ
+การอุทธรณ์
+ศิลปิน
+อุปกรณ์ชิ้น
+ยุคสมัย
+ทุน
+โตแล้ว
+นักกฎหมาย
+มาตรการ
+องค์กรต่างๆ
+
+
+ทางวิทยาศาสตร์
+
+การละเมิด
+ธุรกิจ
+การเลือกตั้ง
+สิ่งอำนวยความสะดวก
+เสรีนิยม
+ภาคส่วน
+ถนนหนทาง
+สตูดิโอ
+ซับ
+การเงินการคลัง
+คุณสมบัติ
+ภาษี
+การกระทำต่างๆ
+อากาศยาน
+แอปพลิเคชัน
+ถูกจับกุม
+ความขัดแย้ง
+ด้านองค์กร
+การอภิปรายโต้วาที
+การจำหน่าย
+เอกสาร
+ภาพยนตร์
+สุภาพสตรี
+ผู้อยู่อาศัย
+รายรับ
+กองทหาร
+รถบรรทุก
+คะแนนเสียง
+ทางการ
+การรายงานข่าว
+ได้รับเลือก
+การให้ทุน
+กระทรวง
+สนามกีฬา
+ร้านค้า
+บรรณาธิการ
+
+การฆ่าตัวตาย
+ยานพาหนะต่างๆ
+ลงคะแนน
+การลงคะแนน
+
+แอลกอฮอล์
+สภานิติบัญญัติ
+อนุรักษ์นิยม
+ตลาด
+
+โอกาสต่างๆ
+กระดาษ
+
+ทางการศึกษา
+
+หนังสือพิมพ์
+จิตรกรรม
+สาธารณรัฐ
+
+ดินแดน
+ผู้ใหญ่
+ส่งผลกระทบ
+ได้รับแต่งตั้ง
+ติดอาวุธ
+สถานการณ์แวดล้อม
+การสื่อสารต่างๆ
+ข้อกังวล
+เงินดอลลาร์
+เพศสภาพ
+ชนบท
+ดำเนินการวิจัย
+คำนิยาม
+เอกราช
+สถาบันต่างๆ
+ทางวิชาการ
+สถาบันการศึกษา
+ทางเคมี
+ดัชนี
+ฝ่ายค้าน
+รายการโทรทัศน์
+ผู้แทน
+แผนงาน
+การคมนาคม
+ลาน
+สินทรัพย์
+ผู้สมัคร
+ผู้บริโภค
+การสร้างสรรค์
+นิยามแล้ว
+คนขับ
+การจ้างงาน
+พิเศษเฉพาะ
+การผลิตสินค้า
+บุคลากร
+นายกรัฐมนตรี
+การปฏิวัติ
+คาร์บอน
+
+รองหัวหน้า
+แพทย์
+อิเล็กทรอนิกส์
+โรงงาน
+ภายในอาคาร
+การออกกฎหมาย
+คณะ
+บุคลิกภาพ
+ค้าปลีก
+เรือ
+นักเขียนหลายคน
+การโฆษณา
+เอเจนซี่
+สายเคเบิล
+นักการเมือง
+ทั่วโลก
+ทางทะเล
+มอเตอร์
+ปอนด์
+การปฏิรูป
+พลังงานแสงอาทิตย์
+การเปิดตัวครั้งแรก
+ภายนอก
+ใบอนุญาต
+ประธานาธิบดี
+ตัวแทนต่างๆ
+การจัดส่งสินค้า
+การสูบบุหรี่
+ไอน้ำ
+ประสบ
+โรงละคร
+รับเลี้ยง
+วิทยาเขต
+ทางคลินิก
+สโมสร
+การป้องกันประเทศ
+มีสิทธิ์
+
+เงินกู้
+พลาสติก
+กึ่ง
+บ่มแล้ว
+อนุสัญญา
+เอกสารฉบับ
+ลูกจ้าง
+
+รายเดือน
+ละแวกบ้าน
+ระเบียบ
+นักวิทยาศาสตร์
+สถานีต่างๆ
+ผู้แต่ง
+คณะรัฐมนตรี
+ถ่านหิน
+สีสัน
+ร่วมสมัย
+คำวิจารณ์
+ดีเอ็นเอ
+ยื่นแล้ว
+ในทางประวัติศาสตร์
+
+คณะลูกขุน
+โอลิมปิก
+นิคม
+ที่ต้องการตัว
+สากล
+กีตาร์
+สำนักงาน
+ความร่วมมือ
+การชำระเงิน
+ร้อยละ
+
+
+โครงสร้าง
+อาการ
+เสียง
+ห้องประชุม
+วงจร
+เสื้อผ้า
+รูปแบบ
+การดูแลสุขภาพ
+ครัวเรือน
+
+การเป็นสมาชิก
+จังหวัด
+ซื้อแล้ว
+การประเมิน
+ซีอีโอ
+ศาลต่างๆ
+ส่วนขยาย
+สะโพก
+โครงสร้างพื้นฐาน
+การประมวลผล
+ทางรถไฟ
+ผู้มีสิทธิเลือกตั้ง
+ทางการบริหาร
+การกุศล
+กรรมการ
+การบังคับใช้
+ป้อม
+รัฐบาลต่างๆ
+
+เครือข่ายต่างๆ
+กีฬาโอลิมปิก
+พระราชวัง
+การถ่ายภาพ
+การประท้วง
+สิ่งพิมพ์
+ตามลำดับ
+น่านน้ำ
+การทำร้ายร่างกาย
+การตระหนักรู้
+อ่างอาบน้ำ
+ส่วนประกอบ
+คอนกรีต
+อย่างลึกซึ้ง
+ความคาดหวัง
+การสัมผัส
+นำเสนอเด่น
+การรับประกัน
+ความสุข
+
+ในอุดมคติ
+การบาดเจ็บต่างๆ
+ร้อยโท
+มินิ
+ความหลงใหล
+กำลังเก็บ
+
+ขั้นตอนการ
+กำลังผลัก
+การเปลี่ยนทดแทน
+เกษียณแล้ว
+บทบาท
+เงินออม
+ตกลงกันแล้ว
+คนโสด
+แท็ก
+เทป
+กำลังเยี่ยม
+ค่าจ้าง
+ปีกต่างๆ
+ถนนใหญ่
+กระเป๋าถือ
+การทุบตี
+
+กำลังตรวจสอบ
+ข้าหลวง
+ความมุ่งมั่นสัญญา
+ที่มี
+สำเนาหลายฉบับ
+อาชญากรรมต่างๆ
+ประเพณีนิยม
+ถูกปฏิเสธ
+โต๊ะทำงาน
+กระแสไฟฟ้า
+ตอน
+เกษตรกร
+บริเวณ
+เป็นประโยชน์
+สยองขวัญ
+ป้าย
+ล็อค
+เปลือย
+
+ระดับเสียง
+เรียบๆ
+ถูกผลัก
+การยก
+ด้านหลัง
+เผย
+โรแมนติก
+คะแนนต่างๆ
+พี่สาวน้องสาว
+ขั้น
+เชิงกลยุทธ์
+สวัสดิการ
+ผู้ชนะ
+
+หลังจากนั้น
+สถาปัตยกรรม
+พยายามแล้ว
+ในนามของ
+ศูนย์ต่างๆ
+พิธี
+การ์ตูน
+ตำรวจ
+การตัดลด
+นักออกแบบ
+แต่งตัว
+ทางไฟฟ้า
+จ้างงาน
+เพลิดเพลิน
+กำลังเข้า
+สถานประกอบการ
+คาดว่า
+อธิบายว่า
+แขกรับเชิญ
+ยื่นให้
+การล่าสัตว์
+อุตสาหกรรมต่างๆ
+กรรมการตัดสิน
+ชุดอุปกรณ์
+แล็บ
+ภาษาต่างๆ
+
+ใหม่ล่าสุด
+แปลก
+มีส่วนร่วม
+หลักการ
+เหยียดเชื้อชาติ
+การอ้างอิง
+เซ็กซี่
+แก้
+ตีโดน
+รองรับ
+จำนวนเงิน
+สำนัก
+พันเอก
+ความสบาย
+การควบคุม
+รอยแตก
+ดาดฟ้า
+ข้อเรียกร้อง
+
+
+จ้างแล้ว
+ความเจ็บป่วย
+แรงบันดาลใจ
+
+
+ช่วงนี้
+ต่ำสุด
+อนุสรณ์
+ชนกลุ่มน้อย
+ความคิดเห็นต่างๆ
+
+
+ราง
+ผู้อ่าน
+นักบุญ
+ขโมย
+ถูกขโมย
+โทรศัพท์บ้าน
+ชื่อเรื่อง
+ขาขึ้น
+นักแสดง
+ถูกฝัง
+ใส่ใจ
+บทสรุป
+สัญญาต่างๆ
+มั่นใจ
+ดีพอใช้
+บรรยาย
+ใจกลางเมือง
+ถูกลืม
+ไปข้างหน้า
+เทพเจ้า
+จ้าง
+กระโดดเหยง
+ติดตั้งแล้ว
+การลงจอด
+ชั้น
+
+พยาบาล
+
+ออร์แกนิก
+ความเป็นเจ้าของ
+ผู้เข้าร่วม
+กวีนิพนธ์
+หม้อ
+พิมพ์แล้ว
+ระลึก
+รักบี้
+เพื่อเห็นแก่
+แผ่น
+การลงนาม
+ทางจิตวิญญาณ
+เชือก
+ถูกโยน
+
+ได้รับมอบหมาย
+ผู้ร่วมงาน
+สันนิษฐาน
+รบกวน
+ออกอากาศ
+พลเมืองคนหนึ่ง
+การทำความสะอาด
+แข่งขัน
+ประกอบไปด้วย
+
+มีส่วนช่วย
+คริกเก็ต
+นักวิจารณ์
+ภัยพิบัติ
+เท่าเทียมกัน
+คิดออก
+มิตรภาพ
+การจัดการสิ่งของ
+
+ทนาย
+ตลอดชีวิต
+ของเหลว
+เครื่องสำอาง
+การเล่าเรื่อง
+สังเกตได้
+เป็นครั้งคราว
+กระทะ
+การโพสต์
+
+การลดลง
+สะท้อน
+นักวิจัย
+
+วิทยาศาสตร์
+ให้บริการ
+เปลือกหอย
+งี่เง่า
+ต่อมา
+
+การแปล
+มองเห็นได้
+การแก้ไขเพิ่มเติม
+มุม
+บิชอป
+ช่อง
+
+เชื่อมต่อ
+การออกแบบต่างๆ
+
+การทดลอง
+ตัวเมีย
+ผลการค้นพบ
+บริษัทต่างๆ
+ฟอรัม
+ของกำนัล
+มากขึ้นเรื่อยๆ
+อย่างเหลือเชื่อ
+นักข่าว
+บทเรียนต่างๆ
+รายการต่างๆ
+ได้รับการดูแล
+โรงสี
+โอกาสพิเศษ
+จังหวะ
+ผู้โดยสาร
+การครอบครอง
+
+รวดเร็ว
+ข้อบังคับ
+
+โขดหิน
+มีรูปร่าง
+หมุน
+สไตล์
+วิชา
+ห่วย
+เหมาะสม
+ใช้ได้
+เกษตรกรรม
+ที่ถูกกล่าวหา
+วงดนตรี
+การพาณิชย์
+ตำรวจนาย
+
+อารมณ์
+นิทรรศการ
+การฉ้อโกง
+งานศพ
+น้ำผึ้ง
+เกียรติ
+ตะขอ
+ผู้อพยพ
+ปรับปรุง
+คำแนะนำ
+แนะนำตัว
+ดินแดนต่างๆ
+มรดก
+เพียงแค่
+นักโทษ
+การเขียนโปรแกรม
+การพิมพ์เผยแพร่
+เสียใจ
+ถูกปฏิเสธแล้ว
+
+รีสอร์ท
+ส่งผลให้
+ย้อนกลับ
+กิจวัตร
+น่ากลัว
+ตั้งรกราก
+บาป
+สรุป
+การอยู่รอด
+หอผู้ป่วย
+
+โต้แย้ง
+หลับอยู่
+อัตโนมัติ
+
+พฤติกรรมการ
+เซนต์ต่างๆ
+เสื้อโค้ท
+ครบถ้วน
+ความยินยอม
+พ่อจ๋า
+
+
+ขับรถแล้ว
+ความถี่
+การเล่นเกม
+สำนักงานใหญ่
+มรดกทางวัฒนธรรม
+ความริเริ่ม
+การสัมภาษณ์
+ทิวทัศน์
+ตรรกะ
+การจัดองค์กร
+ความเป็นส่วนตัว
+
+
+
+ในแง่
+เป็นตัวแทนของ
+ที่พัก
+ประมาณ
+การทำคะแนน
+ส่วนต่างๆ
+
+ล้อมรอบ
+ถูกคุกคาม
+โอนแล้ว
+หลอด
+มหาวิทยาลัยต่างๆ
+เอกอัครราชทูต
+ได้รับรางวัล
+การธนาคาร
+หน้าอก
+สรุปแล้ว
+ฝ้าย
+ข้าม
+โหล
+เครื่องยนต์ต่างๆ
+ข้อยกเว้น
+ขยาย
+หรูหรา
+งดงาม
+
+รูต่างๆ
+ความประทับใจ
+นิ้วต่างๆ
+อินพุต
+เคาะ
+ความหรูหรา
+ผู้ผลิต
+การเคลื่อนไหวต่างๆ
+ดำเนินงานแล้ว
+ทาสี
+โพล
+ที่ชื่นชอบ
+ได้รับการจัดอันดับ
+อ้างถึงว่า
+การลบ
+การทำซ้ำ
+ผู้สื่อข่าว
+ความเสี่ยงต่างๆ
+ลำดับ
+ยืด
+ฉีก
+ผู้ก่อการร้าย
+โรงมหรสพ
+ความผูกพัน
+เวอร์ชัน
+เสียงต่างๆ
+
+การขาดหายไป
+ทางการเกษตร
+นักกีฬา
+
+บลูส์
+
+วัวกระทิง
+
+มีส่วนสนับสนุน
+การมีส่วนร่วม
+เงินบริจาค
+คู่รัก
+ปฏิเสธ
+สมควรได้
+ความง่าย
+
+สร้างขึ้น
+ทางพันธุกรรม
+แว่นตา
+ประทับใจ
+ระบุแล้ว
+นักลงทุน
+
+เสรีภาพ
+รัฐมนตรีหลายคน
+การติดตาม
+เกิดขึ้นได้
+ผู้โดยสารหลายคน
+รูปถ่ายต่างๆ
+
+ผู้อำนวยการสร้าง
+ก้าวหน้า
+การชุมนุม
+อย่างรวดเร็ว
+ผู้อ่านคนหนึ่ง
+การเป็นตัวแทน
+ร้านอาหาร
+เผยให้เห็น
+ราก
+ตัวอย่างต่างๆ
+ร้าน
+ผลรวม
+ชิงช้า
+หาง
+ตัวบท
+แฝด
+ที่กำลังจะมาถึง
+ทหารผ่านศึก
+ข้อโต้แย้ง
+อ้างว่าเป็น
+คอลัมน์
+ก่อ
+ค่าชดเชย
+คอมพิวเตอร์
+การอนุรักษ์
+ทางรัฐธรรมนูญ
+ทางข้าม
+ความหนาแน่น
+ทิ้ง
+หยด
+ระดับประถม
+ชาติพันธุ์
+ค่าใช้จ่ายต่างๆ
+กองเรือ
+อุปถัมภ์
+พื้นฐานสำคัญ
+อัจฉริยะ
+อย่างมากมาย
+การแนะแนว
+โรงพยาบาล
+ความตั้งใจ
+มุกตลก
+เชิงกล
+สวนสาธารณะ
+การมีส่วนร่วมใน
+ช่วงเวลาต่างๆ
+ล้ำค่า
+กำลังเตรียม
+แกล้งทำ
+โดดเด่น
+พิสูจน์แล้วว่า
+ร้องขอ
+ที่อยู่อาศัยย่าน
+
+ดาวเทียม
+เขย่า
+ฝั่ง
+จุดต่างๆ
+กำลังดิ้นรน
+มากพอสมควร
+วัยรุ่น
+อุณหภูมิ
+การส่งผ่าน
+เครื่องแบบ
+
+โฆษณาต่างๆ
+ปรากฏชัด
+ปัง
+
+ยี่ห้อ
+หลายศตวรรษ
+คอมมิวนิสต์
+ข้อร้องเรียน
+ส่วนประกอบหนึ่ง
+การเชื่อมต่อ
+
+หน้าที่ต่างๆ
+วันก่อน
+
+นักสู้
+
+
+มนุษยชาติ
+นวัตกรรม
+เครื่องดนตรี
+ลงทุน
+ทางนิติบัญญัติ
+รายชื่อ
+คู่มือ
+แม่ๆ
+ถูกฆาตกรรม
+การพยาบาล
+ถูกยึดครอง
+ต่อเนื่องอยู่
+ผู้ประกอบการ
+ปอนด์หนึ่ง
+หมัด
+ทางรถไฟสาย
+การลงทะเบียน
+
+ความรัก
+
+เพียงพอ
+รอดชีวิต
+ถูกระงับ
+เทคโนโลยีต่างๆ
+เนื้อเยื่อ
+เทรนด์ต่างๆ
+การพิจารณาคดี
+ใต้ดิน
+เสมือน
+การเดินเล่น
+บาดเจ็บ
+การประกาศ
+จัดแจง
+เข้าร่วมงาน
+ดึงดูด
+ทางชีววิทยา
+
+หมวดหมู่
+การตรวจ
+ชิป
+
+กล้า
+ฐานข้อมูล
+นิยาม
+การเลือกปฏิบัติ
+ความผิดปกติ
+
+เขตต่างๆ
+โดเมน
+สำรวจ
+ความโปรดปราน
+น้อยลง
+ฟุตเทจ
+
+หลุมศพ
+การดำเนินการ
+สอบสวน
+ห้องปฏิบัติการ
+ทางวรรณกรรม
+แน่นขนัด
+เปียโน
+คำชม
+ความสัมพันธ์กัน
+ข้อจำกัด
+จรวด
+
+ความลับ
+ทาส
+เสถียรภาพ
+ก้อนหิน
+
+เทอร์มินัล
+ห้องน้ำ
+การอัปเดต
+
+เรื่องชู้สาว
+วาระ
+ปฏิทิน
+
+ส่วนรวม
+การสนทนา
+
+ลึกกว่า
+
+แก้ไข
+ส่วนของผู้ถือหุ้น
+ประมาณการ
+
+
+โชคลาภ
+ประตูรั้ว
+ฮาร์ดแวร์
+ทางปัญญา
+การมีส่วนเกี่ยวข้อง
+ถั่ว
+
+คำร้อง
+วลี
+ทางร่างกาย
+
+ทางเชื้อชาติ
+ได้รับการจัดอันดับแล้ว
+ระบอบ
+
+รอบการแข่งขัน
+ปกครอง
+ซอส
+แยกจากกัน
+ในทำนองเดียวกัน
+สไลเดอร์
+ลำต้น
+การประชุมสุดยอด
+ลำคอ
+ซาบซึ้ง
+การเยี่ยมชม
+
+การบัญชี
+มนุษย์ต่างดาว
+สัตว์ร้าย
+ผู้ให้บริการขนส่ง
+คนดัง
+ใบรับรอง
+ถูกอ้างอิง
+ดินเหนียว
+การโค้ช
+เพื่อนร่วมงาน
+สร้างขึ้นแล้ว
+ค่าเริ่มต้น
+ได้มาจาก
+ชัดเจน
+ลาก
+มีการศึกษา
+มีสิทธิ์ได้รับ
+เคยมีอยู่
+ผู้ติดตาม
+คนโง่
+กรอบ
+แฟรนไชส์
+ได้รับทุน
+เฟอร์นิเจอร์
+รุ่นต่อรุ่น
+รับประกันแล้ว
+บูรณาการ
+ฉลาด
+เครื่องบินเจ็ท
+นักข่าวหลายคน
+วิถีชีวิต
+แสงไฟ
+ลูป
+ห้าง
+โพ้นทะเล
+การแสดง
+
+
+พึ่งพา
+น่าทึ่ง
+การตอบกลับ
+คำวินิจฉัย
+การเสียสละ
+เพียงผู้เดียว
+กลยุทธ์
+โต๊ะ
+นิทาน
+เป้า
+จังหวะเวลา
+
+อาสาสมัคร
+
+การบูชา
+คู่ควร
+แสดงบทบาท
+เบส
+นองเลือด
+การหายใจ
+
+การทำงานร่วมกัน
+ข้อเสีย
+การพิจารณา
+
+สร้างสรรค์
+สำคัญยิ่ง
+ลูกสาว
+
+ไดรฟ์
+
+มีอุปกรณ์
+ขยายแล้ว
+ทดลอง
+ลูกโลก
+เกรดเฉลี่ย
+อ่าวทะเล
+ไฮไลท์
+เจตนา
+เกี่ยวพัน
+โลโก้
+โอกาสชนะ
+ช่างภาพ
+เข็มหมุด
+การป้องกันโรค
+การพิมพ์
+ส่งเสริม
+ต่อสาธารณะ
+ปั๊ม
+ซ้ำ
+ตอบ
+คำขอต่างๆ
+
+สัญญาณต่างๆ
+ลื่น
+พื้นที่ว่าง
+อะไหล่
+ผู้เชี่ยวชาญเฉพาะ
+หุ้นต่างๆ
+ส่ง
+แตะ
+ภัยคุกคาม
+อาสา
+ยอมรับได้
+พยายามอยู่
+พันธบัตร
+
+ประพันธ์
+กองพล
+กำลังนับ
+
+ข้อพิพาท
+รายได้ที่ได้รับ
+การตัดต่อ
+ถูกประหาร
+พอดีตัว
+
+
+รวมตัว
+
+การพัฒนาปรับปรุง
+การลงทุน
+ส่วนต่าง
+ดาวอังคาร
+กลไก
+โอเปร่า
+ขนาน
+ทางผ่าน
+หลุม
+ทางจิตวิทยา
+สิ่งตีพิมพ์
+รังสี
+
+สวยตะลึง
+รถถัง
+หัวข้อต่างๆ
+รถไฟ
+การเดินทาง
+การบำบัด
+ทำนองเพลง
+ประโยชน์ใช้สอย
+เรือเดินสมุทร
+กัญชา
+ทุกที่ที่
+การเข้าซื้อกิจการ
+กล่าวถึงแล้ว
+สนับสนุนหลัง
+
+พรมแดน
+
+คลาสสิก
+ลับ
+คลิป
+โค้ช
+
+แนวคิดต่างๆ
+การสมคบคิด
+ความขัดแย้งทางความเห็น
+โน้มน้าว
+
+การสอบ
+ล้มเหลวใน
+สหพันธ์
+การคลัง
+ผู้พิทักษ์
+ไร้บ้าน
+เครื่องมือวัด
+การแทรกแซง
+คนรัก
+กระแสหลัก
+เมนู
+ติดตั้ง
+ซึ่งกันและกัน
+
+
+ปากเปล่า
+ประชาชน
+ไล่ตาม
+ตระหนักถึง
+ผู้ลี้ภัย
+การลบออก
+ตอบสนอง
+พังพินาศ
+ขอบเขตงาน
+ส่วนงาน
+สเปกตรัม
+ความหวาดกลัว
+กิจการเสี่ยง
+แทบจะ
+สึกหรอ
+มาพร้อมกับ
+ความช่วยเหลือต่างๆ
+มุ่งเป้า
+แนวทาง
+ทะเลาะ
+การจัดเตรียม
+ความเชื่อต่างๆ
+เรือเล็ก
+
+อิฐ
+วิทยาลัยต่างๆ
+มากพอสมควรเลย
+ตามแบบแผน
+ได้รับการกำหนด
+ดีวีดี
+จักรพรรดิ
+นายจ้าง
+ข้อผิดพลาด
+ให้อภัย
+ผลกำไร
+โรงรถ
+แนวทางปฏิบัติ
+จัดการแล้ว
+เป็นเจ้าภาพ
+การสอบถาม
+ผู้ตรวจการ
+กระโดดไป
+โหลดแล้ว
+การรักษาไว้
+วัดแล้ว
+อย่างไรก็ตาม
+หนังสือพิมพ์หลายฉบับ
+ด้านนอก
+ออกซิเจน
+ผง
+ขับเคลื่อนด้วย
+คำสัญญา
+คำพูดคม
+การเหยียดเชื้อชาติ
+เรตติ้ง
+ฟื้นตัว
+หมายถึง
+สกรู
+ที่พักพิง
+ลายเซ็น
+เร็วกว่า
+การนัดหยุดงาน
+การแนะนำ
+ชุดสูทต่างๆ
+ของเล่น
+การติดตามผล
+การไว้อาลัย
+แตกต่างกันไป
+สถานที่จัดงาน
+ค่าแรง
+บ่อน้ำ
+ล้อ
+การทำแท้ง
+การสมัคร
+เทียม
+เป็นของ
+ข้างใต้
+แผลไฟไหม้
+ได้รับการยกย่อง
+อย่างสม่ำเสมอ
+ลิขสิทธิ์
+เคาน์ตีต่างๆ
+เดโมแครต
+เงินฝาก
+จุดหมายปลายทาง
+
+อีเมล
+
+ส่งออก
+เร็วที่สุด
+เดิมที
+ใช้งานได้
+นิสัย
+บ่งชี้
+โดดเดี่ยว
+เคาะประตู
+ลงจอด
+หัวเราะ
+ดัดแปลง
+เทศบาล
+ทางเรือ
+เพื่อนบ้าน
+สูงส่ง
+เก่าแก่ที่สุด
+ความนิยม
+
+ปฏิกิริยา
+
+หุ่นยนต์
+หลักทรัพย์
+รองเท้า
+ลำโพง
+น้ำพุ
+สายลับคนหนึ่ง
+ข้อเสนอแนะต่างๆ
+จัดหาแล้ว
+ระบบกันสะเทือน
+การก่อการร้าย
+กระทรวงการคลัง
+อุโมงค์
+สหภาพแรงงาน
+หมายจับ
+กว้างกว่า
+อย่างแข็งขัน
+ใช้กับ
+การจัดการต่างๆ
+สินทรัพย์หนึ่ง
+โดยสมมติ
+การหนุนหลัง
+ภาระ
+
+ได้รับการรับรอง
+กฎบัตร
+พลเรือนคนหนึ่ง
+แนวร่วม
+บ่น
+ข้อร้องเรียนต่างๆ
+เป็นที่ถกเถียง
+การบรรยาย
+แตกต่างออกไป
+การหารือ
+การหาเงิน
+รายจ่าย
+การอธิบาย
+การจ้าง
+พิธีกร
+นำไปปฏิบัติ
+ทันทีทันใด
+การรุกราน
+การกระโดด
+ผู้สร้าง
+คู่ต่อสู้
+กลางแจ้ง
+ต้นปาล์ม
+
+เสา
+ผับ
+ที่พักอาศัย
+ยศ
+แผนกต้อนรับ
+ด้านกฎระเบียบ
+ได้รับการทบทวน
+ม้วน
+ยาง
+ปลอดภัยแล้ว
+ต่อเนื่องเป็นชุด
+การตั้งค่า
+โรงเก็บของ
+การขโมย
+ภายหลัง
+สาร
+
+กลุ่มอาการ
+งานที่ต้องทำ
+ทริป
+อัลตร้า
+การใช้งาน
+โลกหลายใบ
+โดยไม่ได้ตั้งใจ
+ราคาย่อมเยา
+มือสมัครเล่น
+การอุทธรณ์ต่างๆ
+ตลับลูกปืน
+บีท
+ถังขยะ
+โดยสังเขป
+คลอง
+ถูกกว่า
+การแข่งขันกัน
+การดูแลบุตร
+ลบ
+แสดงให้เห็น
+นักพัฒนา
+พัฒนาการ
+
+
+นายจ้างคนหนึ่ง
+ของไหล
+โฟล์ค
+หล่อ
+วันหยุด
+
+
+
+ความซื่อตรง
+การตีความ
+ถูกต้องตามกฎหมาย
+น้ำหนักบรรทุก
+ยาวที่สุด
+โรงงานสี
+แรงจูงใจ
+ชุดแต่งกาย
+เงินบำนาญ
+ใบอนุญาตทำ
+จาน
+ภาพเหมือน
+มีประสิทธิผล
+เตือนให้นึกถึง
+เงินสำรอง
+อย่างปลอดภัย
+เสื้อเชิ้ต
+สั้นกว่า
+เล็กน้อยนิด
+สังคมนิยม
+ตกเป็นเป้า
+ความตึงเครียด
+ทฤษฎี
+ซาบซึ้งใจ
+ธุรกรรม
+จุดหักมุม
+การว่างงาน
+ความสามัคคี
+ผู้ชมทางบ้าน
+
+ตื่นขึ้น
+ผู้สนับสนุนแนวคิด
+จุดมุ่งหมาย
+ส่วนโค้ง
+ถูกทุบตี
+ถูกพัด
+กิ่งไม้
+การรณรงค์
+มันฝรั่งทอด
+คลินิก
+ใกล้ที่สุด
+
+ต่อเนื่องกัน
+แปลงแล้ว
+อย่างถูกต้องแล้ว
+ผู้สร้างสรรค์
+สิ่งมีชีวิต
+เกณฑ์
+นักสืบ
+ความยากลำบาก
+ความพิการ
+อาหารจาน
+เป็ด
+การประเมินผล
+ส่วนเกิน
+รั้ว
+นักสู้หลายคน
+เที่ยวบิน
+การบังคับ
+การก่อตัว
+ค่อยๆ
+นิสัยต่างๆ
+เน้นย้ำ
+ผู้ถือ
+ฮู้ด
+แขวนคอ
+เหมือนกันทุกประการ
+ของจักรวรรดิ
+การสืบสวนต่างๆ
+โดยถูกกฎหมาย
+โกหกไป
+ฟังแล้ว
+ตัวผู้
+บริษัทผู้ผลิต
+เมตร
+ตะปู
+การเจรจา
+เรื่องไร้สาระ
+ด้านการปฏิบัติงาน
+เป็นเจ้าของ
+รอบเพลย์ออฟ
+กวี
+ยกมา
+
+ซ้ำแล้วซ้ำเล่า
+
+
+อ่างล้างจาน
+การเป็นทาส
+หัก
+
+
+
+
+การเปลี่ยนแปลงรูปแบบ
+
+ร่ำรวย
+
+พัด
+เอาใจใส่
+
+เรื้อรัง
+สื่อสาร
+ถูกตัดสินว่าผิด
+
+จัดการ
+สาธิต
+
+
+การวินิจฉัย
+
+
+ปริมาณยา
+
+เนื้อหนัง
+พลิก
+ใจกว้าง
+
+รวมเข้าด้วยกัน
+ได้รับอิทธิพล
+ล้อเล่น
+เลเซอร์
+ภักดี
+
+
+
+
+ฝ่ายตรงข้าม
+
+รูป
+
+
+สิทธิพิเศษ
+
+
+พังก์
+เรดาร์
+ด้วยความนับถือ
+ญาติ
+เพียงอย่างเดียว
+ก้าว
+สะดุดตา
+
+
+
+ไว้วางใจ
+
+วิลล่า
+เล่ม
+
+ไร้สาย
+
+ห่อ
+
+สายการบิน
+อัลบั้ม
+
+รองเท้าบูท
+
+
+จำนวนมาก
+
+
+สำมะโนประชากร
+
+มีสี
+บทวิจารณ์
+ของรัฐสภา
+ร้องไห้
+ตัวแทนจำหน่าย
+
+ห่างไกล
+
+
+
+การเน้น
+จริยธรรม
+ความตื่นเต้น
+การสำรวจ
+การถ่ายทำ
+กราฟิก
+อารมณ์ขัน
+ความเข้าใจลึกซึ้ง
+
+
+มื้ออาหาร
+เส้นประสาท
+
+ข้ามคืน
+
+
+พาย
+แพลตฟอร์ม
+
+โปสเตอร์
+
+อนุรักษ์
+
+มีคุณสมบัติ
+แรม
+
+
+
+
+ถูกจำกัด
+
+
+
+มองเห็น
+แพร่กระจาย
+ยั่งยืน
+
+
+ยาสูบ
+ร่องรอย
+ติดกับ
+สูญเปล่า
+แพร่หลาย
+
+เข้าถึงได้
+รับทราบ
+
+ที่ปรึกษา
+แอนิเมชัน
+
+ห้องใต้ดิน
+ฐานทัพ
+
+ชิ้นเล็ก
+ยกเลิก
+พรม
+เพดาน
+เชอร์รี่
+การจำแนก
+
+รหัส
+สารประกอบ
+มีสติ
+ติดต่อกัน
+
+เครื่องแต่งกาย
+ทุ่มเท
+
+ไม่มีที่สิ้นสุด
+
+
+พระวรสาร
+ธัญพืช
+ตาราง
+เติบโต
+การทำความร้อน
+การระบุตัวตน
+หัวเข่า
+ตัก
+
+ตับ
+รถไฟใต้ดิน
+มหานคร
+เหมือง
+ส่วนผสม
+ได้รับการเสนอชื่อ
+ต้นโอ๊ก
+รัฐสภา
+สิทธิบัตร
+การรับรู้
+
+
+กระบวนการพิจารณา
+
+สงวนไว้
+คืนสภาพ
+ปืนไรเฟิล
+คู่แข่ง
+นักวิ่ง
+น่าเศร้า
+
+
+สบู่
+สเปรย์
+จัดเก็บ
+เครียด
+
+ห้องชุด
+เขตร้อน
+ไม่จำเป็น
+วินเทจ
+
+เอเคอร์
+
+การรับบุตรบุญธรรม
+ไม่ระบุชื่อ
+ใกล้เข้ามา
+
+การเข้าร่วม
+
+เตียง
+เป็นที่รัก
+อวยพร
+เฉลิมฉลอง
+สารเคมี
+อาณานิคม
+
+การปฏิบัติตาม
+ตรงกันข้าม
+
+
+โซฟา
+เขื่อน
+น้ำสลัด
+ขยายตัว
+ไฟไหม้
+ไวยากรณ์
+มีภาพประกอบ
+
+แยม
+
+สัญญาเช่า
+เลนส์
+
+ความภักดี
+แม่เหล็ก
+
+สัตว์ประหลาด
+ลึกลับ
+
+ไม่สมบูรณ์
+การวาง
+โฆษณาชวนเชื่อ
+การสะท้อน
+เตือนความจำ
+
+ปฏิวัติ
+เรื่องอื้อฉาว
+ส่องแสง
+การเฝ้าระวัง
+
+คำให้การ
+ทวีต
+ที่ซ่อนอยู่
+
+
+
+
+ทุกปี
+
+
+เข้าหา
+มาถึง
+ผู้ซื้อ
+คาสิโน
+ชาร์ต
+
+
+
+
+ร้ายแรง
+ตัดสินใจ
+
+โอบกอด
+
+
+
+สุภาพบุรุษ
+
+ไอคอน
+
+ชนพื้นเมือง
+อนันต์
+การติดตั้ง
+
+ปฏิสัมพันธ์
+
+เตะ
+วาง
+
+ความรับผิด
+
+มาราธอน
+
+ขบวนพาเหรด
+
+รับรู้
+
+เครื่องบิน
+
+เบื้องต้น
+รอบปฐมทัศน์
+ตำแหน่งประธานาธิบดี
+ถึง
+สมจริง
+ข้อสังเกต
+รักษาไว้
+เต็มไปด้วยหิน
+
+ความพึงพอใจ
+เกา
+ร่มเงา
+ผ้าปูที่นอน
+นายอำเภอ
+ขี้อาย
+สักวัน
+วิญญาณร้าย
+กีฬา
+อย่างเคร่งครัด
+แสงแดด
+
+ระดับ
+เดินทาง
+เสียงร้อง
+
+ผลผลิต
+ประสบความสำเร็จ
+การรับเข้า
+การผจญภัย
+
+เบคอน
+เชื่อ
+หมวกแก๊ป
+
+ห้องเรียน
+
+สะดวก
+อาชญากร
+พืชผล
+ผู้สูงอายุ
+
+
+เงินอุดหนุน
+
+แจ้ง
+ไอออน
+
+คณิตศาสตร์
+มีใจ
+พาร์
+พอดแคสต์
+พอร์ตโฟลิโอ
+ผลิตภาพ
+โปรโตคอล
+อย่างเงียบ ๆ
+แทนที่
+
+การคัดกรอง
+ยิ้ม
+ตะวันออกเฉียงใต้
+เดิมพัน
+
+ความตึง
+สงสัยว่า
+รับมือ
+
+ไทม์ไลน์
+การทรมาน
+ซื้อขาย
+
+ฝาแฝด
+ผัก
+แนวตั้ง
+
+กระเป๋าสตางค์
+เวิร์กช็อป
+ห่อแล้ว
+บนเรือ
+นามธรรม
+สำเนียง
+การเสพติด
+
+ตื่น
+ลำแสง
+มีผลผูกพัน
+ว่างเปล่า
+ที่ดินสาธารณะ
+
+ผู้ติดต่อ
+ความเชื่อมั่น
+เส้นโค้ง
+สมควร
+รับประทานอาหาร
+
+ระยะเวลา
+ให้กำลังใจ
+
+
+ยีน
+สำเร็จการศึกษา
+
+เขาสัตว์
+วัตถุดิบ
+
+
+
+ความเข้ม
+สินค้าคงคลัง
+ถูกสอบสวน
+คำเชิญ
+ตุลาการ
+ให้เหตุผล
+
+ไม่ติดมัน
+ห้องสมุด
+ขีปนาวุธ
+กล้ามเนื้อ
+ตะวันตกเฉียงเหนือ
+
+อวัยวะ
+เพื่อนร่วมรุ่น
+
+ปลั๊ก
+บทบัญญัติ
+
+ต้องการให้
+แก้ไขแล้ว
+แท่ง
+กรีดร้อง
+
+เชิงสถิติ
+
+คนแปลกหน้า
+สำเร็จ
+
+รอยสัก
+วัยแรกรุ่น
+
+โศกนาฏกรรม
+บาดแผลทางใจ
+สวนสัตว์
+สอดคล้อง
+
+นักเคลื่อนไหว
+กลุ่มนักเคลื่อนไหว
+ที่อยู่
+
+ใช้บังคับได้
+ความพร้อมใช้งาน
+งอ
+
+การฝ่าฝืน
+กระท่อม
+กรง
+
+
+ตู้เสื้อผ้า
+เปรียบเทียบ
+จิตสำนึก
+ที่ปรึกษาธุรกิจ
+สอดคล้องกัน
+ความสุภาพ
+
+เรียกร้อง
+แผ่นดิสก์
+อาหารจานต่าง ๆ
+หลายสิบ
+สถานทูต
+
+น่าหลงใหล
+การจัดหาเงินทุน
+
+ได้รับเพิ่ม
+ท่านสุภาพบุรุษ
+ความดี
+เฮลิคอปเตอร์
+
+ติดเชื้อ
+กระตือรือร้น
+
+
+บังคับ
+
+ช่างเครื่อง
+เพียง
+โคลน
+การสังเกต
+ดำเนินงาน
+เป็นหนี้
+
+ปรากฏการณ์
+แม่นยำ
+
+
+ผู้ให้บริการ
+สำนักพิมพ์
+มีรายงานว่า
+มือใหม่ปีแรก
+
+
+การแยกจาก
+
+เล่นสกี
+ศัลยแพทย์
+การโจรกรรม
+วาล์ว
+การซักล้าง
+ติดกัน
+
+ความซาบซึ้ง
+อาระเบีย
+มีร่างกายแข็งแรง
+ได้รับอนุญาตแล้ว
+ปักกิ่ง
+เป่า
+แคริบเบียน
+การปีนเขา
+อาณานิคมของ
+บ่นอยู่
+คุกกี้
+
+สามเหลี่ยมปากแม่น้ำ
+
+แบ่ง
+เกี่ยวกับการเลือกตั้ง
+
+มากเกินไป
+แบบฝึกหัด
+สตรีนิยม
+
+แฮม
+
+วารสารศาสตร์
+เชิงเส้น
+
+มุ่งเน้น
+นักบินหลายคน
+คำอธิษฐาน
+คาดการณ์ไว้
+ถูกกด
+ป้องกันไว้
+บทบัญญัติต่างๆ
+การไล่ตาม
+สะท้อนออกมา
+ตัวเตือนความจำ
+ได้รับการฟื้นฟู
+ทำต่อ
+สันเขา
+นักวิชาการ
+ปิดผนึก
+
+
+แข็งแกร่งที่สุด
+
+ชนเผ่า
+ตัวแปร
+ยุควิกตอเรีย
+น่ากังวล
+
+ไพ่เอซ
+ปรับแล้ว
+สลับกัน
+
+ผลงานศิลปะ
+นักกีฬาอาชีพ
+
+การล้มละลาย
+หลักบัญญัติ
+ขีดความสามารถ
+
+
+การปิดตัว
+ด้านการรับรู้
+คู่แข่งขัน
+ถ้วยกาแฟ
+กำลังตัดสินใจ
+กองหลัง
+ทางทันตกรรม
+ทางการทูต
+
+
+บทบรรณาธิการ
+เปิดใช้งานแล้ว
+ให้ความบันเทิง
+กำลังก่อตั้ง
+นิรันดร์
+การยึดเกาะ
+กำมือหนึ่ง
+อย่างมีความสุข
+ความกลมกลืน
+ไฮบริด
+
+กำลังลงทุน
+ยั่งยืนยาวนาน
+ในท้องถิ่น
+การผสม
+ระดับโมเลกุล
+
+ทุกวันนี้
+อย่างเปิดเผย
+ภาพรวม
+คู่ๆ
+ปาเลสไตน์
+เขตแพริช
+บทกวีหลายบท
+
+ช่างปั้นหม้อ
+ความชอบ
+มีแนวโน้มดี
+สัดส่วน
+สิ่งที่ซื้อ
+สะท้อนให้เห็น
+ได้รับความเคารพ
+การบูรณะ
+เห็นแก่ตัว
+จ่าสิบเอก
+ผ้าไหม
+แสตมป์
+แรงกระตุ้น
+ผู้มีสิทธิ์เลือกตั้ง
+กำลังเสียเปล่า
+หอจดหมายเหตุ
+อาร์เรย์
+ได้รับความช่วยเหลือ
+แผ่นหลัง
+พุง
+บูธ
+สะพานหลายแห่ง
+โหดเหี้ยม
+
+บทต่างๆ
+การเป็นพลเมือง
+
+ความขัดแย้งต่างๆ
+ฉันทามติ
+คำประกาศ
+ความแตกต่างที่ชัดเจน
+การบริจาค
+
+วาดภาพ
+ถูกตรวจสอบ
+เกี่ยวกับใบหน้า
+
+ถึงตาย
+มะเดื่อ
+เหมาะเจาะ
+อย่างแท้จริง
+ยากที่สุด
+ฮอลแลนด์
+ความหิวโหย
+ผลกระทบที่ตามมา
+การนำเข้า
+เป็นนวัตกรรม
+เขตอำนาจศาล
+เสียงหัวเราะ
+มะนาวเหลือง
+
+ปอดข้างหนึ่ง
+เข้าชุดกัน
+
+ทางการเงิน
+นวนิยายหลายเล่ม
+โภชนาการ
+แร่
+ผลลัพธ์ที่ได้
+ต้นสน
+
+อย่างย่ำแย่
+โพสท่า
+เท
+โปรตีนต่างๆ
+ผู้ให้บริการราย
+เผยแพร่
+ล้วนๆ
+การเช่า
+ได้รับการแก้ไข
+รางวัลตอบแทน
+ร้องเพลงแล้ว
+
+วุฒิสมาชิก
+อย่างรุนแรง
+ตะวันตกเฉียงใต้
+
+ผู้รอดชีวิต
+
+มีชื่อว่า
+
+ไม่จำกัด
+ล้างแล้ว
+นาฬิกาข้อมือ
+ให้คำปรึกษา
+
+การวางระเบิด
+ถูกท้าทาย
+บุหรี่หลายมวน
+
+ลัทธิ
+ผลิตภัณฑ์นม
+ที่รักจ๋า
+กำลังส่งมอบ
+กำลังทำลาย
+ไดอารี่
+
+ขอบ
+
+ยูโร
+วิวัฒนาการแล้ว
+การส่งออก
+กำลังซ่อม
+
+ธรรมาภิบาล
+ทำให้อุ่น
+ที่สำคัญกว่านั้น
+บ่งบอก
+ในร่มทั้งหมด
+ทรงอิทธิพล
+
+กางเกงยีนส์
+
+กินเวลา
+คดีความ
+รอยรั่ว
+ไฟแช็ก
+การกล่าวถึง
+หนูหลายตัว
+นักดนตรี
+หลงใหล
+
+ป้องกันได้
+เครื่องรับ
+คำแนะนำนำ
+การจลาจล
+ปลอดภัยกว่า
+
+ถูกตัดสินจำคุก
+คนรับใช้
+กะโหลก
+ช่องเสียบ
+รูปปั้น
+การยอมจำนน
+วัยรุ่นคนหนึ่ง
+
+อย่างละเอียด
+การรักษาต่างๆ
+ทวีตแล้ว
+สุญญากาศ
+รูปแบบต่างๆ
+
+
+เห็นด้วยกับ
+
+คาดหมายไว้
+
+สถาปนิก
+แอ่ง
+
+
+การเพาะพันธุ์
+เจ้าสาว
+ดอกตูม
+พ่อบ้าน
+อาชีพการงาน
+
+ลูกเจี๊ยบ
+โค้ก
+เทียบเคียงได้
+ผู้รับเหมา
+
+เส้นผ่านศูนย์กลาง
+ดูไบ
+ดับลิน
+ที่ทิ้งขยะ
+คู่ดูโอ
+พลวัต
+ได้รับการปรับปรุง
+เรียงความหลายเรื่อง
+
+เลิศเลอ
+นางฟ้าตัวน้อย
+บรรดาพ่อ
+มุ่งเน้นที่
+พับ
+คนประหลาด
+การพนัน
+อย่างนุ่มนวล
+
+ศูนย์กลางการเชื่อมต่อ
+หลีกเลี่ยงไม่ได้
+กำลังสืบสวน
+ฉลาก
+ขาดแคลน
+หัวเราะออกมา
+เลย์เอาต์
+เรียงราย
+กระท่อมพัก
+ขุนนาง
+คุณงามความดี
+ไมโคร
+
+หมกมุ่นอยู่กับ
+จัดระเบียบแล้ว
+อนุภาค
+ศิษยาภิบาล
+บทลงโทษต่างๆ
+อย่างถาวร
+
+กระเป๋าเสื้อ
+ทำนาย
+กำลังนำเสนอ
+บรรดาประธานาธิบดี
+เร่งด่วน
+ภาพพิมพ์
+ระดับจังหวัด
+ตระหนักได้
+กบฏ
+การซ่อมแซมต่างๆ
+แยกกัน
+สั่นเทา
+สังคมต่างๆ
+แก้ได้แล้ว
+นำแสดงโดย
+การดิ้นรน
+ละเอียดอ่อน
+รสนิยม
+
+ค่าผ่านทาง
+ขาดวิ่น
+
+ถูกเปลี่ยนรูป
+
+รูปแบบที่ต่าง
+การรับชม
+ไวรัล
+โกดัง
+
+แม่ม่าย
+บรรดาภรรยา
+ผู้ดูแลระบบ
+ส่งผลต่อ
+เป็นพันธมิตร
+ทั้งหมดทั้งสิ้น
+กำลังตอบ
+ประเมิน
+ข้อสันนิษฐาน
+มั่นใจได้
+หลีกเลี่ยงแล้ว
+กำลังหลีกเลี่ยง
+ตะกร้า
+เครา
+สมองหลายก้อน
+
+มีเสน่ห์
+หัวหน้าเผ่า
+แสดงความเห็น
+การคำนวณด้วยคอมพิวเตอร์
+มีสมาธิ
+กำลังดำเนินการ
+
+หน้าจอแสดงผล
+การปล่อยมลพิษ
+มีจริยธรรม
+ความเป็นเลิศ
+
+อย่างอิสระ
+ผลไม้หลายชนิด
+
+จินตนาการไว้
+
+การเตะ
+ตำนานต่างๆ
+
+เมทริกซ์
+กำลังวัด
+มอนทรีออล
+รถมอเตอร์ไซค์
+ทั่วประเทศ
+อย่างสวยงาม
+การเสนอชื่อ
+น่าสังเกต
+พันธะ
+ทางแสง
+แนวโน้ม
+จุกจิก
+ท่าเรือต่างๆ
+ได้รับการอนุรักษ์
+
+โอกาสในอนาคต
+สำนักพิมพ์ต่างๆ
+ปริมาณ
+ควอนตัม
+พวกกบฏ
+ยอมรับแล้ว
+ต้นอ้อ
+รัชสมัย
+กำลังตอบสนอง
+เก็บรักษาไว้
+สูงขึ้น
+
+สแกน
+ทำให้ตกใจ
+
+กางเกงขาสั้น
+ช่วงระยะ
+เฉพาะทาง
+การยื่น
+
+พันธสัญญา
+นิ้วเท้า
+เสื้อท่อนบน
+มหาศาล
+มีคุณค่า
+บาดแผลหลายแห่ง
+
+
+ว่ากันว่า
+รถพยาบาล
+รับรอง
+บัตรลงคะแนน
+แบตเตอรี่หลายก้อน
+
+
+บุหรี่หนึ่งมวน
+กะทัดรัด
+กำลังทำให้เสร็จ
+การให้คำปรึกษา
+การทำความเย็น
+มุมต่างๆ
+การขาดดุล
+เดโม
+การสาธิต
+ตรวจพบ
+บริจาคแล้ว
+ประณีต
+ผู้อาวุโส
+ได้พบเจอ
+กำลังสำรวจ
+เส้นใย
+ถ่ายทำแล้ว
+ร้านขายของชำ
+มีไกด์นำ
+กินี
+ครึ่งทาง
+มีความสุขมากขึ้น
+ส้นเท้า
+ตัวเรือ
+อย่างเป็นอิสระ
+ข้อบ่งชี้
+ยืนกราน
+เข้มข้นมาก
+แบบโต้ตอบ
+ใกล้ชิด
+ผ้าที่ต้องซัก
+
+การต่อสู้แบบศิลปะ
+ไนจีเรีย
+ตะวันออกเฉียงเหนือ
+
+การบรรจุ
+แผง
+ในทางการเมือง
+สันนิษฐานว่า
+กำลังแกล้งทำ
+ลำดับความสำคัญ
+เด่นชัด
+การดำเนินคดี
+
+ชีพจร
+การจัดซื้อ
+คุณภาพต่างๆ
+
+มีเหตุผลดี
+
+
+การนั่งรถ
+ฉีกออก
+
+
+สถิติต่อเนื่อง
+การสลับ
+ทางเทคโนโลยี
+ชั่วคราว
+ความอดทนอดกลั้น
+นักท่องเที่ยว
+ตามประเพณี
+เดินทางแล้ว
+ขนมอร่อย
+ไม่มีความสุข
+ทำให้สำเร็จ
+
+
+คำขอโทษ
+ถูกระบุว่ามาจาก
+อ้อนวอน
+ความเป็นส่วนหนึ่ง
+จองแล้ว
+
+โบว์ลิ่ง
+ทองเหลือง
+เสียงหึ่ง
+พืชผลทางการเกษตร
+
+
+ได้รับการวินิจฉัย
+ดีเซล
+ขนาดมิติ
+จุ่ม
+น่ารบกวนใจ
+
+ชุดกระโปรง
+ประสิทธิผล
+ถูกคัดออก
+โดดเด่นเป็นพิเศษ
+การยื่นเอกสาร
+หลบหนี
+พูดตรงๆ เลย
+กราฟ
+แฮ็ก
+ความเกลียดชัง
+อิทธิพลต่างๆ
+มีปฏิสัมพันธ์
+ตัดสินจาก
+
+
+ฝ่าบาท
+การวัด
+ค่าที่วัดได้
+ค่ามัธยฐาน
+ยุคกลาง
+
+การฆาตกรรม
+การปฐมนิเทศ
+เตาอบ
+ยาเม็ด
+ดาวเคราะห์ต่างๆ
+รายได้จากการขาย
+เพิ่มระดับ
+ช่วงต่างๆ
+หนูท่อ
+เกษียณอายุ
+
+ป่าเถื่อน
+
+
+มือปืน
+พี่น้องร่วมสายเลือด
+สักวันหนึ่ง
+ซับซ้อนประณีต
+สแปม
+ความเร็วต่างๆ
+ท่าทาง
+
+คอยสนับสนุน
+ทางศัลยกรรม
+
+น้ำขึ้นน้ำลง
+การเดินทางต่างๆ
+การทำสงคราม
+ภาวะโลกร้อน
+
+ถอน
+การถอนตัว
+อายุน้อยที่สุด
+ความชรา
+สายการบินนี้
+ทางเลือกอื่น
+
+การตรวจสอบบัญชี
+ของแท้แน่นอน
+ถอยหลังไป
+ผมบลอนด์
+
+แมลงต่างๆ
+การบุกค้น
+ที่โล่ง
+
+ปกเสื้อ
+ปฏิบัติตาม
+นับแล้ว
+น่าขนลุก
+หย่าร้างแล้ว
+บริจาค
+ภาพวาดลายเส้น
+ตากแห้ง
+เสียงสะท้อน
+
+ทางอารมณ์
+เสริม
+กำลังประสบ
+กำลังขยาย
+
+ชั้นต่างๆ
+บ้าเอ๊ย
+ความไม่รู้
+
+
+ถูกชักนำ
+สร้างแรงบันดาลใจ
+ระดับกลาง
+
+รายชื่อผู้เล่น
+ทางคณิตศาสตร์
+ในระหว่างนี้
+เล็บ
+
+อย่างไรก็ตามแต่
+
+ฝ่ายตรงข้ามกัน
+
+แพทย์หลายคน
+ท่อส่ง
+ปลูกแล้ว
+การกำหนดราคา
+ตั้งคำถาม
+นันทนาการ
+ต่ออายุแล้ว
+ลาออกแล้ว
+
+ภาพร่าง
+มีกลิ่น
+ความอาฆาต
+ผู้สนับสนุนหลัก
+เสริมความแข็งแรง
+สายเครื่องดนตรี
+
+การค้าขาย
+เปลี่ยนแปลงรูปร่าง
+ได้เห็นกับตา
+สถานที่ทำงาน
+
+บรรลุผล
+
+นักวิเคราะห์
+ภาษาอาหรับ
+อาร์กติก
+การจ่ายบอล
+ไหม้
+
+กัญชาสายพันธุ์
+
+โบสถ์น้อย
+
+พิจารณาว่า
+ตู้คอนเทนเนอร์
+คาวบอย
+ถูกบดขยี้
+ถูกส่งไปประจำ
+แตกต่างกัน
+มิติ
+เลือกตั้ง
+ยกระดับขึ้น
+แก่นแท้
+
+ขนสัตว์
+การเก็บเกี่ยว
+พาดหัวข่าว
+
+ผลกระทบต่างๆ
+ยืนยันหนักแน่น
+ขยะเก่า
+ไต
+ล็อบบี้
+
+แร่ธาตุ
+สุภาพเรียบร้อย
+
+การนำทาง
+ย่อหน้า
+คาบสมุทร
+ยาเม็ดหนึ่ง
+ทำกำไร
+จังหวัดต่างๆ
+ฟาร์มปศุสัตว์
+
+อย่างสมเหตุสมผล
+ปฏิเสธไม่รับ
+ส่วนที่เหลือ
+แผนการ
+
+
+ความรู้สึกนึกคิด
+ข้ารับใช้
+จัดส่งแล้ว
+ถุงเท้า
+เหมาะกับ
+
+ด้วยเหตุนั้น
+
+ยางรถ
+ของชนเผ่า
+ชนเผ่าต่างๆ
+ท้ายรถ
+ความไม่แน่นอน
+แวมไพร์
+
+คำตัดสิน
+
+ตามนั้น
+ถูกเปลี่ยนแปลง
+ซุ้มโค้ง
+
+
+แกน
+เข็มกลัด
+แปลกประหลาด
+การกระจายเสียง
+
+รถโดยสาร
+ผู้ขนส่ง
+เก้าอี้หลายตัว
+ทำความสะอาดแล้ว
+ความซับซ้อน
+
+การปรึกษาหารือ
+ระดับทวีป
+ความสะดวก
+โดยเจตนา
+
+พจนานุกรม
+ศักดิ์ศรี
+มิติหนึ่ง
+การดำน้ำ
+อัตตา
+ความกระตือรือร้น
+สภาพแวดล้อม
+สมการ
+สกัด
+รายการโปรด
+เรือข้ามฟาก
+ไหลลื่น
+ตู้เย็น
+ทำงานได้
+มาตรวัด
+ผู้สำเร็จการศึกษา
+ลำไส้
+
+อุดมการณ์
+พวกคนโง่
+การรวมเข้าไว้
+โครงการริเริ่ม
+แมลงตัวเล็ก
+ผู้สอน
+การแยกตัว
+ผู้รักษาประตู
+ลูกแกะ
+คนโกหก
+เครื่องจักรกล
+คฤหาสน์
+ปรอท
+กล่าวคือ
+เส้นประสาทต่างๆ
+ข้อสังเกตต่างๆ
+การสั่ง
+เส้นทางเดิน
+เพื่อนร่วมวัย
+ที่รอดำเนินการ
+แพลทินัม
+ครอบครอง
+ได้รับคำชม
+สถานที่ตั้ง
+ความน่าจะเป็น
+ถูกซักถาม
+ปฏิเสธที่จะ
+การลาออก
+ผู้ขี่
+พิธีกรรม
+ชั้นวาง
+เดิมพันสูง
+อาหารเรียกน้ำย่อย
+
+สมัครรับ
+พื้นผิว
+
+ทำให้เหนื่อย
+
+การโอน
+อย่างสิ้นเชิง
+แรงดันไฟฟ้า
+เตือนภัย
+ความกว้าง
+ที่ปรึกษาส่วนตัว
+อะลูมิเนียม
+อพาร์ตเมนต์หลายห้อง
+ทัศนคติต่างๆ
+ทนายความหลายคน
+เงินประกันตัว
+อุปสรรคกีดขวาง
+เคยเป็นของ
+
+กวางตัวผู้
+มีลักษณะเฉพาะ
+อารยธรรม
+ผู้รับเหมาหลายราย
+ความคิดสร้างสรรค์
+ตัวแทนจำหน่ายหลายราย
+บอบบาง
+ถ้ำสัตว์
+
+ความผิดหวัง
+ดิสก์
+
+ประเมินผล
+
+
+การล่วงละเมิด
+หมวกหลายใบ
+แทรก
+สุรา
+การนวด
+จับคู่แล้ว
+ทำพังหมด
+นักดนตรีคนหนึ่ง
+
+วงออร์เคสตรา
+
+แผ่นรอง
+ได้เข้าร่วม
+ความแม่นยำสูง
+
+
+เป็นการส่วนตัว
+รางวัลต่างๆ
+
+รอบคัดเลือก
+การใช้เหตุผล
+
+ดอกกุหลาบ
+ข่าวลือ
+แล่นเรือใบ
+ปลาแซลมอน
+อย่างลับๆ
+ผู้ขาย
+ล้วนแท้
+กะการทำงาน
+เล็กที่สุด
+เป็นพิเศษ
+ดิ้นรนแล้ว
+ความเห็นใจ
+เหล่าวัยรุ่น
+ทางทฤษฎี
+ไม้ซุง
+ทวีตต่างๆ
+ข้อดีที่ได้
+เรียกร้องให้
+
+วิตามิน
+โดยสมัครใจ
+ข้าวสาลี
+แส้
+
+ข้อมือ
+ถูกทารุณ
+เฉียบพลัน
+พลเรือเอก
+ประพฤติตัว
+การเดิมพันพนัน
+คาง
+ของพลเมือง
+เสมียน
+ข้อสรุป
+
+ติดต่อแล้ว
+กระท่อมชนบท
+รัฐประหาร
+ถูกวิจารณ์
+
+ลดลงแล้ว
+
+
+
+การเปิดเผยข้อมูล
+การกำจัด
+โดดเด่นเฉพาะตัว
+มีการบันทึก
+การบริจาคเงิน
+ถูกลาก
+โดรน
+การเผชิญหน้า
+ทำให้มั่นใจ
+วิสาหกิจ
+การคุ้มกัน
+การสอบหลายครั้ง
+อย่างหนักแน่น
+แป้ง
+ฮินดู
+การถือครอง
+อินดี้
+ทางอ้อม
+ปลุกใจ
+เชิงสถาบัน
+ชั่วคราวระหว่างนี้
+ได้รับการสัมภาษณ์
+ด้วยความกรุณา
+ความใจดี
+รั่วไหล
+คนในพื้นที่
+ลอตเตอรี่
+ขนาดความรุนแรง
+ลบออก
+โดยสังเกตว่า
+อวัยวะต่างๆ
+เต้ารับ
+ร้านค้าปลีก
+พารามิเตอร์
+คำมั่นสัญญา
+ผู้ประท้วง
+พิสูจน์ว่า
+การประชาสัมพันธ์
+ถูกลงโทษแล้ว
+ลูกสุนัข
+ซวยแน่
+เฉดสี
+ซิลิคอน
+ชิ้นบาง
+การสะกดคำ
+สมาชิกที่ติดตาม
+การสำรวจความเห็น
+ผู้รอดชีวิตคนนั้น
+โทรเลข
+วัคซีน
+แผ่นเสียงไวนิล
+ปรารถนาแล้ว
+สิ่งมหัศจรรย์
+
+บริษัทในเครือ
+การลี้ภัย
+งอแล้ว
+บรัสเซลส์
+ข้อกำหนดในสัญญา
+กลุ่มก้อน
+บ่นแล้ว
+
+ความสม่ำเสมอ
+ทรงกระบอก
+นักเต้น
+หูหนวก
+หนี้สิน
+การปฏิเสธความจริง
+ท่าจอดเรือ
+ชัดแจ้ง
+
+การเดินทางสำรวจ
+แสดงออก
+ทอดยาว
+อำนวยความสะดวก
+ความล้มเหลวหลายครั้ง
+ผลงานยอดเยี่ยม
+ฟอสซิล
+การก่อตั้ง
+การขนส่งสินค้า
+
+มัคคุเทศก์
+ความซื่อสัตย์สุจริต
+ไม่เหมาะสมเลย
+ทารกน้อย
+ริเริ่มแล้ว
+การฉีดยา
+บรรเลงด้วยเครื่องดนตรี
+การดูถูก
+
+ระหว่างรัฐ
+การปล่อยจรวด
+ความชื่นชอบ
+เพื่อนฝูง
+เมดิเตอร์เรเนียน
+เรียบร้อย
+เจรจาต่อรอง
+ภาระผูกพัน
+ชดเชย
+ความสมบูรณ์แบบ
+
+โจรสลัด
+ใบปิด
+กำลังฝึกซ้อม
+กำลังสวดมนต์
+ยานสำรวจ
+ห้าม
+ที่คาดการณ์ไว้
+เสนอแนะ
+รายไตรมาส
+สูตรทำอาหาร
+ปฏิเสธที่จะทำ
+การฟื้นฟูสมรรถภาพ
+ทนทาน
+ผู้ขับขี่
+
+ลูกกลิ้ง
+การแล่นเรือ
+รูปทรง
+ลื่นล้ม
+ย่องเข้าไป
+กำลังแก้ปัญหา
+เจ็บระบม
+การเก็งกำไร
+ชัน
+ฟาง
+ผู้สืบทอด
+เล็งเป้า
+ปัญหายุ่งยาก
+เวกเตอร์
+การฝ่าฝืนกฎ
+ชั่งน้ำหนัก
+อะไรก็ตาม
+
+ด้านเสียง
+บรรพบุรุษ
+คลังเอกสาร
+ปรมาณู
+ถั่วฝัก
+ปูดบวม
+ปุ่มกด
+โคเคน
+น่าเชื่อถือมาก
+รวบรวมแล้ว
+ภาวะแทรกซ้อน
+ก่อสร้าง
+สายไฟ
+แออัด
+การโต้วาที
+จำเลย
+ความล่าช้า
+หนาแน่น
+อย่างสิ้นหวัง
+หลักคำสอน
+เปิดโปง
+
+งานแสดง
+ท่าเรือเล็ก
+อันตรายที่อาจเกิด
+ไฮโดรเจน
+บ่งบอกเป็นนัย
+ไม่บุบสลาย
+ปริมาณการบริโภค
+ไม่เกี่ยวข้อง
+กราม
+เหมียว
+สนามหญ้า
+ผลิตสินค้า
+เหรียญรางวัล
+เข้าใจผิดไป
+รูปไข่
+ความสงสาร
+
+พนักงานยกกระเป๋า
+
+ศาสดาพยากรณ์
+นึกขึ้นได้
+ลดลงไป
+การลงประชามติ
+
+ถูกควบคุม
+ปัดเศษ
+รีบเร่ง
+ทำให้พอใจ
+ตาชั่ง
+ตามฤดูกาล
+กลุ่มย่อย
+มีเหตุผลรอบคอบ
+ถูกย้าย
+กำลังเลื่อน
+เปล่งประกาย
+กำลังหมุน
+กำลังก้าว
+
+
+ตำบล
+เดินทางมาแล้ว
+บิดเบี้ยว
+งานเขียน
+อำพัน
+ข้อเท้า
+ออทิสติก
+ชายโสด
+ผลเบอร์รี่
+พันล้านหลาย
+
+การกลั่นแกล้ง
+ทุนนิยม
+ความระมัดระวังตัว
+การรับรอง
+ลักษณะเด่น
+
+เข้ากันได้
+คอนเสิร์ตต่างๆ
+ถูกประณาม
+การกำหนดค่า
+
+ข้อโต้แย้งที่น่าเชื่อ
+จับคู่กัน
+ความอยากรู้
+ความปีติยินดี
+การกำหนด
+หน่วยงานต่างๆ
+
+อุทกภัย
+โชคดีมาก
+รากฐาน
+
+ทางภูมิศาสตร์
+เข้าใจลึกซึ้ง
+สะดวกใช้
+สิ่งจูงใจ
+ครอบคลุมทุกคน
+การติดเชื้อ
+กำลังจูบ
+ช่องจราจร
+
+ความบ้าคลั่ง
+อาณัติ
+น่าจดจำ
+การควบรวมกิจการ
+
+ที่เกิดขึ้น
+กำลังจัดงาน
+แสดงบนเวที
+โป๊กเกอร์
+พกพาได้
+ตั้งราคาไว้
+แบบสุ่ม
+การจัดอันดับต่างๆ
+กำลังตระหนัก
+ลาออกจากตำแหน่ง
+เปิดเผยออกมา
+การปล้น
+ถู
+
+กระจัดกระจาย
+ลูกเสือ
+ถูกค้น
+เพศวิถี
+ตะโกนโหวกเหวก
+ตบหน้า
+สเต๊ก
+การสืบทอดตำแหน่ง
+ผู้กำกับการ
+ความระแวง
+กวาด
+ทางยุทธวิธี
+
+ละเอียดถี่ถ้วน
+ค่าเล่าเรียน
+เนื้องอก
+ตัวแปรต่างๆ
+
+ขายส่ง
+บริหารจัดการแล้ว
+ในเครือ
+
+ทางสถาปัตยกรรม
+
+ประกอบแล้ว
+
+ผึ้งหลายตัว
+การขึ้นเครื่อง
+รำคาญใจ
+ผ้าใบ
+หุบเขาลึก
+แก้ม
+
+การไหลเวียน
+เรื่องบังเอิญ
+นักแสดงตลก
+คำสั่งต่างๆ
+
+
+มโนธรรม
+กระติกน้ำแข็ง
+นับไม่ถ้วน
+แกงกะหรี่
+ผู้วายชนม์
+การอุทิศตน
+ที่กำหนดนิยาม
+การกักขัง
+
+
+บังคับใช้
+ชัดแจ้งโจ่งแจ้ง
+อย่างชัดแจ้ง
+มีดวงตา
+ไข้หวัดใหญ่
+ต้องห้าม
+เศษส่วน
+ทหารราบ
+ที่ขาดไม่ได้
+
+ถูกตัดสินแล้ว
+ถูกลักพาตัว
+การบรรยายต่างๆ
+อย่างเบาๆ
+กำลังเชื่อมโยง
+บำรุงรักษา
+หินอ่อน
+
+ละลาย
+
+ผู้ได้รับเสนอชื่อ
+คำสาบาน
+ความผิดอาญา
+บรรจุภัณฑ์
+ผู้รักชาติ
+โจรสลัดคนหนึ่ง
+ขั้วโลก
+การพยากรณ์
+ตัวอย่างดูก่อน
+ผ่านการแปรรูป
+กำลังมุ่งมั่น
+ปริศนาต่อภาพ
+การบูรณะใหม่
+มีชื่อเสียงโด่งดัง
+การเปิดเผยความจริง
+ผู้คงแก่เรียน
+
+ยิงปืน
+กระโปรง
+ทางสังคม
+สปา
+การพุ่งขึ้น
+
+ยัดไส้
+
+ชานเมือง
+แนวโน้มความโน้ม
+
+ทัชดาวน์
+ลักษณะนิสัย
+การเดินป่าระยะไกล
+ยุ่งยากซับซ้อน
+
+ชุดชั้นใน
+ทำได้จริง
+เอว
+ได้รับการต้อนรับ
+ไหวพริบ
+
+เครื่องประดับเสริม
+
+น่าดึงดูดใจ
+การนัดหมาย
+ข้อสันนิษฐานต่างๆ
+บัลเลต์
+ของถูก
+ไบนารี
+
+
+เบรก
+นักธุรกิจ
+แท็กซี่
+ความเห็นอกเห็นใจกัน
+
+การแก้ไข
+ลูกพี่ลูกน้องหลายคน
+
+กองหลังหลายคน
+
+คลังสินค้า
+ความทุกข์ใจ
+เอกสารประกอบ
+ข้อสงสัย
+อย่างน่าตื่นตะลึง
+พวกหนุ่มๆ
+สง่างามหรูหรา
+ลิฟต์
+การแลกเปลี่ยนต่างๆ
+
+
+ผู้ประกาศข่าว
+การเดินขึ้นเขา
+กลวง
+มาตุภูมิ
+นำเข้า
+ในระดับนานาชาติ
+จูบแล้ว
+กระจอก
+การออกใบอนุญาต
+กำลังจำกัด
+ล็อกเกอร์
+แผ่นดินใหญ่
+การทำเครื่องหมาย
+ผู้ส่งสาร
+โลหะ
+ขีปนาวุธหลายลูก
+ดินสอ
+เชิงปรัชญา
+ท่อหลายเส้น
+พลาสมา
+คำวิงวอน
+
+
+ควอเตอร์แบ็ก
+คำตอบกลับ
+วาทศิลป์
+คู่ปรับ
+กำลังรีบ
+ความรอดพ้น
+มาตรการคว่ำบาตร
+ทางโลก
+ความไวต่อสิ่งเร้า
+มีอธิปไตย
+ข้อมูลจำเพาะ
+ใช้จ่าย
+คู่สมรส
+หัวหน้างาน
+สังเคราะห์
+สอนหนังสือ
+น่าสยดสยอง
+ถูกติดตาม
+นักเทรด
+พันธุ์ต่างๆ
+กำลังตื่นนอน
+ถิ่นทุรกันดาร
+ยอมรับว่า
+ที่ปรึกษาพิเศษ
+
+กายวิภาคศาสตร์
+ประกาศว่า
+ผู้สมัครงาน
+รถยนต์ส่วนบุคคล
+ปูนซีเมนต์
+หมากรุก
+
+อาณานิคมต่างๆ
+วัสดุผสม
+
+
+ตกแต่งแล้ว
+
+กำลังฝัน
+ช่วยให้
+ค่าโดยสาร
+แบบโบราณ
+เครื่องกำเนิดไฟฟ้า
+กำลังเดา
+หมากฝรั่ง
+งานอดิเรก
+นักล่าสัตว์
+ไอดอล
+ภาพลวงตา
+ไม่ถูกต้อง
+ทางแยก
+
+
+ค้นหาตำแหน่ง
+แม่กุญแจ
+บริหาร
+มวลชน
+การสร้างแบบจำลอง
+
+
+การสร้างเครือข่าย
+ใหม่กว่า
+
+เหมาะสมที่สุด
+
+ใบอนุญาตต่างๆ
+
+ไปรษณีย์
+การทำนาย
+การเตรียมการ
+ลึกซึ้ง
+อัยการ
+การก่อกบฏ
+ผู้รับ
+กำลังนึกถึง
+ได้รับการช่วยเหลือ
+แข็งแรงทนทาน
+ผู้ถือหุ้น
+
+การจำลอง
+ไม่เมา
+เครื่องเทศ
+บีบ
+พายุหลายลูก
+การกำกับดูแล
+
+ถูกกวาดไป
+ภูมิประเทศ
+หวาดกลัวสุดขีด
+ตามธีม
+ข่มขู่
+ตื่นเต้นดีใจ
+ผ้าเช็ดตัว
+กลุ่มสามคน
+
+หมดสติ
+
+คุณธรรม
+กำลังปรารถนา
+กำลังแรงงาน
+เอเคอร์หนึ่ง
+สนามบินหลายแห่ง
+อาเมน
+ขี้เถ้า
+ยานยนต์
+สนามรบ
+กำลังขอร้อง
+มัด
+
+ผู้บาดเจ็บล้มตาย
+รับได้
+
+การร่วมกัน
+มีค่าใช้จ่ายสูง
+วัวหลายตัว
+เสียงร้องไห้
+รอบวัฏจักร
+มืดกว่า
+การลงมา
+เดสก์ท็อป
+หมุนหมายเลข
+ไดเรกทอรี
+
+พูดคุยถึง
+ช่วงตกต่ำ
+การขุดเจาะ
+การคัดออก
+เพลิดเพลินกับ
+ขิง
+
+
+การถ่ายภาพทางการแพทย์
+โดยนัย
+สร้างความประทับใจ
+ความไร้ความสามารถ
+
+การฟ้องร้อง
+ผู้ให้คำแนะนำ
+
+แร่ธาตุต่างๆ
+คนงานเหมืองแร่
+ย่านที่อยู่อาศัย
+กำลังได้มา
+ยึดครอง
+ออร์โธดอกซ์
+ค่าใช้จ่ายคงที่
+จิตรกร
+ปืนพก
+เครื่องพิมพ์
+มีแนวโน้มที่จะ
+ผู้บุกรุก
+อย่างเต็มใจ
+ไตร่ตรอง
+กรมทหาร
+การกลับมาพบกัน
+สถานศักดิ์สิทธิ์
+ซาตาน
+
+
+เซ็นเซอร์
+
+การล้อม
+แขนเสื้อ
+โซนิค
+เพลงประกอบ
+
+กระดูกสันหลัง
+การบังคับเลี้ยว
+
+
+
+
+เหรัญญิก
+สามเหลี่ยม
+ไม่ชัดเจน
+
+ความรักใคร่
+ระดับความสูง
+คุณลักษณะ
+
+การอบขนม
+
+ตามพระคัมภีร์
+บู
+
+
+
+
+
+นกกระเรียน
+คณะผู้แทน
+ประชากรศาสตร์
+
+ผู้บริจาค
+ง่ายที่สุด
+ให้ความรู้
+
+
+
+เกิน
+ไม่รวม
+สำนวน
+
+ความกตัญญู
+เฮโรอีน
+ติด
+ภาพประกอบ
+
+ตัวชี้วัด
+ตีความ
+
+การพักผ่อน
+
+ห้องรับรอง
+
+นาวิกโยธิน
+สะระแหน่
+โมเลกุล
+โครงร่าง
+
+
+
+
+ความน่าเชื่อถือ
+
+ผู้ค้าปลีก
+ทบทวน
+รันเวย์
+ประติมากรรม
+ประสาทสัมผัส
+ตัวตรวจจับ
+การจัดแสดง
+รมควัน
+
+เทววิทยา
+อยู่บนสุด
+
+ใต้น้ำ
+อัปโหลดแล้ว
+
+
+ขี้ผึ้ง
+เย้
+
+คนติดเหล้า
+ทึ่ง
+ความทะเยอทะยาน
+
+
+
+
+ยืมมา
+แคตตาล็อก
+
+
+คลิก
+นักสะสม
+
+
+
+ผู้ประสานงาน
+สร้างความเสียหาย
+เดนมาร์ก
+การปรับใช้
+
+แปลกใหม่
+
+ความเป็นผู้หญิง
+อาวุธปืน
+
+การฆ่าล้างเผ่าพันธุ์
+ชำเลือง
+
+หญ้าแห้ง
+
+ภาษาฮีบรู
+บ้านเกิด
+มนุษยธรรม
+ภูมิคุ้มกัน
+
+ได้รับมรดก
+
+ติดป้าย
+
+
+
+การสังหารหมู่
+ชาตินิยม
+
+ความจำเป็น
+ชื่อเล่น
+ผู้สังเกตการณ์
+นอกชายฝั่ง
+ไม่บังคับ
+ป๊ะป๋า
+จอด
+
+ผู้บุกเบิก
+ลานกว้าง
+สั่งจ่าย
+แรงกดดัน
+ความเจริญรุ่งเรือง
+
+ที่หลบภัย
+
+หมุนเวียน
+
+กระสอบ
+
+การขาดแคลน
+
+ฉลาดกว่า
+รอยยิ้ม
+ทรงกลม
+
+
+
+
+
+ซัพพลายเออร์
+
+
+อาณาเขต
+หนึ่งในสาม
+
+
+ด้วยวาจา
+ถูกละเมิด
+
+
+
+การสนับสนุน
+ความก้าวร้าว
+
+
+เป็นไปได้ว่า
+
+
+สถานที่ท่องเที่ยว
+ลูกโป่ง
+
+
+ถูกตำหนิ
+
+กองพลน้อย
+การฝังศพ
+
+พระคาร์ดินัล
+
+แชมเปญ
+
+โครเมียม
+ความชัดเจน
+
+น้ำยาทำความสะอาด
+ผสมผสาน
+
+เป็นความลับ
+การประสานงาน
+
+
+
+ดุลยพินิจ
+คูน้ำ
+โดม
+ภัยแล้ง
+
+
+
+
+ความนับถือ
+
+
+การตกแต่ง
+ใส่กรอบ
+
+นักประวัติศาสตร์
+แนวนอน
+การต้อนรับ
+ตัวประกัน
+ร้อนที่สุด
+เป็นรายบุคคล
+อย่างหลีกเลี่ยงไม่ได้
+ยาวนาน
+
+
+การรู้หนังสือ
+
+
+ทำให้เข้าใจผิด
+ความชื้น
+อัตราการตาย
+
+ความหมกมุ่น
+
+
+ถั่วลิสง
+ดื้อรั้น
+
+ปิโตรเลียม
+เภสัชกรรม
+
+สร้างใหม่
+
+การปฏิเสธ
+อ่างเก็บน้ำ
+เคารพ
+เศษเหล็ก
+
+เพลา
+คนเลี้ยงแกะ
+กระสวย
+ทางลาด
+
+
+สปอตไลท์
+ถูกแทง
+เข้มงวด
+แข็งทื่อ
+กองหน้า
+ถูกฟ้อง
+
+สาบานตน
+มะเขือเทศ
+การค้ามนุษย์
+ความโปร่งใส
+ตรีเอกภาพ
+ผู้ว่างงาน
+
+ปลดล็อก
+ห้องนิรภัย
+
+เข้าถึงแล้ว
+ไม่พึงประสงค์
+
+ศิษย์เก่า
+สักพัก
+
+
+นายหน้า
+เบราว์เซอร์
+ฝัง
+เซลลูลาร์
+ค็อกเทล
+ปลาค็อด
+การปรับสภาพ
+บริโภค
+ทำสัญญา
+
+
+
+ลูกสัตว์
+
+ออกแบบ
+
+
+เพิ่มเป็นสองเท่า
+ประเภทคู่
+
+ฝังตัว
+ถูกแยกออก
+
+
+กำปั้น
+ชื่นชอบ
+มีพรสวรรค์
+การแฮ็ก
+
+ทายาท
+เน้น
+ฮอโลคอสต์
+การจำคุก
+อินโดนีเซีย
+
+เจ้าของบ้าน
+การปล่อย
+เอนตัว
+ต้องรับผิด
+ท่ามกลาง
+ความทุกข์ยาก
+โมดูล
+
+เนอสเซอรี่
+
+
+โรคระบาด
+ที่ราบ
+ในเชิงบวก
+
+
+
+การจู่โจม
+
+
+
+
+ด้วยความจริงใจ
+
+
+ความชำนาญพิเศษ
+เหนือธรรมชาติ
+เซอร์ไพรส์
+
+
+
+
+เครื่องหมายการค้า
+เล็ม
+ร่ม
+สาธารณูปโภค
+การเดินทางทางทะเล
+ผลตอบแทน
+วัดคริสต์
+
+การปรับ
+
+ไฟล์แนบ
+บารอน
+บลาๆ
+
+แกะสลัก
+มะพร้าว
+กระทำ
+
+
+ความน่าเชื่อ
+ให้เครดิต
+อย่างวิพากษ์
+
+
+
+
+เรขาคณิต
+
+ซุบซิบ
+ปู่ย่าตายาย
+
+ส่วนหัว
+
+
+
+
+
+ผู้สืบสวน
+
+
+การรั่วไหล
+อำนาจต่อรอง
+ซับใน
+
+การทำแผนที่
+
+เมตริก
+กองกำลังติดอาวุธ
+การตั้งชื่อ
+โหนด
+
+ที่เปิด
+
+
+ไร้ประโยชน์
+ขั้ว
+
+
+ความใกล้ชิด
+วุฒิการศึกษา
+คุณวุฒิ
+เรนเจอร์
+เรนเดอร์
+เช่า
+กลับด้าน
+ถูกปล้น
+ความเศร้า
+
+เลือกสรร
+
+
+
+
+
+ผู้เช่า
+ระเบียง
+ขนส่ง
+
+อย่างไม่ต้องสงสัย
+
+
+นกหวีด
+
+รายปี
+ทารุณ
+
+ความอยากอาหาร
+สนามหลังบ้าน
+การประมูล
+ป้ายโฆษณา
+คนพาล
+
+
+
+คิดขึ้น
+ปรึกษา
+
+
+
+
+แยกแยะ
+
+นักเศรษฐศาสตร์
+
+ชาวยุโรป
+
+เทศกาล
+หน้าผาก
+ชาวต่างชาติ
+
+ผีสิง
+อย่างผิดกฎหมาย
+
+
+ไม่เป็นทางการ
+
+การให้กู้ยืม
+ปากกาเน้นข้อความ
+บึง
+จอมพล
+วุฒิภาวะ
+
+
+นินจา
+ร่างไว้
+การเลี้ยงดูบุตร
+ยอดเขา
+สระน้ำ
+
+มีปัญหา
+
+ตัวประมวลผล
+ส่งเสริมการขาย
+
+ในอนาคต
+ทางจิตเวช
+
+ยุคฟื้นฟูศิลปวิทยา
+ยกเลิกกฎหมาย
+
+เนื้อย่าง
+มหากาพย์
+ร้านเสริมสวย
+
+เลื่อน
+โซเดียม
+
+
+เป็นระบบ
+
+ส่งผ่าน
+
+
+กำลังดำเนินอยู่
+รวมเป็นหนึ่ง
+ไม่มั่นคง
+ตัวจิ๋ว
+วู้
+ซิป
+กล้ามท้อง
+
+
+
+การปกครองตนเอง
+แบ๊บติสต์
+เชิงพฤติกรรม
+ลมเย็น
+งานคาร์นิวัล
+สินค้าโภคภัณฑ์
+สมาชิกสภาคองเกรส
+ภาชนะ
+สหกรณ์
+
+
+ไม้กางเขน
+ผ้าม่าน
+
+
+
+
+แป้งโด
+
+ใกล้สูญพันธุ์
+ซองจดหมาย
+จัดแสดง
+
+
+เปราะบาง
+ชายขอบ
+
+
+หินแกรนิต
+ผักใบเขียว
+
+
+
+ข้อคิด
+สัญชาตญาณ
+
+วิจารณญาณ
+ฝ่ายตุลาการ
+
+หนุ่มๆ
+
+ร้ายแรงถึงชีวิต
+มีชีวิตชีวา
+โลจิสติกส์
+
+สาวใช้
+ประจำการ
+เมเปิ้ล
+กรอบความคิด
+เมียน้อย
+คุณแม่
+
+
+
+
+
+เชิงปฏิบัติการ
+ค้างชำระ
+แผ่นปะ
+รถกระบะ
+
+
+
+ข้อความแจ้ง
+
+
+วิ่งผลัด
+แท่นขุดเจาะ
+
+
+
+
+ขนมขบเคี้ยว
+
+อำนาจอธิปไตย
+
+ฉากผาดโผน
+ถูกกระทำ
+ถูกดูด
+
+โต้คลื่น
+เชิงสัญลักษณ์
+ซิงค์
+ผู้เสียภาษี
+ถูกล่อใจ
+แรงขับ
+ไตรภาค
+ตุ้มน้ำหนัก
+รถเข็น
+ที่มาพร้อมกัน
+
+
+
+
+เบี้ยเลี้ยง
+
+ตามอำเภอใจ
+
+เฉลี่ย
+เหยื่อล่อ
+
+
+บล็อกเกอร์
+ยกทรง
+ภราดรภาพ
+ทางพุทธ
+
+
+รถม้า
+การเฉลิมฉลอง
+การเซ็นเซอร์
+ชี้แจง
+ปีนขึ้น
+
+นักแต่งเพลง
+
+
+การติดต่อทางจดหมาย
+
+
+พึงปรารถนา
+
+แผนภาพ
+
+
+ไกลออกไป
+เอื้ออำนวย
+
+ข้อบกพร่อง
+
+ได้รับอิสรภาพ
+
+น้ำมันเบนซิน
+
+ถูกปกครอง
+ของรัฐบาล
+
+
+
+หนักกว่า
+
+
+รวมเข้า
+ถูกขัดจังหวะ
+ยืดยาว
+การเรียกเก็บ
+การชักใย
+
+เยาะเย้ย
+ตลาดเฉพาะกลุ่ม
+ไม่เป็นที่รู้จัก
+ระเบียงหน้าบ้าน
+ถูกพรรณนา
+ถูกสิง
+
+
+
+ขอบล้อ
+ตราประทับ
+ประการที่สอง
+
+
+เกี่ยวกับไขสันหลัง
+เกลียว
+ถ่มน้ำลาย
+สาดกระเซ็น
+
+
+ทางการรักษา
+ด้าย
+ทันเวลา
+
+นักศึกษาปริญญาตรี
+
+ยูเรเนียม
+เอ่ย
+ภาษาเวียดนาม
+
+
+
+ทางบรรยากาศ
+การตีลูก
+วงเล็บ
+มีแบรนด์
+เกี่ยวกับหัวใจ
+ชาวคาทอลิก
+บัญชาการ
+
+
+ชนกระแทก
+แสงกลางวัน
+
+
+
+การแสวงประโยชน์
+สัญญาซื้อขายล่วงหน้า
+เจล
+พันธุศาสตร์
+ห่าน
+ถูกกักบริเวณ
+เกลียดชัง
+
+
+ผู้ต้องขัง
+ได้รับคำสั่ง
+
+มาเลเซีย
+ส่วนต่างกำไร
+เสื่อ
+การผูกขาด
+
+โนเบล
+ความโกรธแค้น
+การเป็นเจ้าของ
+ความเจ็บปวด
+งานเอกสาร
+
+
+การเป็นพิษ
+โดยทันที
+
+กำลังฟื้นตัว
+การต่ออายุ
+
+
+
+เสียงกรีดร้อง
+
+
+การเล่นสเก็ต
+การฆ่าสัตว์
+แตกละเอียด
+การหก
+
+ถูกถอด
+ผู้จัดหา
+หงส์
+สวิตช์
+การสังเคราะห์
+
+ให้การ
+
+
+นักเดินทาง
+การกบฏ
+ผู้ดูแลทรัพย์สิน
+ปัสสาวะ
+วานิลลา
+
+อัฟกานิสถาน
+
+
+จัดสรร
+อุทธรณ์
+เสียงปรบมือ
+หัวล้าน
+เขตเทศบาล
+ความก้าวหน้าครั้งสำคัญ
+องค์กรการกุศล
+โห่ร้องยินดี
+คัดเลือก
+
+แสดงความคิดเห็น
+
+
+ถ่ายทอด
+
+
+โค้งงอ
+กำลังถดถอย
+น่าหดหู่
+
+
+
+วาทกรรม
+
+ผู้ให้ทุน
+ดาวน์โหลดแล้ว
+ในเชิงเศรษฐกิจ
+
+ได้รับการประเมิน
+บินไปแล้ว
+
+
+ความชื้นในอากาศ
+
+จินตภาพ
+
+ตัวบ่งชี้
+มีอยู่ในตัว
+ในแผ่นดิน
+อินนิ่ง
+ความบริสุทธิ์ใจ
+เจ้าหน้าที่สืบสวน
+
+การให้เหตุผล
+
+ปศุสัตว์
+มาเฟีย
+มารยาท
+
+มิชชันนารี
+ลัทธิชาตินิยม
+ซุกซน
+
+ฉาวโฉ่
+เชื่อฟัง
+เชิงองค์กร
+เสื้อผ้าชุด
+อย่างตรงไปตรงมา
+
+
+เปอร์เซีย
+
+
+การสำรวจความคิดเห็น
+
+เรือนจำ
+ต้นแบบ
+ฟักทอง
+
+ถูกต่อย
+ทางลาดชัน
+เครื่องปฏิกรณ์
+แนวปะการัง
+กลั่น
+
+การบอกปัด
+เสริมกำลัง
+วิธีรักษา
+เสจ
+โกนหนวด
+
+
+กำลังจม
+
+จัดเรียง
+จัดฉาก
+
+
+ตรงไปตรงมา
+
+
+ซุปเปอร์สตาร์
+โทรคมนาคม
+
+ช่างคิด
+
+เด็กวัยหัดเดิน
+ถูกใช้ประโยชน์
+
+
+
+ซูม
+โดยบังเอิญ
+ถูกบันทึกบัญชี
+เสพติด
+การปรับแต่ง
+อาร์ชบิชอป
+
+ค้างคาว
+บรรณานุกรม
+โดยกว้าง
+แคลเซียม
+เทียน
+ต่อหัว
+ความแน่นอน
+
+
+
+
+ร่วมกัน
+โฆษณาทางทีวี
+
+การบีบอัด
+ประกอบขึ้นจาก
+
+ชุมนุมผู้นับถือ
+
+พิกัด
+ลูกบาศก์
+
+ของประดับ
+พระราชกฤษฎีกา
+
+จงใจ
+
+เงินปันผล
+ลากจูง
+การล่องลอย
+สีย้อม
+นักการศึกษา
+อิเล็กตรอน
+เอนไซม์
+เชิงวิวัฒนาการ
+สิ่งที่จัดแสดง
+
+นักวิจัยรับทุน
+เศษชิ้นส่วน
+
+ทางธรณีวิทยา
+
+กรัม
+กูรู
+ถูกแฮ็ก
+ฟักไข่
+ภาษาฮินดี
+นักประวัติศาสตร์หลายคน
+ฮอร์โมน
+ไม่เพียงพอ
+
+อย่างตั้งใจ
+ข้อต่อ
+กิโลเมตร
+ห้องแล็บ
+ลูกไม้
+ผู้แพ้
+ดังขึ้น
+หญิงสาว
+เดินสวนสนาม
+
+เยื่อหุ้ม
+ยุ่งวุ่นวาย
+
+ระเบียบวิธี
+
+
+นักฆ่า
+
+นิกเกิล
+
+มีหมายเลข
+เครื่องบูชา
+ถูกมองข้าม
+การเป็นหุ้นส่วน
+
+ท่าเทียบเรือ
+ถูกเท
+ฝึกฝนแล้ว
+ผู้ดำรงตำแหน่งก่อนหน้า
+
+แบบทดสอบ
+ปริมาณน้ำฝน
+
+
+
+
+การเล่นซ้ำ
+
+กลิ่นหอม
+หินชนวน
+สิ่งกระตุ้น
+การเสริมสร้าง
+มีโครงสร้าง
+
+ติดแท็ก
+
+
+ที
+ให้การแล้ว
+ทำนอง
+
+สนธยา
+บทกลอน
+คำศัพท์
+ความเต็มใจ
+มีป่าไม้
+เรือยอทช์
+ไปด้วย
+
+การเลื่อนขั้น
+
+นักธนู
+คำยืนยัน
+ช่างตัดผม
+กองพัน
+การเสนอราคา
+
+
+
+บัลแกเรีย
+ช่างไม้
+
+การเขียนโค้ด
+
+
+
+ถูกควบคุมตัว
+ไดออกไซด์
+
+พากย์เสียง
+
+ความเพลิดเพลิน
+ไอเสีย
+หมดอายุ
+ผู้เล่นแนวหน้า
+
+การระดมทุน
+สาว
+เหลือบเห็น
+ดีต่อสุขภาพมากขึ้น
+ทำเอง
+
+ด้อยกว่า
+ความอยุติธรรม
+
+อินซูลิน
+แปลความหมาย
+
+
+จุดประกาย
+ฝา
+
+ผลงานชิ้นเอก
+บันทึกช่วยจำ
+
+ผู้บรรยาย
+
+โรคอ้วน
+ฝักใฝ่พรรค
+การปลูก
+ม้าแคระ
+
+ทรัพย์สมบัติ
+มีสิทธิพิเศษ
+ยืดเยื้อ
+โปรเตสแตนต์
+การสูบ
+
+ได้รับการคัดเลือก
+การพึ่งพา
+พึ่งพาอาศัย
+โดยพึ่งพา
+ระบบหายใจ
+การคงไว้
+
+ริบบิ้น
+เพื่อนร่วมห้อง
+เน่า
+ผืนทราย
+
+กำลังเลือก
+ปืนลูกซอง
+
+ตวาด
+
+ทำให้เสีย
+เอาแต่ใจ
+เรือดำน้ำ
+ย่านชานเมือง
+
+เห็นอกเห็นใจ
+การเก็บภาษี
+
+เข้ารับ
+ดาวศุกร์
+ชั่งแล้ว
+
+ส่วนเพิ่มเติม
+
+จัดแนว
+
+แผนที่โลก
+ความเกรงขาม
+ปรับสมดุล
+
+
+ช่างก่อสร้าง
+กระป๋อง
+ทหารม้า
+โลงศพ
+นักสะสมของ
+
+วาทยกร
+
+
+เด็ดขาด
+เพื่อการตกแต่ง
+ชัดเจนที่สุด
+
+พลัดถิ่น
+ถูกรบกวน
+การแพร่ระบาด
+
+
+การสกัด
+มีไขมัน
+แบบอักษร
+ฟรีสไตล์
+กาว
+ขนดก
+
+
+
+
+ประชดประชัน
+
+มาดาม
+กำลังละลาย
+การส่งข้อความ
+ไมโครเวฟ
+
+มีต้นกำเนิด
+ออนซ์
+ปอกเปลือก
+
+ผู้แสดง
+ปิกนิก
+
+ผู้ปฏิบัติงาน
+
+การดลบันดาล
+ผู้มีพลังจิต
+นักจิตวิทยา
+หุ่นเชิด
+การสืบพันธุ์
+
+
+จำกัดสิทธิ์
+กำลังเกษียณ
+เรียกคืน
+ซี่โครง
+
+
+ค่าลิขสิทธิ์
+ไส้กรอก
+
+เหนียว
+เหล็กไน
+อย่างเพียงพอ
+
+
+เครื่องหมายถูก
+ติดตามแล้ว
+ทรัสต์
+บทช่วยสอน
+ที่ยี่สิบ
+ไม่พึงพอใจ
+
+
+ช่องระบายอากาศ
+บริเวณใกล้เคียง
+ร่อนเร่
+
+ความอบอุ่น
+จุดอ่อน
+ไวน์
+เดินสาย
+
+
+
+ช่วยเหลือ
+ภูมิหลัง
+รอยกัด
+
+
+เพาะพันธุ์
+พระพุทธเจ้า
+จดหมายข่าว
+นายทุน
+
+ข้อผูกมัด
+เพื่อนร่วมทาง
+
+
+ร่วมมือ
+ประสานงานแล้ว
+คัดลอก
+ผู้ให้คำปรึกษา
+ยับยั้ง
+การเต้นรำ
+
+ถูกลิขิต
+เหินห่าง
+
+
+แจกจ่าย
+
+
+บังคับใช้แล้ว
+วัตถุระเบิด
+ฟาสซิสต์
+ขนนก
+อุปกรณ์ติดตั้ง
+
+อวบอิ่มกว่า
+การเสี่ยงโชค
+
+หลานๆ
+
+ไม่เป็นอันตราย
+การไต่สวน
+
+
+
+ฮังการี
+สุขอนามัย
+
+ถูกจำคุก
+ไม่สอดคล้อง
+อนุบาล
+
+การละเลย
+
+ผู้กระทำผิด
+การกดขี่
+รักชาติ
+ในภาพ
+พิทเชอร์
+สนามเด็กเล่น
+มีประชากร
+
+วางตำแหน่ง
+
+
+การคุมประพฤติ
+การฉายภาพ
+
+สูบแล้ว
+
+ตัวรับ
+การเรนเดอร์
+การแพร่พันธุ์
+
+กุ้ง
+ความคล้ายคลึง
+หนังสัตว์
+ลาดเขา
+สะกด
+โฆษก
+เปื้อน
+แผงลอย
+อดอยาก
+สายรัด
+อัตวิสัย
+
+
+
+แกว่ง
+
+สะเทือนขวัญ
+ล้านล้าน
+
+
+
+การจัดแนว
+
+
+
+
+บาลโคนี
+นายธนาคาร
+
+บัฟเฟอร์
+
+ร่วมมือกัน
+
+
+ถูกบุกรุก
+
+
+จักรวาล
+ผลึก
+
+
+จากไป
+
+
+ดิสโก้
+
+ลิ้นชัก
+
+ทางนิเวศวิทยา
+
+
+ได้รับการยกเว้น
+
+ภาวะเจริญพันธุ์
+ค่าปรับ
+
+โฟม
+
+สำคัญที่สุด
+เรือนกระจก
+
+ลำดับชั้น
+อุดมคติ
+อัตลักษณ์
+
+
+หยก
+โดยร่วมกัน
+
+น้ำหนักเบา
+ลดระดับ
+หลอมละลาย
+เมแทบอลิซึม
+ถูกละเลย
+เจรจาแล้ว
+กำลังเจรจา
+
+จุดต่อ
+รอยบาก
+โอเมก้า
+
+จับคู่
+ของพ่อแม่
+การล้อเลียน
+การพักโทษ
+
+ภาพหลอน
+แบบอย่าง
+
+งานพรอม
+
+งูหลาม
+
+
+แสดงผล
+ผู้ตอบแบบสอบถาม
+เก็บรักษา
+กะลาสี
+
+สไลด์
+
+การแยก
+เสื้อสเวตเตอร์
+ผู้เช่าบ้าน
+
+ถูกทรมาน
+แรงฉุด
+รถแทรกเตอร์
+ปลาเทราต์
+
+ไม่ต้องการ
+การอัปเกรด
+
+
+หนอน
+อุดมสมบูรณ์
+ชาวแอฟริกัน
+พีชคณิต
+เสาอากาศ
+เป็นผลมาจาก
+ออดิชั่น
+นายธนาคารหลายคน
+
+การสร้างแบรนด์
+
+พระคาร์ดินัลหลายองค์
+
+คุยเล่น
+
+
+กรรมาธิการ
+
+เชิงเปรียบเทียบ
+เติมเต็ม
+พิชิต
+การพิชิต
+เป็นข้อพิพาท
+ความต่อเนื่อง
+คลาน
+น่าเชื่อถือ
+ลึกที่สุด
+ข้อบกพร่องต่างๆ
+ถูกพรรณนาไว้
+
+
+ไดโนเสาร์
+ถึงคราวล่มจม
+การระบายน้ำ
+
+กำลังวิวัฒน์
+
+ความเป็นธรรม
+อาชญากรรมร้ายแรง
+
+หินเหล็กไฟ
+ลายดอกไม้
+บรรลุแล้ว
+
+
+ความกล้า
+เส้นผม
+
+
+ทางอุดมการณ์
+ผู้ดำรงตำแหน่ง
+คนใน
+ไม่พอ
+
+เยลลี่
+การลักพาตัว
+
+
+เลีย
+
+เกี่ยวกับดวงจันทร์
+ของมารดา
+ยารักษาโรค
+บันทึกความทรงจำ
+การปรับเปลี่ยน
+รา
+ตอกตะปู
+
+
+ผู้สังเกตการณ์หลายคน
+การเกิดขึ้น
+ลูกหลาน
+แพ็กเก็ต
+
+
+
+ลูกพีช
+ถูกโน้มน้าว
+โครงเรื่อง
+โปโล
+
+ประกาศแล้ว
+การห้าม
+พร็อพ
+กำลังจดจำ
+
+ทะเบียน
+บรรเทา
+อย่างน่าทึ่ง
+
+
+แซนด์วิชหลายชิ้น
+
+หน่วยสอดแนม
+พระคัมภีร์
+
+สัมมนา
+
+ความเรียบง่าย
+แม้แต่น้อย
+
+ตัวอย่างชิ้นงาน
+สเตอริโอ
+อาหารเสริม
+ซิมโฟนี
+ตำราเรียน
+ทางเทววิทยา
+
+นอกเครื่องแบบ
+พืชพรรณ
+เส้นเลือดดำ
+กำมะหยี่
+
+
+ต้อนรับอย่างอบอุ่น
+วาฬ
+ซอมบี้
+นักบัญชี
+การรับเข้าเรียน
+น่าขบขัน
+คาน
+ดูเถิด
+ถูกหักหลัง
+ลำเอียง
+มหาเศรษฐีพันล้าน
+
+เลี่ยงผ่าน
+การยกเลิก
+
+ตัวเร่งปฏิกิริยา
+ต้นซีดาร์
+
+ความเข้มข้น
+สรุปว่า
+
+ศพ
+ของตกแต่ง
+กำลังสาธิต
+
+ลูกเต๋า
+ประกาศนียบัตร
+
+ออกจากโรงพยาบาล
+
+
+ดัชเชส
+
+
+เกินแล้ว
+
+การสูญพันธุ์
+
+ฟอยล์
+รูปแบบไฟล์
+ธรณีวิทยา
+กำลังจะจบการศึกษา
+
+ดุจสวรรค์
+
+
+
+ม่านตา
+
+
+กำลังล็อก
+การตัดไม้
+
+
+
+
+ทางประสาท
+
+ที่สิบเก้า
+ไนโตรเจน
+บรรทัดฐาน
+
+โอ้โห
+บัญชีเงินเดือน
+
+ทางการถ่ายภาพ
+หยิบมือ
+ขัดเงา
+
+
+อย่างมืออาชีพ
+กำลังประท้วง
+
+
+รีบาวด์
+
+ข้อจำกัดเฉพาะ
+กลับมาดำเนินต่อ
+
+แผลเป็น
+
+
+
+ประกายไฟ
+เชิงพื้นที่
+สเตนเลส
+ตามกฎหมาย
+ดวงดาว
+ลายทาง
+ถูกเรียกตัว
+ดาบหลายเล่ม
+น้ำเชื่อม
+การเข้าสกัด
+เคาะเบาๆ
+คำสอน
+อย่างแน่นหนา
+โทนเสียง
+การปลูกถ่าย
+
+
+ปลดล็อกแล้ว
+อย่างผิดปกติ
+
+
+หลอดเลือด
+
+วีไอพี
+นิมิต
+
+อุ่นขึ้น
+งานแต่งงาน
+ตะโกนใส่
+
+โฆษณาแล้ว
+
+เรือโนอาห์
+
+ถูกทำร้าย
+อะตอม
+แนบ
+กำลังรอคอย
+
+เดือด
+กำลังยืม
+คนจรจัด
+คนขายเนื้อ
+ถูกที่สุด
+
+
+การปฏิสนธิ
+คู่เทียบ
+สัญญาณบอก
+โฉนด
+ทางวินัย
+ฝันถึง
+คุณสมบัติที่เข้าเกณฑ์
+โอบรับ
+ตราขึ้น
+
+เกณฑ์ทหาร
+คิ้ว
+มีขอบเขต
+เรือธง
+นิติเวช
+ที่จะมาถึง
+แกลลอน
+
+กลูโคส
+ชุดราตรี
+
+
+ปรับปรุงให้ดีขึ้น
+
+
+ภายในองค์กร
+ด้านข้าง
+
+
+หินปูน
+เรือโดยสาร
+วิชาเอก
+เดินขบวน
+กำลังแต่งงาน
+คณิต
+
+กำลังกล่าวถึง
+
+
+
+ถูกเฝ้าติดตาม
+ปูนก่อ
+ตำนาน
+เสียงรบกวน
+
+กำลังสังเกต
+เลือกที่จะ
+
+น้ำหอม
+กำลังขว้าง
+
+เบี้ยประกัน
+เกียรติภูมิ
+
+พีระมิด
+ตระหนักว่า
+ความเกี่ยวข้อง
+จากระยะไกล
+รีสอร์ต
+
+
+
+การสุ่มตัวอย่าง
+ผู้ตั้งถิ่นฐาน
+
+
+ยานอวกาศ
+ข้อกำหนดเฉพาะ
+
+
+โรคหลอดเลือดสมอง
+ความสำเร็จหลายครั้ง
+ฤดูร้อนหลายปี
+วันอาทิตย์
+กำลังจัดหา
+กล้องโทรทรรศน์
+มักจะ
+ถูกยุติ
+สิ่งทอ
+ความหนา
+
+โยนแล้ว
+ไม่แน่ใจ
+ขึ้นด้านบน
+
+การประเมินมูลค่า
+สัตวแพทย์
+ชาวบ้าน
+ละเมิด
+โบกมือ
+กำลังกล่าวหา
+
+การจัดสรร
+ทวีปอเมริกา
+
+
+อย่างเหมาะสม
+การจับกุม
+กำลังประเมิน
+
+
+สัมภาระ
+สัญญาณไฟ
+
+ค่าหัว
+นักมวย
+การบรรยายสรุป
+
+
+เซรามิก
+ซีเรียล
+ถูกไล่ล่า
+
+
+โคล่า
+โคม่า
+อย่างสบาย
+
+ข้อพิจารณา
+
+
+
+ข้อมูลประจำตัว
+หายป่วย
+สืบเชื้อสาย
+การหายตัวไป
+
+กำลังตาก
+
+
+เท่ากับ
+อีโรติก
+
+
+แลกเปลี่ยนแล้ว
+
+
+
+โฟลเดอร์
+คลื่นความถี่
+กรูฟ
+รั้วต้นไม้
+รักร่วมเพศ
+
+
+ถูกใส่เข้าไป
+
+ถูกรุกราน
+
+โจ๊กเกอร์
+
+บรรทุกเต็ม
+แขนขา
+พยักหน้า
+สมุดโน้ต
+น้ำหนักเกิน
+จานสี
+ปรากฏการณ์ต่างๆ
+ปอดบวม
+
+เลื่อนออกไป
+มีฤทธิ์แรง
+
+สัตว์นักล่า
+โรคจิต
+แกะตัวผู้
+
+การปรับปรุงใหม่
+บาทหลวง
+
+สนิม
+การพิจารณาอย่างละเอียด
+อาการชัก
+เซรั่ม
+เอกพจน์
+เล่นสเก็ต
+
+
+พ่อพันธุ์
+
+จมลง
+มื้อค่ำ
+
+ทั่วระบบ
+จังหวะดนตรี
+ของสิ่งนั้น
+กำลังโอนย้าย
+ไม่เปลี่ยนแปลง
+เข้าใจได้
+ตั้งตรง
+การลุกฮือ
+หลงตัวเอง
+
+ไวโอลิน
+คุ้มค่าแก่การ
+การบินและอวกาศ
+
+แอนะล็อก
+เชิงวิเคราะห์
+คาดการณ์
+ตู้เกม
+
+แสงเหนือ
+
+
+ล้มละลาย
+สว่างขึ้น
+พิธีการ
+พริก
+ชัดเจนขึ้น
+ขดลวด
+
+
+
+
+การโต้แย้ง
+กำลังแปลง
+
+งานฝีมือ
+ปฏิเสธว่า
+ภาวะกลืนไม่เข้าคายไม่ออก
+
+ความอัปยศ
+กำลังจ้าง
+
+กำลังหลบหนี
+เชื้อชาติ
+ในที่สุดที่จะเกิด
+ทำได้ดีเยี่ยม
+กำลังออกกำลังกาย
+ประการแรก
+
+
+แก๊งอันธพาล
+ก๊าซ
+สกุล
+
+
+
+ทักทาย
+สายยาง
+
+กำลังบังคับใช้
+การอักเสบ
+
+โคมไฟ
+มายาวนาน
+
+อุปมา
+เศรษฐี
+
+ความลึกลับ
+ฝันร้าย
+
+ค่าว่าง
+
+
+สนธิสัญญา
+
+หวาดระแวง
+
+ผู้อุปถัมภ์
+ป๊อปคอร์น
+การวางตำแหน่ง
+กำลังอนุรักษ์
+พร็อกซี
+เชิงปริมาณ
+ได้คืนมา
+กำลังเตือนความจำ
+คล้ายกับ
+ย้อนยุค
+
+
+คั่ว
+
+
+
+การศึกษาในโรงเรียน
+ศาลเจ้า
+พลซุ่มยิง
+
+ความโศกเศร้า
+สี่เหลี่ยมจัตุรัส
+
+
+การเลิกจ้าง
+ต้นขา
+เจริญงอกงาม
+
+รับดำเนินการ
+ไม่ได้รับค่าจ้าง
+ไม่ประสบความสำเร็จ
+เสื้อกั๊ก
+เถาวัลย์
+กำลังละเมิด
+ไวรัส
+เตือนว่า
+
+เยน
+
+
+ทางเดินระหว่างที่นั่ง
+ผู้ทรงฤทธานุภาพ
+อะมิโน
+
+
+อนุญาโตตุลาการ
+
+สิ่งประดิษฐ์โบราณ
+
+การตื่นรู้
+
+ทวิภาคี
+เหล็กดัดฟัน
+
+คำบรรยายภาพ
+จับภาพ
+
+คอเลสเตอรอล
+มีระดับ
+การคลิก
+ปกปิด
+
+
+ประกอบขึ้นเป็น
+ผู้มีส่วนร่วม
+
+
+การไล่ออก
+
+
+
+มีข้อบกพร่อง
+ปลอมแปลง
+นายพล
+
+
+จาระบี
+ชาวกรีก
+เดา
+
+สรวงสวรรค์
+
+รักร่วมเพศชาย
+ไฮดรอลิก
+
+ไร้ความสามารถ
+ทำให้เกิดการอักเสบ
+ความวิกลจริต
+
+
+
+รถจี๊ป
+ปม
+
+ภูมิทัศน์
+อาจารย์
+
+จิ๋ว
+พระสงฆ์
+คติพจน์
+
+
+สัญชาติ
+ชาวพื้นเมือง
+ด้านอาชีพ
+การเริ่มมีอาการ
+
+
+การข่มเหง
+
+นักปรัชญา
+ถูกถ่ายภาพ
+
+พิกเซล
+ไร่
+ในปัจจุบัน
+อุปกรณ์ประกอบฉาก
+ร้อยแก้ว
+การค้าประเวณี
+อ้างคำพูด
+กัมมันตภาพรังสี
+
+มีดโกน
+
+การคืนดี
+
+
+ได้กลับมาพบกัน
+โยก
+
+
+
+การสแกน
+
+การหล่อหลอม
+สโลแกน
+ตัวอย่างหนึ่ง
+การสนับสนุนทางการเงิน
+
+บังคับทิศทาง
+
+
+แว่นกันแดด
+สิ่งยั่วยุ
+
+กระเบื้อง
+
+
+ผู้ฝึกสอน
+คำแปล
+
+เต่า
+ไม่มีอาวุธ
+ภาระงาน
+ยังไม่เสร็จ
+ไม่ดีต่อสุขภาพ
+
+ไม่เป็นที่นิยม
+
+คำกริยา
+ผันผวน
+
+
+ผิดปกติ
+
+กล่าวหา
+
+
+
+
+จุดยอด
+เครื่องใช้ไฟฟ้า
+ถูกห้าม
+บิงโก
+หม้อต้ม
+ลูกวัว
+การเคลือบ
+ผู้วิจารณ์
+การรวมกิจการ
+
+คำพิพากษาว่าผิด
+ขบวนรถ
+จุกก๊อก
+
+
+
+ความพ่ายแพ้
+แนวป้องกัน
+รองผู้ว่าการ
+
+เครื่องตรวจจับ
+สรุปย่อ
+
+ข้อเสียเปรียบ
+ลง
+
+ออกแบบทางวิศวกรรม
+
+แรงเสียดทาน
+
+ฟังก์
+ความยิ่งใหญ่
+ย่าง
+นำทาง
+
+
+รายชั่วโมง
+
+
+โดยอ้อม
+การเหนี่ยวนำ
+อินฟราเรด
+
+ความไม่มั่นคง
+กำลังติดตั้ง
+
+การจำกัด
+ทางภาษาศาสตร์
+ผู้ฟัง
+
+ก้อน
+
+ส่วนเพิ่ม
+ความเป็นชาย
+หลักชัย
+แก้วมัก
+
+เห็ด
+เซลล์ประสาท
+สารอาหาร
+หอดูดาว
+ช่องเปิด
+คนเดินถนน
+ฝัก
+
+
+ถูกตั้งโปรแกรม
+การคาดการณ์
+คำทำนาย
+อย่างภาคภูมิใจ
+การสร้างใหม่
+เครื่องบันทึก
+เกิดซ้ำ
+การผ่อนคลาย
+คล้ายคลึง
+น่านับถือ
+ให้ความเคารพ
+รวยกว่า
+
+
+แล่นเรือ
+
+
+
+ปิดลง
+
+หย่อน
+
+ชะลอตัว
+ที่เกิดขึ้นเอง
+แสดงนำ
+
+สติกเกอร์
+เตา
+ผลงานที่ส่ง
+แม่แบบ
+ทฤษฎีบท
+แผ่นกระเบื้อง
+
+ผืน
+สนธิสัญญาต่างๆ
+ทริบูน
+กำลังเข้ารับ
+โดยไม่คาดคิด
+
+
+
+อย่างบ้าคลั่ง
+คดเคี้ยว
+
+สะสม
+คล้าย
+ตัวอักษร
+ประกาศต่างๆ
+แต่งตั้ง
+เส้นฐาน
+
+
+บิกินี
+ไบเซ็กชวล
+
+สร้อยข้อมือ
+แคปซูล
+เชลย
+พงศาวดาร
+อบเชย
+เข้าใจถ่องแท้
+ภาคบังคับ
+ฝ่ายสมาพันธรัฐ
+ปนเปื้อน
+การปนเปื้อน
+
+การรับมือ
+คู่เทียบเคียง
+ลัทธิความเชื่อ
+
+เปลือกขนมปัง
+เครื่องตัด
+
+ปรับใช้
+ด้านอาหาร
+
+
+กำลังประเมินผล
+ถูกขับไล่
+ครีบ
+ถูกปรับ
+การพับ
+
+แกมมา
+
+จีโนม
+
+กรวด
+การตัดผม
+มีผม
+
+ที่ราบสูง
+
+ได้รับเกียรติ
+การกอด
+
+ว่างงาน
+คำฟ้อง
+ดูถูก
+ไม่สม่ำเสมอ
+ฉ่ำ
+เสื้อจัมเปอร์
+ผู้พิพากษาศาลสูงสุด
+รั่ว
+รยางค์
+สัตว์เลี้ยงลูกด้วยนม
+ด้วยตนเอง
+ไร้ความหมาย
+สหัสวรรษ
+
+
+อารมณ์แปรปรวน
+
+
+ผู้พยากรณ์
+การทับซ้อน
+ลูกค้าประจำ
+แอบมอง
+เพนตากอน
+เครื่องปั้นดินเผา
+
+การเล่นแผลงๆ
+ก่อนกำหนด
+จิตแพทย์
+ควอตซ์
+
+
+มติ
+ตอบสนองได้ดี
+รวยที่สุด
+เสียงคำราม
+การเน่าเปื่อย
+
+จมลงไป
+
+
+
+คราบ
+การกระตุ้น
+ติดค้าง
+ช่วง
+มีสไตล์
+ได้ชิม
+ช่างเทคนิค
+
+
+บันทึกการสนทนา
+
+สนามเพลาะ
+กางเกงขายาว
+
+ความถูกต้อง
+
+ทีมมหาวิทยาลัย
+การตรวจสอบยืนยัน
+คำปฏิญาณ
+ตีจนฟู
+หยวน
+เซน
+
+
+ผู้ช่วยคนสนิท
+ความจงรักภักดี
+
+
+คำสั่งห้าม
+ต่อสู้
+ลูกปัด
+
+บรอดแบนด์
+ถูกรังแก
+กันชน
+
+
+ชอล์ก
+รถไฟเหาะ
+ถูกเคลือบ
+เขตเลือกตั้ง
+
+
+มีค่าใช้จ่าย
+สมาชิกสภา
+นักปั่นจักรยาน
+ถูกลิดรอน
+นักการทูต
+สาขาวิชา
+คนโต
+
+
+การอพยพครั้งใหญ่
+
+ฝุ่นกัมมันตรังสี
+
+กำลังหาคำตอบ
+ได้รับเงินทุน
+
+การประมง
+ใบปลิว
+นักฟุตบอล
+เสียงฝีเท้า
+การป่าไม้
+สลัม
+
+ทำอะไรไม่ได้
+ซีกโลก
+
+
+ความไม่สะดวก
+การรวมเข้า
+ถูกฉีด
+ทำประกันแล้ว
+
+
+
+รุกราน
+การชลประทาน
+การสังหาร
+สุดท้ายนี้
+
+ลิปสติก
+บงการ
+
+ผู้เยาว์
+
+
+
+
+มัสตาร์ด
+ในทางลบ
+
+ข้อคัดค้าน
+บุคลิก
+แผ่นป้าย
+เป็นบทกวี
+เทศนา
+การเทศน์
+
+
+ความบริสุทธิ์
+สัจนิยม
+
+
+การจัดตารางเวลา
+ทัพพี
+สก๊อตช์
+
+การเย็บผ้า
+หินดินดาน
+หน้าแข้ง
+เหตุยิงกัน
+ทำให้ง่ายขึ้น
+ลื่นไถล
+ซอล
+
+
+ฝูงบิน
+กระรอก
+สติกเกอร์หลายแผ่น
+ตราบาป
+เสริมความแข็งแกร่ง
+ทาโก้
+การเข้าครอบครอง
+ดักฟัง
+นิ้วโป้ง
+ไททัน
+
+คนทรยศ
+กองร้อย
+
+ประเมินต่ำไป
+
+วอลเปเปอร์
+วัตต์
+มีน้ำหนัก
+ผู้ติดยา
+ทางโบราณคดี
+
+
+การอาบน้ำ
+การงอ
+การทรยศ
+
+
+
+พันธุ์
+หัวใจและหลอดเลือด
+เก๋
+
+
+
+กลุ่มบริษัท
+
+การคัดลอก
+พนักงานส่งของ
+เต้นรำ
+
+
+ข้อบกพร่องหนึ่ง
+
+การแสดงผล
+จมน้ำตาย
+มือกลอง
+
+
+เกินจริง
+การกีดกัน
+
+ถูกเอาเปรียบ
+
+
+ชาวฟิลิปปินส์
+
+
+จิน
+
+
+คำทักทาย
+ชาวฮาวาย
+
+การจุดระเบิด
+บกพร่อง
+
+เชิงสืบสวน
+อัญมณีเม็ดหนึ่ง
+
+
+นำทางไป
+
+การเข้าถึงชุมชน
+มองเห็นวิว
+
+ข้อความตอน
+
+เส้นรอบวง
+ปลาไพค์
+นักเทศน์
+นำหน้า
+
+
+เยื่อ
+
+ค่าไถ่
+ทหารใหม่
+การซ้อม
+
+
+เสียงกริ่ง
+ผ้าพันคอ
+ทัศนียภาพ
+การคัดเลือก
+ทางประสาทสัมผัส
+
+ทางเท้า
+ขี้สงสัย
+ง่วงนอน
+อย่างราบรื่น
+ขับเร็ว
+อาหารหลัก
+ภาพเหมารวม
+
+
+การปราบปราม
+ซูชิ
+ระงับ
+อาการบวม
+
+ศัพท์เฉพาะ
+ทางละคร
+ตัวจับเวลา
+
+
+จำนวนผู้มาใช้สิทธิ
+การผูก
+เป็นเอกฉันท์
+เร่งเร้า
+การตรวจสอบความถูกต้อง
+
+ทางสายตา
+
+ถ่วงน้ำหนัก
+การเคลื่อนไหวทางสังคม
+
+
+อนิจจา
+ร้านเบเกอรี่
+ค่ายทหาร
+ห้องน้ำหลายห้อง
+
+ผู้ศรัทธา
+ได้รับประโยชน์
+
+แบกรับ
+
+บังเกอร์
+คาเฟอีน
+จำกัดเพดาน
+วุ่นวาย
+ที่ชาร์จ
+
+
+ผู้บรรยายกีฬา
+ในเชิงพาณิชย์
+
+
+ผู้มีส่วนร่วมหลายคน
+เครื่องสำอางต่างๆ
+รอยบุบ
+ออกเดินทาง
+
+
+
+หายวับ
+ทำให้ผิดหวัง
+นกพิราบ
+การทิ้ง
+
+
+ไฟเบอร์
+
+จุดโฟกัส
+
+น่าหวาดกลัว
+งานกาล่า
+การทำสวน
+กองทหารรักษาการณ์
+เฟือง
+
+ด้วยความยินดี
+ค่าความนิยม
+
+ค่อยเป็นค่อยไป
+ของชำ
+
+จังหวะการเต้นของหัวใจ
+
+
+
+
+ครั้งแรก
+ฉนวน
+นักศึกษาฝึกงาน
+ไร้ความรับผิดชอบ
+วางไข่
+ผู้ให้กู้
+
+
+มุ่งร้าย
+ที่นอน
+
+
+
+ไฝ
+
+ระบอบกษัตริย์
+มีกล้ามเนื้อ
+ความเป็นกลาง
+
+การแบ่งส่วน
+
+
+สวดมนต์
+
+เสนอให้
+ที่เป็นกรรมสิทธิ์
+ต่อมลูกหมาก
+การชก
+
+การบ่นยาว
+ผื่น
+ความเป็นจริง
+นึกถึง
+
+ถูกอ้างถึง
+ภาพสะท้อน
+ปฏิเสธการรับ
+แบบจำลอง
+
+
+สุก
+
+ถูกสังเวย
+
+ผู้กอบกู้
+มีทิวทัศน์สวยงาม
+จิบ
+ตบ
+หอยทาก
+ปั่น
+ในทางสถิติ
+กระตุ้นให้
+สำรวจแล้ว
+อ่อนไหวต่อ
+ต้นขาทั้งสอง
+
+ห้องส้วม
+แปลว่า
+นักแปล
+ส่งสัญญาณ
+ถ้วยรางวัล
+การปรับเสียง
+
+
+เร่ร่อน
+ยีสต์
+สิว
+ลงโฆษณา
+
+
+มือสังหาร
+มอบหมาย
+
+ผู้ศรัทธาทั้งหลาย
+โรงเบียร์
+หลอดไฟ
+กระดาษแข็ง
+อย่างไม่เป็นทางการ
+ได้รับใบอนุญาต
+เคี้ยว
+
+หน้าผา
+หลักประกัน
+ความแออัด
+
+เจ้าหนี้
+
+
+การผสมข้ามสาย
+เสียงกรุบ
+
+การส่งของ
+
+
+
+อาหารลดน้ำหนัก
+
+
+เหรียญสิบเซ็นต์
+เลวร้าย
+ความไม่เห็นด้วย
+สาวก
+ไม่ใส่ใจ
+ผู้จัดจำหน่าย
+ลงเขา
+การร่าง
+
+เมาเหล้า
+
+ลบทิ้ง
+ถูกอพยพ
+สูญพันธุ์
+ห้ามปราม
+ได้รับการให้อภัย
+ช่องแช่แข็ง
+
+ทักทายแล้ว
+กระต่ายป่า
+ในที่นี้
+กิตติมศักดิ์
+
+ไม่ได้ผล
+โต้ตอบ
+ถัก
+
+แมนๆ
+การคลอดบุตร
+ความหมายต่างๆ
+การประพฤติมิชอบ
+ตอนเช้า
+
+เนิร์ด
+ผู้ได้รับการเสนอชื่อ
+
+ความแปลกใหม่
+การมองโลกในแง่ดี
+การปรับให้เหมาะสม
+ออกไซด์
+สีทา
+
+พริกหยวก
+อุปกรณ์ต่อพ่วง
+ปักหมุด
+ไพนต์
+
+
+ความชุก
+
+ออกเสียง
+
+
+
+
+
+ชำระคืน
+
+บลัชออน
+ข่าวลือหลายเรื่อง
+อิ่มตัว
+
+ได้รับการคัดกรอง
+โกน
+
+ผลักไส
+
+ทุบแตก
+ภาพถ่ายด่วน
+
+ซอฟต์บอล
+
+
+รายการพิเศษ
+ผู้ชมการแข่งขัน
+แรงกระตุ้นใจ
+สะดุด
+ความโง่เขลา
+กดข่ม
+
+จับต้องได้
+ตำราเรียนหลายเล่ม
+แกร่งขึ้น
+
+
+ผ้าคลุมหน้า
+อเนกประสงค์
+แต่งงานกัน
+
+มานุษยวิทยา
+หลอดเลือดแดง
+ไม้ไผ่
+ใบโหระพา
+เหล้า
+ส่งเสียงหึ่ง
+ขนาดลำกล้อง
+โทรศัพท์มือถือ
+คอร์ด
+สัมปทาน
+การทำสัญญา
+พ่อครัว
+ลานบ้าน
+ตราประจำตระกูล
+สวมมงกุฎ
+
+
+เอาชนะ
+อนุพันธ์
+ความรู้สึกไม่สบาย
+
+ทางรถเข้าบ้าน
+
+การยกเว้น
+
+
+
+น่าเกรงขาม
+ตกแต่งพร้อม
+ฟู
+แบบโกธิก
+กราฟฟิตี
+ระเบิดมือ
+
+หมู่บ้านเล็ก
+ที่ราบสูงหลายแห่ง
+
+
+อย่างมหาศาล
+ความหน้าไหว้หลังหลอก
+
+
+
+ไร้สมรรถภาพ
+โดยไม่มีกำหนด
+เสื้อทีม
+ญาติพี่น้อง
+สมาชิกสภานิติบัญญัติ
+กุ้งมังกร
+เข้าสู่ระบบแล้ว
+
+มาลาเรีย
+
+
+สวมหน้ากาก
+เขาวงกต
+อาราม
+
+การกลายพันธุ์
+อย่างหวุดหวิด
+ความประมาทเลินเล่อ
+ศูนย์กลางเชื่อมโยง
+
+ไนท์คลับ
+เชิงตัวเลข
+ความผิดทางอาญา
+
+แพนด้า
+เสือดำ
+ถั่วลันเตา
+
+ก่อนฤดูกาล
+
+รีเฟรช
+การสั่นพ้อง
+
+การกู้ซาก
+ซามูไร
+การเสียดสี
+อาหารทะเล
+
+การส่งสัญญาณ
+
+สปาเกตตี
+
+การสอดแนม
+การจัดฉาก
+
+
+แกว่งไกว
+การชิม
+ยั่วยวนใจ
+
+แรงบิด
+
+ตัวอย่างภาพยนตร์
+การเปลี่ยนแปลงรูปโฉม
+ขัดรัฐธรรมนูญ
+บ่อนทำลาย
+ได้รับการรักษา
+ตำแหน่งว่าง
+
+
+อาชีวศึกษา
+ทนทานต่อ
+ป่าละเมาะ
+สังกะสี
+เคยชิน
+
+อย่างน่าอัศจรรย์
+
+
+ประกอบ
+
+
+การต่อรอง
+ไม้บาตอง
+จุดเริ่มต้นหลายครั้ง
+
+การเลิกรา
+บริการจัดเลี้ยง
+ที่ชาร์จแบต
+
+บันทึกเหตุการณ์
+ชิ้นใหญ่
+
+โกโก้
+ช่องเก็บของ
+บทประพันธ์
+ถูกปรับสภาพ
+ผู้เข้าแข่งขัน
+คลังข้อมูล
+
+อ่าวเล็ก
+อบอุ่นสบาย
+ในทางวัฒนธรรม
+กระแสน้ำ
+ภาวะขาดแคลน
+
+ฝากไว้
+ตราสารอนุพันธ์
+ร้างผู้คน
+ไม่ให้เกียรติ
+ความหวาดหวั่น
+
+ผู้มีสิทธิออกเสียง
+การเพิ่มประสิทธิภาพ
+ได้รับความบันเทิง
+การกัดเซาะ
+สำรวจตรวจค้น
+งานเอ็กซ์โป
+
+เส้นใยหลายชนิด
+
+
+การจีบ
+แกลลอนหลายแกลลอน
+
+ทำด้วยมือ
+อันตรายต่างๆ
+
+อุบัติการณ์
+
+ลูกแมว
+ผู้ให้กู้ยืม
+คันโยก
+วางตลาด
+ระยะทางที่วิ่ง
+เทศบาลต่างๆ
+มนุษย์กลายพันธุ์
+การกลายพันธุ์ครั้งหนึ่ง
+เทพปกรณัม
+นีออน
+
+
+แม่ชี
+ด้านโภชนาการ
+เส้นทางต่างๆ
+แป้นเหยียบ
+ศัตรูพืช
+เสาหลัก
+การขว้างลูก
+
+ให้คำมั่น
+พอลิเมอร์
+
+
+การคุ้มครอง
+
+การกักกันโรค
+คำค้นหา
+
+แก่งน้ำ
+มีปฏิกิริยา
+ความยับยั้งชั่งใจ
+
+คงไว้
+
+
+พนักงานขาย
+
+
+ท่อระบายน้ำ
+สินค้าที่จัดส่ง
+ตบเสียงดัง
+
+ไว้ชีวิต
+
+การสะกดรอยตาม
+ได้มาตรฐาน
+ฝีเข็ม
+ซับสเตรต
+สุลต่าน
+อำนาจสูงสุด
+
+บวมขึ้น
+
+ขอบคุณแล้ว
+ในทางทฤษฎี
+ความกระหาย
+ช่วงเปลี่ยนผ่าน
+ปลาทูน่า
+ไม่ได้ใช้
+
+จุดยืน
+น้ำส้มสายชู
+
+
+วิกผม
+
+คณะที่ปรึกษา
+
+ความเกี่ยวข้องทางองค์กร
+อย่างก้าวร้าว
+
+นิรโทษกรรม
+ขอโทษแล้ว
+
+ดาราศาสตร์
+บนยอด
+ห้องใต้หลังคา
+ดึงดูดใจ
+รอคอย
+
+
+ศาสนาพุทธ
+
+แคช
+
+การเคี้ยว
+
+สบายตัว
+สหาย
+ยอมรับความพ่ายแพ้
+คอนโด
+ขัดแย้งกัน
+ปรึกษาแล้ว
+วิพากษ์วิจารณ์
+คดโกง
+ลดลงเรื่อยๆ
+ติ๊ง
+เลิกผลิต
+การไม่ให้เกียรติ
+บิดเบือน
+นักดำน้ำ
+แบ่งแยก
+ยอดดาวน์โหลด
+รุนแรงมาก
+กินได้
+รับรองสนับสนุน
+การปรับปรุงเพิ่มเติม
+
+แฟกซ์
+นักดับเพลิง
+ดีด
+ฟังกี้
+
+โอ้โฮ
+
+เหงือก
+เจ้าบ่าว
+มีการคุ้มกัน
+มือกีตาร์
+
+แฮช
+แสดงตัวอย่าง
+ไม่ใช้งาน
+ข้อมูลนำเข้า
+ตรวจสอบอย่างละเอียด
+การตรวจตรา
+
+
+
+ปมหลายปม
+ใบลอเรล
+
+ฝ่ายซ้าย
+ความชอบธรรม
+เนื้อร้อง
+ในทางศีลธรรม
+ดอกเห็ด
+
+ผู้จัดงาน
+ความขัดแย้งในตัวเอง
+อย่างสันติ
+เป็นระยะ
+
+โพเดียม
+พรรณนา
+ผู้ประกอบวิชาชีพ
+
+ลูกฮอกกี้
+
+พิจารณาใหม่
+
+ละเว้น
+
+สืบพันธุ์
+กำลังค้นคว้า
+
+เหล้ารัม
+ผู้ทำประตู
+
+
+
+
+ถั่วเหลือง
+
+สควอช
+ซ้อนกัน
+ทั่วทั้งรัฐ
+อยู่กับที่
+จัดแต่งทรง
+การแบ่งย่อย
+สืบทอดตำแหน่ง
+ยอมจำนน
+น้ำมันดิน
+ภาษีศุลกากร
+ทางเวลา
+ตัวติดตาม
+กังหัน
+ไม่พร้อมใช้งาน
+อย่างทั่วถึง
+
+
+บิดงอ
+วิสกี้
+
+มดลูก
+โยเกิร์ต
+
+ใช้ในทางที่ผิด
+แถบเทือกเขาแอลป์
+โดยรอบ
+ทางน้ำ
+
+ผู้ไม่เชื่อในพระเจ้า
+ยอดคงเหลือ
+แบนด์วิดท์
+บาร์บีคิว
+ล่วงหน้า
+ไบโพลาร์
+กระเพาะปัสสาวะ
+น็อต
+ถูกทิ้งระเบิด
+การหาเสียง
+บรรจุกระป๋อง
+
+กองคาราวาน
+สวดซ้ำๆ
+
+
+เชิงคำนวณ
+เชิงแนวคิด
+เจ๋งที่สุด
+
+อับชื้น
+
+เดบิต
+การรื้อถอน
+การลงรายละเอียด
+แยกความแตกต่าง
+ท้อแท้
+ค้นพบว่า
+ลา
+ปลายน้ำ
+ต่างหู
+
+ชนชั้นนำ
+เชิงประจักษ์
+ขยายใหญ่
+
+จินตนาการเพ้อฝัน
+ชำรุด
+
+ผู้สร้างภาพยนตร์
+
+
+เสรีภาพต่างๆ
+เตาเผา
+ความยุ่งยาก
+เกมเมอร์
+ความใจกว้าง
+กลูเตน
+เก็บเกี่ยว
+รุ่นเฮฟวี่เวท
+มีมนุษยธรรม
+มนุษยศาสตร์
+ทำให้ได้รับ
+กำลังสัมภาษณ์
+การเดินทางไกล
+ติดฉลาก
+ชอบด้วยกฎหมาย
+ผู้ร่างกฎหมาย
+ให้เช่าแล้ว
+อย่างหลวมๆ
+ดอกบัว
+
+ชั้นเนื้อโลก
+มาสคอต
+ทางเมแทบอลิซึม
+กองกลาง
+ผู้ใช้ความรุนแรง
+
+ปกอ่อน
+ปูทาง
+ศาลา
+
+นักปรัชญาหลายคน
+เสาหลายต้น
+ตัวชี้
+การรักษาความสงบ
+
+
+ถูกสันนิษฐาน
+
+การตอบสนอง
+สร้างขึ้นใหม่
+รูปสี่เหลี่ยมผืนผ้า
+หน่วยงานกำกับ
+
+การปรับโครงสร้าง
+เต็มไปด้วย
+การก่อวินาศกรรม
+ถูกคว่ำบาตร
+การประชดประชัน
+ผลสแกน
+ผู้แสวงหา
+การพิพากษา
+เหยียดเพศ
+การโกนหนวด
+การปิดระบบ
+ปิดกระแทก
+ความเครียดสะสม
+แซงหน้า
+ขนมหวาน
+การนับคะแนน
+เรียกว่า
+
+จับเวลาแล้ว
+กำลังเป็นกระแส
+พวกโทรล
+ซุก
+
+อย่างเป็นเอกฉันท์
+ไม่เคยแพ้
+ไม่คุ้นเคย
+
+
+ชั่วช้า
+อย่างรุนแรงมาก
+ลิ่ม
+อย่างชาญฉลาด
+
+
+ความชอบพอ
+โลหะผสม
+การแบ่งแยกสีผิว
+เกิดขึ้นจาก
+โรคข้ออักเสบ
+
+ฟ่อน
+บีเวอร์
+อวดอ้าง
+ผู้โทร
+ผู้บาดเจ็บ
+โพรง
+หนุ่ม
+
+ปลอบโยน
+ศาลยุติธรรม
+ข้อเหวี่ยง
+ให้ตายสิ
+ดาดฟ้าเรือ
+
+ที่แตกต่างกัน
+ส่งตัว
+การยุบ
+การรบกวน
+การเพิ่มเป็นสองเท่า
+โผล่ขึ้นมา
+คอกล้อม
+ผู้เผยแผ่พระวรสาร
+
+
+แสดงออกถึง
+
+ตามข้อเท็จจริง
+อย่างเท็จ
+ความอดอยาก
+
+นักสตรีนิยม
+รสชาติต่างๆ
+ฉ้อโกง
+ทางด่วน
+สดใหม่
+ราชกิจจานุเบกษา
+เกินร์
+คุณย่า
+
+การแสดงความเคารพ
+ความเป็นศัตรู
+เพลงสวด
+สมมุติ
+ให้ข้อมูล
+การละเมิดสิทธิ์
+การฝึกงาน
+บุกรุก
+น็อกเอาต์
+โคมไฟกระดาษ
+ผ้าลินิน
+จุดสังเกตการณ์
+แสงจันทร์
+กวางมูส
+ยุง
+โมเต็ล
+
+คำนาม
+นักเขียนนวนิยาย
+
+เป็นต้นไป
+การโค่นล้ม
+กระบวนทัศน์
+ผิวถนน
+วันเงินเดือนออก
+
+สรีรวิทยา
+นกพิราบบ้าน
+ที่ราบสูงกว้าง
+
+ที่ครอบครอง
+เขตตำรวจ
+พรีเมียร์ลีก
+
+การแพร่ขยาย
+ถูกดำเนินคดี
+
+พุดดิ้ง
+ปฏิรูปแล้ว
+
+
+การรำลึก
+ชวนให้นึกถึง
+ตัวแทนขาย
+ความขุ่นเคือง
+เรซิน
+
+แบบหมุน
+ขึ้นสนิม
+
+
+เครื่องจำลอง
+ลื่นไหล
+การลื่น
+
+การเรียงลำดับ
+การแสดงอันตระการตา
+ช่วงเวลาสั้นๆ
+คิดฆ่าตัวตาย
+รถเอสยูวี
+การประชุมวิชาการ
+แท็บ
+
+เร้าใจ
+
+วิถีโคจร
+ตัวกระตุ้น
+ไม่ทราบตัวตน
+ความไม่สงบ
+มองไม่เห็น
+
+เหนื่อยล้า
+พินัยกรรม
+แม่มด
+
+การกล่าวโทษ
+อะแดปเตอร์
+ปรับได้
+วัยผู้ใหญ่
+คณะผู้ให้คำปรึกษา
+สนับสนุนแล้ว
+
+อาการแพ้
+นักบินอวกาศ
+
+ผู้ดูแล
+ความแท้จริง
+หลังเวที
+ป้ายผ้า
+เกณฑ์มาตรฐาน
+เครื่องดื่มต่างๆ
+การกินจุบจิบ
+บิสกิต
+กลุ่มประเทศ
+การกระเด้ง
+เบอร์เบิน
+เบรกเกอร์
+
+การท่องเว็บ
+
+ตุ่ม
+แคลคูลัส
+
+
+วรรณะ
+
+ทางสมอง
+
+บทสวด
+เชิงภาพยนตร์
+จุดสุดยอด
+ห้องนักบิน
+
+ลำไส้ใหญ่
+กงสุล
+
+เพาะปลูก
+หยิก
 ]==])

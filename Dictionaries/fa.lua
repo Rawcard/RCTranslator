@@ -101,15 +101,15 @@ abacus از violent odds
 رها آزمون
 رها vehicle
 رها vehicle روشن poly
-
+رهاشده
 abandoned bloodwash جعبه کشتن اعتبار
-
+انحراف
 توانایی‌ها
 توانایی
 توانایی کنترلر
 
-
-
+وضو
+شست‌وشو
 aboard krom'gar wagon
 abolish زهر
 abom اعتبار
@@ -131,7 +131,7 @@ above سقف
 above آب
 above صفر
 
-
+غایب
 مطلق
 مطلق banger
 مطلق certitude
@@ -150,7 +150,7 @@ above صفر
 کاملا rinsed
 کاملا گیج
 کاملا stunning
-
+آمرزش
 
 جذب
 جذب anima
@@ -183,7 +183,7 @@ above صفر
 absorbed خون
 جذب
 جذب سپر
-
+مضحک
 abuse آن
 ژرف کیف
 ژرف clam
@@ -201,14 +201,14 @@ abuse آن
 ژرف ضربه
 ژرف پرتاب
 ژرف تبدیل
-
-
+شتاب دادن
+شتاب‌یافته
 
 accelerated آسمانی پارچه
 accelerated hardened magnificent پنهان
 
 
-
+شتاب
 
 
 accept آن
@@ -216,20 +216,20 @@ accept مأموریت
 accept صف
 
 
-
+پذیرفته‌شده
 accepted دعوت کن
 
 accepting روح شفادهنده
-
+دسترسی
 access کنترل console
+سازگاری با محیط
 
-
-
+طبق
 according به
 according به guide
 حساب
 حساب sharing
-
+دقت
 
 دقیق
 دقیق demonseye
@@ -248,7 +248,7 @@ aced آن
 acherus دروازه عروسک
 
 
-
+رسیدن به
 achieve فرار کن
 دستاورد
 دستاورد - مبارزه خشم با خشم
@@ -307,21 +307,21 @@ aching استخوان‌ها
 اسیدی ضربه
 اسیدی sweat
 اسیدی زخم
-
+بلوط دانه
 acorn رشد
 acorn پرتاب
-
+کسب‌شده
 acquiring هدف
 acrid طوفان
 
 across transborea کامل
-
+عمل کردن
 act اکنون
 act روشن من فراخواندن
 act تو age
 
 acting مانند یک clown
-
+اقدام
 
 
 actions داشتن consequences
@@ -392,20 +392,20 @@ actions داشتن consequences
 فعال تقویت
 فعال گفتگو
 فعال tile
-
-
-
+بازیگر
+بازیگر زن
+واقعی
 actual آسیب
 actual دی‌پی‌اس
 actual شفا
-
+در واقع
 
 
 
 actually نه بد
 
-
-
+طب سوزنی
+آگهی
 adam آزمایش
 
 
@@ -423,9 +423,9 @@ adamantite زره دستکش
 adamantite sharpening سنگ
 adamantite سلاح زنجیر
 
+وفق دادن
 
-
-
+تطبیقی
 adaptive تجهیزات
 adaptive محافظت
 adarrah حباب
@@ -459,12 +459,12 @@ adarrah's نفس
 افزودن احضار بصری
 افزودن به participating percentage
 addicted به این بازی
+اضافی
 
 
 
-
-
-
+افزونه‌ها
+نشانی
 address issue
 دشمنان
 دشمنان دارن میان
@@ -481,40 +481,40 @@ adept's اکسیر
 
 adjules chow زمان
 adjunct sha ظهور بصری
-
+تنظیم کردن
 
 adjust gears
 
 admiral's کلاه
-
-
+تحسین کردن
+اعتراف کردن
 
 adopt یک puppy
-
-
+دوست‌داشتنی
+ستایش‌شده
 adorned sceptre رئیس حرکت
 adornment از shells
-
+آدرنالین
 adrenaline بمب
 adrenaline یورش
-
-
+بزرگسال
+پیشروی
 advance به step 3
-
+پیشرفته
 advanced deepdive کلاه‌خود
 
 advanced هدف عروسک
 advanced هدف عروسک - رویداد 003
 advanced هدف عروسک غیرفعال
 advanced هدف عروسک ظهور اثر
-
-
-
+برتری
+مزایا
+ماجراجویی
 
 adventurer's یورش
+ماجراجو
 
-
-
+نصیحت
 advice prevention هاله
 ae طلسم
 
@@ -540,7 +540,7 @@ aeonaxx سقوط animation
 aeonaxx whelp آسیب reduction هاله
 aeonaxx whelp احضار
 aeosera کشتن اعتبار
-
+هوایی
 aerial یورش auto-load
 
 aerial جهش
@@ -550,23 +550,23 @@ aerialist's لگد
 
 aery روح اسیر
 aery روح اسیر اعتبار
-
+زیبایی‌شناسی
 aetha کشتن اعتبار
 aether انفجار
 aether سپر
 aether بینایی
-
-
-
+تا جایی که می‌دانم
+مثبت
+پسوند
 affixes این week
 
-
+استطاعت داشتن
 
 afk بررسی
 
 
-
-
+ترسیده
+آفریقا
 
 after یک thousand tries
 after همه
@@ -578,10 +578,10 @@ after کشیدن
 after تو
 after-بازار burners
 
+پس‌سوز
 
 
-
-
+بعدازظهر
 
 
 
@@ -593,7 +593,7 @@ against norm
 agamaggan's چابکی
 agamaggan's قدرت
 
-
+سن
 age از
 aged dalaran تیز wheel
 agent townsley اعتبار
@@ -601,7 +601,7 @@ aggra هدایت
 aggra انتقال
 
 aggresive جهش
-
+پرخاشگر
 
 aggressive زهر
 خشم
@@ -624,7 +624,7 @@ aggressive زهر
 خشم thrall
 خشم زباله
 
-
+چابک
 
 agile تمرکز
 agile ابتدایی diamond
@@ -640,7 +640,7 @@ agile سایهروح diamond
 چابکی viii
 
 agmar نامرئی
-
+پیش
 agogridon کشتن اعتبار
 agonizing زره
 agonizing شعله‌ها
@@ -651,20 +651,20 @@ agony و anima
 agony و torment
 agony از افتاده cultist
 
-
+توافق‌شده
 
 
 agro protectors هاله
 
-
-
+آه
+آها
 
 
 جلو
 جلو از his زمان
 جلو از curve
 جلو از تو زمان
-
+آخ
 
 ahn'kahet brazier اثر
 ahn'kahet brazier کشتن اعتبار
@@ -694,7 +694,7 @@ aicast stealing کارفروشگاه orders
 aicast احضار guiding mist
 aicast احضار داغ هوا balloon
 aicast احضار taoshi
-
+یاری
 aid از خاکی
 aid از frostwolf دوربین
 
@@ -703,7 +703,7 @@ aid از frostwolf دوربین
 نشانه برای
 نشانه از آهن dwarves
 نشانه به زخم
-
+ایمباتینگ
 aimed شلیک
 هوا
 هوا انفجار
@@ -732,13 +732,13 @@ aimed شلیک
 هوا vent
 هوا طلسم
 هوا-به-هوا rockets
-
+ایربی‌ان‌بی
 
 airborne سم
 airdrop یک priest
 
 airplane پوست
-
+فرودگاه
 airport پرچم neutral click
 airship توپ
 airship برخورد 1
@@ -755,7 +755,7 @@ airship انتقال
 airy روح
 aiyu بصری هاله
 ak آزمایش
-
+معروف به
 akali's مصونیت
 akali's آیین از annihilation
 akali's گیج کردن
@@ -773,9 +773,9 @@ al'chukla اعتبار
 al'chukla آذرخش توپ
 al'chukla آذرخش hand
 alabaster سپر
-
+چالاکی
 alacrity از elements
-
+زنگ هشدار
 alarm went خاموش
 
 albatross یورش
@@ -784,7 +784,7 @@ albino اژدها
 albino سواری crane
 albino مار
 
-
+آلبوم
 alcaz جزیره survey
 alcaz survey هاله
 alcaz survey اعتبار
@@ -824,11 +824,11 @@ alexstrasza's هدیه پرتو
 alexstrasza's هدیه بصری
 
 
-
+جلبک
 algalon رویداد پرتو
 algalon رویداد پرتو climax
 algar کشتن اعتبار
-
+الگوریتم
 alicite آویز
 align disk خشم
 alignment تکمیل
@@ -875,7 +875,7 @@ alive و چاه
 همه weekend
 همه2
 
-
+حساسیت‌ها
 
 
 
@@ -932,7 +932,7 @@ alliance بصری
 
 
 
-
+فریبنده
 alluring هاله
 
 alluring perfume افشانه
@@ -956,7 +956,7 @@ ally هوا dropoff کشتن اعتبار
 
 
 
-
+آلفا
 alpha پرتوها
 alpha fade بیرون
 
@@ -972,7 +972,7 @@ already آنجا
 
 also انجام
 
-
+کاراکتر فرعی
 alt حساب
 
 
@@ -1000,9 +1000,9 @@ altered cauldron سم
 altered شکل
 alternate قدرت increase
 
+به جای آن
 
-
-
+اگرچه
 
 همیشه
 همیشه اینجا
@@ -1019,11 +1019,11 @@ alysrazor آرایشی تخم xplosion
 alysrazor انرژی پر
 alysrazor فرار کن loop
 alysrazor شروع طلسم
-
+هستم
 am من مرده
 amakkar's kidney شلیک
 amakkar's pocket معجون
-
+ملغمه
 amani نبرد خرس
 
 amani قدرت
@@ -1090,35 +1090,35 @@ amberfly بت
 ambermill mage دگرگونی
 amberseed کشتن اعتبار
 amberstill دفاع اعتبار
-
+دوسوتوانی
 ambient جسد anchor ظهور
 ambient جسد عنکبوت ظهور
 
-
-
+بلندپرواز
+کمین
 ambush تمیز-بالا ناپدید شدن
 ambush رویداد فعال‌سازی
 ambush override هاله
 ambush مأموریت اعتبار
-
+غافلگیرشده
 ambushed توسط thisalee
 ambushed وضعیت
-
+آمریکا
 amethyst اضافه‌بار
 
 
 
 
-
+مهمات
 
 amnennar's غضب
+فراموشی
 
 
 
+مقدار
 
-
-
-
+تقویت‌کننده
 amplify آسیب
 amplify شعله‌ها
 amplify جادو
@@ -1134,8 +1134,8 @@ amplify جادو
 anachronos رؤیا initialize
 anachronos رؤیا موسیقی
 
-
-
+تحلیل کردن
+لعنت
 anatomical عروسک
 ancestor نامرئی
 ancestor بصری
@@ -1163,7 +1163,7 @@ anchor اینجا جدید
 
 anchor به skulls
 anchor بصری
-
+لنگرانداخته
 
 باستانی
 باستانی amber
@@ -1229,13 +1229,13 @@ anduin's شکسته پا
 
 anemone ماهی نگهبان
 anemone scent ابر
-
-
-
+بی‌حس‌کننده
+داروهای بی‌حسی
+فرشته
 angel از مرگ
 angelic دژ
 
-
+فرشتگان
 خشم
 خشم پرتو
 خشم اردوگاه کلید
@@ -1288,34 +1288,34 @@ animate استخوان‌ها
 
 animated ضربه
 animation لغو
-
+انیمه
 
 ankle گاز
 
 anklet با golden bells
 
 annihilate دیوها
+نابودشده
 
+نابودگر
 
-
-
-
+سالگرد
 
 announce akkokoz ظهور
 announce shoxtik ظهور
 announce وحشت ظهور
 
 announcer کنترل هاله
+آزردگی
+آزرده
+آزاردهنده
 
 
 
 
-
-
-
-
+ناهنجاری
 anomaly بصری
-
+یکی دیگر
 another یک
 
 anson's آیین
@@ -1326,10 +1326,10 @@ answer بله correct
 answer بله incorrect
 
 
-
-
+مورچه
+آنتاگونیست
 antechamber انتقال
-
+سرود
 anti جادو shell
 anti جادو منطقه
 anti-هوا توپ
@@ -1351,8 +1351,8 @@ anti-personnel توپ
 anti-pirate بمب
 anti-زهر
 
-
-
+آنتی‌بیوتیک
+انتظار
 anticipation از جنگ
 antimagic ضربان
 antlers از malorne
@@ -1368,8 +1368,8 @@ anuniaq's تور
 anveena انرژی تخلیه
 
 anvil click عروسک
-
-
+اضطراب
+مضطرب
 anxious یورش
 
 any دی‌پی‌اس
@@ -1381,7 +1381,7 @@ any skips اینجا
 
 any tips برای این رئیس
 any tips برای این سیاه‌چال
-
+کسی
 هرکسی
 هرکسی یک blacksmith
 هرکسی alive
@@ -1391,18 +1391,18 @@ any tips برای این سیاه‌چال
 هرکسی آزاد
 هرکسی online
 هرکسی آنجا
-
+هر چیزی
 anything می‌تواند happen
 anything جدید
 
+به هر حال
+
+به هر صورت
+هر جا
 
 
 
-
-
-
-
-
+حمله گسترده
 aoe سقف
 aoe آسیب
 aoe شفا
@@ -1416,8 +1416,8 @@ aoe احضار بازیکن دوربین horde
 aoe آزمایش
 aoe دشمنان
 
-
-
+آپارتمان
+بی‌تفاوتی
 apexis بلور infusion
 
 
@@ -1426,15 +1426,15 @@ apexis mob faction بررسی
 apexis احضار
 
 
-
+آخرالزمان
 
 
 apothecary's سوزان آب
 apothecary's زهر
 apparatus از khaz'goroth
-
+ظاهراً
 apparently آنها say
-
+اشباح
 
 
 appearance - horde جادوگر
@@ -1446,7 +1446,7 @@ apple سطل
 apple falls به زمین
 
 apples به oranges
-
+متقاضی
 اعمال
 اعمال anemone chemicals
 اعمال argent pony
@@ -1490,10 +1490,10 @@ apples به oranges
 applying lure
 
 
-
+قدردانی کردن
 appreciate آن
 appreciate دعوت کن
-
+دستگیرشده
 شاگرد
 شاگرد alchemist
 شاگرد archaeologist
@@ -1514,7 +1514,7 @@ appreciate دعوت کن
 شاگرد skinner
 شاگرد tailor
 شاگرد yufi
-
+نزدیک شدن
 
 
 
@@ -1780,7 +1780,7 @@ arcanum از vicious intellect
 arcanum از vicious قدرت
 
 archaeology جعبه
-
+فرشته مقرب
 archeology پاکسازی
 archeology distance - سرد
 archeology distance - داغ
@@ -1795,12 +1795,12 @@ archery هدف عروسک سواری vehicle
 archery هدف عروسک vehicle رکورد
 archimonde آتش
 archimonde's تاریکی
-
+بایگانی
 archivist's نماد
 
 archmage altaeric دگرگونی
 archmage vargoth's آیین
-
+طاق‌نما
 arcing انفجار
 arcing سوزاندن
 arcing انرژی
@@ -1922,13 +1922,13 @@ argent vanguard chapter من
 arguably بهتر
 arguably بهترین
 arguably بدترین
-
-
+بحث کردن
+استدلال
 argus سایه mage دگرگونی
 
 
 aria از بد luckydo
-
+برخاستن
 arlokk دگرگونی
 بازو
 بازو مرده آسیب kologarn
@@ -1939,13 +1939,13 @@ arlokk دگرگونی
 بازو جاروب
 بازو خودت
 
-
+آرماگدون
 armed و dangerous
 arming land مین
 arming بصری orange
 arming بصری قرمز
 arming بصری زرد
-
+آتش‌بس
 armoire دوربین
 armoire نامرئی
 زره
@@ -1963,7 +1963,7 @@ armoire نامرئی
 زره ارزش
 زره2
 armore دوربین
-
+زرهی
 
 armored آبی dragonhawk
 armored آبی باد سوار
@@ -1974,8 +1974,8 @@ armored قرمز dragonhawk
 
 
 armored titanium عینک
-
-
+زره‌ها
+زره‌ساز
 بازوها
 بازوها behind عقب
 بازوها warrior
@@ -1988,15 +1988,15 @@ armored titanium عینک
 aronus custom سواری
 
 
-
-
+ترتیب دادن
+بازداشت
 
 
 arrival از naaru
 
 
-
-
+غرور
+مغرور
 
 arrow یورش
 arrow کانال مخروط آزمایش
@@ -2063,7 +2063,7 @@ artillery ضربه
 صنعتگر scribe
 صنعتگر skinner
 صنعتگر tailor
-
+هنرمند
 artist کشتن اعتبار
 arugal کانال
 arugal رویداد کانال
@@ -2096,17 +2096,17 @@ aryna انتقال
 به‌عنوان چاه
 به‌عنوان چاه به‌عنوان
 به‌عنوان تو wish
-
+هرچه زودتر
 asaq conversation اعتبار
-
+صعود کردن
 ascend به heavens
-
+برتری یافتن
 ascendant ضربه
-
+عروج
 
 ash عنصری ظهور
 ash طوفان
-
+شرمنده
 
 
 
@@ -2140,7 +2140,7 @@ ashtongue موج b
 
 
 
-
+آسیا
 
 asira اژدها نیرو asira به dismount
 
@@ -2152,8 +2152,8 @@ ask hakmud به ترک
 ask mojodishu به ترک
 ask mystic birdhat به ترک
 
-
-
+پرسید
+می‌پرسد
 asleep روشن job
 
 aspect از arlokk
@@ -2173,8 +2173,8 @@ aspect از روح شکارچی
 aspect از thekal
 aspect از venoxis
 aspect مرحله طلسم
-
-
+جنبه‌ها
+خفه کردن
 
 
 
@@ -2194,7 +2194,7 @@ assassin's serpent's چشم
 assassin's بینایی
 assassin's بینایی آرایشی
 
-
+ترور کردن
 
 
 assassination رویداد initialize
@@ -2220,16 +2220,16 @@ assign geist کشتن اعتبار به استاد
 assign غول کشتن اعتبار به استاد
 assign کشتن اعتبار به استاد
 assign skeleton کشتن اعتبار به استاد
-
+تکلیف
 
 assist قهرمان
 assist تانک
-
+دستیار
 
 assuming آن
-
-
-
+سیارک
+آسم
+حیرت‌انگیز
 
 astral زره
 astral زره بصری
@@ -2288,15 +2288,15 @@ atal'ai جسد خوردن
 atal'ai زهر
 
 atal'ai skeleton توتم
-
+خورد
 ate و چپ نه crumbs
-
+ورزش‌های دوومیدانی
 atiesh بصری
-
-
+خودپرداز
+کفاره
 atrophic ضربه
 atrophic زهر
-
+تحلیل رفتن
 
 
 attach توپ توپ 1
@@ -2468,26 +2468,26 @@ attacked بازیکن
 مهاجم شفا جذب اشکال
 مهاجم فقط چپ
 مهاجم روشن من
+در حال حمله
 
 
 
 
-
-
+توجه
 
 
 attention span گمشده
+تضعیف‌کننده
 
-
-
-
+نگرش
+جذب کردن
 
 attract خشمگین kodo
 attract غول
 attract جادو
 attract rift ظهور
-
-
+جاذبه
+هماهنگ کردن
 
 attune به kypari vos
 
@@ -2498,18 +2498,18 @@ attuned به طبیعت 10 dose reduction
 attuned به طبیعت 2 dose reduction
 attuned به طبیعت 25 dose reduction
 attunement به هسته
+در حال هماهنگی
 
 
 
-
-
-
+کتاب صوتی
+اوه
 
 augment رون
 augment بینایی
 
 
-
+عمه
 auntie stormstout آرایشی
 هاله
 هاله پرتو آزمایش
@@ -2575,7 +2575,7 @@ aural شوک
 
 austere ابتدایی diamond
 austere سایهروح diamond
-
+استرالیا
 
 auto حمله
 auto آتش
@@ -2586,14 +2586,14 @@ auto سرعت boost
 
 auto عصا
 auto-تعمیر
-
-
-
+زندگی‌نامه خودنوشت
+توپ خودکار
+تصحیح خودکار
 autocorrect گرفت من
 
 automated shredder مرگ notify
 automatic تعمیر پرتو
-
+خودکارسازی
 automation ساختن friendlies orange
 automation mechanic مصونیت
 automation ریشه طلسم
@@ -2601,13 +2601,13 @@ automation ریشه طلسم
 autumn شکوفه sapling بصری
 autumn flower آتش‌بازی
 av مأموریت نامرئی type یک
-
-
+بهمن
+آواتار
 avatar از ناامیدی
 avatar از شعله
 avatar از hakkar است summoned
 avatar از jade
-
+انتقام گرفتن
 avenger judgment پاداش
 avenger's سپر
 
@@ -2616,16 +2616,16 @@ avenging خشم
 avenging خشم
 avenging ارواح
 avenging غضب
-
+میانگین
 
 
 aviana's خواهد
-
+اجتناب کردن
 avoid آن
 avoid پرتو
 avoid پرتوها
 avoid mechanic
-
+قابل اجتناب
 
 avoidance از مار
 avruu's گوی
@@ -2673,16 +2673,16 @@ avruu's گوی
 جایزه valor 1000
 جایزه valor 500
 جایزه ysondre کشتن اعتبار
-
+باخبر
 دور از
 دور از رئیس
 عالیه
 عالیه گروه ensemble
 عالیه معجون
 عالیه2
-
-
-
+افتضاح
+ناجور
+بیدارشده
 
 تبر
 تبر ضربه
@@ -2704,7 +2704,7 @@ aysa تبریک زمان‌سنج
 aysa crashed ship نگهبان هاله
 aysa نگهبان هاله
 aysa باد chamber نگهبان هاله
-
+آی
 
 azeroth سوزان
 azil بصری
@@ -2739,7 +2739,7 @@ b رده
 ba-bam راکت
 babam بشکه هاله
 babam powder kegs هاله
-
+نوزاد
 baby عقب
 baby blizzard خرس
 baby elephant takes یک bath
@@ -2789,25 +2789,25 @@ baby murloc غیرفعال
 عقب به نقطه
 عقب فردا
 عقب بالا
-
-
-
+کمردرد
+کمرشکن
+برگشت شعله
 عقبآتش
 background هاله
 
 
-
-
+واکنش منفی
+کوله‌پشتی
 backpack وضعیت
 backpack بصری
 عقببرش
 backslash هدف‌گیری
+خنجر از پشت
+پشتیبان
 
 
 
-
-
-
+باکتری
 بد
 بد ass
 بد attitude
@@ -2839,13 +2839,13 @@ backslash هدف‌گیری
 بد winner
 بد2
 بد3
-
+آدم بد
 نشان از kypari zar
 نشان از محافظ
 نشان از swarmguard
 badger مدال
 
-
+به‌شدت
 
 bael'gar's آتشین جوهر
 baelog's valhalla شلیک
@@ -2862,7 +2862,7 @@ bait آن اینجا
 
 bait رئیس
 bait آنها
-
+طعمه گذاشتن
 
 
 baked manta پرتو
@@ -2884,13 +2884,13 @@ balance pole exit پرش
 balance pole exit من هاله
 balance pole landing برخورد
 balance pole بصری
-
+متعادل
 
 
 
 balanced trillium ingot و its uses
 balanced وحشی jade
-
+چرندیات
 bale ضربه
 baleful ضربه
 baleroc دگرگونی
@@ -2916,17 +2916,17 @@ ballista آتش - scene
 
 balloon کشتن اعتبار
 
-
+توپ‌ها
 balnazzar دگرگونی
 balnazzar دگرگونی گیج کردن
 
 
-
+گول‌خورده
 
 ban آن
 ban taunts یک mogu
 ban's بمب
-
+موز
 banana نوار
 banana نوار remove
 banana رگبار
@@ -2936,7 +2936,7 @@ banana رگبار
 banana پرتاب
 
 
-
+موزها
 bananas سقوط به زمین
 
 
@@ -2949,11 +2949,11 @@ band از ابدی restorer
 band از ابدی sage
 band از valor
 
-
-
+باندپیچی‌شده
+باندپیچی
 
 bandit's نشان
-
+بلا
 bane از doom
 bane از infinity
 bane از treachery
@@ -2974,7 +2974,7 @@ banging gong
 تبعید وضعیت بزرگ زرد
 تبعید وضعیت کوچک زرد
 تبعید thundering exile
-
+تبعیدشده
 banished از shattrath شهر
 
 banishment از فلس
@@ -3005,7 +3005,7 @@ banshee تهدید
 
 banshee's جادو mirror
 banshee's سپر
-
+شوخی
 نوار
 baradin شفا معجون
 baradin نگه‌داشتن closure هشدار
@@ -3031,15 +3031,15 @@ barbecued buzzard بال
 barbed تور
 barbed شلیک
 
-
-
+خارها
+به‌سختی
 
 barely made آن
 
 bark از doom
 bark از walkers
 barking بالا اشتباه درخت
-
+پوست درخت
 barkskin مدت increase
 
 barnacle خدمه ناپدید شدن
@@ -3070,9 +3070,9 @@ baroque شمشیر scabbard
 بشکه خاموش
 بشکه هدف‌گیری
 بشکه پرتاب
-
+پرشتاب
 barreled کنترل هاله
-
+بشکه‌ها
 barrens شکوفه
 
 
@@ -3082,14 +3082,14 @@ barricade انفجار
 مانع از نور
 مانع stance
 barrrage از آتش
-
+پایاپای
 
 
 base اردوگاه نشان
 
 base بصری
-
-
+بیسبال
+بر اساس
 based و redpilled
 based روشن
 
@@ -3100,14 +3100,14 @@ based روشن
 
 basic حمله تمرکز cost modifier
 
-
+اساساً
 
 
 basilisk پوست
 
 basket انفجار
 basket از crocs
-
+بسکتبال
 
 
 
@@ -3123,10 +3123,10 @@ bathed در نور
 bathed در خشم
 
 bathroom شکستن
+خمیر
 
 
-
-
+باتری
 نبرد
 نبرد هاله
 نبرد دوربین custom سواری
@@ -3253,7 +3253,7 @@ beak زمان‌سنج هاله
 پرتو به zelfrax
 پرتو بصری
 
-
+لوبیا
 خرس
 خرس animal
 خرس زره
@@ -3301,7 +3301,7 @@ beak زمان‌سنج هاله
 beast's نشان
 beastcaller پرتاب
 
-
+شکارچی جانوران
 
 beat یک مرده اسب
 beat پایین
@@ -3309,28 +3309,28 @@ beat من رکورد
 
 beating روشن heb'jin's drum
 beats من
-
+زیبا
 beautiful chalcedony گردنبند
 
 
 
 
-
+چون
 because از
 beckon از anachronos
 
 
 
-
+شدن
 become رئیس سایه
 become من spar buddy
 
 become stormwind harbor مدافع
 
-
-
-
-
+تخت‌خواب
+اتاق خواب
+زنبور
+گوشت گاو
 beehive وضعیت
 بوده
 بوده یک while
@@ -3347,7 +3347,7 @@ beer basted گراز ribs
 
 beer عینک
 
-
+سوسک
 
 
 
@@ -3356,7 +3356,7 @@ before patch
 
 befouled آب‌ها
 
-
+گیجی
 آغاز
 آغاز approach یک
 آغاز approach b
@@ -3370,29 +3370,29 @@ befouled آب‌ها
 آغاز korrah's tour
 
 
-
+فریفتن
 behemoth یورش
 
 behind روشن episodes
 behind pillar
 behind بار
 پشت سرت
-
+بژ
 
 
 
 
 bejeweled wizard's مچ‌بند
-
+آروغ
 belch انفجار
-
+باور داشتن
 believe در بهتر days
 believe در خودت
 believe آن یا نه
 believe من
 believe ما می‌تواند برد
-
-
+باور کرد
+باور دارد
 
 bell کانال
 
@@ -3402,7 +3402,7 @@ belly انفجار
 belly سد
 
 
-
+تعلق داشتن
 
 below یخ‌زدن
 below صفر
@@ -3422,15 +3422,15 @@ below صفر
 کمربند از بلند جاده
 کمربند از شب sky
 کمربند از titans
-
+نیمکت
 bench بازیکن
 
+نیمکت‌نشین
 
+دعای خیر
 
-
-
-
-
+منافع
+دیوانه‌وار
 berserk vo فعال‌سازی
 berserker هاله
 berserker رگبار
@@ -3441,7 +3441,7 @@ berserker خشم اثر
 berserker یورش
 
 berserker stance غیرفعال
-
+خشم جنون
 berserking یورش
 berserking صندوق
 berserking زوزه
@@ -3452,7 +3452,7 @@ berzerker شعله انفجار
 besalt bunny طلسم spawner
 beseech برکت
 
-
+محاصره کردن
 بهترین
 بهترین case scenario
 بهترین deals anywhere
@@ -3482,7 +3482,7 @@ bestial فریاد
 
 bestial غرش
 bestial غضب
-
+رفیق صمیمی
 
 bestow خون
 bestowal از angerforge
@@ -3493,8 +3493,8 @@ bestowal از ironstar
 bestowal از moltenfist
 bestowal از shadowforge
 bestowal از thaurissan
-
-
+شرط
+بتا
 
 bethekk's برکت
 bethod's شمشیر چالش
@@ -3529,9 +3529,9 @@ bfgc کامل
 
 bg reinforcements - ondeath فعال‌سازی هاله
 
+سوگیری
 
-
-
+پیشنهاد قیمت
 bidding طلا
 بزرگ
 بزرگ baby
@@ -3595,8 +3595,8 @@ bilgewater cartel پرچم
 bilgewater قهرمان
 
 bilious نوشیدنی نفس
-
-
+میلیارد
+قبض‌ها
 billy goat انفجار
 بستن
 بستن chapter 1
@@ -3641,9 +3641,9 @@ bindings از آذرخش reflexes
 bindings از submission
 
 bio شکستن
-
-
-
+زندگی‌نامه
+زیست‌شناسی
+زیست‌تابی
 
 bipsi's دستکش
 پرنده
@@ -3653,20 +3653,20 @@ bipsi's دستکش
 پرنده روح illusion
 پرنده swoop
 birds تمام
-
+تولد
 birth طلسم
 birth مرده بصری
 birth عروسک طلسم
-
+روز تولد
 
 birthday گروه
 birthing شعله
-
+بهترین تجهیزات
 bis تجهیزات
 
-
-
-
+غر زدن
+بدعنق
+بیت‌کوین
 گاز
 گاز knut
 گاز من
@@ -3675,7 +3675,7 @@ bis تجهیزات
 گاز hand آن feeds تو
 biting سرما
 biting سرد
-
+تلخ
 bitter انفجار
 bitter نوشیدنی
 bitter نوشیدنی هاله
@@ -3819,7 +3819,7 @@ blackhorn breaks آزاد
 blackhowl's خشم
 blackhowl's خواهد
 blackmouth روغن
-
+خاموشی سراسری
 blackout نوشیدنی
 blackout مست
 blackout فوری
@@ -3907,7 +3907,7 @@ blanche's boomer نوشیدنی قدرت نوار
 blanche's boomer نوشیدنی قدرت دکمه
 blanche's اکسیر از replenishment
 
-
+پتو
 انفجار
 انفجار nova
 انفجار از هوا
@@ -3918,8 +3918,8 @@ blanche's اکسیر از replenishment
 انفجار موج
 انفجار-brewed
 blastbarrel خدمه primer
-
-
+ترقه
+منفجرشده
 
 blasterboot پرش 01
 blasterboot پرش 02
@@ -3998,7 +3998,7 @@ bleeding گاز
 
 bleeding بیرون
 bleeding زخم
-
+اه
 متبرک
 متبرک anvil
 متبرک مچ‌بند
@@ -4023,7 +4023,7 @@ bleeding زخم
 متبرک trillium greaves
 متبرک سلاح coating
 متبرک wizard روغن
-
+سعادت
 برکت
 برکت از a'dal
 برکت از aessina
@@ -4133,7 +4133,7 @@ blew من expectations
 
 آفتخون infusion
 
-
+آفت‌زده
 
 blighted فریاد
 
@@ -4149,9 +4149,9 @@ blightguard remove تغییرقیافه
 کور spot
 کور ضربه
 کور whelp
-
+کور شده
 blinded توسط خشم
-
+چشم‌بند
 
 کورکننده dirt
 کورکننده گرد
@@ -4166,10 +4166,10 @@ blinded توسط خشم
 کورکننده سم
 کورکننده webs
 کورطرف
-
+غافلگیر شده
 
 blingtron موسیقی
-
+پلک زدن
 blink آماده‌سازی reduction
 blink برخورد
 blink ضربه
@@ -4185,16 +4185,16 @@ blistering زهر
 
 blistering tentacle سواری vehicle
 blistering زخم
-
+حمله برق‌آسا
 blitz احضار
 blitz احضار فعال‌سازی
 
 blitzkrieg initialize prevent طلسم 01
-
+کولاک
 blizzard سنگ
 
-
-
+نفخ
+باد کرده
 bloated پلیدی feign مرگ
 bloating نوشیدنی
 سد
@@ -4248,8 +4248,8 @@ bloating نوشیدنی
 سد2
 blockade انفجار bunny - آتش
 blockade انفجار bunny - آب
-
-
+مسدودشده
+مسدود کردن
 blonde سواری yak
 خون
 خون و رعد
@@ -4362,10 +4362,10 @@ blonde سواری yak
 خون ببر شانه‌ها
 خون worms
 خون-soaked invitation
-
+حمام خون
 bloodbath دکمه
 
-
+توت خونی
 
 خونصاعقه
 خونصاعقه splash
@@ -4422,9 +4422,9 @@ bloodhilt کشتن اعتبار
 خون‌آلود wyrmhide کلاه‌خود
 خون‌آلود wyrmhide پاها
 خون‌آلود wyrmhide شانه‌ها
-
+خون‌گیری
 bloodlord's هاله
-
+عطش خون
 bloodlust وضعیت
 خوندریدن brutebane stout
 خوندریدن buzz
@@ -4461,7 +4461,7 @@ bloodspore زهر
 خونسنگ band
 bloodstone انتقال
 خونطوفان
-
+موج خون
 bloodtalon بچه هاله
 
 
@@ -4548,7 +4548,7 @@ bloodthirst شفا
 
 
 
-
+زهر خون
 bloodvine چکمه
 bloodvine عینک
 bloodvine شلوار
@@ -4581,7 +4581,7 @@ bloodwash جعبه بصری
 خونین آب آرایشی
 شکوفه
 شکوفه moon lotus
-
+شکوفا
 شکوفه
 شکوفه targetting
 blossoming باستانی
@@ -4700,10 +4700,10 @@ bludgeoning ضربه
 آبی wyrmrest warden پرتو
 آبی2
 bluetip مدال
-
+بلوف
 bluff مأموریت اعتبار
 کند
-
+تاری
 blurred سرعت
 blurring برش
 
@@ -4727,13 +4727,13 @@ board rescue ساخت
 board بصری
 boarded rescue ساخت
 boarding sub کشتن اعتبار
-
+قایق
 boat آتش
 boat هدف‌گیری عروسک
 boat انتقال
 bobbing برای apples
 
-
+له‌شده
 
 بدن
 بدن و روح
@@ -4742,7 +4742,7 @@ bobbing برای apples
 بدن کشیدن
 بدن کوبیدن
 بدن switch
-
+ضربه به بدن
 bog گاز
 
 bogblossom پس‌زدن
@@ -4779,7 +4779,7 @@ boiling زهر صاعقه
 جسور serpent's چشم
 
 
-
+تقویت‌کنندگی
 
 صاعقه
 صاعقه یورش bramble
@@ -4818,13 +4818,13 @@ bolthorn's رون از شعله
 بمب tick sound
 بمب پرتاب
 bomb's دور
-
+بمباران کردن
 bombard محافظت
 
-
+بمباران
 bombay گربه
 bombed آن
-
+بمب‌افکن
 
 
 
@@ -4871,8 +4871,8 @@ bond از val'kyr
 bonechewer گاز
 
 استخوانسرد blizzard
-
-
+استخوان‌شکن
+استخوان‌سا
 bonereaver's لبه
 استخوان‌ها از bwonsamdi
 استخوان‌ها از bwonsamdi هاله
@@ -4880,14 +4880,14 @@ bonereaver's لبه
 
 bonescythe زره سینه
 bonescythe صندوق
-
+میخ استخوانی
 
 bonfire تغییرقیافه
 
 bonfire's برکت
 bonfire's برکت لغو
-
-
+ضربه آرام
+دیوانه
 پاداش
 پاداش burial trove کلید
 پاداش جاخالی
@@ -4898,7 +4898,7 @@ bonfire's برکت لغو
 پاداش تاس آزمایش
 پاداش runic قدرت
 bony زره
-
+سینه‌ها
 boogaloo بوم
 کتاب
 کتاب شیء باستانی
@@ -4910,9 +4910,9 @@ boogaloo بوم
 کتاب از stars
 کتاب از survival
 کتاب از ages
-
-
-
+رزرو
+نشانه‌گذاری‌شده
+کتاب‌فروشی
 بوم
 بوم چکمه
 بوم چکمه bunny هاله
@@ -4923,9 +4923,9 @@ boogaloo بوم
 بوم fuse
 بوم شلیک
 بوم بصری
-
+بومر
 boomer نوشیدنی ضربه
-
+بومرنگ
 boomerang آذرخش صاعقه
 
 boomshroom انفجار
@@ -4933,9 +4933,9 @@ boon از bwonsamdi
 boon از bwonsamdi - نیرو طلسم
 boon از زندگی
 boon از loa
-
-
-
+تقویت کردن
+تقویت شده
+تقویت‌کننده‌ها
 
 boot heel با scrollwork
 boot به head
@@ -4957,10 +4957,10 @@ boot پرتاب
 چکمه از wintry endurance
 
 booze تف
+زده شد
 
 
-
-
+خسته کردن
 borean زره کیت
 borean پرتو برخورد
 borean چرم
@@ -4969,7 +4969,7 @@ borean چرم
 bored از بازی
 
 
-
+قرض گرفتن
 
 borrowed زمان
 رئیس
@@ -5145,7 +5145,7 @@ borrowed زمان
 رئیس3
 
 
-
+هر دو
 both و
 
 botm - حباب نوشیدنی - pop
@@ -5161,7 +5161,7 @@ botm - flowery نوشیدنی - grow
 بطری از زهر
 بطری از wildfire
 بطری toad
-
+بطری‌شده
 bottled خشم
 پایین
 پایین fragging
@@ -5195,7 +5195,7 @@ bouncing صاعقه
 bouncing صاعقه bounced
 bouncing صاعقه فعال‌سازی
 bouncing یورش
-
+فنری
 بسته
 بسته شعله‌ها
 بسته servant
@@ -5212,22 +5212,22 @@ bountiful غذا
 bounty از harvest
 کمان
 کمان به من
-
-
+کاسه
+کاسه‌ها
 bowmen عروسک
 
 bowmen بلعیدن mantid
-
-
+کمان‌ها
+تیر کمان
 bowshot برخورد شعله patch
 جعبه
 جعبه از بمب‌ها
 boxed بوم بوم
+بوکس
+پسر
 
-
-
-
-
+دوست پسر
+پسرها
 
 bracelet از jade و coins
 مچ‌بند
@@ -5268,11 +5268,11 @@ braided eternium زنجیر
 bramble کشتن
 
 bramblescar رشد احضار
-
+عصای خاری
 bramblewood کمربند
 bramblewood چکمه
 bramblewood کلاه‌خود
-
+شاخه
 branch از nordrassil رئیس آرایشی
 branch از nordrassil برد آرایشی
 brand قبوله
@@ -5281,13 +5281,13 @@ brann پرواز مرحله نشانگر
 brann سلامت checker
 brann سیگنال به خود
 brann دگرگونی
-
+تظاهر به شجاعت
 
 brave's شعله
 brave's شعله اثر
 
 bravo company میدان کیت
-
+دعوا
 brawl رئیس برد ضد
 brawler انفجار
 brawler بخش‌ها 00
@@ -5309,8 +5309,8 @@ brazier آتش
 
 brazier از dancing شعله‌ها
 brazier دود
-
-
+برزیل
+برزیلی
 
 brb دو دقیقه
 breach زره
@@ -5367,7 +5367,7 @@ breaking بشکه
 
 breaking زنجیرها
 breaking rules
-
+وقفه‌ها
 breaks mold
 زره سینه از باستانی فولاد
 زره سینه از kings
@@ -5391,7 +5391,7 @@ breaks mold
 نفس از سیاه prince
 نفس از اژدها
 نفس از y'shaarj
-
+نفس کشیدن
 breathe عمیق
 
 breathing آتش
@@ -5493,7 +5493,7 @@ brewfest setup خدمه - گابلین
 brewfestive holiday مرکب
 
 نوشیدنیکلاه‌خود
-
+دم کردن
 brewing بصری
 brewmaiden ناپدید شدن کنترل هاله
 
@@ -5512,11 +5512,11 @@ brewmoon جشن انتقال
 
 
 brianna's experimental طلسم
-
+رشوه
 پل
 پل رویداد
 bridges سوخته
-
+افسار
 bridle کانال
 brief explanation لطفا
 brief گیج کردن
@@ -5540,7 +5540,7 @@ brightcloth ردا
 brightleaf's جوهر
 brightleaf's جوهر کانال
 brightly colored تخم
-
+درخشندگی
 brilliance هاله
 درخشان
 درخشان خون garnet
@@ -5587,7 +5587,7 @@ bring روشن hate
 
 
 bringing تو در
-
+می‌آورد
 brings عقب memories
 briny cutter نامرئی خود
 
@@ -5601,20 +5601,20 @@ brittle استخوان‌ها
 brittle roots رئیس حرکت
 brittle پوست
 brittle لمس
-
+داداش
 bro گرفتن
 bro گرفتن نه استفاده‌شده
 
 bro چه
 
 broadcast بلور message
-
+حمله از پهلو
 brogg's توتم
 
 broiled اژدها ضیافت
 broiled کوه trout
 broiling گدازه هاله
-
+ورشکسته
 broke رکورد
 شکسته
 شکسته به‌عنوان hell
@@ -5647,7 +5647,7 @@ broke رکورد
 شکسته wagon انفجار
 شکسته خواهد
 شکسته غضب اکسیر
-
+برنز
 bronze تبر
 bronze band از نیرو
 bronze نبرد تبر
@@ -5679,10 +5679,10 @@ brood از onyxia
 brood طاعون
 brood خشم
 broomstick تبدیل
+برادر
 
 
-
-
+آورد
 
 brown اژدها turtle
 
@@ -5703,15 +5703,15 @@ brown سواری yak
 brown skeletal اسب
 brown مار
 brown گرگ
-
+داداش جان
 bruh لحظه
-
+کبودی
 
 bruising ضربه
 brunnhildar تغییرقیافه
 
-
-
+برس
+آتش بوته‌زار
 brushfire سوزاندن هاله
 brushfire سوخته منطقه visualization
 brushfire بررسی valid location
@@ -5741,7 +5741,7 @@ brute کوبیدن
 
 brutusk زنجیر آذرخش
 brutusk احضار هاله
-
+راستی
 حباب
 حباب و abscess احضار - استاد
 حباب پرتو
@@ -5767,8 +5767,8 @@ brutusk احضار هاله
 حباب افشانه
 حباب تله مرگ هاله
 حباب بالا
-
-
+پرتو حباب
+حباب‌دار
 
 
 
@@ -5778,7 +5778,7 @@ bubbling نوشیدنی
 
 
 
-
+پرحباب
 
 buck چپ هشدار
 buck راست هشدار
@@ -5787,14 +5787,14 @@ buck راست هشدار
 سطل lands
 سطل فهرست
 سطل از meaty سگ غذا
-
+لگدپرانی
 budd عروسک 01
 budd پس‌زدن
 budd nedreck - پرتاب شیشه
 
 
 buddied بالا
-
+رفیق
 
 
 تقویت
@@ -5804,7 +5804,7 @@ buddied بالا
 تقویت حمله
 تقویت بالا
 تقویت2
-
+تقویت شده در بازی
 buffed بالا
 buffeting بادها از susurrus
 اشکال
@@ -5850,7 +5850,7 @@ buffeting بادها از susurrus
 ساختمان سرعت
 ساختمان سرعت اثر
 ساختمان سرعت فعال‌سازی
-
+ساخت‌ها
 
 bulging کیف از charms
 
@@ -5861,7 +5861,7 @@ bullet خشم
 bullet کنترلر دوره‌ای
 bullet کنترلر احضار اثر تاریک
 bullet احضار فعال‌سازی
-
+کله‌شق
 
 دژ
 دژ تغییرقیافه
@@ -5878,14 +5878,14 @@ bungie پرش 01
 
 bunny سواری vehicle
 
-
+شناور
 
 burd sticker برخورد
 burden از ابدیت
 burden از guilt
 burden از proof
 burden از تاج
-
+همبرگر
 burgy blackheart's handsome کلاه
 burgy blackheart's pirate کلاه
 burlap trail ambush کشیدن
@@ -6031,9 +6031,9 @@ burninate کشتن اعتبار
 سوزان زخم
 سوزان wounds
 سوزان غضب
-
+فرسودگی
 burnt درخت بصری
-
+آروغ زدن
 
 burrow حمله
 burrow دور
@@ -6045,7 +6045,7 @@ burrow اعتبار به استاد
 burrow در به domination نقطه
 
 burrow بصری
-
+نقب زدن
 انفجار
 انفجار در seams
 انفجار آسیب
@@ -6067,7 +6067,7 @@ burrow بصری
 انفجار از سرعت
 انفجار از سرعت - permanent
 انفجار شلیک
-
+ترکیدن
 
 
 buru دگرگونی
@@ -6075,13 +6075,13 @@ bury تیغه
 bury آویز
 
 bury hatchet
-
+اتوبوس
 bus توقف
+بوته
+کسب‌وکار
 
-
-
-
-
+خراب
+مشغول
 
 busy بعدا
 busy امروز
@@ -6092,9 +6092,9 @@ busy امروز
 butcher تخلیه
 
 
-
-
-
+باسن
+کره
+پروانه
 دکمه 1
 دکمه 10
 دکمه 2
@@ -6115,10 +6115,10 @@ buttress تله
 
 buying یک فرار کن
 
-
+خرید کامل
 
 buzzer نیروطلسم
-
+اره برقی
 
 
 bwonsamdi استخوان‌ها dot
@@ -6144,7 +6144,7 @@ c'est la vie بلند
 
 caber برخورد
 caber پرتاب
-
+قهقهه
 
 cackling زوزه
 
@@ -6152,11 +6152,11 @@ cadaver گیج کردن
 cadaver پرتاب
 
 
-
+کافه
 cage اسارت blackout هاله
 cage تله
 cage تله - احضار
-
+در قفس
 
 caimas فعال تخم
 caimas دوره‌ای
@@ -6166,12 +6166,12 @@ cairne pyre اعتبار
 caladis brightspear نامرئی
 
 calcinder آتش بصری
+محاسبه کردن
 
-
-
+حساب‌شده
 calculated شفا
-
-
+محاسبه
+ماشین حساب
 caledis's تغییرقیافه
 calen humanoid دگرگونی
 calico گربه
@@ -6355,7 +6355,7 @@ calico گربه
 فراخواندن wyrmrest vanquisher
 فراخواندن xink's shredder
 فراخواندن2
-
+صدا زد
 called آن
 
 calling برای هوا support
@@ -6370,8 +6370,8 @@ calling birds
 calling caravan
 calling wildhammer gryphon سوار
 calling نابودی
-
-
+بی‌رحمی
+تماس‌ها
 calls برای aid
 
 calm before طوفان
@@ -6384,8 +6384,8 @@ calm بازتاب
 calm طوفان
 calming پایین
 calming آواز از singer
-
-
+کالری
+آمد
 came از nowhere
 camel مجسمه طلسم اثر
 camel خرد کردن
@@ -6425,7 +6425,7 @@ camouflage retinal زره
 اردوگاه aparaje skybox
 اردوگاه pack
 اردوگاه receives communique
-
+کمپر
 
 camping graveyard
 
@@ -6479,7 +6479,7 @@ camping graveyard
 نمی‌تواند type سریع
 نمی‌تواند کار
 می‌تواند2
-
+کانادا
 لغو 85149
 لغو فعال‌سازی
 لغو agatha
@@ -6616,17 +6616,17 @@ camping graveyard
 لغو wrynn هاله
 لغو zazzo's auras
 لغو منطقه هاله
+لغوشده
 
 
-
-
+نامزد
 
 
 candle انفجار
 
 canh's گنج
 
-
+آدم‌خواری کردن
 cannibalize meat بصری
 cannibalize بصری
 توپ
@@ -6664,7 +6664,7 @@ cannibalize بصری
 گلوله spin
 cannoneer ظهور
 
-
+نمی‌توانم
 cannot handle بازی
 
 
@@ -6684,7 +6684,7 @@ canyon ettin ظهور طلسم
 سقف node
 سقف تو ضربه
 
-
+ظرفیت خازنی
 
 capacitor اضافه‌بار
 capacitor توتم
@@ -6739,11 +6739,11 @@ capper رئیس پرش
 اسیر توتم دوره‌ای
 اسیر وحشی camel
 اسیر yak
+در حال گرفتن
 
 
-
-
-
+ماشین
+پوسته سخت
 carapace از sun و سایه
 caravan هاله
 caravan cart شروع فعال‌سازی
@@ -6763,18 +6763,18 @@ caravan نگهبان هاله
 caravan آماده
 caravan بصری
 
-
-
+گازدار شدن
+کربوهیدرات
 carcanet از hundred magi
 cardboard قاتل
-
-
-
+ورزش هوازی
+مراقبت
+محتاط
 careful نشانه
 careful کشیدن
+با دقت
 
-
-
+بی‌دقت
 caress از مرگ
 
 
@@ -6798,7 +6798,7 @@ carried تیم روشن their عقب
 
 
 carrion ازدحام
-
+هویج
 carrot نفس
 carrot نفس احضار
 
@@ -6861,7 +6861,7 @@ cart کنترل
 cart کنترل اسارت نقطه unit east
 cart کنترل اسارت نقطه unit north
 cart کنترل اسارت نقطه unit south
-
+کارتون
 carve خرس flank
 carve گوشت
 
@@ -6874,7 +6874,7 @@ carving سنگ بصری
 cascade از ebon petals
 cascade از petals
 cascade از roses
-
+پول نقد
 
 cash فروشگاه
 cask از aged dalaran قرمز
@@ -6894,7 +6894,7 @@ cask از peaked dalaran قرمز
 طلسم2
 طلسم3
 جادوگر
-
+طلسم‌خوانی
 
 
 قلعه
@@ -6913,7 +6913,7 @@ casual بازیکن
 گربه knocked چیزی over
 گربه مجسمه با emerald چشم‌ها
 گربه2
-
+فاجعه بزرگ
 cataclysm نفس
 
 cataclysm نیروطلسم
@@ -6942,8 +6942,8 @@ catapult range آزمایش
 گرفتن آنها
 گرفتن تو بعدا
 
-
-
+گربه‌ماهی
+کلیسای جامع
 catseye اکسیر
 catseye ultra عینک
 caught یک plainshawk
@@ -6955,7 +6955,7 @@ caught در 8k
 caught خاموش نگهبان
 caught قرمز handed
 caught بالا
-
+پاتیل
 cauldron deposit بررسی
 cauldron diluted اثر
 cauldron رویداد کامل
@@ -6977,12 +6977,12 @@ cauldron زهر بررسی
 
 
 
-
+علت
 cause و اثر
 
-
-
-
+باعث شد
+باعث می‌شود
+باعث شدن
 سوزاننده amber
 سوزاننده خون
 سوزاننده گاز
@@ -6996,11 +6996,11 @@ cause و اثر
 سوزاننده افشانه
 سوزاننده tar
 سوزاننده tar پاکسازی رئیس تقویت
-
+داغ کردن زخم
 cauterize استاد
 cauterize زخم
 cauterize زخم
-
+داغ‌شده
 cauterizing هسته
 cauterizing شعله
 cauterizing شعله charges
@@ -7008,7 +7008,7 @@ cauterizing شعله‌ها
 cauterizing شعله
 cauterizing شفا
 cauterizing ضربه
-
+محتاطانه
 غار
 غار discovery فعال‌سازی
 غار انفجار
@@ -7016,7 +7016,7 @@ cauterizing ضربه
 غار از scrolls اعتبار
 غار-در
 
-
+قار قار
 cayden ambush مأموریت اعتبار
 
 cc اینجا
@@ -7028,13 +7028,13 @@ cc دشمنان
 
 
 
-
+متوقف کردن
 cease انتقال
 
 
 جشن
 جشن مدت
-
+سرعت عمل
 
 آسمانی alignment
 آسمانی پرتو
@@ -7071,7 +7071,7 @@ cease انتقال
 آسمانی طوفان
 آسمانی مسابقه
 آسمانی بادها
-
+موجودات آسمانی
 celestials پاداش
 celestials پاداش غنیمت
 celestials هل غنیمت
@@ -7087,7 +7087,7 @@ cenarion طلسم
 cenarius entrance عروسک
 cenarius رویداد استاد
 censer از ابدی agony
-
+نکوهش
 censure از agony
 censure از ابدی agony
 
@@ -7098,8 +7098,8 @@ centrifuge هسته غیرفعال
 centrifuge هسته بصری
 centrifuge سپر
 
-
-
+مطمئن
+قطعاً
 certificate از ownership
 
 
@@ -7107,8 +7107,8 @@ cerulean هدیه از crane
 
 
 
-
-
+کاه
+دلخوری
 زنجیر
 زنجیر صاعقه
 زنجیر سوزاندن
@@ -7133,14 +7133,14 @@ cerulean هدیه از crane
 زنجیر تله
 زنجیر بصری
 زنجیر بصری 2
-
+زنجیرشده
 chained صاعقه
 chained چنگ
 chained شفا
 chained ذهن
 
 chained به stables
-
+مسلسل
 
 chaining آشپزی
 
@@ -7167,8 +7167,8 @@ chaining آشپزی
 زنجیرها از woe
 chainsaw تیغه
 
-
-
+ریاست کرد
+چاکرا
 chakra تخلیه
 
 chalice از کوه kings
@@ -7190,14 +7190,14 @@ chalice از کوه kings
 چالش حالت شروع - کانال
 چالش حالت شروع - send رویداد
 چالش veraku
-
+مدعی
 challenger است dazed
 challenger's مسیر
 
-
+چالش‌برانگیز
 challenging فریاد
 
-
+آفتاب‌پرست
 قهرمان
 قهرمان از hellscream
 قهرمان از ramkahen
@@ -7218,7 +7218,7 @@ champion's گدازه مرجان
 
 champion's ببر opal
 
-
+قهرمانی
 
 
 chance به بازگرداندن سلامت روشن ضربه
@@ -7239,9 +7239,9 @@ chance به بازگرداندن مانا روشن spellcast
 تغییر strat
 تغییر2
 تغییر3
-
+تغییر کرد
 changed من ذهن
-
+تغییرات
 changing subject
 کانال
 کانال هوا سپر
@@ -7301,7 +7301,7 @@ chao نگهبان هاله
 آشفته temperament
 chapel اعتبار
 chapel نامرئی
-
+فصل
 chapter 1 تکمیل رویداد
 chapter 2 تکمیل رویداد
 chapter و verse
@@ -7373,7 +7373,7 @@ charbroiled ببر steak
 شارژشده stormhammer رئیس حرکت
 شارژشده titanium specs
 شارژشده لمس
-
+در حال شارژ
 
 charging ox موج
 charging ox موج v2
@@ -7415,29 +7415,29 @@ charred زمین
 charred گرگ meat
 charscale پا زره
 
-
+تعقیب
 chase پایین
 chase آنها
-
-
-
+در حال تعقیب
+تنبیه کردن
+تنبیه‌شده
 گفتگو
 گفتگو حباب
 گفتگو حرکت هاله
 گفتگو است مرده
 chaz's آزمایش
-
+ارزان
 
 cheap شلیک
 
 
 
-
+تقلب کردن
 cheat مرگ
 cheat برداشتن
 cheated مرگ
-
-
+متقلب
+تقلب
 cheating مرگ
 بررسی
 بررسی نبرد
@@ -7464,26 +7464,26 @@ cheating مرگ
 بررسی تو mail
 بررسی تو messages
 checking حساب
-
+صندوق پرداخت
 بررسینقطه
-
-
+جیک جیک
+تشویق
 cheer بالا yi-mo رها
-
-
+شاد
+به سلامتی
 
 
 cheese آن
 
 
-
+آشپز
 chef's کلاه
 cheiftain ضربه
 chemical بمب
 chemical ابر
 chemical شعله‌ها
 
-
+شیمی
 chen carries یک بشکه
 chen's جشن نوشیدنی
 chen's داستان
@@ -7502,7 +7502,7 @@ chests invisible پرتو
 chewing خون splatters
 chewing بیرون
 
-
+انرژی حیاتی
 chi رگبار
 chi انفجار
 chi نوشیدنی
@@ -7519,7 +7519,7 @@ chi-ji ناامیدی پرتوها فعال‌سازی
 
 chi-ji's چالش
 
-
+مرغ
 chicken غذا
 chicken خشم
 chicken پرش
@@ -7532,13 +7532,13 @@ chieftain's توتم وضعیت
 chieftan's فراخواندن
 
 chihozen binono بشکه هاله
-
+سرمازدگی
 
 child از tortolla
 
+بچگانه
 
-
-
+کودکان
 children از deathwing
 children از grave
 children's costume هاله
@@ -7576,8 +7576,8 @@ children's week نیرو استاد به طلسم
 سرد موج
 سرد بادها
 سرد words
-
-
+لرز
+خنک
 chimaeron توانایی‌ها
 chimaeron نزدیک حملات
 chimera شلیک
@@ -7587,25 +7587,25 @@ chimeric دستکش
 chimeric شلوار
 chimeric جلیقه
 
-
+چینی
 
 
 chirping جعبه
 chiseling پرتو
 
-
+کلروفرم
 
 cho's انفجار
 
 cho's hand توپ
 cho's teapot استاد
 
-
+شکلات
 chocolate جشن cake
 
 
 
-
+گروه کر
 choke 'em بیرون
 خفگی
 خفگی ابر
@@ -7646,10 +7646,10 @@ chomp chomp اعتبار - رویداد
 
 
 chop درخت
-
+همسرایی
 chosen از elune
 chosen یک
-
+کریسمس
 chromatic آشوب
 chromatic شنل
 chromatic دستکش
@@ -7666,7 +7666,7 @@ chromie دگرگونی
 
 
 chu's مأموریت طلسم
-
+پرتاب کردن
 chuck بشکه
 chuck بشکه
 
@@ -7684,7 +7684,7 @@ chum آب
 
 churning زمین بصری
 churning stomach اسید
-
+چائو
 
 cinder تیغه
 
@@ -7700,14 +7700,14 @@ cindercloth ردا
 cindercloth جلیقه
 
 cindergut سوزاندن
-
+خاکستر داغ
 
 cinderslither هاله
 
 cinderweb cocoon آسیب
 cinderweb تخم hatch
 
-
+سینما
 cinematic - ذهن کنترل
 cinematic زمان‌سنج
 
@@ -7722,7 +7722,7 @@ cinematic زمان‌سنج
 دایره هدف
 circlet از رازآلود قدرت
 
-
+سیرک
 
 cities در گرد
 
@@ -7740,10 +7740,10 @@ clam نوار
 
 
 
-
-
+طایفه
+دست زدن
 clap 'em در irons
-
+دست زد
 
 کلاس
 کلاس اعتبار اثر
@@ -7756,7 +7756,7 @@ clap 'em در irons
 کلاس training اعتبار دوره‌ای
 
 classical موسیقی
-
+همکلاسی
 
 چنگال
 چنگال و rake آسیب پاداش
@@ -7916,15 +7916,15 @@ cleanup سوزاننده tar
 
 
 
-
-
+ترخیص
+بی‌هزینه‌سازی
 clearcasting فعال‌سازی
-
+پاک‌شده
 cleared برای انتقال
 cleared این room
 clearing محتوا
 clearing به رئیس
-
+به‌وضوح
 clearly بهترین
 clearly بدترین
 پاکسازیمأموریت
@@ -7937,10 +7937,10 @@ cleave دشمنان
 cleave فعال‌سازی
 
 cleaver پرتاب
-
+شکافتن
 clefthide پا زره
-
-
+رحمت
+فشردن
 
 clever ashyo's شفا کره
 clever plant تغییرقیافه
@@ -7952,7 +7952,7 @@ click گوی
 click به سواری فعال‌سازی
 
 صخره
-
+تعلیق
 cliffwalker آتش
 cliffwalker post مرحله مأموریت 05
 cliffwalker post مرحله مأموریت 06
@@ -8018,12 +8018,12 @@ cloaked peeps بصری هاله
 
 cloaking chicken شنل
 
-
+ساعت
 
 clockwork جعبه
 
 clockwork راکت bot
-
+کلون
 clone bunny دگرگونی
 clone جادو
 clone استاد سلامت
@@ -8052,13 +8052,13 @@ clone دگرگونی prep
 
 
 closed tesseract اثر
-
+بسته می‌شود
 
 closing دروازه
 پارچه
+لباس‌ها
 
-
-
+لخته شدن
 ابر
 ابر هاله
 ابر انفجار
@@ -8079,23 +8079,23 @@ clouded ذهن
 clouded بازتاب
 ابرضربه
 cloudstrike family کلاه‌خود
+ابری
 
 
 
 
 
-
-
-
+دلقک
+باشگاه
 club برخورد
-
-
+با چماق زده
+بی‌خبر
 clump بررسی
 clumsy شلیک
 
 cluster راکت
 cluster شلیک
-
+حساس
 clutch است در our خون
 clutch لحظه
 clutch از مرگ
@@ -8104,9 +8104,9 @@ clutch بازی
 clutched آن
 clutches از شر
 
-
-
-
+مربی
+منعقد شدن
+به هم پیوستن
 
 coalescing سایه‌ها
 
@@ -8143,7 +8143,7 @@ cobalt skeleton کلید
 
 cobalt triangle سپر
 cobalt جنگ talbuk
-
+مار کبری
 cobra بچه
 cobra شلیک
 cobra ضربه
@@ -8152,11 +8152,11 @@ cobrahide پا زره
 cobrahn مار شکل
 cobrascale دستکش
 cobrascale کلاه
-
-
-
-
-
+خروس
+طوطی کوکاتیل
+پیله
+در پیله
+کد
 
 coffee شکستن
 صندوق فعال‌سازی بصری
@@ -8208,7 +8208,7 @@ coldwind انفجار
 coliseum 5 شفادهنده trinket
 coliseum 5 نزدیک trinket
 coliseum 5 تانک trinket
-
+فروپاشی
 collapse روشن تانک
 collapsing غار
 
@@ -8247,7 +8247,7 @@ collecting strange سنگ‌معدن
 collection کامل
 
 collosal برخورد
-
+ادکلن
 
 cologne دوره‌ای هاله
 
@@ -8255,7 +8255,7 @@ cologne دوره‌ای هاله
 
 color من impressed
 
-
+رنگارنگ
 
 
 
@@ -8264,7 +8264,7 @@ colossal خشم
 colossal خرد کردن
 colossal ضربه
 colossal جاروب
-
+غول‌پیکر
 colossus خرد کردن
 column از یخبندان
 column از نور
@@ -8294,7 +8294,7 @@ column از رعد
 نبرد valor
 نبرد زخم critical
 
-
+ترکیب کردن
 combine blueprint بخش‌ها
 
 combine جوهر
@@ -8316,9 +8316,9 @@ combo نقطه تأخیری
 combo امتیاز
 combo مشت
 combobulating افشانه
-
-
-
+سوختن
+قابل احتراق
+احتراق
 combustion برخورد
 combustion دوره‌ای
 آمدن
@@ -8331,9 +8331,9 @@ combustion دوره‌ای
 با من بیا
 آمدنعقب
 آمدنعقب kings
-
-
-
+کمدی
+می‌آید
+دنباله‌دار
 
 
 
@@ -8369,24 +8369,24 @@ commune با ancestors
 communication شکستنپایین
 communication broke پایین
 communication است کلید
-
+عشای ربانی
 communique - احضار another هدف
 
-
+ترکیب تیم
 
 compact harvest reaper کیت
-
+فشرده
 همراه
 همراه گفتگو طلسم
 همراه دوره‌ای شفا
 
 
 compare رون‌ها
-
-
+قطب‌نما
+مجبور
 compelling رؤیا
 compelling رؤیا بخش 02
-
+رقابتی
 
 کامل
 کامل alterac دره روزانه مأموریت
@@ -8422,12 +8422,12 @@ completed آزمون
 تکمیل رویداد - alliance
 تکمیل رویداد - horde
 
-
-
+ترکیب‌بندی
+کمپوست کردن
 compound چشم
-
-
-
+فشرده کردن
+سازش
+رایانه
 
 
 
@@ -8439,7 +8439,7 @@ compy زهر
 
 concentration هاله
 
-
+کنسرت
 
 conclusion زمان‌سنج هاله
 concoction برخورد
@@ -8456,15 +8456,15 @@ concussive لگد
 concussive ضربه
 concussive پرتاب
 concussive موج
+محکومیت اخلاقی
 
-
-
+متراکم کردن
 
 
 condesned مانا powder
 conductive سپر
 conductive آب
-
+رسانایی
 
 conduit اضافه‌بار
 conduit به روح realm
@@ -8475,23 +8475,23 @@ conduit به روح realm
 مخروط از آذرخش
 مخروط طلسم
 cones شکسته
-
-
+اعتراف کن
+اعتراف
 confessor دستاورد
 confessor's غضب
 confidence از kros
-
+مطمئن به خود
 
 
 configure siege - تمیز بالا
-
-
+تأیید کردن
+تأییدیه
 confirmation prompt فعال‌سازی
 
-
+شعله‌ور کردن
 conflagrate خود فعال‌سازی
 conflagrated سلاح
-
+حریق بزرگ
 conflagration انفجار
 confounding ضربه
 confounding شعله‌ها
@@ -8499,14 +8499,14 @@ confounding شعله‌ها
 
 confused احساس
 
-
+سردرگمی
 congeal خون
 congealed خون
 congealed ناامیدی
 congealed ناامیدی بصری
 congealed وحشت
 congealed وحشت بصری
-
+منعقد
 congealing خون
 تبریک
 تبریک روشن
@@ -8553,7 +8553,7 @@ conjured غذا
 conjured آب
 conjuring غذا
 conjuring آب
-
+متصل
 
 
 
@@ -8565,28 +8565,28 @@ conquest از ancients
 conquest امتیاز
 
 consecrated سلاح
+تقدیس
 
-
-
+در نتیجه
 conservator's چنگ
 conservatory انتقال
-
-
-
+در نظر گرفتن
+ثابت‌قدم
+کنسول
 constant رون
 constellation مرحله اثر
 constellation مرحله فعال‌سازی
+یبوست
 
-
-
+منقبض کردن
 constricting زنجیرها
 
-
+انقباض
 constriction توتم هاله
 
 
 
-
+در حال ساخت
 construction نوار movement
 construction ابر
 بلعیدن
@@ -8636,12 +8636,12 @@ consumed توسط hatred
 
 consumption اثر
 consumption دوره‌ای
-
+تماس
 
 contagion از rot
 container از rats
 containment پرتو
-
+تفکر
 contender's دفاع
 contender's dragonscale کمربند
 contender's dragonscale چکمه
@@ -8712,8 +8712,8 @@ contender's wyrmhide شانه‌ها
 محتوا آفریننده
 محتوا drought
 
-
-
+زمینه
+قاره
 
 contributing هیچ
 کنترل
@@ -8753,9 +8753,9 @@ controlled pandaren freedom اعتبار
 convalescence از بادها
 
 conversing با anduin
-
+تبدیل
 conversion پرتو
-
+تبدیل کردن
 convert رون آزمایش
 convert به بازی زمان
 convert به طلا
@@ -8801,7 +8801,7 @@ cool پایین
 آماده‌سازی2
 
 cooldowns بالا
-
+خنک‌شده
 cooling نفس
 cooling پایین
 cooling خاموش
@@ -8859,15 +8859,15 @@ corehound کمربند
 corehound چکمه
 corlok's جمجمه رگبار
 corlok's جمجمه رگبار knockdown
-
-
-
+ذرت
+گوشه
+گیر افتاده
 cornish rex گربه
 coronet از verdant شعله
+سرجوخه
+شرکت سهامی
 
-
-
-
+جسمانیت
 جسد انفجار
 جسد انفجار
 جسد انفجار
@@ -8878,7 +8878,7 @@ coronet از verdant شعله
 جسد عنکبوت web ظهور
 جسد انتقال
 جسد worm bait
-
+صحیح
 correct نوشیدن
 correct زمان period
 
@@ -8888,7 +8888,7 @@ corrode گوشت
 corroded ذهن
 corroded saronite لبه
 
-
+خوردگی
 خورنده اسید
 خورنده اسید نفس
 خورنده اسید تف
@@ -9263,7 +9263,7 @@ cosmic خرد کردن
 cosmic خرد کردن بصری وضعیت
 cosmic ضربه
 costs یک بازو و یک پا
-
+سرفه
 می‌توانست
 می‌توانست بودن بهتر
 می‌توانست بودن بدتر
@@ -9288,34 +9288,34 @@ countdown به کشیدن
 ضد شلیک
 ضدحمله
 ضدیورش
-
+خنثی‌شده
 ضدبرداشتن
 ضدطلسم
 ضدضربه
-
+کشور
 country موسیقی
 
+کوپن
 
-
-
+شجاع
 course نقشه
 court از استخوان‌ها مرحله shift
 court از استخوان‌ها prep
-
+پسرعمو
 
 cover شفادهنده
 covered در watermelon
 covering تو
 
 
-
+ترسو
 coward's راه بیرون
 
-
+بزدلی
 cowardly citizen فعال‌سازی
 cowardly پرواز
 cowardly peasant فعال‌سازی
-
+کز کردن
 cower در ترس
 cowering غرش
 coyote روح depawn هاله
@@ -9330,19 +9330,19 @@ cpu در 100
 خرچنگ entrails
 خرچنگ درخشش
 خرچنگ تله بصری
-
+خرچنگ‌ها
 
 
 crack شلیک
 crack whip
-
+ترک‌خورده
 cracked بلور شیشه
 cracked زمین بصری
 cracked mogu رونسنگ
 
 cracking ضربه
 cracking سنگ
-
+ترق‌تروق
 ترق‌وتروق شعله
 ترق‌وتروق شعله‌ها
 ترق‌وتروق خشم
@@ -9388,7 +9388,7 @@ crafty گدازه مرجان
 crafty طلسم
 crafty ببر opal
 
-
+خرخوانی
 
 
 cranberry سرور
@@ -9409,7 +9409,7 @@ crane's آواز
 برخورد
 برخورد از خشم
 برخورد از امواج
-
+سقوط کرد
 
 crashin' thrashin' racer کنترلر
 
@@ -9429,7 +9429,7 @@ crashing امواج
 جعبه بصری
 
 crates کشتن اعتبار
-
+بزدل
 crawler مین
 crawler مین انفجار
 crawler مین کنترلر دوره‌ای
@@ -9452,7 +9452,7 @@ crazy عینک
 crazy مانا بازسازی
 
 
-
+خامه
 ساختن
 ساختن aberration
 ساختن پلیدی
@@ -9890,7 +9890,7 @@ crazy مانا بازسازی
 ساختن zul's هاله
 ساختن2
 ساختنتوتم
-
+خلاق
 آفریننده طلسم دیدن نامرئی
 آفریننده سواری shark
 آفریننده دیدن نامرئی
@@ -9923,8 +9923,8 @@ crazy مانا بازسازی
 اعتبار کارت
 اعتبار برای arresting slaghammer
 اعتبار کجا اعتبار است due
-
-
+خزیدن
+خزنده
 creeper تخم
 creeper تخم anim replace کیت
 
@@ -9946,13 +9946,13 @@ creepy جعبه گرفتن
 creepy جعبه غیرفعال
 
 
-
+سوزاندن مرده
 
 crescendo از suffering
 crest از retribution
 خدمه
-
-
+جرم
+زرشکی
 crimson اسید
 crimson تبعید
 crimson خون از shu'ma
@@ -9989,12 +9989,12 @@ crimson مار
 crimson دیوار
 crimson آب strider
 
+خجالت‌آور
 
 
 
 
-
-
+فلج کردن
 cripple وضعیت
 crippling گاز
 crippling ضربه
@@ -10021,7 +10021,7 @@ critical ضربه
 
 
 
-
+جانور کوچک
 critter گاز
 
 
@@ -10029,7 +10029,7 @@ critter گاز
 critter-killer حمله
 
 
-
+تمساح
 
 
 
@@ -10037,7 +10037,7 @@ critter-killer حمله
 
 
 crocolisk دگرگونی
-
+صلیب
 
 cross نقشه
 
@@ -10045,11 +10045,11 @@ cross نقشه
 cross سرور
 cross آن پل
 
+کمان زنبورکی
+کمان‌های زنبورکی
 
-
-
-
-
+خم شدن
+کلاغ
 
 crow ضیافت
 crow سرعت
@@ -10074,10 +10074,10 @@ crude rubbing کیت
 
 crude twilight تغییرقیافه
 crude twilight تغییرقیافه 2
-
-
-
-
+بی‌رحم
+ستمگری
+سفر دریایی
+در حال فروریختن
 crumbling کمان
 
 crumbling سنگ
@@ -10099,7 +10099,7 @@ crusader's dragonscale زره سینه
 crusader's سفید warhorse
 crusader's غضب
 
-
+له کردن
 crush زره
 
 crush فعال‌سازی
@@ -10142,7 +10142,7 @@ crusher's فراخواندن
 فریاد از مرده
 فریاد از sky
 فریاد بیرون در ناامیدی
-
+بچه‌ننه
 
 
 crying در این
@@ -10153,7 +10153,7 @@ cryomatic 16 انجماد lens
 سرداب scarab hate
 سرداب scarab ازدحام
 سرداب scarabs
-
+رمزارز
 بلور
 بلور جذب کانال
 بلور barbs
@@ -10222,7 +10222,7 @@ crystalized مانا residue
 بلورین خیزش
 بلورین tangler
 بلورین tether
-
+متبلور شدن
 crystallized هوا
 crystallized زمین
 crystallized آتش
@@ -10274,9 +10274,9 @@ cult تغییرقیافه
 cultist کلاه
 cultivate packet از seeds
 cultivated قدرت
+کشت
 
-
-
+فنجان
 cup از kafa
 
 
@@ -10294,15 +10294,15 @@ cured متوسط پنهان
 cured rugged پنهان
 cured thick پنهان
 
-
+کنجکاو
 curious bronze زمانقطعه
 curious oracle بچه
 
 
 curling سیاه cord
 curling دود
-
-
+آدم بدخلق
+ارز
 
 current وضعیت از بازی
 curruption از جنگ تمیز-بالا
@@ -10405,7 +10405,7 @@ curruption از جنگ تمیز-بالا
 نفرین‌شده به بودن بد
 نفرین‌شده veil
 نفرین‌شده رؤیا از sargeras
-
+نفرین‌ها
 curtain فراخواندن
 curtain از یخبندان وضعیت
 custodian از زمان
@@ -10417,9 +10417,9 @@ custom 08 وضعیت
 custom برخورد 06
 custom برخورد 07
 
+گمرک
 
-
-
+بریدن
 cut و dry
 
 
@@ -10431,18 +10431,18 @@ cut scrap فلز
 cut شفا
 cut به سیاه
 cut به chase
-
-
+کاهش زمان
+بانمک
 
 cutter laser هدف
 cutting لبه
 cutting آن بستن
 
 
-
+فیروزه‌ای
 cyanigosa دگرگونی
-
-
+چرخه
+دوچرخه‌سواری
 
 گردباد
 گردباد خشم
@@ -10467,7 +10467,7 @@ cyrukh آتش کیت
 d رده
 d'uuurps آرایشی
 
-
+بابا
 dadanga's برکت
 
 daedalian بال‌ها
@@ -10477,9 +10477,9 @@ daedalian بال‌ها
 خنجر ضربه iv
 خنجر ضربه v
 خنجر پرتاب
+خنجرها
 
-
-
+مأموریت‌های روزانه
 روزانه
 روزانه مأموریت
 
@@ -10521,7 +10521,7 @@ dalaran wizard تغییرقیافه
 آسیب آزمایش
 آسیب2
 آسیب3
-
+آسیب‌دیده
 damaged ساختمان پاداش
 damaged diving کلاه‌خود
 damaged تهدید copy
@@ -10532,7 +10532,7 @@ damn آن
 
 dampen harm آرایشی
 dampen جادو
-
+میرایی
 dampening میدان
 dampening موج
 damsel توسط shore کشتن اعتبار
@@ -10563,12 +10563,12 @@ dancing فولاد
 
 خطر
 خطر جلو
-
+خطرناک
 dangerous آب
 dangle وحشی carrot
 
 
-
+جسورانه
 
 تاریک
 تاریک animus
@@ -10754,7 +10754,7 @@ darkbrand شانه‌ها
 تاریکنوشیدنی lager
 
 
-
+تاریک کردن
 
 darken رؤیا
 
@@ -10864,8 +10864,8 @@ dashing ضربه محافظت
 داده miner's delight
 داده scan
 داده stream
-
-
+قدیمی‌شده
+دختر
 daughter از شعله
 daunting غرش
 
@@ -10889,10 +10889,10 @@ dawnstone خرچنگ
 روز یک
 روز یک بازیکن
 روز2
+سپیده‌دم
 
-
-
-
+روز روشن
+گیجی موقت
 daze مصونیت
 daze مصونیت لغو
 daze خود
@@ -10922,10 +10922,10 @@ deactivate همه anvils
 deactivate نیرو میدان
 deactivate شب الف moon بلور
 deactivate رون‌ها
-
+غیرفعال‌شده
 deactivated ظهور متصدی
 deactivated turret مرگ report
-
+در حال غیرفعال‌سازی
 deactivating قدرت source
 مرده
 مرده و buried
@@ -10952,9 +10952,9 @@ deactivating قدرت source
 مرده منطقه
 مرده-eye's intuition
 مرده2
-
-
-
+بی‌حس کردن
+تیرانداز ماهر
+مهلت
 مرگبار اسید
 مرگبار نشانه
 مرگبار ametrine
@@ -11005,10 +11005,10 @@ deactivating قدرت source
 
 
 
-
+بار اضافی
 مردهباد web
 مردهمنطقه
-
+کرشده
 deafening زوزه
 deafening غرش
 deafening جیغ
@@ -11111,7 +11111,7 @@ death's هل
 deathblade راکت رگبار
 deathblood زهر
 مرگشکوفه
-
+ضربه مرگبار
 deathblow x11 عینک
 مرگصاعقه
 
@@ -11164,7 +11164,7 @@ deathwing's دیوار از آتش
 
 debatably بهتر
 
-
+تضعیف کردن
 debilitating پرتو
 debilitating یورش
 
@@ -11174,9 +11174,9 @@ debilitating افشانه
 debilitating ضربه
 debilitating لمس
 debilitating زهر
-
+ناتوانی
 debit کارت
-
+آوار
 تضعیف
 تضعیف همه resist
 تضعیف expired
@@ -11186,16 +11186,16 @@ debit کارت
 تضعیف spam آزمایش
 تضعیف uber شفا over زمان
 تضعیف2
-
-
+تضعیف شده
+اشکال‌زدایی
 debug - هاله وضعیت کیت اشکال
 
 debug ساختن samophlange manual
-
+سر بریدن
 decapitating مشت
 decapitating ضربه
 
-
+گردن زدن
 
 
 decay گوشت
@@ -11205,14 +11205,14 @@ decayed قدرت
 deceitful انفجار
 deceptively آسان
 deceptively سخت
-
+تصمیم گرفتن
 
 decimate وضعیت
 decimating ضربه
-
+قتل عام
 decimation تیغه
-
-
+رمزگشایی کردن
+تصمیم
 deck آتش
 deck آتش آسیب دوره‌ای
 deck آتش ظهور
@@ -11221,14 +11221,14 @@ deck از trades
 
 declined دعوت کن
 declined rez
-
-
-
+رمزگشایی
+تجزیه شدن
+در حال تجزیه
 decontaminate مرحله 1
 decontaminate مرحله 2
 decontaminate مرحله 3
-
-
+ضدعفونی
+طعمه
 decoy منفجره
 
 decrease مانا cost - رازآلود
@@ -11243,7 +11243,7 @@ decree از تاریک lady
 
 
 
-
+رمزگشایی کردن داده
 
 
 عمیق
@@ -11289,7 +11289,7 @@ deepvein's patch کیت
 
 defeat crushcog اعتبار
 defeat فلز brewer
-
+شکست‌خورده
 
 defeated پس‌زدن
 
@@ -11344,8 +11344,8 @@ defiant و خشمگین
 defias تغییرقیافه
 defias برج ii
 defias برج iii
-
-
+شوک قلبی دادن
+آلوده کردن
 defile uther's مقبره
 defiled زمین
 defiling هاله
@@ -11364,16 +11364,16 @@ deft گدازه مرجان
 
 deft ببر opal
 
-
-
+منحط
+انحطاط
 degenerative گاز
-
-
+تخریب
+درجه
 degreelessness حالت
+درجه‌ها
 
 
-
-
+کم‌آب
 تأخیر
 تأخیر هاله
 تأخیر زمان‌سنج
@@ -11386,7 +11386,7 @@ degreelessness حالت
 delete initial سلاح
 
 delete بازی
-
+حذف‌شده
 deleted از سرور
 ظریف arcanite converter
 ظریف خون garnet
@@ -11407,7 +11407,7 @@ deleted از سرور
 ظریف scarlet ruby
 ظریف serpent's چشم
 ظریف sound از رعد اعتبار
-
+خوشمزه
 delicious هاله
 
 delicious ماهی
@@ -11415,8 +11415,8 @@ delicious ماهی
 delicious roasted گراز
 
 
-
-
+دلپذیر
+هذیانی
 delirious برش
 
 deliver مست stag
@@ -11428,7 +11428,7 @@ deliver گمشده hen
 
 
 deliver stolen اسب
-
+رهایی
 delivering یک بشکه بمب
 delivery شاگرد
 delivery cart شروع فعال‌سازی
@@ -11436,20 +11436,20 @@ delora فریاد exclusion 1
 delora فریاد exclusion 2
 delora فریاد exclusion 3
 delora فریاد exclusion 4
-
+سیل
 deluge هاله لغو
 deluge از سایه
-
+توهمی
 delusions از jin'do
 
 deluxe noodle cart کیت
 
-
+غیرمادی شدن
 dematerialize زره
-
+زوال عقل
 demo فریاد sensor
-
-
+دموکراسی
+ویران کردن
 demolish زره
 
 demolisher توپ
@@ -11554,15 +11554,15 @@ demolisher شلیک
 
 دیوها deck
 دیوها از past
-
+روحیه را تضعیف کردن
 demoralizing پرچم
 
 demoralizing غرش
 demoralizing جیغ
 demoralizing فریاد
+تنزل رتبه
 
-
-
+محکوم کردن
 متراکم blasting powder
 متراکم dynamite
 متراکم embersilk bandage
@@ -11571,19 +11571,19 @@ demoralizing فریاد
 متراکم سنگ مجسمه
 متراکم weightstone
 dented سپر از horuz killcrow
+دندانپزشک
 
-
-
-
+عزیمت
+وابسته بودن
 dependable آسیب
+وابسته
 
-
-
+تهی کردن
 deplete کلید
-
+تهی‌شده
 depleted توتم اعتبار
 depleted-kyparium راکت
-
+کاهش منابع
 deploy بمب-bot
 deploy بوم جعبه
 
@@ -11599,9 +11599,9 @@ deploy tactical مانا بمب
 
 depositing liquid آتش
 depositing روح-kissed آب
-
-
-
+فساد اخلاقی
+افسرده
+افسردگی
 
 depth یورش
 depth یورش countdown ضربان
@@ -11609,31 +11609,31 @@ depth یورش انفجار
 deputize agent از nozdormu
 deputy clunky نیرو طلسم
 der'izu تمرکز
-
+از ریل خارج‌شده
 
 dertrok ذهن کنترل
-
-
+کم‌رنگ کردن
+پایین آمدن
 descent به madness انتقال
-
-
-
-
+توصیف کردن
+توضیحات
+هتک حرمت کردن
+هتک‌شده
 
 desecrated زمین
 desecrated روغن
 desecrated سلاح
-
+هتک حرمت
 desecration بازو
 
 deselect خود
 کویر
 کویر fox interact
-
-
+فراری از خدمت
+خشکاندن
 designate هدف
 
-
+دست کشیدن
 
 
 ناامیدی
@@ -11727,7 +11727,7 @@ designate هدف
 ناپدید شدن xuen
 ناپدید شدن yu'lon
 ناپدید شدن zeppelins
-
+ناامید
 desperate ضربه
 desperate دفاع
 
@@ -11736,17 +11736,17 @@ desperate خشم
 
 desperate سرعت
 desperate ایستادن
+با وجود
 
-
-
+دسر
 dest گرد انفجار
+بی‌ثباتی
 
+بی‌ثبات کردن
 
+بی‌ثبات‌شده
 
-
-
-
-
+سرنوشت
 
 نابود کردن
 نابود کردن همه drakes
@@ -11838,7 +11838,7 @@ destroying آنها
 ویرانگر طلسم کشتن اعتبار
 ویرانگر طلسم powerup
 
-
+جزئیات
 
 
 detained cultist اعتبار
@@ -11876,13 +11876,13 @@ detaunt آزمایش
 detected ضربان
 کشف
 کشف اثر
+بدتر شدن
+اراده
+مصمم
 
 
 
-
-
-
-
+بازدارندگی
 deth فلز
 deth ضربه
 انفجار
@@ -11903,9 +11903,9 @@ detonating رون stones
 انفجار استاد
 انفجار مأموریت اعتبار
 انفجار sequence
-
-
-
+سم‌زدایی
+ویران کردن کامل
+ویران‌شده
 ویرانگر کمان
 ویرانگر earthblow
 ویرانگر جهش
@@ -11914,9 +11914,9 @@ detonating رون stones
 ویرانگر خرد کردن
 ویرانگر پرتاب
 ویرانگر thrust
-
+ویرانگری
 devastation فعال‌سازی
-
+توسعه دادن
 devestating ضربه
 devestating خرد کردن
 deviate ماهی
@@ -11936,7 +11936,7 @@ devilsaur شلوار
 devilsaur's لگد
 devious ذهن
 
-
+ارادت
 devotion زره increased
 devotion هاله
 بلعیدن
@@ -11949,7 +11949,7 @@ devotion هاله
 بلعیدن murloc
 بلعیدن آب
 بلعیدن باد
-
+بلعیده‌شده
 devoured توسط شعله
 
 بلعنده creep
@@ -11959,10 +11959,10 @@ devoured توسط شعله
 بلعنده طاعون
 
 dew از ابدی صبح
+زبردست
 
-
-
-
+دیابت
+دیابلو
 
 
 
@@ -11983,11 +11983,11 @@ diamond نشان
 diamond حلقه
 diamond روح
 
+اسهال
 
 
-
-
-
+دیکته کردن
+دیکتاتوری
 انجام
 انجام هرکسی die آنجا
 انجام نه
@@ -12008,11 +12008,11 @@ die در یک آتش
 
 
 diemetradon زوزه
+می‌میرد
+رژیم غذایی
 
 
-
-
-
+متفاوت
 
 different انرژی
 different گروه
@@ -12020,7 +12020,7 @@ different گروه
 
 
 
-
+سختی
 diffuse جادو
 
 diffusion زنجیر
@@ -12059,7 +12059,7 @@ digging through debris
 
 dilute آفت cauldron
 diluted ethereum جوهر
-
+کم‌نور
 dim location دوره‌ای
 
 
@@ -12071,19 +12071,19 @@ dimensional ripper - منطقه 52
 
 dimensional مکیدن
 
-
+کاهش یافتن
 diminish قدرت
 diminish روح
 diminsh قدرت
 
 dinah عروسک طلسم
 dingy wizard کلاه
-
+شام
 dinner زمان
 dino شکل
 dino meat اعتبار
 
-
+دیپلماسی
 diplomatic مصونیت
 dire جانور
 dire جانور تمرکز driver
@@ -12101,19 +12101,19 @@ dire گرگ بصری
 direbrew یورش
 direbrew's خلع‌سلاح
 direct آسیب
-
-
-
+جهت
+راهنمای مسیر
+کارگردان
 direhorn یورش
 direhorn یورش برخورد
 direhorn تغییرقیافه
 direhorn غیرفعال
 direhorn غیرفعال اثر
 
-
+نوحه
 
 dirk's rememberin' زهر
-
+خاک
 dirt انفجار
 dirt در تو چشم‌ها
 dirt mound deposit بررسی
@@ -12150,12 +12150,12 @@ disabling تیغه‌ها
 disabling برخورد
 disabling زهر
 disabling transporter مأموریت اعتبار
-
+معایب
 
 disallow اهریمنی دایره احضار
 
-
-
+ناامیدشده
+ناامیدکننده
 خلع‌سلاح
 خلع‌سلاح بمب bot
 خلع‌سلاح مدت reduction
@@ -12165,7 +12165,7 @@ disallow اهریمنی دایره احضار
 خلع‌سلاح سپر آزمایش
 خلع‌سلاح آزمایش
 خلع‌سلاح تله
-
+خلع سلاح‌شده
 disarming شعله
 disarming خشم
 disarming خشم اثر
@@ -12179,8 +12179,8 @@ discharged انرژی
 disciple از elune نامرئی q1
 
 
-
-
+انضباط
+منضبط
 disciplined جادوگر
 disciplined قدرت
 disciplines excluded هاله
@@ -12190,17 +12190,17 @@ discolored شفا معجون
 
 discombobulator پرتو
 
-
+قطع‌شده
 
 disconnected از سرور
 
 discordant خیزش بصری
-
-
-
+تخفیف
+کشف کردن
+کشف‌شده
 discreet جادو
 
-
+تحقیر
 بیماری
 بیماری نفس
 بیماری buffet
@@ -12219,18 +12219,18 @@ discreet جادو
 diseases افتاده
 diseases افتادن خاموش
 disembodied jormungar کشتن اعتبار
-
+افسون‌زدایی
 disenchant بصری
-
-
-
-
+عقب‌نشینی کردن
+در حال جدا شدن
+رهاسازی
+ناراضی
 disgruntled خشم
 تغییرقیافه
 
-
-
-
+انزجار
+منزجر
+نفرت‌انگیز
 
 
 disheartening ضربه ii
@@ -12238,19 +12238,19 @@ disheartening ضربه iii
 disheartening ضربه iv
 disheartening ضربه v
 
-
-
-
+ننگین
+سرخورده
+متلاشی شدن
 disintegration پرتو
 disintegration پرتو precast
 
-
-
-
+گسست
+دوست نداشتن
+پیاده کردن
 dismantle زره
 dismantled زره
-
-
+تکه‌تکه کردن
+در حال تکه‌تکه کردن
 dismembering جسد
 
 
@@ -12259,7 +12259,7 @@ dismiss گوی از ascension
 
 dismiss حیوان
 dismiss رون سلاح
-
+پیاده شدن
 dismount خرس
 
 
@@ -12274,12 +12274,12 @@ dismounting انفجار
 dismounting ضربه
 dismounting شلیک
 
-
-
+منحرف کردن
+گیج و منگ
 disorienting غرش
 disorienting فریاد
 disorienting خرد کردن
-
+اعزام
 دفع
 دفع 2
 دفع blizzard
@@ -12299,18 +12299,18 @@ disorienting خرد کردن
 دفع تله
 
 
+پراکندگی
+پراکنده کردن
 
-
-
-
+در حال پراکنده شدن
 
 dispersion بمب بصری
 
 dispersion بصری
-
+جابه‌جا کردن
 
 displaced انرژی
-
+جابه‌جایی
 
 
 displacer جانور
@@ -12323,7 +12323,7 @@ displacer جانور spree هاله
 نمایش transport globe
 نمایش young ironjaw
 dispose از نگهبان
-
+مختل کردن
 disrupt تاریک conclave آیین
 disrupt دروازه
 disrupt جادو
@@ -12338,20 +12338,20 @@ disrupting شیء باستانی
 
 disruption پرتو
 disruptor انفجار
-
-
-
+پایان‌نامه
+از بین رفتن
+اتلاف
 dissolve زره
 dissolve سنگ‌معدن
 dissonance میدان
-
+فاصله
 
 distant شعله
 distillation کامل
 
 
 distortion بمب
-
+حواس را پرت کردن
 distract دیو موشک
 distract دیوها 2
 distract دیوها stationary
@@ -12360,7 +12360,7 @@ distract آزمایش
 
 distract-o-matic 9000 - استخوان بصری
 distract-o-matic 9000 تمیز بالا
-
+حواس‌پرت
 distracted توسط
 distracted راست اکنون
 
@@ -12368,7 +12368,7 @@ distracting سکه
 
 distracting شلیک
 distracting تف
-
+حواس‌پرتی
 distraction بصری
 distribute غنیمت
 
@@ -12424,12 +12424,12 @@ diving جاروب
 
 divining طومار طلسم
 
-
-
-
-
-
-
+الوهیت
+تقسیم
+تفرقه
+طلاق
+سرگیجه
+گیج و سرگردان
 
 dizzying haze آرایشی
 
@@ -12491,7 +12491,7 @@ docks پرچم neutral click
 docks نگهبان نقطه tracker هاله
 
 
-
+مستند
 جاخالی
 جاخالی عقب
 جاخالی یورش
@@ -12506,7 +12506,7 @@ docks نگهبان نقطه tracker هاله
 جاخالی mechanic
 جاخالی2
 جاخالی3
-
+انجام می‌دهد
 does هرکسی
 does آن hurt
 does آن ساختن یک difference
@@ -12533,15 +12533,15 @@ does این صنف حمله
 doggie diving کلاه‌خود
 dogs hate من
 dogs به location
+در حال انجام
 
 
 
+دلفین
+اهلی کردن
 
 
-
-
-
-
+غالب
 dominant ذهن
 
 dominate موجود
@@ -12549,7 +12549,7 @@ dominate دیو
 dominate عالی shark - triggered
 dominate ذهن
 dominate ذهن محافظت
-
+تحت سلطه
 dominated pandaren freedom اعتبار
 dominating ضربه
 
@@ -12652,7 +12652,7 @@ door انفجار
 door آتش
 
 
-
+همزاد
 doren کشتن اعتبار
 doren مرحله shift
 dormus نگه‌داشتن camels anim
@@ -12676,16 +12676,16 @@ dos و don'ts
 دوبرابر-تیغه lunge
 دوبرابر-لبه thrash
 دوبرابر-stitched woolen شانه‌ها
-
-
+شک
+مشکوک
 doubting ذهن
 douse brazier آتش
 douse ابدی شعله
 douse آتش
 douse شعله‌ها
 douse roof آتش
-
-
+خیس‌شده
+خیساندن
 
 dousing شعله‌ها
 پایین
@@ -12694,15 +12694,15 @@ dousing شعله‌ها
 پایین به زمین
 پایین به wire
 پایینتپه since
-
-
-
-
+دانلود
+در حال دانلود
+تعدیل نیرو
+طبقه پایین
 پایینزمان
 downwind از altairus
 dowse ابدی شعله
-
-
+آب‌یابی
+چرت زدن
 dozing هاله تأخیر
 دی‌پی‌اس
 دی‌پی‌اس جادوگر بحرانی آسیب پاداش
@@ -12731,7 +12731,7 @@ draenei روح بصری 2
 draenei survivor گیج
 draenei مقبره نگهبان طلسم
 
-
+پیش‌نویس
 drag بدن
 drag مین cart
 drag مین cart بررسی
@@ -12861,7 +12861,7 @@ dragonstrike شلوار
 تخلیه ضعیف
 تخلیه world درخت بصری
 تخلیه world درخت بصری 2
-
+تخلیه‌شده
 
 drained از قدرت
 تخلیه ضربه
@@ -12902,10 +12902,10 @@ drakuru مرگ
 drakuru ناپدید شدن blightblood
 drakuru دگرگونی
 drakuru's جمجمه موشک
+درام
 
-
-
-
+نمایشی
+نوشید
 draught از جنگ
 کشیدن
 کشیدن باستانی glyphs
@@ -12928,7 +12928,7 @@ draught از جنگ
 کشیدن sports
 کشیدن vita
 کشیدن آب sample
-
+معایب کار
 drawing کیت
 drawn جادو
 drawn روح
@@ -13018,9 +13018,9 @@ dreamweave جلیقه
 dreamwraps از نور
 
 
-
+خیس آب
 drenched در mojo
-
+لباس زنانه
 
 dress vile موش
 dressed به impress اعتبار
@@ -13030,7 +13030,7 @@ dressed به کشتن
 
 
 drifting vapors از snow lily
-
+مته
 drill زره
 drill یورش
 
@@ -13069,12 +13069,12 @@ drill یورش
 نوشیدن wine
 
 
+نوشیدنی‌ها
 
 
 
 
-
-
+راننده
 driving اعتبار
 
 
@@ -13132,9 +13132,9 @@ drone تحریک
 افتادن zanzil's اکسیر
 افتادن-خاموش دوره‌ای
 افتادن2
-
+قطره
 droplet از y'shaarj
-
+ترک تحصیل‌کرده
 افتاده
 افتاده سلاح
 droppin بمب‌ها
@@ -13147,7 +13147,7 @@ drostan روشن ظهور
 drowned gilnean روح پرواز
 drowned صفحه اثر
 drowned وضعیت
-
+غرق شدن
 drowning مرگ
 drowning militia عروسک
 drowning vehicle exit عروسک
@@ -13195,7 +13195,7 @@ drums روشن کشیدن
 مست sleeping sleep
 مست stupor
 مست vomit
-
+خشک
 
 
 
@@ -13205,27 +13205,27 @@ dual تیغه‌ها
 
 dual wield 2h آزمایش
 ducal's اسب فعال‌سازی
-
+رفیق جان
 due به
-
+دوئل
 duel هاله بررسی
 duel هاله بررسی 01
 duel پرچم
 
-
-
+دوئل‌کننده
+کسل‌کننده
 dull chitinous تمرکز
 dull emberstone تمرکز
 dull pyreshell تمرکز
 dull rhyolite تمرکز
 
+کودن
+
+خنگ
 
 
 
-
-
-
-
+احمق خنگ
 عروسک
 عروسک - lab
 عروسک خشم
@@ -13360,12 +13360,12 @@ dwarven تبر
 
 
 
-
+کاهش یافتن تدریجی
 dyamite انفجار
 
 dying نفس
 dying نفرین
-
+پویا
 
 dynamite هاله
 dynamite انفجار
@@ -13375,7 +13375,7 @@ dynasty از فولاد
 
 each دیگر
 eadric دستاورد
-
+مشتاقانه
 
 eagle چنگال
 eagle چشم
@@ -13393,9 +13393,9 @@ eaglebane مچ‌بند
 زود بازی
 زود صبح فردا
 زود نمایش
-
-
-
+کسب درآمد
+هدفون
+گوش‌ها
 زمین
 زمین پرتو
 زمین انفجار
@@ -13480,7 +13480,7 @@ earthguard relieved اعتبار
 earthliving بصری
 earthliving سلاح
 earthpeace زره سینه
-
+زلزله
 earthquake دوربین shake
 
 earthquake فعال‌سازی
@@ -13490,10 +13490,10 @@ earthshadow حلقه
 earthsoul چکمه
 زمینضربه
 
-
+آسان‌تر
 easier said than تمام شد
 easier said than تمام شد phrase
-
+به‌راحتی
 
 east یخبندانگرگ warmaster
 east طرف
@@ -13501,7 +13501,7 @@ east طرف
 east survey کامل
 east معبد arrival scene
 east معبد دود بمب
-
+عید پاک
 easter lay noblegarden تخم هاله
 eastern آتش هاله
 
@@ -13539,15 +13539,15 @@ eastern آتش هاله
 خوردن through تور
 خوردن trog
 خوردن2
-
-
+خورده‌شده
+در حال خوردن
 
 
 
 
 
 eating orange
-
+می‌خورد
 eavesdropping اعتبار
 ebon تیغه aspirant's پرچم
 ebon تیغه پرچم
@@ -13572,7 +13572,7 @@ ebonsteel کمربند buckle
 
 ebonweave دستکش
 ebonweave ردا
-
+کتاب الکترونیکی
 
 echo انفجار
 echo از archimonde
@@ -13585,7 +13585,7 @@ echoes از past
 echoes از نور
 echoes از lordaeron
 echoes از خاطره
-
+پژواک‌دار
 echoing نبرد فریاد
 echoing غرش
 echoweb سم
@@ -13594,23 +13594,23 @@ eck گاز
 
 eck تف
 
-
+کسوف
 eclipse انرژی
 eclipse نشانگر
 
 eclipse بصری
 
-
-
-
-
+بوم‌شناسی
+علم اقتصاد
+اقتصاد
+زیست‌بوم
 
 eden رشد
 edgar's آیین
 لبه
 لبه از winter
 edicts از رعد king
-
+ویرایش‌شده
 
 
 
@@ -13618,14 +13618,14 @@ edicts از رعد king
 eerie جمجمه
 eerie smolderthorn بت
 اثر
-
+مؤثر
 effective تیم
-
-
+جوشش
+کارایی
 efficiency است کلید
+کارآمد
 
-
-
+شکوفایی
 
 effulgent ابتدایی diamond
 effulgent سایهروح diamond
@@ -13654,14 +13654,14 @@ effulgent وحشی jade
 تخم-splosive رگبار
 
 
-
+ها؟
 ei مرحله
 
 هشت
-
-
-
-
+هجده
+هشتم
+هشتاد
+هر کدام
 either یا
 خروج
 خروج همه passengers
@@ -13689,7 +13689,7 @@ ejection طلسم
 
 
 
-
+آرنج
 elder طلسم
 
 elder shu bandage بصری
@@ -13720,7 +13720,7 @@ electrical اضافه‌بار primer
 electrical شوک
 electrical طوفان
 electrical طوفان pre-هدف
-
+برق‌دار
 electrified زنجیرها
 
 electrified زمین
@@ -13735,8 +13735,8 @@ electro-magnetic ضربان
 electro-شوک
 electro-شوک therapy
 electro-ضربه
-
-
+برق‌گرفتگی دادن
+برق‌گرفتگی
 electroflux بینایی enhancers
 electromagnetic مانع
 
@@ -13744,7 +13744,7 @@ electromagnetic مانع
 electromagnetic ضربان
 electromancer ju'le اعتبار
 
-
+شوک الکتریکی
 electrostatic یورش
 
 
@@ -13756,7 +13756,7 @@ elegon غنیمت
 elegon ظهور آرایشی
 elekk dispersion پرتو
 elekk dispersion پرتو - کشتن اعتبار
-
+عنصر
 عنصری
 عنصری زره
 عنصری backwards مرگ
@@ -13845,11 +13845,11 @@ elementium وحشت
 
 elements نوار
 elendilad احضار script
-
+فیل
 elevator پس‌زدن
-
+یازده
 الف
-
+نخبه
 
 اکسیر
 اکسیر استاد
@@ -13951,26 +13951,26 @@ elune's پاسخ اثر
 elune's آیین از جنگ
 elune's لمس
 elune's غضب
-
+گریزان
 elusive نوشیدنی
 elusive نوشیدنی آرایشی
 elusive قدرت
-
+گریزپایی
 elven device فعال‌سازی ping
 
 elwynn جنگل
 elwynn جنگل گرگ
 
-
-
+ایمیل
+آزاد کردن
 embalming ابر
 
-
-
+خجالت‌زده
+خجالت‌آورانه
 
 embarrassing بازی
 embarrassing خودت
-
+شرمساری
 embedded تیغه
 embedded نیزه
 اخگر انفجار
@@ -14037,7 +14037,7 @@ embrace از shale عنکبوت
 embrace از عنکبوت
 embrace از twisting nether
 embrace از vampyr
-
+زمرد
 emerald acorn اثر
 emerald کیف
 emerald رگبار
@@ -14058,13 +14058,13 @@ emerald زهر
 
 
 
-
+بیرون آمدن
 emerge از snow
 emerge از snow - kun lai
 emerge وضعیت
 emerge احضار
 emerge بصری
-
+ظهور
 
 
 
@@ -14084,7 +14084,7 @@ emergency راکت pack
 emergency راکت-pack
 emergency راکت-pack xtreme
 emergency انتقال
-
+برجستگی
 
 emissary از ناامیدی اعتبار
 emissary از وحشت اعتبار
@@ -14114,12 +14114,12 @@ emissary از hate اعتبار
 حرکت صحبت exclamation
 حرکت صحبت question
 حرکت کار
-
+احساسی
 emotional مانع
 
+پالس الکترومغناطیسی
 
-
-
+همدلی
 empathy از سنگ
 
 
@@ -14192,7 +14192,7 @@ empty wrapper - عروسک طلسم
 
 empyreal تمرکز پرتو
 
-
+فعال کردن
 enable تیغه‌ها cue
 enable caravan رویداد
 
@@ -14205,10 +14205,10 @@ enable unit قاب
 enable vehicle توانایی‌ها
 enable worgen altered شکل
 
+در قفس انداختن
 
 
-
-
+محصور کردن
 
 
 encase در amber
@@ -14610,11 +14610,11 @@ enchanter's کلاه
 رویارویی
 رویارویی رویداد
 رویارویی ظهور
-
+تشویق‌شده
 
 encroaching weed buddy هاله
 
-
+سنگین‌بار
 encumbered هشدار
 پایان
 پایان ambush
@@ -14645,7 +14645,7 @@ endless غضب
 
 endurance از niuzao
 
-
+تحمل کردن
 endure تبدیل
 
 enduring اکسیر از wisdom
@@ -14733,18 +14733,18 @@ energizing خرد کردن
 انرژی usage
 انرژی vortex
 انرژی2
+بی‌حال کردن
+بی‌حال
 
-
-
-
-
+ضعیف کردن
+ضعیف‌شده
 enfeebling ضربه
 
 enforcers آماده
-
+درگیر شدن
 engage در خواهد
 
-
+درگیری مستقیم
 engaging در سه
 
 engine آتش
@@ -14753,14 +14753,14 @@ engine روشن آتش
 
 
 
-
+انگلیسی
 english لطفا
 
 
 
 engraved truesilver حلقه
 engulf در شعله‌ها
-
+بلعیده‌شده در آتش
 engulfed انفجار
 engulfed در شعله‌ها
 بلعیدن تاریکی
@@ -14797,14 +14797,14 @@ enigmatic ابتدایی diamond
 enigmatic سایهروح diamond
 
 
-
-
+لذت بردن
+لذت‌بخش
 enjoying یک سرد یک
 
+بزرگ کردن
 
-
-
-
+روشن‌ضمیر
+روشنگری
 enohar's منفجره arrow
 
 enormous gyreworm وضعیت
@@ -14841,17 +14841,17 @@ enraging ضربه
 enriched lasher ریشه
 
 
-
+به بردگی گرفتن
 enslave دیو
 enslave gronn آرایشی
 
 enslaved روح غیرفعال
-
-
+به دام انداختن
+به دام افتاده
 
 ensnaring تله
 ensorcelled nerubian زره سینه
-
+درهم پیچیدن
 entangliing ریشه بصری
 entangling چنگ
 entangling تور
@@ -14876,17 +14876,17 @@ entangling شلیک
 ورود2
 entering هاله
 entering نبردزمین
+پرشور
+وسوسه‌انگیز
 
-
-
-
+در گور کردن
 entrails دگرگونی
 
-
-
+به دام‌اندازی
+گرفتار
 
 entrapping roots احضار
-
+کارآفرین
 entropic هاله
 
 entropius بدن
@@ -14897,14 +14897,14 @@ enveloping تاریکی
 
 
 enveloping بادها
-
+مسموم کردن
 envenomed خنجر پرتاب
 
 envenomed شلیک
-
+محیط زیست
 
 envoker's سپر
-
+حسادت
 
 eoe scene موسیقی
 eoin's بشکه
@@ -14914,13 +14914,13 @@ ephemeral قدرت
 epic شکست
 epic بنفش پیراهن flex
 
+خوش‌خوراک
 
+تجلی
+قسمت
+برابر
 
-
-
-
-
-
+برابری
 
 تجهیز
 تجهیز flamethrower
@@ -14929,14 +14929,14 @@ epic بنفش پیراهن flex
 تجهیز سلاح
 تجهیز2
 
-
+ریشه‌کن کردن
 eranikus chained invisiibility
 eric's یورش
 eric's pocket معجون
+اممم
 
-
-
-
+خطا کردن
+خطا
 error - نه while mounted
 
 erunak رؤیا هاله 01
@@ -14947,7 +14947,7 @@ erunak's آذرخش
 
 erunak's meatstick بصری
 
-
+فوران کردن
 erupting آتش
 erupting شعله
 erupting یخ
@@ -14956,9 +14956,9 @@ erupting pool از خشم
 
 
 erupting آب
-
+فوران
 escalating قدرت
-
+تشدید
 
 
 escape چنگال‌ها
@@ -14982,10 +14982,10 @@ escorting prince
 
 eskhandar's خشم
 
-
-
+به‌ویژه
+ورزش‌های الکترونیکی
 espresso گرد
-
+انشا
 جوهر flow
 جوهر infused mushroom
 جوهر mango
@@ -15021,12 +15021,12 @@ espresso گرد
 جوهر از wrathion
 جوهر از y'shaarj
 جوهر از yu'lon
+ضروری
+اساساً به‌طور کلی
+تخمین
 
-
-
-
-
-
+زمان رسیدن
+و غیره
 
 
 
@@ -15088,29 +15088,29 @@ eternium runed تیغه
 اثیری shatter
 اثیری روح-trader
 اثیری انتقال
-
+اثیری‌شده
 
 
 etymidian exit عروسک
 etymidian سوار مصونیت
-
-
+سرخوشی
+اروپا
 evacuee ناپدید شدن
 
 evacuee reaches اژدهاآفت
-
-
+طفره رفتن
+تبشیر
 evanor's prison زنجیرها
-
-
-
-
+بخار شدن
+تبخیر
+گریز
+گریزنده
 
 evasive هاله
 
 
 
-
+حتی
 
 
 
@@ -15126,7 +15126,7 @@ evasive هاله
 رویداد success
 رویداد زمان‌سنج تقویت
 
-
+سرانجام
 ever heard از thinking
 ever-سوزان torch
 evergrove druid دگرگونی crow
@@ -15161,7 +15161,7 @@ every زمان
 
 evict روح
 evicted روح
-
+شواهد
 evidence نشانگر
 evidence نشانگر نامرئی
 شر
@@ -15174,7 +15174,7 @@ evidence نشانگر نامرئی
 شر است یک نقطه از view
 شر انتقال بصری only
 شر twin
-
+شکم دریدن
 eviscerate و envenom پاداش آسیب
 eviscerate و envenom discount
 
@@ -15188,7 +15188,7 @@ eviscerator's دستکش
 
 
 evoker کلاس
-
+تکامل
 ewer از jormungar خون
 
 
@@ -15196,23 +15196,23 @@ ewer از jormungar خون
 exactly راست
 exactly همان
 exactly چه من needed
-
+والامقام
 exalted هاله
 exalted هاله اثر
 exalted shattered sun offensive هاله
 exalted با
-
+امتحان
 
 examine jade مجسمه
 
-
+مثال
 exarch's افسون
 exceeded من expectations
 exceeded hype
 
 excellent کار
 
-
+به جز
 exception به rule
 exceptional سلامت
 exceptional مانا
@@ -15233,23 +15233,23 @@ execute زندانی
 
 execute plan
 
+اعدام
 
-
-
-
-
-
+جلاد
+مجری وصیت
+تمرین
+بازدم
 
 exhausted but هنوز رفتن
 exhausted احساس
 
+خسته‌کننده
+خستگی مفرط
 
-
-
-
-
-
-
+نشاط بخشیدن
+سرزندگی
+تبعید کردن
+وجود داشتن
 
 
 exit کمک حالت
@@ -15272,16 +15272,16 @@ exodar valiant's پرچم
 
 exorcise ارواح
 exorcising manifestation از خشم
+جن‌گیری
 
-
-
+جن‌گیر
 
 
 expanded ذهن
-
+گسترش بازی
 expansive ذهن
 expansive روح
-
+انتظار داشتن
 expect unexpected
 expect بدترین
 expected نه کمتر
@@ -15294,12 +15294,12 @@ expedition شعله
 اخراج miasma
 expelled فساد
 expelled hozu دگرگونی
-
+گران
 
 
 experience است بهترین teacher
 
-
+باتجربه
 experienced guide ناپدید شدن فعال‌سازی
 
 
@@ -15326,10 +15326,10 @@ experiment کانال
 خبره tailor
 
 
-
+توضیح دادن
 explain مبارزه
 explain خودت
-
+توضیح
 
 
 انفجار
@@ -15386,11 +15386,11 @@ exploded ماهی
 منفجر رعد سنگ
 
 explodo-rockets چپ
-
+بهره‌کشی
 exploit ضعف
 exploited ضعف
-
-
+سوءاستفاده کردن
+کاشف
 
 انفجار
 انفجار fade دور
@@ -15442,15 +15442,15 @@ expose razorthorn ریشه
 expose خود
 
 expose ضعف
-
+در معرض
 
 
 
 expunge زهر
 expunged گاز
 
-
-
+خون کسی را ریختن
+خون‌ریزی کامل
 
 extending our coverage - رها
 extending حمله
@@ -15458,13 +15458,13 @@ extermination پرتو
 
 external آماده‌سازی
 
-
+خاموش کردن
 extinguish همه زندگی
 extinguish آتش
 extinguish آتش attempt
 extinguish شعله‌ها
-
-
+در حال خاموش کردن
+اضافه
 extra action دکمه cover طلسم
 extra آسیب تضعیف
 extra بزرگ کلاه‌خود sparkle
@@ -15479,12 +15479,12 @@ extract از afterlife
 extract روغن
 extract روغن اثر
 
+فوق برنامه
+خارق‌العاده
 
 
-
-
-
-
+نمایش باشکوه
+افراطی
 extreme آشپزی
 
 extreme hozen-fu اثر
@@ -15605,20 +15605,20 @@ fabulous شعله‌ها
 چهره2
 چهرهکمتر reset
 faceless تبدیل
-
+کف دست به پیشانی
 faces از doom
 facet از ابدیت
-
+رو به
 facing کانال
 facing کانال پرتو
 
 facing اشتباه راه
-
+جناح
 faction تغییر
 
 
-
-
+عامل
+حقایق
 
 fade زره
 fade بیرون
@@ -15633,7 +15633,7 @@ faded جنگل نشان
 faded جنگل مدال
 faded جنگل مدال
 faded به twilight
-
+محو شدن
 fading فساد
 fading نور
 fading خواهد
@@ -15661,10 +15661,10 @@ fahrad's true شکل
 ناموفق آزمون
 شکست
 شکست زمان‌سنج هاله
-
-
+غش
+غش کردن
 faintly-درخشان herb
-
+منصفانه
 fair و square
 
 
@@ -15673,7 +15673,7 @@ fair نقطه
 
 fair هشدار
 
-
+جعلی
 fake خون spurt
 fake مرگ
 fake شلیک
@@ -15726,22 +15726,22 @@ falcon's فراخواندن
 افتادن sheep
 افتادن star
 افتادن vase انفجار
-
+سقوط می‌کند
 falls خاموش
-
+نادرست
 false شروع
 
-
-
-
-
+تزلزل
+خانواده‌ام
+شهرت
+آشنا
 
 family بازی زمان
 family صنف
 
 
 
-
+مشهور
 fan از bananas
 fan از تیغه‌ها
 fan از feathers
@@ -15752,7 +15752,7 @@ fanatic تیغه
 fanatic تیغه اثر
 
 fanatical ضربه
-
+تعصب
 
 fancy بالا کلاه
 fandral آفریننده هاله
@@ -15762,7 +15762,7 @@ fandral's شعله
 نیش از بلور عنکبوت
 fanged شنل pin
 fangs از moon
-
+فوق‌العاده
 fantasy کتاب
 
 far دور
@@ -15776,7 +15776,7 @@ far بینایی
 far بینایی توتم
 far برتر
 far-seeing چشم‌ها
-
+بدرود
 fargo flintlocke مأموریت نامرئی یک
 fargo flintlocke مأموریت نامرئی b
 
@@ -15784,7 +15784,7 @@ farm محتوا
 farm کشتن
 farm جادو گرد poof
 farm فرار کن
-
+کشاورز
 
 
 
@@ -15803,9 +15803,9 @@ farming این رئیس
 سریع track
 سریع2
 fastening زنجیر
-
+سریع‌تر
 faster regrowth طلسم
-
+چاق
 
 fat بلند-fat
 fat بلند-flop
@@ -15829,16 +15829,16 @@ fate رون از fleet پاها
 fate رون از nigh invincibility
 fate رون از ابتدایی انرژی
 fate رون از unsurpassed vigor
-
+پدر
 father winter's یاور
 father winter's یاور unsummon
 
-
-
+خستگی
+خسته‌شده
 
 favor از kings
 favorable بادها
-
+مورد لطف
 
 
 favorite آواز
@@ -15869,7 +15869,7 @@ favorite آواز
 ترسکمتر
 ترسکمتر enabler
 fearless غرش
-
+ترس‌ها
 fearsome زوزه
 fearsome غرش
 fearwurm نشان
@@ -15894,13 +15894,13 @@ feathered خشم
 feathered طلا earring
 
 feathered raptor بازو
-
+سبک چون پر
 feathers از خشم
 feathery گردباد انفجار
 feathery انفجار
-
-
-
+ویژگی
+باروری
+سیر
 feeble بدن
 
 تغذیه
@@ -15934,13 +15934,13 @@ feeble بدن
 تغذیه young
 تغذیهعقب
 feedback فعال‌سازی
-
+فیدر
 
 feeding جنون
 
 feeding جانور
 feeding brood
-
+احساس کردن
 feel بهتر
 feel سوزاندن
 feel flavor
@@ -15954,7 +15954,7 @@ feel flavor
 احساس laid عقب
 احساس tired
 احساس بدتر
-
+احساس می‌کند
 feels مانند
 feels مانند yesterday
 پاها
@@ -15963,8 +15963,8 @@ feels مانند yesterday
 fei li نگهبان هاله
 feign و drown
 feign مرگ
-
-
+وانمودی
+حمله فریبنده
 
 
 
@@ -16131,7 +16131,7 @@ feline برکت
 
 
 
-
+افتاد
 fell نفرین اثر
 fell خاموش
 
@@ -16156,7 +16156,7 @@ felsteel سپر میخ
 
 felstrom رستاخیز
 felsworn گاز نقاب
-
+حس کرد
 
 
 
@@ -16194,7 +16194,7 @@ fengir's هاله
 درنده vermling
 
 
-
+تخمیر کردن
 fern feeder موشک
 fern feeder موشک اثر
 fern feeder بصری
@@ -16202,11 +16202,11 @@ ferocious گاز
 
 ferocious چنگال
 ferocious خشم
-
+درندگی
 fertile زمین
 
-
-
+کود
+حرارت
 fester خون
 festered خون
 festering گاز
@@ -16258,10 +16258,10 @@ fetid meat pile بصری
 fetish بستن
 fetish از hir'eek
 
-
+دشمنی دیرینه
 feugen زنجیر
 feugen tesla غیرفعال
-
+تب
 fever گاز
 feverbite ناپدید شدن
 fevered خون
@@ -16384,10 +16384,10 @@ fieroclast رگبار
 آتشین web spin
 آتشین بال‌ها
 آتشین غضب
+پانزده
 
-
-
-
+پنجم
+پنجاه
 
 fifty درصد
 مبارزه
@@ -16401,7 +16401,7 @@ fifty درصد
 مبارزه jade warlord
 مبارزه wyrm
 مبارزه2
-
+جنگیدن
 fighting ماهی
 fighting شفادهنده rescued هاله
 
@@ -16441,8 +16441,8 @@ figure بیرون
 مجسمه - truesilver گراز
 مجسمه - truesilver خرچنگ
 مجسمه - twilight مار
-
-
+فایل
+فیله
 filet از redgill
 
 fill 15 دایره
@@ -16468,14 +16468,14 @@ fillet کور cavefish
 fillet غول catfish
 fillet از جنون
 
-
+پرکردن
 filling بشکه
 
 filling فلاسک
 filling بشکه
 filling marmot حفره
 
-
+فیلتر
 
 filthling غیرفعال
 
@@ -16497,10 +16497,10 @@ filthling غیرفعال
 نهایی رگبار
 نهایی word
 نهایی غضب
-
+پایان‌بندی
 finale تکمیل مرحله
 finale انفجار
-
+بالاخره
 finally تمام شد برای tonight
 finally افتاده
 
@@ -16533,7 +16533,7 @@ finally گرفت در
 یافتن2
 finding jaina اعتبار
 finding sylvanas اعتبار
-
+پیدا می‌کند
 خوب
 خوب bloodscalp dinnerware
 خوب بلور candelabra
@@ -16553,7 +16553,7 @@ finding sylvanas اعتبار
 
 finger از مرگ
 finger از مرگ coolup
-
+انگشتان
 
 fingers از یخبندان
 fingers از damned
@@ -16734,18 +16734,18 @@ fire's درخشش
 آتششکوفه
 آتشصاعقه
 آتشبمب
-
+آتش‌خواری
 آتشانفجار
 
-
+ترقه‌ها
 firefighting تجهیزات
-
+کرم شب‌تاب
 آتششکل
 آتشنگهبان
 
 firegut ترس طوفان
 firegut ogre تغییرقیافه
-
+شلنگ آتش‌نشانی
 firelands object کانال
 
 fireproof تور
@@ -16813,7 +16813,7 @@ firing میدان توپ
 ماهی snack
 ماهی tails
 ماهی پرتاب
-
+ماهیگیر
 fisherman's ضیافت
 fisherman's کلاه وضعیت
 ماهیگیری
@@ -16824,9 +16824,9 @@ fisherman's کلاه وضعیت
 ماهیگیری poles
 ماهیگیری raft
 fishliver روغن
+مشکوک ماهی‌وار
 
-
-
+شکاف
 مشت cleave
 مشت از cho'gall
 مشت از خشم range پاداش
@@ -16837,8 +16837,8 @@ fishliver روغن
 مشت خرد کردن
 مشت سلاح
 مشت weapons
-
-
+مشت‌زنی
+زد و خورد
 مشت‌ها از رازآلود خشم
 مشت‌ها از شعله
 مشت‌ها از flurry
@@ -16848,7 +16848,7 @@ fishliver روغن
 مشت‌ها از آذرخش
 مشت‌ها از سنگ
 fitful رؤیا
-
+تناسب اندام
 پنج
 پنج چهار سه دو یک
 پنج برو
@@ -16857,9 +16857,9 @@ fitful رؤیا
 پنج درصد نابودی
 پنج stacks
 پنج-شلیک
-
+درست کردن
 fix آیین node
-
+خیره شدن به
 fixate خشم
 fixate پرتو آرایشی
 fixate دیو آفریننده
@@ -16869,16 +16869,16 @@ fixate روشن orange carrier
 fixate onhit غیرفعال
 fixate هدف‌گیری
 fixate فعال‌سازی
-
+متمرکز بر
 fixated جهش
 fixated خشم
 fixated خشم primer
-
+درست‌شده
 fixing issue
 fizzcrank parachute انتقال هدف
 fizzcrank pilot - gett خاموش plane
 
-
+بی‌اثر شدن
 
 fizzy نوشیدنی
 
@@ -16892,7 +16892,7 @@ fizzy انرژی نوشیدن
 پرچم مأموریت
 پرچم wodin's mantid shanker
 flagged برای pvp
-
+پرچم‌ها
 
 flail از go'rath
 flak رگبار
@@ -16900,7 +16900,7 @@ flak رگبار برخورد
 flak توپ
 flak آتش
 flak آتش برخورد
-
+نامطمئن
 شعله
 شعله زره کیت
 شعله arrow
@@ -17129,10 +17129,10 @@ flameward فعال‌شده
 flammable روغن
 flank رئیس
 flank آنها
-
+حمله از جناح
 flanking رشد
 
-
+بال زدن
 شعله
 شعله gun
 شعله بالا
@@ -17201,12 +17201,12 @@ flashback صفحه اثر
 فلاسک از titanic قدرت
 فلاسک از winter's گاز
 فلاسک بالا
-
-
+فلاسک‌ها
+صاف
 flat آسیب reduction
 flat spin وضعیت
 flattery خواهد گرفتن تو nowhere
-
+باد معده خارج کردن
 flawless aquatic نبرد-سنگ
 
 flawless نبرد-سنگ
@@ -17219,15 +17219,15 @@ flawless humanoid نبرد-سنگ
 flawless جادو نبرد-سنگ
 flawless mechanical نبرد-سنگ
 flawless undead نبرد-سنگ
-
+پوست کندن
 
 flayed گوشت
-
+پوست‌کن
 
 
 
 fledgling colossus انتقال
-
+فرار کردن
 flee نبرد
 flee به سایه‌ها
 
@@ -17251,12 +17251,12 @@ fleshbeast دگرگونی
 fleshwerks مرحله
 fletcher's دستکش
 fletcher's دستکش از phoenix
-
+عضله نشان دادن
 flex برداشتن
 flex حمله
-
-
-
+انعطاف‌پذیری
+انعطاف‌پذیر
+در حال عضله نمایی
 
 flickering شعله
 flickering شعله‌ها
@@ -17276,7 +17276,7 @@ flickering شعله‌ها
 پرواز به sholazar
 پرواز به sholazar دوره‌ای
 پرواز بصری وضعیت
-
+پرت کردن
 fling تیغه
 
 
@@ -17298,7 +17298,7 @@ flip به light's hope
 
 
 flitterling گرد
-
+شناور شدن
 
 floating مرگ
 
@@ -17306,7 +17306,7 @@ floating روح
 floating vortex اثر
 
 flock فراخواندن
-
+طغیان
 flood گفتگو
 
 floor است گدازه
@@ -17315,9 +17315,9 @@ floor طومار
 
 flooz برخورد
 flooz وقفه
-
+شکست خوردن
 flour انفجار
-
+شکوفا شدن
 flow از gratitude
 flow از knowledge
 flow از elements
@@ -17329,12 +17329,12 @@ flow از زمان
 flower قدرت
 
 
-
+گل‌ها
 flowers از مرده
 
 fluid مانند آب
 fluid زمان‌سنج تقویت
-
+سیالیت
 fluorescent سبز mechanostrider
 
 flurry تبر
@@ -17344,9 +17344,9 @@ flurry از چنگال‌ها
 flurry از مشت‌ها
 flurry از دندان‌ها
 flurry از xuen
-
+سیفون کشیدن
 flute از ancients
-
+بال‌بال زدن
 
 
 
@@ -17450,16 +17450,16 @@ foaming خشم
 متمرکز ضربات
 متمرکز خواهد
 متمرکز غضب
-
+در حال تمرکز
 
 fog از فساد
 fog از kualdir
 fog از زمان
-
+مه‌آلود
 folded روح آهن
 
 folk موسیقی
-
+مردم عزیز
 دنبال
 دنبال her
 دنبال him
@@ -17473,12 +17473,12 @@ folk موسیقی
 دنبال us
 دنبال تو gut
 دنبال2
-
+دنبال‌کننده
 
 following آن
+دنبال می‌کند
 
-
-
+ترس از جا ماندن
 غذا
 غذا شکستن
 غذا تقویت
@@ -17496,7 +17496,7 @@ fool's طلا
 
 
 
-
+فوتبال آمریکایی
 
 foothold یورش آواز
 
@@ -17525,11 +17525,11 @@ footwraps از quenched آتش
 برای تو
 برای تو information
 برای2
-
-
+علوفه جستن
+بردباری
 forbidden جادو
 forbidding دریا هاله
-
+پیش‌آگاهی شوم
 forbosi throws به tayemba
 نیرو
 نیرو و verve
@@ -17602,7 +17602,7 @@ forcecast احضار shaman
 forcecast احضار zepik
 forcecast switch به seat 3
 نیروطلسم trapcap
-
+اجباری شده
 
 forced باز edict از temperance
 forced به انتخاب
@@ -17627,7 +17627,7 @@ forced به انتخاب
 نیرومند پرتاب
 نیرومند وحشی jade
 
-
+پیش‌بینی
 foreman's افسون‌شده کلاه‌خود
 
 foreman's reinforced کلاه‌خود
@@ -17639,7 +17639,7 @@ foreman's reinforced کلاه‌خود
 جنگل step
 جنگل sup
 
-
+برای همیشه
 
 forge اعتبار
 forge اخگر
@@ -17662,15 +17662,15 @@ forgemaster ظهور آرایشی
 forgemaster's تبر
 
 forgemaster's عصا
-
+فراموش کردن
 forget about آن
 forget آن
-
+فراموش می‌کند
 forgewire تبر
-
+آهنگری
 forgive من
-
-
+بخشش
+فراموش کردم
 forgotten هاله
 forgotten depths بمب
 forgotten hills احضار
@@ -17707,9 +17707,9 @@ forsaken طاعون ابر
 
 
 fort grookin جنگ prep
-
+نقطه قوت
 fortification از shattrath
-
+مستحکم
 
 fortify سنگ هاله
 fortifying نوشیدنی
@@ -17722,16 +17722,16 @@ fortifying نوشیدنی
 استقامت فعال‌سازی
 
 
+خوشبختانه
 
-
-
+چهل
 
 
 
 
 fossilized بچه
 
-
+جنگید
 کثیف
 کثیف انفجار
 کثیف سرما
@@ -17746,9 +17746,9 @@ fossilized بچه
 کثیف stream
 کثیف زهر
 کثیف آب‌ها
-
+پلیدی
 foulstream توتم
-
+پیدا کرد
 
 found هدف
 foundations از courage
@@ -17759,8 +17759,8 @@ fountain از skulls
 چهار hour حمله
 چهار قطعه پاداش
 چهار senses نوشیدنی
-
-
+چهارده
+چهارم
 
 fox کیت
 
@@ -17769,7 +17769,7 @@ fox کیت
 fps افتادن
 fps بازی
 
-
+شکستگی
 
 
 fractured chimera's چشم
@@ -17788,12 +17788,12 @@ frail روح
 
 
 قاب
-
+فرانسه
 
 
 frantic جهش
 
-
+ساییده
 freak بیرون
 freakin' laser پرتو
 مجانی
@@ -17841,7 +17841,7 @@ freakin' laser پرتو
 
 
 
-
+آزادکار
 مجانیباد brave
 انجماد
 انجماد anim
@@ -17876,7 +17876,7 @@ freakin' laser پرتو
 یخ‌زدن باد
 یخ‌زدن بادها
 freezya انفجار
-
+فرانسوی
 frenetic یورش
 دیوانه یورش
 دیوانه bloodthirst
@@ -17916,22 +17916,22 @@ frenzyheart's خشم
 تازه lockout
 تازه pine scent
 تازه شروع
-
+دانشجوی سال اول
 freya عروسک
 freya عروسک آبی
 freya عروسک سبز
 freya عروسک زرد
 freya احضار صندوق
 freya's طلسم
-
+جمعه
 friday's بازو از law
-
+سرخ‌شده
 
 friend افزودن
 friend از blackmaw
 
 
-
+دوستانه
 
 
 friendly صنف
@@ -17941,7 +17941,7 @@ friendly npc defensive طلسم
 
 
 
-
+ترساندن
 
 
 frightened provincial سرباز
@@ -17962,7 +17962,7 @@ frigid frostling infrigidate هاله
 frigid چنگ
 
 frill انفجار
-
+قورباغه
 
 
 
@@ -17977,7 +17977,7 @@ frill انفجار
 از2
 جلو
 جلو توپ
-
+از جلو
 یخبندان
 یخبندان جذب
 یخبندان زره
@@ -18226,18 +18226,18 @@ frozengore's پس‌زدن
 frs مأموریت اعتبار
 
 
-
-
+ناکام
+ناامیدکننده و آزارنده
 frustratingly سخت
-
-
+ناکامی
+سرخ کردن
 frying pan ضربه
 
 fuck خاموش
 fuck آن
 fuck این
 fuck تو
-
+گند خورده
 fucked بالا
 
 
@@ -18246,7 +18246,7 @@ fucked بالا
 fucking ترک من alone
 
 
-
+سوخت
 fuel بشکه
 fuel تانک خشم
 پر
@@ -18279,8 +18279,8 @@ fuel تانک خشم
 
 
 fully weaponized mechanical همراه
-
-
+غرش انفجاری
+دست‌پاچگی
 fumper تله
 
 
@@ -18301,7 +18301,7 @@ fungal رشد
 fungal ضربه
 
 funky monkey نوشیدنی
-
+خنده‌دار
 
 funny thing است
 funny تو mention
@@ -18337,8 +18337,8 @@ furnace آتش b
 furnace آتش c
 furnace آتش بصری
 furnace سنگ
-
-
+پشمالو
+افزون بر این
 خشم
 خشم از al'akir
 خشم از cho'gall
@@ -18371,7 +18371,7 @@ furnace سنگ
 خشم warrior
 
 furyhammer's مصونیت
-
+فیوز
 fuse زره
 fuse زره هدایت
 fuse آذرخش
@@ -18381,14 +18381,14 @@ fuse فلز
 fused زره
 
 
-
+همجوشی
 fusion هسته
 fusion هسته trample
 fusion مشت
 fusion برش
 fusion سرعت
 future روشن آتش
-
+برای اطلاع
 
 
 ga'trul مرحله shift
@@ -18416,7 +18416,7 @@ gahz'rilla میخ هدف picker
 gain solar قدرت
 gain whirlwind سلاح
 gaining سرعت
-
+کهکشان
 galaxy مغز
 
 gale نیرو
@@ -18426,9 +18426,9 @@ gale ضربه
 gale باد
 gale بادها
 gall's انفجار
-
-
-
+کشتی بادبانی
+گالری
+چهارنعل
 بازی
 بازی changer
 بازی crashed
@@ -18445,7 +18445,7 @@ gall's انفجار
 بازی sense
 بازی sports
 بازی زمان کارت
-
+بازی‌ها
 بازی chair
 بازی keyboard
 بازی mouse
@@ -18458,11 +18458,11 @@ gamon زنجیر 2
 
 
 gan'jo's رستاخیز
-
+دار و دسته
 
 gank جوخه
-
-
+گنک شده
+گنک کردن
 
 gap پرش
 
@@ -18493,7 +18493,7 @@ garrosh جهش
 garrosh دگرگونی
 
 garrosh's zeppelin روشن آتش
-
+خفه کردن با سیم
 garrote - سکوت
 گاز
 گاز bladder
@@ -18508,9 +18508,9 @@ gaseous آفت
 
 gaseous bloat محافظت
 
-
+زخم عمیق
 gasping برای نفس
-
+نفخ‌دار
 
 gastric انفجار
 دروازه
@@ -18546,7 +18546,7 @@ gateways murket و shaadraz
 گردآوری آب
 gathered نوشیدنی
 
-
+جمع‌آوری‌کننده
 
 
 
@@ -18564,10 +18564,10 @@ gathering جنگل heart
 دستکش از آهن برج
 دستکش از دریا
 دستکش از unbound devotion
-
+داد
 gavis greyshield اعتبار
 
-
+همجنسگرا
 gazban آب شکل
 خیره
 خیره از occu'thar
@@ -18576,7 +18576,7 @@ gazban آب شکل
 خیره از سیاه prince
 
 gdkp فرار کن
-
+تولید ناخالص داخلی
 تجهیزات
 تجهیزات بررسی
 تجهیزات icon
@@ -18605,7 +18605,7 @@ geist دیوار walk
 جواهر perfection
 جواهر studded band
 جواهر-studded چرم کمربند
-
+جواهرتراشی
 
 gemmed و افسون‌شده
 gemmed مس دستکش
@@ -18617,24 +18617,24 @@ general گفتگو
 
 
 generate خشم
-
-
+عمومی و کلی
+پیدایش
 genesis rebirth پاداش
 
 
 genn greymane worgen دگرگونی
 
-
-
+ژانر
+ملایم
 
 gentleman کشتن اعتبار
+اصیل
 
 
+جغرافیا
 
-
-
-
-
+آلمانی
+آلمان
 گرفتن
 گرفتن یک چنگ
 گرفتن یک hogtied razormane
@@ -18680,7 +18680,7 @@ gentleman کشتن اعتبار
 گرفتن با بار
 گرفتن wrecked
 گرفتن تو head بیرون
-
+می‌گیرد
 گرفتن
 گرفتن around با shado-pan
 گرفتن بهتر
@@ -18738,9 +18738,9 @@ ghastly غرش
 روح-forged legplates
 روح-forged شانه‌ها
 ghostbusters پرتو
-
+بی‌خبر رها شد
 روحشکل
-
+غیب شدن
 روح‌وار
 روح‌وار backfire
 روح‌وار چنگال
@@ -18792,7 +18792,7 @@ giantmaim مجموعه پاداش
 
 giantstalker یک
 
-
+هی برو
 
 gidwin's سلاح روغن
 giest پرتاب
@@ -18825,7 +18825,7 @@ giest پرتاب
 هدیه از xavian
 هدیه از twilight
 هدیه turn-در
-
+گیگابیت
 gigantic ضربه
 gigantic ضیافت
 gigantic کلاه‌خود sparkle
@@ -18845,7 +18845,7 @@ gilneas قهرمان
 gilneas احضار استاد هاله
 
 
-
+زرافه
 giraffe شکل
 
 
@@ -18854,8 +18854,8 @@ girdle از ruination
 girdle از سپیده
 
 
-
-
+دوست دختر
+دخترها
 giselda دگرگونی dnd
 
 بده
@@ -18898,11 +18898,11 @@ giselda دگرگونی dnd
 بده summer scorchling incense
 بده آب سطل
 بده2
-
+داده‌شده
 given راست click instruction
 given آن
-
-
+می‌دهد
+دادن
 giving یک hand
 
 gizlock's عروسک
@@ -18929,16 +18929,16 @@ gjalerbron زندانی روح relay
 یخچالی جلیقه
 یخچالی waistband
 یخچالی wrists
-
-
-
+منجمد کردن
+یخچال طبیعی
+خوشحالم
 glad به بودن عقب
 glad به کمک
 glad تو اینجا
 
 glade singer مدال
 
-
+تیغه دوسر
 glaive رگبار
 glaive برخورد
 
@@ -18948,7 +18948,7 @@ glaive پرتاب
 
 تابش
 تابش از tribunal
-
+شیشه
 glass ماهیگیری bobber
 glass پنهان
 
@@ -18981,7 +18981,7 @@ global thermonuclear جنگ
 
 
 glopgut rescue مرحله
-
+باشکوه
 
 glory از ancestors
 glory از jouster
@@ -19501,14 +19501,14 @@ glutinous زهر
 نماد از zen پرواز
 نماد از zen meditation
 نماد از zen posture
-
+مدیر بازی
 
 
 gnarl's bough عروسک
 
-
+دندان قروچه
 gnashing دندان‌ها
-
+جویدن
 gnaw استخوان
 
 
@@ -19605,9 +19605,9 @@ gnomish x-پرتو specs
 برو west
 برو2
 
+بز
 
-
-
+بی‌نظیر
 gob جوخه شعله
 gob جوخه استاد heartbeat
 gob جوخه استاد احضار
@@ -19661,10 +19661,10 @@ gob جوخه طلسم override
 گابلین nurse شفا طلسم
 
 god رده
-
-
-
-
+الهه
+خداگونه
+می‌رود
+زود زود
 رفتن
 رفتن afk
 رفتن backwards
@@ -19686,11 +19686,11 @@ god رده
 طلا farming
 طلا مدال
 طلا2
+طلایی
 
+گلف
 
-
-
-
+رفته
 خوب
 خوب afternoon
 خوب و شر
@@ -19730,7 +19730,7 @@ god رده
 خداحافظ2
 
 gorefiend's چنگ
-
+گوریل
 گرفت
 گرفت یک idea
 گرفت buffed
@@ -19741,37 +19741,37 @@ gorefiend's چنگ
 گرفت sidetracked
 گرفت کار در صبح
 گرفت تو
-
+گرفتمت
 
 gotta فرار کن
 gotta کار فردا
 
-
-
+معدل
+جی‌پی‌اس
 گرفتن
 گرفتن چیزی به خوردن
 گرفتن chance
 grabbing یک نوشیدن
 grabbing غذا
+برازنده
+نمره
+فارغ‌التحصیل
+جشن فارغ‌التحصیلی
 
+پدربزرگ
+مادربزرگ جان
+مادربزرگ
+بابابزرگ
 
+انگور
 
-
-
-
-
-
-
-
-
-
-
-
+چمن
+سپاسگزار
 
 
 graveyard فرار کن
-
-
+جاذبه زمین
+خاکستری
 
 
 عالی
@@ -19788,16 +19788,16 @@ graveyard فرار کن
 عالی2
 بزرگ‌تر نامرئی
 طمع
-
+حریص
 سبز
 سبز آتش است بد
 سبز پرچم
+درود
 
 
-
-
-
-
+اذیت کردن بازیکنان
+وخیم
+کباب‌پز
 
 grind برای hours
 grind pays خاموش
@@ -19817,12 +19817,12 @@ grinding طلا
 گروه project
 گروه بالا
 گروه2
-
+رشد کردن
 grow از آن
 grow بالا
 
-
-
+گمشو
+باید برم
 نگهبان
 نگهبان druid
 نگهبان از باستانی kings
@@ -19855,47 +19855,47 @@ guess چه
 صنف vote
 صنف website
 صنف2
-
-
-
-
-
+هم‌انجمنی
+هم‌گیلدی
+گیلدها
+احساس گناه
+گناهکار
 
 gut احساس
-
+یارو
 
 guys ما می‌تواند انجام این
+باشگاه ورزشی
+ژیمناستیک
 
 
 
-
-
-
-
+زیستگاه
+هکر
 داشت
 داشت یک احساس
 داشت یک خوب رؤیا
 داشت یک کابوس
 داشت نه
-
-
-
-
+هاها
+هاهاها
+هاهاهاها
+تگرگ
 
 نیم
 نیم asleep
 نیم سلامت
 نیم مانا
 halfway آنجا
-
+هالووین
 halls از آذرخش
 halls از سنگ
 
 
 hammer از justice
 hammer از غضب
-
-
+همستر
+زردپی
 
 hand در hand
 hand از freedom
@@ -19907,7 +19907,7 @@ hand از salvation
 
 handle آن
 handle دشمنان
-
+دست‌ها
 hang در آنجا
 hang در آنجا phrase
 hang روشن
@@ -19935,20 +19935,20 @@ happy به کمک
 سخت بار
 سخت کار pays خاموش
 سخت2
-
+سخت‌کیش
 hardcore بازی
 hardcore صنف
 hardcore بازیکن
+سخت‌تر
+به ندرت
+گیرکرده
 
-
-
-
-
+زیان‌آور
 
 دارد
 دارد نه زندگی
 دارد نه
-
+هشتگ
 
 
 
@@ -19956,10 +19956,10 @@ hardcore بازیکن
 
 hate این بازی
 
-
-
+منفور
+متنفر است
 hating این
-
+تسخیر کردن
 داشتن
 داشتن یک خوب روز
 داشتن یک خوب یک
@@ -19974,7 +19974,7 @@ havent cleared این room
 havent played در years
 
 
-
+شاهین
 او
 او believes
 او brings
@@ -20030,12 +20030,12 @@ havent played در years
 
 head و شانه‌ها above
 head به head
-
+سردرد
 heading آنجا اکنون
-
+هدفون بزرگ
 heads بالا
 heads بالا information
-
+هدست
 شفا
 شفا من
 شفا over زمان
@@ -20044,7 +20044,7 @@ heads بالا information
 شفا خودت
 شفا2
 شفا3
-
+شفا یافته
 هیلر
 شفادهنده died
 شفادهنده needed
@@ -20065,12 +20065,12 @@ heads بالا information
 سلامت2
 جانسنگ
 healthstone اکنون
-
+سالم
 
 
 hear من بیرون
 
-
+شنوایی
 
 heart و روح
 heart حمله
@@ -20081,10 +20081,10 @@ heart ضربه
 
 heat موج
 سنگین
-
-
+هه‌هه
+میراث خانوادگی
 heirloom تجهیزات
-
+نگه داشت
 
 
 سلام
@@ -20104,15 +20104,15 @@ heirloom تجهیزات
 کمک3
 
 helpful به‌عنوان همیشه
+در حال کمک
+کمک می‌کند
+از این رو
 
 
 
 
-
-
-
-
-
+گیاه‌شناس
+گیاهان دارویی
 
 اینجا
 اینجا به کمک
@@ -20133,12 +20133,12 @@ heroic حالت
 heroic حمله
 
 heroic ضربه
-
+قهرمانی کردن
 heroism اکنون
+مال او
+خودش
 
-
-
-
+نفرین جادویی
 hex آن
 هی
 هی همه
@@ -20150,7 +20150,7 @@ hex آن
 سلام
 سلام friend
 
-
+خواب زمستانی
 
 hidden جواهر
 پنهان
@@ -20166,17 +20166,17 @@ hidden جواهر
 بلند pop
 بلند skill
 بلند stacks
+راستش
 
-
-
-
-
-
+بزرگراه
+هی‌هی
+پیاده‌روی کوهستان
+خنده‌دار بسیار
 تپه
 
 
-
-
+خودش را
+اشاره
 
 
 
@@ -20197,11 +20197,11 @@ hidden جواهر
 ضربه2
 ضربات بستن به home
 ضربات different
-
-
-
-
-
+هوم
+همم
+هاکی
+بیلچه
+حرف مفت
 نگه‌داشتن
 نگه‌داشتن دی‌پی‌اس
 نگه‌داشتن هیچ عقب
@@ -20214,7 +20214,7 @@ hidden جواهر
 نگه‌داشتن تو آتش
 نگه‌داشتن تو position
 نگه‌داشتن2
-
+نگه می‌دارد
 
 holiday نبردزمین
 
@@ -20231,52 +20231,52 @@ holiday نبردزمین
 مقدس shit
 مقدس شوک
 مقدس غضب
+خانه
+دلتنگ خانه
+تکلیف مدرسه
+رفیق صمیمی من
+رفقا
+
+صادقانه
 
 
-
-
-
-
-
-
-
-
+ماه عسل
 
 honor کشتن
 honor امتیاز
 honor تاس
-
-
+شرافتمند
+مفتخر
 honored با
 
 hope برای بهترین
+امیدوار بود
+امیدوار
 
-
-
-
-
+امیدها
+امید واهی
 
 horde یا alliance
 horde بازیکن
-
+افق
 horn از winter
-
+شهوانی
 
 
 
 اسب
 اسب2
-
-
-
+بیمارستان
+خوابگاه مسافران
+خصمانه
 داغ
 داغ pink
 داغ2
+هتل
 
-
-
+اصلاحیه فوری
 hotfix دارن میان
-
+کلید میانبر
 
 hour بلند صف
 
@@ -20328,24 +20328,24 @@ how's weather
 
 چطور2
 چطور3
-
-
+سلام رفیق
+با این حال
 زوزه از وحشت
 howling انفجار
 
 
-
+بغل
 عظیم
+هان؟
 
 
 
-
-
-
+فروتن
+مرطوب
 
 hundreds از hours
 hungering سرد
-
+گرسنه
 hungry اکنون
 hunt آنها پایین
 شکارچی
@@ -20357,16 +20357,16 @@ hunter's نشان
 عجله کن
 
 
-
-
-
-
-
+صدمه دیده
+درد دارد
+درد می‌کند
+شوهر
+آب بنوش
 hymn از hope
-
-
+هیجان تبلیغاتی
+هیجان‌زده
 hyped بالا
-
+فرضیه
 من
 موافقم
 من تقریبا forgot
@@ -20728,19 +20728,19 @@ i've بوده آنجا
 یخ در their veins
 یخ lance
 یخ تله
-
+بلوک یخ
 icebound استقامت
 
 
-
+نمادین
 icy لمس
 
 
 id rather نه
-
+برام مهم نیست
 
 identify problem
-
+اصلاً برام مهم نیست
 
 
 اگر
@@ -20749,44 +20749,44 @@ identify problem
 اگر تو say پس
 اگر تو say پس بله
 اگر2
-
+نادان
 
 ignore آن
 ignore بازیکن
 ignore آن
 ignore دشمنان
-
+اگر درست یادم باشد
 
 ill انجام آن فردا
-
-
-
+غیرقانونی
+غیرمنطقی
+سطح آیتم
 
 
 im خوب با آن
 im نه tired
 
+بیش از حد قوی
+به نظر فروتنانه من
+نابالغ
+
+مهاجرت
+آتش زدن
+جاودانه
+
+به نظر من
 
 
 
-
-
-
-
-
-
-
-
-
-
+مهم
 important نقطه
 
+غیرممکن
 
-
-
+بهبود دادن
 improved ناپاک presence
 improving من skills
-
+بداهه‌سازی
 improvise یک plan
 
 در
@@ -20831,109 +20831,109 @@ improvise یک plan
 در تو position
 در2
 در3
-
+دارند می‌آیند
 incanter's طلسم
-
-
-
-
+ناتوان کردن
+تجسم
+اینسل
+خاکستر کردن
 
 دارن میان
 دارن میان enemies
 incomparably بهتر
 
-
-
-
-
-
-
-
-
+باورنکردنی
+غیرقابل دفاع
+مستقل
+نشان دادن به
+نیلی
+داخل خانه
+نابرابری
+نابخشودنی
 عفونت
 inferno انفجار
+تورم
+اینفلوئنسر
 
-
-
-
-
+آغاز کردن
+جوهر
 مسافرخانه
 inner آتش
 inner خواهد
-
+تقویت مانا
 innervate من
 
 insane grind برای آن
 insane بازی
 
-
-
-
+حشره
+ناامن
+داخل
 inside بیرون
 inside دایره
 inside سیاه‌چال
 inspect من
-
+الهام‌گرفته
 insta کشتن
-
+اقساط
 
 instance پر
 instance نه reset
 
-
+اینستنس‌ها
 فوری
 فوری طلسم
 فوری classic
+به جایش
+بیمه
 
 
 
+تعامل
 
+جالب
 
+رابط کاربری
+میان‌پرده
 
-
-
-
-
-
-
-
+اینترنت
 internet است عقب
 internet went پایین
 قطع کن
 وقفه rotation
 وقفه طلسم
-
-
-
-
+تقاطع
+مداخله کردن
+ارعاب
+عمداً مردن
 به
 inv من
 invalid نقطه
-
-
+سرمایه‌گذاری
+شکست‌ناپذیر
 نامرئی
 
 دعوت کن
 دعوت کن من به صنف
 دعوت کن sent
 دعوت کن به گروه
-
+دعوت‌شده
 invited به صنف
 invites رفتن بیرون
+نیایش
+فاکتور
 
-
-
-
+در دنیای واقعی
 
 
 
 آهن
 آهن qon
 
-
+از قضا
 ironically وحشتناک
-
-
+کنایه
+اعصاب‌خردکن
 است
 است هرکسی آنجا
 است همه‌چیز باشه
@@ -21008,8 +21008,8 @@ isle از رعد
 آن windy
 آن worth آن
 آن تو decision
-
-
+ایتالیایی
+ایتالیا
 
 
 
@@ -21019,42 +21019,42 @@ its یک tie
 its یک ارتقا
 its نه یک ارتقا
 its نه راکت science
-
-
-
-
+خودش هم
+عاج
+ضربه سریع
+الاغ
 
 jade جنگل
 
 jaw افتاده
+جاز
+حسود
+حسادت شدید
 
-
-
-
-
+آدم عوضی
 jerk خاموش
 
-
+جواهرساز
 
 
 ji-kun بال‌ها
 
 
 
-
+دویدن آرام
 
 
 join our صنف
 
-
+پیوست
 joining جدید صنف
+می‌پیوندد
+جوک
+شوخی کردن
 
+سفر
 
-
-
-
-
-
+دسته بازی
 
 
 پرش
@@ -21062,7 +21062,7 @@ joining جدید صنف
 پرش به دیگر طرف
 jumping through دروازه
 
-
+کوچک‌تر
 فقط
 فقط یک heads بالا
 فقط یک little بیشتر
@@ -21093,13 +21093,13 @@ jumping through دروازه
 فقط3
 
 justice امتیاز
-
+موجه
 justify آن
 
 
 
 
-
+کارما
 
 دژ
 دژ fighting
@@ -21112,8 +21112,8 @@ justify آن
 
 
 بشکه خرد کردن
-
-
+نگه می‌دارد همیشه
+نگه داشته
 
 کلید
 کلید level
@@ -21129,11 +21129,11 @@ justify آن
 لگد طلسم
 لگد جادوگر
 لگد2
-
+لگد خورد
 kicked از گروه
 kicked از صنف
 kicked از حمله
-
+بچه
 kidney شلیک
 
 کشتن
@@ -21155,7 +21155,7 @@ kidney شلیک
 کشتن machine
 کشتن spree
 کشتن زباله
-
+می‌کشد
 
 kind از
 kind از یک بزرگ قبوله
@@ -21163,20 +21163,20 @@ kind از بد
 kind از خوب
 
 
-
-
+پادشاهی
+بوسه
 kiss من ass
-
+آشپزخانه
 
 kite آن
 kite افزودن
 kite دشمنان
 kite آنها
+کایت کردن
 
-
-
-
-
+زانو
+زانو زدن
+می‌دانست
 
 
 knock آن خاموش
@@ -21189,8 +21189,8 @@ knocked عقب
 دانستن2
 
 
-
-
+شناخته‌شده
+می‌داند
 
 
 
@@ -21209,12 +21209,12 @@ lag میخ
 
 
 دریاچه
-
-
+آدم بی‌مزه
+چراغ
 
 
 language مانع
-
+لپ‌تاپ
 بزرگ
 larger than زندگی
 
@@ -21241,22 +21241,22 @@ last زمان
 بعدا2
 
 
-
+خندیدن
 laugh بیرون loud
 laughing بیرون loud
 گدازه
 گدازه انفجار
 گدازه lash
-
-
+اسطوخودوس
+قانون
 lay روشن hands
+توقف بین پرواز
+تنبل
 
 
 
-
-
-
-
+برگ
+لیگ
 جهش از faith
 
 learn از آن
@@ -21264,14 +21264,14 @@ learn از mistakes
 learn بازی
 learn به باخت
 
-
+یاد گرفت
 learned من lesson
-
+یادگیری
 
 learning فرار کن
-
+یاد می‌گیرد
 چرم
-
+چرم‌کار
 
 ترک
 ترک گروه
@@ -21282,7 +21282,7 @@ learning فرار کن
 ترک هیچ روشن table
 ترک گروه و rejoin
 ترک2
-
+ترک‌کننده بازی
 
 
 leaving گروه
@@ -21297,17 +21297,17 @@ leaving گروه اکنون
 چپ turn
 پا
 پا جاروب
-
+قانونی
 اسطوره
 
 legendary شنل
 legendary بازی
 legendary مأموریت
-
+واقعی و درست
 پاها
 
-
-
+قرض دادن
+طول
 کمتر
 کمتر است بیشتر
 کمتر طلسم
@@ -21350,18 +21350,18 @@ lets گرفتن آن
 lets گرفتن این bread
 lets برو
 lets برو again
-
+نامه
 
 level سقف
 level بالا
 leveling یک profession
+معلق شدن
 
 
-
-
+کتابخانه
 library کتاب
 
-
+دروغ
 lie پایین
 زندگی
 زندگی و مرگ
@@ -21391,34 +21391,34 @@ lie پایین
 مانند comparing
 مانند برای example
 مانند من said
+دوست داشت
+احتمالاً
+دوست دارد
+همچنین
+لیموترش
+حد
 
-
-
-
-
-
-
-
+خط
 line از بینایی
 
 link آن
 link آن در گفتگو
 
 
-
-
+لب
+لب‌ها
 گوش کن
 گوش کن به من
 گوش کن به strategy
 گوش کن بالا
 listening به موسیقی
-
-
-
+روشن و هیجان‌انگیز
+واقعاً به معنای واقعی
+ادبیات
 
 
 little توسط little
-
+زندگی کردن
 live و learn
 live و بگذار live
 live در لحظه
@@ -21426,33 +21426,33 @@ live موسیقی
 live با آن
 
 
-
+زندگی کرد
 lived بالا به hype
-
-
+زندگی‌ها
+در حال زندگی
 living بمب
 living در یک fantasy
 living rent آزاد
 
 living under یک rock
+مارمولک
+
+خخخخ
 
 
-
-
-
-
+در حال بارگذاری
 loading در
 loading صفحه
-
-
+وام
+محلی
 
 local غذا
 
 
-
+قفل
 lock احضار
 locked بیرون از instance
-
+قفل نمونه
 گزارش
 گزارش ماهیگیری
 گزارش در
@@ -21463,19 +21463,19 @@ logging خاموش
 logging روشن
 logging روشن به‌زودی
 logging بیرون
+منطقی
 
 
 
 
 
+لول
 
-
-
-
+لندن
 lone گرگ
 lone گرگ strategy
-
-
+تنهایی
+تنها و دلگیر
 بلند
 بلند طلسم
 بلند روز در کار
@@ -21491,8 +21491,8 @@ lone گرگ strategy
 نگاه کن بیرون
 نگاه کن دیگر راه
 نگاه کن2
-
-
+نگاه کرد
+در حال نگاه
 looking برای یک صنف
 looking برای گروه
 looking برای شفادهنده
@@ -21510,7 +21510,7 @@ looks مانند
 غنیمت رئیس
 غنیمت verbing
 غنیمت2
-
+غارت
 los کشیدن
 باخت
 باخت خشم
@@ -21518,7 +21518,7 @@ los کشیدن
 باخت چیزی
 باخت2
 
-
+می‌بازد
 باختن
 باختن من ذهن
 باختن من sanity
@@ -21539,9 +21539,9 @@ love آن
 love آن
 love این بازی
 
-
-
-
+دوست داشته شده
+دوست‌داشتنی و زیبا
+عاشق است
 loving این
 پایین
 پایین خون pressure
@@ -21561,21 +21561,21 @@ loving این
 پایین2
 lower کلاس
 
+یواشکی
 
+خوشبختانه که
+خوش‌شانس
+چمدان
 
-
-
-
-
-
-
-
+ناهار
+ریه‌ها
+شهوت
 lynx یورش
-
+متن ترانه
 گرز
 
 
-
+عصبانی
 
 
 
@@ -21588,14 +21588,14 @@ made من laugh
 mage کلاس
 mage غذا
 mage دروازه
-
+سرخابی
 جادو
 جادو مصونیت
-
-
-
+جادویی
+باشکوه و عالی
+پست
 mail من
-
+صندوق پست
 اصلی
 اصلی حساب
 اصلی argument
@@ -21621,7 +21621,7 @@ mail من
 ساختن من
 ساختن یا شکستن
 ساختن بیشترین از آن
-
+می‌سازد
 makes نه sense
 
 makes sense اکنون
@@ -21633,8 +21633,8 @@ making غذا
 
 
 
-
-
+حرص خوردن
+در حال حرص خوردن
 
 
 man بالا
@@ -21644,9 +21644,9 @@ man بالا
 مانا معجون
 مانا tide توتم
 مانا2
+مدیریت کردن
 
-
-
+له و لورده کردن
 
 بسیار
 بسیار2
@@ -21660,10 +21660,10 @@ marked برای مرگ
 بازار price
 marking اهداف
 marksmanship شکارچی
+خرمایی
+متأهل
 
-
-
-
+شگفت‌آور
 نقاب
 mass دفع
 
@@ -21675,24 +21675,24 @@ mass طلسم بازتاب
 استاد
 استاد looter
 استاد از ghouls
-
+اساتید
 
 mastery آمار
 
-
+همسر
 
 mathematically بهتر
-
+مات
 matter از fact
-
+پخته
 دریدن
 حداکثر instances
 حداکثر level
 maxed بیرون professions
+به حداکثر رساندن
 
 
-
-
+ممکن است
 may من
 شاید
 شاید بعدا
@@ -21706,19 +21706,19 @@ may من
 من neither
 من هم
 من2
+چمنزار
+وعده غذا
+منظور داشتن
+معنادار
+در همین حال
 
-
-
-
-
-
-
+مکانیک
 mechanic دارن میان
 
 مدال
-
-
-
+دارو
+مراقبه
+ملاقات کردن
 meet در entrance
 meet در رئیس
 meet در سیاه‌چال
@@ -21728,43 +21728,43 @@ meet در وسط
 
 
 meeting سنگ
+ملاقات می‌کند
 
-
-
-
-
+سرور بزرگ
+معمولی بی‌حال
+مالیخولیا
 نزدیک
 نزدیک دی‌پی‌اس
 
 
-
+میم
 mend حیوان
 mental شکستنپایین
 mental استقامت
 mental بازی
 mental سلامت
 mental یادداشت
+بازرگان
 
 
 
 
 
 
-
-
+نامرتب
 messy فرار کن
-
+ملاقات کرد
 
 
 meta برداشتن
 فلز
 فلز موسیقی
 
+متاورس
 
-
-
+مکزیک
 mic بررسی
-
+میکروفون
 
 mid مبارزه
 mid بازی
@@ -21773,20 +21773,20 @@ mid رده
 وسط کلاس
 وسط زمین
 وسط از داستان
-
-
+نیمه‌شب
+امتحان میان‌ترم
 قدرت
 قدرت به‌عنوان چاه
 قدرت به‌عنوان چاه دژ رفتن
 قدرت به‌عنوان چاه تلاش
 قدرت کار اکنون
 توانا ضربه
-
+کوچ
 
 miles بهتر
 miles بدتر
 
-
+هزاره‌ای
 
 
 ذهن
@@ -21800,92 +21800,92 @@ miles بدتر
 ذهن اگر من join
 ذهن sear
 ذهن میخ
-
+بازی ذهنی
 مین
-
-
-
+معدنچی
+حداقلی
+کمینه کردن
 
 
 
 خدمتگزار
 
 دقیقه
+معجزه
+آینه
 
-
-
-
-
-
+سوءتفاهم ارتباطی
+گمراه کردن
+گمراه‌سازی
 misdirection روشن تانک
-
-
+بیچاره
+اشتباه خواندن
 
 miss boat
 miss قدیمی days
-
+از دست داد
 
 missed این بازی
-
+خطا می‌کند
 
 missing جنگل برای trees
 مأموریت accomplished
 مأموریت briefing
 مأموریت کامل
 مأموریت ناموفق
-
+غلط املایی
 
 
 
 mists از pandaria
 
+سوءتفاهم
+اشتباه فهمیده‌شده
 
 
 
+بازی آنلاین گروهی
 
-
-
-
-
-
+موبا
+موبایل
 
 mobile تعمیر
+ماد
+ماد‌سازی
 
+اعتدال
+مدرن
 
-
-
-
-
-
+اصلاح کردن
 
 mogu رون
 
 molten هسته
-
+مامان
 لحظه
 لحظه از سکوت
 لحظه از year
-
+تکانه
 momentum است ours
+دوشنبه
 
 
-
-
+مانیتور
 
 monk کلاس
 
+میمون
+هیولا
 
-
-
-
-
-
+ماه‌ها
+بنای یادبود
+حال و هوا
 
 moon نشان
 
 
 moonkin شکل
-
+روحیه
 بیشتر
 بیشتر است بیشتر
 بیشتر یا کمتر
@@ -21895,21 +21895,21 @@ moonkin شکل
 صبح2
 
 mortal ضربه
-
-
-
+وام مسکن
+مسکو
+مسجد
 بیشترین
 بیشترین از زمان
 بیشترین valuable بازیکن
+مادر
 
 
 
-
-
+باانگیزه
 مرکب
 مرکب collected
 کوه
-
+سوگواری
 
 
 
@@ -21932,11 +21932,11 @@ mortal ضربه
 حرکت به position
 حرکت به نشانگر
 حرکت2
+جابه‌جا شد
 
 
-
-
-
+حرکات
+فیلم سینمایی
 متحرک
 متحرک forward
 متحرک روشن
@@ -21953,12 +21953,12 @@ much بدتر
 much بدتر than
 
 multi-شلیک
+چندنفره
+چندکارگی
 
-
-
-
+عضله
 muscle خاطره
-
+موزه
 موسیقی
 باید
 باید نه
@@ -21966,8 +21966,8 @@ muscle خاطره
 
 mute موسیقی
 
-
-
+مثله کردن
+ارزشمندترین بازیکن
 mvp از شب
 من
 تقصیر من بود
@@ -21984,7 +21984,7 @@ mvp از شب
 من نقطه است
 من sides
 من sides hurt
-
+خودم
 معما
 معما کتاب
 معما solved
@@ -21997,37 +21997,37 @@ mythic حمله
 
 
 nail biting پایان
-
+ساده‌لوح
 
 
 name تغییر
 
 
+باریک
 
+زننده
 
-
-
-
-
+طبیعی
+به‌طور طبیعی
 طبیعت
 طبیعت calls
 طبیعت reserve
 
-
-
+حالت تهوع
+نیروی دریایی
 
 
 
 near رئیس
 
 
-
+تقریباً به
 
 nearly spat من نوشیدن
 
-
+گردن
 گردنبند
-
+نکروزی
 necrotic طاعون
 نیاز
 نیاز یک bandage
@@ -22070,29 +22070,29 @@ necrotic طاعون
 نیاز دو دی‌پی‌اس
 نیاز آب
 نیاز2
+لازم بود
+نیاز داشتن
+سوزن
 
 
 
+منفی
 
+همسایه
+هیچ‌کدام
 
-
-
-
-
-
-
-
+برادرزاده
 
 nerf دارن میان
 nerf آن
 nerves از فولاد
-
-
+عصبی
+لانه
 تور
+نتفلیکس
 
 
-
-
+خنثی
 هرگز
 هرگز بوده
 هرگز شمارش us بیرون
@@ -22125,7 +22125,7 @@ nerves از فولاد
 جدید year
 جدید york
 جدید2
-
+نوزاد تازه متولد
 
 next attempt خواهد بودن یک
 next رئیس
@@ -22135,8 +22135,8 @@ next به
 
 
 
-
-
+ان‌اف‌تی
+راستشو بخوای
 خوبه
 خوبه گفتگو
 خوبه community
@@ -22150,7 +22150,7 @@ next به
 خوبه کار
 خوبه2
 nicely تمام شد
-
+خواهرزاده
 شب
 شب و روز
 شب الف
@@ -22158,14 +22158,14 @@ nicely تمام شد
 شب shift
 شب2
 کابوس
-
+شکارچی شب
 nighty شب
 نه
+نوزده
+نود
 
-
-
-
-
+نینتندو
+نهم
 
 
 نه
@@ -22221,34 +22221,34 @@ nighty شب
 نگران نباش
 نه2
 نه3
-
+هیچ‌کس
 
 
 
 
 node دارن میان
 
+پرسروصدا
+
+غیرداستانی
+غیرانتفاعی
 
 
 
-
-
-
-
-
-
-
-
+نودل
+ظهر
+نه بابا
+نه هم
 
 normal سیاه‌چال
 normal حالت
 normal حمله
-
+آدم معمولی
 
 north طرف
 
 
-
+نوستالژی
 nostalgia ضربه سخت
 نه
 نه یک بزرگ قبوله
@@ -22327,26 +22327,26 @@ nostalgia ضربه سخت
 هنوز نه
 نه2
 یادداشت به خود
-
+یادداشت شد
 هیچ
 هیچ است خوب
 هیچ به انجام
 هیچ2
-
-
-
+اعلان
+تغذیه کردن
+رمان
 حالا
 اکنون یا هرگز
 اکنون آن تو mention آن
 اکنون2
+هیچ‌جا
 
-
-
-
+شخصیت غیربازیکن
+تازه‌کار
 nuclear انرژی
 nuke دشمنان
 nuke آنها
-
+عدد
 
 number یک
 number دو
@@ -22356,17 +22356,17 @@ number دو
 
 
 objectively بهتر
+محو کردن
+محوشده
+بی‌توجه
+منسوخ
 
+بدیهی
 
-
-
-
-
-
-
+بدیهی است
 obviously بله
 اقیانوس
-
+اختاپوس
 odd یک بیرون
 
 از
@@ -22380,16 +22380,16 @@ odd یک بیرون
 خاموش beaten مسیر
 خاموش رکورد
 خاموش-hand
+رنجیده
+توهین‌آمیز
 
-
-
-
+دست دوم
 
 
 officer گفتگو
 
 offline برای یک while
-
+آفساید
 
 
 og بازیکن
@@ -22423,7 +22423,7 @@ ok من آماده
 قدیمی school
 قدیمی2
 
-
+زیتون
 
 
 
@@ -22510,8 +22510,8 @@ ok من آماده
 یک thing در یک زمان
 یک trick
 یک-handed
-
-
+خود شخص
+پیاز
 
 online در یک bit
 online اکنون
@@ -22523,8 +22523,8 @@ only یک مرگ
 only زمان خواهد tell
 only خودت به blame
 
-
-
+اوف
+مانا تمام شد
 
 
 
@@ -22537,15 +22537,15 @@ only خودت به blame
 باز world pvp
 باز تو چشم‌ها
 باز2
-
+باز شد
 گشودن یک دروازه
-
+باز می‌کند
 operation کامل
+فرصت
 
 
-
-
-
+خوش‌بین
+بهینه کردن
 optimize تو زمان
 
 optional رئیس
@@ -22560,20 +22560,20 @@ optional رئیس
 
 
 ordering غذا
-
+عادی
 
 organic غذا
-
+سازماندهی کردن
 
 
 دیگر
+وگرنه
 
 
 
 
-
-
-
+مال ما
+خودمان
 بیرون
 بیرون و بیرون
 بیرون در world
@@ -22589,23 +22589,23 @@ organic غذا
 بیرون از their league
 بیرون از زمان
 بیرون از لمس
-
-
-
+شیوع
+پیامد
+قدیمی و منسوخ
 
 
 
 outmaneuver آنها
 outnumber آنها
-
-
-
+بهتر بازی کرد
+خروجی
+ظالمانه
 
 
 outside دایره
 outside سیاه‌چال
 outsmart آنها
-
+برجسته و ممتاز
 
 
 over و بیرون
@@ -22615,60 +22615,60 @@ over آن
 over من مرده بدن
 over بالا
 over آنجا
+در مجموع
 
 
 
+بیش از حد تعریف‌شده
 
 
+بیش از حد قوی شده
+بیش از حد ارزش‌گذاری‌شده
 
-
-
-
-
-
-
+خواب ماندم
+زیاد فکر کردن
 
 overtime کار
 overwhelmed احساس
-
+طاقت‌فرسا
 overwhelming نیرو
 
-
-
+جغد
+داشتن مالکیت
 own تو mistakes
-
+متعلق به
 pack از wolves
 
 
 
 
+پرداخت‌شده
 
 
 
+دردناک
 
 
-
-
-
-
+رنگ کردن
+دوست قدیمی
 
 paladin کلاس
+رنگ‌پریده
 
 
 
-
-
+وحشت‌زدگی
 panic حمله
 شلوار
+کاغذ
+فلج
+یک‌طرفه
 
-
-
-
-
-
-
-
-
+پاریس
+پارک
+پارکینگ
+پارلمان
+طوطی
 دفع
 دفع2
 
@@ -22676,7 +22676,7 @@ panic حمله
 بخش
 بخش و parcel
 بخش زمان
-
+شریک
 گروه
 گروه گفتگو
 رد
@@ -22684,10 +22684,10 @@ passed آزمون
 passing تضعیف
 غیرفعال
 غیرفعال trinket
-
-
+گذرنامه
+رمز عبور
 past تو prime
-
+پاستا
 pat آمدن
 
 patch افتادن
@@ -22703,84 +22703,84 @@ patience pays خاموش
 گشت
 گشت اینجا
 
-
-
+الگو
+مکث
 
 
 
 pay به برد
 
 
-
-
+پرداخت
+پرداخت می‌کند
 pc بازی
 pea مغز
 
 peace و quiet
 peace بیرون
-
-
+آرام
+اوج
 peak محتوا
 
 peak از بازی بود
 peaked هم زود
 peaking راست اکنون
-
-
+مروارید
+دهقان
 peel برای من
 peel warrior
 
-
-
+جریمه
+توبه
 pending دعوت کن
 
+پنگوئن
+مردم
 
 
 
-
-
-
+فلفل
 درصد شمارش
 
 
 
 
+عملکرد
 
 
 
-
-
+اجازه
 
 
 personal بهترین
 personal آماده‌سازی
 personal غنیمت
 
-
-
-
-
+آگهی‌های شخصی
+منحرف
+بدبین
+طاعون
 حیوان
 حیوان collected
 حیوان sacrifice
-
+داروخانه
 مرحله
 مرحله یک
 مرحله سه
 مرحله دو
-
-
-
-
+دکترا
+آخیش
+فلسفه
+ققنوس
 
 phone فراخواندن
 phone دژ ringing
 
 photo پایان
-
+فتوشاپ‌شده
 فیزیکی education
 فیزیکی مصونیت
-
+فیزیک
 برداشتن
 برداشتن و انتخاب
 برداشتن lock
@@ -22794,14 +22794,14 @@ photo پایان
 قطعه از cake
 قطعه از garbage
 قطعه از shit
+سوراخ کردن
 
-
-
+پیلاتس
 pillar از یخبندان
-
-
+بالش
+خلبان
 pinch من
-
+پینگ
 ping است بلند
 ping است پایین
 ping آن
@@ -22809,19 +22809,19 @@ ping آن
 
 
 piss خاموش
+عصبانی شدید
 
-
-
+پیتزا
 مکان
-
+جایگذاری
 
 طاعون leech
 طاعون ضربه
 
 
 plan ناموفق
-
-
+هواپیمای مسافربری
+سیاره
 
 زره
 
@@ -22836,12 +22836,12 @@ platform پرش
 بازی تانک
 بازی trump کارت
 بازی2
-
+بازی کرد
 played through pressure
 بازیکن
 بازیکن از match
 
-
+در حال بازی
 playing همه روز
 
 playing کثیف
@@ -22850,11 +22850,11 @@ playing من alt
 playing خاموش meta
 playing به improve
 playing به برد
-
-
-
-
-
+فهرست پخش
+مرحله حذفی
+بازی می‌کند
+پلی‌استیشن
+خوشایند
 
 لطفا
 لطفا کمک
@@ -22863,8 +22863,8 @@ playing به برد
 لطفا2
 لطفا3
 pleased به meet تو
-
-
+آدم عوام
+فراوان
 plenty از زمان
 
 
@@ -22883,15 +22883,15 @@ pocket برداشتن
 نقطه از نه return
 زهر
 
-
-
-
+سلاح دسته‌بلند
+پلیس
+مؤدب
 political گروه
 
-
-
+آلودگی
+چندهمسری
 تغییرشکل
-
+فقیر
 
 
 
@@ -22900,39 +22900,39 @@ pop مواد منفجره
 pop مصونیت
 pop موسیقی
 
-
+ترکید
 popping در کشیدن
-
+مزخرف محض
 
 population است مرده
 population است بلند
 population است پایین
 
-
+گوشت خوک
 port به
 
 دروازه
 دروازه به
 portals هستند بالا
 
-
-
-
-
-
+پرتغالی
+موقعیت
+مثبت‌اندیش
+ممکن
+احتمالاً شاید
 
 post آن
 
 
-
+پتانسیل
 معجون
 معجون روشن کشیدن
 معجون2
-
+معجون‌ها
 کیسه
 pour یک بیرون
-
-
+فقر
+پاو
 قدرت
 قدرت him
 قدرت infusion
@@ -22948,39 +22948,39 @@ pour یک بیرون
 
 practically بهتر
 
-
+تمرین کردن
 
 practice بیشتر
 practice فرار کن
 
-
+دعا کردن
 دعا
 دعا از شفا
 دعا از mending
 
 
-
+دقیقاً
 
 predict their حرکت
-
-
+قابل پیش‌بینی
+ترجیح دادن
 prefer نه به
+بارداری
+باردار
 
+ممتاز
+پیش‌خرید
 
-
-
-
-
-
+آماده کردن
 prepare برای anything
 prepare برای بدترین
-
-
+پیش‌درآمد
+نسخه پزشک
 presence از ذهن
-
-
-
-
+حاضر
+ارائه
+رئیس‌جمهور
+فشار دادن
 
 press advantage
 press دکمه
@@ -22989,8 +22989,8 @@ pretend تو didnt دیدن آن
 pretty بد
 pretty خوب
 
-
-
+طعمه شکار
+قیمت
 
 
 priest کلاس
@@ -23000,12 +23000,12 @@ priest کلاس
 
 
 
-
-
+شاهزاده خانم
+مدیر مدرسه
 prio روشن شفادهنده
 prio روشن تانک
 prior به
-
+اولویت‌بندی
 prioritize نبرد rez روشن
 
 priority هدف
@@ -23019,13 +23019,13 @@ pro بازیکن
 
 فعال‌سازی
 proceed با caution
+فرایند
+اهمال‌کاری
+اهمال‌کار
+تهیه‌کننده
 
 
-
-
-
-
-
+استاد دانشگاه
 
 progress نه perfection
 
@@ -23033,29 +23033,29 @@ progression کشتن
 
 progression فرار کن
 progression تیم
-
-
-
-
-
-
+پروژه
+قول
+ارتقا یافت
+ترفیع
+اثبات
+درست و بجا
 
 props به تو
 pros و cons
-
+قهرمان داستان
 محافظت
 محافظت paladin
 محافظت warrior
-
-
+پروتئین
+افتخار می‌کنم
 proud از تو
 prove آن
 
 provided آن
 
+پرسه زدن
 
-
-
+روانشناسی
 pug فرار کن
 کشیدن
 کشیدن بزرگ
@@ -23072,14 +23072,14 @@ pug فرار کن
 کشیدن پایین تیم
 کشیدن در
 کشیدن تو weight
-
-
+بارفیکس
+پی‌درپی زدن
 pumped بالا
 
 
-
-
-
+مجازات
+خالص
+برزخ
 
 purge تقویت
 بنفش
@@ -23088,7 +23088,7 @@ purge تقویت
 هل و کشیدن
 هل through
 هل through pain
-
+شنا سوئدی
 
 گذاشتن
 گذاشتن پایین
@@ -23098,26 +23098,26 @@ purge تقویت
 گذاشتن آن behind تو
 گذاشتن2
 گذاشتن3
-
+می‌گذارد
 puts things در context
 puts things در perspective
-
+بازیکن علیه محیط
 
 pvp بازی
 pvp قدرت
+انفجار آتشین
+لرزان
 
 
-
-
-
+ربع
 quarter سلامت
-
+یک‌چهارم نهایی
 
 مأموریت
 مأموریت کامل
 مأموریت ناموفق
 مأموریت giver
-
+کوئست زدن
 
 
 مأموریت‌ها
@@ -23127,7 +23127,7 @@ quarter سلامت
 صف زمان
 صف بار
 queued برای سرور
-
+صف‌ها
 
 quick و کثیف
 quick شکستن
@@ -23137,20 +23137,20 @@ quick شکستن
 
 
 
-
+ساکت
 quit بازی
 quit بازی برای اکنون
 
 quite سخت
-
-
+تیردان
+خرگوش
 race تغییر
-
+رادیکال
 خشم
 خشم quit
 خشم quitting
 خشم2
-
+با عصبانیت ترک کردن
 خروشان
 خروشان scrub
 حمله
@@ -23175,21 +23175,21 @@ race تغییر
 حمله2
 
 rain از آتش
-
-
-
+رنگین‌کمان
+در حال باریدن
+بارانی
 raise یک glass
 
 raise مرده
 raise در salary
 raise مرده
-
+شن‌کش
 
 rally روشن من
 
 rallying فریاد
 ram usage بلند
-
+دوید
 random نبردزمین
 
 
@@ -23198,25 +23198,25 @@ random نبردزمین
 
 rank پایین
 rank بالا
-
+رپ
 rapid آتش
-
+خواننده رپ
 
 rare مرکب
 
 موش
 rated نبردزمین
-
+بلکه
 rather نه
 
-
+نسبت
 ratio سخت
 
+بیشتر ریپلای خورد
+زاغ
 
-
-
-
-
+واکنش نشان دادن
+واکنش
 reaction زمان
 
 read between lines
@@ -23227,8 +23227,8 @@ read tactics
 read آنها
 
 
-
-
+خواندن
+می‌خواند
 آماده
 آماده بررسی
 آماده به برو
@@ -23244,95 +23244,95 @@ reality بررسی
 واقعا3
 
 
-
-
-
-
-
+دلیل
+معقول
+تولد دوباره
+راه‌اندازی مجدد
+رد کردن
 rebuilding صنف
 
+دریافت کردن
 
+دریافت شد
+در حال دریافت
 
-
-
-
-
-
-
-
-
-
+زنگ تفریح
+رکود اقتصادی
+دستور پخت
+بی‌پروا
+اتصال مجدد
+در حال اتصال مجدد
 رکورد
+ضبط
 
+بهبود یافتن
+بهبودی
 
-
-
-
-
+جذب نیرو
 recruiting برای صنف
 
 
-
-
+نقاهت کردن
+بازیافت
 قرمز
 قرمز aka
 قرمز پرچم
+رستگاری
 
-
-
-
-
-
+کاهش دادن
+قرقره
+داور
+بازسازی تجهیزات
 reforming گروه
 
-
-
-
-
-
+سرحال
+بازپرداخت
+امتناع کردن
+درباره
+در حال بازسازی
 regret آن
-
-
+دوباره جمع شدن
+رشد دوباره
 reinvite من
+جوان‌سازی
 
 
+قابل درک
 
+خویشاوند
 
-
-
-
-
+آرام شدن
 relax و بازی
-
+آسوده
 relaxed بازی
-
+آرامش‌بخش
 رها
 رها و فرار کن
 رها و فرار کن عقب
 releasing روح
 
-
-
-
-
-
-
+قابل اعتماد
+خیالم راحت شد
+دوباره وارد شدن
+در حال ورود مجدد
+بی‌میل
+بازسازی
 
 remember به
 remember کی
-
-
+به یاد آورد
+به یاد می‌آورد
 remind من بعدا
 reminds من از
 
-
+از راه دور
 remote کار
 removed از صنف
 
-
+تمدید
 renewable انرژی
 
-
+اجاره
 rent آزاد
 
 تعمیر
@@ -23351,15 +23351,15 @@ repairs اینجا
 
 repositioning رئیس
 
-
-
+نیاز داشتن به
+الزام
 requirements به join
 rerolled به
-
+دوباره ساختن کاراکتر
 
 res من
 res من لطفا
-
+پژوهش
 
 
 
@@ -23370,51 +23370,51 @@ reset رئیس
 reset رویارویی
 reset مبارزه
 
+بازنشانی
 
-
-
+مقاومت کردن
 
 resolve conflict
 احیا
+دوباره زنده شدن
+تغییر تخصص
+در حال تغییر تخصص
 
+پاسخ دادن
+مسئول
 
-
-
-
-
-
-
-
-
-
-
+استراحت
+شروع دوباره
+در حال شروع دوباره
+رستوران
+در حال استراحت
 
 
 
 restock روشن غذا
-
+نتیجه
 
 رستاخیز
 رستاخیز من
 رستاخیز
 
 
-
+بازنشستگی
 عقب‌نشینی
 
-
+بازگشت
 
 return پرچم
 
 returned به بازی
 returning بازیکن
-
-
-
+بازتوییت
+انتقام
+محترم
 revered با
 
 reviewing آن نابودی
-
+احیای دوباره
 احیا
 احیا حیوان
 پاداش
@@ -23423,12 +23423,12 @@ reviewing آن نابودی
 rez من
 rezzing در order
 
+پولدار
 
 
-
-
+مسخره
 سواری
-
+تقلبی
 راست
 راست behind تو
 راست beside تو
@@ -23440,17 +23440,17 @@ rezzing در order
 راست طرف
 راست turn
 راست2
-
+شبنم یخ‌زده
 حلقه
-
+روحش شاد
 rip خاموش
 rip bandaid خاموش
-
+جریان برگشتی
 rise و سقوط
 rising sun لگد
-
+پرخطر
 رود
-
+زندگی واقعی
 
 
 
@@ -23460,30 +23460,30 @@ rng hates من
 جاده trip
 جاده2
 ردا
-
+ربات‌ها
 
 rock موسیقی
 
-
+دریافت شد تمام
 
 roger آن
 
 rogue کلاس
-
+نقش
 تاس
 rolling روشن floor
 
-
+سقف خانه
 
 ریشه
 ریشه آن
 ریشه دشمنان
+ریشه‌دار
 
-
-
+فهرست اعضا
 roster رئیس
 
-
+چرخاندن
 
 
 
@@ -23501,10 +23501,10 @@ rotating بیرون
 
 
 
-
-
-
-
+نقش‌آفرینی
+آشغال
+یاقوت
+بی‌ادب
 خرابه
 
 rules هستند rules
@@ -23533,7 +23533,7 @@ rumor دارد آن
 runic فساد
 
 runic قدرت
-
+دویدن
 running در 144 fps
 running در 60 fps
 running آن روشن multiple characters
@@ -23541,12 +23541,12 @@ running دیر
 running بیرون از زمان
 running به بدن
 
-
-
+می‌دود
+پارگی
 rushing jade باد
 rushing به حداکثر level
-
-
+روسیه
+روسی
 rusty امروز
 s رده
 
@@ -23556,24 +23556,24 @@ s رده
 مقدس سپر
 
 
+زین
 
 
-
-
+امن
 safe و sound
 safe اکنون
 safe کشیدن
 safety در numbers
 
+گفت
+سالاد
 
+حراج
 
-
-
-
-
+دلخور
 salty بازیکن
 
-
+سلام و درود
 
 
 همان
@@ -23586,21 +23586,21 @@ salty بازیکن
 همان instance به‌عنوان تو
 همان قدیمی
 همان strat به‌عنوان before
+تحریم
+
+کم‌کارنما
+جعبه شنی
+ساندویچ
+خوش‌بین و سرزنده
 
 
-
-
-
-
-
-
-
+شیره گیاه
 sap آن
-
-
-
-
-
+یاقوت کبود
+نشست
+راضی
+رضایت‌بخش
+شنبه
 وحشی دفاع
 وحشی غرش
 
@@ -23616,7 +23616,7 @@ saved به حمله
 saving آماده‌سازی
 saving بالا برای pc
 savings حساب
-
+دید
 saw آن آمدن
 
 say سلام
@@ -23624,21 +23624,21 @@ say آن در گفتگو
 say چیزی
 say آن again
 
-
-
+گفتن
+می‌گوید
 says در google translate
+مقیاس‌بندی
+
+رسوایی‌آمیز
 
 
-
-
-
-
+ارغوانی تند
 
 scatter شلیک
-
-
-
-
+سناریو
+صحنه
+برنامه زمانی
+بورسیه
 
 
 
@@ -23646,22 +23646,22 @@ school فردا
 
 
 sci-fi کتاب
+علم
 
 
-
-
+عقرب
 scourge ضربه
-
+جیغ کشیدن
 
 
 صفحه
 صفحهشلیک
-
-
-
+کاتب
+بازی تمرینی
+اسکریپت
 طومار
-
-
+طومارها
+نوب
 
 دریا
 
@@ -23670,9 +23670,9 @@ seal از righteousness
 seal از truth
 
 
+در حال جستجو
 
-
-
+فصل سال
 
 
 دوم
@@ -23688,7 +23688,7 @@ seal از truth
 دوم زمان
 دوم باد
 دوم2
-
+ثانویه
 راز
 راز سلاح
 secrets از empire
@@ -23709,39 +23709,39 @@ seeing بزرگ picture
 seems مانند
 
 seen این کار before
-
-
+می‌بیند
+از حرص جوشیدن
 seize لحظه
-
+انتخاب کردن
 خود employed
 خود-conscious
-
+سلفی
 فروش
 فروش price
 فروش2
 
 selling روشن auction
 
-
-
-
+نیمسال
+نیمه‌نهایی
+فرستادن
 send کمک
 send من یک message
 send من یک whisper
 
 
 
-
+در حال فرستادن
 sending آن
 
+می‌فرستد
+ارشد
 
 
-
-
-
+فرستاده شد
 sent به سایه realm
-
-
+دنباله
+سریال
 
 جدی
 مار sting
@@ -23761,11 +23761,11 @@ servers پایین
 
 
 هفت
-
-
-
+هفده
+هفتم
+هفتاد
 seventy پنج درصد
-
+چندین
 
 
 sha از خشم
@@ -23789,18 +23789,18 @@ shackle آن
 سایهشکل
 سایهخشم
 shadowmoon دره
-
+قدم سایه
 
 shall ما
-
+کم‌عمق
 
 shaman کلاس
+شرم
+بی‌شرم
 
-
-
-
+اشتراک‌گذاری
 share این
-
+کوسه
 
 تیز
 shattrath شهر
@@ -23824,16 +23824,16 @@ sheep آن
 پیراهن
 
 
-
+افتضاح مزخرف
 شوک
 
-
+تکان‌دهنده
 شوکموج
-
+کفش‌ها
 
 شلیک
 فروشگاه
-
+خرید کردن
 
 
 
@@ -23850,36 +23850,36 @@ shortcut به success
 باید ما دژ رفتن
 باید ما گرفتن یک شکستن
 باید ما تلاش again
-
+شانه
 شانه‌ها
 
-
+نباید
 فریاد
 نمایش
 نمایش بالا روشن زمان
 نمایش2
-
+نشان داد
 
 
 زیارتگاه از هفت stars
 زیارتگاه از دو moons
-
+کوچک شدن
 shroud از concealment
-
+شانه بالا انداختن
 shuriken پرتاب
 shut جلو door
 shut fuck بالا
 shut بالا
 shut تو چهره
 shut تو mouth
-
+بیمار شدن
 طرف
 طرف مأموریت
 طرف2
 siege از orgrimmar
-
-
-
+آه کشیدن
+گشت و گذار
+سیگما
 
 
 sign بالا
@@ -23890,7 +23890,7 @@ significantly بهتر
 significantly بدتر
 سکوت
 سکوت him
-
+ساکت‌شده
 silencing شلیک
 
 
@@ -23907,44 +23907,44 @@ sim آن
 
 sim خودت
 
+شبیه‌ساز
+مشابه
 
+آدم چاپلوس
+چاپلوسی
 
-
-
-
-
-
+به طور همزمان
 
 
 since beginning
 
+صمیمی
 
 
-
-
+تک‌نفره
 sinister ضربه
+خواهری
+خواهر
 
 
 
-
-
-
+نشستن
 sit پایین
-
-
+می‌نشیند
+نشسته
 sitting بیرون
 
-
+دراز و نشست
 شش
+شانزده
+ششم
+شصت
 
 
+اسکیت‌بورد
 
-
-
-
-
-
-
+مشکوک و ناجور
+اسکی
 
 
 
@@ -23956,10 +23956,10 @@ skill issue بله
 
 
 پوست
+پوست‌کن حیوان
 
 
-
-
+رد شدن
 skip همه‌چیز
 skip اگر possible
 skip زباله
@@ -23978,9 +23978,9 @@ skip زباله اینجا
 sleep است برای ضعیف
 sleep چاه
 sleep کی youre مرده
-
-
-
+در حال خواب
+می‌خوابد
+خوابید
 slept چاه
 slice و dice
 slide به dms
@@ -24000,8 +24000,8 @@ slipped من ذهن
 کند آن
 کند2
 کند3
-
-
+کندتر شده
+کندتر
 
 
 
@@ -24014,31 +24014,31 @@ slipped من ذهن
 
 
 خرد کردن
-
-
+سر تکان دادن
+لبخند
 
 دود
 دود بمب
 دود شکستن
-
+نرم
 smooth مغز
 smooth فرار کن
 smurf حساب
-
-
+اسمورف بازی
+میان‌وعده
 مار
 مار تله
 snap بیرون از آن
+گیر افتاده در دام
+قاپیده شد
+عطسه
+غواصی با اسنورکل
 
-
-
-
-
-
-
-
-
-
+گلوله برفی
+بزرگ شدن مداوم
+اسنوبرد
+برف می‌بارد
+برفی
 پس
 پس و پس
 پس anyway
@@ -24065,21 +24065,21 @@ soak آن
 soak یا die
 soak puddle
 soaking mechanic
-
+فوتبال
 social صنف
 
-
+جامعه‌شناسی
 
 socket جواهرات
-
-
-
+جادار
+نوشابه
+نرم و لطیف
 soft ضد
 
 solar پرتو
 solar انرژی
 
-
+فروخت
 sold بیرون
 سرباز
 جامد
@@ -24088,7 +24088,7 @@ solo حمل
 
 some از زمان
 
-
+به نحوی
 somehow even بدتر
 
 someone در door
@@ -24109,7 +24109,7 @@ son از bitch
 به‌زودی2
 sooner یا بعدا
 
-
+سال دوم
 
 
 ببخشید
@@ -24135,47 +24135,47 @@ sounds عالی
 sounds مانند
 sounds مانند یک plan
 
-
+ترش
 source لطفا
 
 south طرف
-
-
-
+سوغاتی
+فضا
+اسپانیا
 spam گفتگو
+اسپانیایی
 
 
 
 
 
 
-
-
-
+بلندگو
+در حال صحبت
 speaking از experience
 speaking از which
 speaking از which phrase
-
+صحبت می‌کند
 نیزه
 تخصص
 تخصص rank
 
 
 
-
-
-
+مشخصاً
+دیدنی
+بی‌زبان
 سرعت
 سرعت از نور
 سرعت بالا
-
+اسپیدران
 طلسم
 طلسم haste
 طلسم قدرت
 طلسم بازتاب
 
 
-
+تند
 عنکبوت
 spill beans
 spinning crane لگد
@@ -24187,18 +24187,18 @@ spinning crane لگد
 روح shell
 روح آمار
 روح سنگ
-
-
+کینه‌توز
+شلپ
 
 split هل
 split فرار کن
-
+اسپویلر
 spoiler هشدار
-
-
-
-
-
+صحبت کرد
+حمایت‌شده
+قاشق
+ورزش
+ورزش‌ها
 sports تیم
 spot روشن
 
@@ -24206,16 +24206,16 @@ spot روشن
 spread برای تضعیف
 spread از گروه
 پخش شوید
-
-
+بهار
+دوی سرعت
 
 جوخه
-
+مربع
 square نشان
 square بالا
+اسکوات
 
-
-
+چاقو زدن
 stab در عقب
 
 پشته
@@ -24225,10 +24225,10 @@ stab در عقب
 پشته بالا
 عصا
 مرحله
+پله‌ها
 
-
-
-
+رم کردن
+طرفدار متعصب
 ایستادن
 ایستادن behind رئیس
 ایستادن در پرتو
@@ -24237,9 +24237,9 @@ stab در عقب
 ایستادن روشن نشانگر
 ایستادن روشن رون
 ایستادن روشن x
-
-
-
+آماده‌باش
+ایستاده
+می‌ایستد
 
 star نشان
 star بازیکن
@@ -24258,7 +24258,7 @@ star بازیکن
 
 starting حمله
 
-
+استارتاپ
 آمار
 آمار priority
 آمار weights
@@ -24282,21 +24282,21 @@ statistically بهتر
 بمان tuned
 بمان2
 بمان3
-
-
+ماند
+می‌ماند
 
 steady شلیک
 steal someone's رعد
 
 
 فولاد
-
+قدم
 step توسط step
 step بیرون از quakes
 
 step through دروازه
-
-
+کلیشه
+خفه شو
 stick یک fork در him
 stick به plan
 هنوز
@@ -24309,15 +24309,15 @@ stick به plan
 هنوز warming بالا
 هنوز2
 stock بازار
-
-
+معده
+دل‌درد
 لگد
-
+پا کوبیدن
 سنگ
 سنگ نگهبان
 سنگ2
 
-
+ایستاد
 وایسا
 توقف و برو
 توقف bitching
@@ -24338,22 +24338,22 @@ stock بازار
 توقف verbing
 توقف2
 توقف3
-
-
-
+متوقف شد
+در حال توقف
+متوقف می‌شود
 
 store مرکب
 store حیوان
 طوفان
 طوفان صاعقه
 طوفان peaks
-
+یورش بردن
 stormlash توتم
 
 طوفانضربه
 طوفانباد
 stormwind شهر
-
+طوفانی
 داستان
 داستان از من زندگی
 straight جلو
@@ -24362,60 +24362,60 @@ strand از ancients
 
 
 
+به طرز عجیبی
 
 
 
-
-
+راهبرد
 strategy تغییر
 strategy بازی
+توت‌فرنگی
 
+استریمر
+پخش زنده
 
-
-
-
-
+خیابان
 قدرت
 قدرت در numbers
 
 stressed بیرون
-
-
+کشش بدن
+سخت‌گیر
 strictly بهتر
 ضربه
 ضربه while آهن است داغ
-
+سکته
 قوی
 قوی در همه stages
 قوی زود
 قوی دیر
 قوی2
+قوی‌تر
 
+قویاً
 
-
-
-
-
+ساختار
+لجباز
 stuck در traffic
-
+دانشجو
 study گروه
-
+در حال درس خواندن
 studying همه شب
 
 گیج کردن
 گیج کردن him
 گیج کردن آن
 گیج
+احمقانه بودن
 
 
-
-
+سبک
 
 sub زمان
 
 subjectively بهتر
 
-
+اشتراک
 subscription فعال
 
 subsequent به
@@ -24423,21 +24423,21 @@ subsequent به
 substitute بازیکن
 
 
+مترو زیرزمینی
 
-
-
-
+موفق
+چنین
 such به‌عنوان
 such است زندگی
-
+افتضاح بودن
 suck من dick
-
-
-
+ناگهانی
+ناگهان
+شکر
 suggestion برای گروه
 
 suit خودت
-
+چمدان سفری
 
 
 
@@ -24458,34 +24458,34 @@ suit خودت
 احضار players
 احضار سنگ
 
-
+یکشنبه
 sunder زره
 
-
-
-
-
+آفتابی
+طلوع خورشید
+غروب خورشید
+چه خبر
 super آسان
-
+عالی و بی‌نقص
 برتر
-
-
+سوپرمارکت
+مکمل
 supply و demand
 
 
 support تو تیم
 
-
+ظاهراً قرار است
 حتما
 حتما thing
-
-
-
-
+سطح
+موج‌سواری
+جراحی
+غافلگیری
 surprise گروه
 
-
-
+غافلگیرکننده
+به طرز غافلگیرکننده‌ای
 
 surprisingly خوب
 surprisingly سخت
@@ -24494,46 +24494,46 @@ survival بازی
 survival شکارچی
 
 survival از fittest
-
-
-
-
+مشکوکه
+مشکوک بودن
+پایداری
+مداوم
 sustained آسیب
 باتلاق
 باتلاق از sorrows
 
 swap تخصص
 swap اهداف
-
-
-
-
+عرق
+عرق کردن
+حرفه‌ای عرق‌ریز
+عرق‌کرده
 sweaty بازی
-
+شیرین
 sweet و sour
 
 
+سریع و چابک
+ترمیم سریع
+
+شنا
 
 
-
-
-
-
-
+تعویض
 switch هدف
 switch به
 
 
 شمشیر
 شمشیر و سپر
-
-
+هم‌افزایی
+سیستم
 
 ردا
 
-
-
-
+تبلت
+ترفند تاکتیکی
+خیاط
 
 گرفتن
 گرفتن یک hike
@@ -24559,7 +24559,7 @@ switch به
 گرفتن تو زمان
 گرفتن2
 گرفتن3
-
+گرفته‌شده
 
 
 taking یک bio
@@ -24577,23 +24577,23 @@ taking shortcut
 talent ساختن
 talent درخت
 
-
+بااستعداد
 
 صحبت
 صحبت در گفتگو
 صحبت آن بیرون
 صحبت shit
 صحبت به each دیگر
+صحبت کردیم
 
 
 
 
-
-
+قدبلند
 tame جانور
+برنزه
 
-
-
+حاشیه‌روی
 تانک
 تانک buster
 تانک آماده‌سازی
@@ -24619,7 +24619,7 @@ tanking رئیس اینجا
 هدف تغییر
 هدف پایین
 هدف رئیس
-
+خوش‌مزه
 
 تحریک
 تحریک در سه
@@ -24631,26 +24631,26 @@ tanking رئیس اینجا
 taunting اکنون
 
 
+مالیات
+تاکسی
+انصافاً
+راستش رو بخوای
 
-
-
-
-
-
-
-
+یاد دادن
+معلم
+سبزآبی
 تیم
 تیم comp
 تیم بازیکن
 تیم synergy
 تیم2
-
+هم‌تیمی
 teamwork makes رؤیا کار
 tears از laughter
-
-
+فنی
+از نظر فنی
 technically بهتر
-
+تکنیک
 
 دندان‌ها
 
@@ -24659,16 +24659,16 @@ technically بهتر
 بهم بگو
 tell من about آن
 
-
-
-
+در حال گفتن
+می‌گوید که
+دما
 
 
 
 معبد
 معبد از kotmogu
 معبد از jade مار
-
+موقت
 ده
 ده سقف
 ده چهار
@@ -24680,10 +24680,10 @@ tell من about آن
 ده stacks
 ده thousand man
 ده بار stronger
-
-
-
-
+تنیس
+پرتنش
+چادر
+دهم
 terokkar جنگل
 terrace از endless spring
 وحشتناک
@@ -24691,7 +24691,7 @@ terrace از endless spring
 وحشتناک گروه
 وحشتناک idea
 وحشتناک sleep
-
+معرکه
 آزمایش
 آزمایش فرار کن
 
@@ -24699,12 +24699,12 @@ testing یک theory
 text گفتگو
 
 
-
+تشکر کردن
 متشکرم
 thank تو برای playing
 واقعا ممنونم
 خیلی متشکرم
-
+سپاسگزارم
 ممنون
 ممنون یک bunch
 خیلی ممنون
@@ -24721,7 +24721,7 @@ thank تو برای playing
 ممنون برای tip
 ممنون2
 ممنون3
-
+روز شکرگزاری
 آن
 آن هستند
 آن couldn't داشتن
@@ -24871,9 +24871,9 @@ vibes
 بدترین
 بدترین است over
 
-
+مال آن‌ها
 آنها
-
+خودشان
 
 
 theoretically بهتر
@@ -24881,8 +24881,8 @@ theoretically بهتر
 
 
 
-
-
+درمانگر
+درمان روانی
 آنجا
 آنجا هستند
 آنجا هستند نه shortcuts
@@ -24893,9 +24893,9 @@ theoretically بهتر
 آنجا ya برو
 آنجا تو برو
 آنجا2
+بنابراین
 
-
-
+پایان‌نامه دکترا
 آنها
 آنها هستند
 آنها هستند آمدن
@@ -24930,10 +24930,10 @@ theoretically بهتر
 آنها بودند
 آنها خواهد
 آنها write
-
+ضخیم
 thick و thin
-
-
+دزد
+نازک
 
 
 
@@ -24949,11 +24949,11 @@ think outside جعبه
 
 
 thinking روشن تو پاها
+فکر می‌کند
 
-
-
-
-
+تشنه
+سیزده
+سی
 thirty minute صف
 
 
@@ -24987,15 +24987,15 @@ thirty minute صف
 این خواهد کار
 
 those بودند days
-
+هرچند
 
 
 thoughts و prayers
 
 
 thousands از hours
-
-
+کوبیدن پیاپی
+رشته بحث
 تهدید
 سه
 سه hour حمله
@@ -25007,7 +25007,7 @@ thousands از hours
 threw بازی
 
 thrill از hunt
-
+هیجانی
 تخت
 تخت از رعد
 
@@ -25018,7 +25018,7 @@ through و through
 پرتاب
 پرتاب یک cauldron
 پرتاب بازی
-
+شست
 رعد
 رعد bluff
 رعد clap
@@ -25027,9 +25027,9 @@ through و through
 
 
 رعدطوفان
-
-
-
+پنجشنبه
+بدین ترتیب
+بلیت
 tied رکورد
 رده قطعه
 ببر
@@ -25037,8 +25037,8 @@ tied رکورد
 tiger's خشم
 
 tight خشم
-
-
+کج شدن
+اعصاب خرد
 
 
 زمان
@@ -25060,8 +25060,8 @@ timed فرار کن
 بار
 بار داشتن changed
 timing بود خاموش
-
-
+قلع
+ریز
 
 
 tired به‌عنوان hell
@@ -25114,24 +25114,24 @@ titan رونسنگ
 به تو چپ
 به تو راست
 به2
-
-
+نان تست
+برشته
 امروز
-
+با هم
 together ما می‌تواند
 ژتون
 ژتون price
-
-
+توکیو
+گفت به من
 told تو پس
-
+گوجه‌فرنگی
 فردا
 فردا است ruined
 فردا صبح
 فردا هرگز comes
 
 tongue در cheek
-
+امشب
 هم
 هم بد
 هم cheap
@@ -25149,7 +25149,7 @@ tongue در cheek
 هم much
 هم much تهدید
 هم soft برای این بازی
-
+برداشت کرد
 took بلند enough
 
 
@@ -25183,11 +25183,11 @@ totally اشتباه
 لمس از karma
 
 
-
+سخت و دشوار
 tough فراخواندن
 tough بار
-
-
+گردشگری
+گردشگر
 
 tourist تله
 مسابقه
@@ -25202,33 +25202,33 @@ tourist تله
 سمی گفتگو
 سمی بازیکن
 سمی vibes
-
+اسباب‌بازی
 
 
 معامله
 معامله کانال
 معامله گفتگو
 معامله من item
+تجارت
+سنتی
+ترافیک
+
+تریلر
 
 
 
 
-
-
-
-
-
-
-
+آرام‌بخش
+آرامش
 tranquilizing شلیک
 
+گذار
+ترجمه کردن
+ترجمه‌شده
 
 
-
-
-
-
-
+ظاهر عوض‌شده
+شفاف
 تله
 تله آن
 زباله
@@ -25239,7 +25239,7 @@ tranquilizing شلیک
 
 travel شکل
 گنج
-
+پیمان
 درخت
 آزمون
 آزمون حساب
@@ -25248,30 +25248,30 @@ travel شکل
 آزمون period
 triangle نشان
 tricks از معامله
-
-
+حیله‌گر
+امتحان کرد
 tried و tested
 tried و true
 tried آن already
-
+سعی می‌کند
 فعال‌سازی
+تحریک‌شده
 
+سه‌ماهه بارداری
 
-
-
-
-
+سفر کوتاه
+سه‌گانه
 triple آسیب
 
-
+ترول کردن
 
 جام
-
+درست
 true و false
 
-
+واقعاً صادقانه
 trump کارت
-
+اعتماد
 trust من
 trust من bro
 trust من روشن این
@@ -25281,21 +25281,21 @@ trust process phrase
 trust تانک
 trust تو instincts
 
-
+حقیقت
 truth بودن told
-
+راستش را بگویم
 تلاش
 دوباره امتحان کن
 تلاش این
 تلاش این strat
 تلاش2
+تلاشگر افراطی
+تلاش افراطی
 
+سونامی
 
-
-
-
-
-
+سه‌شنبه
+نوبت
 turn شر
 turn در
 turn در مأموریت
@@ -25304,28 +25304,28 @@ turn آن بالا
 turn چپ
 turn راست
 turn رئیس
-
+چرخید
 turning پایین graphics
 turning نقطه
-
+نوبت‌ها
 turns بیرون
-
-
-
+فیروزه‌ای روشن
+لاک‌پشت
+معلم خصوصی
 tv نمایش
-
-
+دوازده
+بیست
 twenty پنج man
 twenty پنج درصد
 
-
+دو بار
 twice به‌عنوان سریع
 
 
-
-
+کاراکتر سطح پایین قوی
+تقویت کاراکتر سطح پایین
 twist و turn
-
+توییچ
 دو
 دو hour حمله
 دو من
@@ -25338,38 +25338,38 @@ twist و turn
 دو thirds
 دو-handed
 
-
+تایپ کردن
 type در گفتگو
+توفان
+معمول
+در حال تایپ
+غلط تایپی
 
 
 
+زشت
+اوه خب
+
+بریتانیا
+اوکراین
 
 
+امم
 
 
+غیرقابل قبول
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+نامتعادل
+غیرقابل تحمل
+غیرقابل باور
+غیرقابل حمل
+نامطمئن بودن
 uncertain احساس
+عمو
 
 
-
-
+غیرمتعارف
 
 undeniably بهتر
 undeniably بدتر
@@ -25381,82 +25381,82 @@ under radar
 under weather
 
 
+ارزان‌تر فروختن
+کمتر از حد تعریف‌شده
+ضعیف‌تر از حد
+دست‌کم گرفته‌شده
 
 
-
-
-
-
-
-
+می‌فهمد
+فهمیده شد
 understood assignment
 
 
-
+غیرمنتظره
 unexpectedly بد
-
+ناعادلانه
 
 unflag من
+آنفالو شد
+غیرقابل بخشش
+ناگوار
 
-
-
-
-
-
+از دوستان حذف شد
+غیردوستانه
 ناپاک هاله
 ناپاک آفت
 ناپاک dk
 ناپاک جنون
 ناپاک رون
-
-
-
-
+تک‌شاخ
+حذف نصب
+در حال حذف نصب
+منحصربه‌فرد
 
 united ما ایستادن
-
+کیهان
 unleashed خشم
-
-
-
-
+مگر اینکه
+بعید
+از بدشانسی
+بدشانس
 unlucky افتادن
-
+باز کردن صدا
 unmute خودت
+صدا باز شد
+
+بی‌سابقه
+غیرقابل پیش‌بینی
+نامعقول
+
+ذخیره‌نشده
 
 
-
-
-
-
-
-
-
-
+توقف‌ناپذیر
 
 until next زمان
-
+غیرعادی
 بالا
 بالا در هوا
 بالا به تو
-
+به‌روزرسانی
 update بازی
-
+در حال به‌روزرسانی
 
 ارتقا
 ارتقا آن
+ارتقایافته
 
-
-
-
-
+اعتلا
+آپلود
+در حال آپلود
 upper کلاس
 ups و downs
+طبقه بالا
 
 
 
-
-
+آمریکا (ایالات متحده)
 استفاده
 استفاده یک سلامت معجون
 استفاده یک pot
@@ -25481,9 +25481,9 @@ ups و downs
 استفاده‌شده به
 استفاده‌شده به بودن بهتر
 
+بی‌فایده
 
-
-
+نام کاربری
 using آماده‌سازی
 using معجون
 
@@ -25492,33 +25492,33 @@ utgarde دژ
 utter شکست
 
 
+مرخصی
 
-
-
+مبهم
 vale از ابدی blossoms
 valid نقطه
 دره
 دره از چهار بادها
 valor امتیاز
-
+ارزشمند
 
 vampiric خون
 
 vampiric لمس
 
-
+واریانس
 vault از archavon
-
-
-
-
+وگان
+سبزی
+گیاه‌خوار
+خون‌خواهی
 فروشنده
 فروشنده nearby
 فروشنده reagents
 فروشنده2
+تأییدشده
 
-
-
+بیت شعر
 
 
 
@@ -25533,50 +25533,50 @@ veteran بازیکن
 
 
 
-
+حس و حال
 vibe بررسی
 
 
 victory یورش
-
+ویدیو
 video بازی
 
 روستا
+شخصیت منفی
+خشونت‌آمیز
 
 
+باکره
+
+ویروس
+ویزا
 
 
+ویتامین‌ها
+زنده و روشن
 
-
-
-
-
-
-
-
-
-
+ودکا
 
 voice گفتگو
 voice به text
 پوچی
 پوچی shift
 
-
-
-
-
+آتشفشانی
+آتشفشان
+والیبال
+حجم
 volume پایین
 volume بالا
-
-
+استفراغ
+رأی
 vote لگد
+آسیب‌پذیری
+آسیب‌پذیر
 
 
 
-
-
-
+واگن
 صبر کن
 صبر و دیدن
 صبر در entrance
@@ -25590,26 +25590,26 @@ vote لگد
 صبر به رها
 صبر2
 صبر3
-
-
-
-
+منتظر ماند
+در حال انتظار
+منتظر می‌ماند
+بیدار شدن
 wake بالا
 
 
 
 
 دیوار
-
+دیوارنما
 عصا
 
 خواستن
 خواستن غذا
 خواستن2
 خواستن3
-
-
-
+خواست
+در حال خواستن
+می‌خواهد
 جنگ
 جنگ و peace
 
@@ -25619,7 +25619,7 @@ wake بالا
 
 warlock کلاس
 warlock احضار
-
+گرم
 warm بالا
 warmed بالا اکنون
 warming بالا
@@ -25631,7 +25631,7 @@ warrior کلاس
 بود فقط yesterday
 بود نه
 بود جنگ
-
+شستن
 washed بالا
 waste از money
 waste از space
@@ -25639,7 +25639,7 @@ waste از زمان
 
 
 wasted years روشن این بازی
-
+تماشا کردن
 watch یک guide
 watch یک movie
 watch برای مواد منفجره
@@ -25755,7 +25755,7 @@ we're دیر
 we're روشن آتش
 ضعیف
 
-
+ضعیف‌تر
 ضعف
 
 سلاح
@@ -25767,20 +25767,20 @@ weapons داغ
 
 wear و tear
 
+عروسی
+
+چهارشنبه
+ویب
 
 
-
-
-
-
-
+هفتگی
 weekly رئیس
 weekly مأموریت
-
-
-
-
-
+هفته‌ها
+وزن
+وزنه‌برداری
+عجیب و غریب
+به شکل عجیب
 خوش آمدید
 دوباره خوش آمدید
 خوش آمدید2
@@ -25793,7 +25793,7 @@ weekly مأموریت
 چاه played همه
 چاه wishes
 چاه2
-
+رفت
 
 
 
@@ -25803,11 +25803,11 @@ weekly مأموریت
 west طرف
 
 
+خیس
 
 
-
-
-
+نهنگ
+بنگ!
 چه
 چه یک clown
 چه یک clutch
@@ -25917,14 +25917,14 @@ west طرف
 چه تو item level
 چه تو name
 چه تو opinion
-
+هر چه
 
 whatever تو decide
 whatever تو say
 
 whats بالا
-
-
+چرخ
+خس‌خس
 کی
 کی همه است said و تمام شد
 کی هستند تو آمدن
@@ -25958,18 +25958,18 @@ whenever من می‌تواند
 کجا به
 کجا بود من
 کجا بودند ما
-
+در حالی که
 wheres proof
-
+اوف چه خوب
 
 
 which یک
 which راه
-
+در حین
 while ما هستند روشن subject
 
-
-
+گردباد چرخان
+ویسکی
 
 سفید
 سفید پرچم
@@ -25995,13 +25995,13 @@ while ما هستند روشن subject
 who's calling آن
 who's روشن افزودن
 
-
+دلنشین
 wholesome گفتگو
 
+چه کسی را
+ووش
 
-
-
-
+که مال
 چرا
 چرا am من هنوز awake
 چرا هستند تو اینجا
@@ -26013,16 +26013,16 @@ wholesome گفتگو
 چرا نه تلاش
 چرا روشن زمین
 چرا2
+عریض
 
-
-
-
+وای‌فای
+دریافت شد و اجرا
 وحشی animal
 وحشی یورش
 وحشی رشد
 وحشی mushroom
-
-
+آتش‌سوزی جنگل
+حیات وحش
 خواهد
 خواهد بودن
 خواهد داشتن
@@ -26038,15 +26038,15 @@ wholesome گفتگو
 باد انرژی
 باد lord
 باد shear
-
+پنجره
 windwalk توتم
 
-
+بادخیز
 
 بال آن
-
-
-
+چشمک
+برنده
+در حال بردن
 
 
 
@@ -26054,21 +26054,21 @@ windwalk توتم
 نابودی
 نابودی آن
 نابودی آن بالا
-
+وایپ شد
 wiped در last دوم
 wiped در نهایی مرحله
+سیم
 
 
 
-
-
+خردمند
 
 wish من luck
 wish بیشتر people played این
 wish تو یک happy birthday
 
 wishing تو یک speedy recovery
-
+فهرست آرزوها
 
 با
 با her
@@ -26083,17 +26083,17 @@ wishing تو یک speedy recovery
 با3
 
 
-
+شاهدان
 
 woke بالا
 woke بالا زود
 woke بالا دیر
 گرگ
 
+برد کرد
 
 
-
-
+شگفت‌انگیز و عالی
 چوب
 
 word از advice
@@ -26110,12 +26110,12 @@ words شکست من
 کار آن بیرون
 کار آن through
 کار smarter نه harder
-
-
+کار کرد
+در حال کار
 working روشن achievements
 working روشن reputation
-
-
+تمرین ورزشی
+کار می‌کند
 works برای من
 
 world رئیس
@@ -26126,7 +26126,7 @@ world اول
 
 world رکورد
 
-
+کرم
 
 بدتر
 بدتر than before
@@ -26141,7 +26141,7 @@ worth یک تلاش
 
 worth آن
 
-
+بی‌ارزش
 می‌خواست
 می‌خواست بودن
 می‌خواست داشتن
@@ -26158,25 +26158,26 @@ wrap تو head around آن
 wrapping بالا
 غضب
 
+داغون
+کشتی کج
 
-
-
-
-
-
+می‌نویسد
+نوشتن
+نوشته‌شده
 اشتباه
 اشتباه position
 اشتباه translation
 اشتباه2
-
+نوشت
 wrote اشتباه thing
 
 
 
 
-
+وایورن
 
 x marks هدف
+ایکس‌باکس
 
 
 
@@ -26186,13 +26187,12 @@ x marks هدف
 
 
 
+آره
 
 
 
-
-
-
-
+سال‌ها
+پرت کن
 فریاد
 زرد
 بله
@@ -26204,12 +26204,12 @@ x marks هدف
 بله3
 
 
+ای وای
+سلام هی
 
 
-
-
-
-
+یوگا
+فقط یک بار زندگی می‌کنی
 تو
 تو همه
 تو alright
@@ -26349,7 +26349,7 @@ you'll هرگز guess
 تو خوش آمدید people
 you've گرفت این
 you've گرفت به بودن kidding
-
+جوان
 تو
 تو فراخواندن
 تو choice
@@ -26358,25 +26358,25 @@ you've گرفت به بودن kidding
 تو mail
 تو savior است اینجا
 youre هم kind
-
+مال تو
 خودت
+یوتیوب
+
+آخ آخ
 
 
 
 
 
 
-
-
-
-
+زپ
 zap دشمنان
 
-
-
+پرشور و غیور
+گورخر
 
 zen کره
-
+هجوم دسته‌جمعی
 
 صفر
 صفر fucks given
@@ -26385,7 +26385,7 @@ zen کره
 منطقه
 منطقه عقب در
 zoned بیرون
-
+نسل زد
 
 نکن
 
@@ -26428,4 +26428,7702 @@ zoned بیرون
 
 
 
+خاموش
+استفاده شده
+
+دور
+زیاد
+عمومی
+زنان
+مورد
+شامل
+مردان
+شغل
+خدمت
+با استفاده از
+هر
+دوره
+کمترین
+یعنی
+اخبار
+توانا
+دیگران
+اجتماعی
+واقعیت
+تک
+
+موضوع
+کمی
+گذشته
+به خاطر
+آینده
+آیا
+
+
+هنر
+در دسترس
+سابق
+بچه‌ها
+فهرست
+فعلی
+شنیدم
+مطالعه
+خود
+دانشجویان
+کلمات
+تخته
+هزینه
+به نظر می‌رسد
+مسئله
+امتیازها
+نتایج
+اصطلاح
+تاریخ
+سایت
+شامل کردن
+والدین
+کل
+اتفاق افتاد
+شخصی
+امنیت
+زوج
+اتفاق افتادن
+آنلاین
+خصوصی
+مشکلات
+حقوق
+حس
+منظره
+طراحی
+فکر کنم
+علاقه
+طولانی‌تر
+ارزش دارد
+مناطق
+شد
+کتاب‌ها
+فراهم کردن
+سوالات
+رابطه
+منبع
+ارزش
+رسمی
+نرخ
+مدل
+عکس
+گروه‌ها
+روی
+مختلف
+رهبری کرد
+پایین‌تر
+کیفیت
+درگیر
+زبان
+ارباب
+مرتبط
+شرایط
+متولد
+تصمیم گرفت
+در نظر گرفته
+در حال حاضر
+رویدادها
+خارجی
+نژاد
+به نظر رسیدن
+
+سوپر
+شروع کرد
+
+
+قطعات
+قوانین
+موفقیت
+به سمت
+راه‌ها
+ساخته شد
+دنبال کرد
+حرفه‌ای
+منتشر شد
+ریسک
+
+کارت
+موارد
+یادداشت
+درصد
+اخیر
+مستقیم
+بازدید
+مجاز
+طرفداران
+رشد
+گنجانده شده
+پاسخ
+خاص
+استاندارد
+محدود
+لازم
+خرج کرد
+از طریق
+دارم تماشا می‌کنم
+
+تفاوت
+برنامه‌ها
+فشار
+متن
+زن
+فردی
+پیشرو
+مایل
+ویژه
+
+
+نوع
+در سراسر
+
+فراتر
+وضعیت
+نیروها
+اعداد
+قابل توجه
+مورد علاقه
+سطوح
+مدیر
+عکس گرفته
+پست کرد
+ایمنی
+به نظر می‌آید
+تیم‌ها
+اعلام کرد
+دارم می‌پرسم
+
+ادامه داد
+قیمتش
+طراحی شده
+مورد انتظار
+اتفاق می‌افتد
+شامل می‌شود
+به‌خصوص
+مناسب بودن
+به طور کلی
+اهداف
+
+علاقه‌مند
+قاضی
+خطوط
+مواد
+به نام
+به علاوه
+محصول
+معمولی
+واحد
+کارگران
+ویژگی‌ها
+در حال رشد
+تصویر
+اکثریت
+منظورم بود
+افتتاح
+نظر
+فیزیکی
+رسیدن
+بزرگترین
+دلایل
+آخر هفته
+تعجب می‌کنم
+در مقایسه
+
+
+طرفدار
+تصور کن
+تأثیر
+کمبود
+جدیدترین
+چندگانه
+مسن‌تر
+قبول شد
+عکس‌ها
+فعالیت‌ها
+رقابت
+مستقیماً
+
+افزایش یافته
+شانس
+نام‌ها
+منابع
+قرار است
+گرفتار شد
+به طور مستقیم
+رانندگی
+بزرگ‌تر
+بزرگ‌ترین
+دستگاه
+متوجه شدن
+برنامه‌ریزی
+نشان داده شد
+پایه
+ماشین‌ها
+افکت‌ها
+کاملاً
+
+نگه داشتن
+مرد
+واقعیت امر
+
+شخصیت‌ها
+خیلی زیاد
+قیمت‌ها
+
+نشان دادن
+استفاده می‌کند
+نظرات
+معنی
+ماموریت
+فعالیت
+اپ
+ادعا
+حالت
+گرما
+بالاترین
+واقع شده
+پیشنهاد داد
+
+ثانیه
+ستاره‌ها
+راه رفتن
+تبادل
+پیدا کردن
+قرار داده شد
+
+رسید
+سوار شدن
+سلطنتی
+امضا شده
+انواع
+پوشیدن
+حیوانات
+ظاهر می‌شود
+ایده‌ها
+نگه داشتن چیزی
+یادداشت‌ها
+بالا برده
+راه حل
+آهنگ‌ها
+ظاهر شد
+می‌شود
+پوشیده
+ذهنی
+اشاره کرد
+بیشتر اوقات
+صاحب
+عکس‌های زیاد
+قبلاً
+فهمیدن
+ماندن
+مقیاس
+جدا
+دیدگاه‌ها
+بازیگری
+اقدامات
+نسل
+بزرگ‌تری
+پروفایل
+برگشت
+صندلی
+به نظر می‌رسید
+درک
+مامور
+اقتدار
+در حال شدن
+حافظه
+افزایش
+خدمت کرد
+تدارکات
+هدر رفتن
+در حال اتفاق
+روش
+فراهم می‌کند
+باقی می‌ماند
+کاربران
+وحشی
+رسیدن کرد
+ادامه دارد
+بزرگ‌ترین همه
+واقعاً
+فیلم‌ها
+جلوگیری
+حذف شد
+تا
+دردسر
+ویدیوها
+مشتریان
+نفوذ
+تولید کردن
+تیراندازی
+
+پس‌زمینه
+کلاس‌ها
+تکمیل شد
+کپی
+عزیز
+سگ‌ها
+تلاش‌ها
+میزبان
+ثابت کردن
+هزاران
+واحدها
+تعادل
+کارت‌ها
+عوض کردن
+
+موفق شد
+درخواست
+
+زیبایی
+
+تمام می‌شود
+موجود
+تصاویر
+پرداخت کردن
+بالا بردن
+مسئولیت
+کمی بیشتر
+پیشنهاد کردن
+افکار
+درمان کردن
+تنوع
+سلاح‌ها
+
+پیشنهادها
+سفارش داد
+
+مرجع
+حساب‌ها
+تماشاگران
+نزدیک‌تر
+هسته
+صادق
+دروغ‌ها
+اشاره کردن
+دستورات
+طرف‌ها
+قدم‌ها
+استرس
+طعم
+تصمیمات
+وارد شد
+به طور کامل
+مریض
+اولیه
+لینک‌ها
+مهم است
+جفت
+تکه‌ها
+جلسه
+بالایی
+تماشا کردم
+
+تصادف
+جایگزین
+
+ظرفیت
+بحث
+وظیفه
+احساسات
+پرواز کردن
+مخلوط کردن
+گزینه‌ها
+
+نشانه‌ها
+خرج کردن
+حمایت کردن
+درمان شد
+چرخیدن
+جمعیت
+عناصر
+پر شده
+در نظر گرفته شده
+قدرت‌ها
+سود
+کت و شلوار
+رفتار
+بدن‌ها
+برادران
+
+بزرگ شد
+فهرست شده
+حداقل
+در اصل
+برنامه‌ریزی شده
+ست‌ها
+کاربر
+جوان‌تر
+حملات
+ترکیبی
+حاوی
+جریان
+در حال افزایش
+روش‌ها
+انتخاب شده
+اشتراکی
+گیر کرده
+پیشنهاد شده
+پشتیبانی شده
+یاد داد
+اضافه کردن
+اجازه می‌دهد
+اعمال شد
+تأیید شد
+ورودی
+سرها
+امیدوارم
+دروغ گفتن
+استخر
+پول شد
+
+ذخیره شد
+تست کردن
+مقادیر
+راه رفت
+
+نگرانی
+در حال توسعه
+اسلحه‌ها
+سوراخ
+علایق
+داخلی
+نامه‌ها
+دارم گوش می‌دهم
+حداکثر
+گله
+ضبط شده
+نسبتاً
+به اشتراک گذاشتن
+متعهد
+اعتماد به نفس
+ضربه‌ها
+هویت
+سرنخ‌ها
+اندازه گرفتن
+متعدد
+مالکان
+پست‌ها
+فاش شد
+تقسیم کردن
+کار محوله
+تحت تأثیر
+تأیید شده
+ادعا کرد
+با توجه به
+تمدید شده
+عوامل
+تقصیر
+دراز کشیدن
+چراغ‌ها
+میلیون‌ها
+مخلوط
+به درستی
+کاهش یافته
+الزامات
+ایمن کردن
+علاوه بر این
+سرزنش کردن
+جمع‌آوری شده
+تعیین کردن
+نمایشگر
+مثال‌ها
+اخراج شد
+شناسایی شده
+راه‌اندازی شد
+
+متوجه شدم
+در حال عبور
+موقعیت‌ها
+باقی‌مانده
+گل زد
+شلیک‌ها
+چشم‌انداز
+هر وقت
+نگران
+اجازه دادن
+شروع می‌شود
+بحران
+تحویل داده شد
+تخمینی
+جزئی
+لحظه‌ها
+روبرو
+صفحات
+باقی ماند
+
+سرو کردن
+
+تم
+معمولاً
+همیشگی
+حمل می‌کنم
+
+ترکیب
+مشتری
+دارم می‌برم
+آرزو
+اعطا شده
+انسان‌ها
+صدها
+بهبود یافته
+تا حد زیادی
+دارم می‌خندم
+
+توصیه کردن
+ارجاع داده شده
+جستجو کردن
+انفرادی
+ناتوان
+ناراحت
+بال
+پرندگان
+کنار آمدن
+کارگردانی شده
+سرگرمی
+مزارع
+کالاها
+آویزان کردن
+اطلاعات
+عمدتاً
+بیشینه
+ارائه دادن
+ذخیره
+مرجوعی‌ها
+ردیف
+سهام
+بلیط‌ها
+کنار
+
+ضربه زدن
+پیوند
+کنترل شده
+معاملات
+تحویل
+لیاقت داشتن
+دستگاه‌ها
+رویاها
+لذت بردم
+توضیح داد
+چهره‌ها
+مسابقات
+یک مایل
+
+متوجه شد
+ثبت نام کردن
+پس‌انداز کردن
+آواز خواندن
+ابزارها
+
+جنگ‌ها
+دهه‌ها
+نقاشی
+لطف
+مهمان
+بهشت
+طرح داستان
+احتمال
+تصادفی
+نمایندگی کردن
+نقدها
+صحنه‌ها
+در جستجوی
+جمله
+نکات
+آموزش دیده
+دسته
+محبوب
+آشفتگی
+به طور معمول
+رخ داد
+والد
+دائمی
+لذت
+شیفت
+ذخیره‌سازی
+تمایل داشتن
+تنگ
+در نهایت
+برخلاف
+دکمه
+
+دارم گریه می‌کنم
+بسته به
+بهانه
+متخصص
+اغلب
+فیض
+امیدوارم که
+شناسایی کردن
+اهمیت
+گذاشت
+دومی
+شیء
+شرکا
+اجرا کردن
+دیدگاه
+تبلیغ کردن
+اتاق‌ها
+شدید
+فرض کردن
+قربانی
+قربانیان
+ماموران
+شرکت کردن
+انتخاب کرد
+عمق
+به دست آورد
+وجود
+تجربیات
+بیان
+به سمت رفت
+شیوه
+منشأ
+
+آسودگی
+جایگزین شد
+مقاومت
+جاده‌ها
+تا حدودی
+در حال ماندن
+مطمئناً
+انعام
+به‌روز شد
+بررسی شد
+ثابت
+تاریخ‌ها
+درها
+رانده شده
+امپراتوری
+هیجان‌انگیز
+به شدت
+حادثه
+پیوند داده شده
+پیام‌ها
+چاپ کردن
+ترک کردن
+امتناع کرد
+گزارش دادن
+
+به طور قابل توجهی
+به طور گسترده
+سنین
+جذاب
+دوچرخه
+پهن
+از نزدیک
+مدام
+
+مرگ‌ها
+بستگی دارد
+کشیده شده
+هزینه‌ها
+ارتفاع
+اجازه دادن به
+به طور رسمی
+سهم
+خام
+مناطق مختلف
+نمایندگی شده
+نمونه
+صندلی‌ها
+رنج
+
+ناشناخته
+در حال فکر
+پیوست شده
+مورد حمله قرار گرفت
+به طور خودکار
+مختصر
+
+دهه
+تفاوت‌ها
+متخصصان
+ابراز کرد
+فانتزی
+فوری و بی‌درنگ
+مقدمه
+تشخیص دادن
+شناخته شده
+ثبت شده
+به طور منظم
+
+فصل‌ها
+زنده ماندن
+شاهد
+شانس‌ها
+کودکی
+مقایسه
+پوشش می‌دهد
+مفصل
+کارمزد
+زخمی
+
+موسیقایی
+اشیاء
+مخالف
+سازمان‌یافته
+محافظت شده
+مقاصد
+نقل قول
+بیانیه‌ها
+مظنون
+قسم خوردن
+تکنیک‌ها
+کراوات
+روند
+یارد
+تأیید
+
+قهرمانان
+شامل بودن
+تخم‌مرغ‌ها
+معادل
+نسبتاً خوب
+تأسیس شد
+عملکردها
+آویزان
+درونی
+جزایر
+بلند کردن
+علامت‌گذاری شده
+خاطرات
+کوه‌ها
+اداره کردن
+مسابقه اتومبیلرانی
+توصیه شده
+خلاص شدن
+دوش
+راه‌حل‌ها
+پسران
+سنت
+بازدید کرد
+بصری
+به دست آورد آن را
+اعتراف کرد
+چالش‌ها
+به طور مؤثر
+گسترده
+روبرو شد
+کسب کرد
+شکار کردن
+پیشرفت
+در ابتدا
+نمرات
+بدست آمده
+قول داد
+تکرار کردن
+در حال بازگشت
+بو
+مطالعه کرد
+نشان می‌دهد
+اطراف
+لحن
+موضوع بحث
+وسیع
+بازدیدکنندگان
+خودکار
+در ادامه
+وجود دارد
+در حال رفتن
+شامل شدن
+جلسات
+لزوماً
+کاربردی
+در درجه اول
+ثابت کرد
+صرف نظر از
+نشان دهنده
+نجات
+حاصل
+عجله
+ملزومات
+آزمایش شده
+ترفند
+شرکت کرد
+نمودار
+پیچیده
+پیامدها
+تقسیم شده
+روزمره
+میزان
+
+پیوستن
+قاتل
+درس
+محدودیت‌ها
+مهربان
+شب‌ها
+رخ دادن
+پیشنهاد
+به رسمیت شناختن
+غلتان
+به زودی
+
+اشک‌ها
+بسته شده
+متهم
+جو
+باور
+گربه‌ها
+انتخاب‌ها
+رنگ‌ها
+کنتراست
+دوره‌ها
+کشید
+جای دیگر
+ایجاد کردن
+فایل‌ها
+بنیانگذار
+تپه‌ها
+در حال زدن
+افزایش می‌دهد
+مکان‌ها
+شل
+ماشین‌آلات
+اخلاقی
+بسته پستی
+
+فرآیندها
+در حال رسیدن
+حامیان
+پرتاب کرد
+تن‌ها
+اسید
+
+نوزادان
+بارها
+
+حاوی بود
+در حال پوشاندن
+
+بحث شد
+تشویق کردن
+با حضور
+فینال‌ها
+
+فرمول
+اسب‌ها
+مطلع
+بی‌گناه
+ضررها
+ذهن‌ها
+اشتباهات
+پاس‌ها
+تلفن‌ها
+در حال تولید
+ارجاع دادن
+
+گفته شده
+با موفقیت
+رنج بردن
+
+مسیر پیاده
+
+دولت
+ایالت‌ها
+ملی
+متحد
+دادگاه
+دانشگاه
+بین‌المللی
+توسعه
+خدمات
+رسانه
+غیر
+سیاسی
+آموزش
+کالج
+برنامه
+
+سکس
+نظامی
+شهرستان
+صنعت
+مسائل
+شرکت‌ها
+بالاتر
+سیاست
+جامعه
+اضافه شد
+پزشکی
+صورتحساب
+تولید
+کشورها
+فدرال
+مدیریت
+مرکزی
+
+دارایی
+اقتصادی
+مقاله
+فناوری
+وب‌سایت
+شورا
+مالی
+اتحادیه
+حرفه
+
+سیستم‌ها
+مدارس
+ناحیه
+وزیر
+محصولات
+فرهنگ
+قرن
+شبکه
+ارائه شده
+
+
+انجمن
+پایتخت
+کمیته
+کنفرانس
+
+رادیو
+ایستگاه
+درمان
+غربی
+کمپین
+توصیف شده
+مشاغل
+مطالعات
+ساخت‌وساز
+درآمد
+بیانیه
+مرکز
+توسعه یافته
+منشی
+داستان‌ها
+سالانه
+قرارداد
+خانواده‌ها
+اداره
+سرطان
+مدنی
+موجودی
+تجاری
+عمل جراحی
+سازمان
+تحلیل
+کمیسیون
+ازدواج
+بیماران
+تأسیس شده
+
+سوابق
+گزارش‌ها
+مرتبط با
+
+احزاب
+گیاه
+توافق
+ملت
+نرخ‌ها
+آژانس
+سلول
+ساحل
+مواد مخدر
+مدیر اجرایی
+سالن
+توده
+افسران
+عملیات
+پاپ
+تولید شده
+
+مصاحبه
+قتل
+شمالی
+قبلی
+مذهبی
+گونه
+سخنرانی
+شهرها
+تقاضا
+موتور
+
+جنوبی
+برند
+
+دیجیتال
+املاک
+مد
+
+جنسی
+مبنا
+کارمندان
+بنیاد
+افراد
+رهبران
+
+پروژه‌ها
+رئیس هیئت
+نسخه
+مؤسسه
+ملل
+شرکت تجاری
+تلویزیون
+دلار
+شرقی
+کارکرد
+بازاریابی
+مصالح
+استانداردها
+مفهوم
+
+مسکن
+نشریه
+
+رهبری
+نرم‌افزار
+وسیله نقلیه
+سلول‌ها
+جنایی
+فرهنگی
+تحقیقات
+
+ارائه شد
+خشونت
+جوانان
+بودجه
+مجله
+مدل‌ها
+دین
+سایت‌ها
+اظهار شده
+معلمان
+وب
+خلیج
+وبلاگ
+ارقام
+فرم‌ها
+صادر شده
+پزشکی علم
+هسته‌ای
+بندر
+حضور
+شهروندان
+برقی
+خانه‌ها
+معرفی شد
+ارائه‌دهنده
+منطقه‌ای
+تدریس
+پنجره‌ها
+مقالات
+جوایز
+آب و هوا
+جوامع
+فرماندار
+صنعتی
+مشترک
+گیاهان
+سیاست‌ها
+پیشنهادی
+
+معاون
+هنرها
+قرار ملاقات
+اطمینان حاصل کردن
+محیط زیستی
+هوش
+نیروی کار
+سربازان
+وکیل
+بانک‌ها
+ساختمان‌ها
+بدهی
+داخلی خانگی
+تاریخی
+خانه‌های مسکونی
+راه‌اندازی
+بومی
+
+نظرسنجی
+فناوری‌محور
+درختان
+نویسنده
+اتهامات
+ارتباطات
+اکسپرس
+تشکیل شده
+مقامات
+انجام شده
+روابط
+حمل و نقل
+امور
+درخواست تجدیدنظر
+هنرمندان
+
+عصر
+کمک‌هزینه
+بالغ
+حقوقدان
+
+سازمان‌ها
+مناسبات
+نیاز دارد
+علمی
+آزمون‌ها
+سوءاستفاده
+کسب‌وکارها
+انتخابات
+امکانات
+لیبرال
+بخش اقتصادی
+خیابان‌ها
+استودیو
+زیر
+امور مالی
+
+مالیات‌ها
+
+هواپیما
+برنامه‌های کاربردی
+دستگیر شد
+درگیری
+شرکتی
+مناظره
+توزیع
+اسناد
+
+خانم‌ها
+ساکنان
+عواید
+
+کامیون
+آرا
+مقامات مسئول
+پوشش
+منتخب
+تأمین مالی
+وزارتخانه
+ورزشگاه
+فروشگاه‌ها
+ویراستار
+زندان
+خودکشی
+خودروها
+رأی داد
+رأی‌گیری
+دیوارها
+الکل
+مجمع
+محافظه‌کار
+بازارها
+متوسط
+فرصت‌ها
+کاغذها
+
+آموزشی
+تأسیسات
+روزنامه
+
+جمهوری
+
+قلمرو
+بزرگسالان
+تأثیر گذاشتن
+منصوب شد
+مسلح
+شرایط موجود
+ارتباطات رسانه‌ای
+نگرانی‌ها
+یک دلار
+جنسیت
+روستایی
+انجام داد
+تعریف
+استقلال
+نهادها
+دانشگاهی
+آکادمی
+شیمیایی
+شاخص
+مخالفان
+برنامه‌نویسی
+نماینده
+طرح
+ترابری
+حیاط
+دارایی‌ها
+نامزدها
+مصرف‌کننده
+آفرینش
+تعریف شده
+رانندگان
+اشتغال
+انحصاری
+
+کارکنان
+نخست‌وزیر
+انقلاب
+کربن
+
+جانشین
+پزشکان
+الکترونیکی
+کارخانه
+فضای داخلی
+قانون‌گذاری
+پنل
+شخصیت
+خرده‌فروشی
+کشتی‌ها
+نویسندگان
+تبلیغات
+آژانس‌ها
+کابل
+سیاستمداران
+در سراسر جهان
+دریایی
+موتوری
+پوند
+اصلاحات
+خورشیدی
+اولین حضور
+بیرونی
+مجوز
+ریاست جمهوری
+نمایندگان
+حمل بار
+سیگار کشیدن
+بخار
+متحمل شد
+تئاتر
+به فرزندی گرفته
+پردیس
+بالینی
+باشگاه‌ها
+
+مستحق
+بیایید
+وام‌ها
+پلاستیک
+نیمه
+کهنه
+کنوانسیون
+سند
+کارمند
+
+ماهانه
+محله
+مقررات
+دانشمندان
+ایستگاه‌ها
+مؤلفان
+کابینه
+زغال‌سنگ
+رنگ
+معاصر
+انتقاد
+دی‌ان‌ای
+ثبت شد
+از نظر تاریخی
+اینچ
+هیئت منصفه
+المپیک
+سکونتگاه
+تحت تعقیب
+جهانی
+گیتار
+دفاتر
+مشارکت
+پرداخت‌ها
+
+جیب
+
+ساختارها
+علائم
+صوتی
+اتاق
+مدار
+لباس
+قالب
+مراقبت‌های بهداشتی
+خانوار
+مدیران
+عضویت
+استان
+خریداری شده
+ارزیابی
+مدیرعامل
+دادگاه‌ها
+گسترش
+لگن
+زیرساخت
+پردازش
+راه‌آهن
+رأی‌دهندگان
+اداری
+خیریه
+مدیران ارشد
+اجرای قانون
+
+دولت‌ها
+ناخالص
+شبکه‌ها
+بازی‌های المپیک
+کاخ
+عکاسی
+اعتراض
+انتشار
+به ترتیب
+آب‌ها
+حمله فیزیکی
+آگاهی
+حمام
+اجزا
+بتن
+عمیقاً
+انتظارات
+قرار گرفتن در معرض
+برجسته
+ضمانت
+شادی
+قلب‌ها
+ایده‌آل
+جراحات
+ستوان
+مینی
+اشتیاق
+در حال چیدن
+خوشحال
+روال
+در حال هل دادن
+جایگزینی
+بازنشسته
+نقش‌ها
+پس‌انداز
+حل و فصل شده
+مجردها
+برچسب
+
+در حال بازدید
+دستمزد
+بال‌ها
+بلوار
+کیف‌ها
+کتک زدن
+بلوک‌ها
+در حال بررسی
+کمیسر
+تعهد
+
+نسخه‌ها
+جرایم
+رسم
+رد شد
+میز
+برق
+قسمت‌ها
+کشاورزان
+زمین‌ها
+مفید
+وحشت
+
+قفل شده
+برهنه
+اشخاص
+زیر و بمی
+ساده
+هل داده شد
+
+
+آشکار کردن
+عاشقانه
+امتیازات
+خواهران
+مراحل
+راهبردی
+رفاه
+برندگان
+کارگر
+بعداً
+معماری
+تلاش شد
+از طرف
+مراکز
+مراسم
+کمیک
+پلیس‌ها
+کاهش‌ها
+طراح
+لباس پوشیده
+الکتریکی
+استخدام شده
+در حال لذت بردن
+در حال ورود
+
+در انتظار
+توضیح می‌دهد
+مهمانان
+تحویل داد
+شکار
+صنایع
+داوران
+کیت
+آزمایشگاه
+زبان‌ها
+نقشه‌ها
+
+عجیب
+
+اصول
+نژادپرست
+مراجع
+سکسی
+حل کردن
+ضربه زد
+پشتیبانی می‌کند
+مبالغ
+دفتر
+سرهنگ
+راحتی
+کنترل‌ها
+
+عرشه
+خواسته‌ها
+مهندسان
+غذاها
+استخدام شد
+
+الهام
+نهاد
+پادشاهان
+اخیراً
+پایین‌ترین
+یادبود
+اقلیت
+
+الگوها
+هدایا
+ریل
+خوانندگان
+قدیس
+دزدیدن
+دزدیده شده
+تلفن
+عناوین
+فراز
+بازیگران
+دفن شده
+اهمیت می‌دهد
+نتیجه‌گیری
+قراردادها
+متقاعد شده
+آبرومند
+توصیف می‌کند
+مرکز شهر
+فراموش شده
+به جلو
+خدایان
+اجاره کردن
+پریدن
+نصب شده
+فرود
+لایه
+در حال مدیریت
+پرستار
+به دست آوردن
+ارگانیک
+مالکیت
+شرکت‌کنندگان
+شعر
+دیگ
+چاپ شده
+به یاد آوردن
+راگبی
+
+برگه
+در حال امضا
+معنوی
+نخ
+پرتاب شده
+خارج از کشور
+تعیین شده
+همکار
+فرض کرد
+اذیت کردن
+پخش
+شهروند
+نظافت
+رقابت کردن
+
+مصرف‌کنندگان
+کمک کرد
+کریکت
+منتقدان
+فاجعه
+به طور مساوی
+فهمید
+دوستی
+رسیدگی
+کلیدها
+وکلا
+طول عمر
+مایع
+آرایش
+روایت
+مشاهده شده
+گاهی اوقات
+ماهیتابه
+ارسال پست
+بالقوه
+کاهش
+منعکس کردن
+محققان
+
+علوم
+خدمت می‌کند
+صدف
+احمقانه
+بعدی
+شهرک‌ها
+ترجمه
+قابل مشاهده
+اصلاحیه
+زاویه
+اسقف
+کانال‌ها
+
+وصل کردن
+طرح‌ها
+شرکت
+
+ماده‌ها
+یافته‌ها
+بنگاه‌ها
+
+هدیه‌ها
+به طور فزاینده
+به طرز باورنکردنی
+روزنامه‌نگار
+درس‌ها
+فهرست‌ها
+نگهداری شده
+آسیاب
+مناسبت
+
+مسافر
+تصاحب
+
+
+
+ساکن
+صخره‌ها
+شکل گرفته
+چرخش
+سبک‌ها
+موضوعات
+افتضاح است
+مناسب
+معتبر
+کشاورزی
+ادعا شده
+گروه‌های موسیقی
+بازرگانی
+پاسبان
+نهر
+
+نمایشگاه
+کلاهبرداری
+تشییع جنازه
+عسل
+افتخار
+قلاب
+مهاجران
+در حال بهبود
+دستورالعمل‌ها
+معرفی کردن
+
+میراث
+صرفاً
+زندانیان
+
+نشر
+پشیمان شدن
+رد شده
+یادآوری کردن
+استراحتگاه
+منجر شد
+معکوس کردن
+روال روزانه
+ترسناک
+ساکن شدن
+گناه
+خلاصه
+بقا
+بخش بیمارستان
+امواج
+استدلال کرد
+خواب
+
+آغاز شده
+
+سنت‌ها
+کت
+جامع
+رضایت
+بابایی
+بیماری‌ها
+دکتر
+رانندگی کرد
+فرکانس
+بازی کامپیوتری
+ستاد
+میراث فرهنگی
+ابتکار
+مصاحبه‌ها
+
+منطق
+سازماندهی
+حریم خصوصی
+رویه‌ها
+سودها
+در حال کاهش
+لحاظ
+
+محل سکونت
+تقریباً
+گل زدن
+بخش‌ها
+نوار باریک
+احاطه شده
+تهدید شده
+منتقل شده
+لوله
+دانشگاه‌ها
+سفیر
+جایزه گرفته
+بانکداری
+سینه
+نتیجه گرفت
+پنبه
+عبور کرد
+دوجین
+موتورها
+استثنا
+گسترش دادن
+شیک
+خیره‌کننده
+
+سوراخ‌ها
+برداشت
+اینچ‌ها
+
+در زدن
+تجمل
+تولیدکنندگان
+جنبش‌ها
+اداره شده
+رنگ‌آمیزی شده
+
+ترجیحی
+رتبه‌بندی شده
+اشاره به
+حذف
+تکرار
+خبرنگار
+خطرات
+توالی
+
+پاره کردن
+تروریست
+سالن نمایش
+پیوندها
+
+صداها
+آرزوها
+غیبت
+کشاورزی‌ای
+ورزشکاران
+خرس‌ها
+بلوز
+جعبه‌ها
+گاو نر
+دوربین‌ها
+سهم داشتن
+
+کمک‌ها
+زوج‌ها
+انکار کردن
+سزاوار است
+سهولت
+تمدید کردن
+
+ژنتیکی
+عینک
+تحت تأثیر قرار گرفته
+نشان داده شده
+سرمایه‌گذاران
+
+آزادی
+وزیران
+نظارت
+رخ می‌دهد
+مسافران
+
+اصل
+تهیه‌کنندگان
+مترقی
+تجمع
+به سرعت
+خواننده
+نمایندگی
+رستوران‌ها
+آشکار می‌کند
+ریشه‌ها
+نمونه‌ها
+مغازه‌ها
+جمع
+تاب
+دم
+متون
+دوقلو
+
+کهنه‌سربازان
+استدلال‌ها
+ادعا کردن
+ستون
+مرتکب شدن
+غرامت
+رایانه‌ها
+حفاظت
+قانون اساسی
+گذرگاه
+تراکم
+انداختن
+قطره‌ها
+ابتدایی
+قومی
+
+ناوگان
+سرپرستی
+بنیادی
+نابغه
+به شدت زیاد
+راهنمایی
+بیمارستان‌ها
+قصد
+جوک‌ها
+مکانیکی
+پارک‌ها
+
+
+گرانبها
+در حال آماده شدن
+وانمود کردن
+
+اثبات شده
+درخواست شده
+مسکونی
+حلقه‌ها
+ماهواره
+تکان دادن
+ساحل دریا
+لکه‌ها
+در حال تقلا
+
+نوجوان
+دماها
+
+یونیفرم
+چوبی
+آگهی‌ها
+ظاهری
+بنگ
+استخوان‌ها
+برندها
+قرن‌ها
+کمونیستی
+شکایت
+جزء
+اتصالات
+
+وظایف
+شب قبل
+دانشکده
+جنگجو
+نگهبانان
+در حال پنهان شدن
+بشریت
+نوآوری
+سازها
+سرمایه‌گذاری کردن
+قانونگذاری
+فهرست‌نویسی
+راهنما
+مادران
+به قتل رسیده
+پرستاری
+اشغال شده
+در جریان
+اپراتور
+
+مشت
+
+ثبت‌نام
+انتشارات
+عاشقانه‌ای
+ارسال شده
+کافی
+زنده ماند
+معلق شده
+فناوری‌ها
+بافت
+روندها
+محاکمات
+زیرزمینی
+مجازی
+پیاده‌روی‌ها
+
+اعلامیه
+ترتیب داده شده
+در حال حضور
+جذب شده
+بیولوژیکی
+تخته‌ها
+دسته‌بندی‌ها
+بررسی‌ها
+تراشه
+در مورد
+جرئت کردن
+پایگاه داده
+تعریف کردن
+تبعیض
+اختلال
+توزیع شده
+نواحی
+دامنه
+کاوش کردن
+
+
+فیلم
+غول‌ها
+قبر
+پیاده‌سازی
+تحقیق کردن
+
+ادبی
+شلوغ
+پیانو
+ستایش
+
+
+موشک
+خراب کردن
+رازها
+برده
+ثبات
+سنگ‌ها
+
+ترمینال
+توالت
+به‌روزرسانی‌ها
+
+رابطه عاشقانه
+دستور کار
+تقویم
+
+جمعی
+گفتگوها
+همکاری
+عمیق‌تر
+شیطان
+ویرایش کردن
+حقوق صاحبان سهام
+برآوردها
+در حال شکست
+در حال تمام کردن
+ثروت
+دروازه‌ها
+سخت‌افزار
+روشنفکری
+دخالت
+آجیل
+تا حدی
+
+عبارت
+از نظر جسمی
+در حال محافظت
+نژادی
+
+رژیم
+رودخانه‌ها
+دورها
+حکومت کرد
+سس
+جدا شده
+به طور مشابه
+سرسره
+ساقه
+اجلاس سران
+گلو
+متأثر
+بازدیدها
+جنگجویان
+حسابداری
+بیگانه
+جانور
+حامل
+سلبریتی
+گواهینامه
+نقل قول شده
+خاک رس
+مربیگری
+همکاران
+ساخته شده
+پیش‌فرض
+مشتق
+متمایز
+
+تحصیل‌کرده
+واجد شرایط
+وجود داشت
+دنبال‌کنندگان
+احمق
+چارچوب
+حق امتیاز
+تأمین مالی شده
+مبلمان
+نسل‌ها
+تضمین شده
+یکپارچه
+باهوش
+جت
+روزنامه‌نگاران
+سبک زندگی
+نورپردازی
+
+مرکز خرید
+
+اجراها
+توصیه‌ها
+تلقی شده
+تکیه کردن
+
+پاسخ‌ها
+حکم دادگاه
+فداکاری
+تنها
+استراتژی‌ها
+میزها
+قصه
+
+زمان‌بندی
+تن
+داوطلبان
+پوشید
+پرستش
+شایسته
+عمل کرد
+باس
+خونین
+تنفس
+
+همکاری مشترک
+نقطه ضعف
+ملاحظه
+می‌شمارد
+ایجاد می‌کند
+حیاتی
+دختران
+بحث‌ها
+درایوها
+دوگانه
+مجهز
+گسترش یافته
+تجربی
+کره زمین
+
+
+نکات برجسته
+نیت
+درگیر کردن
+لوگو
+احتمالات
+عکاس
+سنجاق
+پیشگیری
+چاپ
+در حال ترویج
+به طور علنی
+پمپ
+تکرار شده
+پاسخ داد
+درخواست‌ها
+دانه‌ها
+سیگنال‌ها
+لیز خوردن
+فضاها
+یدکی
+
+سهام بورس
+ارسال کردن
+
+تهدیدها
+داوطلب
+قابل قبول
+در حال تلاش
+اوراق قرضه
+کلیساها
+ساخته شده از
+سپاه
+در حال شمارش
+تیتراژ
+اختلاف
+درآمدها
+تدوین
+اعدام شد
+مناسب است
+مکرر
+باغ‌ها
+جمع شد
+نادیده گرفته شد
+بهبودها
+سرمایه‌گذاری‌ها
+حاشیه
+مریخ
+سازوکار
+اپرا
+موازی
+
+گودال
+روانشناختی
+نشریات
+
+اندازه
+
+تانک‌ها
+
+قطارها
+در حال سفر
+در حال درمان
+آهنگ
+سودمندی
+کشتی
+علف
+هر کجا
+اکتساب
+خطاب شده
+حمایت شده
+جسور
+مرزها
+در حال انتخاب
+کلاسیک
+طبقه‌بندی شده
+کلیپ
+مربیان
+سکه‌ها
+مفاهیم
+توطئه
+مناقشه
+متقاعد کردن
+ناپدید شد
+معاینه
+شکست می‌خورد
+فدراسیون
+مالی دولتی
+سرپرست
+بی‌خانمان
+ابزار
+مداخله
+معشوق
+جریان اصلی
+منو
+
+متقابل
+مناسبت‌ها
+تخلف
+شفاهی
+ملت‌ها
+دنبال کردن
+پی بردن
+پناهندگان
+در حال حذف
+پاسخ داد به
+ویران شده
+دامنه کار
+
+طیف
+ترور
+سرمایه‌گذاری مخاطره‌آمیز
+عملاً
+فرسوده
+
+
+هدف گرفت
+رویکردها
+در حال بحث
+ترتیب
+باورها
+قایق‌ها
+حدود
+آجر
+کالج‌ها
+قابل ملاحظه
+متعارف
+
+دی‌وی‌دی
+امپراتور
+کارفرمایان
+خطاها
+بخشیدن
+دستاوردها
+گاراژ
+رهنمودها
+رسیدگی شد
+میزبانی شد
+استعلام
+بازرس
+پرید
+بارگذاری شده
+در حال حفظ
+اندازه‌گیری شده
+با این وجود
+روزنامه‌ها
+
+اکسیژن
+پودر
+نیرو گرفته
+وعده‌ها
+نقل‌قول‌ها
+نژادپرستی
+رتبه‌ها
+بهبود یافت
+اشاره دارد
+پیچ
+پناهگاه
+امضا
+زودتر
+اعتصابات
+در حال پیشنهاد
+کت و شلوارها
+اسباب‌بازی‌ها
+ردیابی
+ادای احترام
+متفاوت بودن
+محل برگزاری
+دستمزدها
+چاه‌ها
+چرخ‌ها
+سقط جنین
+در حال درخواست
+مصنوعی
+تعلق دارد
+
+سوختگی‌ها
+جشن گرفته شد
+به طور مداوم
+حق نشر
+شهرستان‌ها
+دموکرات
+سپرده
+مقصد
+متنوع
+ایمیل‌ها
+منحصراً
+صادرات
+سریع‌ترین
+پیش از این
+
+عادت
+
+منزوی
+در زد
+فرود آمد
+خندید
+اصلاح شده
+شهری
+
+همسایگان
+نجیب
+قدیمی‌ترین
+محبوبیت
+
+واکنش‌ها
+ارتباط داشتن
+ربات
+اوراق بهادار
+کفش
+بلندگوها
+چشمه‌ها
+جاسوس
+
+تأمین شده
+سیستم تعلیق
+تروریسم
+خزانه‌داری
+تونل
+اتحادیه‌ها
+حکم بازداشت
+گسترده‌تر
+فعالانه
+اعمال می‌شود
+ترتیبات
+
+با فرض
+پشتیبانی
+
+حمل می‌کند
+
+منشور
+غیرنظامی
+ائتلاف
+شکایت کردن
+شکایات
+بحث‌برانگیز
+در حال توصیف
+به طور متفاوت
+در حال گفتگو
+در حال کسب درآمد
+
+در حال توضیح
+استخدام
+میزبانان
+اجرا شد
+فوراً
+تهاجم
+در حال پریدن
+سازنده
+
+فضای باز
+نخل
+
+تیر
+میخانه
+محله‌ها
+درجات
+پذیرش
+نظارتی
+
+رول‌ها
+لاستیک
+ایمن شده
+سریالی
+تنظیمات
+انبار
+در حال دزدی
+متعاقباً
+ماده
+
+سندرم
+
+سفرها
+فوق
+
+جهان‌ها
+تصادفاً
+مقرون به صرفه
+آماتور
+درخواست‌های تجدیدنظر
+بلبرینگ
+ضرب‌ها
+
+به طور خلاصه
+کانال آبی
+ارزان‌تر
+رقیب
+حضانت
+حذف کردن
+
+توسعه‌دهندگان
+تحولات
+کندن
+عقاب‌ها
+کارفرما
+سیال
+فولک
+خوش‌تیپ
+تعطیلات
+هتل‌ها
+تخیل
+ادغام
+درستکاری
+تفسیر
+مشروع
+
+طولانی‌ترین
+کارخانه‌ها
+انگیزه
+
+حقوق بازنشستگی
+مجوز کار
+بشقاب‌ها
+پرتره
+سازنده و پربار
+یادآوری می‌کند
+ذخایر
+به طور ایمن
+پیراهن‌ها
+کوتاه‌تر
+
+سوسیالیستی
+هدفمند
+تنش
+نظریه‌ها
+تأثیرگذار
+
+پیچش داستان
+بیکاری
+اتحاد
+بینندگان
+بادها
+بیدار شد
+مدافع
+
+
+کتک خورده
+دمیده شده
+شاخه‌ها
+کارزارها
+چیپس
+کلینیک
+نزدیک‌ترین
+مجموعه‌ها
+پیوسته
+تبدیل شده
+
+خالق
+موجودات
+معیارها
+کارآگاه
+دشواری‌ها
+معلولیت
+
+اردک
+
+مازاد
+حصار
+جنگندگان
+پروازها
+در حال مجبور کردن
+در حال شکل دادن
+به تدریج
+عادات
+برجسته کردن
+دارنده
+
+آویخته
+یکسان
+
+بازرسی‌ها
+به طور قانونی
+دروغ گفت
+گوش داد
+نرها
+کارخانه سازنده
+متر
+میخ
+مذاکرات
+مزخرفات
+عملیاتی
+مالک است
+پلی‌آف
+شاعر
+نقل‌قول شده
+مربوط به
+
+غلتید
+دانشمند
+سینک
+برده‌داری
+بشکن
+گونه‌ها
+روح‌ها
+دزدید
+تراکنش
+دگرگونی
+کهنه‌سرباز
+ثروتمند
+
+وزیدن
+دلسوز
+
+مزمن
+ارتباط برقرار کردن
+محکوم
+فرهنگ‌ها
+رسیدگی کرد
+
+
+توسعه‌دهنده
+تشخیص
+اخراج‌شده
+
+دوز
+آزمایش‌ها
+گوشت
+برگرداندن
+سخاوتمند
+
+گنجانده‌شده
+
+شوخی می‌کنی
+لیزر
+وفادار
+ماری‌جوانا
+از نظر ذهنی
+
+
+حریف
+نقاشی‌ها
+
+اشاره‌کنان
+زندانی
+امتیاز
+
+اعتراضات
+پانک
+رادار
+با احترام
+خویشاوندان
+
+قدم گذاشت
+چشمگیر
+تروریست‌ها
+ترانزیت
+کامیون‌ها
+مورد اعتماد
+ظروف
+ویلا
+جلدها
+وب‌سایت‌ها
+بی‌سیم
+تعجب کرد
+پیچیدن
+به فرزندی گرفتن
+خطوط هوایی
+آلبوم‌ها
+
+
+بطری‌ها
+دلارها
+عمده
+اردوگاه‌ها
+محموله
+سرشماری
+ساحلی
+رنگی
+
+کنگره‌ای
+گریه کرد
+
+تلقی‌شده
+دوردست
+الکترونیک
+نوظهور
+
+تأکید
+اخلاق
+هیجان
+اکتشاف
+فیلمبرداری
+گرافیک
+شوخ‌طبعی
+بینش
+سرمایه‌گذاری‌شده
+
+وعده‌های غذایی
+عصب
+اپراتورها
+یک‌شبه
+
+شرکت‌کننده
+پای
+پلتفرم‌ها
+جمعیت‌ها
+پوستر
+
+حفظ کردن
+تولید می‌کند
+واجد شرایط شدن
+رم
+در محدوده
+رتبه‌بندی
+دریافت می‌کند
+مربوطه
+محدودشده
+مسیرها
+واقع
+بردگان
+دیده‌شده
+
+پایدار
+مضامین
+تهدیدآمیز
+تنباکو
+ردپا
+گیرافتاده
+هدررفته
+
+پذیرفتن
+
+اذعان کردن
+توصیه کرد
+مشورتی
+انیمیشن
+
+زیرزمین
+پایگاه‌ها
+نبردها
+
+لغو کردن
+فرش
+
+گیلاس
+طبقه‌بندی
+سرنخ
+کدها
+
+آگاه
+متوالی
+محتویات
+لباس مبدل
+فداکار
+نمایش‌داده‌شده
+بی‌پایان
+فرار کرد
+بررسی کردن
+انجیل
+غله
+
+رشد می‌کند
+گرمایش
+شناسایی
+زانوها
+دامن
+شیرها
+کبد
+مترو
+کلان‌شهری
+معادن
+
+نامزدشده
+بلوط
+پارلمانی
+حق ثبت اختراع
+ادراک
+پزشک
+ادامه دادن
+دادرسی
+دانش‌آموزان
+رزروشده
+بازگرداندن
+تفنگ
+
+دونده
+متأسفانه
+معنا
+اندازه‌ها
+صابون
+اسپری
+ذخیره‌شده
+استرس‌دار
+ساختاری
+سوئیت
+گرمسیری
+غیرضروری
+
+هشدار داد
+جریب
+اقتباس‌شده
+فرزندخواندگی
+ناشناس
+نزدیک‌شونده
+هنری
+
+هوانوردی
+تخت‌ها
+
+برکت دادن
+جشن گرفتن
+مواد شیمیایی
+استعماری
+کمیک‌ها
+انطباق
+
+کنترل‌کننده
+شرکت‌های بزرگ
+کاناپه
+
+سس سالاد
+در حال گسترش
+آتش‌سوزی‌ها
+دستور زبان
+مصور
+اختراع‌شده
+مربا
+لایه‌ها
+اجاره‌نامه
+عدسی
+دارای مجوز
+وفاداری
+مغناطیسی
+
+هیولاها
+مرموز
+
+
+قرار دادن
+تبلیغات سیاسی
+بازتاب
+یادآوری کرد
+
+انقلابی
+رسوایی
+درخشیدن
+
+تاکتیک‌ها
+شهادت
+توییت
+زیربنایی
+روستاها
+
+تصادفات
+تأثیر می‌گذارد
+
+عذرخواهی کردن
+قدردانی‌شده
+نزدیک شد
+
+خریداران
+کازینو
+جدول‌ها
+ابرها
+اتصال
+وکیل مشاور
+مخلوق
+مرگبار
+تصمیم می‌گیرد
+مطلوب
+در آغوش گرفتن
+پدیدار شد
+نمایش دادن
+پرواز کرد
+آقا
+میزبانی
+
+تحمیل‌شده
+
+بی‌نهایت
+نصب
+
+تعاملات
+معرفی
+لگد زدن
+خواباندن
+قوه مقننه
+مسئولیت قانونی
+سازندگان
+ماراتن
+
+رژه
+
+درک‌شده
+
+هواپیماها
+سیاستمدار
+مقدماتی
+اکران
+ریاست‌جمهوری
+می‌رسد
+واقع‌گرایانه
+اظهارات
+
+سنگلاخی
+قدیسان
+
+خاراندن
+
+ملافه‌ها
+کلانتر
+خجالتی
+زمانی
+ارواح
+ورزشی
+اکیداً
+آفتاب
+نوجوانان
+رده
+سفر کردن
+آوازی
+
+بازده
+ماهر
+پذیرش دانشگاه
+ماجراها
+ظاهر شدن
+بیکن
+باور کردن
+کلاه‌ها
+گاوها
+کلاس درس
+
+راحت
+جنایتکاران
+محصول کشاورزی
+سالمندان
+
+
+کمک‌هزینه‌ها
+حوادث
+اطلاع دادن
+یون
+عاشقان
+ریاضیات
+دارای ذهنیت
+پار
+پادکست
+سبد سرمایه
+بهره‌وری
+پروتکل
+بی‌صدا
+جایگزین کردن
+مسئولیت‌ها
+غربالگری
+خندان
+جنوب شرقی
+
+بیان کردن
+
+
+مقابله کردن
+ببرها
+جدول زمانی
+شکنجه
+معامله‌شده
+ترفندها
+دوقلوها
+سبزیجات
+عمودی
+
+کیف پول
+کارگاه
+پیچیده‌شده
+سوار بر
+انتزاعی
+لهجه
+اعتیاد
+
+
+پرتو
+الزام‌آور
+خالی
+زمین‌های عمومی
+محافظه‌کاران
+مخاطبین
+محکومیت
+منحنی
+سزاوار
+غذاخوری
+اختلالات
+مدت
+دلگرم‌کننده
+
+جریان‌ها
+ژن‌ها
+فارغ‌التحصیل شد
+ارتفاعات
+شاخ
+مواد لازم
+بازرسی
+نصب کردن
+دستورالعمل
+شدت
+
+تحقیق‌شده
+دعوت‌نامه
+قضایی
+توجیه کردن
+دریاچه‌ها
+لاغر
+کتابخانه‌ها
+
+عضلات
+شمال غربی
+پرستاران
+اندام
+همتا
+انبوه
+دوشاخه
+مقرره
+منتشر کردن
+نیازمند
+بازنگری‌شده
+میله
+جیغ زدن
+خیره شدن
+آماری
+چوب‌ها
+غریبه‌ها
+
+تعویض کرد
+خالکوبی
+نوجوانانه
+تورها
+تراژدی
+ضربه روحی
+باغ وحش
+مطابقت
+
+
+فعالان
+آدرس‌ها
+به یک اندازه
+قابل اجرا
+دسترس‌پذیری
+خم کردن
+مرز
+نقض
+کلبه
+قفس
+صدراعظم
+دایره‌ها
+کمد
+مقایسه کردن
+هوشیاری
+مشاور
+متناظر
+ادب
+خسارات
+پرتوقع
+دیسک
+
+ده‌ها
+سفارت
+
+شگفت‌انگیز
+
+نصب‌شده
+کسب کردن
+آقایان
+خوبی
+هلیکوپتر
+خانوارها
+آلوده
+مشتاق
+
+لیبرال‌ها
+اجباری
+تولیدشده
+مکانیک‌ها
+صرف
+گل
+مشاهده
+اداره می‌کند
+بدهکار بودن
+
+پدیده
+
+
+محافظ
+ارائه‌دهندگان
+ناشر کتاب
+طبق گزارش‌ها
+تازه‌وارد
+جستجو می‌کند
+جملات
+جدایی
+از نظر جنسی
+اسکی کردن
+جراح
+دزدی
+شیر کنترل
+
+مجاور
+توافق‌نامه‌ها
+قدردانی
+عربستان
+ورزشکارانه
+مجاز شده
+پکن
+دمید
+کارائیب
+کوهنوردی
+مستعمره
+در حال شکایت
+کلوچه‌ها
+برنامه درسی
+دلتا
+مطالبه کرد
+
+انتخاباتی
+موجودیت
+بیش از اندازه
+تمرین‌ها
+فمینیستی
+حاکم
+ژامبون
+جواهرات
+روزنامه‌نگاری
+خطی
+گاه‌به‌گاه
+معطوف به
+خلبانان
+دعاها
+پیش‌بینی‌شده
+فشرده‌شده
+جلوگیری‌کننده
+مفاد
+تعقیب و پیگیری
+منعکس‌شده
+یادآور
+بازیابی‌شده
+از سر گرفتن
+ستیغ
+
+مهر و موم‌شده
+به گوش رسید
+نهرها
+قوی‌ترین
+تمایل دارد
+قبیله
+متغیر
+ویکتوریایی
+نگران‌کننده
+
+آس
+تنظیم‌شده
+متناوب کردن
+
+اثر هنری
+ورزشکار
+عزیزم
+ورشکستگی
+متون معتبر
+توانمندی‌ها
+اهمیت می‌داد
+زنجیرها
+تعطیلی
+شناختی
+رقبا
+فنجان‌ها
+در حال تصمیم‌گیری
+
+دندانپزشکی
+دیپلماتیک
+لشکرها
+طبل
+سرمقاله
+
+سرگرم‌کننده
+در حال تأسیس
+ابدی
+چنگ
+مشتی
+با خوشحالی
+هماهنگی
+
+نیت‌ها
+در حال سرمایه‌گذاری
+ماندگار
+به‌صورت محلی
+
+مولکولی
+
+امروزه
+آشکارا
+نمای کلی
+جفت‌ها
+فلسطینی
+محله کلیسایی
+اشعار
+
+کوزه‌گر
+ترجیح
+امیدوارکننده
+تناسب
+خریدها
+منعکس می‌کند
+
+مرمت
+خودخواه
+گروهبان
+ابریشم
+تمبر
+میل شدید
+رأی‌دهنده
+در حال هدر دادن
+بایگانی‌ها
+آرایه
+با کمک
+پشت‌ها
+شکم
+غرفه
+پل‌ها
+بی‌رحمانه
+
+
+شهروندی
+غیرنظامیان
+درگیری‌ها
+اجماع
+
+تمایز
+کمک‌های مالی
+اژدهایان
+ترسیم می‌کند
+بررسی‌شده
+صورتی
+وفادار به
+مرگ‌آور
+انجیر
+درخور
+واقعاً از ته دل
+سخت‌ترین
+هلند
+گرسنگی
+
+واردات
+نوآورانه
+صلاحیت قضایی
+خنده
+لیمو
+بلند شده
+ریه
+هماهنگ
+نیرومند
+پولی
+رمان‌ها
+
+سنگ معدن
+نتایج نهایی
+کاج
+نظرسنجی‌ها
+
+ژست گرفتن
+ریختن
+پروتئین‌ها
+
+
+
+کرایه
+حل‌شده
+پاداش‌ها
+آواز خواند
+به ظاهر
+سناتورها
+به‌شدت زیاد
+جنوب غربی
+استودیوها
+بازماندگان
+قصه‌ها
+با عنوان
+
+نامحدود
+شسته‌شده
+ساعت‌های مچی
+مشاوره دادن
+حضورها
+بمب‌گذاری
+به چالش کشیده‌شده
+سیگارها
+متشکل از
+فرقه
+لبنیات
+عزیز دلم
+در حال تحویل
+در حال نابودی
+دفتر خاطرات
+نخستین
+لبه‌ها
+ورودی‌ها
+یورو
+تکامل‌یافته
+
+در حال تعمیر
+پرواز می‌کند
+حکمرانی
+گرم‌شده
+مهم‌تر از آن
+نشان‌دهنده
+سرپوشیده
+بانفوذ
+قصد داشتن
+شلوار جین
+جت‌ها
+طول کشید
+دعوای حقوقی
+نشت
+فندک
+اشاره‌ها
+موش‌ها
+نوازندگان
+
+سیب‌زمینی
+جلوگیری کرد
+گیرنده
+توصیه
+شورش
+امن‌تر
+می‌فروشد
+محکوم‌شده
+خدمتکار
+جمجمه
+
+مجسمه
+تسلیم
+
+لطیف
+به‌طور کامل
+درمان‌ها
+توییت کرد
+خلأ
+تنوع‌ها
+به رسمیت شناخته
+پیشرفت‌ها
+موافق است
+
+
+تصویب کردن
+معمار
+حوضه
+سودمند
+
+پرورش
+عروس
+غنچه
+پیشخدمت
+
+افراد مشهور
+جوجه
+کوکاکولا
+قابل مقایسه
+پیمانکار
+در حال مشارکت
+قطر دایره
+دبی
+دوبلین
+زباله‌دانی
+دونفره
+پویایی
+بهبودیافته
+
+
+افسانه‌ای
+پری
+پدران
+تمرکز می‌کند
+تا کردن
+عجیب‌الخلقه
+قمار
+به آرامی
+
+مرکز ارتباطی
+اجتناب‌ناپذیر
+در حال تحقیق
+برچسب‌ها
+فاقد
+می‌خندد
+چیدمان
+آستردار
+اقامتگاه
+لردها
+شایستگی
+میکرو
+
+وسواسی
+
+ذرات
+کشیش
+جریمه‌ها
+به‌طور دائمی
+حیوانات خانگی
+جیب‌ها
+پیش‌بینی کردن
+در حال ارائه
+رئیسان جمهور
+مبرم
+چاپ‌ها
+استانی
+
+یاغی
+تعمیرات
+جداگانه
+
+
+حل کرد
+با بازی
+مبارزات
+ظریف
+سلیقه‌ها
+پرتاب می‌کند
+عوارض
+پاره
+غم‌انگیز
+متحول‌شده
+زیر آن
+
+تماشا
+ویروسی
+
+می‌پوشد
+بیوه
+همسران
+مدیر سیستم
+اثرگذار بر
+
+روی هم رفته
+در حال پاسخ
+سنجیدن
+فرض
+مطمئن‌شده
+اجتناب کرد
+در حال اجتناب
+سبد
+ریش
+مغزها
+
+
+سران
+اظهار نظر کرد
+محاسبات رایانه‌ای
+تمرکز کردن
+
+عاقبت
+نمایشگرها
+انتشار گازها
+
+
+جنگل‌ها
+آزادانه
+میوه‌ها
+چنگ زد
+تصورشده
+
+لگدها
+افسانه‌ها
+مجلات
+ماتریس
+در حال اندازه‌گیری
+مونترال
+موتورسیکلت
+سراسری
+به‌خوبی
+نامزدی
+
+
+نوری
+چشم‌انداز آینده
+حقیر
+بنادر
+حفظ‌شده
+
+دورنماها
+
+کمیت
+کوانتومی
+شورشیان
+تصدیق کرد
+نی
+سلطنت
+در حال پاسخگویی
+حفظ شده
+بالا می‌رود
+نجات می‌دهد
+اسکن کردن
+
+
+شلوارک
+گستره
+تخصصی
+ارسال
+حامی
+وصیت‌نامه
+انگشت پا
+تاپ‌ها
+
+باارزش
+زخم‌ها
+محل اقامت
+در حال رسیدگی
+ادعا می‌شود
+آمبولانس
+اطمینان دادن
+برگه رأی
+باتری‌ها
+قبرستان
+تالارها
+یک نخ سیگار
+جمع‌وجور
+در حال تکمیل
+مشاوره
+خنک‌سازی
+گوشه‌ها
+کسری
+دمو
+نمایش عملی
+شناسایی‌شده
+اهدایی
+
+
+مواجه‌شده
+در حال کاوش
+الیاف
+فیلم‌برداری‌شده
+خواربار
+راهنمایی‌شده
+گینه
+نیمه راه
+شادتر
+پاشنه‌ها
+بدنه کشتی
+به‌طور مستقل
+
+اصرار کرد
+فشرده و شدید
+تعاملی
+
+رخت‌شویی
+
+رزمی
+نیجریه‌ای
+شمال شرقی
+مشاهده کردن
+بسته‌بندی
+پنل‌ها
+از نظر سیاسی
+احتمالاً به گمان
+تظاهر‌کنان
+اولویت‌ها
+برجسته و آشکار
+تعقیب قضایی
+ثابت می‌کند
+نبض
+خریداری
+
+ملکه‌ها
+
+
+
+سواری‌ها
+پاره کرد
+سایه‌ها
+مشخص‌شده
+رشته پیروزی
+
+فناورانه
+به‌طور موقت
+مدارا
+گردشگران
+به‌طور سنتی
+سفر کرد
+خوراکی‌ها
+ناخشنود
+به انجام رساندن
+
+تغییر دادن
+پوزش
+نسبت داده‌شده
+التماس کردن
+تعلق خاطر
+رزرو شده
+مسابقه بوکس
+بولینگ
+برنج زرد
+وزوز
+محصولات زراعی
+اعلام کردن
+طراحان
+تشخیص داده‌شده
+گازوئیل
+ابعاد
+فرو بردن
+آزارنده
+
+لباس‌های زنانه
+اثربخشی
+
+استثنایی
+ثبت پرونده
+گریخت
+رک بگویم
+
+هک کردن
+تنفر
+تأثیرات
+تعامل داشتن
+با قضاوت از
+شوالیه‌ها
+
+اعلیحضرت
+سنجش
+
+میانه
+قرون وسطایی
+تحرک
+قتل‌ها
+جهت‌گیری
+فر
+قرص‌ها
+سیارات
+
+بالا می‌برد
+دامنه‌ها
+موش‌های صحرایی
+بازنشسته شدن
+ریتم
+
+سرورها
+تکان داد
+تیرانداز
+خواهر و برادرها
+روزی
+
+هرزنامه
+سرعت‌ها
+موضع
+ایستا
+حمایتگر
+
+نمادها
+جزر و مد
+
+جنگاوری
+
+آخر هفته‌ها
+پس گرفتن
+
+کوچک‌ترین فرزند
+پیری
+شرکت هواپیمایی
+گزینه‌های جایگزین
+استدلال می‌کند
+حسابرسی
+
+وارونه
+بلوند
+ضربات
+حشرات ریز
+یورش پلیس
+فضای باز جنگلی
+کلیپ‌ها
+یقه
+پیروی کردن
+شمرده‌شده
+
+مطلقه
+اهدا کردن
+
+خشک‌شده
+پژواک
+ویراستاران
+از نظر عاطفی
+ارتقا دادن
+در حال تجربه
+در حال تمدید
+
+طبقات
+لعنتی
+نادانی
+در حال نادیده گرفتن
+مهاجر
+القاشده
+الهام‌بخش
+متوسطه
+اختراع
+
+ریاضیاتی
+در این میان
+ناخن‌ها
+
+
+
+
+
+
+خط لوله
+کاشته‌شده
+قیمت‌گذاری
+در حال زیر سؤال بردن
+تفریح
+تجدیدشده
+استعفا داد
+گناهان
+طرح اولیه
+بو می‌دهد
+لجبازی
+اسپانسر
+
+سیم‌ها
+حرارتی
+حرفه‌ها
+دگرگون کردن
+شاهد بود
+محیط کار
+در حال فریاد
+در حال دستیابی
+بیگانگان
+تحلیلگر
+زبان عربی
+قطبی
+پاس گل
+
+خریدار
+شاهدانه
+مسابقات قهرمانی
+نمازخانه
+همایش‌ها
+در نظر می‌گیرد
+کانتینر
+گاوچران‌ها
+
+مستقرشده
+
+
+انتخاب کردن با رأی
+بالارفته
+جوهره
+مدیران اجرایی
+خز
+برداشت محصول
+تیتر
+در حال شناسایی
+اثرات
+پافشاری کردن
+آت و آشغال
+کلیه
+لابی
+سازوکارها
+ماده معدنی
+
+
+ناوبری
+بند
+شبه‌جزیره
+قرص دارو
+سودآور
+استان‌ها
+دامداری
+پرتوها
+به‌طور معقول
+
+
+
+صفحه‌نمایش‌ها
+توقیف‌شده
+
+نوکران
+ارسال‌شده
+جوراب‌ها
+
+در حال زنده ماندن
+بدین وسیله
+آستانه
+لاستیک‌ها
+قبیله‌ای
+قبایل
+صندوق عقب
+عدم قطعیت
+خون‌آشام
+
+
+جا دادن
+بر این اساس
+تغییریافته
+طاق
+انجمن‌ها
+مخاطبان
+محور
+
+
+پخش رادیو و تلویزیون
+گلوله‌ها
+اتوبوس‌ها
+حامل‌ها
+
+تمیزشده
+پیچیدگی
+گیج‌کننده
+مشورت
+قاره‌ای
+
+عمداً
+الماس‌ها
+فرهنگ لغت
+کرامت
+بُعد
+غواصی
+
+
+محیط‌ها
+معادله
+استخراج کردن
+برگزیده‌ها
+کشتی مسافربری
+روان
+یخچال
+کارا
+سنجه
+دانش‌آموختگان
+روده
+دارندگان
+ایدئولوژی
+احمق‌ها
+شمول
+ابتکارات
+حشرات
+مربی آموزشی
+انزوا
+دروازه‌بان
+بره
+دروغگو
+
+عمارت
+جیوه
+
+اعصاب
+مشاهدات
+سفارش دادن
+
+هم‌سالان
+
+پلاتین
+دارا بودن
+ستوده‌شده
+محل
+
+بازجویی‌شده
+امتناع می‌کند
+کناره‌گیری
+سوارکار
+آیین
+قفسه
+شرط‌ها
+پیش‌غذا
+در حال چسبیدن
+مشترک شدن
+
+قلمروها
+
+برج‌ها
+انتقال‌ها
+به‌کلی
+ولتاژ
+هشدار دادن
+پهنا
+رایزن
+آلومینیوم
+آپارتمان‌ها
+نگرش‌ها
+
+وثیقه
+موانع
+تعلق داشت
+
+گوزن نر
+توصیف‌شده
+تمدن
+پیمانکاران
+خلاقیت
+دلالان
+
+لانه حیوان
+
+
+
+وارد می‌شود
+ارزیابی کردن
+به‌طور رسمی
+قاب‌ها
+آزار و اذیت
+
+درج کردن
+مشروب
+ماساژ
+جورشده
+خراب کرد
+موسیقی‌دان
+
+ارکستر
+بسته‌های پستی
+پد
+
+
+نگهداری
+کشیشان
+به‌طور خصوصی
+
+
+
+استدلال کردن
+خبرنگاران
+گل‌های رز
+شایعات
+بادبانی رفتن
+ماهی آزاد
+پنهانی
+
+محض
+شیفت‌ها
+کوچک‌ترین
+مخصوصاً
+تقلا کرد
+همدردی
+
+نظری
+الوار
+توییت‌ها
+جنبه مثبت
+ترغیب کرد
+بازدیدکننده
+ویتامین
+داوطلبانه
+گندم
+شلاق
+گرگ‌ها
+مچ دست
+آزاردیده
+حاد
+دریاسالار
+رفتار کردن
+شرط‌بندی
+چانه
+
+
+نتیجه‌گیری‌ها
+به‌طور قابل ملاحظه
+تماس گرفت
+کلبه روستایی
+کودتا
+انتقادشده
+
+کاهش‌یافته
+دفاع‌شده
+شیاطین
+سپرده‌ها
+افشا
+
+
+مستندشده
+کمک مالی
+کشیده‌شده
+پهپاد
+رویارویی‌ها
+در حال تضمین
+
+اسکورت
+امتحانات
+با قاطعیت
+آرد
+هندو
+
+مستقل هنری
+غیرمستقیم
+الهام بخشیدن
+نهادی
+موقت میان‌دوره
+مصاحبه‌شده
+با مهربانی
+مهربانی
+درزکرده
+اهالی محل
+بخت‌آزمایی
+بزرگی
+منها
+با اشاره به
+اندام‌ها
+پریز
+
+پارامترها
+
+معترضان
+در حال اثبات
+تبلیغ و شهرت
+
+توله‌سگ
+گند زده شد
+سایه‌روشن‌ها
+سیلیکون
+
+املا
+مشترکان
+نظرسنجی‌های میدانی
+نجات‌یافته
+تلگراف
+واکسن
+صفحه گرامافون
+آرزو کرد
+شگفتی‌ها
+به‌دقت
+
+پناهندگی
+خم‌شده
+بروکسل
+بند قرارداد
+خوشه
+شکایت کرد
+ترکیبات
+سازگاری
+استوانه
+رقصنده
+ناشنوا
+بدهی‌ها
+انکار
+اسکله
+
+
+اکسپدیشن
+در حال ابراز
+امتداد می‌یابد
+تسهیل کردن
+شکست‌ها
+شاهکار
+فسیلی
+بنیان‌گذاری
+
+
+راهنماها
+صداقت
+نامناسب
+شیرخوار
+آغازشده
+تزریق
+سازی
+توهین
+
+بین‌ایالتی
+
+
+
+مدیترانه‌ای
+مرتب
+مذاکره کردن
+تعهدات
+جبران کردن
+کمال
+خوک‌ها
+دزدان دریایی
+پوسترها
+در حال تمرین
+در حال دعا
+کاوشگر
+ممنوع
+
+پیشنهاد دادن
+فصلی سه‌ماهه
+دستورهای آشپزی
+در حال امتناع
+توانبخشی
+مقاوم
+سواران
+موشک‌ها
+غلتک
+قایقرانی بادبانی
+شکل‌ها
+لیز خورد
+دزدکی رفتن
+در حال حل
+دردناک و ملتهب
+گمانه‌زنی
+پرشیب
+
+
+در حال هدف‌گیری
+گرفتاری‌ها
+بردار
+تخلفات
+وزن کردن
+هیچ‌گونه
+شرور
+آکوستیک
+نیاکان
+بایگانی اسناد
+اتمی
+
+برآمدگی
+دکمه‌ها
+کوکائین
+قانع‌کننده
+گردآوری‌شده
+
+
+طناب
+
+مناظره‌ها
+
+تأخیرها
+متراکم
+ناامیدانه
+دکترین
+افشا کردن
+از نظر مالی
+کار اجرایی
+بندرگاه
+خطر بالقوه
+هیدروژن
+دلالت دارد
+دست‌نخورده
+مصرف
+بی‌ربط
+فک
+پیشی
+
+تولید انبوه
+مدال‌ها
+اشتباه‌کرده
+بیضی
+ترحم
+حوض
+باربر
+سهم‌ها
+پیامبر
+
+کاهش می‌دهد
+همه‌پرسی
+پناهنده
+
+گردشده
+شتافت
+راضی کردن
+ترازو
+فصلی
+
+
+جابه‌جاشده
+در حال جابه‌جایی
+
+در حال چرخش
+در حال قدم زدن
+هم‌تیمی‌ها
+لمس‌ها
+شهرک
+سفرکرده
+پیچ‌خورده
+نوشته‌ها
+کهربا
+مچ پا
+اوتیسم
+مرد مجرد
+توت
+میلیاردها
+گاوهای نر
+قلدری
+سرمایه‌داری
+احتیاط
+گواهی‌نامه
+مشخصه
+ستون‌ها
+سازگار
+کنسرت‌ها
+
+پیکربندی
+
+استدلال قانع‌کننده
+جفت‌شده
+کنجکاوی
+
+در حال تعیین
+
+استثناها
+سیلاب
+خوش‌اقبال
+پی‌ها
+مرز دوردست
+جغرافیایی
+درک کردن
+به‌دردبخور
+انگیزه مالی
+فراگیر
+عفونت‌ها
+در حال بوسیدن
+
+پروانه کسب
+دیوانگی
+
+به‌یادماندنی
+
+اقلیت‌ها
+در حال وقوع
+در حال سازماندهی
+اجرا می‌کند
+پوکر
+قابل حمل
+قیمت‌گذاری‌شده
+به‌طور تصادفی
+رده‌بندی‌ها
+در حال درک
+استعفا دادن
+در حال افشا
+سرقت
+مالیدن
+دوندگان
+پراکنده
+پیشاهنگ
+بازرسی‌شده
+تمایلات جنسی
+در حال داد زدن
+سیلی
+استیک
+جانشینی
+
+سوءظن
+جارو کردن
+تاکتیکی
+پس از آن
+دقیق و کامل
+شهریه
+تومور
+متغیرها
+
+عمده‌فروشی
+تجویزشده
+وابسته به
+سیب‌ها
+
+توپخانه
+مونتاژشده
+سواحل
+زنبورها
+
+
+بوم نقاشی
+دره عمیق
+
+دایره‌ای
+گردش
+
+کمدین
+فرمان‌ها
+سفارش داده‌شده
+متمرکزشده
+وجدان
+یخدان
+بی‌شمار
+کاری
+درگذشته
+
+تعریف‌کننده
+
+اختلافات
+استخدام کردن
+اجرا کردن قانون
+صریح
+به‌صراحت
+چشم‌دار
+آنفولانزا
+حرام
+کسر
+پیاده‌نظام
+جدایی‌ناپذیر
+سرمایه‌گذار
+قضاوت‌شده
+ربوده‌شده
+سخنرانی‌ها
+به‌آرامی
+در حال پیوند
+نگهداری می‌کند
+مرمر
+
+ذوب شدن
+حالت‌ها
+نامزد معرفی‌شده
+سوگند
+
+
+میهن‌پرستان
+دزد دریایی
+
+پیشگویی
+پیش‌نمایش
+فرآوری‌شده
+در حال دنبال کردن
+
+
+نامدار
+وحی
+دانشور
+کوسه‌ها
+شلیک می‌کند
+
+از نظر اجتماعی
+اسپا
+جهش
+هم زدن
+پرشده
+به‌طور اساسی
+حومه‌ها
+گرایش
+انگشتان پا
+تاچ‌داون
+
+پیاده‌روی طولانی
+پیچیده و دشوار
+پیروزی
+لباس زیر
+عملی
+کمر
+مورد استقبال
+بذله‌گویی
+لاشه
+لوازم جانبی
+مدافعان
+جذاب و دلنشین
+قرارهای ملاقات
+فرضیات
+باله
+معامله پرسود
+دودویی
+
+وبلاگ‌ها
+ترمز
+
+
+شفقت
+اصلاح‌شده
+تصحیح
+پسرعموها
+منتقد
+مدافعان تیم
+در حال انکار
+
+پریشانی
+مستندسازی
+تردیدها
+به‌طور چشمگیر
+
+
+آسانسور
+مبادلات
+بهانه‌ها
+
+منادی
+کوهپیمایی
+توخالی
+میهن
+وارداتی
+در سطح بین‌المللی
+بوسید
+
+صدور مجوز
+در حال محدود کردن
+کمد قفل‌دار
+سرزمین اصلی
+علامت‌گذاری
+پیام‌رسان
+فلزات
+موشک‌های هدایت‌شونده
+مداد
+فلسفی
+لوله‌ها
+پلاسما
+التماس
+مجازات کردن
+کیف پول زنانه
+کوارتربک
+
+لفاظی
+رقیبان
+در حال شتاب
+رستگاری روح
+تحریم‌ها
+سکولار
+حساسیت
+دارای حاکمیت
+مشخصات فنی
+خرج می‌کند
+
+ناظر
+
+درس می‌دهد
+هولناک
+ردیابی‌شده
+معامله‌گران
+
+در حال بیدار شدن
+بیابان
+اعتراف می‌کند
+مشاور ویژه
+مجموع
+کالبدشناسی
+اعلام می‌کند
+متقاضیان
+خودرو
+سیمان
+شطرنج
+با استناد
+مستعمرات
+کامپوزیت
+تشکیل شدن
+شوراها
+تزیین‌شده
+
+در حال رویاپردازی
+امکان می‌دهد
+
+قدیمی‌مسلک
+ژنراتور
+در حال حدس
+آدامس
+
+شکارچیان
+بت
+توهم
+
+
+
+جهش بلند
+یافتن مکان
+قفل‌ها
+مدیریت می‌کند
+توده‌ها
+مدل‌سازی
+
+همسایگی
+شبکه‌سازی
+جدیدتر
+مخالفت کردن
+بهینه
+بسته‌ها
+مجوزها
+می‌ترکد
+پستی
+پیش‌بینی‌ها
+آمادگی
+ژرف
+دادستان
+
+
+در حال یادآوری
+نجات داده‌شده
+
+سهامداران
+طرفه
+شبیه‌سازی
+هوشیار
+ادویه
+
+طوفان‌ها
+
+مظنونان
+جاروشده
+
+وحشت‌زده
+موضوعی
+تهدید کردن
+
+حوله
+سه‌نفره
+لوله‌های کوچک
+بیهوش
+متفاوت است
+فضیلت
+در حال آرزو
+
+جریب زمین
+فرودگاه‌ها
+آمین
+خاکستر
+خودروسازی
+میدان نبرد
+در حال گدایی
+
+می‌خرد
+تلفات
+
+کمیته‌ها
+پیوستگی
+پرهزینه
+
+فریادها
+چرخه‌ها
+تیره‌تر
+
+دسکتاپ
+شماره گرفتن
+دایرکتوری
+معلولیت‌ها
+بحث می‌کند
+افت‌ها
+حفاری
+
+لذت می‌برد
+زنجبیل
+فرمانداران
+توقف
+تصویربرداری
+ضمنی
+تحت تأثیر قرار دادن
+
+شیشه مربا
+دعوای قضایی
+مربی راهنما
+کالا
+مواد معدنی
+معدنچیان
+
+در حال به دست آوردن
+اشغال کردن
+ارتدکس
+هزینه‌های سربار
+نقاش
+تپانچه
+چاپگر
+مستعد
+مهاجمان
+با میل
+اندیشیدن
+هنگ
+دیدار دوباره
+پناهگاه مقدس
+
+دریاها
+تأمین
+حسگرها
+صدف‌ها
+محاصره
+آستین
+
+موسیقی متن
+
+ستون فقرات
+فرمان
+
+
+دوره تصدی
+
+خزانه‌دار
+مثلث
+نامشخص
+
+محبت
+
+
+
+پخت
+به زیبایی
+کتاب مقدسی
+هو
+فروریخته
+
+
+
+
+درنا
+هیئت
+جمعیتی
+
+اهداکننده
+آسان‌ترین
+آموزش دادن
+امکان‌دادن
+ثبت‌نام شده
+
+فراتر رفتن
+
+عبارات
+
+
+هروئین
+معتاد
+تصویرسازی
+تحمیل کردن
+
+تفسیر شده
+
+اوقات فراغت
+طول‌ها
+
+دست‌نوشته
+تفنگداران دریایی
+نعناع
+مولکول‌ها
+طرح کلی
+تولیدات
+استادان
+
+شناختن
+قابلیت اطمینان
+پژوهشگر
+خرده‌فروشان
+
+باند فرودگاه
+
+حواس
+آشکارساز
+ویترین
+دودی
+شرکت تابعه
+الهیات
+در صدر
+
+زیر آب
+
+
+محل‌های برگزاری
+موم
+هورا
+پاسخگویی
+الکلی
+شگفت‌زده
+جاه‌طلبی
+
+معماران
+
+
+قرض گرفته
+کاتالوگ
+
+
+کلیک کردن
+مجموعه‌دار
+
+تشکیل می‌شد
+
+هماهنگ‌کننده
+
+دانمارکی
+استقرار
+پیش‌نویس شده
+
+نمای بیرونی
+زنانه
+سلاح گرم
+فواره
+نسل‌کشی
+نگاه گذرا
+درخشش
+یونجه
+سرتیترها
+عبری
+زادگاه
+بشردوستانه
+مصونیت
+
+به ارث رسیده
+قاتلان
+برچسب‌خورده
+آزادسازی
+
+
+
+ملی‌گرا
+
+ضرورت
+لقب
+
+فراساحلی
+اختیاری
+
+پارک شده
+چسباندن
+پیشگام
+
+تجویز شده
+فشارها
+
+تفریحی
+
+ادیان
+تجدیدپذیر
+سوار شد
+
+سکونتگاه‌ها
+
+آسمان‌ها
+باهوش‌تر
+لبخندها
+
+حامیان مالی
+تمبرها
+
+حومه‌ای
+خوانده شده
+تأمین‌کنندگان
+
+به‌طرز وحشتناکی
+سرزمینی
+یک‌سوم‌ها
+
+پریشان
+کلامی
+نقض شده
+
+پشم
+پاسخگو
+حمایت
+پرخاشگری
+تحلیل شده
+زاویه‌ها
+مسلماً
+ارتش‌ها
+ارزیابی شده
+جاذبه‌ها
+بادکنک
+آبجوها
+زنگ‌ها
+مقصر دانسته
+ترمزها
+تیپ
+تدفین
+لغو شده
+کاردینال
+
+شامپاین
+فریب‌خورده
+کروم
+وضوح
+کلاسیک‌ها
+پاک‌کننده
+
+نتیجه‌گیری کردن
+محرمانه
+
+ترک‌ها
+رقصندگان
+کارگردانی
+صلاحدید
+
+گنبد
+خشکسالی
+اردک‌ها
+دور ریخته
+بلندی
+کارآفرینان
+احترام
+کاوش شده
+
+
+قاب‌گرفته
+حرکت دست
+مورخ
+افقی
+مهمان‌نوازی
+گروگان
+داغ‌ترین
+به‌صورت فردی
+ناگزیر
+دوام می‌آورد
+لیگ‌ها
+
+سواد
+ازدواج‌ها
+
+گمراه‌کننده
+رطوبت
+مرگ‌ومیر
+اطلاعیه‌ها
+وسواس
+برگزیدن
+ذره
+بادام‌زمینی
+سرسخت
+
+نفت
+دارویی
+
+بازسازی کردن
+ضبط‌ها
+
+مخزن
+احترام می‌گذارد
+ضایعات
+
+
+چوپان
+شاتل
+شیب
+
+
+نورافکن
+چاقوخورده
+
+سفت
+مهاجم
+شکایت‌شده
+
+سوگندخورده
+
+قاچاق
+شفافیت
+تثلیث
+بیکاران
+متحد کردن
+باز کردن قفل
+گاوصندوق
+پس گرفته
+دسترسی یافته
+نامطلوب
+نشانه‌گیری
+فارغ‌التحصیلان
+مدتی
+رفتارها
+دوچرخه‌ها
+دلال
+مرورگر
+دفن کردن
+سلولی
+کوکتل
+ماهی کاد
+
+مصرف کردن
+قراردادی
+
+
+
+توله‌ها
+خطرها
+
+ویرانگر
+توسعه می‌دهد
+دو برابر شده
+
+اقتصادها
+تعبیه‌شده
+مستثنی
+انتظار دارد
+غذا می‌دهد
+
+
+
+
+شاهین‌ها
+وارث
+برجسته‌شده
+هولوکاست
+حبس
+اندونزیایی
+فاقد است
+صاحبخانه
+پرتاب‌ها
+تکیه‌دادن
+
+میان
+فلاکت
+ماژول
+موزه‌ها
+مهدکودک
+
+عبارت‌ها
+
+دشت‌ها
+به‌طور مثبت
+جلوگیری می‌کند
+نمایه‌ها
+دنبال‌شده
+یورش‌ها
+حقوق‌ها
+
+
+دوش‌ها
+صمیمانه
+آواز می‌خواند
+همبستگی
+
+ماوراءطبیعی
+غافلگیری‌ها
+
+آرامگاه
+در تور
+ردها
+علامت تجاری
+کوتاه کردن
+چتر
+خدمات عمومی
+
+بازده‌ها
+صومعه
+می‌پذیرد
+تنظیم
+تکالیف
+
+بارون
+بلا بلا
+
+کنده‌کاری‌شده
+نارگیل
+
+
+راهرو
+
+منتسب
+به‌طور انتقادی
+دلفین‌ها
+
+فیلترها
+
+هندسه
+
+شایعه
+پدربزرگ و مادربزرگ
+حمل کردن
+سربرگ
+بزرگراه‌ها
+
+
+مشوق‌ها
+دخالت کردن
+بازپرسان
+
+
+نشت‌ها
+اهرم
+آستر
+
+نقشه‌برداری
+ماسک‌ها
+متریک
+شبه‌نظامیان
+نام‌گذاری
+گره
+
+دربازکن
+غرق‌شده
+اجراکنندگان
+بیهوده
+قطب‌ها
+ترجیحات
+برانگیخته
+نزدیکی
+صلاحیت
+صلاحیت‌ها
+جنگلبان
+رندرشده
+اجاره‌ای
+
+سرقت‌شده
+اندوه
+سناریوها
+گزینشی
+
+سوسیالیسم
+
+کشیده
+مکیدن
+مستأجران
+تراس
+منتقل‌شده
+
+بی‌تردید
+یونیفرم‌ها
+
+سوت
+کارگاه‌ها
+
+بدرفتار
+
+اشتها
+حیاط پشتی
+
+بیلبورد
+قلدر
+کابل‌ها
+محاسبات
+جوجه‌ها
+
+مشورت کردن
+سقوط‌ها
+
+
+
+تمایز دادن
+سلسله
+اقتصاددان
+
+اروپاییان
+به‌طور گسترده
+جشنواره‌ها
+پیشانی
+خارجیان
+قبرها
+جن‌زده
+به‌طور غیرقانونی
+
+
+غیررسمی
+آموخت
+وام‌دهی
+ماژیک
+
+مارشال
+بلوغ
+
+
+نینجا
+ترسیم‌شده
+فرزندپروری
+قله‌ها
+استخرها
+
+مسئله‌دار
+
+پردازنده
+تبلیغاتی
+حرفه‌ای‌ها
+احتمالی
+روانپزشکی
+
+رنسانس
+
+شورش‌ها
+کباب
+حماسه
+سالن آرایش
+سپرها
+کشویی
+سدیم
+
+قورت دادن
+نظام‌مند
+تئاترها
+
+کوک‌شده
+
+
+
+ناپایدار
+کوچولو
+ووهو
+زیپ
+عضلات شکم
+فراوانی
+پیشروی‌کنان
+عتیقه
+خودمختاری
+باپتیست
+رفتاری
+نسیم
+کارناوال
+
+نماینده کنگره
+کانتینرها
+تعاونی
+هم‌بستگی آماری
+
+صلیب‌ها
+پرده
+منحنی‌ها
+تعریف می‌کند
+تحویل می‌دهد
+
+
+حفرشده
+در معرض انقراض
+پاکت
+به نمایش گذاشته
+رفاقت
+خیالی
+شکننده
+
+برآورده کردن
+شکاف‌ها
+گرانیت
+
+
+
+افتخارات
+بینش‌ها
+غریزه
+دعوت‌کننده
+قضاوت
+قوه قضاییه
+پرش‌ها
+
+لژیون
+کشنده
+سرزنده
+لجستیک
+پایین‌آورده
+
+به‌کارگیری نیرو
+افرا
+طرز فکر
+معشوقه
+مادرها
+میمون‌ها
+
+فانی
+فزاینده
+روغن‌ها
+
+بدهکار
+وصله‌ها
+تحویل گرفتن
+پرتره‌ها
+
+
+
+
+شعاع
+امدادی
+دکل حفاری
+برخاسته
+ردیف‌ها
+جستجوها
+لبخند زد
+تنقلات
+مارها
+حاکمیت
+نوارها
+بدلکاری
+تحت
+مکیده‌شده
+نور خورشید
+
+
+همگام‌سازی
+مالیات‌دهنده
+وسوسه‌شده
+نیروی رانش
+
+وزنه‌ها
+ویلچر
+
+
+اسیدها
+مدیران سیستم
+پخش‌شده
+
+عذرخواهی‌ها
+دلبخواهی
+
+میانگین‌گیری‌شده
+
+
+
+وبلاگ‌نویس
+سوتین
+برادری
+بودایی
+
+کیک‌ها
+کالسکه
+جشن‌ها
+سانسور
+روشن کردن
+بالا رفت
+
+آهنگساز
+دربرمی‌گیرد
+تشکیل دادن
+مکاتبه
+گاوچران
+متهمان
+
+مخرب
+
+ویرایش‌ها
+برپا شده
+دورتر
+مساعد
+فمینیسم
+نقص‌ها
+
+آزادشده
+گالری‌ها
+بنزین
+
+اداره‌شده
+دولتی
+نوه
+
+دستگیره‌ها
+سنگین‌تر
+
+ناقص
+گنجاندن
+
+طولانی
+
+دستکاری
+بازرگانان
+مسخره کردن
+جایگاه ویژه
+گمنام
+ایوان
+به تصویر کشیده
+تسخیرشده
+گزاره
+راه‌آهن‌ها
+خوانش‌ها
+رینگ
+مهرها
+ثانیاً
+توالی‌ها
+مستقر شدن
+نخاعی
+مارپیچ
+تف کردن
+
+پی‌درپی
+
+درمانی
+نخ‌ها
+به‌موقع
+وان
+دانشجوی کارشناسی
+انجام‌شده
+اورانیوم
+بر زبان آوردن
+ویتنامی
+
+
+تحلیلگران
+جوی
+
+پرانتز
+برنددار
+قلبی
+کاتولیک‌ها
+فرماندهی‌کننده
+تأیید می‌کند
+
+سقوط‌کنان
+روشنایی روز
+
+تشویق می‌کند
+مؤسسات
+
+معاملات آتی
+ژل
+ژنتیک
+غاز
+
+متنفر
+پاشنه
+
+
+دستور داده‌شده
+چاقوها
+مالزیایی
+حاشیه سود
+زیرانداز
+انحصار
+در سطح ملی
+نوبل
+
+
+دردها
+کاغذبازی
+پرتاب‌شده
+شاعران
+مسمومیت
+بی‌درنگ
+باران‌ها
+
+
+
+تفنگ‌ها
+فرمانروا
+جیغ‌ها
+فروشندگان
+مناظر
+اسکیت
+ذبح
+خردشده
+ریزش
+به‌طور پیوسته
+برهنه‌شده
+عرضه‌کننده
+قو
+
+سنتز
+خالکوبی‌ها
+شهادت دادن
+
+تورنمنت‌ها
+
+خیانت به کشور
+امنا
+ادرار
+وانیل
+
+افغان
+
+موافقت
+تخصیص‌یافته
+درخواست تجدیدنظر کرد
+
+طاس
+بخش شهری
+پیشرفت چشمگیر
+مؤسسات خیریه
+هلهله‌کنان
+انتخاب می‌کند
+ترکیب‌ها
+اظهارنظر
+رقابت‌ها
+وصل می‌کند
+انتقال دادن
+نقد
+خردکننده
+خمیده
+رو به کاهش
+افسرده‌کننده
+
+تشخیصی
+دیفرانسیل
+گفتمان
+فاصله‌ها
+اهداکنندگان
+دانلودشده
+از نظر اقتصادی
+سرگرم کردن
+سنجیده‌شده
+پرواز کرده
+بنیان‌گذاران
+ضمانت‌ها
+رطوبت هوا
+طنز
+تصویرپردازی
+دلالت داشتن
+نشانگرها
+ذاتی
+به سمت داخل
+اینینگ
+بی‌گناهی
+بازپرس
+
+توجیه
+
+دام
+مافیا
+آداب
+
+مبلغ مذهبی
+ملی‌گرایی
+شیطون
+مطلع‌شده
+بدنام
+اطاعت کردن
+سازمانی
+پوشش‌ها
+
+بیش از حد
+
+فارسی
+
+عکاسان
+
+
+زندان‌ها
+نمونه اولیه
+کدو تنبل
+پمپ‌ها
+مشت‌خورده
+سطح شیب‌دار
+راکتور
+صخره مرجانی
+تصفیه‌شده
+نشاط‌آور
+امتناع
+
+
+مریم‌گلی
+
+
+ساده‌تر
+در حال غرق شدن
+اسلات‌ها
+مرتب‌شده
+به صحنه رفته
+اساسنامه
+ساقه‌ها
+سرراست
+نقاط قوت
+رنج می‌برد
+ابرستاره
+مخابرات
+دزدان
+باملاحظه
+دستمال کاغذی
+کودک نوپا
+به‌کاررفته
+
+پیروزی‌ها
+
+بزرگ‌نمایی
+
+منظورشده
+دچار اعتیاد
+تعدیل‌ها
+اسقف اعظم
+اصول اولیه
+خفاش‌ها
+کتاب‌شناسی
+به‌طور کلی
+کلسیم
+شمع‌ها
+سرانه
+قطعیت
+
+مرغ‌ها
+نقل‌قول
+
+به‌طور جمعی
+آگهی‌های تجاری
+کمیسیون‌ها
+فشرده‌سازی
+
+محبوس
+جماعت
+ادغام‌شده
+مختصات
+مکعب
+اعلام‌کنان
+تزئین
+
+تعاریف
+عمدی
+کشف‌کنان
+سود سهام
+کشان‌کشان
+رانش
+
+
+الکترون
+آنزیم
+تکاملی
+اشیای نمایشگاهی
+
+همکاران پژوهشی
+
+سوخت‌ها
+زمین‌شناختی
+در سطح جهانی
+
+مرشد
+هک‌شده
+از تخم درآمدن
+هندی
+تاریخ‌نگاران
+هورمون
+ناکافی
+
+
+مفاصل
+کیلومترها
+آزمایشگاه‌ها
+توری
+بازندگان
+بلندتر
+دوشیزه
+رژه‌روان
+
+غشا
+ور رفتن
+فلزی
+روش‌شناسی
+
+
+
+چرت
+نیکل
+نامزدی‌ها
+شماره‌گذاری‌شده
+نذورات
+نادیده‌گرفته
+مشارکت‌ها
+
+
+ریخته‌شده
+تمرین‌شده
+سلف
+فرض اساسی
+
+بارندگی
+گیرندگان
+مربوط است
+تکیه کرد
+چاره
+بازپخش
+بازنگری
+رایحه
+لوح سنگی
+محرک
+
+ساختاریافته
+
+تگ‌شده
+
+
+تی
+شهادت داد
+
+تونل‌ها
+گرگ و میش
+آیات
+واژگان
+تمایل
+جنگلی
+قایق تفریحی
+همراهی کردن
+
+
+الگوریتم‌ها
+کماندار
+اطمینان
+سلمانی
+گردان
+مزایده
+
+آجرها
+
+بلغاری
+نجار
+
+کدنویسی
+
+خالقان
+
+بازداشت‌شده
+دی‌اکسید
+عروسک‌ها
+دوبله‌شده
+فیل‌ها
+
+اگزوز
+منقضی
+مهاجم‌ها
+سیب‌زمینی سرخ‌کرده
+جمع‌آوری کمک
+
+نگاه اجمالی
+سالم‌تر
+خانگی
+عفونی
+پست‌تر
+بی‌عدالتی
+استعلام‌ها
+انسولین
+تفسیر کردن
+
+کاپشن‌ها
+
+درپوش
+
+
+
+آینه‌ها
+راوی
+
+چاقی
+حزبی
+کاشت
+اسب کوچک
+ژست گرفت
+
+
+طولانی‌مدت
+پروتستان
+پمپاژ
+
+استخدام‌شده
+وابستگی
+تکیه می‌کند
+با تکیه بر
+تنفسی
+
+پاداش‌گرفته
+روبان
+هم‌اتاقی
+پوسیده
+شن‌ها
+برنامه‌های زمانی
+گزینش‌کنان
+تفنگ ساچمه‌ای
+
+تند جواب داد
+
+
+لوس
+زیردریایی
+حومه
+جراحان
+همدل
+مالیات‌بندی
+خلق‌وخو
+متحمل شدن
+زهره
+وزن کرد
+کسب‌کنان
+افزوده‌ها
+اعتراف‌کنان
+هم‌تراز
+پیکان‌ها
+اطلس
+هیبت
+متعادل‌کنان
+ممنوع‌کنان
+اسقف‌ها
+
+قوطی‌ها
+سواره‌نظام
+تابوت
+مجموعه‌داران
+کمونیسم
+رهبر ارکستر
+
+
+تعیین‌کننده
+تزئینی
+قطعی
+فاش‌شده
+آواره
+آشفته
+همه‌گیری
+ابدیت
+تکامل یافتن
+استخراج
+چرب
+قلم
+آزاد
+چسب
+پرمو
+آدم‌کشی
+شاخ‌ها
+
+معرفی می‌کند
+طعنه‌آمیز
+فاقد بود
+خانم
+در حال ذوب
+پیام‌رسانی
+مایکروویو
+ارگانیسم‌ها
+سرچشمه گرفت
+اونس
+
+مستمری‌ها
+اجراکننده
+پیک‌نیک
+سنجاق‌ها
+
+
+مشیت الهی
+پیشگو
+روان‌شناس
+عروسک خیمه‌شب‌بازی
+تولیدمثلی
+درخواست‌کنان
+پاسخ می‌دهد
+محدود کردن
+بازنشسته‌شونده
+
+دنده‌ها
+درستکار
+
+
+سوسیس
+تصرف کردن
+چسبناک
+نیش
+به اندازه کافی
+
+تخت‌های سلطنتی
+تیک
+
+صندوق‌های امانی
+آموزش گام‌به‌گام
+بیستم
+ناخوشایند
+نامرتبط
+
+دریچه تهویه
+مجاورت
+سرگردان
+کمد لباس
+
+نقاط ضعف
+شراب‌ها
+سیم‌کشی‌شده
+اصلاحیه‌ها
+تحلیل‌ها
+ارزیابی‌ها
+یاری‌کنان
+پیشینه‌ها
+گازگرفتگی‌ها
+بمب‌افکن‌ها
+
+پرورش‌یافته
+بودا
+بولتن
+
+درمانگاه‌ها
+
+همراهان
+مقایسه‌ها
+
+همکاری کردن
+هماهنگ‌شده
+کپی‌شده
+
+مهار کردن
+رقص‌ها
+کارها
+مقدر
+
+
+تخفیف‌ها
+توزیع کردن
+با کارایی
+حذف‌کنان
+اجراشده
+مواد منفجره
+فاشیستی
+پرها
+متعلقات
+سیل‌زده
+پرتر
+
+
+نوه‌ها
+سرپرستان
+بی‌خطر
+جلسات دادرسی
+تردید کردن
+پنهان کرد
+
+مجارستانی
+بهداشت
+تصوری
+زندانی‌شده
+ناسازگار
+کودکستان
+با صدای بلند
+غفلت
+شمال‌غربی
+متخلفان
+ستم
+میهن‌پرستانه
+در تصویر
+پرتابگر
+زمین بازی
+پرجمعیت
+مطرح می‌کند
+قرارگرفته
+
+محتمل
+دوره آزمایشی
+
+ترویج می‌کند
+پمپ‌شده
+ریل‌ها
+
+رندرینگ
+تولیدمثل
+رزروها
+میگو
+شباهت‌ها
+پوست‌ها
+
+هجی‌شده
+سخنگو
+لکه‌دار
+
+
+
+
+احاطه کردن
+محیط اطراف
+
+تاب‌خوران
+پاره‌کنان
+آسیب‌زا
+تریلیون
+
+دانشگاهیان
+فرزندخواندگی‌کنان
+هم‌ترازی
+آلرژیک
+
+
+فرض می‌کند
+بالکن
+بانکدار
+بدنی
+بافر
+ریزشده
+مشارکتی
+آغاز شد
+
+در معرض خطر
+
+کنوانسیون‌ها
+کیهانی
+بلورها
+مشخص
+تظاهرات
+
+اعماق
+رشدی
+دیسکو
+دوزها
+کشو
+پهپادها
+بوم‌شناختی
+
+مستثنی کردن
+معاف
+افشاکنان
+
+
+سیلاب‌ها
+فوم
+تاشده
+برجسته‌ترین
+گلخانه
+می‌شنود
+سلسله‌مراتب
+آرمان‌ها
+هویت‌ها
+نصب‌ها
+نامعتبر
+یشم
+به‌طور مشترک
+کیت‌ها
+
+کاهش‌دهنده
+ذوب‌شده
+سوخت‌وساز
+مغفول
+مذاکره‌شده
+مذاکره‌کنان
+مذاکره
+گره‌ها
+بریدگی
+امگا
+پیازها
+
+والدینی
+نقیضه
+آزادی مشروط
+
+شبح
+سابقه
+رایج
+
+ارتقاها
+مار پیتون
+سؤال‌برانگیز
+پشیمان است
+رندر کردن
+پاسخ‌دهندگان
+حفظ‌کنان
+ملوان
+فریاد زد
+اسلایدها
+مشخص کردن
+
+ژاکت
+مستأجر
+تنش‌ها
+شکنجه‌شده
+کشش
+تراکتور
+قزل‌آلا
+گردش مالی
+ناخواسته
+
+
+هشدارها
+کرم‌ها
+
+آفریقایی‌ها
+جبر
+آنتن
+نسبت دادن
+تست بازیگری
+بانکداران
+گزنده
+برندسازی
+
+کاردینال‌ها
+گواهینامه‌ها
+گپ‌زنان
+مدارها
+فرمان داد
+کمیسرها
+ارتباط‌گیرنده
+
+تکمیل کردن
+فتح کردن
+فتح
+مورد مناقشه
+
+
+باورپذیر
+عمیق‌ترین
+عیوب
+
+تعیین می‌کند
+رقم
+دایناسور
+محکوم به فنا
+زهکشی
+معادلات
+در حال تکامل
+منفجر شد
+انصاف
+جنایت
+
+سنگ چخماق
+گلدار
+محقق‌شده
+
+قاپیدن
+دل و جرئت
+موها
+تحویل‌دادن
+شوهران
+ایدئولوژیک
+متصدی فعلی
+خودی
+نابسنده
+فاصله زمانی
+ژله
+آدم‌ربایی
+
+عدسی‌ها
+لیسیدن
+تحت‌اللفظی
+قمری
+مادرانه
+داروها
+
+اصلاح
+کپک
+میخ‌شده
+همجوار
+موظف
+ناظران
+وقوع
+فرزندان
+
+پدها
+
+
+هلو
+متقاعدشده
+
+چوگان
+مجری
+
+ممنوعیت
+وسیله صحنه
+در حال شناختن
+توصیه می‌کند
+ثبت
+تسکین دادن
+به طرز چشمگیری
+تعمیر شده
+چرخان
+ساندویچ‌ها
+ماهواره‌ها
+پیشاهنگان
+کتاب مقدس
+
+سمینار
+
+سادگی
+
+
+
+استریو
+مکمل‌ها
+سمفونی
+کتاب درسی
+الهیاتی
+
+مخفی
+پوشش گیاهی
+سیاهرگ
+مخمل
+
+بیننده
+خوشامدگو
+نهنگ‌ها
+زامبی‌ها
+حسابدار
+
+
+تیرها
+بنگر
+خیانت‌دیده
+مغرضانه
+میلیاردر
+وبلاگ‌نویسان
+دور زدن
+لغو
+
+کاتالیزور
+سرو
+جشن می‌گیرد
+غلظت‌ها
+نتیجه می‌گیرد
+
+جسد
+تزئینات
+در حال نشان دادن
+تعیین
+
+دیپلم
+فجایع
+ترخیص شده
+
+نقطه‌ها
+دوشس
+اقتصاددانان
+بزرگان
+فراتر رفت
+
+انقراض
+جناح‌ها
+فویل
+قالب‌ها
+زمین‌شناسی
+در حال فارغ‌التحصیلی
+
+بهشتی
+هورمون‌ها
+
+
+عنبیه
+در حال صدور
+بالابرها
+قفل کردن
+قطع درختان
+
+ذهنیت
+
+معجزات
+
+خبرنامه
+نوزدهم
+نیتروژن
+هنجارها
+اقیانوس‌ها
+
+لیست حقوق
+
+
+نیشگون
+صیقلی
+قابلمه‌ها
+امتیازات ویژه
+به طور حرفه‌ای
+در حال اعتراض
+پروتکل‌ها
+هل می‌دهد
+ریباندها
+فکر کردن
+محدودیت
+از سر گرفته شد
+
+
+بورسیه‌ها
+قفسه‌ها
+
+جرقه‌ها
+فضایی
+ضدزنگ
+
+ستاره‌ای
+راه‌راه‌ها
+احضار شده
+شمشیرها
+شربت
+تکل‌ها
+ضربه زدن آرام
+آموزه‌ها
+محکم
+لحن‌ها
+
+تله‌ها
+
+باز شده
+به طور غیرعادی
+رونمایی شد
+واکسن‌ها
+رگ‌ها
+
+وی‌آی‌پی
+رؤیاها
+ابراز شده
+گرم‌تر
+عروسی‌ها
+
+
+تبلیغ شده
+
+کشتی نوح
+
+
+اتم‌ها
+پیوست کردن
+
+برکات
+جوشان
+
+ولگرد
+قصاب
+ارزان‌ترین
+کمونیست‌ها
+مقایسه می‌کند
+لقاح
+همتایان
+
+
+انضباطی
+خواب دید
+واجد شرایط بودن
+در آغوش گرفت
+تصویب شد
+
+سرباز شد
+ابروها
+متناهی
+گل سرسبد
+پزشکی قانونی
+
+گالن
+
+گلوکز
+لباس بلند
+به طور ایده‌آل
+شناسایی می‌کند
+بهبود می‌بخشد
+
+
+به صورت داخلی
+جانبی
+قرض داد
+مادام‌العمر
+سنگ آهک
+
+رشته‌های اصلی
+رژه رفت
+ازدواج کردن
+ریاضی
+میم‌ها
+
+
+
+
+تحت نظارت
+خمپاره
+اسطوره‌ها
+
+
+در حال مشاهده
+
+خودکارها
+عطر
+
+
+حق بیمه‌ها
+
+محافظت می‌کند
+هرم
+متوجه می‌شود
+ارتباط
+
+استراحتگاه‌ها
+خرده‌فروش
+
+ملوانان
+نمونه‌برداری
+مهاجران ساکن
+خرد شده
+امضاها
+فضاپیما
+مشخصات
+عنکبوت‌ها
+
+سکته‌ها
+موفقیت‌ها
+تابستان‌ها
+یکشنبه‌ها
+تأمین کردن
+تلسکوپ
+تمایل داشت
+فسخ شده
+منسوجات
+ضخامت
+تهدید می‌کند
+
+مطمئن نیست
+رو به بالا
+بهره بردن
+ارزش‌گذاری
+دامپزشکی
+روستاییان
+نقض کردن
+دست تکان دادن
+متهم کردن
+کمک شده
+تخصیص
+قاره آمریکا
+
+آنتی‌بیوتیک‌ها
+به طور مناسب
+دستگیری‌ها
+
+
+کمکی
+
+فانوس
+کمربندها
+
+بوکسور
+جلسه توجیهی
+بودجه‌ها
+کارتون‌ها
+سرامیک
+غلات صبحانه
+تعقیب شده
+روحانیون
+کت‌ها
+کولا
+کما
+به راحتی
+فرماندهان
+ملاحظات
+مشاوران
+
+
+مدارک
+درمان شده
+
+
+غرق شده
+خشک کردن
+
+محصور
+برابر است
+
+
+به طور استثنایی
+مبادله شده
+
+
+لطف‌ها
+پوشه
+فرکانس‌ها
+گروو
+پرچین
+همجنس‌گرایی
+
+
+درج شده
+مداخلات
+
+جواهرآلات
+جوکر
+بوسه‌ها
+بارگیری شده
+
+
+دفترچه
+دارای اضافه وزن
+پالت
+پدیده‌ها
+ذات‌الریه
+
+به تعویق افتاد
+
+
+
+روانی
+قوچ‌ها
+تشخیص می‌دهد
+نوسازی
+
+
+زنگ‌زدگی
+موشکافی
+تشنج
+سرم
+مفرد
+
+خط داستانی
+ولگرد حیوان
+اسب نر
+یارانه‌ها
+غرق شد
+
+
+سیستمیک
+تمپو
+
+
+بدون تغییر
+
+
+قیام
+خودپسند
+خودبینی
+ویولن
+ارزشمند بودن
+هوافضا
+
+آنالوگ
+تحلیلی
+
+بازی‌سرا
+پدید آمد
+شفق
+میانگین‌گیری
+باکتریایی
+
+روشن‌تر
+
+فلفل تند
+واضح‌تر
+سیم‌پیچ
+ترکیب می‌کند
+
+
+
+
+
+میثاق
+صنایع دستی
+انکار می‌کند
+دوراهی
+اکتشافات
+
+به کار گرفتن
+استخدام می‌کند
+
+قومیت
+
+
+ورزش کردن
+اولاً
+
+مایعات
+باندها
+گازها
+سرده
+
+می‌قاپد
+انگورها
+خوشامد گفتن
+شلنگ
+
+
+التهاب
+نوآوری‌ها
+لامپ‌ها
+دیرینه
+آهنربا
+استعاره
+میلیونر
+انگیزه‌ها
+
+کابوس‌ها
+
+تهی
+
+به دلیل
+
+بسیار مهم
+بدگمان
+میهن‌پرست
+
+پاپ‌کورن
+موقعیت‌یابی
+
+
+کمّی
+بازیافتن
+
+شبیه بودن
+قدیمی‌سبک
+
+
+
+
+
+اخراج شده
+تحصیلات مدرسه
+زیارتگاه
+تک‌تیرانداز
+
+
+مربع‌ها
+پیش‌غذاها
+
+پایان دادن
+ران
+
+کشف شده
+بر عهده گرفتن
+پرداخت نشده
+
+جلیقه
+تاک
+نقض کننده
+ویروس‌ها
+هشدار می‌دهد
+ضمانت‌نامه
+ین
+تحسین شده
+
+
+قادر مطلق
+آمینو
+مورچه‌ها
+پوشاک
+داوری
+ناشی شدن
+مصنوعات
+اتم
+بیداری
+اتاق‌خواب‌ها
+دوجانبه
+بریس
+برگرها
+زیرنویس
+ضبط می‌کند
+خفه شدن
+کلسترول
+
+کلیک‌ها
+پنهان‌شده
+
+
+تشکیل می‌دهد
+مشارکت‌کننده
+لوکس
+دایناسورها
+اخراج از کار
+
+گروه نوازندگان
+امکان‌پذیر
+معیوب
+
+ژنرال‌ها
+ژانرها
+بزها
+گریس
+یونانیان
+حدس زد
+راهرو سرپوشیده
+
+هلیکوپترها
+همجنس‌گرا
+هیدرولیکی
+
+
+التهاب‌زا
+
+
+یکپارچه کردن
+
+جیپ
+
+
+
+مدرس
+ماژیک‌ها
+مینیاتوری
+راهبان
+شعار زندگی
+دهان‌ها
+در حال قتل
+ملیت
+بومیان
+شغلی
+
+بدهکار است
+
+
+
+فیلسوف
+عکاسی شده
+گودال‌ها
+پیکسل
+کشتزار
+
+وسایل صحنه
+نثر
+روسپی‌گری
+نقل قول کردن
+رادیواکتیو
+زنگ زد
+تیغ
+درک واقعیت
+آشتی
+حذف می‌کند
+
+دوباره متحد شدند
+تکان خوردن
+خاندان سلطنتی
+قالیچه
+فداکاری‌ها
+اسکن
+جیغ کشید
+شکل دادن
+شعار
+یک نمونه
+حمایت مالی
+می‌دزدد
+هدایت کردن
+سویه‌ها
+تلاش کردن
+عینک آفتابی
+وسوسه
+
+کاشی
+
+یدک کشیدن
+
+ترجمه‌ها
+اعتماد کردن
+لاک‌پشت‌ها
+غیرمسلح
+
+ناتمام
+ناسالم
+
+نامحبوب
+
+فعل
+فرّار
+
+عقب‌نشینی کرد
+غیرطبیعی
+
+متهم ساختن
+
+
+قیاس
+
+
+لوازم خانگی
+ممنوع شده
+بینگو
+دیگ بخار
+گوساله
+
+مفسران
+ادغام نهایی
+ادامه
+محکومیت‌ها
+کاروان
+چوب‌پنبه
+آرایشی
+مکعبی
+
+
+دفاع‌ها
+معاونان
+نوادگان
+
+چکیده
+
+
+رو به پایین
+تأکید کرد
+مهندسی شده
+پر می‌کند
+اصطکاک
+
+فانک
+عظمت
+کبابی
+راهنمایی کردن
+هکرها
+
+ساعتی
+
+برداشت‌ها
+به طور غیرمستقیم
+القا
+فروسرخ
+اصرار می‌کند
+
+
+دعوت می‌کند
+محدودسازی
+زبانی
+شنوندگان
+
+
+
+حاشیه‌ای
+مردانه
+نقطه عطف
+ماگ
+شهرداری
+قارچ‌ها
+نورون‌ها
+مواد مغذی
+رصدخانه
+دهانه‌ها
+عابر پیاده
+غلاف
+
+ترجیحاً
+
+
+
+با افتخار
+بازسازی مجدد
+ضبط‌کننده
+تکرارشونده
+
+شباهت دارد
+
+
+ثروتمندتر
+
+
+دریانوردی کرد
+اسکریپت‌ها
+
+
+
+
+شلی
+براق
+کند کردن
+خودجوش
+بازیگر نقش اول
+مستقر
+
+اجاق
+ارسالی‌ها
+
+قضیه
+کاشی‌ها
+
+
+معاهدات
+تریبون
+
+به طور غیرمنتظره
+صعودی
+
+مُد
+
+پرپیچ‌وخم
+تحسین‌شده
+انباشته
+همانند
+الفبا
+
+منصوب کردن
+خط مبنا
+جانوران
+مراقب باشید
+بیکینی
+دوجنس‌گرا
+
+دستبند
+کپسول
+
+وقایع‌نامه
+دارچین
+
+
+کنفدراسیون
+
+
+
+
+
+اعتقادنامه
+ترد
+پوسته
+برش‌دهنده
+
+مستقر کردن
+رژیمی
+
+
+
+
+
+جریمه شد
+تاشو
+
+گاما
+همجنس‌گرایان
+ژنوم
+
+شن
+کوتاهی مو
+مو دار
+آویزان است
+کوهستان
+تاریخچه‌ها
+
+در آغوش گرفتن‌ها
+شلوغی
+بیکار
+کیفرخواست
+
+نامنظم
+آبدار
+
+قضات
+نشتی
+عضو بدن
+پستانداران
+به صورت دستی
+بی‌معنی
+هزاره
+
+ماژول‌ها
+دمدمی‌مزاج
+سوزن‌ها
+متخلف
+غیبگو
+همپوشانی
+مشتریان دائمی
+نگاه دزدکی
+پنتاگون
+سفالگری
+دشت
+
+زودرس
+روانپزشک
+کوارتز
+
+اقامت
+قطعنامه‌ها
+
+ثروتمندترین
+غرش
+پوسیدگی
+حاکمان
+
+آستین‌ها
+ترانه‌سرا
+جاسوسان
+لکه
+
+
+کشش‌ها
+خوش‌سبک
+چشید
+تکنسین
+معابد
+جزر و مدی
+رونوشت
+گنجینه‌ها
+سنگر
+
+
+اعتبار قانونی
+
+تیم دانشگاه
+تأیید هویت
+نذرها
+زده شده
+یوآن
+ذن
+سوءاستفاده‌ها
+اکتساب‌ها
+
+
+
+
+ممنوعیت‌ها
+
+مهره‌ها
+
+پهنای باند
+قلدری شده
+
+پروانه‌ها
+غارها
+گچ
+ترن هوایی
+روکش‌دار
+حوزه انتخابیه
+گروه اعزامی
+
+هزینه داشتن
+عضو شورا
+دوچرخه‌سواران
+محروم
+دیپلمات
+رشته‌ها
+بزرگ‌ترین فرزند
+تأکید کردن
+تمامیت
+
+انفجارها
+
+
+فهمیدن موضوع
+
+
+شیلات
+بروشورها
+فوتبالیست
+صدای پا
+جنگلداری
+محله فقیرنشین
+عبوس
+درمانده
+نیمکره
+پنهان می‌کند
+اسکان یافته
+ناراحتی
+
+تزریق شده
+بیمه شده
+قصد دارد
+فواصل
+
+
+آبیاری
+کشتارها
+در آخر
+آزادی‌ها
+رژ لب
+دستکاری کردن
+
+افراد زیر سن قانونی
+
+پادشاه
+بناهای تاریخی
+وام‌های مسکن
+خردل
+به طور منفی
+
+
+شخصیت ظاهری
+لوح
+شاعرانه
+موعظه کردن
+موعظه
+شاهزادگان
+
+خلوص
+واقع‌گرایی
+رسیدها
+بازیابی کردن
+
+ملاقه
+اسکاچ
+جدا کردن
+خیاطی
+شیل
+ساق پا
+تیراندازی‌ها
+ساده‌شده
+سر خوردن
+سل
+
+گسترش می‌دهد
+اسکادران
+سنجاب
+
+انگ
+
+تاکو
+
+شنود کرد
+انگشتان شست
+تایتان
+
+خائن
+
+
+دست کم گرفتن
+اصرار دارد
+کاغذ دیواری
+وات
+وزن دارد
+
+باستان‌شناختی
+دستیاران
+
+حمام کردن
+
+خیانت
+آب‌پز
+پیوند عاطفی
+
+نژادها
+قلبی‌عروقی
+شیک‌پوش
+خوشه‌ها
+
+تعریف و تمجید
+کنسرسیوم
+کنترلرها
+کپی کردن
+پیک
+رقصید
+
+کاهشی
+نقص
+فاجعه‌بار
+
+
+درامر
+بادوام
+
+اغراق‌آمیز
+محرومیت
+نمایشگاه‌ها
+استثمار شده
+استخراج شده
+عیب‌ها
+فیلیپینی
+چشمک زدن
+
+جین
+دوست‌دخترها
+اعطا
+احوالپرسی
+هاوایی
+سردردها
+
+مختل
+
+تحقیقی
+گوهر
+آشکار
+متقابلاً
+مسیریابی کردن
+
+اطلاع‌رسانی
+مشرف بر
+
+قطعات متن
+ادراکات
+محیط پیرامون
+اردک‌ماهی
+واعظ
+مقدم بود
+
+
+خمیر کاغذ
+خرگوش‌ها
+باج
+سربازان تازه
+تمرین نمایش
+
+سختگیرانه
+زنگ زدن
+روسری
+
+گزینش‌ها
+حسی
+سرپناه‌ها
+پیاده‌رو
+شکاک
+خواب‌آلود
+به نرمی
+سرعت غیرمجاز
+کالای اصلی
+کلیشه‌ها
+
+رشته
+سرکوب
+سوشی
+معلق کردن
+
+دم‌ها
+اصطلاحات
+
+زمان‌سنج
+
+امین
+میزان مشارکت
+
+به اتفاق آرا
+ترغیب
+اعتبارسنجی
+
+به صورت بصری
+بیدار می‌شود
+وزن‌دار
+کنشگری
+
+هوابرد
+افسوس
+نانوایی
+پادگان
+حمام‌ها
+گرمابه‌ها
+مؤمن
+بهره‌مند شد
+پتوها
+متحمل
+
+
+کافئین
+سقف‌دار
+
+شارژرها
+استناد کردن
+کلاس‌های درس
+گزارشگر
+به صورت تجاری
+
+
+مشارکت‌کنندگان
+لوازم آرایش
+فرورفتگی
+عزیمت کردن
+نابود می‌کند
+کارآگاهان
+
+ناپدید می‌شود
+ناامید کردن
+کبوتر
+تخلیه زباله
+
+
+فیبر
+وسیله ثابت
+کانونی
+دوستی‌ها
+
+
+باغبانی
+پادگان نظامی
+چرخ‌دنده‌ها
+
+با کمال میل
+حسن نیت
+حکومت کردن
+تدریجی
+
+مهار
+ضربان قلب
+
+
+
+قریب‌الوقوع
+افتتاحیه
+عایق‌بندی
+کارآموز
+بی‌مسئولیت
+
+وام‌دهندگان
+
+
+بدخواهانه
+تشک
+ادغام شده
+شایستگی‌ها
+مه
+خال
+مولکول
+
+عضلانی
+بی‌طرفی
+
+پارتیشن
+
+پنگوئن‌ها
+دعا کرد
+ترجیح می‌دهد
+پیشنهاد می‌کند
+اختصاصی
+پروستات
+مشت زدن
+توله‌سگ‌ها
+
+جوش پوستی
+واقعیت‌ها
+
+گیرنده‌ها
+
+بازتاب‌ها
+رد می‌کند
+ماکت
+بازنمایی‌ها
+سکونت داشتن
+رسیده
+آیین‌ها
+قربانی شد
+عاقل
+نجات‌دهنده
+خوش‌منظره
+جرعه
+سیلی زد
+حلزون
+
+از نظر آماری
+تحریک کردن
+بررسی شده
+
+ران‌ها
+انعام داد
+توالت‌ها
+ترجمه می‌کند
+مترجم
+منتقل کردن
+جام‌ها
+کوک
+
+پرجنب‌وجوش
+
+مخمر
+آکنه
+
+
+
+آدمکش
+واگذار کردن
+بادکنک‌ها
+مؤمنان
+آبجوسازی
+لامپ
+مقوا
+به طور اتفاقی
+دربست
+
+
+
+
+ازدحام
+فتح کرد
+طلبکاران
+انتقاد شد
+انتقادها
+کراس‌اوور
+خرد شدن
+پرده‌ها
+تحویل‌ها
+زوال
+
+دیکتاتور
+رژیم‌های غذایی
+تفاوت دارد
+
+سکه ده سنتی
+
+اختلاف نظر
+حواریون
+نادیده گرفتن
+توزیع‌کننده
+سراشیبی
+پیش‌نویسی
+
+
+
+پاک کردن
+تخلیه شد
+منقرض
+منع کردن
+بخشیده شده
+فریزر
+از نظر ژنتیکی
+خوشامد گفت
+خرگوش صحرایی
+در اینجا
+افتخاری
+
+بی‌اثر
+
+بافتن
+
+مردانه‌وار
+زایمان
+معانی
+سوءرفتار
+صبح‌ها
+
+خرخون
+
+اعلان‌ها
+تازگی
+خوش‌بینی
+بهینه‌سازی
+اکسید
+
+دهقانان
+فلفل‌ها
+
+سنجاق شده
+پاینت
+التماس کرد
+آماده می‌کند
+
+
+تلفظ کردن
+نسبت‌ها
+
+مشت‌ها
+کلاغ‌ها
+اظهار نظر
+
+طناب‌ها
+سرخاب
+
+اشباع
+می‌ترساند
+غربال شده
+تراشید
+تیراندازان
+هل دادن
+
+
+عکس‌های فوری
+
+سافت‌بال
+
+نیزه‌ها
+پیشنهادهای ویژه
+
+
+سکندری خورد
+حماقت
+سرکوب کردن
+تاب‌ها
+ملموس
+کتاب‌های درسی
+
+پیش‌پاافتاده
+
+
+همه‌کاره
+ازدواج کرد
+تصدیق کردن
+انسان‌شناسی
+شریان
+بامبو
+ریحان
+
+
+کالیبر
+تلفن همراه
+آکورد
+
+عقد قرارداد
+آشپزها
+
+
+تاجگذاری شد
+فریب
+دکور
+شکست دادن
+
+ناراحتی جسمی
+
+راه ماشین‌رو
+به طور یکنواخت
+معافیت
+مُدروز
+ماهیگیران
+برگرداند
+سهمگین
+مبله
+کرکی
+گوتیک
+دیوارنویسی
+نارنجک
+گیتارها
+دهکده
+
+
+قلاب‌ها
+بسیار زیاد
+ریاکاری
+تصور کردن
+
+
+بی‌کفایت
+به طور نامحدود
+پیراهن‌های ورزشی
+
+قانونگذاران
+خرچنگ دریایی
+وارد شده
+
+مالاریا
+
+دست‌نوشته‌ها
+نقاب‌دار
+هزارتو
+
+اخلاقیات
+جهش‌ها
+به سختی
+سهل‌انگاری
+پیوند مرکزی
+
+کلوپ شبانه
+عددی
+جرائم
+
+پاندا
+پلنگ سیاه
+نخود فرنگی
+حالت بدن
+پیش‌فصل
+گیرنده‌های عصبی
+تازه کردن
+
+
+نجات کالا
+سامورایی
+
+غذای دریایی
+تکان می‌دهد
+علامت‌دهی
+ساده‌ترین
+اسپاگتی
+
+جاسوسی کردن
+صحنه‌آرایی
+
+مجسمه‌ها
+نوسان
+چشیدن
+
+خاتمه دادن
+گشتاور
+حوله‌ها
+تریلرها
+
+مغایر قانون اساسی
+
+تحمل کرد
+جای خالی
+حق وتو
+تبهکاران
+حرفه‌آموزی
+
+
+
+عادت‌کرده
+
+به طرز شگفت‌انگیزی
+جاه‌طلبی‌ها
+تقریبی
+سرهم کردن
+میانگین‌ها
+برگه‌های رأی
+چانه‌زنی
+باتوم
+آغازها
+تولدها
+
+پذیرایی
+شارژر گوشی
+سرآشپزها
+گاهنامه‌ها
+تکه
+همکلاسی‌ها
+کاکائو
+محفظه
+آثار موسیقی
+شرطی شده
+شرکت‌کنندگان مسابقه
+پیکره
+کوپن‌ها
+خلیج کوچک
+دنج
+از نظر فرهنگی
+
+
+دیپورت شده
+سپرده شده
+مشتقات
+متروک
+بی‌احترام
+ترس شدید
+دوبله
+رأی‌دهندگان کل
+
+سرگرم شد
+فرسایش
+کاوش می‌کند
+اکسپو
+محبوب‌ها
+
+
+گریختن
+لاس زدن
+گالن‌ها
+ژنراتورها
+دست‌ساز
+
+گروگان‌ها
+میزان بروز
+صمیمیت
+بچه گربه
+وام‌دهنده
+
+بازاریابی شده
+مسافت پیموده
+شهرداری‌ها
+جهش‌یافته
+جهش ژنتیکی
+اسطوره‌شناسی
+نئون
+
+
+راهبه
+تغذیه‌ای
+
+پدال
+
+
+
+
+متعهد شد
+پلیمر
+بارش
+دادستان‌ها
+حمایت‌ها
+توله
+قرنطینه
+پرس‌وجو
+تجمعات
+تندآب‌ها
+واکنش نشان داد
+خویشتن‌داری
+استراحت می‌کند
+حفظ می‌کند
+احیا شد
+
+فروشنده دوره‌گرد
+پیچ‌ها
+حس کردن
+فاضلاب
+محموله‌ها
+
+
+در امان ماند
+
+تعقیب کردن
+استاندارد شده
+بخیه
+بستر
+سلطان
+
+بلعید
+ورم کردن
+علامت
+تشکر کرد
+از نظر تئوری
+تشنگی
+انتقالی
+تن ماهی
+استفاده نشده
+دره‌ها
+نقطه نظر
+سرکه
+بخش‌های بیمارستان
+حکم‌ها
+کلاه‌گیس
+
+مشاوران ارشد
+
+وابستگی سازمانی
+به طور تهاجمی
+هم‌تراز کردن
+عفو
+عذرخواهی کرد
+
+نجوم
+بر فراز
+اتاق زیر شیروانی
+جذب می‌کند
+منتظر ماندن
+آزار دادن
+پخش‌کننده
+بودیسم
+جوانه‌ها
+حافظه نهان
+هویج‌ها
+جویدن غذا
+منسجم
+
+
+پذیرفت
+
+متضاد
+مشورت کرد
+انتقاد کردن
+کج
+کاهش می‌یابد
+دینگ
+متوقف شده
+بی‌احترامی
+تحریف شده
+غواصان
+
+دانلودها
+
+خوراکی
+
+بهبود
+عصرها
+فکس
+آتش‌نشانان
+تلنگر
+بامزه
+
+عجب
+
+آبشش
+داماد
+
+گیتاریست
+نیمه بازی
+هش
+
+
+
+بازرسی کردن
+
+بازرسان
+غرایز
+تفاسیر
+
+برگ بو
+دعاوی حقوقی
+چپ‌گرا
+مشروعیت
+غنایی
+از نظر اخلاقی
+قارچ خوراکی
+
+برگزارکنندگان
+پارادوکس
+به طور مسالمت‌آمیز
+دوره‌ای
+
+تریبون سخنرانی
+به تصویر کشیدن
+
+پیشرفت کرد
+توپ هاکی
+
+تجدید نظر کردن
+
+خودداری کردن
+جایگزین می‌کند
+تکثیر کردن
+
+
+رام
+گلزن
+
+سهامدار
+می‌کوبد
+برش‌ها
+سویا
+ریخت
+کدو
+روی هم چیده
+سراسر ایالت
+
+سبک‌دار
+تقسیم فرعی
+موفق شدن
+تسلیم شد
+قیر
+تعرفه‌ها
+
+ردیاب
+توربین
+در دسترس نیست
+به طور جهانی
+به کارگیری
+داوطلب شد
+تاب برداشتن
+
+زمستان‌ها
+رحم
+ماست
+لغو شد
+
+آلپی
+محیطی
+آبزی
+
+ملحد
+ترازها
+پهنای باند داده
+باربیکیو
+از قبل
+دوقطبی
+مثانه
+پیچ و مهره
+بمباران شد
+مبارزات انتخاباتی
+کنسروی
+ناخدایان
+
+سردادن شعار
+
+
+محاسباتی
+مفهومی
+باحال‌ترین
+ارزها
+نمناک
+پایگاه‌های داده
+
+
+جزئیات دادن
+تمایز قائل شدن
+دلسرد
+کشف می‌کند
+
+پایین‌دست
+گوشواره‌ها
+زلزله‌ها
+نخبگان
+
+بزرگ‌شده
+آنزیم‌ها
+خیال‌پردازی‌ها
+
+حاصلخیز
+فیلمساز
+سازندها
+ثروت‌ها
+آزادی‌های مدنی
+کوره
+جنجال
+گیمر
+سخاوت
+گلوتن
+برداشت شده
+سنگین‌وزن
+انسانی
+علوم انسانی
+وارد کرد
+مصاحبه کردن
+
+
+قانونمند
+قانونگذاران مجلس
+اجاره داده شده
+به طور آزاد
+نیلوفر آبی
+
+گوشته
+
+متابولیک
+خط میانی
+ستیزه‌جو
+مبلغان مذهبی
+جلد شومیز
+آسفالت شده
+
+
+فیلسوفان
+
+اشاره‌گر
+پلیس‌داری
+
+
+فرض شده
+چاپگرها
+
+بازسازی شد
+مستطیلی
+تنظیم‌کننده
+
+تجدید ساختار
+سوار
+خرابکاری
+تحریم شده
+
+اسکن‌ها
+جویندگان
+صدور حکم
+جنسیت‌زده
+اصلاح صورت
+
+کوبید
+استرس‌ها
+پیشی گرفت
+شیرینی‌ها
+
+نامیده شد
+در حال شکوفایی
+زمان‌بندی‌شده
+پرطرفدار
+ترول‌ها
+جا داده
+تومورها
+به اتفاق آرا کامل
+
+ناآشنا
+
+به میزان زیاد
+
+با خشونت
+گوه
+عاقلانه
+جادوگران
+اعتیادآور
+
+آلیاژ
+آپارتاید
+برمی‌خیزد
+آرتروز
+
+عدل
+سگ آبی
+به خود می‌بالد
+تماس‌گیرنده
+
+حفره
+
+استناد می‌کند
+تسلی‌بخش
+دادگستری
+میل‌لنگ
+
+عرشه‌ها
+خاطرات روزانه
+
+اعزام شد
+انحلال
+اغتشاش
+دو برابر کردن
+
+محوطه
+انجیلی
+
+
+بیان می‌کند
+نفیس
+
+به دروغ
+قحطی
+کرایه‌ها
+فمینیست‌ها
+طعم‌ها
+متقلبانه
+آزادراه
+
+روزنامه رسمی
+گیک
+
+
+
+خصومت
+
+فرضی
+آموزنده
+تجاوز به حقوق
+کارورزی
+حمله کردن
+ناک‌اوت
+فانوس دستی
+کتان
+دیده‌بانی
+مهتاب
+گوزن شمالی
+پشه
+متل
+روایت‌ها
+اسم
+رمان‌نویس
+بلوط‌ها
+به بعد
+سرنگونی
+پارادایم
+سنگفرش
+روز حقوق
+
+فیزیولوژی
+کبوتر چاهی
+فلات
+
+
+حوزه پلیس
+لیگ برتر
+ارائه‌ها
+
+تحت پیگرد قرار گرفت
+شبه
+پودینگ
+
+
+بازسازی بافت
+
+
+نمایندگان فروش
+رنجش
+رزین
+مقاومت کرد
+دوار
+زنگ‌زده
+کمیاب
+خواهر یا برادر
+
+لغزنده
+لغزش‌ها
+جوراب
+مرتب‌سازی
+منظره دیدنی
+دوره کوتاه
+خودکشی‌گرا
+شاسی‌بلند
+همایش علمی
+زبانه‌ها
+پایانه‌ها
+
+
+مسیر حرکت
+محرک‌ها
+
+ناآرامی
+نادیده
+نهایت
+خسته
+وصیت‌نامه‌ها
+ساحره‌ها
+
+اتهام
+آداپتور
+قابل تنظیم
+بزرگسالی
+مشاوران امور
+حمایت کرد
+شرکت‌های وابسته
+آلرژی
+فضانورد
+دست یافتن
+متصدی
+اصالت
+پشت صحنه
+بنرها
+معیار سنجش
+
+افراط
+بیسکویت‌ها
+بلوک
+جهیدن
+بوربن
+قطع‌کن
+نفس‌گیر
+مرور
+وحشیگری
+برآمدگی‌ها
+حساب دیفرانسیل
+سرطان‌ها
+پایتخت‌ها
+کاست
+
+مغزی
+
+سرود جمعی
+سینمایی
+نقطه اوج
+کابین خلبان
+کوکتل‌ها
+روده بزرگ
+
+
+کشت شده
+فرفری
 ]==])
