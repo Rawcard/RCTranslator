@@ -34606,4 +34606,484 @@ người đam mê
 trốn thoát khỏi
 
 đấu kiếm
+lọc
+ánh chớp
+
+hội huynh đệ
+
+
+mặt trận
+kim tuyến
+bị treo cổ
+gian khổ
+gà mái
+
+gây ra cảm giác
+sự bất an
+thẩm vấn
+đáng sợ hãi
+phát minh mới
+phi lý
+
+rau diếp
+nợ phải trả
+liti
+béo bở
+
+
+xoài
+phiến quân
+thưa ông
+vừa phải
+đa phương tiện
+đa quốc gia
+người theo chủ nghĩa dân tộc
+ốc đảo
+kỳ quặc thay
+bị áp bức
+người ngoài cuộc
+
+chồng lấn
+có nhịp độ
+ngoại đạo
+
+bạn bè thân
+
+sứ
+
+lập trình viên
+người quảng bá
+thánh vịnh
+tâm thần học
+
+
+theo đúng
+tái chế
+được cải tạo
+
+đã nghiên cứu
+sự tiết lộ
+sự đảo ngược
+vần
+an toàn nhất
+thứ bảy
+sành sỏi
+máy quét
+tâm thần phân liệt
+
+sự nghiêm túc
+lấp lánh
+cơn mua sắm
+các bên liên quan
+
+khoản trợ cấp
+hời hợt
+may đo
+
+vòi nước
+mỏng hơn
+côn đồ
+cho tiền boa
+lớp phủ trên
+truy tìm
+thượng nguồn
+
+lời nguyện
+nữ phục vụ
+óc chó
+bờ sông
+dệt
+người quen
+các đại sứ
+
+
+người tham dự
+đang chờ đợi
+lễ rửa tội
+
+nổ tung
+
+nhảy boogie
+làm phiền ai
+
+sáng nhất
+chân mày
+củ
+bộ máy quan liêu
+bắp cải
+phục vụ ăn
+ống khói
+được lưu hành
+sặc sỡ
+giàu lòng trắc ẩn
+người đồng chí
+
+
+xe mui trần
+miệng núi lửa
+len lỏi
+tích lũy dần
+người phụ trách
+vị thần
+sự tuyệt vọng
+
+được xử lý
+sự méo mó
+tiến sĩ
+
+cống thoát nước
+phim truyền hình
+
+có viền
+
+quyền lợi được hưởng
+giả mạo
+
+
+
+xã hội đen
+thu được
+quà tặng miễn phí
+đồ thị
+bị quấy rối
+máy sưởi
+sự do dự
+sự nhục nhã
+sự suy yếu
+thiếu kiên nhẫn
+
+khăng khăng đòi
+phức tạp tinh vi
+
+
+dán nhãn
+cho thuê tài sản
+ngọn hải đăng
+tuổi thọ
+truyền thuyết
+tươi tốt
+
+nghiền
+sự sụp đổ tinh thần
+đấng cứu thế
+sao băng
+cấp bộ
+
+
+thần bí
+sự cản trở
+cuộc phiêu lưu dài
+người ngoài
+vượt qua khó khăn
+lòng bàn tay
+xuyên thủng
+
+bên nguyên
+người lập kế hoạch
+mận
+số nhiều
+sự miêu tả
+chiếm ưu thế
+đang thịnh hành
+
+phồng
+chơi chữ
+
+giẻ rách
+tràn lan
+
+
+
+tái tạo lại
+
+sự trả đũa
+
+
+
+định tuyến
+bảo vệ an toàn
+
+xe sedan
+
+nước thải
+người mua sắm
+phim hài tình huống
+tiếng lóng
+trượt đi
+châm ngòi
+
+đầy nhiệt huyết
+
+
+
+trêu ghẹo
+
+titan
+theo sau
+nhét vào
+nhiễu động
+không bằng phẳng
+sự cấp bách
+
+đồ gốm sứ
+chống nước
+chào đón ai
+than vãn
+tuyệt vời thay
+cách diễn đạt
+
+sự kiểm định
+
+phải thừa nhận
+nói trên
+thay đổi nhỏ
+nói rõ ràng
+amiăng
+vòng bi
+cửa hàng thời trang
+tiệc buffet
+đầu đốt
+người bắt bóng
+
+khung gầm
+việc nhà
+sự làm rõ
+lạnh hơn
+
+sự an ủi
+máy chơi game
+
+quầy
+kín đáo
+
+hoãn lại sau
+miêu tả
+
+phương ngữ
+
+
+
+máy sấy
+úp rổ
+cái kết
+
+
+đảm bảo rằng
+đạo đức nghề nghiệp
+
+
+lò sưởi âm tường
+năng khiếu
+
+kẻ chạy trốn
+màu hạt dẻ
+về quê
+
+
+nuông chiều
+
+thông dịch viên
+trực giác bẩm sinh
+vô giá trị lớn
+ấm đun nước
+máy tính xách tay
+tia laser
+lỏng lẻo dễ dãi
+kẻo
+
+
+mê-tan
+lạm dụng sai
+giảm nhẹ
+thần kinh học
+
+ao-xơ
+áp đảo
+hàu
+đồng quê
+được cấp bằng sáng chế
+
+
+sinh lý
+tiên phong
+thú vui
+các cảnh sát
+gia cầm
+sự nổi bật
+các nhà tiên tri
+
+bộ tứ
+triệt để
+phản ứng nhanh
+được đổi tên
+cư trú tại
+
+robot
+bỏ trốn
+kịch bản phim
+kinh sách
+
+địa chấn
+chủng viện
+tiếng la hét
+sang ngang
+được nhìn thấy
+
+
+
+buôn lậu
+mềm hơn
+thông số
+biệt đội
+cất giấu
+kích thích trí tuệ
+dâu tây
+có sọc
+
+nhanh chóng thay
+
+được dung thứ
+phiên âm
+đăng tweet
+độc đáo
+phi thực tế
+bình hoa
+thùng lớn
+vườn nho
+đàn viola
+vẫy
+dệt vải
+hàn
+tung tích
+ngon lành
+thừa nhận điều
+thanh thiếu niên các em
+đáng báo động
+hạnh nhân
+tiện nghi
+lên tới
+thích thú
+châu Nam Cực
+người Ả Rập
+nhựa đường trải
+tội ác tàn bạo
+xương sống
+cuốn sách nhỏ
+đáy
+thuộc thiên giới
+sự khắc họa nhân vật
+nghẹn
+
+
+
+tuân theo chuẩn
+
+nữ bá tước
+tác phẩm sáng tạo
+
+theo phong tục
+
+suy giảm
+khắc họa ra
+cống hiến
+
+các nhà ngoại giao
+vứt bỏ
+
+di tản
+lối ra
+
+
+thành tích
+
+ra hoa
+gãy xương
+hương thơm
+
+canh giữ
+tiếng súng
+thu hoạch mùa
+nữ anh hùng
+trò lừa bịp
+sắp đến
+không đáng kể
+công ty bảo hiểm
+
+can thiệp vào
+am hiểu
+được giải phóng
+các địa phương
+logo
+ẩn nấp
+ảo thuật gia
+các thẩm phán
+cơ động
+tủy xương
+có ý nghĩa
+dược liệu
+đơn sắc
+
+
+bị bỏ sót
+bản gốc
+bỏ qua điều
+hợp tác với
+
+con tốt
+nhi khoa
+kiên trì
+cá nhân hóa
+sổ kế hoạch
+thạch cao
+tinh nghịch
+khẩn khoản
+
+độc lạ
+hạn ngạch
+lý do căn bản
+gặt hái
+bật lại
+chuộc lại
+cuộc cải cách
+
+
+cặn
+người máy học
+đã làm rung chuyển
+dòng chảy tràn
+nước sốt salsa
+đã quét
+chất bán dẫn
+đa cảm
+bị cắt đứt
+cú sốc
+đồng thời
+bị tàn sát
+giật lấy
+giày thể thao
+
+
+bóp chặt
+
+căng
+
+tập con
+hồi hộp
+chửi thề
+đã thề
+cú pháp
+song song cùng
+được giao nhiệm vụ
+được truyền hình
+đã tôi luyện
+cấp ba
+tuyến giáp
+
+mã thông báo
+không đáng tin cậy
+lạc quan vui vẻ
+có thể sử dụng
+đội tiên phong
+nôn mửa
+thô tục
 ]==])

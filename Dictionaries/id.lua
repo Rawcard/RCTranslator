@@ -34606,4 +34606,484 @@ usaha keras
 
 diekspor
 anggar
+
+kilatan
+
+
+
+
+garis depan
+gemerlap
+
+kesulitan hidup
+ayam betina
+
+menginduksi
+rasa tidak aman
+interogasi
+mengintimidasi
+penemuan-penemuan
+tidak rasional
+
+selada
+liabilitas
+litium
+
+manajerial
+diamanatkan
+mangga
+para militan
+
+
+
+multinasional
+kaum nasionalis
+
+
+tertindas
+orang luar
+
+tumpang-tindih
+berirama
+
+para pelukis
+
+
+porselen
+
+pemrogram
+promotor
+mazmur
+psikiatri
+
+pub
+sesuai dengan
+didaur ulang
+direnovasi
+berulang-ulang
+diteliti
+
+pembalikan
+rima
+paling aman
+hari Sabtu
+
+pemindai
+skizofrenia
+
+keseriusan
+berkilau
+belanja besar-besaran
+pemangku kepentingan
+mengajukan
+subsidi pemerintah
+dangkal
+
+jinak
+keran
+lebih tipis
+preman
+memberi uang tip
+taburan
+melacak
+hulu
+
+
+pelayan wanita
+kenari
+tepi pantai
+ditenun
+kenalan
+para duta besar
+mengamendemen
+
+
+
+pembaptisan
+
+meledakkan
+
+
+mengganggu dia
+
+paling cerah
+alis mata
+umbi
+birokrasi
+kubis
+melayani katering
+cerobong asap
+diedarkan
+
+penuh kasih
+kamerad
+
+
+mobil atap terbuka
+kawah
+
+kumulatif
+kurator
+
+keputusasaan
+
+dibuang jauh
+distorsi
+doktoral
+menguras
+selokan
+
+
+bertepi
+
+
+
+disukai
+
+
+
+meraup
+hadiah gratis
+
+dilecehkan
+
+
+penghinaan diri
+gangguan fungsi
+tidak sabar
+memasukkan
+bersikukuh
+
+
+kerajaan-kerajaan
+pelabelan
+penyewaan
+mercusuar
+umur panjang
+cerita rakyat
+rimbun
+mewah sekali
+tumbuk
+
+mesias
+
+kementerian terkait
+
+mosi
+mistik
+penghalangan
+pengembaraan
+
+mengatasi rintangan
+telapak tangan
+menembus
+para perintis
+penggugat perkara
+perencana
+prem
+jamak
+penggambaran
+menang atas
+berlaku umum
+
+kepulan
+plesetan
+
+kain lap
+merajalela
+
+mengatur regulasi
+
+mereplikasi
+membalas
+pembalasan
+mempertaruhkan
+atap gedung
+berakar
+perutean
+pengaman
+diskalakan
+
+
+limbah
+
+komedi situasi
+bahasa gaul
+tergelincir jatuh
+memicu
+rempah-rempah
+bersemangat sekali
+spiritualitas
+
+menopang
+menggoda-goda
+
+
+tertinggal
+menyelipkan
+turbulensi
+tidak rata
+urgensi
+
+
+tahan air
+menyambut
+merengek
+sangat indah sekali
+susunan kata
+dunia akademik
+akreditasi
+memberikan obat
+harus diakui
+tersebut di atas
+perubahan kecil
+fasih
+asbes
+
+butik
+prasmanan
+pembakar
+penangkap
+
+sasis
+pekerjaan rumah tangga
+klarifikasi
+lebih dingin
+
+penghiburan
+
+
+konter
+terselubung
+
+
+menggambarkan adegan
+deskriptif
+dialek
+dicelup
+kejatuhan
+sisi negatif
+pengering
+
+akhir cerita
+
+
+dipastikan
+
+mengeksekusi
+
+perapian
+
+
+buronan
+
+mudik
+
+sedingin es
+memanjakan diri
+narapidana penjara
+juru bahasa
+intuisi
+tak ternilai harganya
+ketel
+laptop
+laser
+longgar aturan
+agar tidak
+tanda-tanda
+
+metana
+
+memitigasi
+neurologis
+optimal
+
+secara mayoritas
+tiram
+
+dipatenkan
+kacang ercis
+
+fisiologis
+perintis
+
+para polisi
+unggas
+keunggulan menonjol
+para nabi
+
+kuartet
+secara radikal
+reaktif
+berganti nama
+bertempat tinggal
+restriktif
+robotik
+pelarian
+
+kitab-kitab suci
+sekte
+seismik
+seminari
+teriakan
+menyamping
+
+dikuliti
+nakhoda
+
+penyelundupan
+lebih lembut
+spesifikasi teknis
+
+
+menstimulasi
+stroberi
+bergaris
+berjalan-jalan
+dengan cepat sekali
+
+ditoleransi
+transkripsi
+
+secara unik
+tidak realistis
+vas
+
+kebun anggur
+biola alto
+melambaikan
+menenun kain
+pengelasan
+
+
+mengakui hal
+
+
+almon
+
+berjumlah
+geli
+Antartika
+
+aspal
+
+tulang punggung
+buklet
+bagian bawah
+
+penokohan
+
+bentrokan
+dikomunikasikan
+pengakuan dosa
+menyesuaikan diri
+
+
+kreasi
+
+
+memulai debut
+penurunan-penurunan
+
+mencurahkan
+
+para diplomat
+membuang barang
+dengan jelas
+mengungsikan
+pintu keluar
+bereksperimen
+
+
+menguntungkan sekali
+berbunga
+patah tulang
+keharuman
+jamur kapang
+menjaga
+tembakan senjata
+
+pahlawan wanita
+hoaks
+akan datang
+
+penanggung asuransi
+dicegat
+mencampuri
+berpengetahuan
+
+daerah setempat
+logo-logo
+mengintai
+pesulap
+para hakim
+manuver
+sumsum
+penting artinya
+obat herbal
+
+para pembunuh
+mati rasa
+dihilangkan
+versi asli
+mengabaikan hal
+bermitra
+
+pion
+pediatrik
+bertahan terus
+dipersonalisasi
+agenda
+plester
+suka bermain
+memohon sangat
+
+unik nyeleneh
+kuota
+alasan dasar
+menuai
+memantul kembali
+menebus
+reformasi gereja
+
+
+residu
+robotika
+mengguncangkan
+limpasan
+
+dipindai
+semikonduktor
+
+
+guncangan
+serentak
+dibantai
+menyambar
+sepatu kets
+paku tajam
+seram sedikit
+diperas
+pengisian staf
+tegang
+
+himpunan bagian
+
+bersumpah serapah
+
+sintaksis
+bersama-sama
+
+disiarkan televisi
+
+tersier
+tiroid
+
+token
+tidak dapat diandalkan
+
+dapat digunakan
+garda depan
+muntah
+
 ]==])
