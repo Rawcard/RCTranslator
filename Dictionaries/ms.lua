@@ -5851,7 +5851,7 @@ bangunan kecepatan
 bangunan kecepatan efek
 bangunan kecepatan pemicu
 build
-
+dibangun
 bulging tas dari charms
 
 bull serbu
@@ -6078,7 +6078,7 @@ kubur kapak
 
 bus berhenti
 semak
-
+bisnis
 keren banget
 ketahuan
 sibuk
@@ -6385,7 +6385,7 @@ tenang badai
 calming turun
 calming lagu dari penyanyi
 kalori
-
+datang
 datang dari antah berantah
 unta patung mantra efek
 unta hancurkan
@@ -7538,7 +7538,7 @@ anak dari tortolla
 kanak-kanak2
 Kebudak-budakan
 kanak-kanaksuka wonder
-
+anak-anak
 children dari deathwing
 children dari kuburan
 children's kostum aura
@@ -9269,7 +9269,7 @@ Boleh jadi lebih baik
 Boleh jadi lebih teruk
 bisa tidak
 bisa kamu tolong
-
+tidak bisa
 couldn't beri taik
 couldn't tidur
 council energi kuras
@@ -9951,7 +9951,7 @@ kremasi
 crescendo dari penderitaan
 puncak dari pembalasan
 awak
-
+kejahatan
 merah tua
 merah tua asam
 merah tua usir
@@ -10467,7 +10467,7 @@ cyrukh api peralatan
 d tingkat
 d'uuurps kosmetik
 da vodu shuffle
-
+ayah
 dadanga's berkat
 
 daedalian sayap
@@ -10865,7 +10865,7 @@ data miner's delight
 data scan
 data aliran
 
-
+putri
 daughter dari nyala
 daunting geram
 menakutkan handguards
@@ -11736,7 +11736,7 @@ putus asa amarah
 putus asa tekad
 putus asa kecepatan
 putus asa berdiri
-
+meskipun
 
 makanan penutup
 dest debu ledakan
@@ -11840,7 +11840,7 @@ merusak tangkal powerup
 
 detail
 detail oriented
-
+rincian
 detained pemuja kredit
 detaunt uji
 deteksi
@@ -13267,7 +13267,7 @@ durak's perisai saluran
 durak's perisai ubah panggung2
 durak's perisai visual
 durak's ubah
-
+selama
 
 
 
@@ -13493,7 +13493,7 @@ tanahserangan
 lebih mudah
 lebih mudah berkata dari selesai
 lebih mudah berkata dari selesai frasa
-
+dengan mudah
 timur
 timur frostwolf warmaster
 timur sisi
@@ -13602,7 +13602,7 @@ eclipse visual
 
 
 
-
+ekonomi
 
 
 eden pertumbuhan
@@ -13618,7 +13618,7 @@ eerie kabut
 eerie tengkorak
 eerie smolderthorn berhala
 efek
-
+efektif
 effective tim
 
 efisiensi
@@ -13661,7 +13661,7 @@ delapan
 
 
 delapan puluh
-
+salah satu
 either atau
 keluarkan
 keluarkan semua passengers
@@ -13695,7 +13695,7 @@ elder Interaksi
 elder shu perban visual
 elderberry pai
 elecrticity aura
-
+pemilu
 listrik ledakan
 listrik serbuan
 listrik lepaskan
@@ -14797,7 +14797,7 @@ enigmatic purba berlian
 enigmatic shadowspirit berlian
 enigmatic skyfire berlian
 enigmatic skyflare berlian
-
+menikmati
 menyenangkan
 enjoying dingin satu
 enjoying diriku
@@ -14878,7 +14878,7 @@ entering aura
 entering medan perang
 
 
-
+seluruh
 
 entrails ubah
 pintu masuk
@@ -14901,7 +14901,7 @@ menyelimuti angin
 envenomed belati lempar
 envenomed langkah bayangan
 envenomed tembakan
-
+lingkungan
 
 envoker's perisai
 Iri hati
@@ -14928,7 +14928,7 @@ pasang puntable marmot
 pasang sepuluh kaki tiang
 pakai senjata
 pakai2
-
+peralatan
 
 eranikus dirantai invisiibility
 eric's serbuan
@@ -14982,7 +14982,7 @@ mengawal pangeran
 mengawal zen'kiki
 eskhandar's amarah
 eskhandar's garu
-
+terutamanya
 
 espresso debu
 
@@ -15094,7 +15094,7 @@ ettin's mulut
 etymidian keluar boneka
 etymidian penunggang kekebalan
 
-
+Eropa
 pengungsi hilang
 pengungsi acak aksi
 pengungsi reaches dragonblight
@@ -15126,7 +15126,7 @@ acara inisialisasi
 acara success
 acara pengatur waktu penguatan
 
-
+akhirnya
 pernah dengar dari berpikir
 pernah-terbakar obor
 evergrove druid ubah gagak
@@ -15205,14 +15205,14 @@ Peperiksaan
 Peperiksaan persiapan
 examine jade patung
 
-
+contoh
 exarch's sihir
 melebihi milikku harapan
 melebihi hype
 
 Kerja yang cemerlang
 excelsior duduk
-
+kecuali
 exception ke aturan
 luar biasa kesehatan
 luar biasa mana
@@ -16156,7 +16156,7 @@ baja fel stabilizer
 
 felstrom kebangkitan
 felsworn gas topeng
-
+merasa
 feltail kegembiraan
 
 
@@ -16474,7 +16474,7 @@ mengisi kosong jar
 mengisi botol
 mengisi keg
 mengisi marmot lubang
-
+filem
 
 
 filthling pasif
@@ -17474,7 +17474,7 @@ ikuti kami
 ikuti kamu gut
 ikuti2
 
-
+berikut
 following itu
 
 ikutimelalui
@@ -17788,7 +17788,7 @@ frail jiwa
 
 frak's penyembur api
 bingkai
-
+Prancis negara
 panik
 panik fighter
 frantic lompat
@@ -17876,7 +17876,7 @@ membeku air
 membeku angin
 membeku angin
 freezya ledakan
-
+Prancis
 frenetic serbu
 gila serangan
 gila bloodthirst
@@ -17923,7 +17923,7 @@ freya boneka hijau
 freya boneka kuning
 freya panggil peti
 freya's tangkal
-
+Jumat
 friday's lengan dari hukum
 
 kawan
@@ -17938,7 +17938,7 @@ ramah gilda
 ramah gerombolan spectators
 ramah npc bertahan mantra
 ramah nukes
-
+teman-teman
 ketakutan
 
 takuti
@@ -18445,7 +18445,7 @@ permainan rencana
 permainan indra
 permainan olahraga
 permainan waktu kartu
-
+permainan
 permainan chair
 gaming papan ketik
 gaming tikus
@@ -18564,7 +18564,7 @@ sarung tangan dari pertempuran perintah
 sarung tangan dari besi menara
 sarung tangan dari laut
 sarung tangan dari unbound pengabdian
-
+memberi
 gavis greyshield kredit
 
 
@@ -18633,8 +18633,8 @@ sungguh seru
 sungguh luar biasa
 Geografi
 geosynchronous dunia spinner
-
-
+Jerman
+Jerman negara
 dapat
 dapat a cengkeram
 dapat hogtied razormane
@@ -18680,7 +18680,7 @@ dapat baik segera
 dapat dengan kali
 dapat wrecked
 dapat milikmu kepala keluar
-
+mendapat
 mendapat
 mendapatkan sekitar dengan shado-pan
 Semakin baik
@@ -18855,7 +18855,7 @@ ikat pinggang dari fajar
 gadis
 gadis2
 gadiskawan
-
+gadis-gadis
 giselda ubah dnd
 
 beri
@@ -19690,7 +19690,7 @@ emas
 emas kesempatan
 
 
-
+pergi
 bagus
 selamat siang
 bagus dan jahat
@@ -19745,7 +19745,7 @@ dapat kamu
 harus pantul
 harus lari
 harus kerja besok
-
+pemerintah
 
 
 ambil
@@ -20084,7 +20084,7 @@ berat
 
 
 heirloom perlengkapan
-
+diadakan
 neraka
 nerakaapi peninsula
 halo
@@ -20102,7 +20102,7 @@ bantuan kami
 bantuan dirimu ke makanan
 tolong2
 tolong3
-
+membantu
 Membantu seperti biasa
 membantu
 
@@ -20175,14 +20175,14 @@ Mendaki
 
 
 dia
-
+dirinya sendiri
 
 
 
 nya
 nya hers
 nya anak
-
+sejarah
 pukul
 pukul terbatas
 pukul peluang
@@ -20266,7 +20266,7 @@ tanduk dari musim dingin
 Filem seram
 kuda
 kuda2
-
+rumah sakit
 Asrama
 
 panas
@@ -20329,7 +20329,7 @@ how's tipu
 bagaimana2
 bagaimana3
 
-
+namun
 lolong dari teror
 howling ledakan
 
@@ -20360,7 +20360,7 @@ cepat2
 sakit
 
 
-
+suami
 
 hymn dari harapan
 
@@ -20844,7 +20844,7 @@ incomparably lebih baik
 tingkatkan
 luar biasa
 
-
+mandiri
 
 Nila
 Di dalam rumah
@@ -20884,14 +20884,14 @@ instance
 instan
 instan lempar
 Terus jadi klasik
-
-
+sebagai gantinya
+asuransi
 kecerdasan
 
 intentional pemberi makan
 Interaksi
 interest kecepatan
-
+menarik
 menarik hal
 
 
@@ -20954,7 +20954,7 @@ adalah ini nyata
 adalah ini kanan
 adalah ini berwaktu
 adalah ini milikmu utama
-
+pulau
 pulau dari penaklukan
 pulau dari raksasa
 pulau dari guntur
@@ -21019,7 +21019,7 @@ nya tie
 nya sebuah tingkatkan
 nya tidak sebuah tingkatkan
 nya tidak roket sains
-
+itu sendiri
 
 
 
@@ -21113,7 +21113,7 @@ jaga milikmu kepala atas
 
 tong hancurkan
 
-
+menyimpan
 kept mereka keren
 kunci
 kunci level
@@ -21133,7 +21133,7 @@ ditendang
 tendang dari grup
 tendang dari gilda
 tendang dari serbuan
-
+anak
 kidney tembakan
 kids these hari
 bunuh
@@ -21176,7 +21176,7 @@ kiting
 kiting Teknik
 
 
-
+tahu
 pisau
 ksatria
 ketuk itu mati
@@ -21190,7 +21190,7 @@ tahu2
 
 pengetahuan
 dikenal
-
+tahu banyak
 korea negara
 
 
@@ -21327,7 +21327,7 @@ biar aku tarik
 biar tidur anjing bohong
 biar itu lempar pergi
 biar tank tarik
-
+ayo
 let's setuju ke disagree
 
 let's lakukan itu
@@ -21350,7 +21350,7 @@ Jom dapatkan
 ayo dapat ini roti
 ayo pergi
 Jom sekali lagi
-
+surat
 tahap
 level batas
 level atas
@@ -21358,7 +21358,7 @@ naik level a profesi
 
 cari grup
 cari anggota
-
+perpustakaan
 library buku
 
 bohong
@@ -21392,7 +21392,7 @@ suka comparing
 suka untuk example
 Macam saya cakap
 
-
+kemungkinan
 
 
 
@@ -21413,7 +21413,7 @@ dengar ke strategi
 Dengar sini
 listening ke musik
 
-
+benar-benar
 
 kecil
 kecil pelacur
@@ -21426,9 +21426,9 @@ hidup musik
 hidup dengan itu
 tinggal2
 tinggal3
-
+tinggal
 lived naik ke hype
-
+kehidupan
 hidup
 hidup bom
 hidup di fantasy
@@ -21491,7 +21491,7 @@ lihat di terang sisi
 Awas
 lihat lain jalan
 lihat2
-
+melihat
 mencari
 mencari untuk a gilda
 Mencari kumpulan
@@ -21539,7 +21539,7 @@ cinta itu
 cinta itu
 Sukakan game ini
 cinta2
-
+dicintai
 indah
 
 mencintai ini
@@ -21656,12 +21656,12 @@ marginally lebih baik
 tanda
 tanda dari liar
 marked untuk kematian
-
+pasar
 pasar harga
 penanda sasaran
 marksmanship pemburu
 
-
+menikah
 
 
 topeng
@@ -21678,7 +21678,7 @@ tuan dari ghouls
 
 penguasaan
 penguasaan stat
-
+pertandingan
 
 
 mathematically lebih baik
@@ -21736,7 +21736,7 @@ biasa aja
 jarak dekat
 jarak dekat dps
 anggota
-
+anggota
 
 perbaiki peliharaan
 mental kerusakan
@@ -21753,7 +21753,7 @@ pesan
 pesan received
 
 messy lari
-
+bertemu
 
 meta berubah
 Pilihan meta
@@ -21827,7 +21827,7 @@ lewat
 lewat kesempatan
 lewat ini permainan
 
-
+hilang
 missing hutan untuk trees
 misi accomplished
 misi briefing
@@ -21861,7 +21861,7 @@ modern dekati
 mogu rune
 
 molten inti
-
+ibu
 saat
 Detik kesenyapan
 saat dari tahun
@@ -21877,7 +21877,7 @@ biksu kelas
 monyet
 
 bulan
-
+bulan
 
 Mood
 bulan
@@ -22024,7 +22024,7 @@ Berdekatan
 hampir
 hampir lupa
 hampir spat saya minuman
-
+perlu
 
 kalung
 
@@ -22229,7 +22229,7 @@ simpul terbatas
 simpul datang
 
 
-
+tidak ada
 
 
 pemula
@@ -22384,7 +22384,7 @@ mati-tangan
 ofensif
 tawaran
 tangan kiri
-
+kantor
 perwira
 perwira obrolan
 perwira drama
@@ -22537,7 +22537,7 @@ buka dunia
 buka dunia pvp
 buka milikmu mata
 buka2
-
+membuka
 pembukaan a portal
 
 operation selesai
@@ -22567,7 +22567,7 @@ Susun
 
 Asli
 lain
-
+jika tidak
 
 
 Aduh
@@ -22615,7 +22615,7 @@ Dah lupakan
 selesai milikku mati tubuh
 selesai atas
 Di sana
-
+secara keseluruhan
 ataslempar
 atasdatang
 ataspenyembuhan
@@ -22634,7 +22634,7 @@ overwhelmed perasaan
 overwhelming kekuatan
 
 burung hantu
-
+sendiri
 own kamu kesalahan
 
 kawanan dari wolves
@@ -22642,7 +22642,7 @@ packet kehilangan
 padding catatan
 
 halaman
-
+dibayar
 paid layanan
 sakit
 sakit suppression
@@ -22745,9 +22745,9 @@ sempurna
 Masa yang tepat
 perfectly dapat dimainkan
 
-
-
-
+kinerja
+barangkali
+periode
 
 
 abadi keahlian masalah
@@ -22814,7 +22814,7 @@ piss mati
 
 tempat
 
-
+tempat-tempat
 wabah lintah
 wabah serangan
 rencana
@@ -22884,14 +22884,14 @@ titik dari tidak kembali
 racun
 Diracun
 
-
+polisi
 Sopan
 political regu
-
+politik
 
 poli
 
-
+miskin
 pakai haus darah
 letus cds
 pakai jeda
@@ -22903,7 +22903,7 @@ letus quiz
 pakai
 popping di tarik
 
-
+populer
 populasi adalah mati
 populasi adalah tinggi
 populasi adalah rendah
@@ -22917,7 +22917,7 @@ portals adalah naik
 
 
 posisi
-
+positif
 mungkin
 
 tiang
@@ -22943,7 +22943,7 @@ kekuatan paku
 kekuatan serangan
 kekuatan pergi keluar
 kekuatan2
-
+kuat
 kuasatembakan
 
 praktis lebih baik
@@ -22977,18 +22977,18 @@ siapkan untuk terburuk
 
 
 kehadiran dari pikiran
+sekarang
 
-
-
+presiden
 tekan
 Tekan F
 tekan keuntungan
 tekan tombol
 pretend kamu didnt lihat itu
-
+cukup
 cantik buruk
 cantik bagus
-
+sebelum ini
 mangsa
 harga
 kebanggaan
@@ -23019,13 +23019,13 @@ mungkin2
 masalah
 
 proceed dengan caution
-
+proses
 
 Suka bertangguh
 
 Sesi yang produktif
 profesi
-
+profesor
 kemajuan
 kemajuan tidak perfection
 kemajuan
@@ -23033,7 +23033,7 @@ kemajuan bunuh
 perkembangan raiding
 kemajuan lari
 kemajuan tim
-
+proyek
 janji
 
 
@@ -23140,7 +23140,7 @@ cepat2
 tenang
 berhenti permainan
 berhenti permainan untuk sekarang
-
+cukup sekali
 cukup keras
 
 
@@ -23189,7 +23189,7 @@ Berkumpul pada saya
 
 rallying seruan
 domba jantan usage tinggi
-
+berlari
 acak medan perang
 acak tanya
 jangkauan
@@ -23206,7 +23206,7 @@ rare tunggangan
 
 tikus
 rated medan perang
-
+agak
 rather tidak
 
 rasio
@@ -23244,7 +23244,7 @@ sungguh2
 sungguh3
 alam
 kerajaan pangkat
-
+sebab
 Munasabah
 kelahiran kembali
 
@@ -23253,7 +23253,7 @@ rebuilding serikat
 
 terima
 terima2
-
+diterima
 
 Baru-baru ini
 
@@ -23348,7 +23348,7 @@ repairs sini
 laporkan
 lapor dia
 lapor kertas
-
+dilaporkan
 repositioning bos
 reputasi
 
@@ -23359,7 +23359,7 @@ rerolled ke
 hidupkan
 Res saya
 hidupkan aku tolong
-
+penelitian
 
 cadangan tempat
 atur ulang
@@ -23381,7 +23381,7 @@ tekad conflict
 
 hormat
 
-
+bertanggung jawab
 
 istirahat
 
@@ -23412,7 +23412,7 @@ Pemain yang kembali
 balas dendam
 
 revered dengan
-
+ulasan
 reviewing itu hapus
 
 
@@ -23545,8 +23545,8 @@ berlari
 
 bergegas giok angin
 bergegas ke maks level
-
-
+Rusia negara
+Rusia
 berkarat hari ini
 s tingkat
 
@@ -23568,7 +23568,7 @@ safety di numbers
 bilang
 
 
-
+penjualan
 garam
 asin
 asin pemain
@@ -23600,7 +23600,7 @@ lumpuhkan itu
 
 
 Memuaskan
-
+Sabtu
 buas pertahanan
 buas aum
 simpan
@@ -23704,7 +23704,7 @@ lihat kamu segera
 lihat kamu besok
 lihat2
 benih
-
+melihat itu
 seeing besar gambar
 Nampaknya
 terlihat
@@ -23741,9 +23741,9 @@ sensitive topik
 dikirim
 kirim ke bayangan kerajaan
 Sekuel
-
+seri
 serius
-
+serius
 ular sengat
 
 pelayan
@@ -23765,7 +23765,7 @@ tujuh
 
 tujuh puluh
 tujuh puluh lima persen
-
+beberapa
 
 
 sha dari amarah
@@ -23790,7 +23790,7 @@ bayanganbentuk
 bayanganamarah
 Shadowmoon lembah
 langkah bayangan
-
+akan harus
 Jom kita mula
 
 dukun
@@ -23798,7 +23798,7 @@ dukun kelas
 
 
 
-
+bagikan
 share ini
 hiu
 
@@ -23858,8 +23858,8 @@ teriak
 tunjukkan
 tunjukkan atas di waktu
 tunjukkan2
-
-
+menunjukkan itu
+menunjukkan
 
 shrine dari tujuh bintang
 shrine dari dua moons
@@ -23908,11 +23908,11 @@ sim hasil
 sim dirimu
 
 
+mirip
 
 
 
-
-
+sederhana
 
 sejak
 sejak Klasik
@@ -23931,9 +23931,9 @@ saudari3
 duduk
 duduk turun
 
-
+duduk
 sitting keluar
-
+situasi
 Bangkit tubi
 enam
 
@@ -24079,7 +24079,7 @@ lembut penghitung
 surya sinar
 surya energi
 Sistem suria
-
+terjual
 Habis dijual
 prajurit
 padat
@@ -24140,7 +24140,7 @@ source tolong
 selatan
 selatan sisi
 
-
+ruang
 
 spam obrolan
 
@@ -24174,7 +24174,7 @@ mantra kecepatan
 mantra kekuatan
 mantra pantulan
 mantra
-
+menghabiskan
 
 laba-laba
 Bocorkan rahsia
@@ -24238,7 +24238,7 @@ berdiri di penanda
 berdiri di rune
 berdiri di x
 
-
+berdiri
 
 bintang
 bintang tanda
@@ -24374,7 +24374,7 @@ aliran
 
 
 streaming layanan
-
+jalan
 kekuatan
 kekuatan di numbers
 
@@ -24397,7 +24397,7 @@ lebih kuat bersama
 
 Degil
 macet di lalu lintas
-
+pelajar
 study grup
 
 studying semua malam
@@ -24409,7 +24409,7 @@ pingsan
 bodoh
 bodoh fucker
 bodoh2
-
+gaya
 
 sub waktu
 subjek
@@ -24425,8 +24425,8 @@ Pengganti pemain
 kelicikan bandit
 
 
-
-
+kejayaan
+seperti itu
 such sebagai
 Begitulah kehidupan
 
@@ -24458,7 +24458,7 @@ pemanggilan
 pemanggilan pemain
 pemanggilan batu
 matahari
-
+Minggu
 belah baju besi
 sunk biaya
 
@@ -24530,7 +24530,7 @@ pedang dan perisai
 sistem
 
 jubah
-
+meja
 
 
 
@@ -24637,7 +24637,7 @@ taksi
 jujur
 teh
 ajar
-
+guru
 
 tim
 tim comp
@@ -24659,7 +24659,7 @@ beritahu
 beritahu saya
 beri tahu aku tentang itu
 beritahu2
-
+memberi tahu
 
 suhu
 suhu menjatuhkan
@@ -24698,7 +24698,7 @@ Larian percubaan
 testing Teori
 Sembang teks
 teks pesan
-
+daripada
 terima kasih
 terima kasih
 terima kasih kamu untuk bermain
@@ -24873,7 +24873,7 @@ terburuk adalah selesai
 mereka
 
 mereka
-
+diri mereka
 lalu
 lalu2
 theoretically lebih baik
@@ -24893,8 +24893,8 @@ sana kehendak jadi
 sana ya pergi
 sana kamu pergi
 sana2
-
-
+oleh karena itu
+ini semua
 
 mereka
 mereka adalah
@@ -24985,7 +24985,7 @@ ini jalan
 ini minggu
 Hujung minggu ini
 ini kehendak kerja
-
+itu semua
 those adalah hari
 meski
 pikiran
@@ -25028,7 +25028,7 @@ gunturgertak
 
 gunturbadai
 
-
+dengan demikian
 
 tied rekam
 tingkat potong
@@ -25068,7 +25068,7 @@ lelah sebagai neraka
 capek2
 
 titan runebatu
-
+judul
 
 Ringkasnya
 
@@ -25149,7 +25149,7 @@ juga banyak
 terlalu banyak
 juga banyak ancaman
 juga lembut untuk ini permainan
-
+mengambil
 Lama betul
 
 gigi
@@ -25196,7 +25196,7 @@ menuju
 menuju2
 menara
 menara2
-
+kota
 
 toksik
 beracun obrolan
@@ -25236,7 +25236,7 @@ sampah mob
 sampah pemain
 sampah bicara
 sampah tingkat
-
+perjalanan
 travel bentuk
 harta
 
@@ -25269,7 +25269,7 @@ troll
 benar
 benar dan salah
 benar2
-
+sungguh
 Kad truf
 percaya
 Percayalah pada saya
@@ -25304,7 +25304,7 @@ giliran itu atas
 giliran kiri
 giliran kanan
 giliran bos
-
+berbalik
 berputar bawah grafis
 Titik perubahan
 
@@ -25416,7 +25416,7 @@ unironically buruk
 united kami berdiri
 
 unleashed amarah
-
+kecuali jika
 
 
 Malang
@@ -25433,7 +25433,7 @@ Tidak munasabah
 labil derita
 labil koneksi
 Tak dapat dihalang
-
+sehingga
 Sampai jumpa lagi
 
 naik
@@ -25487,7 +25487,7 @@ tak berguna anggota
 memakai jeda
 memakai ramuan
 memakai pra ramuan
-
+biasanya
 utgarde simpan
 total kegagalan
 total bodoh
@@ -25519,7 +25519,7 @@ penjual2
 
 
 ayat
-
+versi
 sangat
 sangat rewarding
 sangat segera
@@ -25607,9 +25607,9 @@ mahu
 mau makanan
 mau2
 mau3
+ingin
 
-
-
+mau
 perang
 perang dan damai
 
@@ -25764,7 +25764,7 @@ senjata2
 senjata dingin
 senjata bebas
 senjata panas
-
+memakai
 Kehausan
 cuaca
 pernikahan
@@ -25776,7 +25776,7 @@ minggu2
 
 weekly bos
 weekly misi
-
+minggu
 berat
 
 
@@ -26001,7 +26001,7 @@ sehat meme
 
 
 sundal
-
+milik siapa
 kenapa
 kenapa adalah i masih terjaga
 kenapa adalah kamu sini
@@ -26013,8 +26013,8 @@ kenapa tidak
 kenapa tidak coba
 kenapa di bumi
 kenapa2
-
-
+lebar
+istri
 
 
 Haiwan liar
@@ -26081,7 +26081,7 @@ dengan kamu
 dengan kamu semua jalan
 dengan2
 dengan3
-
+dalam
 tanpa
 Saksi
 penyihir
@@ -26090,7 +26090,7 @@ bangun atas awal
 bangun atas terlambat
 serigala
 perempuan
-
+menang
 tidak akan
 tidak akan terjadi lagi
 
@@ -26148,7 +26148,7 @@ akan punya
 akan tidak
 akan kamu suka
 akan kamu pikiran
-
+tidak akan mau
 luka
 
 wow tanda
@@ -26162,13 +26162,13 @@ murka
 
 tulis
 
-
-
+menulis
+tertulis
 salah
 salah posisi
 salah terjemahan
 salah2
-
+menulis surat
 wrote salah benda
 beli
 apa benda
@@ -26397,7 +26397,7 @@ kami
 bukan
 tak bisa
 tidak akan
-
+pak
 
 
 enggak
@@ -26413,7 +26413,7 @@ entah
 agak
 semacam
 
-
+lagi
 setiaptubuh
 
 
@@ -26428,16 +26428,16 @@ setiaptubuh
 
 nyonya
 
-
+tutup
 bekas
 pernah
-
-
-
+jauh
+banyak
+publik
 wanita
 kasus
 termasuk
-
+lelaki
 
 perkhidmatan
 menggunakan
@@ -26446,37 +26446,37 @@ kursus
 paling sedikit
 bermaksud
 berita
-
+mampu
 yang lain
 sosial
 fakta
 tunggal
-
-
-
+lain
+masalah
+sedikit
 masa lalu
-
-
+karena
+masa depan
 sama ada
 lebih lanjut
-
+utama
 seni
 tersedia
 mantan
 anak-anak
 senarai
 saat ini
-
-
+mendengar
+belajar
 diri
 pelajar
 perkataan
 papan
 kos
-
-
+nampaknya
+masalah utama
 poin
-
+hasil
 istilah
 tarikh
 laman
@@ -26487,21 +26487,21 @@ terjadi
 pribadi
 keselamatan
 pasangan
+terjadi
 
-
-
-
+pribadi
+masalah-masalah
 hak
-
+rasa
 pemandangan
 desain
 
 minat
 lebih lama
 layak
-
-
-
+daerah
+menjadi
+buku-buku
 menyediakan
 soalan
 hubungan
@@ -26511,61 +26511,61 @@ rasmi
 tingkat
 
 gambar
-
-
+kelompok
+atas
 berbagai
 memimpin
 lebih rendah
 kualiti
 terlibat
 bahasa
-
+tuan
 terkait
 ketentuan
 lahir
 memutuskan
 dianggap
-
-
+saat ini
+acara
 asing
 ras
-
-
+tampak
+hanya
 
 mula
 sosok
-
-
+yang itu
+bagian
 peraturan
 
-
+menuju
 cara
 dicipta
 mengikuti
 profesional
 dikeluarkan
 risiko
-
+bola
 kad
-
+kasus
 nota
 persen
-
+baru-baru ini
 lurus
 melawat
 dibenarkan
 peminat
 pertumbuhan
-
+termasuk
 maklum balas
 spesifik
 
 terbatas
 diperlukan
 dihabiskan
-
+melalui
 menonton
-
+tambahan
 perbezaan
 rancangan
 tekanan
@@ -26576,14 +26576,14 @@ terkemuka
 
 khas
 wilayah
-
+bagian dari
 jenis
 di seluruh
 tur
 di luar
 kondisi
 pasukan
-
+angka
 signifikan
 favorit
 level
@@ -26592,16 +26592,16 @@ foto
 disiarkan
 
 bunyinya
-
+pasukan
 mengumumkan
-
+bertanya
 koleksi
 meneruskan
 biayanya
 direka
 dijangka
-
-
+terjadi lagi
+mencakup
 terutamanya
 cocok
 umumnya
@@ -26618,8 +26618,8 @@ biasa
 
 pekerja
 ciri
-
-
+tumbuh
+gambar
 majoriti
 maksudnya
 pembukaan
@@ -26638,64 +26638,64 @@ bayangkan
 dampak
 kekurangan
 terkini
-
+beberapa kali
 lebih tua
 lulus
 foto-foto
 aktiviti
 pertandingan
 langsung
-
+megah
 meningkat
 nasib
-
+nama-nama
 
 sepatutnya
-
+ditangkap
 secara langsung
 memandu
-
-
+lebih besar
+terbesar
 mesin
 perasan
 perancangan
 ditunjukkan
 dasar
-
+kereta
 kesan
-
-
+sepenuhnya
+sangat tinggi
 memegang
 laki-laki
 realiti
-
+tempat
 watak
 banyak sekali
-
-
+harga
+tujuan utama
 menunjukkan
-
+menggunakan
 komen
 
-
+misi
 
 aplikasi
-
-
-
+klaim
+kondisi
+panas
 tertinggi
 terletak
 ditawarkan
 menaruh
 
-
+bintang
 berjalan
 pertukaran
 menemukan
 ditempatkan
 perlindungan
-
-
+mencapai
+naik
 diraja
 ditandatangani
 
@@ -27323,7 +27323,7 @@ menderita
 
 jalan setapak
 
-
+negara bagian
 negara bagian
 nasional
 bersatu
@@ -27331,7 +27331,7 @@ pengadilan
 universitas
 internasional
 pengembangan
-
+perkhidmatan
 
 
 politik
@@ -27344,18 +27344,18 @@ militer
 kabupaten
 industri
 isu
-
+perusahaan
 lebih tinggi
 kebijakan
 masyarakat
 ditambahkan
 medis
-
+tagihan
 produksi
 negara-negara
 
 manajemen
-
+pusat
 
 properti
 ekonomi
@@ -27364,14 +27364,14 @@ teknologi
 situs web
 dewan
 keuangan
-
+serikat
 karier
 diterbitkan
-
-
+sistem
+sekolah
 distrik
 menteri
-
+produk
 budaya
 abad
 jaringan
@@ -27386,21 +27386,21 @@ populasi
 
 stasiun
 pengobatan
-
+barat
 kampanye
 dijelaskan
 lowongan
 studi
 konstruksi
 pendapatan
-
-
+pernyataan
+pusat kota
 dikembangkan
 sekretaris
-
+cerita
 tahunan
 kontrak
-
+keluarga
 administrasi
 kanker
 sipil
@@ -27408,16 +27408,16 @@ stok
 komersial
 operasi
 organisasi
-
+analisis
 komisi
-
-
-
+pernikahan
+pasien
+ditubuhkan
 program
-
+catatan resmi
 laporan
-
-
+terkait
+hukum
 partai
 tanaman
 perjanjian
@@ -27425,7 +27425,7 @@ bangsa
 tarif
 agensi
 sel
-
+pantai
 narkoba
 eksekutif
 aula
@@ -27436,9 +27436,9 @@ operasional
 diproduksi
 lamaran
 wawancara
-
-
-
+pembunuhan
+utara
+sebelum
 religius
 spesies
 pidato
