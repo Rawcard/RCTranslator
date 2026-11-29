@@ -32686,4 +32686,484 @@ mga burger
 mabulunan
 kolesterol
 klasi
+mga click
+
+kondenahin
+komprontasyon
+
+tagapag-ambag
+marangya
+mga dinosauro
+pagkatanggal
+mga domain
+grupo ng musikero
+
+may depekto
+pinanday
+mga heneral
+mga genre
+mga kambing
+grasa
+mga Griyego
+
+pasilyo ng bahay
+kalangitan
+mga helikopter
+homosekswal
+haydroliko
+
+walang kakayahan
+nagpapamaga
+
+mga instituto
+
+
+dyip
+buhol
+
+
+lektor
+mga marker
+maliit na bersyon
+mga monghe
+
+mga bibig
+pumapatay
+nasyonalidad
+mga katutubo
+pang-hanapbuhay
+
+
+
+
+
+pilosopo
+kinunan ng larawan
+mga hukay
+
+plantasyon
+sa kasalukuyan
+mga gamit sa entablado
+prosa
+prostitusyon
+
+radyoaktibo
+
+labaha
+pagkaunawa
+pagkakasundo
+
+nagpapanumbalik
+muling nagkita
+umuuga
+mga maharlika
+
+mga sakripisyo
+pag-scan
+tumili
+humuhubog
+islogan
+
+
+
+
+mga strain
+magsikap
+salaming pang-araw
+tukso
+kilig
+baldosa
+
+
+mga tagasanay
+mga salin
+nagtitiwala
+mga pagong
+walang armas
+
+hindi tapos
+hindi malusog
+labag sa batas
+hindi sikat
+naglaho
+pandiwa
+pabagu-bago
+
+
+
+akreditado
+akusahan
+
+
+analohiya
+nagsusuri
+
+mga kasangkapan sa bahay
+ipinagbawal
+
+
+guya
+patong
+mga komentarista
+konsolidasyon
+
+mga hatol
+kumboy
+
+kosmetiko
+
+idinedeklara
+mga pagkatalo
+
+
+mga inapo
+
+
+direktiba
+disbentaha
+
+binigyang-diin
+
+pinupuno
+
+nakasisiyang
+
+kadakilaan
+inihaw sa grill
+gumagabay
+mga hacker
+mapanganib
+kada oras
+
+mga impresyon
+
+induksyon
+
+iginigiit
+kawalang-tatag
+nag-i-install
+nag-iimbita
+
+pangwika
+mga tagapakinig
+
+
+mahistrado
+marhinal
+panlalaki
+milyahe
+
+munisipalidad
+mga kabute
+mga neuron
+mga sustansya
+obserbatoryo
+mga bukana
+tagalakad
+
+nagpo-pose
+
+naka-program
+mga projection
+propesiya
+buong pagmamalaki
+
+rekorder
+
+pagpapahinga
+kahawig ng
+kagalang-galang
+
+mas mayaman
+regular
+kinukuskos
+naglayag
+mga script
+kalubhaan
+kahina-hinala
+isinasara
+mga sketch
+
+
+bumabagal
+kusang-loob na
+pinagbidahan
+nakatalaga
+
+kalan
+mga isinumite
+
+teorema
+mga tile
+
+
+mga tratado
+tribuno
+sumasailalim
+hindi inaasahan
+paitaas
+
+
+ligaw na ligaw
+paliku-liko
+
+naipon
+
+alpabeto
+mga anunsyo
+magtalaga
+
+
+
+
+bisekswal
+bulebar
+pulseras
+kapsula
+
+kronika
+kanela
+maintindihan
+
+kompederado
+kontaminado
+kontaminasyon
+
+pagharap
+katapat
+kredo
+malutong
+
+pamutol
+delegado
+ipakalat
+pandiyeta
+mga dibidendo
+emisyon
+nagtatasa
+pinatalsik
+palikpik
+pinagmulta
+natitiklop
+
+
+mga bakla
+
+mga butil
+graba
+gupit
+may buhok
+
+kabundukan
+mga kasaysayan
+pinarangalan
+mga yakap
+pagsusumikap
+walang ginagawa
+sakdal
+nakakainsulto
+iregular
+makatas
+dyamper
+mga mahistrado
+tumutulo
+
+mga mamalya
+mano-mano
+walang kabuluhan
+milenyo
+
+mga module
+madaling magtampo
+mga karayom
+nagkasala
+orakulo
+pagsasapawan
+mga parokyano
+
+
+palayok na gawa
+
+
+wala sa panahon
+saykayatrista
+kuwarts
+tumitigil
+paninirahan
+mga resolusyon
+
+pinakamayaman
+atungal
+
+
+lumubog na
+mga manggas
+manunulat ng kanta
+mga espiya
+mantsa
+
+naiwan
+mga kahabaan
+naka-istilo
+tinikman
+tekniko
+mga templo
+pang-tubig
+
+mga kayamanan
+trinsera
+
+
+bisa
+mga variant
+koponan ng unibersidad
+pagpapatunay
+mga panata
+binati
+
+
+mga pang-aabuso
+mga pagbili
+katuwang
+
+
+umaakit
+mga pagbabawal
+nakikipaglaban
+mga kuwintas
+
+
+binully
+
+mga paru-paro
+mga kuweba
+tisa
+roller coaster
+nababalutan
+distrito ng halalan
+kontingente
+mga pagwawasto
+
+konsehal
+mga siklista
+pinagkaitan
+
+mga disiplina
+panganay
+bigyang-diin
+
+eksodo
+mga pagsabog
+
+
+inaalam
+
+
+pangisdaan
+mga flyer
+manlalaro ng putbol
+mga yabag
+panggugubat
+
+
+walang magawa
+hemispero
+itinatago
+nakatira
+
+isinasama
+itinurok
+nakaseguro
+
+mga pagitan
+nakakaintriga
+
+irigasyon
+
+panghuli
+mga kalayaan
+
+manipulahin
+kalagitnaan
+mga menor de edad
+mamasa-masa
+monarka
+mga monumento
+mga sangla
+mustasa
+negatibo
+kapitbahay
+mga pagtutol
+
+plake
+patula
+mangaral
+pangangaral
+mga prinsipe
+
+kadalisayan
+realismo
+mga resibo
+kunin muli
+pag-iiskedyul
+panalok
+
+naghihiwalay
+pananahi
+
+lulod
+mga pamamaril
+pinasimple
+
+
+
+
+iskwadron
+ardilya
+mga sticker
+
+
+
+pagkuha ng kontrol
+tinapik
+mga hinlalaki
+
+katangian
+taksil
+
+mga katotohanan
+maliitin
+
+
+
+tumitimbang
+
+arkeolohiko
+
+kumakalabog
+naliligo
+
+
+pinakuluan
+pagbubuklod
+
+mga lahi
+kardiyobaskular
+
+mga kumpol
+pangkomunidad
+mga papuri
+konsorsiyum
+mga controller
+kinokopya
+kuryer
+sumayaw
+nagdedebate
+
+depekto
+
+
+malunod
+
+
 ]==])

@@ -32686,4 +32686,484 @@ keterangan foto
 tersedak
 kolesterol
 berkelas
+
+disembunyikan
+mengutuk
+konfrontasi
+
+kontributor
+
+
+pemecatan
+domain
+ansambel
+layak dilakukan
+
+ditempa
+para jenderal
+
+
+gemuk pelumas
+orang Yunani
+
+lorong rumah
+
+
+homoseksual
+hidrolik
+dorongan hati
+
+memicu peradangan
+
+
+mengintegrasikan
+
+jip
+
+
+
+dosen
+
+miniatur
+
+semboyan
+
+
+
+penduduk asli
+okupasional
+awal mula
+
+
+penganiayaan
+
+filsuf
+difoto
+
+piksel
+
+
+
+prosa
+prostitusi
+
+radioaktif
+berdering
+pisau cukur
+
+rekonsiliasi
+
+
+bersatu kembali
+bergoyang
+keluarga kerajaan
+permadani
+
+pemindaian
+menjerit
+
+
+
+
+
+mengemudikan
+galur
+berusaha keras
+kacamata hitam
+godaan
+
+ubin
+
+menderek
+
+
+memercayai
+
+tidak bersenjata
+usaha besar
+belum selesai
+tidak sehat
+melanggar hukum
+tidak populer
+
+kata kerja
+mudah menguap
+secara sukarela
+
+
+terakreditasi
+
+
+
+analogi
+menganalisis
+
+peralatan rumah tangga
+
+
+ketel uap
+anak sapi
+pelapisan
+komentator
+konsolidasi
+kelanjutan
+
+konvoi
+gabus
+kosmetik
+kubik
+
+kekalahan
+
+
+
+
+intisari
+
+
+ke bawah
+menekankan
+direkayasa
+
+gesekan
+memuaskan hati
+
+kebesaran
+
+membimbing
+peretas
+
+per jam
+mengilustrasikan
+
+secara tidak langsung
+induksi
+inframerah
+
+ketidakstabilan
+
+
+batasan
+linguistik
+pendengar
+
+
+
+
+maskulin
+tonggak sejarah
+
+
+
+neuron
+
+observatorium
+bukaan
+pejalan kaki
+polong
+
+sebaiknya
+diprogram
+
+nubuat
+dengan bangga
+pembangunan kembali
+perekam
+berulang
+relaksasi
+mirip
+
+penuh hormat
+lebih kaya
+
+
+
+
+tingkat keparahan
+teduh
+
+
+kendur
+licin
+melambat
+spontan
+
+
+stiker
+kompor
+kiriman
+templat
+teorema
+genteng
+
+
+traktat
+tribun
+
+secara tak terduga
+ke arah atas
+panorama
+
+secara liar
+berliku
+
+terakumulasi
+serupa
+alfabet
+
+
+garis dasar
+
+waspadalah
+
+biseksual
+bulevar
+gelang
+kapsul
+tawanan
+kronik
+kayu manis
+memahami sepenuhnya
+
+konfederasi
+terkontaminasi
+kontaminasi
+
+
+padanan
+kredo
+renyah
+kerak
+pemotong
+
+mengerahkan
+diet
+
+
+
+diusir
+sirip
+didenda
+lipat
+fungsionalitas
+gama
+kaum gay
+genom
+
+kerikil
+potongan rambut
+berambut
+
+dataran tinggi
+sejarah
+
+pelukan
+kesibukan
+menganggur
+dakwaan
+menghina
+tidak teratur
+berair
+baju hangat
+hakim agung
+
+anggota badan
+mamalia
+secara manual
+tidak berarti
+milenium
+
+
+murung
+
+pelaku pelanggaran
+orakel
+tumpang tindih
+
+mengintip
+
+tembikar
+padang rumput
+
+prematur
+psikiater
+kuarsa
+
+residensi
+resolusi
+responsif
+terkaya
+raungan
+
+
+
+
+penulis lagu
+
+noda
+stimulasi
+terdampar
+bentangan
+bergaya
+mencicipi
+teknisi
+candi
+
+transkrip
+harta karun
+
+celana panjang
+enggan
+validitas
+
+tim universitas
+verifikasi
+
+dikocok
+
+
+penyalahgunaan
+
+ajudan
+
+
+menarik perhatian
+
+
+manik-manik
+
+pita lebar
+dirundung
+bemper
+
+
+kapur tulis
+roller coaster
+dilapisi
+daerah pemilihan
+kontingen
+
+menelan biaya
+anggota dewan
+pesepeda
+
+
+disiplin ilmu
+
+menekankan pentingnya
+keseluruhan
+eksodus
+
+
+
+mencari tahu
+
+
+perikanan
+selebaran
+pemain sepak bola
+langkah kaki
+kehutanan
+
+suram
+tak berdaya
+belahan bumi
+
+ditampung
+ketidaknyamanan
+
+disuntikkan
+diasuransikan
+
+interval
+menarik minat
+invasif
+irigasi
+
+
+
+lipstik
+memanipulasi
+tengah jalan
+anak di bawah umur
+lembap
+
+monumen
+hipotek
+
+secara negatif
+
+keberatan
+
+plakat
+puitis
+berkhotbah
+khotbah
+para pangeran
+
+kemurnian
+realisme
+kuitansi
+mengambil kembali
+penjadwalan
+sendok
+
+memisahkan
+menjahit
+serpih
+tulang kering
+penembakan
+disederhanakan
+
+
+
+
+skuadron
+tupai
+stiker-stiker
+
+
+
+pengambilalihan
+disadap
+jempol
+
+
+pengkhianat
+
+
+meremehkan
+
+kertas dinding
+
+berbobot
+pecandu
+arkeologis
+
+membanting
+
+
+
+direbus
+
+
+
+kardiovaskular
+
+kluster
+komunal
+
+konsorsium
+pengendali
+menyalin
+kurir
+
+
+
+
+sangat buruk
+
+tenggelam di air
+penabuh drum
+
 ]==])

@@ -32686,4 +32686,484 @@ chú thích
 
 
 
+lượt nhấp
+che giấu
+lên án
+cuộc đối đầu
+
+người đóng góp
+hạng sang
+
+sự sa thải
+tên miền
+
+
+thiếu sót
+rèn
+các tướng
+
+
+dầu mỡ
+người Hy Lạp
+
+
+thiên đàng
+máy bay trực thăng
+người đồng tính
+thủy lực
+xung lực
+không có khả năng
+gây viêm
+
+
+
+
+xe jeep
+nút thắt
+
+
+giảng viên
+
+thu nhỏ
+
+phương châm
+
+giết người
+quốc tịch
+người bản địa
+
+khởi phát
+
+
+sự đàn áp
+
+triết gia
+được chụp ảnh
+
+điểm ảnh
+đồn điền
+
+đồ dùng sân khấu
+văn xuôi
+mại dâm
+
+phóng xạ
+reo
+dao cạo
+sự nhận thức
+hòa giải
+
+
+
+
+
+
+sự hy sinh
+
+
+định hình
+khẩu hiệu
+
+
+
+
+chủng
+phấn đấu
+kính râm
+cám dỗ
+cảm giác hồi hộp
+gạch lát
+
+kéo xe
+
+
+
+
+không vũ trang
+
+dang dở
+không lành mạnh
+
+không được ưa chuộng
+
+động từ
+dễ bay hơi
+
+
+bất bình thường
+
+
+
+
+phép loại suy
+
+
+thiết bị gia dụng
+
+trò bingo
+nồi hơi
+bê
+lớp phủ
+bình luận viên
+
+sự tiếp tục
+bản án
+đoàn xe
+nút bần
+mỹ phẩm
+
+
+
+hàng phòng thủ
+
+con cháu
+máy dò
+
+chỉ thị
+
+
+nhấn mạnh
+
+
+ma sát
+viên mãn
+nhạc funk
+sự vĩ đại
+
+
+tin tặc
+
+hàng giờ
+
+
+
+cảm ứng
+hồng ngoại
+khăng khăng
+
+
+
+
+ngôn ngữ học
+thính giả
+
+cục
+
+bên lề
+nam tính
+cột mốc
+
+
+nấm
+tế bào thần kinh
+chất dinh dưỡng
+đài quan sát
+lỗ hổng
+người đi bộ
+vỏ quả
+
+tốt hơn là
+được lập trình
+
+lời tiên tri
+
+
+máy ghi âm
+định kỳ
+thư giãn
+giống như
+
+
+giàu hơn
+
+
+đi thuyền
+
+mức độ nghiêm trọng
+mờ ám
+
+
+lỏng lẻo
+bóng bẩy
+chậm lại
+tự phát
+
+đóng quân
+nhãn dán
+bếp lò
+
+mẫu biểu
+định lý
+
+
+
+
+quan bảo dân
+
+
+
+quang cảnh
+thời thượng
+
+quanh co
+được hoan nghênh
+tích lũy
+tương tự như
+bảng chữ cái
+thông báo chung
+bổ nhiệm
+đường cơ sở
+
+
+
+song tính
+
+vòng tay
+viên nang
+bị giam cầm
+biên niên sử
+quế
+thấu hiểu
+
+liên minh miền Nam
+bị nhiễm bẩn
+sự ô nhiễm
+
+đối phó
+người tương ứng
+tín điều
+
+vỏ bánh
+máy cắt
+
+
+ăn kiêng
+
+
+đánh giá lại
+
+vây cá
+bị phạt
+
+
+
+người đồng tính nam
+bộ gen
+
+sỏi
+kiểu tóc
+có tóc
+
+cao nguyên
+
+
+cái ôm
+hối hả
+nhàn rỗi
+cáo trạng
+xúc phạm
+không đều
+mọng nước
+
+thẩm phán tối cao
+
+
+động vật có vú
+thủ công
+
+thiên niên kỷ
+
+
+ủ rũ
+
+
+
+chồng chéo
+khách quen
+nhìn trộm
+Lầu Năm Góc
+đồ gốm
+thảo nguyên
+
+
+bác sĩ tâm thần
+thạch anh
+
+
+nghị quyết
+nhạy bén
+giàu nhất
+tiếng gầm
+
+nhà cai trị
+chìm
+
+
+
+vết bẩn
+sự kích thích
+mắc kẹt
+đoạn đường
+
+nếm
+kỹ thuật viên
+
+
+bản ghi
+
+chiến hào
+quần dài
+
+hiệu lực
+
+đội tuyển trường
+
+
+đánh bông
+nhân dân tệ
+
+sự lạm dụng
+thâu tóm
+phụ tá
+
+thích đáng
+
+
+
+hạt cườm
+
+băng thông rộng
+bị bắt nạt
+cản xe
+bươm bướm
+
+phấn viết
+tàu lượn siêu tốc
+được phủ
+khu vực bầu cử
+đội ngũ
+
+
+ủy viên hội đồng
+người đi xe đạp
+bị tước đoạt
+nhà ngoại giao
+các môn học
+con cả
+nhấn mạnh rằng
+
+cuộc di cư
+
+bụi phóng xạ
+
+tìm ra
+
+
+nghề cá
+tờ rơi
+cầu thủ bóng đá
+tiếng bước chân
+lâm nghiệp
+khu ổ chuột
+nghiệt ngã
+bất lực
+bán cầu
+che giấu đi
+được đặt
+sự bất tiện
+kết hợp vào
+được tiêm
+được bảo hiểm
+
+
+
+xâm lấn
+thủy lợi
+
+cuối cùng là
+quyền tự do
+son môi
+
+giữa chừng
+trẻ vị thành niên
+ẩm
+quốc vương
+di tích
+khoản thế chấp
+mù tạt
+tiêu cực
+
+sự phản đối
+hình tượng
+tấm biển
+thơ mộng
+thuyết giảng
+giảng đạo
+
+
+sự tinh khiết
+chủ nghĩa hiện thực
+biên lai
+lấy về
+lên lịch
+cái muỗng
+rượu scotch
+
+may vá
+
+ống quyển
+vụ xả súng
+đơn giản hóa
+
+
+
+
+phi đội
+con sóc
+miếng dán
+sự kỳ thị
+
+bánh taco
+tiếp quản
+
+ngón tay cái
+
+
+kẻ phản bội
+
+
+đánh giá thấp
+
+giấy dán tường
+oát
+nặng
+người nghiện
+
+
+
+tắm
+
+sự phản bội
+luộc
+gắn kết
+giới hạn ràng buộc
+giống loài
+
+
+
+
+
+
+
+sao chép
+người chuyển phát
+
+
+giảm dần
+
+thảm khốc
+hiển thị
+chết chìm
+tay trống
+bền
 ]==])
