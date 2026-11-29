@@ -146,7 +146,7 @@ absolute זבל שחקן
 
 
 absolute אפס
-
+בהחלט לגמרי
 
 absolutely מוהלם
 
@@ -227,7 +227,7 @@ access שליטה console
 לפי
 according ל
 according ל ה guide
-
+חשבון
 
 דיוק
 
@@ -313,7 +313,7 @@ acorn זרוק
 
 acquiring מטרה
 acrid סערה
-
+מעבר
 across transborea השלם
 לפעול
 act עכשיו
@@ -459,7 +459,7 @@ adarrah's נשימה
 הוסף זימון חזותי
 הוסף ל participating percentage
 addicted ל זה משחק
-
+נוסף
 
 תוסף
 תוסף word
@@ -640,7 +640,7 @@ agile צלרוח diamond
 זריזות viii
 
 Icefang Prep Aura
-
+לפני
 agogridon הרוג קרדיט
 agonizing שריון
 agonizing להבות
@@ -955,7 +955,7 @@ alluring perfume תרסיס
 כמעט2
 לבד
 
-
+לאורך
 אלפא
 alpha קרניים
 alpha fade בחוץ
@@ -1019,7 +1019,7 @@ alysrazor קוסמטי ביצה xplosion
 alysrazor אנרגיה מלא
 alysrazor לרוץ loop
 alysrazor התחל לחש
-
+אני
 am אני מת
 amakkar's kidney ירייה
 amakkar's pocket קסם שתייה
@@ -1029,7 +1029,7 @@ amani קרב דב
 amani כוח
 amani מלחמה דב
 amassing חושך
-
+מדהים
 amazing חוסן
 amazing g-קרן
 amazing לשחק
@@ -1319,7 +1319,7 @@ anomaly חזותי
 another אחד
 
 
-
+תשובה
 answer לא correct
 answer לא incorrect
 answer כן correct
@@ -2152,7 +2152,7 @@ asira דרקון כוח asira ל dismount
 שאל mojodishu ל עזוב
 שאל mystic birdhat ל עזוב
 שאל2
-
+שאל
 
 asleep דלוק ה job
 
@@ -2470,7 +2470,7 @@ attacked שחקן
 תוקף דלוק אותי
 תוקף
 attacking שחקנים
-
+ניסיון
 
 
 תשומת לב
@@ -2576,7 +2576,7 @@ aural הלם
 austere קדמוני diamond
 austere צלרוח diamond
 אוסטרליה
-
+סופר ספרים
 auto התקפה
 auto אש
 
@@ -2939,7 +2939,7 @@ banana זרוק
 בננות
 Hate Dummy
 
-
+להקה
 band של להבים
 band של דם
 band של natural אש
@@ -3084,7 +3084,7 @@ barricade פיצוץ
 barrrage של אש
 סחר חליפין
 
-
+בסיס
 base מחנה סימון
 base הסתרה
 base חזותי
@@ -3223,7 +3223,7 @@ battok שינוי
 להיות ה שינוי
 להיות שם ב אחד דקה
 להיות עצמך
-
+חוף
 beach פצצה
 beach פצצה kaboom
 
@@ -3302,14 +3302,14 @@ beast's סימון
 beastcaller זרוק
 
 צייד חיות
-
+לנצח
 beat אחד מת סוס
 beat למטה
 beat שלי רשומה
 
 beating דלוק heb'jin's drum
 beats אותי
-
+יפה
 beautiful chalcedony שרשרת
 
 
@@ -3403,7 +3403,7 @@ belly חסום
 
 
 להשתייך
-
+מתחת
 below מקפיא
 below אפס
 
@@ -5224,10 +5224,10 @@ bowshot פגיעה להבה עדכון
 קופסה של פצצות
 boxed בום בום
 
+ילד
 
 
-
-
+בנים
 טמבל
 bracelet של jade ו coins
 צמידים
@@ -5851,7 +5851,7 @@ buffeting רוחות של susurrus
 בניין מהירות אפקט
 בניין מהירות הפעל
 בילדים
-
+בנה
 bulging תיק של charms
 
 bull הסתערות
@@ -6371,7 +6371,7 @@ calling ה caravan
 calling wildhammer gryphon רוכב
 calling נגב
 אכזריות
-
+שיחות
 calls בשביל aid
 רגוע
 רגוע לפני ה סערה
@@ -6385,7 +6385,7 @@ calls בשביל aid
 calming למטה
 calming song של ה singer
 קלוריות
-
+בא
 came מ nowhere
 camel figurine לחש אפקט
 camel ניפוץ
@@ -6429,7 +6429,7 @@ camouflage retinal שריון
 
 camping ה graveyard
 
-
+יכול
 can לאכול - cranberries
 can לאכול - pie
 can לאכול - stuffing
@@ -6468,7 +6468,7 @@ can אתה רואה it
 can אתה רואה אותי
 can אתה skip תחיה sickness
 can אתה טנק
-
+לא יכול
 can't להיות carried
 can't להיות helped
 can't handle מפסיד
@@ -7090,7 +7090,7 @@ censer של נצחי agony
 גינוי
 censure של agony
 censure של נצחי agony
-
+מרכז
 
 ממורכז
 central להבה הגנה מגן
@@ -7098,8 +7098,8 @@ centrifuge ליבה סביל
 centrifuge ליבה חזותי
 centrifuge מגן
 
-
-
+מסוים
+בהחלט
 certificate של ownership
 certified אשפה
 
@@ -7220,7 +7220,7 @@ champion's נמר opal
 
 אליפות
 
-
+סיכוי
 chance ל שחזר בריאות דלוק פגיעה
 chance ל שחזר מאנה דלוק spellcast
 שינוי
@@ -7526,7 +7526,7 @@ chicken לקפוץ
 
 chicken רשת
 chicken אחר
-
+ראשי
 
 chieftain's טוטם מצב
 chieftan's קרא
@@ -7538,7 +7538,7 @@ chihozen binono חבית הילה
 ילד2
 ילדותי
 
-
+ילדים
 children של deathwing
 children של ה grave
 children's costume הילה
@@ -7604,7 +7604,7 @@ cho's teapot אדון
 
 
 
-
+בחירה
 מקהלה
 choke 'em בחוץ
 חנק
@@ -7630,7 +7630,7 @@ choke 'em בחוץ
 chomp chomp שרשרת
 
 chomp chomp קרדיט - אירוע
-
+לבחור
 choose אחד shado-pan בן לוויה
 choose מחנה type
 
@@ -8251,7 +8251,7 @@ collection השלם
 
 cologne מחזורי הילה
 
-
+צבע
 
 color אותי impressed
 
@@ -8332,7 +8332,7 @@ combustion מחזורי
 לבואאחורה
 לבואאחורה kings
 קומדיה
-
+בא אחד
 שביט
 
 
@@ -8355,7 +8355,7 @@ commandeered תותח אפקט
 commander עמידה מוכן
 commanders' עוצמה
 commanding לצעוק
-
+תגובה
 
 
 
@@ -8379,7 +8379,7 @@ compact harvest reaper ערכה
 בן לוויה
 בן לוויה שיחה לחש
 בן לוויה מחזורי ריפוי
-
+חברה
 להשוות
 
 מצפן
@@ -8412,7 +8412,7 @@ compelling vision חלק 02
 השלם warsong gulch יומי משימה
 השלם warsong gulch משימה
 completed ניסיון
-
+לגמרי
 
 
 
@@ -8421,7 +8421,7 @@ completed ניסיון
 השלמה בדיקה
 השלמה אירוע - הברית
 השלמה אירוע - ההורד
-
+מורכב
 הרכב
 קומפוסטציה
 compound עין
@@ -8636,7 +8636,7 @@ consumed תקווה
 
 consumption אפקט
 consumption מחזורי
-
+קשר
 
 contagion של rot
 container של rats
@@ -9264,12 +9264,12 @@ cosmic ניפוץ חזותי מצב
 cosmic מכה
 costs אחד זרוע ו אחד רגל
 שיעול
-
+יכול היה
 could להיות טוב יותר
 could להיות גרוע יותר
 could לא
 could אתה בבקשה
-
+לא יכל
 couldn't לתת אחד חרא
 couldn't לישון
 council אנרגיה ניקוז
@@ -9302,7 +9302,7 @@ course מפה
 court של עצמות שלב shift
 court של עצמות prep
 בן דוד
-
+כיסוי
 cover ה מרפא
 covered ב watermelon
 covering אתה
@@ -9446,7 +9446,7 @@ crayfish רכיבה הילה
 
 
 crazed זעם
-
+משוגע
 crazy alchemist's קסם שתייה
 
 crazy מאנה התחדשות
@@ -10276,7 +10276,7 @@ cultivate packet של seeds
 cultivated כוח
 גידול
 כוס
-
+כוס
 cup של kafa
 
 תרופה
@@ -10467,7 +10467,7 @@ cyrukh אש ערכה
 
 d'uuurps קוסמטי
 
-
+אבא
 dadanga's ברכה
 
 daedalian כנפיים
@@ -10549,7 +10549,7 @@ dan's eject כולם passengers
 dan's passenger 1 - נטישה
 dan's passenger 2 - נטישה
 dan's steam טנק צורה
-
+ריקוד
 dance של ה deathknight
 dance חבורה animkit
 
@@ -11016,7 +11016,7 @@ deafening צווחה
 deafening song של ה singer
 deafening רעם
 deafening רוחות
-
+עסקה
 deal או לא deal
 deal עם it
 dealing עם משהו
@@ -11317,7 +11317,7 @@ defender's צל spinel
 הגנה ה נקודה
 הגנה ה rift הרוג קרדיט
 defendo ירייה קרן
-
+הגנה
 
 defense גביש
 
@@ -11350,7 +11350,7 @@ defias מגדל iii
 defiled קרקע
 defiling הילה
 
-
+בטוח
 definitely אחרון משחק
 
 deflecting רוחות
@@ -11368,7 +11368,7 @@ deft נמר opal
 
 degenerative נשיכה
 השפלה
-
+תואר
 degreelessness מצב
 מעלות
 
@@ -11840,7 +11840,7 @@ destroying אותם
 
 פרט
 
-
+פרטים
 detained cultist קרדיט
 detaunt מבחן
 זהה
@@ -12012,14 +12012,14 @@ diemetradon יללה
 דיאטה
 
 
-
+שונה
 
 different אנרגיה
 different קבוצה
 different מופע
 
 
-
+קשה
 קושי
 diffuse קסם
 דיפוזיה
@@ -12101,7 +12101,7 @@ dire זאב חזותי
 direbrew מטען
 direbrew's פירוק נשק
 direct נזק
-
+כיוון
 הוראות הגעה
 במאי
 direhorn מטען
@@ -12643,7 +12643,7 @@ doomfire מכה
 doomsday messenger חזותי
 doomwalker מקדש התקפה חזותי
 
-
+דלת
 door קרן
 
 door שבור
@@ -13387,7 +13387,7 @@ eagle's צווחה
 eaglebane צמידים
 אוזן
 אוזן-o-scope
-
+קודם לכן
 מוקדם
 מוקדם adoption הרוג קרדיט
 מוקדם משחק
@@ -13695,7 +13695,7 @@ elder קמע
 elder shu bandage חזותי
 
 elecrticity הילה
-
+בחירות
 electric פיצוץ
 electric מטען
 
@@ -14982,7 +14982,7 @@ escorting ה נסיך
 
 eskhandar's זעם
 
-
+במיוחד
 ספורט אלקטרוני
 espresso אבק
 
@@ -15126,7 +15126,7 @@ evening לחסום
 אירוע success
 אירוע טיימר חיזוק
 
-
+בסופו של דבר
 ever heard של thinking
 ever-בוער torch
 evergrove דרואיד שינוי crow
@@ -15464,7 +15464,7 @@ extinguish אש
 extinguish אש attempt
 extinguish להבות
 מכבה
-
+אקסטרה
 extra action כפתור cover לחש
 extra נזק היחלשות
 extra גדול קסדה sparkle
@@ -15805,7 +15805,7 @@ farming זה בוס
 fastening שרשרת
 מהר יותר
 faster regrowth הטל
-
+שמן
 fat תחת
 fat ארוך-fat
 fat ארוך-flop
@@ -15944,7 +15944,7 @@ feeding ה brood
 feel טוב יותר
 feel ה שרוף
 feel ה flavor
-
+הרגשה
 feeling רע
 feeling טוב יותר
 
@@ -16131,7 +16131,7 @@ feline ברכה
 
 
 
-
+נפל
 fell קללה אפקט
 fell כבוי
 
@@ -16401,7 +16401,7 @@ fifty אחוז
 להילחם ה jade warlord
 להילחם wyrm
 להילחם2
-
+לחימה
 fighting דג
 fighting מרפא rescued הילה
 
@@ -16479,7 +16479,7 @@ filling marmot חור
 
 filthling סביל
 
-
+סופי
 
 final בוס
 
@@ -17308,7 +17308,7 @@ floating vortex אפקט
 flock קרא
 הצפה
 flood ה שיחה
-
+רצפה
 floor הוא lava
 floor מגילה
 
@@ -17474,7 +17474,7 @@ folded רוח ברזל
 עקוב שלך gut
 עקוב2
 עוקב
-
+הבא
 following זה
 עוקב אחרי
 לעקובדרך
@@ -17495,7 +17495,7 @@ fool's קללה
 fool's זהב
 
 
-
+רגל
 כדורגל
 
 foothold מתקפה song
@@ -17838,7 +17838,7 @@ freakin' laser קרן
 משוחרר warsong peon
 משוחרר warsong שמאן
 משוחרר warsong לוחם
-
+חופש
 
 
 פרילנסר
@@ -18445,7 +18445,7 @@ gall's פיצוץ
 משחק sense
 משחק sports
 משחק זמן קלף
-
+משחקים
 
 
 
@@ -18495,7 +18495,7 @@ garrosh שינוי
 garrosh's zeppelin דלוק אש
 חניקה בחוט
 garrote - השתקה
-
+גז
 
 gas פצצה
 gas פצצה enabler
@@ -18680,8 +18680,8 @@ geosynchronous עולם spinner
 קבל עם ה פעמים
 קבל wrecked
 קבל שלך ראש בחוץ
-
-
+מקבל את
+מקבל
 getting סביב עם ה shado-pan
 getting טוב יותר
 
@@ -18855,7 +18855,7 @@ girdle של ה שחר
 בחורה
 
 חברה שלי
-
+בנות
 giselda שינוי dnd
 
 לתת
@@ -18898,10 +18898,10 @@ giselda שינוי dnd
 לתת קיץ scorchling incense
 לתת מים דלי
 לתת2
-
+נתון
 given ימין click instruction
 given זה
-
+נותן
 נתינה
 giving אחד יד
 
@@ -18931,7 +18931,7 @@ gjalerbron אסיר נשמה relay
 קרחוני wrists
 להקפיא
 קרחון
-
+שמח
 glad ל להיות אחורה
 glad ל עזרה
 glad you're כאן
@@ -19604,7 +19604,7 @@ gnomish x-קרן specs
 ללכת ל שלך spot
 ללכת מערב
 ללכת2
-
+מטרה
 
 
 
@@ -19659,11 +19659,11 @@ gob כיתה לחש override
 גובלין nurse ריפוי
 גובלין nurse ריפוי הילה
 גובלין nurse ריפוי לחש
+אלוהים
 
 
 
-
-
+הולך
 יאללה יאללה
 הולך
 הולך לא כאן
@@ -19690,7 +19690,7 @@ gob כיתה לחש override
 
 גולף
 
-
+הלך לו
 טוב
 טוב afternoon
 טוב ו רשע
@@ -19860,10 +19860,10 @@ guess מה
 גילדות
 
 אשם
-
+אקדח
 
 בחור
-
+חבר'ה
 guys אנחנו can לעשות זה
 חדר כושר
 התעמלות
@@ -19953,7 +19953,7 @@ hardcore שחקן
 זירוז makes waste
 מהירות
 כובע
-
+שונא
 hate זה משחק
 
 שנוא
@@ -20067,7 +20067,7 @@ heads למעלה information
 healthstone עכשיו
 בריא
 
-
+לשמוע
 hear אותי בחוץ
 
 שמיעה
@@ -20231,7 +20231,7 @@ holiday שדה קרב
 קדוש חרא
 קדוש הלם
 קדוש חמה
-
+בית
 מתגעגע הביתה
 שיעורי בית
 אחי היקר
@@ -20360,7 +20360,7 @@ hurry למעלה
 נפגע
 כואב לי
 כואב
-
+בעל
 
 hymn של תקווה
 הייפ
@@ -20738,7 +20738,7 @@ icy מגע
 
 id rather לא
 לא אכפת לי
-
+רעיון
 identify ה problem
 ממש לא אכפת לי
 אידיוט
@@ -20769,7 +20769,7 @@ im לא עייף
 חזק מדי
 לדעתי הצנועה
 לא בוגר
-
+מיד
 הגירה
 להצית
 בן אלמוות
@@ -20778,7 +20778,7 @@ im לא עייף
 
 impending ניצחון
 
-
+חשוב
 important נקודה
 
 בלתי אפשרי
@@ -20841,7 +20841,7 @@ incanter's קמע
 מגיע
 מגיע אויבים
 incomparably טוב יותר
-
+עלייה
 לא ייאמן
 בלתי ניתן להגנה
 עצמאי
@@ -20854,7 +20854,7 @@ incomparably טוב יותר
 inferno פיצוץ
 אינפלציה
 משפיען
-
+מידע
 ליזום
 
 פונדק
@@ -20954,11 +20954,11 @@ ironically נורא
 הוא זה ימין
 הוא זה timed
 הוא זה שלך ראשי
-
+אי
 isle של conquest
 isle של giants
 isle של רעם
-
+זה
 
 it could להיות
 
@@ -21013,7 +21013,7 @@ it's שלך decision
 פריט
 פריט רמה
 פריטים
-
+שלו
 its אחד surprise
 its אחד tie
 its אחד שדרוג
@@ -21091,7 +21091,7 @@ jumping דרך ה פורטל
 רק woke למעלה
 רק2
 רק3
-
+צדק
 justice נקודות
 מוצדק
 justify זה
@@ -21101,7 +21101,7 @@ justify זה
 
 קארמה
 
-
+להמשיך
 
 keep הולך
 keep it למעלה
@@ -21133,7 +21133,7 @@ kept שלהם מגניב
 kicked מ קבוצה
 kicked מ גילד
 kicked מ פשיטה
-
+ילדון
 kidney ירייה
 kids אלה ימים
 להרוג
@@ -21188,9 +21188,9 @@ knocked אחורה
 יודע זה להילחם
 יודע2
 יודע ש
-
+ידע
 ידוע
-
+יודע
 
 
 
@@ -21211,7 +21211,7 @@ knocked אחורה
 אגם
 לוזר
 מנורה
-
+אדמה
 
 language מחסום
 מחשב נייד
@@ -21264,7 +21264,7 @@ lazy תחת
 ללמוד ה משחק
 ללמוד ל הפסד
 ללמוד2
-
+למד
 learned שלי lesson
 לימוד
 learning ניסיון
@@ -21313,7 +21313,7 @@ leaving קבוצה עכשיו
 קטן קמע
 
 
-
+לתת
 let bygones להיות bygones
 let it למות
 let it ללכת
@@ -21327,7 +21327,7 @@ let אותי משוך
 
 let זה הטל ללכת
 let ה טנק משוך
-
+בוא
 let's agree ל disagree
 
 let's לעשות it
@@ -21387,18 +21387,18 @@ lie למטה
 ברק
 ברק ברק
 בהירבאר
-
+כמו
 
 like בשביל example
 like אני said
 אהב
-
+סביר
 אוהב את
 כמו כן
 ליים
 גבול מקסימלי
 
-
+שורה
 line של sight
 קישור
 
@@ -21407,7 +21407,7 @@ link it ב שיחה
 אריה
 
 שפתיים
-
+תקשיב
 listen ל אותי
 listen ל ה strategy
 listen למעלה
@@ -21415,7 +21415,7 @@ listening ל music
 מטורף ושמח
 ממש פשוטו כמשמעו
 ספרות
-
+קטן
 little זונה
 little על ידי little
 לחיות
@@ -21426,10 +21426,10 @@ live ב ה רגע
 live עם it
 
 
-
+גר
 lived למעלה ל ה hype
 חיים רבים
-
+חי
 living פצצה
 living ב אחד fantasy
 living rent שחרר
@@ -21447,7 +21447,7 @@ loading מסך
 מקומי
 
 local אוכל
-
+מיקום
 
 נעילה
 lock זימון
@@ -21483,7 +21483,7 @@ lone זאב strategy
 ארוך story קצר
 ארוך זמן
 ארוך זמן לא רואה
-
+תסתכל
 look ב
 look ב זה
 look לפני אתה זינוק
@@ -21499,7 +21499,7 @@ looking בשביל מרפא
 looking בשביל יותר
 looking בשביל טנק
 
-
+נראה
 looks טוב מ כאן
 
 שלל
@@ -21539,7 +21539,7 @@ loud ו נקה
 אהבה זה
 אהבה זה משחק
 אהבה2
-
+אהב
 מקסימה
 
 loving זה
@@ -21578,7 +21578,7 @@ lynx הסתערות
 
 
 
-
+עשה
 made אחד typo
 
 made it ב זמן
@@ -21621,7 +21621,7 @@ mail אותי
 עשה אותי
 עשה או שבור
 עשה ה רוב של it
-
+עושה
 makes לא sense
 
 makes sense עכשיו
@@ -21656,7 +21656,7 @@ marginally טוב יותר
 סימון
 סימון של ה פראי
 marked בשביל מוות
-
+שוק
 
 marking מטרות
 marksmanship צייד
@@ -21787,7 +21787,7 @@ miles טוב יותר
 miles גרוע יותר
 חלב
 בן דור המילניום
-
+מיליון
 
 נפש
 נפש פיצוץ
@@ -21901,7 +21901,7 @@ mortal מכה
 רוב
 רוב של ה זמן
 רוב valuable שחקן
-
+אמא
 
 
 בן זונה
@@ -21934,7 +21934,7 @@ mortal מכה
 זוז2
 זז
 
-
+תנועה
 מהלכים
 סרט קולנוע
 נע
@@ -21959,8 +21959,8 @@ multi-ירייה
 שריר
 
 מוזיאון
-
-
+מוזיקה
+חייב
 must לא
 
 
@@ -22074,7 +22074,7 @@ necrotic מגפה
 זקוק
 מחט
 
-
+צריך
 
 שלילי
 
@@ -22229,7 +22229,7 @@ nobody's מושלם
 node מגיע
 
 רועש מאוד
-
+אף אחד
 עיון
 ללא מטרות רווח
 נוב
@@ -22384,7 +22384,7 @@ odd אחד בחוץ
 פוגעני
 הצעה
 יד משנית
-
+משרד
 קצין
 קצין שיחה
 קצין drama
@@ -22541,7 +22541,7 @@ op דמות
 פתיחה אחד פורטל
 
 operation השלם
-
+הזדמנות
 
 
 אופטימי
@@ -22558,7 +22558,7 @@ optional בוס
 כתום parse
 
 אורק
-
+הזמנה
 ordering אוכל
 
 
@@ -22567,7 +22567,7 @@ organic אוכל
 
 מקורי
 אחר
-
+אחרת
 
 
 
@@ -22600,7 +22600,7 @@ outnumber אותם
 שיחק טוב יותר
 פלט
 שערורייתי
-
+בחוץ
 
 outside ה מעגל
 outside ה מבוך
@@ -22641,10 +22641,10 @@ pack של wolves
 
 
 
-
+עמוד
 שולם
 
-
+כאב
 
 כואב מאוד
 
@@ -22679,7 +22679,7 @@ panic התקפה
 שותף
 חבורה
 חבורה שיחה
-
+לעבור
 passed ניסיון
 passing ה היחלשות
 סביל
@@ -22735,7 +22735,7 @@ peel ה לוחם
 pending להזמין
 
 פינגווין
-
+אנשים
 
 
 
@@ -22746,7 +22746,7 @@ pending להזמין
 
 
 ביצועים
-
+אולי
 תקופה
 
 רשות
@@ -22772,7 +22772,7 @@ personal שלל
 פיו
 פילוסופיה
 עוף החול
-
+טלפון
 phone קרא
 
 
@@ -22812,12 +22812,12 @@ piss כבוי
 עצבני לגמרי
 
 פיצה
-
+מקום
 
 מקומות
 מגפה leech
 מגפה מכה
-
+תוכנית
 
 plan נכשל
 מטוס נוסעים
@@ -22988,14 +22988,14 @@ pretend אתה didnt רואה זה
 די
 pretty רע
 pretty טוב
-
+קודם
 טרף
 מחיר
 
 כוהן
 כוהן מחלקה
 קדמוני elementalist
-
+עיקרי
 
 פרימיטיבי
 
@@ -23011,12 +23011,12 @@ prioritize קרב תחיה דלוק
 priority מטרה
 
 
-
+מקצוען
 pro שחקן
 
 כנראה מאוד
 
-
+בעיה
 
 proceed עם caution
 תהליך
@@ -23090,7 +23090,7 @@ purge ה חיזוק
 דחוף דרך ה pain
 שכיבות סמיכה
 
-
+לשים
 put למטה
 put אותו בחוץ של שלו misery
 put ב ה זמן
@@ -23118,7 +23118,7 @@ quarter בריאות
 משימה נכשל
 משימה giver
 ביצוע משימות
-
+שאלה
 
 משימות
 תור
@@ -23128,7 +23128,7 @@ quarter בריאות
 תור פעמים
 queued בשביל שרת
 תורים
-
+מהיר
 quick ו מלוכלך
 quick שבור
 
@@ -23189,7 +23189,7 @@ rally דלוק אותי
 התכנסות
 rallying צעקה
 ram usage גבוה
-
+רץ
 random שדה קרב
 
 טווח
@@ -23251,11 +23251,11 @@ reality בדיקה
 דחייה
 rebuilding ה גילד
 
+לקבל
 
+קיבל
 
-
-
-
+לאחרונה
 הפסקה בבית ספר
 מיתון
 מתכון
@@ -23348,7 +23348,7 @@ repairs כאן
 דיווח
 דיווח אותו
 דיווח paper
-
+דווח
 repositioning בוס
 מוניטין
 לדרוש
@@ -23379,7 +23379,7 @@ resolve ה conflict
 נולד מחדש
 שינוי התמחות
 משנה התמחות
-
+כבוד
 להשיב
 אחראי
 החייאה
@@ -23412,7 +23412,7 @@ returning שחקן
 נקמה
 נערץ מאוד
 revered עם
-
+ביקורת
 reviewing זה נגב
 
 להחיות
@@ -23423,7 +23423,7 @@ reviewing זה נגב
 תחיה אותי
 rezzing ב order
 
-
+עשיר
 
 
 מגוחך
@@ -23499,14 +23499,14 @@ rotating בחוץ
 מחוספס session היום
 מחוספס translation
 
-
+סיבוב
 
 משחק תפקידים
 
 אודם
 גס רוח
 חורבות
-
+כלל
 rules הם rules
 rumor יש it
 לרוץ
@@ -23559,7 +23559,7 @@ rusty היום
 אוכף
 
 
-
+בטוח
 safe ו sound
 safe עכשיו
 safe משוך
@@ -23625,7 +23625,7 @@ saw זה בא
 לומר זה שוב
 לומר2
 אמירה
-
+אומר
 says ב google translate
 
 
@@ -23668,7 +23668,7 @@ scourge מכה
 seal של insight
 seal של righteousness
 seal של truth
-
+חיפוש
 
 מחפש
 
@@ -23689,7 +23689,7 @@ seal של truth
 שני רוח
 שני2
 משני
-
+סוד
 secret נשק
 secrets של ה empire
 רואה
@@ -23743,7 +23743,7 @@ sent ל ה צל ממלכה
 סרט המשך
 סדרה
 רציני
-
+ברצינות
 נחש sting
 
 שרת
@@ -23756,7 +23756,7 @@ sent ל ה צל ממלכה
 שרת transfer
 servers למטה
 
-
+סט
 
 
 
@@ -23765,7 +23765,7 @@ servers למטה
 שביעי
 שבעים
 seventy חמש אחוז
-
+כמה
 
 
 sha של כעס
@@ -23790,7 +23790,7 @@ sha של violence
 צלזעם
 צלירח valley
 צעד צל
-
+יהיה עליו
 shall אנחנו
 רדוד
 שמאן
@@ -23832,7 +23832,7 @@ shattrath עיר
 נעליים
 
 ירה
-
+חנות
 קניות
 
 קצר
@@ -23859,7 +23859,7 @@ shortcut ל success
 הצג למעלה דלוק זמן
 הצג2
 הראה
-
+מראה
 לגרוס
 shrine של שבעה stars
 shrine של שניים moons
@@ -23872,7 +23872,7 @@ shut ה זיין למעלה
 תשתוק
 shut שלך פנים
 shut שלך פה
-
+חולה
 צד
 צד משימה
 צד2
@@ -23912,7 +23912,7 @@ sim עצמך
 
 חנפן
 מתחנף
-
+פשוט
 בו זמנית
 מאז
 מאז classic
@@ -23924,7 +23924,7 @@ sim עצמך
 שחקן יחיד
 sinister מכה
 אחותי
-
+אחות
 
 
 
@@ -23933,7 +23933,7 @@ sit למטה
 יושב
 יושב עכשיו
 sitting בחוץ
-
+מצב
 כפיפות בטן
 שישה
 שש עשרה
@@ -24090,7 +24090,7 @@ solo לשאת
 כמהגוף
 איכשהו
 somehow even גרוע יותר
-
+מישהו
 someone ב ה door
 someone תחיה אותי
 
@@ -24103,7 +24103,7 @@ someone תחיה אותי
 בן
 בן כלבה
 son של זונה
-
+שיר
 בקרוב
 בקרוב קיבל
 בקרוב2
@@ -24129,7 +24129,7 @@ sort של
 נשמה swap
 נשמהכבול
 נשמהאבן
-
+צליל
 sounds טוב
 sounds נהדר
 
@@ -24151,7 +24151,7 @@ spam ה שיחה
 לדבר2
 לדבר3
 רמקול
-
+מדבר
 speaking מ ניסיון
 speaking של איזה
 speaking של איזה phrase
@@ -24251,9 +24251,9 @@ stab ב ה אחורה
 התחל טרי
 התחל ה הטל earlier
 התחל2
+התחיל
 
-
-
+מתחיל
 
 starting מעל
 starting ה פשיטה
@@ -24290,7 +24290,7 @@ steal someone's רעם
 הסתרה
 הסתרה skip
 פלדה
-
+צעד
 step על ידי step
 step בחוץ של quakes
 
@@ -24354,7 +24354,7 @@ stormlash טוטם
 סערהרוח
 stormwind עיר
 סוער
-
+סיפור
 story של שלי חיים
 straight קדימה
 straight למעלה amazing
@@ -24401,7 +24401,7 @@ stuck ב traffic
 study קבוצה
 לומד עכשיו
 studying כולם לילה
-
+דברים כאלה
 הלם
 הלם אותו
 הלם it
@@ -24412,7 +24412,7 @@ studying כולם לילה
 סגנון
 
 sub זמן
-
+נושא
 subjectively טוב יותר
 
 מנוי
@@ -24655,11 +24655,11 @@ technically טוב יותר
 שיניים
 
 שיגור
-
+תגיד
 tell אותי
 tell אותי על it
 
-
+מספר
 מספר ש
 טמפרטורה
 
@@ -24698,8 +24698,8 @@ terrace של endless spring
 testing אחד theory
 text שיחה
 text הודעה
-
-
+מאשר
+תודה
 תודה רבה
 thank אתה בשביל playing
 thank אתה אז הרבה
@@ -24877,7 +24877,7 @@ thats הולך ב שלי compilation
 אז
 אז2
 theoretically טוב יותר
-
+תיאוריה
 
 
 
@@ -24934,10 +24934,10 @@ theoretically טוב יותר
 thick ו thin
 
 דק מאוד
+דבר
 
 
-
-
+דברים
 things הם looking למעלה
 things could להיות גרוע יותר
 things happen בשביל אחד reason
@@ -24988,7 +24988,7 @@ thirty דקה תור
 אלו
 אלו היו ה ימים
 אף על פי
-
+חשבתי
 
 thoughts ו prayers
 אלף
@@ -25204,7 +25204,7 @@ tourist מלכודת
 רעיל vibes
 צעצוע
 
-
+מסלול
 מסחר
 מסחר ערוץ
 מסחר שיחה
@@ -25217,7 +25217,7 @@ tourist מלכודת
 להתאמן
 להתאמן station
 מאמן אישי
-
+אימון
 הרגעה
 שלווה
 tranquilizing ירייה
@@ -25249,7 +25249,7 @@ travel צורה
 triangle סימון
 tricks של ה מסחר
 ערמומי
-
+ניסה
 tried ו tested
 tried ו true
 tried זה already
@@ -25266,7 +25266,7 @@ triple ה נזק
 טרולינג
 
 
-
+נכון
 true ו false
 
 באמת ובתמים
@@ -25295,7 +25295,7 @@ truth להיות told
 צונאמי
 
 יום שלישי
-
+תור
 turn רשע
 turn ב
 turn ב משימה
@@ -25487,7 +25487,7 @@ useless חבר
 using התקררות
 using קסם שתייה
 
-
+בדרך כלל
 
 utter כישלון
 utter מטומטם
@@ -25556,7 +25556,7 @@ video משחק
 חי וצבעוני
 
 וודקה
-
+קול
 voice שיחה
 voice ל text
 ריק
@@ -25569,7 +25569,7 @@ voice ל text
 volume למטה
 volume למעלה
 מקיא
-
+הצבעה
 vote לבעוט
 
 פגיע
@@ -25609,7 +25609,7 @@ wake למעלה
 רוצה3
 רצה
 רוצה עכשיו
-
+רוצה
 מלחמה
 מלחמה ו שלום
 
@@ -25793,7 +25793,7 @@ weekly משימה
 באר played כולם
 באר wishes
 באר2
-
+הלך
 went הברית
 went ההורד
 
@@ -26013,8 +26013,8 @@ wholesome שיחה
 למה לא נסה
 למה דלוק אדמה
 למה2
-
-
+רחב
+אישה
 וויי-פיי
 קיבלתי ואבצע
 פראי animal
@@ -26091,11 +26091,11 @@ woke למעלה מאוחר
 זאב
 אישה
 ניצח
-
+לא יהיה
 won't happen שוב
 נפלא ביותר
 עץ
-
+מילה
 word של advice
 word של glory
 word של אזהרה
@@ -26105,17 +26105,17 @@ word דלוק ה street
 
 words כשל אותי
 
-
+עבודה
 work מ home
 work it בחוץ
 work it דרך
 work smarter לא harder
-
+עבד
 עובד עכשיו
 working דלוק הישגים
 working דלוק reputation
 אימון כושר
-
+עובד
 works בשביל אותי
 עולם
 עולם בוס
@@ -26142,13 +26142,13 @@ worth כל שעה
 
 
 חסר ערך
-
+היה
 would להיות
 would יש
 would לא
 would אתה like
 would אתה נפש
-
+לא היה
 פצע
 וואו
 וואו אסימון
@@ -26164,11 +26164,11 @@ wrapping למעלה
 כותב
 כתיבה
 כתוב
+לא נכון
 
 
 
-
-
+כתב
 wrote ה wrong thing
 רוצה לקנות
 מה לעזאזל
@@ -26203,7 +26203,7 @@ x marks ה מטרה
 כן2
 כן3
 אתמול
-
+עדיין
 אויש
 יו יו
 
@@ -26387,22 +26387,22 @@ zerg אותו
 zoned בחוץ
 בן דור זד
 
-
+לא
 אל
-
-
-
-
-
-
+אני
+זה
+זה
+אתה
+אנחנו
+זה לא
 לא יכול
 לא יעשה
-
+אדוני
 
 
 לא לא
 כן כן כן
-
+מתקשר
 
 
 
@@ -26413,7 +26413,7 @@ zoned בחוץ
 די
 בערך
 
-
+כבר לא
 כלגוף
 
 
@@ -26426,13 +26426,13 @@ zoned בחוץ
 
 
 
-
+גברת
 
 כבוי
 משומש
 אי פעם
-
-
+רחוק
+הרבה
 ציבורי
 נשים
 מקרה
@@ -26451,7 +26451,7 @@ zoned בחוץ
 חברתי
 עובדה
 יחיד
-
+אחר
 עניין
 קצת
 עבר
@@ -26467,7 +26467,7 @@ zoned בחוץ
 רשימה
 נוכחי
 שמעתי
-
+ללמוד
 עצמי
 סטודנטים
 מילים
@@ -26512,7 +26512,7 @@ zoned בחוץ
 דגם
 תמונה
 קבוצות
-
+על
 שונים
 הוביל
 נמוך יותר
@@ -26533,8 +26533,8 @@ zoned בחוץ
 פשוט
 סופר
 התחיל
-
-
+דמות
+אלה
 חלקים
 חוקים
 הצלחה
@@ -26563,7 +26563,7 @@ zoned בחוץ
 מוגבל
 נדרש
 הוצא
-
+דרך
 צופה
 תוספת
 הבדל
@@ -26575,7 +26575,7 @@ zoned בחוץ
 מוביל
 מיילים
 מסוים
-
+אזור
 סעיף
 סוג
 לאורך כל
@@ -26614,13 +26614,13 @@ zoned בחוץ
 בשם
 פלוס
 מוצר
-
+רגיל
 יחידה
 עובדים
 תכונות
 גדל
 דימוי
-
+רוב
 התכוונתי
 פתיחה
 דעה
@@ -26645,7 +26645,7 @@ zoned בחוץ
 פעילויות
 תחרות
 ישיר
-
+גדול
 הוגדל
 מזל
 שמות
@@ -26664,7 +26664,7 @@ zoned בחוץ
 מכוניות
 אפקטים
 לגמרי
-
+מאוד גבוה
 מחזיק
 זכר
 מציאות
@@ -26672,28 +26672,28 @@ zoned בחוץ
 דמויות
 המון
 מחירים
-
+מטרה עיקרית
 מראה
 משתמש
 תגובות
 משמעות
-
+משימה
 פעילות
 אפליקציה
 טוען
 מצב
-
+חום
 הכי גבוה
 ממוקם
 הציע
-
+שם
 שניות
 כוכבים
-
+הולך ברגל
 החלפה
 מציאה
 הונח
-
+הגנה ממשית
 הגיע
 לרכוב
 מלכותי
@@ -27333,12 +27333,12 @@ zoned בחוץ
 פיתוח
 שירותים
 תקשורת
-
+לא
 פוליטי
 חינוך
 מכללה
 תוכנית
-
+מחלקה
 סקס
 צבאי
 מחוז
@@ -27370,11 +27370,11 @@ zoned בחוץ
 מערכות
 בתי ספר
 רובע
-
+שר
 מוצרים
 תרבות
-
-
+מאה
+רשת
 סופק
 מכירות
 אנטי
@@ -27388,7 +27388,7 @@ zoned בחוץ
 טיפול
 מערבי
 קמפיין
-
+תיאר
 משרות
 לימודים
 בנייה
@@ -27412,12 +27412,12 @@ zoned בחוץ
 עמלה
 נישואים
 מטופלים
-
-
+הוקם
+תוכניות
 רשומות
 דוחות
 משויך
-
+חוקים
 מפלגות
 צמח
 הסכם
@@ -27431,14 +27431,14 @@ zoned בחוץ
 אולם
 מסה
 קצינים
-
+פעולות
 פופ
 הופק
-
+אפליקציה
 ראיון
 רצח
 צפוני
-
+לפני כן
 דתי
 מין ביולוגי
 נאום
