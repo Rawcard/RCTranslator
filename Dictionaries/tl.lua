@@ -34126,4 +34126,484 @@ konsul
 
 nilinang
 kulot
+pinagdebatehan
+naglalaho
+mga disc
+mga tagapamahagi
+mga elektron
+
+ekilibriyo
+maliwanag na
+mga ekstra
+
+
+mga bakod
+
+kapintasan
+walang kapintasan
+
+mga gig
+
+apong babae
+mga helmet
+sa pamamagitan nito
+mas mainit pa
+
+
+
+
+
+ihiwalay
+mga hurisdiksyon
+
+
+pagpapadala ng sulat
+minanipula
+kabayong babae
+mga parang
+mga ministeryo
+udyukan
+punso
+maputik
+mistiko
+
+ordinansa
+mga balangkas
+pagpapares
+may kinalaman sa
+sundutin
+mas mahirap
+pinupuri
+masagana
+proporsyonal
+maunlad
+tibagan
+
+
+hindi mapakali
+baku-bako
+sarkastiko
+maka-iskolar
+segregasyon
+nayanig
+
+
+masama ang balak
+
+kipot
+
+nagsanib
+mga tolda
+
+mas makapal
+
+
+manghahabi
+sinulid
+
+akumulasyon
+paghanga
+
+binabago
+
+
+awtoritaryan
+
+
+siningil
+pagsingil
+mga bracket
+katapangan
+mag-browse
+nang malupit
+
+
+pagkukulay
+
+pagkakatugma
+may kondisyon
+batiin ng tagumpay
+mga nagbalik-loob
+
+
+
+mapangutya
+
+
+nagbibigay ng donasyon
+mga drill
+duplikado
+mga alingawngaw
+matipid
+elastiko
+sinusuri nang mabuti
+lumalampas sa
+eksposisyon
+takot sa
+mga pag-aayos
+
+
+
+pinakanakakatawa
+mga gadget
+kasuotang damit
+heometriko
+mga kilos
+
+ngisi
+pinakamasaya
+bunton
+mga rurok
+
+kababaang-loob
+
+likas na
+mga insulto
+imbentor
+
+mga hiyas na mahalaga
+leopardo
+
+paglo-lobby
+tabla
+
+pangmag-asawa
+
+musa
+nukleo
+
+organismo
+
+pag-overhaul
+mga pancake
+pagkamakabayan
+pana-panahong
+mga tambak
+tubero
+mga pag-iingat
+mga hinalinhan
+nagprotesta
+nagkarera
+kahandaan
+kalabisan
+mga regulator
+tinatanggihan ang
+
+pagkakahawig
+nagpahinga na
+tadyang
+mga baras
+mga sako
+
+
+balingkinitan
+burara
+mga sosyalista
+
+mga Sobyet
+espongha
+mga araw
+kahigitan
+pinangasiwaan
+
+biruin
+mga hilig
+mga transisyon
+transmiter
+
+hindi totoo
+pinagtibay
+pagbabakuna
+mga balbula
+mga bampira
+
+panahon ng digmaan
+pinakamahina
+pang-tiyan
+nagdadalaga
+mga patalastasero
+
+tagapagpahayag
+hinihintay
+
+nagmakaawa na
+mga brush
+mga palumpong
+kartel
+pumipili ng aktor
+
+
+
+baduy
+sitrus
+
+mga orasan
+tinuruan
+naka-code
+kolumnista
+kakayahan sa trabaho
+pakikiramay
+bumubuong bahagi
+binuo ng
+pakikipag-ugnayan
+
+mga konteksto
+
+silid ng hukuman
+unan
+siklista
+pinakamadilim
+diktahan
+
+may diskwento
+namamahagi
+
+dormitoryo
+mga draft
+daluyan
+sira-ulo
+
+elektromagnetiko
+sagisag
+tiniis
+
+mga tela
+pasismo
+mga taba
+natatakot
+
+leaflet
+mga taya ng panahon
+kapatas
+pagkakabalangkas
+
+hinabol at hinuli
+
+
+
+
+nagbibigay-alam
+hulugan
+mga pulo
+Hudaismo
+butil ng mais
+
+tagapag-ugnay
+mga memoir
+mosaiko
+
+
+mga pagkakasala
+optika
+ulila
+mga hilig sa buhay
+mga pie
+pinya
+mga nagsasakdal
+mga plastik
+potasyo
+walang kapantay
+nagpapakita ng larawan
+mapagnilay
+mga upa
+naninirahan
+
+mga bubong
+gunting
+tabing-dagat
+
+
+
+nangangamoy
+pananaksak
+hagdanan
+tinatakan
+mga steroid
+mga tahi
+mga subsidiary
+
+
+mas mahigpit
+mapagparaya
+mga touchdown
+
+trumpeta
+tuberkulosis
+sumailalim na
+kusang-loob na pumayag
+pagbabalot
+
+mga punto
+manindigan
+nagpapayo
+mga alarma
+mga alyansa
+malabo ang kahulugan
+
+awtopsiya
+mga berry
+blokeo
+
+sinuklay
+nagkakalkula
+mga kampus
+
+kahera
+
+mga sipi ng sanggunian
+
+konsesyon
+gasuklay
+mga krisis
+pinupuna ang
+depektibo
+deportasyon
+
+
+itinatapon pagkatapos
+nababahala
+manahan
+nagpapatupad
+mga pangunahing pangangailangan
+pag-aayuno
+maapoy
+mga finalist
+pagbaliktad
+pinasigla
+tanga-tanga
+sulat-kamay
+
+nakakadurog ng puso
+mga libangan
+
+mga may-ari ng bahay
+
+inagurasyon
+nang hindi tama
+nagpapahiwatig ng
+
+mga instruktor
+
+intuitibo
+mag-imbento
+hinete
+
+mga kasero
+latitud
+libertaryan
+marilag
+pinagdalubhasaan
+mga banig
+
+mumya
+
+makasakit ng loob
+taniman
+tagapag-ayos
+
+sobrang dosis
+
+mga pagkakatulad
+parametro
+mga password
+patolohiya
+pagbubutas
+nagbabalak
+nakalalason
+kumakabog
+nagkunwari
+prusisyon
+tumutugon nang
+
+
+
+
+kinuskos
+batong buhangin
+
+kasiya-siya
+iskuter
+mga eskultura
+pagiging lihim
+
+naghihiwalay ng
+
+pinakamaikli
+paglaktaw
+mga palda
+hiniwa
+mga lupa
+mga staple
+pag-iimbak
+binuod
+mga superbisor
+sinta
+
+mga tekniko
+mga transformer
+biyahero
+walang pahintulot
+
+hindi pinangalanan
+
+mga van
+kamandag
+
+mga baging
+maingat
+pagdidilig
+kagalingan
+mga bulong
+
+mga pambalot
+mga kabataan ngayon
+puson
+dinukot
+biglaan
+mga alerto
+
+Antartiko
+mga antibody
+akwaryum
+nangangarap
+oras ng pagtulog
+mga gamit
+pamumula
+
+
+
+mahinahon
+pagkabihag
+
+kemoterapiya
+mga sinehan
+umiikot sa merkado
+
+nililinis
+na-click
+pag-commute
+magkatugma
+
+
+konsulado
+
+
+
+panluto
+
+paalis
+
+nakabalatkayo
+pagtutol
+guluhin
+
+
+mga emerhensiya
+
+
+
+mga mahilig
+tumatakas sa
+iniluwas
+eskrima
 ]==])

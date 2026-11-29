@@ -34126,4 +34126,484 @@ konsul
 
 dibudidayakan
 keriting
+diperdebatkan
+
+
+para distributor
+
+
+kesetimbangan
+
+figuran
+termasyhur
+
+pagar-pagar
+janin
+cela
+sempurna tanpa cela
+
+
+
+cucu perempuan
+
+dengan ini
+lebih panas
+jenaka
+mengacuhkan
+menanggung
+
+menariknya
+mengisolasi
+
+
+
+pengiriman surat
+dimanipulasi
+kuda betina
+padang
+
+memotivasi
+gundukan
+berlumpur
+mistis
+
+peraturan daerah
+
+
+berkaitan dengan
+menyodok
+lebih miskin
+memuji
+
+proporsional
+makmur
+tambang batu
+rujukan
+
+gelisah
+terjal
+sinis
+
+segregasi
+terguncang
+syekh
+
+
+
+selat
+
+
+
+testosteron
+lebih tebal
+
+
+penenun
+
+
+akumulasi
+
+
+
+menegaskan bahwa
+
+otoriter
+guna
+
+ditagih
+penagihan
+
+
+menelusuri
+secara brutal
+
+mengoleksi
+pewarnaan
+
+kompatibilitas
+bersyarat
+mengucapkan selamat
+mualaf
+mengoordinasikan
+korteks
+
+sinis sekali
+
+
+menyumbangkan
+
+duplikat
+
+ekonomis
+elastis
+memeriksa dengan teliti
+melebihi batas
+eksposisi
+takut akan
+
+lembut halus
+
+
+paling lucu
+gawai
+busana
+geometris
+gerak tubuh
+ramah sekali
+seringai
+paling bahagia
+
+titik tertinggi
+bersenandung
+kerendahan hati
+pemakzulan
+secara inheren
+hinaan
+penemu
+
+perhiasan berharga
+macan tutul
+pustakawan
+
+kayu gelondongan
+
+perkawinan
+
+sumber ilham
+nukleus
+
+
+ramah keluar
+perombakan
+panekuk
+patriotisme
+secara berkala
+tumpukan-tumpukan
+perpipaan
+tindakan pencegahan
+
+memprotes keras
+berpacu
+kesiapan
+mubazir
+badan pengatur
+menolak tegas
+
+kemiripan
+beristirahat sejenak
+
+
+
+serangan kejang
+khotbah agama
+
+ceroboh
+
+kemasyarakatan
+orang Soviet
+spons
+matahari-matahari
+
+diawasi
+surealis
+
+
+peralihan
+pemancar
+
+tidak nyata
+
+vaksinasi
+
+
+getaran
+masa perang
+terlemah
+
+
+pengiklan
+penayangan
+penyiar acara
+dinanti-nanti
+
+memohon-mohon
+kuas
+semak-semak
+kartel
+
+
+kaukus
+arang
+norak
+jeruk
+berbalut
+
+melatih
+berkode
+kolumnis
+kompetensi
+belasungkawa
+unsur
+
+
+
+
+
+ruang sidang
+bantal
+
+tergelap
+
+
+didiskon
+
+mendominasi
+asrama
+draf
+saluran udara
+eksentrik
+
+elektromagnetik
+
+
+meluas
+
+fasisme
+lemak
+
+meriah
+brosur
+
+mandor
+pembingkaian
+diarahkan
+diburu
+badai topan
+
+
+masuknya
+memberi tahu tentang
+cicilan
+kepulauan
+Yudaisme
+biji
+larva
+
+
+mosaik
+
+
+
+optika
+yatim piatu
+
+
+nanas
+penggugat
+
+kalium
+tak ternilai
+memproyeksikan
+reflektif
+
+tinggal di
+melawan balik
+atap
+gunting
+tepi laut
+sampo
+
+
+mencium bau
+penusukan
+tangga
+dicap
+steroid
+jahitan luka
+
+
+
+lebih ketat
+toleran
+touchdown
+toksisitas
+terompet
+tuberkulosis
+telah menjalani
+dengan rela
+
+awet muda
+
+berpegang
+
+
+
+ambigu
+
+autopsi
+
+blokade
+kecerahan
+menyikat
+
+
+kartrid
+kasir
+cerutu
+sitasi
+
+
+bulan sabit
+
+mengkritisi
+cacat produksi
+deportasi
+pantas mendapat
+
+sekali pakai
+tertekan
+berdiam
+
+kebutuhan pokok
+puasa
+berapi-api
+finalis
+membalik-balik
+
+
+tulisan tangan
+kerepotan
+memilukan
+
+
+
+sangat amat
+pelantikan
+secara salah
+indikatif
+
+
+mencegat
+intuitif
+
+joki
+
+tuan tanah
+garis lintang
+
+
+menguasai
+
+
+mumi
+mencalonkan
+menyinggung
+kebun buah
+pengatur acara
+geram
+overdosis
+
+kesejajaran
+
+kata sandi
+patologi
+tindik
+merencanakan
+
+berdebar
+
+arak-arakan
+bereaksi atas
+relokasi
+badak
+kekayaan berlimpah
+
+menggosok-gosok
+batu pasir
+sanitasi
+
+skuter
+patung pahatan
+kerahasiaan
+
+
+
+terpendek
+melompati
+
+diiris
+
+
+
+dijumlahkan
+
+
+bengkak
+teknisi-teknisi
+transformator
+pengelana
+
+
+tanpa nama
+menjengkelkan
+mobil van
+bisa ular
+
+tanaman anggur
+
+menyiram
+
+bisikan
+pemain sayap
+
+anak muda
+
+
+secara tiba-tiba
+peringatan dini
+Pegunungan Alpen
+antarktika
+antibodi
+akuarium
+bercita-cita
+waktu tidur
+barang bawaan
+tersipu
+
+roti bundar
+pebisnis
+dengan tenang
+penawanan
+
+kemoterapi
+
+beredar
+
+membersihkan
+mengeklik
+perjalanan ke tempat kerja
+saling melengkapi
+gegar otak
+konektivitas
+konsulat
+
+
+mengidam
+kuliner
+demografi
+berangkat pergi
+diskret
+menyamar
+perbedaan pendapat
+mengusik
+
+menghasilkan uang
+keadaan darurat
+
+enkripsi
+usaha keras
+
+
+diekspor
+anggar
 ]==])

@@ -34126,4 +34126,484 @@ lãnh sự
 ứng cử viên nặng ký
 được trồng trọt
 xoăn
+được tranh luận
+đang biến mất
+
+nhà phân phối các loại
+electron
+
+trạng thái cân bằng
+rõ ràng là
+diễn viên quần chúng
+
+
+hàng rào các loại
+bào thai
+
+
+
+buổi biểu diễn
+
+cháu gái
+mũ bảo hiểm
+bằng văn bản này
+nóng hơn
+
+
+phải gánh chịu
+
+thú vị là
+cô lập
+khu vực tài phán
+
+lắng nghe
+gửi thư
+bị thao túng
+ngựa cái
+đồng cỏ
+các bộ
+thúc đẩy động lực
+gò đất
+lầy lội
+huyền bí
+danh nghĩa
+
+phác thảo
+
+
+chọc
+nghèo hơn
+ca ngợi
+sung mãn
+tương xứng
+thịnh vượng hơn
+mỏ đá
+
+tôn trọng nhau
+bồn chồn
+gồ ghề
+châm chọc
+
+
+bị chấn động
+tộc trưởng
+
+nham hiểm
+
+eo biển
+bị dập tắt
+
+lều
+
+dày hơn
+thông gió
+người Viking
+thợ dệt
+sợi len
+
+sự tích tụ
+sự ngưỡng mộ
+
+
+khẳng định rằng
+kẻ tấn công
+độc đoán
+tận dụng cơ hội
+
+được tính tiền
+lập hóa đơn
+
+
+duyệt qua
+
+
+sưu tầm
+tô màu
+bắt đầu tiến hành
+khả năng tương thích
+có điều kiện
+
+cải đạo
+điều phối
+vỏ não
+bò trườn
+hoài nghi cay độc
+nghĩ ra
+bị loại bỏ
+
+mũi khoan
+
+tiếng vang
+
+đàn hồi
+kiểm tra lại
+vượt quá mức
+cuộc triển lãm
+lo sợ
+sửa chữa lỗi
+mềm mịn
+nguyên tắc cơ bản
+
+buồn cười nhất
+đồ công nghệ
+
+
+
+
+cười toe toét
+hạnh phúc nhất
+
+đỉnh cao
+ngân nga
+sự khiêm tốn
+luận tội
+vốn dĩ
+lời lăng mạ
+nhà phát minh
+
+đồ trang sức quý
+báo hoa mai
+thủ thư
+vận động hành lang
+gỗ xẻ
+bà chủ
+
+
+nàng thơ
+
+
+
+hướng ngoại
+đại tu
+bánh kếp
+lòng yêu nước
+theo định kỳ
+đống chất
+hệ thống ống nước
+biện pháp phòng ngừa
+
+đã phản đối
+đua
+sự sẵn sàng
+
+cơ quan quản lý các loại
+từ chối nhận
+nhận xét rằng
+sự giống nhau
+đã nghỉ ngơi
+
+
+
+cơn động kinh
+
+mảnh mai
+cẩu thả
+người xã hội chủ nghĩa
+
+Liên Xô
+bọt biển
+các mặt trời
+sự vượt trội
+được giám sát chặt
+siêu thực
+trêu chọc
+
+
+máy phát
+
+không có thật
+giữ nguyên
+tiêm chủng
+
+
+rung động
+thời chiến
+yếu nhất
+vùng bụng
+
+nhà quảng cáo
+
+phát thanh viên
+được mong đợi
+phông nền
+cầu xin
+
+
+băng đảng ma túy
+diễn viên được chọn
+thảm họa khủng khiếp
+cuộc họp kín
+than củi
+sến
+cam quýt
+khoác
+
+
+được mã hóa
+người viết chuyên mục
+
+lời chia buồn
+
+
+
+dễ lây
+bối cảnh
+
+phòng xử án
+đệm
+tay đua xe đạp
+tối nhất
+
+
+
+phân phát
+
+ký túc xá
+bản nháp
+ống dẫn
+lập dị
+
+điện từ
+biểu trưng
+đã chịu đựng
+
+vải vóc
+chủ nghĩa phát xít
+chất béo
+
+
+người bay
+dự báo thời tiết
+quản đốc
+
+
+bị săn đuổi
+
+
+không đúng cách
+làn sóng đổ về
+thông báo cho
+kỳ trả góp
+quần đảo
+Do Thái giáo
+nhân
+ấu trùng
+liên lạc viên
+
+tranh khảm
+ngựa hoang
+túng thiếu
+
+quang học các loại
+trẻ mồ côi
+
+
+dứa
+nguyên đơn
+chất dẻo
+kali
+vô giá
+chiếu
+phản chiếu
+tiền thuê
+cư ngụ
+
+mái nhà
+
+bờ biển nghỉ mát
+dầu gội
+
+sự tương đồng
+ngửi
+
+cầu thang
+đóng dấu
+steroid
+mũi khâu vết thương
+
+điệu tango
+
+chặt hơn
+khoan dung
+bàn chạm đất
+độc tính
+kèn trumpet
+bệnh lao
+đã trải qua quá trình
+
+
+trẻ trung
+
+tuân theo
+
+chuông báo động
+liên minh các nước
+mơ hồ
+
+khám nghiệm tử thi
+
+phong tỏa
+độ sáng
+chải
+tính toán lại
+khuôn viên trường
+hộp mực
+thu ngân
+xì gà
+trích dẫn tài liệu
+
+sự nhượng bộ
+lưỡi liềm
+
+chỉ trích nặng nề
+bị hỏng
+
+
+ngăn cản
+dùng một lần
+
+cư ngụ lâu
+
+thiết yếu
+nhịn ăn
+bốc lửa
+thí sinh chung kết
+lật qua
+được tiếp sức
+
+chữ viết tay
+phiền toái
+đau lòng
+
+con lợn
+
+vô cùng to lớn
+lễ nhậm chức
+không chính xác lắm
+biểu thị
+rẻ tiền
+giáo viên hướng dẫn
+chặn đánh
+trực giác
+
+nài ngựa
+
+chủ cho thuê nhà
+vĩ độ
+người theo chủ nghĩa tự do
+uy nghiêm
+thành thạo
+tấm thảm nhỏ
+đô thị lớn
+xác ướp
+
+xúc phạm ai
+vườn cây ăn quả
+người tổ chức
+phẫn nộ
+quá liều
+đoạn văn bản
+sự song song
+
+mật khẩu
+bệnh học
+xỏ khuyên
+
+có độc
+đập thình thịch
+
+đám rước
+phản ứng với
+
+tê giác
+của cải
+xé toạc
+xoa
+đá sa thạch
+vệ sinh môi trường
+thỏa đáng
+xe tay ga
+
+sự bí mật
+
+
+đáng xấu hổ
+ngắn nhất
+nhảy dây
+
+thái lát
+đất trồng
+kim bấm
+
+tổng cộng
+
+cưng
+sưng phồng
+kỹ thuật viên các loại
+máy biến áp
+
+trái phép
+hoàn tác
+giấu tên
+gây khó chịu
+xe tải nhỏ
+nọc độc
+
+
+
+tưới nước
+sức khỏe toàn diện
+tiếng thì thầm
+cầu thủ chạy cánh
+gói bọc
+bọn trẻ
+bụng dưới
+
+đột ngột
+cảnh báo các loại
+dãy Alps
+Nam Cực
+kháng thể
+bể cá
+đầy khát vọng
+giờ đi ngủ
+đồ đạc cá nhân
+đỏ mặt
+bộ tăng áp
+bánh bao
+
+
+
+tai họa
+hóa trị
+
+lưu hành
+móng vuốt
+dọn sạch
+đã nhấp
+đi làm hằng ngày
+bổ sung cho nhau
+chấn động não
+khả năng kết nối
+lãnh sự quán
+tranh giành
+kẻ bị kết án
+thèm
+
+
+khởi hành đi
+rời rạc
+cải trang
+bất đồng chính kiến
+quấy rầy
+
+
+trường hợp khẩn cấp
+lỗi lạc
+mã hóa dữ liệu
+
+người đam mê
+trốn thoát khỏi
+
+đấu kiếm
 ]==])
