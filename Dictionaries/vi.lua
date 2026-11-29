@@ -35086,4 +35086,484 @@ có thể sử dụng
 đội tiên phong
 nôn mửa
 thô tục
+sự miễn trừ
+
+đan dệt
+hệ thống dây điện
+làm dịu bớt
+tình trạng vô chính phủ
+lên bờ
+phòng khiêu vũ
+người mới bắt đầu
+những người mới học
+song ngữ
+vụ đánh bom
+gắn bó
+thúc đẩy tăng
+
+tán cây
+
+văn minh
+cái lược
+hoàn tất
+khu phức hợp
+che đậy
+đang suy tính
+lõi
+tàu tuần dương
+đi du thuyền
+lọn tóc
+đập nước
+
+bảo vệ cho
+bị phá hủy hoàn toàn
+vải bò
+sự lệ thuộc
+
+không trung thực
+
+rối loạn chức năng
+hệ sinh thái
+bách khoa toàn thư
+quỹ hiến tặng
+được khắc
+sự làm giàu
+dựng đứng
+
+đã thực hiện
+các khoản chi
+hết hiệu lực
+hệ động vật
+
+tán tỉnh nhẹ
+lưu loát
+sáo
+dấu chân
+
+tuyến đầu
+
+
+nước ngọt
+được nhóm lại
+bị tạm dừng
+làm cứng
+cứng lại
+đầy thù hận
+ám ảnh
+viêm gan
+tôn vinh
+nỗi kinh hoàng
+có người ở
+
+sự khởi xướng
+mũi tiêm
+bị lăng mạ
+
+mãnh liệt
+ion
+hiểm họa
+người nghe
+phong tỏa toàn diện
+tiếng Quan Thoại
+cột buồm
+tầm thường kém cỏi
+trộn lẫn
+
+tử tế nhất
+
+Bắc Âu
+quan niệm
+quả cam
+ra phía ngoài
+
+
+hộ chiếu
+
+sinh lực
+
+trung đội
+
+máy ép
+tiệc quẩy
+
+tái hiện
+
+giống với
+còn sót lại
+hạn chế lại
+lúa mạch đen
+cánh buồm
+giật gân
+phân biệt giới
+người hút thuốc
+lén lút
+trải dài
+chi tiết cụ thể
+vợ chồng
+nạn đói kém
+
+ghế đẩu
+bị tấn công bởi
+lột bỏ
+
+một cách có hệ thống
+bị đánh thuế
+
+
+vấp chân
+thỏa thuận ngừng bắn
+các tua-bin
+tình trạng hỗn loạn
+
+chế độ chuyên chế
+
+
+giữ vững
+làm tình nguyện
+cỏ dại
+sự an lạc
+xứ sở thần tiên
+đô vật
+phân vùng
+từ bỏ
+sự xóa bỏ
+khả năng tiếp cận
+quen biết
+máy bay các loại
+làm điệu
+thành tiếng
+góc cạnh
+phía trước cơ thể
+ruột thừa
+những kẻ tấn công
+khán phòng
+sủa
+cư xử đúng mực
+lành tính
+thuốc tẩy
+khoe khoang
+anh em đồng đạo
+bờ vực thẳm
+
+láu cá
+nhà hóa học
+bờ biển dài
+hợp tác cùng
+
+được bồi thường
+thi đấu
+
+các ủy viên hội đồng
+cổ tay áo
+môn bi đá trên băng
+dành tặng
+xóa bỏ
+
+suy ra
+đi xuống dần
+sự siêng năng
+
+
+chuyển hướng
+ô cửa
+đã khoan
+thùng rác lớn
+đã gửi email
+đoạn trích
+
+bịa đặt
+cộng đồng người hâm mộ
+các nhà làm phim
+đã lọc
+
+buổi tụ họp
+chuyến đi trốn
+vẻ hào nhoáng
+
+tình cờ là
+
+bị thổi phồng
+bệnh cúm
+thông tin cho
+
+mang tính hướng dẫn
+người phỏng vấn
+nhập môn
+
+
+gác xép
+ồ ạt
+được hòa giải
+
+
+dạng mô-đun
+chất bổ dưỡng
+
+kẻ ngoài vòng pháp luật
+giám sát toàn bộ
+cuộc thi sắc đẹp
+dù
+ký sinh trùng
+vai trò làm cha mẹ
+
+sự bền bỉ
+cầu tàu
+lời biện hộ
+bưu phí
+lời ca ngợi
+mầm non
+
+
+cấm chỉ
+cách phát âm
+bị khiêu khích
+câu trích dẫn
+rapper
+sổ đăng ký
+không ngừng nghỉ
+tàn tích
+sự đàn áp chính trị
+tái bản
+
+lố bịch
+gầm rú
+bê bối
+bị hủy bỏ
+dày dạn
+đấu súng
+
+có nguồn gốc
+chuyên về
+khán giả xem
+mang tính suy đoán
+
+
+
+sọc kẻ
+chìm dưới nước
+
+sự đối xứng
+tập đoàn tội phạm
+
+các chiến hào
+thứ mười hai
+lốp
+siêu âm
+người dẫn chỗ
+
+mạch máu học
+bác sĩ thú y
+chứng kiến
+buổi tập luyện
+
+
+
+người nghiện ngập
+
+lời cáo buộc
+xen kẽ
+
+
+nhà phụ
+bị sáp nhập
+bắt giữ người
+
+đại lộ các nơi
+say mê
+tránh né
+huy hiệu các loại
+sà lan
+người pha chế
+cây bạch dương
+nhạt nhẽo
+pha trộn
+có giới hạn biên
+cho con bú
+
+các chương trình phát sóng
+bông cải xanh
+đánh răng
+xô chậu
+khóa thắt lưng
+
+xuồng
+lấy làm trung tâm
+các hợp âm
+rượu táo
+chú hề các loại
+một cách có ý thức
+thi thể
+có tương quan
+trao đổi thư từ
+cái nôi
+
+bị tàn tật
+sự đứng đắn
+
+
+tàu khu trục
+giáo phận
+
+ngưỡng cửa
+bắt tay vào
+được làm giàu
+chỗ đứng
+y phục
+
+người trồng trọt
+người xử lý
+cơn say
+kẻ ghét bỏ
+sự tàn phá
+
+người đánh bóng
+tổ ong
+kỳ thị đồng tính
+được chiếu sáng
+cấy ghép vào
+bị truy tố hình sự
+thiếu kinh nghiệm
+ảnh hưởng tới
+
+
+giải độc đắc
+chuột túi
+cố tình
+có chân
+chủ nghĩa tự do
+lít
+đầu máy xe lửa
+nỗi nhớ mong
+đã gửi qua bưu điện
+câu thần chú
+được lập bản đồ
+giao phối
+kính hiển vi
+màu trắng sữa
+máy trộn
+được mô phỏng
+đồ sộ
+bướm đêm
+nhân lên
+chất ma túy
+cục vàng nhỏ
+điều phiền toái
+sự vâng lời
+phản đối việc
+
+tổ chức sắp xếp
+chuyến đi chơi
+quá hạn
+quá tải
+ký sinh vật
+phải trả
+phiếu lương
+
+đạt đỉnh
+đẹp như tranh vẽ
+cuộc hành hương
+gối
+trục xoay
+then chốt
+bị gây áp lực
+
+lớp sơn lót
+khả năng sinh lời
+đang tiến triển
+
+
+trừng phạt nặng
+phần tử cực đoan
+quả mâm xôi
+hòa giải với nhau
+sự thoái lui
+kiên cường
+chuyển vùng
+bộ định tuyến
+thói quen hằng ngày
+ngày Sa-bát
+tuyển trạch
+
+các hội thảo
+sự thiếu hụt hàng
+được rút ngắn
+cái xẻng
+
+chuyên môn về
+chia tách
+đáng kinh ngạc vô cùng
+
+phấn đấu không ngừng
+kiện tụng
+
+đồng nghĩa
+
+
+được ghi băng
+tẻ nhạt
+độc tố
+
+giằng co
+tình tiết bất ngờ
+sự tận dụng
+người đi bộ các loại
+các nữ diễn viên
+tổ tông
+giàn cây leo
+thuộc thiên văn
+
+trang phục lễ
+được chấp bút
+chữ ký người nổi tiếng
+ô tô các loại
+trục bánh xe
+lúa mạch
+bị cắn
+vụ nổ lớn
+thực vật học
+niềng răng
+khoác lác
+đột phá
+va phải
+dễ nhớ
+nghi lễ trang trọng
+séc
+vũ đạo
+được làm sáng tỏ
+bám chặt
+trùng hợp
+
+
+phạm phải
+đồng thời diễn ra
+
+tã
+sự phân hóa
+dùng bữa
+thiệt thòi
+bất đồng ý kiến
+
+bị chuyển hướng
+
+
+thuộc giáo hội
+nai sừng xám
+bị xóa
+được hộ tống
+tuổi thọ dự kiến
+nổi tiếng là
+chặn bóng
+dấu vân tay
+văn hóa dân gian
+vị tha
+bị gãy
+thuộc thiên hà
+niềm vui sướng
+cơ sở quần chúng
+
+chăn thả
+phát súng
+
+được hoan hô
+
 ]==])

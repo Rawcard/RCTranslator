@@ -35086,4 +35086,484 @@ dapat digunakan
 garda depan
 muntah
 
+pengabaian hak
+daerah aliran sungai
+menganyam
+perkabelan
+meringankan beban
+anarki
+ke darat
+ruang dansa
+
+para pemula
+dwibahasa
+
+
+mendongkrak
+
+kanopi
+
+beradab
+sisir
+
+
+menyembunyikan diri
+
+
+kapal penjelajah
+berlayar santai
+ikal
+
+
+membela
+dirobohkan
+
+ketergantungan obat
+mendeteksi
+tidak jujur
+
+disfungsi
+ekosistem
+ensiklopedia
+dana abadi
+
+pengayaan
+tegak berdiri
+penguji
+dijalankan
+belanja negara
+habis masa berlaku
+
+halus sekali
+genit
+fasih berbicara
+seruling
+jejak kaki
+
+garis terdepan
+dirumuskan
+
+air tawar
+dikelompokkan
+dihentikan sementara
+mengeraskan
+mengeras
+penuh kebencian
+menghantui
+
+menghormati jasa
+kengerian
+dihuni
+mewarisi
+inisiasi
+
+dihina
+mengintegrasikan diri
+dengan intens
+ion
+bahaya besar
+pendengar setia
+penguncian wilayah
+bahasa Mandarin
+tiang kapal
+biasa-biasa saja
+
+dudukan
+paling baik hati
+nikotin
+Nordik
+
+jeruk manis
+ke luar
+dikemas
+paket data
+paspor
+
+semangat
+pembajakan
+peleton
+
+mesin press
+pesta rave
+
+membuat ulang
+masa pemerintahan
+
+sisa
+
+gandum hitam
+layar kapal
+sensasional
+seksisme
+perokok
+
+
+hal spesifik
+
+kelaparan massal
+kelaparan hebat
+
+tertimpa
+menelanjangi
+pelanggan berlangganan
+secara sistematis
+dikenai pajak
+berterima kasih kepada
+menapak
+tersandung jatuh
+
+turbin angin
+kekacauan besar
+diketik
+tirani
+
+
+menjunjung
+menjadi relawan
+gulma
+kesejahteraan jiwa
+negeri ajaib
+pegulat
+penataan zona
+meninggalkan
+
+aksesibilitas
+berkenalan
+pesawat-pesawat
+gaya-gayaan
+keras-keras
+bersudut
+
+usus buntu
+para penyerang
+
+menggonggong
+bertingkah laku
+jinak penyakit
+pemutih
+membual
+saudara seiman
+
+ukiran
+nakal lucu
+ahli kimia
+garis pantai
+berkolaborasi
+secara komparatif
+diberi kompensasi
+bertanding
+kosmos
+anggota dewan kota
+manset
+
+mendedikasikan
+menghapus data
+deposisi
+
+menurun ke bawah
+ketekunan
+mendiskriminasi
+
+
+ambang pintu
+dibor
+tempat sampah besar
+dikirim lewat email
+
+eksis
+direkayasa palsu
+
+para pembuat film
+
+musuh bebuyutan
+perkumpulan
+liburan singkat
+glamor
+ahli waris
+
+tanpa batas
+digelembungkan
+
+menginformasikan
+diinspeksi
+instruksional
+pewawancara
+
+
+
+loteng terbuka
+secara masif
+dimediasi
+mediasi
+
+
+zat gizi
+menempati
+penjahat buronan
+mengawasi pelaksanaan
+kontes kecantikan
+parasut
+parasit
+peran orang tua
+abadi tahunan
+kegigihan
+dermaga kayu
+
+ongkos kirim
+puja-puji
+prasekolah
+prosedural
+secara mendalam
+melarang keras
+pengucapan
+terprovokasi
+kutipan kalimat
+para rapper
+
+tanpa henti
+sisa-sisa
+represi
+dicetak ulang
+
+sangat konyol
+menderu
+
+dibatalkan rencananya
+berpengalaman
+baku tembak
+
+bersumber
+berspesialisasi
+penonton laga
+spekulatif
+
+
+
+setrip
+terendam
+operasi bedah
+simetri
+sindikat
+mengencangkan
+parit perlindungan
+kedua belas
+ban mobil
+ultrasonografi
+penerima tamu
+liburan panjang
+vaskular
+dokter hewan
+
+latihan fisik
+menghasilkan hasil
+menyerap
+beradaptasi
+para pecandu
+
+dakwaan tuduhan
+berselang-seling
+
+
+gedung tambahan
+dicaplok
+menangkap orang
+ditambah
+
+antusias
+
+
+tongkang
+
+pohon birch
+hambar
+dicampur
+berbatas
+menyusui
+pengantin
+
+brokoli
+menyikat gigi
+
+gesper
+semburan
+kano
+
+akor
+sari apel
+
+secara sadar
+mayat-mayat
+berkorelasi
+bersesuaian
+buaian
+jelek sekali
+lumpuh
+
+
+membenci sekali
+kapal perusak
+keuskupan
+
+depan pintu
+memulai perjalanan
+diperkaya
+pijakan
+
+glamor sekali
+petani penanam
+pawang
+pengar
+para pembenci
+kekacauan hebat
+
+pemukul
+sarang lebah
+homofobik
+diterangi
+implan
+didakwa resmi
+tidak berpengalaman
+
+
+jengkel
+
+kanguru
+
+berkaki
+liberalisme
+liter
+lokomotif
+kerinduan
+dikirim pos
+
+dipetakan
+kawin
+mikroskop
+seperti susu
+pengaduk
+dimodelkan
+
+ngengat
+mengalikan
+
+nugget
+gangguan menjengkelkan
+
+menyatakan keberatan
+
+mengorganisasi
+tamasya
+terlambat bayar
+kelebihan beban
+parasit-parasit
+
+gaji bulanan
+
+memuncak
+indah permai
+ziarah
+bantal-bantal
+
+
+
+preventif
+cat dasar
+profitabilitas
+semakin maju
+
+
+
+kaum radikal
+raspberi
+mendamaikan
+regresi
+tangguh pulih
+
+
+
+hari Sabat
+pencarian bakat
+
+seminar-seminar
+kelangkaan
+dipersingkat
+sekop
+tercium
+mengkhususkan diri
+
+mengejutkan sekali
+
+berjuang keras
+menggugat
+nama keluarga
+sinonim
+
+
+
+
+
+
+tarikan
+
+pemanfaatan
+
+
+nenek moyang
+punjung
+astronomis
+
+pakaian resmi
+ditulis
+tanda tangan kenangan
+mobil-mobil
+gandar
+jelai
+tergigit
+ledakan dahsyat
+botani
+kawat gigi besi
+menyombongkan diri
+
+
+mudah diingat
+seremonial
+cek
+koreografi
+diklarifikasi
+
+bertepatan
+para komedian
+memperingati
+
+bersamaan
+anak hewan
+popok
+diferensiasi
+
+kurang beruntung
+
+melarutkan
+dialihkan
+
+dengan bersemangat
+gerejawi
+rusa elk
+
+dikawal
+
+terkenal sekali
+
+sidik jari
+cerita rakyat lisan
+pemaaf
+
+
+
+akar rumput
+
+merumput
+letusan senjata
+
+dielu-elukan
+turun-temurun
 ]==])
