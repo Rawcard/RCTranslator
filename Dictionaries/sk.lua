@@ -35566,4 +35566,107 @@ prohibícia
 
 
 
+nie
+nie
+nerobí
+nerobí
+nie je
+mám
+mám
+budem
+chcel by som
+si
+to je
+nebol
+nebol
+on je
+on je
+ona je
+ona je
+je tam
+je tam
+oni sú
+oni sú
+čo je
+čo je
+nemám
+nemám
+nie sú
+nie sú
+nemohol
+nechcel by
+máme
+budeš
+budeš
+máš
+tu je
+tu je
+kto je
+kto je
+nemá
+nemá
+budú
+majú
+budeme
+nie je to
+nie je to
+ty
+tvoj
+vďaka
+vďaka
+ďakujem veľmi pekne
+ľudia
+asi
+asi
+hľadám
+hľadám prácu
+úroveň
+pozvánka
+profesie
+profesia
+alty
+ale
+jasné
+gratulujem
+vitaj späť
+prepáč
+prepáč
+ok
+ok
+som na ceste
+náhodná skupina
+šepni mi
+viaže sa pri nasadení
+viaže sa pri zdvihnutí
+viazané na účet
+liečenie
+začarovanie
+jo
+jo
+jo
+zatiaľ
+ako sa máš
+a ty
+hľadanie raidu
+vyvolania
+remeselník
+doba obnovy
+ukradnutý loot
+podliezanie cien
+drahý
+raidovanie
+
+tvorenie skupiny
+preskočil vrstvu
+páčenie zámkov
+zamknutá schránka
+zamknuté schránky
+kopy
+buffy
+nerfnutý
+páni
+oklamaný
+ufňukaný
+príležitostní hráči
+puntičkárstvo
 ]==])

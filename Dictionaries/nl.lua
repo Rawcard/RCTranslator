@@ -35566,4 +35566,107 @@ stijlvol
 
 
 
+niet
+niet
+niet
+niet
+is niet
+ik heb
+ik heb
+ik zal
+ik zou
+je bent
+dat is
+was niet
+was niet
+hij is
+hij is
+zij is
+zij is
+er is
+er is
+ze zijn
+ze zijn
+wat is
+wat is
+heb niet
+heb niet
+zijn niet
+zijn niet
+kon niet
+zou niet
+we hebben
+je zult
+je zult
+je hebt
+hier is
+hier is
+wie is
+wie is
+heeft niet
+heeft niet
+ze zullen
+ze hebben
+we zullen
+is niet hoor
+is niet hoor
+jij
+jouw
+bedankt
+bedankt
+heel erg bedankt
+mensen
+waarschijnlijk
+waarschijnlijk
+zoek
+zoek werk
+niveau
+uitnodiging
+beroepen
+beroep
+
+toch
+natuurlijk
+gefeliciteerd
+welkom terug
+sorry
+sorry
+oké
+oké
+onderweg
+willekeurige groep
+fluister me
+gebonden bij dragen
+gebonden bij oppakken
+accountgebonden
+
+betovering
+ja
+ja
+ja
+tot ziens
+hoe gaat het
+en jij
+raidzoeker
+oproepingen
+vakman
+afkoeltijd
+buit gestolen
+onderbieden
+prijzig
+raiden
+
+groepen vormen
+van laag gewisseld
+slotenkraken
+kistje
+kistjes
+stapels
+
+generfd
+wauw
+beetgenomen
+zeurderig
+casual spelers
+muggenziften
 ]==])

@@ -35566,4 +35566,107 @@ langlebig
 
 
 
+nicht
+nicht
+nicht
+nicht
+ist nicht
+ich habe
+ich habe
+ich werde
+ich würde
+du bist
+das ist
+war nicht
+war nicht
+er ist
+er ist
+sie ist
+sie ist
+es gibt
+es gibt
+sie sind
+sie sind
+was ist
+was ist
+habe nicht
+habe nicht
+sind nicht
+sind nicht
+konnte nicht
+würde nicht
+wir haben
+du wirst
+du wirst
+du hast
+hier ist
+hier ist
+wer ist
+wer ist
+hat nicht
+hat nicht
+sie werden
+sie haben
+wir werden
+ist nicht
+ist nicht
+du
+dein
+danke
+danke
+vielen Dank
+Leute
+wahrscheinlich
+wahrscheinlich
+suche
+suche Arbeit
+Stufe
+Einladung
+Berufe
+Beruf
+Twinks
+aber
+natürlich
+Glückwunsch
+willkommen zurück
+sorry
+sorry
+okay
+okay
+bin unterwegs
+Zufallsgruppe
+flüster mir
+beim Anlegen gebunden
+beim Aufheben gebunden
+accountgebunden
+Heilung
+Verzauberung
+ja
+ja
+ja
+bis dann
+wie geht's
+und du
+Schlachtzugsbrowser
+Beschwörungen
+Handwerker
+Abklingzeit
+Loot geklaut
+unterbieten
+teuer
+Raiden
+
+Gruppenbildung
+gelayert
+Schlossknacken
+Schließkassette
+Schließkassetten
+Stapel
+
+generft
+wow
+ausgetrickst
+weinerlich
+Gelegenheitsspieler
+Haarspalterei
 ]==])

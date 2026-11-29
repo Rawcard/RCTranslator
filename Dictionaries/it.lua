@@ -35566,4 +35566,107 @@ colesterolo
 
 
 
+non
+non
+non
+non
+non è
+ho
+ho
+farò
+vorrei
+sei
+quello è
+non era
+non era
+lui è
+lui è
+lei è
+lei è
+c'è
+c'è
+sono
+sono
+cos'è
+cos'è
+non ho
+non ho
+non sono
+non sono
+non poteva
+non vorrebbe
+abbiamo
+farai
+farai
+hai
+ecco
+ecco
+chi è
+chi è
+non ha
+non ha
+faranno
+hanno
+faremo
+non è mica
+non è mica
+tu
+tuo
+grazie
+grazie
+grazie mille
+gente
+probabilmente
+probabilmente
+cerco
+cerco lavoro
+livello
+invito
+professioni
+professione
+alt
+però
+certo
+complimenti
+bentornato
+scusa
+scusa
+ok
+ok
+arrivo
+gruppo casuale
+sussurrami
+vincolato all'equipaggiamento
+vincolato alla raccolta
+vincolato all'account
+cure
+incantamento
+sì
+sì
+sì
+ci vediamo
+come stai
+e tu
+ricerca incursioni
+evocazioni
+artigiano
+tempo di recupero
+bottino rubato
+svendere
+costoso
+incursioni
+incursore
+formare gruppi
+cambiato livello
+scassinare
+cassetta
+cassette
+pile
+potenziamenti
+indebolito
+wow
+ingannato
+piagnucoloso
+giocatori casual
+cavillare
 ]==])

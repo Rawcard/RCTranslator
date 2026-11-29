@@ -35566,4 +35566,107 @@ colesterol
 
 
 
+nu
+nu
+nu face
+nu face
+nu e
+am
+am
+voi
+aș vrea
+ești
+asta e
+nu era
+nu era
+el e
+el e
+ea e
+ea e
+există
+există
+ei sunt
+ei sunt
+ce e
+ce e
+n-am
+n-am
+nu sunt
+nu sunt
+nu putea
+n-ar
+avem
+vei
+vei
+ai
+iată
+iată
+cine e
+cine e
+nu are
+nu are
+vor
+au
+vom
+nu-i
+nu-i
+tu
+tău
+mersi
+mersi
+mulțumesc mult
+oameni
+probabil
+probabil
+caut
+caut de lucru
+nivel
+invitație
+profesii
+profesie
+alturi
+totuși
+desigur
+felicitări
+bine ai revenit
+scuze
+scuze
+ok
+ok
+vin acum
+grup aleatoriu
+șoptește-mi
+legat la echipare
+legat la ridicare
+legat de cont
+vindecări
+vrajă
+da
+da
+da
+pe curând
+ce faci
+și tu
+căutare raid
+invocări
+meșteșugar
+timp de reîncărcare
+loot furat
+subcotare
+scump
+raiduri
+
+formare grup
+schimbat stratul
+descuierea lacătelor
+cutie încuiată
+cutii încuiate
+teancuri
+bonusuri
+slăbit
+uau
+păcălit
+plângăcios
+jucători ocazionali
+a cârcoti
 ]==])

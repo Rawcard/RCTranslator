@@ -35566,4 +35566,107 @@ kielto
 
 
 
+ei tehnyt
+ei tehnyt
+ei
+ei
+ei ole
+olen
+olen
+aion
+haluaisin
+olet
+se on
+ei ollut
+ei ollut
+hän on
+hän on
+hän on nainen
+hän on nainen
+on olemassa
+on olemassa
+he ovat
+he ovat
+mikä on
+mikä on
+en ole
+en ole
+eivät ole
+eivät ole
+ei voinut
+ei haluaisi
+meillä on
+sinä tulet
+sinä tulet
+sinulla on
+tässä on
+tässä on
+kuka on
+kuka on
+ei ole hänellä
+ei ole hänellä
+he tulevat
+heillä on
+me tulemme
+ei oo
+ei oo
+sinä
+sinun
+kiitti
+kiitti
+kiitos paljon
+ihmiset
+luultavasti
+luultavasti
+etsin
+etsin töitä
+taso
+kutsu
+ammatit
+ammatti
+altit
+kuitenkin
+tietenkin
+onnittelut
+tervetuloa takaisin
+sori
+sori
+okei
+okei
+tulossa
+satunnainen ryhmä
+kuiskaa minulle
+sitoutuu varustettaessa
+sitoutuu poimittaessa
+tilisidonnainen
+parannukset
+lumous
+joo
+joo
+joo
+nähdään
+mitä kuuluu
+entä sinä
+raidihaku
+kutsunnat
+käsityöläinen
+jäähtymisaika
+varastettu loot
+alihinnoittelu
+kallis
+raidaaminen
+raidaaja
+ryhmittyminen
+vaihtanut kerrosta
+tiirikointi
+lukkolaatikko
+lukkolaatikot
+pinot
+buffit
+nerfattu
+vau
+huijattu
+valittava
+satunnaispelaajat
+saivarrella
 ]==])

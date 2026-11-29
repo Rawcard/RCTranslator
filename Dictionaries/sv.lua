@@ -35566,4 +35566,107 @@ trummis
 
 
 
+inte
+inte
+inte
+inte
+är inte
+jag har
+jag har
+jag ska
+jag skulle
+du är
+det är
+var inte
+var inte
+han är
+han är
+hon är
+hon är
+det finns
+det finns
+de är
+de är
+vad är
+vad är
+har inte
+har inte
+är inte de
+är inte de
+kunde inte
+skulle inte
+vi har
+du kommer
+du kommer
+du har
+här är
+här är
+vem är
+vem är
+har inte han
+har inte han
+de kommer
+de har
+vi ska
+är inte alls
+är inte alls
+du
+din
+tack
+tack
+tack så mycket
+folk
+förmodligen
+förmodligen
+söker
+söker jobb
+nivå
+inbjudan
+yrken
+yrke
+
+ändå
+såklart
+grattis
+välkommen tillbaka
+förlåt
+förlåt
+okej
+okej
+på väg
+slumpgrupp
+viska mig
+binds vid utrustning
+binds vid upplockning
+kontobunden
+helningar
+förtrollning
+ja
+ja
+ja
+vi ses
+hur mår du
+och du
+raidsökare
+åkallanden
+hantverkare
+nedkylning
+stulen loot
+underbjuda
+dyr
+raida
+raidare
+gruppbildning
+bytt lager
+låsdyrkning
+låsbox
+låsboxar
+högar
+buffar
+nerfad
+oj
+lurad
+gnällig
+casualspelare
+hårklyveri
 ]==])

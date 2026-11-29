@@ -35566,4 +35566,107 @@ prohibicja
 
 
 
+nie
+nie
+nie robi
+nie robi
+nie jest
+mam
+mam
+zrobię
+chciałbym
+jesteś
+to jest
+nie był
+nie był
+on jest
+on jest
+ona jest
+ona jest
+jest
+jest
+oni są
+oni są
+co to
+co to
+nie mam
+nie mam
+nie są
+nie są
+nie mógł
+nie chciałby
+mamy
+będziesz
+będziesz
+masz
+oto
+oto
+kto to
+kto to
+nie ma
+nie ma
+będą
+mają
+będziemy
+nie jest wcale
+nie jest wcale
+ty
+twój
+dzięki
+dzięki
+wielkie dzięki
+ludzie
+pewnie
+pewnie
+szukam
+szukam pracy
+poziom
+zaproszenie
+profesje
+profesja
+alty
+jednak
+oczywiście
+gratulacje
+witaj z powrotem
+sorki
+sorki
+okej
+okej
+już idę
+losowa grupa
+pisz pw
+wiąże się po założeniu
+wiąże się po podniesieniu
+związany z kontem
+leczenie
+zaklęcie
+tak
+tak
+tak
+na razie
+jak leci
+a ty
+wyszukiwarka rajdów
+przywołania
+rzemieślnik
+czas odnowienia
+ukradziony loot
+zaniżanie cen
+drogi
+rajdowanie
+rajder
+tworzenie grupy
+zmienił warstwę
+otwieranie zamków
+zamknięta skrzynka
+zamknięte skrzynki
+stosy
+wzmocnienia
+znerfiony
+łał
+oszukany
+marudny
+gracze casualowi
+czepiać się
 ]==])

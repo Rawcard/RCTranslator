@@ -35566,4 +35566,107 @@ letusan senjata
 
 dielu-elukan
 turun-temurun
+tidak
+tidak
+tidak melakukan
+tidak melakukan
+bukan
+aku sudah
+aku sudah
+aku akan
+aku ingin
+kamu
+itu
+tadinya bukan
+tadinya bukan
+dia
+dia
+dia perempuan
+dia perempuan
+ada
+ada
+mereka
+mereka
+apa itu
+apa itu
+aku belum
+aku belum
+mereka bukan
+mereka bukan
+tidak bisa
+tidak mau
+kami sudah
+kamu akan
+kamu akan
+kamu sudah
+ini dia
+ini dia
+siapa
+siapa
+dia belum
+dia belum
+mereka akan
+mereka sudah
+kami akan
+nggak
+nggak
+kamu sih
+punyamu
+makasih
+makasih
+terima kasih banyak
+orang-orang
+mungkin
+mungkin
+cari
+cari kerja
+level
+undangan
+profesi
+satu profesi
+karakter cadangan
+tapi
+tentu saja
+selamat ya
+selamat datang kembali
+maaf
+maaf
+oke
+oke
+otw
+grup acak
+bisik aku
+terikat saat dipakai
+terikat saat diambil
+terikat akun
+penyembuhan
+enchant
+iya
+iya
+iya
+sampai jumpa
+apa kabar
+kalau kamu
+pencari raid
+pemanggilan
+pengrajin
+cooldown
+jarahan dicuri
+banting harga
+mahal
+ngeraid
+
+bikin grup
+pindah layer
+membuka kunci
+kotak terkunci
+kotak-kotak terkunci
+tumpukan
+buff
+dinerf
+wah
+tertipu
+cengeng
+pemain santai
+cari-cari kesalahan
 ]==])

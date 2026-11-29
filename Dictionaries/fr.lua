@@ -35566,4 +35566,107 @@ critiquer
 
 
 
+pas fait
+pas fait
+ne fait pas
+ne fait pas
+n'est pas
+j'ai
+j'ai
+je vais
+je voudrais
+tu es
+c'est
+n'était pas
+n'était pas
+il est
+il est
+elle est
+elle est
+il y a
+il y a
+ils sont
+ils sont
+qu'est-ce que
+qu'est-ce que
+je n'ai pas
+je n'ai pas
+ne sont pas
+ne sont pas
+ne pouvait pas
+ne voudrait pas
+nous avons
+tu vas
+tu vas
+tu as
+voici
+voici
+qui est
+qui est
+n'a pas
+n'a pas
+ils vont
+ils ont
+nous allons
+c'est pas
+c'est pas
+tu
+ton
+merci
+merci
+merci beaucoup
+les gens
+probablement
+probablement
+cherche
+cherche du travail
+niveau
+invitation
+métiers
+métier
+rerolls
+pourtant
+bien sûr
+bravo
+re
+désolé
+désolé
+ok
+ok
+j'arrive
+groupe aléatoire
+chuchotez-moi
+lié quand équipé
+lié quand ramassé
+lié au compte
+soins
+enchantement
+ouais
+ouais
+ouais
+à plus
+ça va
+et toi
+recherche de raid
+invocations
+artisan
+temps de recharge
+loot volé
+casser les prix
+cher
+raid
+raideur
+formation de groupe
+changé de couche
+crochetage
+coffret
+coffrets
+piles
+améliorations
+nerfé
+waouh
+piégé
+pleurnichard
+joueurs occasionnels
+pinailler
 ]==])

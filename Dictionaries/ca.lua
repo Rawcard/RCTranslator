@@ -35566,4 +35566,107 @@ colesterol
 
 
 
+no
+no
+no fa
+no fa
+no és
+he
+he
+faré
+m'agradaria
+ets
+això és
+no era
+no era
+ell és
+ell és
+ella és
+ella és
+hi ha
+hi ha
+són
+són
+què és
+què és
+no he
+no he
+no són
+no són
+no podia
+no faria
+hem
+faràs
+faràs
+has
+aquí està
+aquí està
+qui és
+qui és
+no ha
+no ha
+faran
+han
+farem
+no és pas
+no és pas
+tu
+teu
+gràcies
+gràcies
+moltes gràcies
+gent
+probablement
+probablement
+busco
+busco feina
+nivell
+invitació
+oficis
+ofici
+
+però
+és clar
+felicitats
+benvingut de nou
+perdó
+perdó
+d'acord
+d'acord
+vaig de camí
+grup aleatori
+xiuxiueja'm
+es lliga en equipar
+es lliga en recollir
+lligat al compte
+curacions
+encanteri
+sí
+sí
+sí
+ens veiem
+com va
+i tu
+cercador de bandes
+invocacions
+artesà
+temps de recàrrega
+botí robat
+abaixar preus
+car
+bandes
+incursor
+formar grup
+canviat de capa
+forçar panys
+cofret
+cofrets
+piles
+millores
+afeblit
+uau
+enganyat
+ploraner
+jugadors ocasionals
+ser primmirat
 ]==])

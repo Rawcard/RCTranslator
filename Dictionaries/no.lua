@@ -35566,4 +35566,107 @@ slitesterk
 
 
 
+ikke
+ikke
+ikke
+ikke
+er ikke
+jeg har
+jeg har
+jeg skal
+jeg ville
+du er
+det er
+var ikke
+var ikke
+han er
+han er
+hun er
+hun er
+det er noen
+det er noen
+de er
+de er
+hva er
+hva er
+har ikke
+har ikke
+er ikke de
+er ikke de
+kunne ikke
+ville ikke
+vi har
+du vil
+du vil
+du har
+her er
+her er
+hvem er
+hvem er
+har ikke han
+har ikke han
+de vil
+de har
+vi skal
+er ikke helt
+er ikke helt
+du
+din
+takk
+takk
+tusen takk
+folk
+sannsynligvis
+sannsynligvis
+søker
+søker jobb
+nivå
+invitasjon
+yrker
+yrke
+
+likevel
+selvfølgelig
+gratulerer
+velkommen tilbake
+beklager
+beklager
+ok
+ok
+på vei
+tilfeldig gruppe
+hvisk meg
+bindes ved bruk
+bindes ved opplukking
+kontobundet
+helinger
+fortryllelse
+ja
+ja
+ja
+ses
+hvordan går det
+og du
+raidsøker
+påkallelser
+håndverker
+nedkjøling
+stjålet loot
+underby
+dyr
+
+
+gruppedannelse
+byttet lag
+låsdirking
+låseskrin
+låseskrin flere
+stabler
+
+nerfet
+oi
+lurt
+sutrete
+uformelle spillere
+pirke
 ]==])

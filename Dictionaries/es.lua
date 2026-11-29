@@ -35566,4 +35566,107 @@ colesterol
 
 
 
+no
+no
+no
+no
+no es
+he
+he
+voy a
+me gustaría
+eres
+eso es
+no era
+no era
+él es
+él es
+ella es
+ella es
+hay
+hay
+son
+son
+qué es
+qué es
+no he
+no he
+no son
+no son
+no podía
+no haría
+hemos
+vas a
+vas a
+has
+aquí está
+aquí está
+quién es
+quién es
+no ha
+no ha
+van a
+han
+vamos a
+no es
+no es
+tú
+tu
+gracias
+gracias
+muchas gracias
+gente
+probablemente
+probablemente
+busco
+busco trabajo
+nivel
+invitación
+profesiones
+profesión
+alters
+aunque
+claro
+felicidades
+bienvenido de nuevo
+perdón
+perdón
+vale
+vale
+voy de camino
+grupo aleatorio
+susúrrame
+se liga al equiparlo
+se liga al recogerlo
+ligado a la cuenta
+sanación
+encantamiento
+sí
+sí
+sí
+nos vemos
+qué tal
+y tú
+buscador de bandas
+invocaciones
+artesano
+reutilización
+loot robado
+rebajar precios
+caro
+bandas
+asaltante
+formar grupo
+cambiado de capa
+forzar cerraduras
+caja fuerte
+cajas fuertes
+montones
+beneficios
+debilitado
+guau
+engañado
+llorón
+jugadores casuales
+ser quisquilloso
 ]==])

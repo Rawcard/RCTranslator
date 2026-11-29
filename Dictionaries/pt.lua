@@ -35566,4 +35566,107 @@ colesterol
 
 
 
+não
+não
+não
+não
+não é
+eu tenho
+eu tenho
+eu vou
+eu queria
+você é
+isso é
+não era
+não era
+ele é
+ele é
+ela é
+ela é
+há
+há
+eles são
+eles são
+o que é
+o que é
+não tenho
+não tenho
+não são
+não são
+não podia
+não faria
+nós temos
+você vai
+você vai
+você tem
+aqui está
+aqui está
+quem é
+quem é
+não tem
+não tem
+eles vão
+eles têm
+nós vamos
+não é não
+não é não
+você
+seu
+obrigado
+obrigado
+muito obrigado
+pessoal
+provavelmente
+provavelmente
+procuro
+procuro trabalho
+nível
+convite
+profissões
+profissão
+
+mas
+claro
+parabéns
+bem-vindo de volta
+desculpa
+desculpa
+ok
+ok
+a caminho
+grupo aleatório
+me sussurre
+vinculado ao equipar
+vinculado ao pegar
+vinculado à conta
+curas
+encantamento
+sim
+sim
+sim
+até mais
+como vai
+e você
+localizador de raide
+invocações
+artesão
+tempo de recarga
+loot roubado
+baixar preços
+caro
+raides
+
+formar grupo
+mudou de camada
+arrombamento
+cofre
+cofres
+pilhas
+bônus
+nerfado
+uau
+enganado
+chorão
+jogadores casuais
+implicar
 ]==])

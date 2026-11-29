@@ -35566,4 +35566,107 @@ voditelj
 
 
 
+ni
+ni
+ne dela
+ne dela
+ni
+imam
+imam
+bom
+bi rad
+si
+to je
+ni bil
+ni bil
+on je
+on je
+ona je
+ona je
+je
+je
+oni so
+oni so
+kaj je
+kaj je
+nimam
+nimam
+niso
+niso
+ni mogel
+ne bi
+imamo
+boš
+boš
+imaš
+tukaj je
+tukaj je
+kdo je
+kdo je
+nima
+nima
+bodo
+imajo
+bomo
+ni pa
+ni pa
+ti
+tvoj
+hvala
+hvala
+najlepša hvala
+ljudje
+verjetno
+verjetno
+iščem
+iščem delo
+stopnja
+povabilo
+poklici
+poklic
+alti
+vendar
+seveda
+čestitke
+dobrodošel nazaj
+oprosti
+oprosti
+ok
+ok
+na poti
+naključna skupina
+šepni mi
+veže se ob opremi
+veže se ob pobiranju
+vezano na račun
+zdravljenje
+začaranje
+ja
+ja
+ja
+se vidimo
+kako si
+pa ti
+iskalnik raidov
+priklici
+obrtnik
+čas ponovne uporabe
+ukraden plen
+nižanje cen
+drag
+raidanje
+
+sestavljanje skupine
+zamenjal plast
+odpiranje ključavnic
+zaklenjena skrinjica
+zaklenjene skrinjice
+kupi
+okrepitve
+oslabljen
+ojej
+prevaran
+cmerav
+priložnostni igralci
+dlakocepiti
 ]==])

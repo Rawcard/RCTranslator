@@ -35566,4 +35566,107 @@ olay örgüleri
 
 
 
+yapmadı
+yapmadı
+yapmıyor
+yapmıyor
+değil
+bende var
+bende var
+yapacağım
+isterdim
+sensin
+bu
+değildi
+değildi
+o
+o
+o kız
+o kız
+var
+var
+onlar
+onlar
+ne
+ne
+bende yok
+bende yok
+değiller
+değiller
+yapamadı
+yapmazdı
+bizde var
+yapacaksın
+yapacaksın
+sende var
+işte
+işte
+kim
+kim
+onda yok
+onda yok
+yapacaklar
+onlarda var
+yapacağız
+değil ki
+değil ki
+sen
+senin
+sağol
+sağol
+çok teşekkürler
+insanlar
+muhtemelen
+muhtemelen
+arıyorum
+iş arıyorum
+seviye
+davet
+meslekler
+meslek
+altlar
+yine de
+tabii ki
+tebrikler
+tekrar hoş geldin
+pardon
+pardon
+tamam
+tamam
+yoldayım
+rastgele grup
+fısılda bana
+giyince bağlanır
+alınca bağlanır
+hesaba bağlı
+iyileştirmeler
+büyü
+evet
+evet
+evet
+görüşürüz
+nasılsın
+ya sen
+baskın bulucu
+çağırmalar
+zanaatkar
+bekleme süresi
+çalınan ganimet
+fiyat kırma
+pahalı
+baskın yapma
+baskıncı
+grup kurma
+katman değiştirdi
+kilit açma
+kilitli kutu
+kilitli kutular
+yığınlar
+güçlendirmeler
+zayıflatılmış
+vay
+kandırılmış
+mızmız
+sıradan oyuncular
+kılı kırk yarmak
 ]==])

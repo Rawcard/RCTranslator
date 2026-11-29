@@ -35566,4 +35566,107 @@ maghabi
 
 
 
+hindi
+hindi
+hindi ginagawa
+hindi ginagawa
+hindi
+ako ay nakapag
+ako ay nakapag
+gagawin ko
+gusto ko sana
+ikaw ay
+iyan ay
+hindi noon
+hindi noon
+siya ay
+siya ay
+siya ay babae
+siya ay babae
+mayroon
+mayroon
+sila ay
+sila ay
+ano ang
+ano ang
+hindi pa ako
+hindi pa ako
+hindi sila
+hindi sila
+hindi kaya
+hindi gagawin
+kami ay nakapag
+gagawin mo
+gagawin mo
+nakapag ka
+heto
+heto
+sino ang
+sino ang
+hindi pa siya
+hindi pa siya
+gagawin nila
+nakapag sila
+gagawin natin
+hindi naman
+hindi naman
+ikaw
+iyong
+salamat
+salamat
+maraming salamat
+mga tao
+siguro
+siguro
+naghahanap
+naghahanap ng trabaho
+antas
+imbitasyon
+mga propesyon
+propesyon
+alt na karakter
+pero
+syempre
+congrats
+maligayang pagbabalik
+sori
+sori
+sige
+sige
+papunta na
+random na grupo
+i-whisper mo ako
+nakatali kapag sinuot
+nakatali kapag kinuha
+nakatali sa account
+mga paggaling
+enchant
+oo
+oo
+oo
+kita tayo
+kumusta ka
+ikaw naman
+tagahanap ng raid
+mga pagtawag
+manggagawa
+cooldown
+ninakaw na loot
+pagbabagsak ng presyo
+mahal
+pagra-raid
+
+pagbuo ng grupo
+lumipat ng layer
+pagbubukas ng kandado
+kahong may kandado
+mga kahong may kandado
+mga patong
+mga buff
+na-nerf
+wow
+naloko
+reklamador
+mga kaswal na manlalaro
+pamimintas
 ]==])

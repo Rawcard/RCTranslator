@@ -35566,4 +35566,107 @@ holdbar
 
 
 
+ikke
+ikke
+ikke
+ikke
+er ikke
+jeg har
+jeg har
+jeg vil
+jeg ville
+du er
+det er
+var ikke
+var ikke
+han er
+han er
+hun er
+hun er
+der er
+der er
+de er
+de er
+hvad er
+hvad er
+har ikke
+har ikke
+er ikke de
+er ikke de
+kunne ikke
+ville ikke
+vi har
+du vil
+du vil
+du har
+her er
+her er
+hvem er
+hvem er
+har ikke han
+har ikke han
+de vil
+de har
+vi vil
+er ikke helt
+er ikke helt
+du
+din
+tak
+tak
+tusind tak
+folk
+sandsynligvis
+sandsynligvis
+søger
+søger arbejde
+niveau
+invitation
+fag
+fag ét
+
+alligevel
+selvfølgelig
+tillykke
+velkommen tilbage
+undskyld
+undskyld
+okay
+okay
+på vej
+tilfældig gruppe
+hvisk til mig
+bindes ved brug
+bindes ved opsamling
+kontobundet
+helinger
+fortryllelse
+ja
+ja
+ja
+vi ses
+hvordan går det
+og dig
+raidsøger
+påkaldelser
+håndværker
+nedkøling
+stjålet loot
+underbyde
+dyr
+raide
+
+gruppedannelse
+skiftet lag
+låsedirkning
+låseboks
+låsebokse
+stakke
+
+nerfet
+wow
+narret
+klynkende
+afslappede spillere
+pindehuggeri
 ]==])

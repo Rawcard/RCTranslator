@@ -35566,4 +35566,107 @@ tilalom
 
 
 
+nem
+nem
+nem csinál
+nem csinál
+nem az
+nekem van
+nekem van
+majd
+szeretnék
+te vagy
+az
+nem volt
+nem volt
+ő az
+ő az
+ő nő
+ő nő
+van
+van
+ők
+ők
+mi az
+mi az
+nincs
+nincs
+nem azok
+nem azok
+nem tudott
+nem tenné
+nekünk van
+te fogsz
+te fogsz
+neked van
+itt van
+itt van
+ki az
+ki az
+neki nincs
+neki nincs
+ők fognak
+nekik van
+mi fogunk
+nem is
+nem is
+te
+a te
+kösz
+kösz
+nagyon köszönöm
+emberek
+valószínűleg
+valószínűleg
+keresek
+munkát keresek
+szint
+meghívás
+szakmák
+szakma
+altok
+mégis
+persze
+gratula
+üdv újra
+bocs
+bocs
+oké
+oké
+úton vagyok
+véletlen csapat
+suttogj nekem
+felvételkor kötődik
+felszedéskor kötődik
+fiókhoz kötött
+gyógyítás
+bűvölés
+ja
+ja
+ja
+szia később
+hogy vagy
+és te
+raidkereső
+idézések
+mesterember
+újratöltési idő
+elcsórt zsákmány
+alákínálás
+drága
+raidelés
+
+csapatalakítás
+réteget váltott
+zárnyitás
+zárt ládika
+zárt ládikák
+halmok
+erősítések
+gyengített
+hűha
+becsapva
+nyafogós
+alkalmi játékosok
+szőrszálhasogatás
 ]==])

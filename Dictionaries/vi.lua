@@ -35566,4 +35566,107 @@ phát súng
 
 được hoan hô
 
+không
+không
+không làm
+không làm
+không phải
+tôi đã
+tôi đã
+tôi sẽ
+tôi muốn
+bạn là
+đó là
+đã không
+đã không
+anh ấy là
+anh ấy là
+cô ấy là
+cô ấy là
+có
+có
+họ là
+họ là
+cái gì
+cái gì
+tôi chưa
+tôi chưa
+không phải họ
+không phải họ
+không thể
+sẽ không
+chúng tôi đã
+bạn sẽ
+bạn sẽ
+bạn đã
+đây là
+đây là
+ai là
+ai là
+chưa
+chưa
+họ sẽ
+họ đã
+chúng ta sẽ
+đâu có
+đâu có
+bạn
+của bạn
+cảm ơn nha
+cảm ơn nha
+cảm ơn rất nhiều
+mọi người
+chắc là
+chắc là
+tìm
+tìm việc
+cấp độ
+lời mời
+các nghề
+nghề
+nhân vật phụ
+nhưng mà
+tất nhiên
+chúc mừng
+chào mừng trở lại
+xin lỗi nha
+xin lỗi nha
+ok
+ok
+đang tới
+nhóm ngẫu nhiên
+nhắn riêng
+gắn khi trang bị
+gắn khi nhặt
+gắn với tài khoản
+hồi máu
+phù phép
+ừ
+ừ
+ừ
+hẹn gặp lại
+bạn khỏe không
+còn bạn
+tìm raid
+triệu hồi
+thợ thủ công
+thời gian hồi chiêu
+cướp đồ
+phá giá
+đắt
+đi raid
+người đi raid
+lập nhóm
+đổi lớp
+mở khóa
+hộp khóa
+các hộp khóa
+chồng
+hiệu ứng tăng cường
+bị giảm sức mạnh
+ôi
+bị lừa
+hay than vãn
+người chơi bình thường
+bắt bẻ
 ]==])

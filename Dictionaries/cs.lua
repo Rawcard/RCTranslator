@@ -35566,4 +35566,107 @@ dusit se
 
 
 
+ne
+ne
+nedělá
+nedělá
+není
+mám
+mám
+budu
+chtěl bych
+jsi
+to je
+nebyl
+nebyl
+on je
+on je
+ona je
+ona je
+je tam
+je tam
+oni jsou
+oni jsou
+co je
+co je
+nemám
+nemám
+nejsou
+nejsou
+nemohl
+nechtěl by
+máme
+budeš
+budeš
+máš
+tady je
+tady je
+kdo je
+kdo je
+nemá
+nemá
+budou
+mají
+budeme
+není to
+není to
+ty
+tvůj
+díky
+díky
+moc děkuji
+lidi
+asi
+asi
+hledám
+hledám práci
+úroveň
+pozvánka
+profese
+profesi
+alty
+ale
+jasně
+gratulace
+vítej zpět
+promiň
+promiň
+ok
+ok
+jsem na cestě
+náhodná skupina
+šeptej mi
+váže se při nasazení
+váže se při sebrání
+vázáno na účet
+léčení
+očarování
+jo
+jo
+jo
+zatím
+jak se máš
+a ty
+hledání raidu
+vyvolání
+řemeslník
+přebíjecí doba
+ukradený loot
+podstřelování cen
+drahý
+raidování
+
+tvoření skupiny
+přeskočil vrstvu
+páčení zámků
+zamčená schránka
+zamčené schránky
+stohy
+buffy
+nerfnutý
+páni
+oklamaný
+ufňukaný
+příležitostní hráči
+puntičkářství
 ]==])

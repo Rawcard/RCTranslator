@@ -35566,4 +35566,107 @@ kritizirati
 
 
 
+nije
+nije
+ne radi
+ne radi
+nije to
+imam
+imam
+hoću
+htio bih
+ti si
+to je
+nije bio
+nije bio
+on je
+on je
+ona je
+ona je
+ima
+ima
+oni su
+oni su
+što je
+što je
+nemam
+nemam
+nisu
+nisu
+nije mogao
+ne bi
+imamo
+ti ćeš
+ti ćeš
+ti imaš
+evo
+evo
+tko je
+tko je
+nema
+nema
+oni će
+oni imaju
+mi ćemo
+nije baš
+nije baš
+ti
+tvoj
+hvala
+hvala
+puno hvala
+ljudi
+vjerojatno
+vjerojatno
+tražim
+tražim posao
+razina
+pozivnica
+zanimanja
+zanimanje
+altovi
+ipak
+naravno
+čestitam
+dobrodošao natrag
+sori
+sori
+ok
+ok
+na putu sam
+nasumična grupa
+šapni mi
+veže se pri opremanju
+veže se pri podizanju
+vezano za račun
+lečenje
+čaranje
+da
+da
+da
+vidimo se
+kako si
+a ti
+pretraživač raidova
+prizivanja
+obrtnik
+vrijeme hlađenja
+ukraden plijen
+rušenje cijena
+skup
+raidanje
+
+okupljanje grupe
+promijenio sloj
+obijanje brava
+zaključana kutija
+zaključane kutije
+hrpe
+pojačanja
+oslabljen
+opa
+prevaren
+cmizdrav
+povremeni igrači
+cjepidlačiti
 ]==])
