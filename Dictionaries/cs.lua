@@ -6126,7 +6126,7 @@ bwonsamdi kosti periodický strach
 bwonsamdi's bota
 bwonsamdi's nálet
 bwonsamdi's vchod efekt
-
+od
 Celkově vzato
 Podle příručky
 Podle šablony
@@ -6479,7 +6479,7 @@ nemohu stůj smějící
 nemohu typ rychlý
 nemohu pracovat
 moci2
-
+Kanada
 zrušit 85149
 zrušit aktivace
 zrušit agatha
@@ -18495,7 +18495,7 @@ garrosh's autogram
 garrosh's zeppelin na oheň
 
 garrote - ticho
-
+plyn
 gas močový měchýř
 gas bomba
 gas bomba enabler
@@ -21133,7 +21133,7 @@ vykopnutý
 vykopnutý od skupina
 vykopnutý od cech
 vykopnutý od raid
-
+dítě
 kidney střela
 kids these dny
 zabít
@@ -21753,7 +21753,7 @@ zpráva
 zpráva received
 nepořádný
 messy běž
-
+potkal
 
 meta změněný
 Meta volba
@@ -21861,7 +21861,7 @@ upravit
 mogu runa
 mogu'shan trezory
 molten jádro
-
+máma
 okamžik
 Chvíle ticha
 okamžik z rok
@@ -22393,7 +22393,7 @@ ofsajd
 často
 často2
 og hráč
-
+ach
 Ale no tak
 Ale ne
 oh muž
@@ -22634,7 +22634,7 @@ ohromující
 overwhelming síla
 
 sova
-
+vlastní
 own tvůj chyby
 vlastněný
 smečka z wolves
@@ -23011,7 +23011,7 @@ priorita
 priorita cíl
 vězení
 cena
-
+profík
 pro hráč
 
 pravděpodobně
@@ -23189,7 +23189,7 @@ Seskupte se u mě
 shromažďování
 rallying křik
 beran usage vysoký
-
+běžel
 náhodný bojiště
 náhodný otázka
 dosah
@@ -23348,7 +23348,7 @@ repairs zde
 nahlásit
 hlášení jeho
 hlášení papír
-
+hlášený
 repositioning boss
 reputace
 
@@ -23359,7 +23359,7 @@ rerolled k
 vzkříšení
 Vzkřis mě
 vzkříšení mě prosím
-
+výzkum
 
 rezerva skvrna
 resetuj
@@ -23381,7 +23381,7 @@ odhodlání conflict
 
 respekt
 
-
+zodpovědný
 
 odpočívat
 
@@ -23412,7 +23412,7 @@ Vracející se hráč
 pomsta
 
 revered s
-
+recenze
 reviewing že setři
 
 
@@ -23506,7 +23506,7 @@ Nesmysl
 rubín
 
 
-
+pravidlo
 pravidla jsou pravidla
 rumor má to
 běžet
@@ -23545,8 +23545,8 @@ běží
 
 rushing jade vítr
 rushing k max úroveň
-
-
+Rusko
+ruský
 rusty dnes
 s úroveň
 
@@ -23568,7 +23568,7 @@ safety v numbers
 řekl
 
 plat
-
+prodej
 sůl
 slaný
 slaný hráč
@@ -23600,7 +23600,7 @@ safír
 
 
 Uspokojivé
-
+sobota
 divoký obrana
 divoký řev
 zachránit
@@ -23704,7 +23704,7 @@ vidět ty brzy
 vidět ty zítra
 vidět2
 semeno
-
+vidění
 seeing velký obrázek
 Vypadá to
 viděný
@@ -23735,15 +23735,15 @@ odesílání
 sending to
 sending nálada
 
-
+starší
 citlivý
 sensitive téma
 poslaný
 poslaný k stín říše
 Pokračování
-
+série
 vážný
-
+vážně
 had žihadlo
 
 server
@@ -23765,7 +23765,7 @@ sedm
 
 
 seventy pět procento
-
+několik
 
 
 sha z hněv
@@ -23790,7 +23790,7 @@ stínforma
 stínzuřivost
 shadowmoon údolí
 stínkrok
-
+bude
 Půjdeme na to
 
 šaman
@@ -23798,7 +23798,7 @@ Půjdeme na to
 
 
 
-
+sdílet
 share toto
 žralok
 
@@ -23832,7 +23832,7 @@ hovno stává se
 
 sholazar nádrž
 
-
+obchod
 nákup
 nákup mall
 krátký
@@ -23858,8 +23858,8 @@ křik
 ukázat
 ukaž nahoru na čas
 ukázat2
-
-
+ukázal
+ukazuje
 
 shrine z sedm hvězdy
 shrine z dva moons
@@ -23881,7 +23881,7 @@ obléhání z orgrimmar
 
 
 
-
+znamení
 sign nahoru
 sign nahoru pro raid
 signál
@@ -23908,11 +23908,11 @@ sim výsledek
 sim sebe
 
 
+podobný
 
 
 
-
-
+jednoduchý
 
 od
 od Klasika
@@ -23931,9 +23931,9 @@ sestra3
 sedět
 sedět dolů
 
-
+sedí
 sitting ven
-
+situace
 Sedy-lehy
 šest
 
@@ -24079,7 +24079,7 @@ měkký počítadlo
 sluneční paprsek
 sluneční energie
 Sluneční soustava
-
+prodáno
 Vyprodáno
 voják
 pevný
@@ -24140,7 +24140,7 @@ source prosím
 jih
 jih strana
 
-
+prostor
 
 spam chat
 
@@ -24174,7 +24174,7 @@ kouzlo spěch
 kouzlo moc
 kouzlo odraz
 kouzla
-
+utratit
 
 pavouk
 Vyklopit to
@@ -24238,7 +24238,7 @@ stůj na značka
 stát na runa
 stůj na x
 
-
+stojí
 
 hvězda
 hvězda značka
@@ -24263,7 +24263,7 @@ statistika
 statistika priorita
 statistika weights
 statistically lepší
-
+stav
 zůstat
 zůstaň zpět
 zůstat klidný
@@ -24374,7 +24374,7 @@ proud
 
 streamování
 streaming služba
-
+ulice
 síla
 síla v numbers
 
@@ -24409,10 +24409,10 @@ omráčený
 hloupý
 hloupý fucker
 hloupý2
-
+styl
 
 sub čas
-
+předmět
 subjectively lepší
 suboptimal volba
 předplatné
@@ -24425,8 +24425,8 @@ Náhradník hráč
 subtlety lotr
 
 
-
-
+úspěšný
+takový
 such jako
 Takový je život
 
@@ -24458,7 +24458,7 @@ přivolávání
 přivolávání hráči
 přivolávání kámen
 slunce
-
+neděle
 rozštěp brnění
 sunk cena
 slunečný
@@ -24530,7 +24530,7 @@ meč a štít
 systém
 
 tabard
-
+stůl
 
 
 krejčí
@@ -24585,7 +24585,7 @@ mluvit to ven
 mluvit hovno
 mluvit k každý jiný
 
-
+mluví
 talking hovno
 
 talks hovno
@@ -24659,7 +24659,7 @@ teleport
 říct mě
 říct mě o to
 říct2
-
+říká
 
 teplota
 temperature upouští
@@ -24873,7 +24873,7 @@ nejhorší je nad
 jejich
 
 je
-
+sami
 pak
 pak2
 theoretically lepší
@@ -24893,8 +24893,8 @@ tam bude být
 tam ya jdi
 tam ty jdi
 tam2
-
-
+proto
+tyto
 Diplomová práce
 oni
 oni jsou
@@ -24985,7 +24985,7 @@ toto cesta
 toto týden
 Tento víkend
 toto bude pracovat
-
+ty
 those byli dny
 ačkoli
 myšlenka
@@ -25028,7 +25028,7 @@ hromblaf
 
 hrombouře
 
-
+tedy
 
 tied nahraj
 úroveň kus
@@ -25068,7 +25068,7 @@ unavený jako peklo
 unavený2
 
 titan runový kámen
-
+název
 
 Ve zkratce
 
@@ -25149,7 +25149,7 @@ příliš mnoho
 příliš hodně
 příliš hodně hrozba
 příliš měkký pro toto hra
-
+vzal
 To trvalo
 
 zub
@@ -25196,7 +25196,7 @@ směrem
 směrem2
 věž
 věž2
-
+město
 
 toxický
 toxický chat
@@ -25236,7 +25236,7 @@ odpad mob
 odpad hráč
 odpad mluvit
 odpad úroveň
-
+cestovat
 travel forma
 poklad
 
@@ -25269,7 +25269,7 @@ trollování meme
 pravda
 pravda a nepravda
 pravda2
-
+opravdu
 Trumf
 důvěra
 Věř mi
@@ -25304,7 +25304,7 @@ otočit to nahoru
 otočit vlevo
 otočit vpravo
 otočit boss
-
+otočil
 otáčení dolů graphics
 Zlomový bod
 
@@ -25416,7 +25416,7 @@ unironically hrozný
 united my stůj
 
 unleashed zuřivost
-
+pokud ne
 
 
 Smůla
@@ -25433,7 +25433,7 @@ Nerozumný
 nestabilní utrpení
 nestabilní spojení
 Nezastavitelný
-
+dokud
 Zase někdy příště
 
 nahoru
@@ -25487,7 +25487,7 @@ useless člen
 using obnova
 using lektvar
 using pre hrnec
-
+obvykle
 utgarde nech si
 vyslov selhání
 vyslov idiot
@@ -25519,7 +25519,7 @@ prodejce2
 
 
 
-
+verze
 velmi
 velmi rewarding
 velmi brzy
@@ -25607,9 +25607,9 @@ chtít
 chtít jídlo
 chtít2
 chtít3
+chtěl
 
-
-
+chce
 válka
 válka a mír
 
@@ -25764,7 +25764,7 @@ zbraň2
 zbraně chlad
 zbraně volný
 zbraně horký
-
+nosit
 Opotřebení
 počasí
 
@@ -25776,7 +25776,7 @@ týden2
 
 weekly boss
 weekly úkol
-
+týdny
 váha
 
 divný
@@ -26001,7 +26001,7 @@ celýnějaký meme
 
 
 kurva
-
+čí
 proč
 proč jsem já stále awake
 proč jsou ty zde
@@ -26013,8 +26013,8 @@ proč ne
 proč ne zkusit
 proč na země
 proč2
-
-
+široký
+manželka
 
 
 Divoké zvíře
@@ -26046,7 +26046,7 @@ větrný
 křídlo to
 
 vítěz
-
+vítězný
 vyhrává
 zima
 zimauchopit
@@ -26081,7 +26081,7 @@ s ty
 s ty vše cesta
 s2
 s3
-
+během
 bez
 Svědci
 čaroděj
@@ -26090,7 +26090,7 @@ probudil nahoru brzy
 probudil nahoru pozdě
 vlk
 žena
-
+vyhrál
 nebudu
 nebudu stát se znovu
 úžasný
@@ -26148,9 +26148,9 @@ by mít
 by ne
 by ty líbit se
 by ty mysl
-
+nechtěl by
 rána
-
+páni teda
 wow žeton
 dobře zahráno
 Zabalit dárek
@@ -26162,13 +26162,13 @@ hněv
 
 psát
 
-
-
+psaní
+napsaný
 špatný
 špatný pozice
 špatný překlad
 špatný2
-
+napsal
 wrote špatný věc
 
 co to je
@@ -26187,7 +26187,7 @@ x marks cíl
 
 
 
-
+jo jo
 
 rok
 rok2
@@ -26397,7 +26397,7 @@ jsme
 není
 nemohu
 nebudu
-
+pane
 
 
 
@@ -26406,14 +26406,14 @@ volání
 
 
 
-
-
+budu
+chci
 
 
 trochu
 
 
-
+už ne
 každýtělo
 
 
@@ -26430,9 +26430,9 @@ paní
 
 vypnuto
 použitý
-
-
-
+někdy
+pryč
+hodně
 veřejný
 ženy
 případ
@@ -26441,45 +26441,45 @@ muži
 práce
 služba
 používám
-
+za
 kurz
 nejméně
 znamená
 zprávy
-
+schopný
 ostatní
 sociální
 fakt
 jediný
-
-
-
+jinak
+záležitost
+trochu
 minulost
 kvůli
-
+budoucnost
 zda
 dále
-
+hlavní
 umění
 dostupný
 bývalý
-
+děti
 seznam
 aktuální
 slyšel
 studovat
-
+sebe
 studenti
 slova
-
-
+deska
+cena
 zdá se
-
+problém
 body
 výsledky
 termín
 datum
-
+stránka
 zahrnout
 rodiče
 celkem
@@ -26487,13 +26487,13 @@ stalo se
 osobní
 bezpečnost
 pár
-
+stát se
 
 soukromý
 problémy
 práva
 smysl
-
+pohled
 
 asi
 zájem
@@ -26512,13 +26512,13 @@ sazba
 
 obrázek
 skupiny
-
+na
 různé
 vedl
 nižší
 kvalita
 zapojený
-
+jazyk
 pán
 související
 podmínky
@@ -26532,12 +26532,12 @@ rasa
 zdát se
 prostě
 
-
-
-
+začal
+postava
+ty
 části
 pravidla
-
+úspěch
 směrem k
 způsoby
 vytvořen
@@ -26551,19 +26551,19 @@ případy
 poznámka
 procent
 nedávný
-
+rovně
 navštívit
 povoleno
 fanoušci
 růst
 zahrnuto
-
+odpověď
 konkrétní
 standardní
 omezený
 vyžadováno
 utratil
-
+přes
 dívám se
 přídavek
 rozdíl
@@ -26572,7 +26572,7 @@ tlak
 
 ženský
 individuální
-
+přední
 míle
 zvláštní
 
@@ -26581,7 +26581,7 @@ druh
 všude
 turné
 za hranicí
-
+podmínky
 síly
 čísla
 významný
@@ -26590,7 +26590,7 @@ oblíbený
 manažer
 fotka
 zveřejnil
-
+bezpečnost
 zní
 týmy
 oznámil
@@ -26600,11 +26600,11 @@ pokračoval
 stojí
 navržen
 očekávaný
-
+stane se
 zahrnuje
 zvláště
 hodit se
-
+obecně
 cíle
 musím
 zajímá
@@ -26614,10 +26614,10 @@ materiál
 pojmenovaný
 
 produkt
-
-
+běžný
+jednotka
 dělníci
-
+funkce
 rostoucí
 obraz
 většina
@@ -26638,24 +26638,24 @@ představit si
 dopad
 nedostatek
 nejnovější
-
+vícenásobný
 starší
 prošel
 obrázky
 aktivity
 soutěž
 přímý
-
+velký
 zvýšený
 štěstí
 jména
 zdroje
-
+údajný
 chycen
 přímo
 řízení
-
-
+větší
+největší
 stroj
 všimnout si
 plánování
@@ -26664,13 +26664,13 @@ základní
 auta
 efekty
 plně
-
+vysoce
 držím
 mužský
 realita
-
+místo
 postavy
-
+spousta
 ceny
 účel
 ukazuji
@@ -26690,8 +26690,8 @@ dávám
 sekundy
 hvězdy
 chodím
-
-
+výměna
+zjištění
 umístěn
 ochrana
 dosáhl
@@ -27323,17 +27323,17 @@ trpět
 skladby
 
 
-
+stát
 státy
 národní
 spojený
-
+soud
 univerzita
 mezinárodní
 vývoj
 služby
 média
-
+ne
 politický
 vzdělání
 vysoká škola
@@ -27346,13 +27346,13 @@ průmysl
 záležitosti
 společnosti
 vyšší
-
-
+politika
+společnost
 přidáno
 lékařský
-
-
-
+účet
+výroba
+země
 federální
 vedení
 centrální
@@ -27362,7 +27362,7 @@ ekonomický
 článek
 technologie
 webová stránka
-
+rada
 finanční
 unie
 kariéra
@@ -27374,7 +27374,7 @@ ministr
 produkty
 kultura
 století
-
+síť
 poskytnuto
 prodej
 
@@ -27393,7 +27393,7 @@ pracovní místa
 studie
 stavba
 příjem
-
+prohlášení
 centrum
 vyvinutý
 tajemník
@@ -27404,7 +27404,7 @@ rodiny
 správa
 rakovina
 civilní
-
+zásoba
 komerční
 operace
 organizace
@@ -27412,15 +27412,15 @@ analýza
 komise
 manželství
 pacienti
-
+založený
 programy
 záznamy
-
+zprávy
 přidružený
 zákony
-
+strany
 rostlina
-
+dohoda
 národ
 sazby
 agentura
@@ -27431,14 +27431,14 @@ výkonný
 hala
 hmota
 důstojníci
+operace
 
-
-
+vyrobený
 přihláška
 rozhovor
-
+vražda
 severní
-
+předchozí
 náboženský
 
 projev

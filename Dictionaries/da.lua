@@ -18567,7 +18567,7 @@ panserhandsker af unbound hengivenhed
 gav
 gavis greyshield kredit
 
-
+bøsse
 gazban vand form
 blik
 blik af occu'thar
@@ -21133,7 +21133,7 @@ sparkede
 sparkede fra gruppe
 sparkede fra laug
 sparkede fra raid
-
+knægt
 kidney skud
 kids dessa dage
 dræbe
@@ -21753,7 +21753,7 @@ besked
 besked received
 rodet
 messy løb
-
+mødte
 
 meta ændret
 Meta-valg
@@ -21861,7 +21861,7 @@ modern nærm
 mogu rune
 mogu'shan hvælvinger
 molten kerne
-
+mor
 øjeblik
 Et øjebliks stilhed
 øjeblik af år
@@ -22229,7 +22229,7 @@ knude capped
 knude indkommende
 støj
 støjende
-
+ingen
 faglitteratur
 nonprofit
 
@@ -22393,7 +22393,7 @@ offside
 ofte
 ofte2
 og spiller
-
+åh
 Åh kom nu
 Åh nej
 oh mand
@@ -22634,7 +22634,7 @@ overwhelmed følelse
 overwhelming kraft
 
 uggla
-
+egen
 own din fejl
 ejet
 flok af wolves
@@ -23140,7 +23140,7 @@ hurtigt2
 tyst
 stop spil
 stop spil for nu
-
+ret
 quite hård
 
 kanin
@@ -23189,7 +23189,7 @@ Saml jer om mig
 
 rallying råb
 vædder usage høj
-
+løb
 tilfældig slagmark
 tilfældig spørgsmål
 rækkevidde
@@ -23206,7 +23206,7 @@ sjælden ridedyr
 
 råtta
 rated slagmark
-
+hellere
 rather ikke
 
 forhold
@@ -23227,7 +23227,7 @@ læs taktik
 læs dem
 læs2
 læs3
-
+læsning
 
 redo
 klar tjek
@@ -23244,7 +23244,7 @@ virkelig2
 virkelig3
 rige
 rige rang
-
+grund
 Rimelig
 genfødsel
 
@@ -23253,7 +23253,7 @@ rebuilding laug
 
 ta emot
 ta emot2
-
+modtaget
 
 For nylig
 
@@ -23348,7 +23348,7 @@ repairs her
 anmelde
 melden
 rapport papir
-
+rapporteret
 repositioning boss
 omdømme
 
@@ -23359,7 +23359,7 @@ rerolled til
 genoplivning
 Res mig
 genoplivning mig vær venlig
-
+forskning
 
 reserve plet
 nulstil
@@ -23381,7 +23381,7 @@ beslutsomhed conflict
 
 respekt
 
-
+ansvarlig
 
 hvile
 
@@ -23412,7 +23412,7 @@ Vendt tilbage-spiller
 hævn
 
 revered med
-
+anmeldelse
 reviewing at tør
 
 
@@ -23506,7 +23506,7 @@ Skrald
 rubin
 
 
-
+regel
 regler er regler
 rumor har det
 løbe
@@ -23545,8 +23545,8 @@ løber
 
 rushing jade vind
 rushing til maks niveau
-
-
+Rusland
+russisk
 rusty i dag
 s niveau
 
@@ -23568,7 +23568,7 @@ safety i numbers
 sagde
 
 løn
-
+salg
 
 salt
 salt spiller
@@ -23600,7 +23600,7 @@ safir
 
 
 Tilfredsstillende
-
+lørdag
 vild forsvar
 vild brøl
 redde
@@ -23704,7 +23704,7 @@ se du snart
 se du i morgen
 se2
 frö
-
+ser
 seeing stor billede
 Ser ud som
 set
@@ -23735,15 +23735,15 @@ sender
 sending det
 sending stemning
 
-
+ældre
 følsom
 sensitive emne
 sendt
 sendt til skygge rige
 Efterfølger
-
+serie
 alvorlig
-
+seriøst
 slange stik
 
 server
@@ -23765,7 +23765,7 @@ syv
 
 
 seventy fem procent
-
+flere
 
 
 sha af vrede
@@ -23790,7 +23790,7 @@ skyggeform
 skyggeraseri
 shadowmoon dal
 skyggetrin
-
+skal nok
 Skal vi
 
 shaman
@@ -23798,7 +23798,7 @@ shaman klasse
 skam
 skammindre
 
-
+dele
 share dette
 haj
 
@@ -23858,8 +23858,8 @@ råb
 vis
 vis op på tid
 vis2
-
-
+viste
+viser
 
 shrine af syv stjerner
 shrine af to moons
@@ -23881,7 +23881,7 @@ belejring af orgrimmar
 
 
 
-
+skilt
 sign op
 sign op for raid
 signal
@@ -23908,11 +23908,11 @@ sim resultat
 sim dig selv
 
 
+lignende
 
 
 
-
-
+enkel
 
 siden
 siden Klassisk
@@ -23931,7 +23931,7 @@ syster3
 sitta
 sätt dig
 
-
+sidder
 sitting ud
 
 Mavebøjninger
@@ -24079,7 +24079,7 @@ blød tæller
 sol stråle
 sol energi
 Solsystemet
-
+solgt
 Udsolgt
 soldat
 solid
@@ -24140,7 +24140,7 @@ source vær venlig
 syd
 syd side
 
-
+rum
 
 spam chat
 
@@ -24174,7 +24174,7 @@ trolddom hast
 trolddom kraft
 trolddom spejling
 trolddomme
-
+bruge
 
 spindel
 Røbe hemmeligheden
@@ -24238,7 +24238,7 @@ stå på markør
 stå på rune
 stå på x
 
-
+står
 
 stjerne
 stjerne mærke
@@ -24374,7 +24374,7 @@ ström
 
 streaming
 streaming tjeneste
-
+gade
 styrke
 styrke i numbers
 
@@ -24409,10 +24409,10 @@ lammet
 dum
 dum fucker
 dum2
-
+stil
 
 sub tid
-
+emne
 subjectively bedre
 suboptimal valg
 abonnement
@@ -24425,8 +24425,8 @@ Erstatning spiller
 subtlety skurk
 
 lyckas
-
-
+succesfuld
+sådan
 such som
 Sådan er livet
 suger
@@ -24458,7 +24458,7 @@ tilkaldelse
 tilkaldelse spillere
 tilkaldelse sten
 sol
-
+søndag
 kløv rustning
 sunk omkostning
 solrig
@@ -24530,7 +24530,7 @@ sværd og skjold
 system
 
 våbenkjortel
-
+bord
 
 
 skrædder
@@ -24585,7 +24585,7 @@ tal det ud
 tal lort
 tal til hver anden
 
-
+snakker
 talking lort
 
 talks lort
@@ -24659,7 +24659,7 @@ fortelle
 fortæl mig
 fortæl mig om det
 fortæl2
-
+fortæller
 
 temperatur
 temperature taber
@@ -24873,7 +24873,7 @@ sämst er over
 deras
 
 dem
-
+sig selv
 så
 så2
 theoretically bedre
@@ -24893,7 +24893,7 @@ der vil være
 der ya gå
 der du gå
 der2
-
+derfor
 dessa
 Afhandling
 de
@@ -25028,7 +25028,7 @@ tordenbluff
 
 tordenstorm
 
-
+således
 
 tied optag
 niveau stykke
@@ -25068,7 +25068,7 @@ træt som helvede
 træt2
 
 titan runesten
-
+titel
 tuttar
 Kort sagt
 
@@ -25149,7 +25149,7 @@ for mange
 for meget
 for meget hot
 for blød for dette spil
-
+tog
 Det tog sin tid
 
 tand
@@ -25236,7 +25236,7 @@ skrald mobb
 skrald spiller
 skrald tal
 skrald niveau
-
+rejse
 travel form
 skat
 
@@ -25269,7 +25269,7 @@ trolling meme
 sandt
 sandt og falsk
 sandt2
-
+virkelig
 Trumfkort
 tillid
 Stol på mig
@@ -25304,7 +25304,7 @@ drej det op
 drej venstre
 drej højre
 drej boss
-
+vendte
 drejer ned graphics
 Vendepunkt
 
@@ -25416,7 +25416,7 @@ unironically grusom
 united vi stå
 
 unleashed raseri
-
+medmindre
 
 
 Uheldig
@@ -25433,7 +25433,7 @@ Urimelig
 ustabil lidelse
 ustabil forbindelse
 Ustoppelig
-
+indtil
 Til næste gang
 
 op
@@ -25487,7 +25487,7 @@ användarnamn
 using nedkøling
 using trylledrik
 using pre gryde
-
+normalt
 utgarde behold
 ytr fiasko
 ytr idiot
@@ -25607,9 +25607,9 @@ vil
 vil mad
 vil2
 vil3
+ville
 
-
-
+vil have
 krig
 krig og fred
 
@@ -25764,7 +25764,7 @@ våben2
 våben kold
 våben fri
 våben varm
-
+have på
 Slid
 väder
 
@@ -25776,7 +25776,7 @@ uge2
 
 weekly boss
 weekly opgave
-
+uger
 vægt
 
 underlig
@@ -26001,7 +26001,7 @@ helnogle meme
 
 
 luder
-
+hvis
 hvorfor
 hvorfor er jeg stadig awake
 hvorfor er du her
@@ -26014,7 +26014,7 @@ hvorfor ikke prøv
 hvorfor på jord
 hvorfor2
 bred
-
+kone
 
 
 Vildt dyr
@@ -26046,7 +26046,7 @@ vin
 vinge det
 
 vinder
-
+vindende
 vinder
 vinter
 vintergreb
@@ -26081,7 +26081,7 @@ med du
 med du alle vej
 med2
 med3
-
+inden for
 uden
 Vidner
 troldmand
@@ -26090,7 +26090,7 @@ vågnede op tidlig
 vågnede op sen
 ulv
 kvinde
-
+vandt
 vil ikke
 vil ikke ske igen
 vidunderlig
@@ -26148,7 +26148,7 @@ ville have
 ville ikke
 ville du kunne lide
 ville du sind
-
+ville ikke have
 sår
 
 wow symbol
@@ -26162,13 +26162,13 @@ vrede
 
 skrive
 
-
-
+skrivning
+skrevet
 forkert
 forkert position
 forkert oversættelse
 forkert2
-
+skrev
 wrote forkert ting
 
 hvad i helvede
@@ -26187,7 +26187,7 @@ x marks mål
 
 
 
-
+jep
 
 år
 år2
@@ -26397,7 +26397,7 @@ vi er
 er ikke
 kan ikke
 vil ikke
-
+hr.
 
 
 
@@ -26406,14 +26406,14 @@ kalder
 
 
 
-
-
+skal
+vil
 
 
 lidt
 
 
-
+længere
 hverkropp
 
 
@@ -26431,8 +26431,8 @@ dame
 slukket
 brugt
 nogensinde
-
-
+væk
+meget
 offentlig
 kvinder
 tilfælde
@@ -26441,7 +26441,7 @@ mænd
 
 tjeneste
 bruger
-
+pr.
 kursus
 mindst
 betyder
@@ -26451,35 +26451,35 @@ andre
 
 faktum
 enkelt
-
+ellers
 sag
-
+lidt
 fortid
 på grund af
-
-
-
-
+fremtid
+om
+yderligere
+stor
 kunst
 tilgængelig
-
-
-
+tidligere
+unger
+liste
 nuværende
 hørt
 studere
-
+selv
 studerende
-
+ord
 bræt
-
-
-
-
+pris
+virker
+problem
+point
 resultater
 udtryk
 dato
-
+side
 inkludere
 forældre
 
@@ -26503,16 +26503,16 @@ områder
 blev
 bøger
 levere
-
-
+spørgsmål
+forhold
 kilde
 værdi
 officiel
-
+sats
 
 billede
 grupper
-
+på
 forskellige
 førte
 lavere
@@ -26528,44 +26528,44 @@ anset
 i øjeblikket
 begivenheder
 udenlandsk
-
+løb
 synes
 simpelthen
 
-
+begyndte
 figur
-
+dem
 dele
 regler
 succes
-
+mod
 måder
-
+skabt
 fulgte
 professionel
 udgivet
 risiko
 bold
-
+kort
 sager
 
 procent
 nylig
-
+lige
 besøge
 tilladt
 
 vækst
 inkluderet
-
+svar
 specifik
 
 begrænset
 påkrævet
-
+brugte
 
 ser
-
+tilføjelse
 forskel
 planer
 pres
@@ -26573,15 +26573,15 @@ tekst
 kvindelig
 individuel
 førende
-
+mil
 særlig
 
 sektion
 slags
 overalt
-
+turné
 ud over
-
+betingelser
 kræfter
 numre
 betydelig
@@ -26590,11 +26590,11 @@ niveauer
 
 foto
 postede
-
+sikkerhed
 lyder
-
+hold
 annonceret
-
+spørger
 samling
 fortsatte
 koster
@@ -26602,28 +26602,28 @@ designet
 forventet
 sker
 inkluderer
-
+især
 passe
-
-
-
+generelt
+mål
+må
 interesseret
-
+dommer
 linjer
 materiale
 navngivet
 
 produkt
-
+almindelig
 enhed
 arbejdere
 funktioner
 voksende
-
+billede
 flertal
 mente
 åbning
-
+mening
 fysisk
 nå
 største
@@ -26645,36 +26645,36 @@ billeder
 aktiviteter
 konkurrence
 direkte
-
+storslået
 øget
 held
 navne
 ressourcer
-
-
-
+formodet
+fanget
+direkte
 kører
-
-
+større
+største
 maskine
 bemærke
 planlægning
 vist
-
+grundlæggende
 biler
 effekter
 fuldt
-
-
+yderst
+holder
 mandlig
 virkelighed
-
+sted
 karakterer
 masser
 priser
 formål
 viser
-
+bruger
 kommentarer
 betydning
 
@@ -26689,13 +26689,13 @@ tilbød
 lægger
 sekunder
 stjerner
-
-
-
+går
+udveksling
+fund
 placeret
 beskyttelse
 nåede
-
+tur
 kongelig
 underskrevet
 typer
@@ -27323,7 +27323,7 @@ lide
 
 
 
-
+stat
 stater
 
 forenet
@@ -27333,7 +27333,7 @@ universitet
 udvikling
 tjenester
 medier
-
+ikke
 politisk
 uddannelse
 
@@ -27346,7 +27346,7 @@ industri
 emner
 virksomheder
 højere
-
+politik
 samfund
 tilføjet
 medicinsk
@@ -27362,11 +27362,11 @@ ejendom
 artikel
 teknologi
 hjemmeside
-
+råd
 finansiel
 
 karriere
-
+udgivet
 systemer
 skoler
 distrikt
@@ -27375,12 +27375,12 @@ produkter
 kultur
 århundrede
 netværk
-
+leveret
 salg
 
 forening
 hovedstad
-
+udvalg
 konference
 befolkning
 
@@ -27394,7 +27394,7 @@ studier
 byggeri
 indkomst
 udtalelse
-
+center
 udviklet
 sekretær
 historier
@@ -27420,7 +27420,7 @@ tilknyttet
 love
 partier
 plante
-
+aftale
 
 satser
 agentur

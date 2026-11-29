@@ -220,7 +220,7 @@ Aceptado
 invitación aceptada
 aceptando resucitar
 aceptando espíritu sanador
-
+acceso
 Consola de control de acceso
 Aclimatación
 logro
@@ -640,7 +640,7 @@ Adiestramiento en agilidad
 Agilidad VIII
 Agitar charca
 Invisibilidad de Agmar
-
+hace
 agogridon matar crédito
 Armadura agonizante
 Llamas agonizantes
@@ -1113,7 +1113,7 @@ munición
 Cohetes de carro de munición
 Cólera de Amnennar
 
-
+entre
 Amoroso
 Gallo amoroso
 cantidad
@@ -4614,7 +4614,7 @@ Portal explotado
 Sebordisco
 Cachiporrazo
 Golpe aporreador
-
+azul
 Aura azul
 Destierro azul
 Estado de destierro azul
@@ -5682,7 +5682,7 @@ Transformación de escoba
 hermano
 hermano2
 hermano3
-
+trajo
 marrón
 Tortuga dragón marrón
 Elekk marrón
@@ -5828,7 +5828,7 @@ error abuso
 Pisotear bicho
 Enjambre de bichos
 Aplastabichos
-
+construir
 Construir barricada
 Construir bombardero
 Construir catapulta
@@ -5844,7 +5844,7 @@ Construir máquina de asedio
 Construir rompevientos
 
 constructor confirmación
-
+edificio
 Construyendo un ensamblaje
 Fuego de edificación
 Velocidad de edificación
@@ -6479,7 +6479,7 @@ no puedo detener riendo
 no puedo tipo rápido
 no puedo trabajo
 poder2
-
+Canadá
 cancelar 85149
 Cancelar activación
 Cancelar Agatha
@@ -10865,7 +10865,7 @@ La alegría del extractor de datos
 Escanear datos
 Corriente de datos
 fechado
-
+hija
 Hija de la llama
 Bramido desalentador
 Manoplas desalentadoras
@@ -11736,7 +11736,7 @@ Ira desesperada
 Resolución desesperada
 Velocidad desesperada
 Aguante desesperado
-
+a pesar de
 Desaparición de criado
 postre
 dest polvo Deflagración
@@ -11840,7 +11840,7 @@ Potencia de Resguardo destructivo
 Destructoláser
 detalle
 detalle orientado
-
+detalles
 detained cultist crédito
 Prueba de no provocar
 Detectar
@@ -13071,7 +13071,7 @@ Bebiendo
 Beber brebaje de Cebadiz
 
 Goteo
-
+conducir
 Dirigir bombardero
 Clavar pica de Nimboya
 conductor
@@ -15212,7 +15212,7 @@ superado el expectación
 excelente
 Excelente trabajo
 Asiento de Excelsior
-
+excepto
 exception a el regla
 Salud excepcional
 Maná excepcional
@@ -18564,7 +18564,7 @@ Guanteletes de orden de combate
 Guanteletes de la Torre de Hierro
 Guanteletes del mar
 Guanteletes de devoción desatada
-
+dio
 gavis greyshield crédito
 Romperrunas de Gavrock
 
@@ -18680,7 +18680,7 @@ obtener bien pronto
 obtener con el veces
 obtener wrecked
 obtener tu cabeza fuera
-
+consigue
 obteniendo
 Haciendo migas con el Shadopan
 Va mejorando
@@ -18901,7 +18901,7 @@ dar2
 dado
 dado derecha clic instrucción
 dado que
-
+da
 dando
 dando a mano
 gizelton caravana
@@ -19860,7 +19860,7 @@ Compañero de hermandad
 hermandades
 Culpa
 culpable
-
+arma
 Corazonada
 chaval
 chicos
@@ -20329,7 +20329,7 @@ cómo está trucos
 cómo2
 cómo3
 
-
+sin embargo
 howl de terror
 howling explosión
 Fiordo Aullante
@@ -20360,7 +20360,7 @@ rápido
 doler
 doliendo
 duele
-
+esposo
 
 hymn de esperanza
 expectación
@@ -20844,7 +20844,7 @@ incomparably Brazales mejores
 aumento
 increíble
 
-
+independiente
 
 Índigo
 En interior
@@ -20884,8 +20884,8 @@ instancias
 Instantáneo
 instantáneo lanzar
 Un clásico instantáneo
-
-
+en cambio
+seguro
 intelecto
 
 intentional alimentador
@@ -21019,7 +21019,7 @@ su un tie
 su un Mejorar
 su no un Mejorar
 su no cohete ciencia
-
+sí mismo
 
 Directo
 burro
@@ -21091,7 +21091,7 @@ solo ala eso
 solo desperté arriba
 solo2
 solo3
-
+justicia
 puntos de justicia
 
 justificar que
@@ -21113,7 +21113,7 @@ mantener tu cabeza arriba
 
 barril aplastar
 
-
+mantuvo
 kept su genial
 llave
 llave nivel
@@ -21248,7 +21248,7 @@ Lava
 lava ráfaga
 lava latigazo
 
-
+ley
 Imposición de manos
 
 perezoso
@@ -21392,7 +21392,7 @@ gustar comparing
 gustar para example
 Como dije
 
-
+probable
 gusta
 
 
@@ -21413,7 +21413,7 @@ escuchar a el estrategia
 Escuchad
 listening a Música
 
-
+literalmente
 
 poco
 perrita
@@ -21426,9 +21426,9 @@ vivo música
 vivo con eso
 vivir2
 vivir3
-
+vivió
 lived arriba a el expectación
-
+vidas
 vivo
 vivo bomba
 vivo en un fantasy
@@ -21491,7 +21491,7 @@ mirar en el brillante lado
 Cuidado
 mirar el otro camino
 mirar2
-
+miró
 Mirando
 buscando para a hermandad
 Buscar grupo
@@ -21539,7 +21539,7 @@ amor eso
 amor que
 Me encanta este juego
 amar2
-
+amado
 
 ama
 amando este
@@ -21661,7 +21661,7 @@ mercado precio
 marcado objetivos
 marksmanship Cazador
 
-
+casado
 
 
 
@@ -21678,7 +21678,7 @@ Maestro de ghouls
 
 maestría
 maestría estadística
-
+partido
 colega
 
 mathematically Brazales mejores
@@ -21753,7 +21753,7 @@ mensaje
 mensaje received
 
 messy correr
-
+conoció
 meta
 meta cambió
 elección meta
@@ -21854,14 +21854,14 @@ móvil reparar
 
 Moderar
 
-
+moderno
 modern acercarse
 
 
 mogu runa
 
 Núcleo de Magma
-
+mamá
 momento
 Un momento de silencio
 momento de el año
@@ -22382,15 +22382,15 @@ Extraoficialmente
 off-mano
 ofendido
 ofensivo
-
+oferta
 mano izquierda
-
+oficina
 oficial
 Chat de oficiales
 oficial drama
 desconectado para a mientras
 
-
+a menudo
 
 og jugador
 
@@ -22405,7 +22405,7 @@ En fin
 Anda
 
 oh sí
-
+aceite
 vale
 vale boomer
 ok estoy listo
@@ -22537,7 +22537,7 @@ abrir mundo
 abrir mundo pvp
 abrir tu ojos
 abierto2
-
+abrió
 apertura a portal
 
 operation Completo
@@ -22567,7 +22567,7 @@ Organizar
 Orgrimmar
 Original
 otro
-
+de lo contrario
 
 
 Ay
@@ -22615,7 +22615,7 @@ Ya lo superé
 terminado mi muerto cuerpo
 terminado el cima
 Por allá
-
+general
 terminadolanzamiento
 terminadovenir
 terminadocuración
@@ -22634,7 +22634,7 @@ abrumador
 overwhelming fuerza
 
 
-
+propio
 own tu mistakes
 
 pack de wolves
@@ -22741,13 +22741,13 @@ gente2
 
 
 por ciento cuenta
-
+perfecto
 Timing perfecto
 
 
 rendimiento
-
-
+quizás
+período
 
 
 perpetuo habilidad problema
@@ -22884,10 +22884,10 @@ punto de no regresar
 veneno
 Envenenado
 
-
+policía
 Educado
 political grupo
-
+política
 
 
 Polimorfia
@@ -22917,7 +22917,7 @@ portals somos arriba
 
 
 posición
-
+positivo
 posible
 
 poste
@@ -22943,7 +22943,7 @@ poder púa
 poder golpes
 poder fue fuera
 poder2
-
+poderoso
 poderdisparo
 
 prácticamente mejor
@@ -22977,9 +22977,9 @@ preparar para el peor
 
 
 presencia de mente
+presente
 
-
-
+presidente
 presionar
 Pulsa F
 presionar el ventaja
@@ -23014,18 +23014,18 @@ prisión
 profesional
 pro jugador
 profesional2
-
+probablemente
 
 problema
 activación
 proceed con caution
-
+proceso
 
 Procrastinador
 
 Sesión productiva
 Profesión
-
+profesor
 progreso
 progreso no perfection
 progreso
@@ -23033,7 +23033,7 @@ progresión matar
 progreso raiding
 progresión correr
 progresión equipo
-
+proyecto
 promesa
 
 Promoción
@@ -23043,7 +23043,7 @@ proper manco
 props a tú
 Pros y contras
 Protagonista
-
+proteger
 protección paladín
 protección guerrero
 
@@ -23189,7 +23189,7 @@ Reagrúpense en mí
 
 rallying llorar
 ram usage Alto
-
+corrió
 Campo de batalla aleatorio
 aleatorio pregunta
 alcance
@@ -23206,7 +23206,7 @@ raro montura
 
 
 CDB puntuado
-
+más bien
 rather no
 Índice
 proporción
@@ -23359,7 +23359,7 @@ rerolled a
 rez
 Resucítame
 resucítame por favor
-
+investigación
 
 
 reiniciar
@@ -23381,9 +23381,9 @@ reespecializar
 
 respeto
 
-
+responsable
 resucitar
-
+resto
 
 
 
@@ -23412,7 +23412,7 @@ Jugador que vuelve
 
 Venerado
 Venerado con
-
+reseña
 reviewing ese limpieza
 
 Revivir
@@ -23499,7 +23499,7 @@ duro correr
 duro sesión hoy
 duro traducción
 roughly hablando
-
+ronda
 
 RPG
 Basura
@@ -23545,7 +23545,7 @@ corre
 
 corriendo jade viento
 corriendo a máximo nivel
-
+Rusia
 Ruso
 oxidado hoy
 s nivel
@@ -23568,7 +23568,7 @@ safety en numbers
 dijo
 
 salario
-
+venta
 Sal
 salado
 salado jugador
@@ -23704,7 +23704,7 @@ hasta pronto
 hasta mañana
 ver2
 semilla
-
+viendo
 seeing el grande picture
 Parece que
 visto
@@ -23735,13 +23735,13 @@ enviando
 enviando eso
 enviando vibras
 
-
+mayor de edad
 sensible
 sensible topic
 enviado
 enviado a el sombra reino
 Secuela
-
+serie
 serio
 en serio
 serpiente aguijón
@@ -23765,7 +23765,7 @@ siete
 
 setenta
 setenta cinco por ciento
-
+varios
 
 
 sha de ira
@@ -23790,7 +23790,7 @@ sombraforma
 sombraFuria
 Luna Sombría valle
 paso sombrío
-
+deberá
 Empezamos
 
 Chamán
@@ -23858,8 +23858,8 @@ grito
 Mostrar
 mostrar arriba en tiempo
 Mostrar2
-
-
+mostró
+muestra
 
 Santuario de Siete Estrellas
 Santuario de Dos Lunas
@@ -23931,9 +23931,9 @@ hermana3
 sentarse
 siéntate
 
-
+sentado
 sitting Fuera
-
+situación
 Abdominales
 seis
 
@@ -24079,7 +24079,7 @@ suave contador
 solar rayo
 Energía solar
 Sistema solar
-
+vendido
 Agotado
 soldado
 sólido
@@ -24140,7 +24140,7 @@ source por favor
 sur
 sur lado
 
-
+espacio
 
 spam el chat
 español
@@ -24174,7 +24174,7 @@ hechizo celeridad
 poder con hechizos
 hechizo reflejo
 Hechizos
-
+gastar
 
 araña
 Suelta la sopa
@@ -24206,7 +24206,7 @@ Separaos
 dispersar para perjuicio
 dispersar de el grupo
 separaos
-
+primavera
 esprintar
 
 escuadrón
@@ -24223,7 +24223,7 @@ acumular para inmunidad
 agrupaos en mí
 acumular en el jefe
 agrupaos
-
+personal de trabajo
 etapa
 
 aguante
@@ -24397,7 +24397,7 @@ más fuerte juntos
 
 Terco
 atascado en tráfico
-
+estudiante
 study grupo
 
 studying Todos noche
@@ -24409,7 +24409,7 @@ Tiburón aturdido y enfadado
 tonto
 tonto fucker
 tonto2
-
+estilo
 
 sub tiempo
 sujeto
@@ -24425,8 +24425,8 @@ Suplente jugador
 sutileza pícaro
 
 
-
-
+exitoso
+tal
 such as
 Así es la vida
 eres malísimo
@@ -24439,7 +24439,7 @@ suggestion para el grupo
 Como quieras
 
 
-
+verano
 summer escuela
 invocar
 invocar Fatalidadguardia
@@ -24530,7 +24530,7 @@ espada y escudo
 Sistema
 
 Tabardo
-
+mesa
 
 
 
@@ -24559,8 +24559,8 @@ tomar el plunge
 tómate tu tiempo
 tomar2
 tomar3
-
-
+tomado
+toma
 tomando
 tomando a bio
 tomando a romper
@@ -24631,13 +24631,13 @@ cambio de provocación
 taunting ahora
 
 
-
+impuesto
 taxi
 
 la verdad
 té
 
-
+maestro
 
 equipo
 equipo comp
@@ -24659,7 +24659,7 @@ decir
 dime
 decir me sobre eso
 decir2
-
+diciendo
 
 temperatura
 temperatura soltando
@@ -24873,7 +24873,7 @@ el peor es terminado
 su
 
 les
-
+sí mismos
 entonces
 pues
 theoretically Brazales mejores
@@ -24893,7 +24893,7 @@ ahí voluntad ser
 allí ya ir
 ahí tú ir
 allá
-
+por lo tanto
 estos
 Tesis
 ellos
@@ -25028,7 +25028,7 @@ TruenoEngaño
 
 tormenta
 Jueves
-
+así
 billete
 tied el grabar
 nivel pieza
@@ -25149,7 +25149,7 @@ también muchos
 también mucho
 también mucho amenaza
 también suave para este juego
-
+tomó
 Ya era hora
 
 diente
@@ -25196,7 +25196,7 @@ hacia
 hacia2
 torre
 torre2
-
+pueblo
 Estepas de Tong Long
 tóxico
 tóxico chat
@@ -25304,7 +25304,7 @@ turno eso arriba
 Girar a la izquierda
 Girar a la derecha
 turno el jefe
-
+giró
 girando abajo gráficos
 Punto de inflexión
 
@@ -25416,7 +25416,7 @@ unironically terrible
 united nosotros pararse
 
 unleashed Furia
-
+a menos que
 
 
 mala suerte
@@ -25487,7 +25487,7 @@ inútil miembro
 usando reutilización
 usando poción
 usando pre poción
-
+normalmente
 utgarde mantener
 total fracaso
 total idiota
@@ -25607,7 +25607,7 @@ querer
 querer comida
 querer2
 querer3
-
+quería
 
 quiere
 guerra
@@ -25764,7 +25764,7 @@ arma2
 armas frío
 armas libre
 armas caliente
-
+llevar
 Desgaste
 Clima
 boda
@@ -26014,7 +26014,7 @@ por qué no intentar
 por qué en tierra
 por qué2
 ancho
-
+esposa
 
 
 Animal salvaje
@@ -26081,7 +26081,7 @@ con tú
 con tú todo el camino
 con2
 con3
-
+dentro de
 sin
 Testigos
 
@@ -26110,7 +26110,7 @@ Trabajar desde casa
 trabajo eso fuera
 trabajo eso a través
 trabajo smarter no harder
-
+trabajó
 funcionando
 funcionando sobre logros
 funcionando en reputación
@@ -26148,9 +26148,9 @@ haría tener
 haría no
 haría tú como
 haría tú mente
-
+no lo haría
 herida
-
+guau
 Ficha de WoW
 bien jugado
 Envolver un regalo
@@ -26162,13 +26162,13 @@ Cólera
 
 escribir
 
-
-
+escritura
+escrito
 mal
 mal posición
 mal traducción
 mal2
-
+escribió
 wrote el mal cosa
 quiero comprar
 qué coño
@@ -26187,7 +26187,7 @@ Xbox
 
 
 
-
+sí
 
 año
 año2
@@ -26387,17 +26387,17 @@ zona atrás en
 zoned Fuera
 Generación Z
 
+no
+
+soy
+es
+eso es
+eres
+somos
+no es
 
 
-
-
-
-
-
-
-
-
-
+señor
 
 
 
@@ -26406,14 +26406,14 @@ llamada
 
 
 
+voy a
+quiero
 
 
 
 
 
-
-
-
+ya no
 cadacuerpo
 
 
@@ -26426,55 +26426,55 @@ cadacuerpo
 
 
 
+señora
 
-
-
+apagado
 usado
 alguna vez
-
-
+lejos
+mucho
 público
 mujeres
 caso
 incluyendo
 hombres
-
+trabajo
 servicio
 usando
-
+por
 curso
-
+menos
 significa
 noticias
-
+capaz
 otros
 
-
-
-
+hecho
+soltero
+más
 asunto
-
+poco
 pasado
 debido
 futuro
-
+si
 más allá
 mayor
 arte
 disponible
-
-
-
+antiguo
+niños
+lista
 actual
-
+oído
 estudiar
 uno mismo
 estudiantes
 palabras
 tablero
 costo
-
-
+parece
+problema
 puntos
 resultados
 término
@@ -26487,7 +26487,7 @@ pasó
 
 seguridad
 pareja
-
+pasar
 en línea
 privado
 problemas
@@ -26498,7 +26498,7 @@ diseño
 supongo
 interés
 más tiempo
-
+vale
 áreas
 se convirtió
 libros
@@ -26507,12 +26507,12 @@ preguntas
 relación
 fuente
 valor
-
+oficial
 tasa
 modelo
 imagen
 grupos
-
+sobre
 varios
 dirigió
 inferior
@@ -26523,7 +26523,7 @@ señor
 relacionado
 términos
 nacido
-
+decidió
 considerado
 actualmente
 eventos
@@ -26534,19 +26534,19 @@ simplemente
 súper
 empezó
 figura
-
+los
 partes
 reglas
 éxito
-
+hacia
 maneras
 creado
 seguido
-
+profesional
 lanzado
 riesgo
 pelota
-
+tarjeta
 casos
 nota
 por ciento
@@ -26572,25 +26572,25 @@ presión
 texto
 femenino
 
-
+líder
 millas
 
 región
 sección
-
+tipo
 por todas partes
 gira
 más allá de
 condiciones
 fuerzas
 números
-
+significativo
 favorito
 niveles
 gerente
 foto
 publicado
-
+seguridad
 suena
 equipos
 anunciado
@@ -26599,10 +26599,10 @@ colección
 continuó
 cuesta
 diseñado
-
-
+esperado
+pasa
 incluye
-
+especialmente
 encajar
 generalmente
 metas
@@ -26611,22 +26611,22 @@ interesado
 juez
 líneas
 
-
-
+llamado
+más aún
 producto
-
+normal
 unidad
 trabajadores
 funciones
 creciendo
-
+imagen
 mayoría
 quería decir
 apertura
 opinión
 físico
 alcanzar
-
+el más grande
 razones
 fin de semana
 me pregunto
@@ -26636,25 +26636,25 @@ terminó
 
 imaginar
 impacto
-
-
+falta
+último
 múltiples
-
-
+mayor
+pasó
 fotos
 actividades
 competición
-
+directo
 gran
 aumentado
-
+suerte
 nombres
 recursos
 se supone
-
+atrapado
 directamente
 conduciendo
-
+mayor que
 el más grande
 máquina
 notar
@@ -26663,23 +26663,23 @@ mostrado
 básico
 coches
 efectos
-
-
+totalmente
+altamente
 sosteniendo
 masculino
 realidad
-
+lugar
 personajes
-
+muchos
 precios
 propósito
 mostrando
 usa
 comentarios
 significado
-
+misión
 actividad
-
+aplicación
 afirma
 condición
 calor
@@ -26691,12 +26691,12 @@ segundos
 estrellas
 caminando
 intercambio
-
+hallazgo
 colocado
 protección
 alcanzado
 montar
-
+real de la corona
 firmado
 tipos
 llevando
@@ -27323,17 +27323,17 @@ sufrir
 
 
 
-
+estado
 estados
 nacional
-
+unido
 tribunal
 universidad
 internacional
 desarrollo
 servicios
 medios
-
+no
 político
 educación
 colegio
@@ -27345,7 +27345,7 @@ condado
 industria
 temas
 empresas
-
+más alto
 política
 sociedad
 añadido
@@ -27362,11 +27362,11 @@ económico
 artículo
 tecnología
 sitio web
-
+consejo
 financiero
 unión
 carrera
-
+publicado
 sistemas
 escuelas
 distrito
@@ -27374,7 +27374,7 @@ ministro
 productos
 cultura
 siglo
-
+red
 proporcionado
 ventas
 
@@ -27394,7 +27394,7 @@ estudios
 construcción
 ingresos
 declaración
-
+centro
 desarrollado
 secretario
 historias
@@ -27408,13 +27408,13 @@ existencias
 comercial
 operación
 organización
-
+análisis
 comisión
 matrimonio
 pacientes
 establecido
 programas
-
+registros
 informes
 asociado
 leyes
@@ -27422,22 +27422,22 @@ partidos
 planta
 acuerdo
 nación
-
+tasas
 agencia
 celda
 costa
 droga
 ejecutivo
-
+sala
 masa
 oficiales
 operaciones
 
 producido
-
+solicitud
 entrevista
-
-
+asesinato
+del norte
 previo
 religioso
 especie
