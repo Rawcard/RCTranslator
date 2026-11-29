@@ -4,7 +4,7 @@
 - Capitalised and ALL-CAPS words in those languages are recognised ("Привет", "ПРИВЕТ"), and the translation keeps the capitals.
 - Punctuation such as ¿ ¡ « » „ “ ” … and the Arabic, Hindi and Chinese commas and full stops no longer sticks to the word next to it, and a phrase is no longer matched across punctuation (so "«Bonjour» tout le monde" keeps its »).
 - When two English words share a translation, translating back now always picks the same, more common one.
-- **About 3,400 more everyday words** (such as "because", "already", "hungry", "weekend", "hospital", "providers", "survivors"), in all 38 languages. Persian, Hebrew, Arabic, Thai and Hindi also got about 2,400 words each that the other languages already had. Every language now knows over 25,000 words.
+- **About 7,700 more everyday words** (such as "because", "already", "hungry", "weekend", "hospital", "sunglasses", "dinosaurs", "weddings"), in every language. Persian, Hebrew, Arabic, Thai and Hindi also got about 2,400 words each that the other languages already had. 30 languages now know over 30,000 words, and every language knows over 28,500.
 - A new test checks every dictionary (one line per word, no stray characters) and translates a sample of words from every language back to English.
 
 ## RC-Translator 3.4.63
