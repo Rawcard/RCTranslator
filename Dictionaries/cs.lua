@@ -3661,7 +3661,7 @@ narozeniny
 narozeniny dort
 Narozeninová oslava
 birthing plamen
-
+nejlepší výbava
 bis výbava
 kurva
 stěžování
@@ -8372,7 +8372,7 @@ komunikace je klíč
 přijímání
 communique - přivolej jiný cíl
 komunita
-
+počítač
 compact sklizeň žnec
 compact sklizeň žnec sada
 zhuštěný
@@ -23313,8 +23313,8 @@ releasing duch
 Relevantní
 Spolehlivý
 
-
-
+přihlásit znovu
+přihlašování znovu
 
 
 pamatuj
@@ -23384,7 +23384,7 @@ respekt
 zodpovědný
 
 odpočívat
-
+restartovat
 
 
 
@@ -24464,7 +24464,7 @@ sunk cena
 slunečný
 
 
-
+čus
 super snadný
 
 vynikající
@@ -27118,7 +27118,7 @@ zblízka
 neustále
 
 
-
+záleží
 nakreslený
 poplatky
 výška
@@ -29619,7 +29619,7 @@ uzel
 nevyhnutelný
 vyšetřující
 štítky
-
+chybějící
 směje se
 rozvržení
 lemovaný
@@ -35721,4 +35721,9 @@ SZ
 pekelný
 kecy
 neochvějný
+přihlásil se znovu
+paladinové
+
+šťáva
+rozštípnout zbroj
 ]==])

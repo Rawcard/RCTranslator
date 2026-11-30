@@ -22971,7 +22971,7 @@ thích hơn không đến
 
 
 chuẩn bị
-
+chuẩn bị
 prepare cho Bất cứ thứ gì
 prepare cho tệ nhất
 
@@ -23313,8 +23313,8 @@ releasing tinh thần
 Liên quan
 Đáng tin cậy
 
-
-
+đăng nhập lại
+đang đăng nhập lại
 
 
 nhớ
@@ -23384,7 +23384,7 @@ tôn trọng
 chịu trách nhiệm
 
 nghỉ
-
+khởi động lại
 
 
 
@@ -24464,7 +24464,7 @@ sunk chi phí
 
 
 
-
+sao rồi
 super dễ
 
 vượt trội
@@ -29619,7 +29619,7 @@ trung tâm kết nối
 không thể tránh khỏi
 đang điều tra
 
-
+thiếu
 
 
 được lót
@@ -30150,7 +30150,7 @@ miếng đệm
 các linh mục
 
 
-
+kéo
 vòng loại
 lập luận logic
 
@@ -32492,7 +32492,7 @@ thông tin xác thực
 đã chữa khỏi
 
 sự biến mất
-
+chết đuối
 phơi khô
 nơi ở
 
@@ -35721,4 +35721,9 @@ thứ Năm
 địa ngục
 nhảm nhí
 kiên định
+đã đăng nhập lại
+các hiệp sĩ
+nhập vai
+sức bật
+chém giáp
 ]==])

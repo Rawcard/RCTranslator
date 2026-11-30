@@ -3661,7 +3661,7 @@ születésnap
 születésnap torta
 Szülinapi buli
 birthing láng
-
+legjobb felszerelés
 bis felszerelés
 ribanc
 nyafogás
@@ -23313,8 +23313,8 @@ releasing szellem
 Releváns
 Megbízható
 megkönnyebbült
-
-
+újra belépni
+újrabelépés
 vonakodó
 remake
 emlékezz
@@ -24464,7 +24464,7 @@ sunk költség
 napos
 napkelte
 napnyugta
-
+mizu
 super könnyű
 kiváló
 felsőbbrendű
@@ -27118,7 +27118,7 @@ szorosan
 folyamatosan
 
 halálesetek
-
+attól függ
 rajzolt
 díjak
 magasság
@@ -27159,7 +27159,7 @@ gyerekkor
 összehasonlítás
 lefedi
 részletes
-
+díj
 
 fajták
 zenei
@@ -29619,7 +29619,7 @@ csomópont
 elkerülhetetlen
 nyomozva
 címkék
-
+hiányzó
 
 
 bélelt
@@ -30150,7 +30150,7 @@ megőrzés
 papok
 magánúton
 
-
+húz
 selejtező
 érvelés
 riporterek
@@ -32492,7 +32492,7 @@ aláírások
 
 
 
-
+vízbe fulladt
 
 
 
@@ -35721,4 +35721,9 @@ csüt
 pokoli
 baromság
 rendíthetetlen
+újra belépett
+palák
+szerepjáték
+lendület
+páncélhasítás
 ]==])

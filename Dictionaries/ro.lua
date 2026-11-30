@@ -3661,7 +3661,7 @@ zi de naștere
 zi de naștere tort
 Petrecere de ziua de naștere
 birthing flacără
-
+cel mai bun echipament
 bis echipament
 curvă
 văicăreală
@@ -23313,8 +23313,8 @@ releasing spirit
 Relevant
 De încredere
 ușurat
-
-
+a se reloga
+relogare
 reticent
 refacere
 amintește
@@ -24464,7 +24464,7 @@ sunk cost
 însorit
 răsărit
 apus
-
+ce faci
 super ușor
 superb
 superior
@@ -27118,7 +27118,7 @@ atractiv
 în mod constant
 concurs
 decese
-
+depinde
 desenat
 taxe
 înălțime
@@ -27159,7 +27159,7 @@ copilărie
 comparație
 
 detaliat
-
+taxă
 rănit
 feluri
 muzical
@@ -30150,7 +30150,7 @@ precizie
 preoți
 în privat
 
-
+trage
 calificare
 raționament
 reporteri
@@ -30885,7 +30885,7 @@ redactat
 
 
 
-
+fântână
 genocid
 
 
@@ -35721,4 +35721,9 @@ joi
 
 prostii
 neclintit
+relogat
+paladini
+joc de rol
+forță
+despicare armură
 ]==])

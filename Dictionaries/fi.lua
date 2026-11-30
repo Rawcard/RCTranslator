@@ -3661,7 +3661,7 @@ syntymäpäivä
 syntymäpäivä kakku
 Syntymäpäiväjuhlat
 birthing liekki
-
+paras varuste
 bis varuste
 narttu
 valittaminen
@@ -23313,8 +23313,8 @@ releasing henki
 Olennainen
 Luotettava
 helpottunut
-
-
+kirjaudu uudelleen
+uudelleenkirjautuminen
 haluton
 uusintaversio
 muista
@@ -24464,7 +24464,7 @@ sunk hinta
 aurinkoinen
 auringonnousu
 auringonlasku
-
+mitä kuuluu
 super helppo
 loistava
 ylivoimainen
@@ -27118,7 +27118,7 @@ tarkasti
 jatkuvasti
 
 kuolemat
-
+riippuu
 
 maksut
 korkeus
@@ -27159,7 +27159,7 @@ lapsuus
 vertailu
 kattaa
 yksityiskohtainen
-
+maksu
 
 lajit
 musiikillinen
@@ -29566,7 +29566,7 @@ turvallisempi
 tuomittu vankeuteen
 palvelija
 kallo
-
+paikka
 patsas
 antautuminen
 
@@ -30150,7 +30150,7 @@ säilyttäminen
 papit
 yksityisesti
 
-
+vetää
 karsinta
 päättely
 toimittajat lehdessä
@@ -32492,7 +32492,7 @@ allekirjoitukset
 
 
 
-
+hukkunut
 
 
 
@@ -35721,4 +35721,9 @@ to
 helvetillinen
 paskapuhe
 horjumaton
+kirjautui uudelleen
+palat
+roolipeli
+potku
+halkaise panssari
 ]==])

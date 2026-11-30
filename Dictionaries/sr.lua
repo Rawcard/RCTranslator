@@ -3661,7 +3661,7 @@ rođendan
 rođendan kolač
 rođendan grupa
 birthing plamen
-
+najbolja oprema
 bis oprema
 
 
@@ -23313,8 +23313,8 @@ releasing duh
 relevantan
 pouzdan
 olakšan
-
-
+ponovno se prijaviti
+ponovna prijava
 nevoljak
 preradba
 zapamti
@@ -24464,7 +24464,7 @@ sunk cena
 sunčano
 izlazak sunca
 zalazak sunca
-
+šta ima
 super lak
 izvrstan
 nadmoćan
@@ -29566,7 +29566,7 @@ prodaje
 
 
 lubanja
-
+utor
 kip
 predaja
 
@@ -32492,7 +32492,7 @@ potpisi
 
 
 
-
+utopljen
 
 
 
@@ -35721,4 +35721,9 @@ uto
 paklen
 sranje
 nepokolebljiv
+ponovno prijavljen
+paladini
+igranje uloga
+snaga
+rascijepi oklop
 ]==])

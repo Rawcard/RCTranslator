@@ -3661,7 +3661,7 @@ rođendan
 rođendan torta
 Rođendanska zabava
 birthing plamen
-
+najbolja oprema
 bis oprema
 kurva
 
@@ -23313,8 +23313,8 @@ releasing duh
 Relevantno
 Pouzdan
 olakšan
-
-
+ponovno se prijaviti
+ponovna prijava
 nevoljak
 preradba
 zapamti
@@ -24464,7 +24464,7 @@ sunk cijena
 sunčano
 izlazak sunca
 zalazak sunca
-
+šta ima
 super lak
 izvrstan
 nadmoćan
@@ -27118,7 +27118,7 @@ pomno
 neprestano
 
 smrti
-
+ovisi
 nacrtan
 naknade
 visina
@@ -29566,7 +29566,7 @@ prodaje
 
 
 lubanja
-
+utor
 kip
 predaja
 
@@ -32492,7 +32492,7 @@ potpisi
 
 
 
-
+utopljen
 
 
 
@@ -35721,4 +35721,9 @@ uto
 paklen
 sranje
 nepokolebljiv
+ponovno prijavljen
+paladini
+igranje uloga
+snaga
+rascijepi oklop
 ]==])

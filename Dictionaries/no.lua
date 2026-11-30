@@ -3661,7 +3661,7 @@ bursdag
 bursdag kake
 Bursdagsfest
 birthing flamme
-
+beste utstyr
 bis utstyr
 hore
 klaging
@@ -8372,7 +8372,7 @@ kommunikasjon er nøkkel
 nattverd
 communique - tilkall en til mål
 fellesskap
-
+PC
 compact innhøsting høster
 compact innhøsting høster sett
 komprimert
@@ -23313,8 +23313,8 @@ releasing ånd
 
 Pålitelig
 
-
-
+logge inn igjen
+logger inn igjen
 
 
 komma ihåg
@@ -23384,7 +23384,7 @@ respekt
 ansvarlig
 
 hvile
-
+starte på nytt
 
 
 
@@ -24464,7 +24464,7 @@ sunk kostnad
 solrik
 
 
-
+hva skjer
 super lett
 
 overlegen
@@ -28818,7 +28818,7 @@ løy
 lyttet
 hanner
 fabrikant
-
+målere
 spiker
 forhandlinger
 tull
@@ -29566,7 +29566,7 @@ tryggere
 
 
 hodeskalle
-
+plass
 
 overgivelse
 
@@ -35721,4 +35721,9 @@ tors
 helvetes
 tull
 standhaftig
+logget inn igjen
+palas
+rollespill
+kraft
+kløyve rustning
 ]==])

@@ -22971,7 +22971,7 @@ lebih suka tidak ke
 
 
 persiapan
-
+bersiap
 siapkan untuk apa pun
 siapkan untuk terburuk
 
@@ -23314,7 +23314,7 @@ Relevan
 Bisa diandalkan
 lega
 
-
+login ulang lagi
 
 
 ingat
@@ -23384,7 +23384,7 @@ hormat
 bertanggung jawab
 
 istirahat
-
+mulai ulang
 
 
 
@@ -24464,7 +24464,7 @@ sunk biaya
 
 
 
-
+apa kabar bro
 super mudah
 
 unggul
@@ -29619,7 +29619,7 @@ pusat penghubung
 tak terelakkan
 
 label
-
+kurang
 
 tata letak
 berjajar
@@ -30150,7 +30150,7 @@ pelestarian
 para pendeta
 secara pribadi
 
-
+menarik
 kualifikasi
 penalaran
 
@@ -32492,7 +32492,7 @@ kredensial
 disembuhkan
 
 hilangnya
-
+tenggelam
 
 
 
@@ -35721,4 +35721,9 @@ Kam
 neraka
 omong kosong
 teguh
+login ulang
+paladin-paladin
+roleplay
+tenaga
+belah zirah
 ]==])

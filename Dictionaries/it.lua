@@ -3581,7 +3581,7 @@ Big Voodoo pantaloni
 Big Voodoo veste
 Aura de burbujas de agua grandes
 Almeja de boca grande
-
+più grande
 bigger è mieux
 Quadro generale
 Bijou sparizione
@@ -3661,7 +3661,7 @@ compleanno
 compleanno Pastel
 Festa di compleanno
 Birthing fiamma
-
+miglior equipaggiamento
 bis equipaggiamento
 puttana
 râler
@@ -8372,7 +8372,7 @@ comunicazione è chiave
 Comunión
 Comunicación - invocar a otro objetivo
 comunità
-
+PC
 Segador de la cosecha compacto
 Juego de segador de la cosecha compacto
 Compactado
@@ -23313,8 +23313,8 @@ releasing spirito
 Rilevante
 Affidabile
 sollevato
-
-
+rientrare
+rientrando
 
 
 ricordare
@@ -23384,7 +23384,7 @@ rispetto
 responsabile
 resucitar
 resto
-
+riavviare
 
 
 Riposo
@@ -27118,7 +27118,7 @@ da vicino
 costantemente
 gara
 morti
-
+dipende
 disegnato
 tariffe
 altezza
@@ -29619,7 +29619,7 @@ snodo
 inevitabile
 indagando
 etichette
-
+mancante
 ride
 impaginazione
 foderato
@@ -35721,4 +35721,9 @@ gio
 infernale
 stronzate
 risoluto
+rientrato
+pala
+gioco di ruolo
+grinta
+fendere armatura
 ]==])

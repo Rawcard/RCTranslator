@@ -3661,7 +3661,7 @@ cumpleaños
 cumpleaños pastel
 Fiesta de cumpleaños
 Luz naciente
-
+mejor equipo
 bis equipo
 puta
 
@@ -8372,7 +8372,7 @@ comunicación es llave
 Comunión
 Comunicación - invocar a otro objetivo
 comunidad
-
+PC
 Segador de la cosecha compacto
 Juego de segador de la cosecha compacto
 Compactado
@@ -23313,8 +23313,8 @@ releasing espíritu
 Relevante
 Fiable
 aliviado
-
-
+reconectar
+reconectando
 
 
 recordar
@@ -23384,7 +23384,7 @@ respeto
 responsable
 resucitar
 resto
-
+reiniciar
 
 
 Descansar
@@ -27118,7 +27118,7 @@ de cerca
 constantemente
 concurso
 muertes
-
+depende
 dibujado
 tarifas
 altura
@@ -30150,7 +30150,7 @@ preservación
 sacerdotes
 en privado
 
-
+atrae
 clasificatorio
 razonamiento
 reporteros
@@ -30885,7 +30885,7 @@ exótico
 
 
 armas de fuego
-
+fuente
 genocidio
 vistazo
 
@@ -35721,4 +35721,9 @@ jue
 
 tonterías
 firme
+reconectado
+palas
+rol
+chispa
+hender armadura
 ]==])

@@ -3661,7 +3661,7 @@ födelsedag
 födelsedag tårta
 Födelsedagsfest
 birthing låga
-
+bästa utrustning
 bis utrustning
 hora
 
@@ -8372,7 +8372,7 @@ kommunikation är nyckel
 nattvard
 communique - åkalla en annan mål
 gemenskap
-
+dator
 compact skörd skördeman
 compact skörd skördeman sats
 komprimerad
@@ -23313,8 +23313,8 @@ releasing ande
 
 Pålitlig
 
-
-
+logga in igen
+loggar in igen
 
 
 komma ihåg
@@ -23384,7 +23384,7 @@ respekt
 ansvarig
 
 vila
-
+starta om
 
 
 
@@ -24464,7 +24464,7 @@ sunk kostnad
 solig
 
 
-
+läget
 super lätt
 
 överlägsen
@@ -28818,7 +28818,7 @@ ljög
 lyssnade
 hanar
 
-
+mätare
 spik
 förhandlingar
 nonsens
@@ -29566,7 +29566,7 @@ säljer
 dömd till
 tjänare
 skalle
-
+plats
 staty
 kapitulation
 
@@ -30150,7 +30150,7 @@ dyna
 präster
 
 
-
+drar
 kvalificerande
 resonemang
 reportrar
@@ -35721,4 +35721,9 @@ tors
 helvetisk
 skitsnack
 ståndaktig
+loggade in igen
+palas
+rollspel
+kraft
+klyva rustning
 ]==])

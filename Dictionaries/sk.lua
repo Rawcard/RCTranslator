@@ -3661,7 +3661,7 @@ narodeniny
 narodeniny koláč
 narodeniny skupina
 birthing plameň
-
+najlepšia výbava
 bis výstroj
 sučka
 frflanie
@@ -23313,8 +23313,8 @@ releasing duch
 relevantný
 spoľahlivý
 uľavený
-
-
+prihlásiť znova
+prihlasovanie znova
 zdráhavý
 remake
 pamätať
@@ -24464,7 +24464,7 @@ sunk cena
 slnečný
 východ slnka
 západ slnka
-
+čau
 super ľahký
 vynikajúci
 nadradený
@@ -27118,7 +27118,7 @@ atraktívny
 neustále
 
 úmrtia
-
+záleží
 nakreslený
 poplatky
 výška
@@ -29619,7 +29619,7 @@ uzol
 
 vyšetrujúci
 štítky
-
+chýbajúci
 smeje sa
 rozloženie
 lemovaný
@@ -32492,7 +32492,7 @@ podpisy
 
 
 
-
+utopený
 
 
 
@@ -35721,4 +35721,9 @@ ut
 pekelný
 kecy
 neochvejný
+prihlásil sa znova
+paladinovia
+
+šťava
+rozštiepiť zbroj
 ]==])

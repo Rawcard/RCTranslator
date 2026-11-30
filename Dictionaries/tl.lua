@@ -22971,7 +22971,7 @@ gusto hindi sa
 
 
 paghahanda
-
+maghanda
 prepare para kahit ano
 prepare para ang pinakamasama
 
@@ -23313,8 +23313,8 @@ releasing espiritu
 Kaugnay
 Maaasahan
 
-
-
+mag-relog
+nagre-relog
 
 
 alalahanin
@@ -23384,7 +23384,7 @@ paggalang
 responsable
 
 magpahinga
-
+i-restart
 
 restawran
 
@@ -27159,7 +27159,7 @@ pagkabata
 paghahambing
 sumasaklaw
 detalyado
-
+bayad
 nasugatan
 
 musikal
@@ -35721,4 +35721,9 @@ Huw
 impyerno
 kalokohan
 matatag
+nag-relog
+mga paladin
+roleplay
+lakas
+
 ]==])

@@ -3661,7 +3661,7 @@ fødselsdag
 fødselsdag kage
 Fødselsdagsfest
 birthing flamme
-
+bedste udstyr
 bis udstyr
 luder
 
@@ -8372,7 +8372,7 @@ kommunikation er nøgle
 altergang
 communique - tilkald en anden mål
 fællesskab
-
+computer
 compact høst høstmand
 compact høst høstmand sæt
 komprimeret
@@ -23313,8 +23313,8 @@ releasing ånd
 
 Pålidelig
 
-
-
+logge ind igen
+logger ind igen
 
 
 komma ihåg
@@ -23384,7 +23384,7 @@ respekt
 ansvarlig
 
 hvile
-
+genstarte
 
 
 
@@ -24464,7 +24464,7 @@ sunk omkostning
 solrig
 
 
-
+hvad så
 super let
 
 overlegen
@@ -28818,7 +28818,7 @@ løj
 lyttede
 hanner
 fabrikant
-
+målere
 søm
 forhandlinger
 
@@ -29566,7 +29566,7 @@ sælger
 idømt
 
 kranium
-
+plads
 
 overgivelse
 
@@ -30150,7 +30150,7 @@ præcision
 præster
 
 præmier
-
+trækker
 kvalificerende
 ræsonnement
 
@@ -35721,4 +35721,9 @@ tors
 helvedes
 bullshit
 standhaftig
+loggede ind igen
+palas
+rollespil
+kraft
+kløve rustning
 ]==])

@@ -3661,7 +3661,7 @@ aniversário
 aniversário Bolo
 Festa de aniversário
 Chama Nascente
-
+melhor equipamento
 bis equipamento
 vadia
 
@@ -8372,7 +8372,7 @@ comunicação é chave
 Comunhão
 Comunicado – Evocar Outro Alvo
 comunidade
-
+PC
 Ceifa-colheitas Compacto
 Kit de Ceifa-colheitas Compacto
 Compactado
@@ -16857,7 +16857,7 @@ cinco minutos
 cinco por cento wipe
 cinco acúmulos
 Cinco disparos
-
+consertar
 Establecer nodo ritual
 Fijar
 Fijar ira
@@ -23313,8 +23313,8 @@ releasing Espírito
 Relevante
 Confiável
 aliviado
-
-
+relogar
+relogando
 
 
 lembrar
@@ -23384,7 +23384,7 @@ respeito
 responsável
 resucitar
 resto
-
+reiniciar
 
 
 Descansar
@@ -27118,7 +27118,7 @@ de perto
 constantemente
 concurso
 mortes
-
+depende
 desenhado
 taxas
 altura
@@ -30885,7 +30885,7 @@ exótico
 
 
 
-
+fonte
 genocídio
 olhadela
 
@@ -35721,4 +35721,9 @@ qui
 
 papo furado
 resoluto
+relogou
+palas
+
+energia
+fender armadura
 ]==])

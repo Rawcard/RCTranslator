@@ -3661,7 +3661,7 @@ anniversaire
 anniversaire gâteau
 Fête d'anniversaire
 Flamme de mise au monde
-
+meilleur équipement
 bis équipement
 salope
 râler
@@ -23313,8 +23313,8 @@ releasing esprit
 Pertinent
 Fiable
 soulagé
-
-
+se reconnecter
+reconnexion
 
 
 se rappeler
@@ -23384,7 +23384,7 @@ respect
 responsable
 
 reste
-
+redémarrer
 
 
 Au repos
@@ -27118,7 +27118,7 @@ de près
 constamment
 concours
 morts
-
+ça dépend
 dessiné
 
 hauteur
@@ -29619,7 +29619,7 @@ plaque tournante
 inévitable
 enquêtant
 étiquettes
-
+manquant
 
 
 bordé
@@ -35721,4 +35721,9 @@ jeu
 
 conneries
 inébranlable
+reconnecté
+palas
+jeu de rôle
+punch
+fracasser armure
 ]==])

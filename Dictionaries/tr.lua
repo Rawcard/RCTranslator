@@ -3661,7 +3661,7 @@ doğum günü
 doğum günü kek
 Doğum günü partisi
 birthing alev
-
+en iyi ekipman
 bis teçhizat
 orospu
 şikayet
@@ -23313,8 +23313,8 @@ releasing ruh
 İlgili
 Güvenilir
 rahatlamış
-
-
+yeniden giriş
+yeniden giriş yapıyor
 isteksiz
 yeniden yapım
 hatırla
@@ -24464,7 +24464,7 @@ sunk maliyet
 güneşli
 gün doğumu
 gün batımı
-
+naber
 super kolay
 muhteşem
 üstün
@@ -27118,7 +27118,7 @@ yakından
 
 yarışma
 ölümler
-
+duruma bağlı
 çizilmiş
 ücretler
 yükseklik
@@ -28127,7 +28127,7 @@ boyanmış
 sıralanmış
 atıfta bulunan
 kaldırma
-
+itibar
 muhabir
 riskler
 
@@ -28818,7 +28818,7 @@ yalan söyledi
 dinledi
 
 imalatçı
-
+sayaçlar
 çivi
 müzakereler
 
@@ -29566,7 +29566,7 @@ satar
 mahkum edildi
 hizmetçi
 kafatası
-
+yuva
 heykel
 teslimiyet
 
@@ -32492,7 +32492,7 @@ imzalar
 
 
 
-
+boğulmuş
 
 
 
@@ -35721,4 +35721,9 @@ per
 cehennemi
 saçmalık
 sarsılmaz
+yeniden girdi
+palalar
+rol yapma
+enerji
+zırh yarma
 ]==])

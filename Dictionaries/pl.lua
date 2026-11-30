@@ -3661,7 +3661,7 @@ urodziny
 urodziny ciasto
 Impreza urodzinowa
 birthing płomień
-
+najlepszy sprzęt
 bis ekwipunek
 suka
 narzekanie
@@ -23313,8 +23313,8 @@ releasing duch
 Istotny
 Niezawodny
 ulżony
-
-
+przelogować
+przelogowanie
 niechętny
 remake
 pamiętaj
@@ -24464,7 +24464,7 @@ sunk koszt
 słoneczny
 wschód słońca
 zachód słońca
-
+siema co tam
 super łatwy
 znakomity
 lepszy
@@ -29619,7 +29619,7 @@ węzeł
 nieunikniony
 badając
 etykiety
-
+brakujący
 śmieje się
 
 wyłożony
@@ -32492,7 +32492,7 @@ podpisy
 
 
 
-
+utopiony
 
 
 
@@ -35721,4 +35721,9 @@ czw
 piekielny
 bzdury
 niezłomny
+przelogował
+palki
+
+kop
+rozłupanie zbroi
 ]==])

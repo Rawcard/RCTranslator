@@ -3661,7 +3661,7 @@ rojstni dan
 rojstni dan torta
 rojstni dan skupina
 birthing plamen
-
+najboljša oprema
 bis oprema
 prasica
 godrnjanje
@@ -23313,8 +23313,8 @@ releasing duh
 pomemben
 zanesljiv
 olajšan
-
-
+ponovna prijava
+ponovno prijavljanje
 nerad
 predelava
 zapomni
@@ -24464,7 +24464,7 @@ sunk cena
 sončen
 sončni vzhod
 sončni zahod
-
+kaj dogaja
 super lahek
 odličen
 nadrejen
@@ -32492,7 +32492,7 @@ podpisi
 
 
 
-
+utopljen
 
 
 
@@ -35721,4 +35721,9 @@ tor
 peklenski
 neumnosti
 neomajen
+ponovno prijavljen
+paladini
+igra vlog
+moč
+razcepi oklep
 ]==])

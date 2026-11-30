@@ -3661,7 +3661,7 @@ aniversari
 aniversari pastís
 aniversari grup
 birthing flama
-
+millor equip
 bis equip
 malparida
 queixa
@@ -23313,8 +23313,8 @@ releasing esperit
 rellevant
 fiable
 alleujat
-
-
+reconnectar
+reconnectant
 reticent
 refer
 recordar
@@ -24464,7 +24464,7 @@ sunk cost
 assolellat
 alba
 posta de sol
-
+què tal
 super fàcil
 superb
 superior
@@ -30885,7 +30885,7 @@ exòtic
 
 
 
-
+font
 genocidi
 ullada
 
@@ -35721,4 +35721,9 @@ dj
 
 bajanades
 ferm
+reconnectat
+paladins
+rol
+empenta
+esberlar armadura
 ]==])
