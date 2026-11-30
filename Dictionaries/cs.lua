@@ -2922,7 +2922,7 @@ balnazzar přeměň omrač
 
 bambina's pomsta
 napálený
-
+zákaz
 ban to
 ban taunts mogu
 ban's bomba
@@ -3493,7 +3493,7 @@ udělení z ironstar
 udělení z moltenfist
 udělení z shadowforge
 udělení z thaurissan
-
+sázka
 beta
 beta muž
 bethekk's požehnání
@@ -15900,7 +15900,7 @@ feathery cyklón výbuch
 feathery detonace
 funkce
 
-
+nakrmený
 feeble tělo
 feeble zbraně
 nakrm
@@ -21053,7 +21053,7 @@ vtip
 vtipkuje
 vtipkuje aside
 cesta
-
+radost
 joystick
 soud
 šťáva
@@ -22238,7 +22238,7 @@ nováček
 nudle
 Poledne
 ne
-
+ani
 normální
 normal kobka
 normal režim
@@ -23288,7 +23288,7 @@ refresh nemoci
 osvěžený
 vrácení peněz
 
-
+ohledně
 
 regret to
 Přeskupit
@@ -23332,7 +23332,7 @@ roztrhni
 
 renewable energie
 renewing mlha
-
+nájem
 rent volný
 rep dřina
 opravit
@@ -23343,7 +23343,7 @@ opravit2
 opravit3
 
 repairs zde
-
+nahradit
 
 nahlásit
 hlášení jeho
@@ -23351,7 +23351,7 @@ hlášení papír
 hlášený
 repositioning boss
 reputace
-
+vyžadovat
 
 requirements k připoj se
 rerolled k
@@ -23373,20 +23373,20 @@ resetuj2
 
 
 
-
+rozlišení
 odhodlání conflict
 
 
 přeskillovat
 
 respekt
-
+odpovědět
 zodpovědný
 
 odpočívat
 restartovat
 
-
+restaurace
 
 resto druid
 resto šaman
@@ -23399,7 +23399,7 @@ resurrect mě
 vzkříšení
 
 
-
+důchod
 ústup
 odplata paladin
 návrat
@@ -23473,7 +23473,7 @@ role
 hoď
 rolling na podlaha
 romance film
-
+střecha
 místnost
 kořen
 kořen to
@@ -23597,7 +23597,7 @@ krvavě rudý pools
 míza
 míza to
 safír
-
+seděl
 
 Uspokojivé
 sobota
@@ -23631,13 +23631,13 @@ pila že přichází
 
 Skandální
 
-
+vyděšený
 šarlatový
 šarlatový monastery
 scatter střela
 scénář
 scéna
-
+rozvrh
 
 
 škola
@@ -23709,7 +23709,7 @@ seeing velký obrázek
 Vypadá to
 viděný
 viděný toto práce před
-
+vidí
 
 seize okamžik
 
@@ -23745,7 +23745,7 @@ série
 vážný
 vážně
 had žihadlo
-
+sloužit
 server
 server první
 server je dolů
@@ -23795,9 +23795,9 @@ Půjdeme na to
 
 šaman
 šaman třída
+hanba
 
-
-
+tvar
 sdílet
 share toto
 žralok
@@ -23829,9 +23829,9 @@ na hovno
 
 Šokující
 šokvlna
-
+boty
 sholazar nádrž
-
+střílet
 obchod
 nákup
 nákup mall
@@ -23852,7 +23852,7 @@ měl by my vzít zlomit
 měl by my zkusit znovu
 rameno
 ramena
-
+neměl by
 
 křik
 ukázat
@@ -23919,7 +23919,7 @@ od Klasika
 od začátek
 od vanilla
 
-
+zpívat
 Zpěvák
 
 sinister úder
@@ -24009,13 +24009,13 @@ malý
 malý mozek
 malý details
 Svět je malý
-
+menší
 chytrý
 chytrý zadek
 chytrý2
 rozdrť
 bože
-
+úsměv
 
 kouř
 kouř bomba
@@ -24088,7 +24088,7 @@ solo nes
 nějaký
 nějaký z čas
 nějakýtělo
-
+nějak
 somehow dokonce horší
 někdo
 někdo u dveře
@@ -24141,9 +24141,9 @@ jih
 jih strana
 
 prostor
-
+Španělsko
 spam chat
-
+španělský
 jiskra
 mluvit
 mluv french
@@ -24162,7 +24162,7 @@ specializace hodnost
 speciální
 speciální případ
 specializace
-
+konkrétně
 Velkolepé
 projevméně
 rychlost
@@ -24194,7 +24194,7 @@ rozděl tlač
 rozděl běž
 
 Pozor spoiler
-
+promluvil
 Sponzorováno
 
 Sport
@@ -24239,7 +24239,7 @@ stát na runa
 stůj na x
 
 stojí
-
+stojí
 hvězda
 hvězda značka
 hvězda hráč
@@ -24282,7 +24282,7 @@ zůstaň spolu
 zůstaň tuned
 zůstat2
 zůstat3
-
+zůstal
 
 V klidu
 stabilní střela
@@ -24317,7 +24317,7 @@ kámen
 kámen stráž
 kámen2
 stonetalon hory
-
+stál
 stůj
 stůj a jdi
 stůj bitching
@@ -24338,7 +24338,7 @@ stůj házení
 stůj verbing
 stůj2
 stůj3
-
+zastavil
 
 
 obchod
@@ -24390,11 +24390,11 @@ silný u vše stages
 silný brzy
 silný pozdě
 silný2
-
+silnější
 stronger spolu
 
 
-
+struktura
 Tvrdohlavý
 stuck v traffic
 
@@ -24432,7 +24432,7 @@ Takový je život
 
 suck můj péro
 
-
+najednou
 cukr
 suggestion pro skupina
 
@@ -24478,9 +24478,9 @@ podpora2
 
 jistě
 Jasná věc
+povrch
 
-
-
+operace
 překvapení
 Překvapivá oslava
 překvapený
@@ -24584,12 +24584,12 @@ mluvit v chat
 mluvit to ven
 mluvit hovno
 mluvit k každý jiný
-
+mluvil
 mluví
 talking hovno
-
+jednání
 talks hovno
-
+vysoký
 tame zvíře
 
 
@@ -24647,7 +24647,7 @@ tým2
 týmkámo
 teamwork dělá sen práce
 tears z laughter
-
+technický
 Technicky vzato
 Technicky vzato lepší
 Technika
@@ -24660,7 +24660,7 @@ teleport
 říct mě o to
 říct2
 říká
-
+říká
 teplota
 temperature upouští
 teplota rising
@@ -24882,7 +24882,7 @@ Teorie crafting
 Teorievyrobený
 Teorievýroba
 
-
+terapie
 tam
 tam jsou
 tam jsou ne shortcuts
@@ -24949,7 +24949,7 @@ myslet2
 myslet3
 myslí
 myslí na tvůj nohy
-
+myslí
 třetí
 
 
@@ -25027,9 +25027,9 @@ hrom král
 hromblaf
 
 hrombouře
-
+čtvrtek
 tedy
-
+lístek
 tied nahraj
 úroveň kus
 tygr
@@ -25061,7 +25061,7 @@ krát
 krát mít změněný
 timing byl vypnout
 
-
+drobný
 
 unavený
 unavený jako peklo
@@ -25151,7 +25151,7 @@ příliš hodně hrozba
 příliš měkký pro toto hra
 vzal
 To trvalo
-
+nástroj
 zub
 zub a nail
 vrchol
@@ -25209,7 +25209,7 @@ obchod
 obchod kanál
 obchod chat
 obchod mě předmět
-
+obchodování
 Tradiční
 provoz
 provoz jam
@@ -25221,7 +25221,7 @@ Trénink
 
 
 tranquilizing střela
-
+převod
 
 přelož
 
@@ -25294,7 +25294,7 @@ zkusit2
 zkouší
 
 
-
+úterý
 otočit
 otoč zlo
 otočit v
@@ -25307,7 +25307,7 @@ otočit boss
 otočil
 otáčení dolů graphics
 Zlomový bod
-
+otáčí
 Ukázalo se
 
 želva
@@ -25318,7 +25318,7 @@ dvacet
 dvacet pět muž
 dvacet pět procento
 dvacet vrstvy
-
+dvakrát
 Dvakrát rychlejší
 dvojče consorts
 dvojče peaks
@@ -25388,7 +25388,7 @@ Podceňované
 rozumět
 rozumět2
 
-
+pochopil
 understood úkol
 nekonečný odhodlání
 
@@ -25400,7 +25400,7 @@ unflag mě
 
 
 nešťastný
-
+bohužel
 
 
 nesvatý aura
@@ -25411,10 +25411,10 @@ nesvatý runa
 
 
 
-
+jedinečný
 unironically hrozný
 united my stůj
-
+vesmír
 unleashed zuřivost
 pokud ne
 
@@ -25480,7 +25480,7 @@ použij tvůj cetka
 použít2
 použitý k
 použitý k být lepší
-
+užitečný
 
 useless člen
 
@@ -25500,7 +25500,7 @@ valid bod
 údolí
 údolí z čtyři větry
 udatnost body
-
+cenný
 valuable člen
 upírský krev
 upírský obejmi
@@ -25565,7 +25565,7 @@ prázdnota posun
 
 
 Volejbal
-
+hlasitost
 volume dolů
 volume nahoru
 
@@ -25757,7 +25757,7 @@ slabý
 
 
 slabost
-
+bohatství
 zbraň
 zbraň poškození
 zbraň2
@@ -25767,13 +25767,13 @@ zbraně horký
 nosit
 Opotřebení
 počasí
-
+svatba
 wedding výročí
-
+středa
 
 týden
 týden2
-
+týdenní
 weekly boss
 weekly úkol
 týdny
@@ -25803,7 +25803,7 @@ západ
 západ strana
 
 západpadat
-
+mokrý
 
 
 
@@ -25998,7 +25998,7 @@ celý
 celýnějaký
 wholesome chat
 celýnějaký meme
-
+koho
 
 kurva
 čí
@@ -26038,11 +26038,11 @@ vítr
 vítr energie
 vítr pán
 vítr shear
-
+okno
 windwalk totem
 windwalker mnich
 větrný
-
+víno
 křídlo to
 
 vítěz
@@ -26061,7 +26061,7 @@ vymazaný v final fáze
 Kabelové připojení
 wireless spojení
 moudrost
-
+moudrý
 přání
 přání mě štěstí
 přání více lidé hrál toto
@@ -26127,7 +26127,7 @@ svět hodnost
 svět nahraj
 worlds stranou
 červ
-
+strach
 horší
 horší než před
 horší než očekávaný
@@ -26403,7 +26403,7 @@ pane
 ne ne
 jop
 volání
-
+růže
 
 
 budu
@@ -26703,29 +26703,29 @@ nosím
 zvířata
 objevuje se
 nápady
-
+držení
 poznámky
 zvýšen
 řešení
 písně
 objevil se
-
+stává se
 pokrytý
 duševní
 zmínil
 většinou
 majitel
 fotky
-
+dříve
 uvědomit si
-
+zůstat
 měřítko
 oddělený
 názory
 jednám
-
+činy
 generace
-
+větší
 profil
 vrátil se
 sedadlo
@@ -26735,7 +26735,7 @@ porozumění
 autorita
 stávající se
 paměť
-
+vzestup
 sloužil
 zásoba
 plýtvání
@@ -26744,11 +26744,11 @@ metoda
 poskytuje
 zůstává
 uživatelé
-
+divoký
 dorazil
 pokračuje
-
-
+největší
+vskutku
 filmy
 zabránit
 odstraněn
@@ -26756,17 +26756,17 @@ až do
 potíže
 videa
 zákazníci
-
+vliv
 vyrábět
-
-
+střelba
+zavřít
 pozadí
 třídy
 dokončeno
 kopie
-
+drahý
 psi
-
+úsilí
 hostitel
 dokázat
 tisíce
@@ -26774,30 +26774,30 @@ jednotky
 rovnováha
 karty
 měním
-
+kolega
 zvládl
 žádost
-
+hůl
 krása
 konverzace
 končí
 existující
-
+obrázky
 platím
 zvýšit
 odpovědnost
 mírně
 navrhnout
 myšlenky
-
+pamlsek
 rozmanitost
 zbraně
 zranění
 nabídky
 objednal
 připravený
-
-
+odkaz
+účty
 publikum
 blíž
 jádro
@@ -26809,23 +26809,23 @@ strany
 kroky
 stres
 chuť
-
+rozhodnutí
 vstoupil
-
+zcela
 
 počáteční
 odkazy
 záleží
-
+pár
 kusy
 relace
 horní
-
+sledoval
 ochotný
 nehoda
 alternativa
 přináším
-
+kapacita
 diskuze
 povinnost
 pocity
@@ -26842,7 +26842,7 @@ dav
 prvky
 naplněný
 zamýšlený
-
+pravomoci
 zisk
 oblek
 chování
@@ -26860,8 +26860,8 @@ mladší
 útoky
 kombinovaný
 obsahuje
-
-
+tok
+rostoucí
 metody
 vybraný
 sdílený
@@ -26871,7 +26871,7 @@ podporovaný
 učil
 přidávám
 umožňuje
-
+aplikovaný
 potvrzeno
 vstup
 hlavy
@@ -26883,11 +26883,11 @@ trasa
 uloženo
 testuji
 hodnoty
-
+šel
 jo
 obava
 rozvíjející
-
+zbraně
 díra
 zájmy
 vnitřní
@@ -26898,7 +26898,7 @@ smečka
 nahraný
 relativně
 sdílím
-
+oddaný
 sebevědomí
 zásahy
 identita
@@ -26909,14 +26909,14 @@ majitelé
 příspěvky
 odhalený
 rozdělit
-
+úkol
 postižený
 schválený
 tvrdil
 vzhledem k
 prodloužený
 faktory
-
+chyba
 ležet
 světla
 miliony
@@ -26937,15 +26937,15 @@ spuštěný
 režim
 všiml si
 procházející
-
+pozice
 zbývající
 skóroval
 výstřely
 vize
-
+kdykoli
 ustaraný
 umožňující
-
+začíná
 krize
 doručený
 odhadovaný
@@ -26956,7 +26956,7 @@ stránky
 zůstal
 výběr
 podávající
-
+boj
 téma
 typicky
 obvyklý
@@ -26967,7 +26967,7 @@ zákazník
 řežu
 touha
 udělený
-
+lidé
 stovky
 vylepšený
 z velké části
@@ -26978,13 +26978,13 @@ odkazovaný
 hledat
 sólo
 neschopný
-
+rozrušený
 křídlo
 ptáci
 řeším
 režírovaný
-
-
+zábava
+pole
 zboží
 viset
 
@@ -26996,11 +26996,11 @@ vratky
 řada
 akcie
 lístky
-
-
-
+stranou
+pomoc
+rána
 pouto
-
+řízený
 obchody
 doručení
 zasloužit si
@@ -27010,8 +27010,8 @@ užil si
 vysvětlil
 tváře
 zápasy
-
-
+míle
+pohyb
 uvědomil si
 zaregistrovat
 šetřím
@@ -27023,9 +27023,9 @@ desetiletí
 kresba
 laskavost
 host
-
+nebe
 zápletka
-
+možnost
 náhodný
 reprezentovat
 recenze
@@ -27035,7 +27035,7 @@ věta
 tipy
 vycvičený
 banda
-
+oblíbený
 nepořádek
 normálně
 došlo k
@@ -27046,16 +27046,16 @@ směna
 úložiště
 mít sklon
 těsný
-
+nakonec
 na rozdíl od
 tlačítko
-
+boj zbraní
 pláču
 v závislosti
 výmluva
 
-
-
+často
+milost
 snad
 identifikovat
 důležitost
@@ -27067,13 +27067,13 @@ vystupuji
 perspektiva
 propagovat
 pokoje
-
-
+vážný
+předpokládat
 oběť
 oběti
 agenti
 navštěvovat
-
+vybral
 hloubka
 vydělal
 
@@ -27089,35 +27089,35 @@ odpor
 silnice
 poněkud
 zůstávám
-
+jistě
 spropitné
 aktualizováno
 zkontrolováno
 neustálý
-
-
+data
+dveře
 poháněný
-
+říše
 vzrušující
 silně
 
 propojený
-
+zprávy
 tisknout
 skončit
 odmítl
 hlásím
-
+zrak
 výrazně
 široce
 věky
 atraktivní
-
+kolo
 široký
 zblízka
 neustále
-
-
+soutěž
+úmrtí
 záleží
 nakreslený
 poplatky
@@ -27134,27 +27134,27 @@ utrpení
 konečný
 neznámý
 přemýšlím
-
+připojený
 napaden
 automaticky
 stručný
-
-
+chování
+desetiletí
 rozdíly
 odborníci
 vyjádřil
 
-
+okamžitý
 úvod
 poznat
 poznaný
 registrovaný
 pravidelně
-
+stoupající
 sezóny
 přežít
 svědek
-
+šance
 dětství
 srovnání
 pokrývá
@@ -27163,14 +27163,14 @@ poplatek
 zraněný
 druhy
 hudební
-
-
+objekty
+proti
 organizovaný
 chráněný
 účely
 citát
 prohlášení
-
+podezřelý
 přísahat
 techniky
 kravata
@@ -27180,11 +27180,11 @@ schválení
 pokusy
 šampioni
 obsahovat
-
+vejce
 ekvivalent
-
-
-
+docela
+založený
+funkce
 visící
 vnitřek
 ostrovy
@@ -27440,17 +27440,17 @@ vražda
 severní
 předchozí
 náboženský
-
+druh
 projev
 města
 poptávka
 motor
-
+zdroje
 jižní
-
+značka
 
 digitální
-
+majetek
 móda
 fond
 sexuální
@@ -27459,7 +27459,7 @@ zaměstnanci
 nadace
 jednotlivci
 vůdci
-
+hlavní
 projekty
 předseda
 vydání
@@ -27469,7 +27469,7 @@ firma
 televize
 dolary
 východní
-
+funkce
 
 materiály
 normy
@@ -27477,8 +27477,8 @@ koncept
 drogy
 bydlení
 časopis
-
-
+práce
+vedení
 
 vozidlo
 buňky
@@ -27493,13 +27493,13 @@ prostředky
 magazín
 modely
 náboženství
-
-
+stránky
+uvedený
 učitelé
 
 záliv
 
-
+čísla
 formuláře
 vydaný
 medicína
@@ -27515,7 +27515,7 @@ regionální
 výuka
 okna
 články
-
+ocenění
 klima
 komunity
 guvernér
@@ -27524,9 +27524,9 @@ společný
 rostliny
 zásady
 navrhovaný
+nákup
 
-
-
+umění
 seznamování
 zajistit
 environmentální
@@ -27542,9 +27542,9 @@ historický
 domovy
 spuštění
 rodilý
-
+nejvyšší
 průzkum
-
+technika
 stromy
 spisovatel
 obvinění
@@ -27555,24 +27555,24 @@ vytvořený
 provedený
 vztahy
 doprava
-
+záležitosti
 odvolání
 umělci
-
+zařízení
 éra
 
-
+dospělý
 právník
 opatření
-
-
+organizace
+vztahy
 vyžaduje
 vědecký
 testy
 zneužívání
 podniky
-
-
+volby
+zařízení areály
 liberální
 sektor
 ulice
@@ -27582,15 +27582,15 @@ ulice
 vlastnosti
 daně
 činy
-
-
+letadlo
+aplikace
 zatčen
 konflikt
 firemní
 debata
 distribuce
 dokumenty
-
+filmy
 dámy
 obyvatelé
 příjmy
@@ -27599,13 +27599,13 @@ nákladní auto
 hlasy
 úřady
 pokrytí
-
+zvolený
 financování
 ministerstvo
 stadion
-
+obchody
 redaktor
-
+vězení
 sebevražda
 vozidla
 hlasoval
@@ -27620,19 +27620,19 @@ příležitosti
 papíry
 
 vzdělávací
-
+zařízení
 noviny
 malba
 republika
-
+statistika
 území
 dospělí
 ovlivnit
 jmenován
 ozbrojený
 okolnosti
-
-
+komunikace
+obavy
 dolar
 pohlaví
 venkovský
@@ -27658,13 +27658,13 @@ definovaný
 řidiči
 zaměstnání
 exkluzivní
-
+výroba
 personál
 premiér
 revoluce
-
+uhlík
 prohlásil
-
+zástupce
 lékaři
 elektronický
 továrna
@@ -27690,7 +27690,7 @@ externí
 licence
 prezidentský
 zástupci
-
+doprava
 kouření
 pára
 utrpěl
@@ -27699,15 +27699,15 @@ adoptovaný
 kampus
 klinický
 kluby
-
-
+obrana
+oprávněný
 pojďme
 půjčky
 plast
 polo
-
+ve věku
 úmluva
-
+dokument
 zaměstnanec
 
 měsíční
