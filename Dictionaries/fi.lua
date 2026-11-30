@@ -26205,7 +26205,7 @@ kyllä3
 eilen
 vielä
 
-
+moi
 yo kaverit
 
 
@@ -26987,7 +26987,7 @@ viihde
 kentät
 tavarat
 roikkua
-
+infoa
 pääasiassa
 maksimi
 tarjoten
@@ -28236,7 +28236,7 @@ univormu
 puinen
 mainokset
 ilmeinen
-
+pam
 luut
 
 vuosisadat
@@ -30910,7 +30910,7 @@ lempinimi
 tarkkailija
 avomeri
 valinnainen
-
+isi
 pysäköity
 liitä
 edelläkävijä
@@ -32618,7 +32618,7 @@ allekirjoitukset
 
 
 
-
+painajaiset
 
 
 
@@ -34470,7 +34470,7 @@ tulinen
 
 
 
-
+hölmö
 
 
 
@@ -35691,4 +35691,17 @@ elitismi
 koskematon
 ristiretkeläinen
 Vankila
+arkaniitti
+
+murlocit
+tiirikoida
+te kaikki
+varmaan
+esivaatimus
+vaatimus
+taso
+halata
+halit
+halattu
+veli on
 ]==])

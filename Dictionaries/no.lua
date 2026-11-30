@@ -20336,7 +20336,7 @@ ulende fjord
 
 
 enorm
-
+hæ
 
 menneske
 menneske avfall
@@ -23758,7 +23758,7 @@ servers ned
 porsjon ser ut
 sett
 sett bonus
-
+innstilling
 oppsett
 sju
 
@@ -26205,7 +26205,7 @@ ja3
 i går
 ennå
 
-
+hei
 yo folkens
 
 
@@ -26902,7 +26902,7 @@ engasjert
 selvtillit
 
 identitet
-
+fører
 måle
 tallrike
 eiere
@@ -28236,7 +28236,7 @@ overføring
 
 annonser
 
-
+pang
 
 merker
 århundrer
@@ -30910,7 +30910,7 @@ kallenavn
 observatør
 
 valgfri
-
+pappa
 parkert
 lim inn
 pioner
@@ -31265,7 +31265,7 @@ oppheve
 stek
 
 
-
+skjold
 glidende
 natrium
 
@@ -32618,7 +32618,7 @@ metafor
 millionær
 motiver
 mysterier
-
+mareritt
 varsle
 
 orientalsk
@@ -34470,7 +34470,7 @@ brennende
 
 
 
-
+tullete
 
 
 
@@ -35691,4 +35691,17 @@ elitisme
 uberørt
 korsfarer
 Fengselet
+arkanitt
+
+
+dirke lås
+dere alle
+sikkert
+forutsetning
+krav
+lvl
+kos
+klemmer
+koset
+bror er
 ]==])

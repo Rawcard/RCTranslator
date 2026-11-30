@@ -20336,7 +20336,7 @@ hylende fjord
 
 
 enorm
-
+hva
 
 menneske
 menneske affald
@@ -23758,7 +23758,7 @@ servers ned
 portion ser ud
 sæt
 sæt bonus
-
+indstilling
 opsætning
 syv
 
@@ -26205,7 +26205,7 @@ ja3
 i går
 endnu
 
-
+hej
 yo venner
 
 
@@ -26902,7 +26902,7 @@ engageret
 selvtillid
 
 identitet
-
+fører
 måle
 talrige
 ejere
@@ -27034,7 +27034,7 @@ søgende
 sætning
 drikkepenge
 trænet
-
+flok
 
 rod
 normalt
@@ -30910,7 +30910,7 @@ kælenavn
 observatør
 
 valgfri
-
+far
 parkeret
 indsæt
 pioner
@@ -32618,7 +32618,7 @@ metafor
 millionær
 motiver
 mysterier
-
+mareridt
 underrette
 nul
 orientalsk
@@ -34470,7 +34470,7 @@ brændende
 
 
 
-
+fjollet
 
 
 
@@ -35691,4 +35691,17 @@ elitisme
 uberørt
 korsfarer
 Fængslet
+arkanit
+
+
+dirke lås
+jer alle
+sikkert
+forudsætning
+krav
+lvl
+kram
+krammere
+krammet
+bror er
 ]==])

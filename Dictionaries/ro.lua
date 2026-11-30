@@ -20336,7 +20336,7 @@ urlet fjord
 
 îmbrățișare
 uriaș
-
+ha
 
 om
 om gunoi
@@ -26205,7 +26205,7 @@ da3
 ieri
 încă
 
-
+salut
 yo băieți
 
 
@@ -27540,7 +27540,7 @@ clădiri
 casnic
 istoric
 
-
+lansare
 nativ
 
 sondaj
@@ -29726,7 +29726,7 @@ domnie
 răspunzând la
 
 
-
+economisește
 a scana
 a speria
 sectoare
@@ -34470,7 +34470,7 @@ a răsfoi
 
 
 
-
+caraghios
 
 
 
@@ -35691,4 +35691,17 @@ pinteni
 imaculat
 cruciat
 Temnița
+arcanit
+
+murloci
+a descuia
+voi toți
+probabil
+precondiție
+cerință
+nv
+îmbrățișare
+îmbrățișări
+alintat
+frate e
 ]==])

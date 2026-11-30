@@ -20336,7 +20336,7 @@ howling ledakan
 
 
 besar
-
+hah
 
 manusia
 manusia sampah
@@ -23758,7 +23758,7 @@ servers turun
 melayani tampak
 atur
 atur bonus
-
+pengaturan
 pengaturan
 tujuh
 
@@ -23824,7 +23824,7 @@ kapal
 baju
 bangsat
 sial terjadi
-
+jelek banget
 kejut
 
 Mengejutkan
@@ -27608,7 +27608,7 @@ stadion
 
 bunuh diri
 
-
+memilih
 pemungutan suara
 dinding
 alkohol
@@ -27797,7 +27797,7 @@ prosedur
 
 
 pensiun
-
+peran
 tabungan
 diselesaikan
 lajang
@@ -27856,7 +27856,7 @@ desainer
 berpakaian
 elektrik
 dipekerjakan
-
+menikmati
 memasuki
 
 mengharapkan
@@ -31265,7 +31265,7 @@ mencabut
 daging panggang
 
 
-
+perisai
 geser
 natrium
 
@@ -31610,7 +31610,7 @@ ditinju
 tanjakan
 reaktor
 terumbu
-
+dimurnikan
 menyegarkan
 keengganan
 
@@ -32618,7 +32618,7 @@ metafora
 jutawan
 
 
-
+mimpi buruk
 
 
 
@@ -34470,7 +34470,7 @@ berapi-api
 finalis
 membalik-balik
 
-
+konyol
 tulisan tangan
 kerepotan
 memilukan
@@ -35691,4 +35691,17 @@ elitisme
 murni
 tentara salib
 Penjara
+arkanit
+
+murloc-murloc
+membobol kunci
+kalian semua
+kayaknya
+prasyarat
+syarat
+
+pelukan
+peluk-pelukan
+dipeluk
+bro itu
 ]==])

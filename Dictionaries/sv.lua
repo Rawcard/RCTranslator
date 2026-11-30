@@ -20336,7 +20336,7 @@ ylande fjord
 
 
 enorm
-
+va
 
 människa
 människa skräp
@@ -23758,7 +23758,7 @@ servers ner
 portion ser ut
 ställ in
 ställ in bonus
-
+inställning
 uppställning
 sju
 
@@ -26205,7 +26205,7 @@ ja3
 igår
 ännu
 
-
+tjena
 yo gubbar
 
 
@@ -27034,7 +27034,7 @@ söker
 
 dricks
 tränad
-
+gäng
 
 röra
 normalt
@@ -28236,7 +28236,7 @@ temperaturer
 
 annonser
 uppenbar
-
+pang
 
 märken
 århundraden
@@ -30910,7 +30910,7 @@ smeknamn
 observatör
 till havs
 valfri
-
+pappa
 parkerad
 klistra in
 pionjär
@@ -34470,7 +34470,7 @@ brinnande
 
 
 
-
+knasig
 
 
 
@@ -35691,4 +35691,17 @@ kanadensisk
 orörd
 korsfarare
 Fängelset
+arkanit
+
+
+dyrka lås
+ni alla
+antagligen
+förkunskapskrav
+krav
+lvl
+gos
+kramar
+gosad
+brorsan är
 ]==])

@@ -26205,7 +26205,7 @@ evet3
 dün
 henüz
 
-
+selam
 yo arkadaşlar
 
 yoga
@@ -26987,7 +26987,7 @@ yönetilen
 
 mallar
 asmak
-
+bilgi
 esas olarak
 maksimum
 sunarak
@@ -27034,7 +27034,7 @@ arayan
 cümle
 bahşişler
 eğitimli
-
+bir sürü
 
 dağınıklık
 normalde
@@ -28236,7 +28236,7 @@ sıcaklıklar
 ahşap
 reklamlar
 görünen
-
+bam
 kemikler
 markalar
 yüzyıllar
@@ -29258,7 +29258,7 @@ gerektiren
 revize edilmiş
 
 çığlık atmak
-
+bakakalmak
 istatistiksel
 sopalar
 yabancılar
@@ -30910,7 +30910,7 @@ lakap
 gözlemci
 açık deniz
 isteğe bağlı
-
+baba
 park edilmiş
 yapıştır
 öncü
@@ -32618,7 +32618,7 @@ imzalar
 
 
 
-
+kabuslar
 
 
 
@@ -34470,7 +34470,7 @@ ateşli
 
 
 
-
+aptalca
 
 
 
@@ -35691,4 +35691,17 @@ elitizm
 bozulmamış
 haçlı
 Zindan
+arkanit
+
+murloclar
+kilit açmak
+hepiniz
+muhtemelen
+ön koşul
+gereklilik
+sv
+sarılmak
+sarılmalar
+sarılınmış
+kanka
 ]==])

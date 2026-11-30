@@ -20336,7 +20336,7 @@ vytí fjord
 
 
 obrovský
-
+co
 
 člověk
 člověk smetí
@@ -23758,7 +23758,7 @@ servers dolů
 porce vypadá
 sada
 sada bonus
-
+nastavení
 nastavení
 sedm
 
@@ -23824,7 +23824,7 @@ loď
 košile
 hovno
 hovno stává se
-
+na hovno
 šok
 
 Šokující
@@ -26205,7 +26205,7 @@ ano3
 včera
 ještě
 
-
+čau
 yo lidi
 
 
@@ -27034,7 +27034,7 @@ hledající
 věta
 tipy
 vycvičený
-
+banda
 
 nepořádek
 normálně
@@ -27540,7 +27540,7 @@ dluh
 domácí
 historický
 domovy
-
+spuštění
 rodilý
 
 průzkum
@@ -27797,7 +27797,7 @@ potěšen
 tlačím
 náhrada
 v důchodu
-
+role
 úspory
 vyřešený
 nezadaní
@@ -30910,7 +30910,7 @@ přezdívka
 pozorovatel
 
 volitelný
-
+tati
 zaparkovaný
 
 průkopník
@@ -34470,7 +34470,7 @@ ohnivý
 
 
 
-
+ztřeštěný
 
 
 
@@ -35691,4 +35691,17 @@ elitářství
 nedotčený
 křižák
 Žalář
+arkanit
+
+murloci
+páčit zámek
+vy všichni
+asi tak
+předpoklad
+požadavek
+lvl
+mazlení
+mazlíčky
+pomazlený
+brácha je
 ]==])

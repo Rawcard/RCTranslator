@@ -20336,7 +20336,7 @@ Fiordo Urlante
 
 abbracciare
 enorme
-
+eh
 
 Umano
 déchet humain
@@ -23758,7 +23758,7 @@ servers giù
 serving regarde
 insieme
 set Bonus
-
+impostazione
 configurazione
 sette
 dix-sept
@@ -26987,7 +26987,7 @@ intrattenimento
 campi
 merci
 appendere
-
+informazioni
 principalmente
 massimo
 offrendo
@@ -27540,7 +27540,7 @@ debito
 domestico
 storico
 abitazioni
-
+lancio
 nativo
 supremo
 sondaggio
@@ -30910,7 +30910,7 @@ soprannome
 osservatore
 al largo
 facoltativo
-
+papà
 parcheggiato
 incollare
 pioniere
@@ -34470,7 +34470,7 @@ infuocato
 
 
 
-
+sciocco
 
 
 
@@ -35691,4 +35691,17 @@ elitarismo
 immacolato
 crociato
 Segrete
+
+
+murloc vari
+scasso
+voi tutti
+probabilmente
+prerequisito
+requisito
+liv
+coccola
+coccole
+coccolato
+il fratello è
 ]==])

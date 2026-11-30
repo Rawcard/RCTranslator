@@ -20336,7 +20336,7 @@ howling eksplozija
 
 zagrljaj
 golem
-
+ha
 
 čovjek
 čovjek smeće
@@ -23824,7 +23824,7 @@ brod
 košulja
 sranje
 sranje događa se
-
+sranje
 šok
 
 Šokantno
@@ -26205,7 +26205,7 @@ da3
 jučer
 još
 
-
+bok
 yo ljudi
 
 
@@ -27034,7 +27034,7 @@ tražeći
 rečenica
 savjeti
 treniran
-
+hrpa
 omiljen
 nered
 normalno
@@ -28236,7 +28236,7 @@ uniforma
 drven
 oglasi
 očit
-
+bum
 kosti
 marke
 stoljeća
@@ -30910,7 +30910,7 @@ nadimak
 promatrač
 na moru
 neobavezan
-
+tata
 parkiran
 zalijepi
 pionir
@@ -32618,7 +32618,7 @@ potpisi
 
 
 
-
+noćne more
 
 
 
@@ -34470,7 +34470,7 @@ vatren
 
 
 
-
+smiješan
 
 
 
@@ -35691,4 +35691,17 @@ elitizam
 netaknut
 križar
 Tamnica
+arkanit
+
+murloci
+obijati brave
+vi svi
+vjerojatno
+preduvjet
+zahtjev
+lvl
+maziti
+zagrljaji
+mažen
+brat je
 ]==])

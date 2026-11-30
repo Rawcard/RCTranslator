@@ -26205,7 +26205,7 @@ da3
 včeraj
 še
 
-
+živjo
 yo fantje
 
 joga
@@ -26902,7 +26902,7 @@ delim
 samozavest
 zadetki
 identiteta
-
+vodi
 meriti
 številni
 lastniki
@@ -27034,7 +27034,7 @@ iskajoč
 stavek
 nasveti
 izurjen
-
+kup
 
 nered
 normalno
@@ -27540,7 +27540,7 @@ stavbe
 
 zgodovinski
 domovi
-
+izid
 domorodni
 vrhovni
 anketa
@@ -30910,7 +30910,7 @@ vzdevek
 opazovalec
 na morju
 neobvezen
-
+oči
 parkiran
 prilepi
 pionir
@@ -31610,7 +31610,7 @@ udarjen
 klančina
 reaktor
 
-
+rafiniran
 osvežujoč
 
 
@@ -32618,7 +32618,7 @@ podpisi
 
 
 
-
+nočne more
 
 
 
@@ -34470,7 +34470,7 @@ ognjen
 
 
 
-
+smešen
 
 
 
@@ -35691,4 +35691,17 @@ elitizem
 neokrnjen
 križar
 Ječa
+arkanit
+
+murloci
+odpirati ključavnice
+vi vsi
+verjetno
+predpogoj
+zahteva
+lvl
+crkljanje
+objemi
+pocrkljan
+brat je
 ]==])

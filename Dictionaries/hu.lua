@@ -26205,7 +26205,7 @@ igen3
 tegnap
 még
 
-
+szia
 yo srácok
 
 
@@ -30910,7 +30910,7 @@ becenév
 megfigyelő
 
 választható
-
+apu
 parkolt
 beillesztés
 úttörő
@@ -32618,7 +32618,7 @@ aláírások
 
 
 
-
+rémálmok
 
 
 
@@ -34470,7 +34470,7 @@ tüzes
 
 
 
-
+bolondos
 
 
 
@@ -35691,4 +35691,17 @@ elitizmus
 érintetlen
 keresztes
 Börtön
+arkanit
+
+murlocok
+zárat feltörni
+ti mind
+valószínű
+előfeltétel
+követelmény
+szint
+ölelkezni
+ölelések
+megölelt
+tesó
 ]==])

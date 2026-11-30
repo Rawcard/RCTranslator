@@ -20336,7 +20336,7 @@ howling vụ nổ
 
 
 khổng lồ
-
+hả
 
 con người
 con người rác
@@ -21870,7 +21870,7 @@ khoảnh khắc của năm
 
 tiền
 tiền2
-
+màn hình
 tu sĩ
 tu sĩ lớp
 
@@ -23758,7 +23758,7 @@ servers xuống
 khẩu phần trông
 đặt
 đặt bonus
-
+cài đặt
 thiết lập
 bảy
 
@@ -23824,7 +23824,7 @@ tàu
 áo
 đéo
 cứt xảy ra
-
+tệ hại
 sốc
 
 Sốc thật
@@ -26205,7 +26205,7 @@ vâng3
 hôm qua
 chưa
 
-
+ê
 yo các bạn
 
 
@@ -26987,7 +26987,7 @@ giải trí
 
 hàng hóa
 treo
-
+thông tin
 
 tối đa hóa
 đang cung cấp
@@ -27797,7 +27797,7 @@ thủ tục
 đang đẩy
 sự thay thế
 đã nghỉ hưu
-
+vai trò
 tiền tiết kiệm
 đã giải quyết
 người độc thân
@@ -29726,7 +29726,7 @@ triều đại
 đang phản hồi
 được giữ lại
 
-
+tiết kiệm
 quét
 làm sợ
 các lĩnh vực
@@ -30910,7 +30910,7 @@ biệt danh
 người quan sát
 ngoài khơi
 
-
+bố
 đã đỗ
 dán
 người tiên phong
@@ -31265,7 +31265,7 @@ bãi bỏ
 thịt quay
 câu chuyện dài
 tiệm làm đẹp
-
+khiên
 
 natri
 thặng dư
@@ -32618,7 +32618,7 @@ nam châm
 triệu phú
 
 
-
+ác mộng
 
 
 phương Đông
@@ -34470,7 +34470,7 @@ bốc lửa
 thí sinh chung kết
 lật qua
 được tiếp sức
-
+ngớ ngẩn
 chữ viết tay
 phiền toái
 đau lòng
@@ -35691,4 +35691,17 @@ chủ nghĩa tinh hoa
 nguyên sơ
 thập tự quân
 Nhà tù
+
+
+các murloc
+bẻ khóa
+mấy bạn
+chắc là vậy
+điều kiện tiên quyết
+yêu cầu
+
+ôm ấp
+những cái ôm
+được ôm
+ông anh
 ]==])

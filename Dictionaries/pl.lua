@@ -26205,7 +26205,7 @@ tak3
 wczoraj
 jeszcze
 
-
+siema
 yo ludzie
 
 
@@ -28236,7 +28236,7 @@ mundur
 drewniany
 reklamy
 pozorny
-
+bum
 kości
 marki
 stulecia
@@ -30910,7 +30910,7 @@ przezwisko
 obserwator
 
 opcjonalny
-
+tato
 zaparkowany
 wklej
 pionier
@@ -31610,7 +31610,7 @@ uderzony
 rampa
 reaktor
 rafa
-
+rafinowany
 orzeźwiający
 odmowa
 
@@ -32618,7 +32618,7 @@ podpisy
 
 
 
-
+koszmary
 
 
 
@@ -34470,7 +34470,7 @@ ognisty
 
 
 
-
+głupkowaty
 
 
 
@@ -35691,4 +35691,17 @@ elitaryzm
 nieskazitelny
 krzyżowiec
 Loch
+arkanit
+murlok
+murloki
+otwierać zamki
+wy wszyscy
+pewnie
+wymaganie wstępne
+wymaganie
+lvl
+przytulić
+przytulasy
+przytulony
+ziomek jest
 ]==])

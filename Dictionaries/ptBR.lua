@@ -20336,7 +20336,7 @@ Fiorde Uivante
 
 
 enorme
-
+hein
 
 Humano
 humano lixo
@@ -23758,7 +23758,7 @@ servers abaixo
 serving parece
 conjunto
 conjunto bônus
-
+configuração
 configuração
 sete
 
@@ -26987,7 +26987,7 @@ entretenimento
 campos
 bens
 pendurar
-
+informações
 
 máximo
 oferecendo
@@ -27797,7 +27797,7 @@ procedimento
 empurrando
 substituição
 aposentado
-
+funções
 poupança
 resolvido
 
@@ -30910,7 +30910,7 @@ alcunha
 observador
 ao largo
 opcional
-
+papai
 estacionado
 
 pioneiro
@@ -34470,7 +34470,7 @@ flamejante
 
 
 
-
+bobo
 
 
 
@@ -35691,4 +35691,17 @@ elitismo
 imaculado
 cruzado
 Cárcere
+arcanita
+
+
+arrombar
+vocês
+provavelmente
+pré-requisito
+requisito
+nv
+abraço
+abraços
+abraçado
+o mano tá
 ]==])

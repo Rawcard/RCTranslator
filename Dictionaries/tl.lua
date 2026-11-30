@@ -20336,7 +20336,7 @@ howling pagsabog
 
 
 napakalaki
-
+ha
 
 tao
 tao basura
@@ -23569,7 +23569,7 @@ sinabi
 
 
 benta
-
+asin
 maalat
 maalat manlalaro
 maalat kuskusin
@@ -26205,7 +26205,7 @@ sige
 kahapon
 pa
 
-
+uy
 yo mga tsong
 
 
@@ -26902,7 +26902,7 @@ nagbabahagi
 tiwala sa sarili
 mga tama
 pagkakakilanlan
-
+humahantong
 sukatin
 
 mga may-ari
@@ -26987,7 +26987,7 @@ libangan
 mga bukid
 mga kalakal
 isabit
-
+impormasyon
 pangunahin
 
 nag-aalok
@@ -27856,7 +27856,7 @@ taga-disenyo
 nakabihis
 
 
-
+nag-eenjoy
 pumapasok
 establisimyento
 
@@ -31610,7 +31610,7 @@ sinuntok
 rampa
 reaktor
 bahura
-
+pinino
 nakakapresko
 pag-ayaw
 pinatibay
@@ -35691,4 +35691,17 @@ elitismo
 malinis
 krusada
 Kulungan
+
+
+mga murloc
+magbukas ng kandado
+kayong lahat
+siguro
+kinakailangan muna
+kailangan
+
+yakap
+mga yakap
+niyakap
+si bro ay
 ]==])

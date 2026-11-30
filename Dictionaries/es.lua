@@ -20336,7 +20336,7 @@ Fiordo Aullante
 
 abrazar
 enorme
-
+eh
 
 Humano
 humano basura
@@ -23758,7 +23758,7 @@ servers abajo
 serving parece
 conjunto
 conjunto bono
-
+ajuste
 configuración
 siete
 
@@ -26987,7 +26987,7 @@ entretenimiento
 campos
 bienes
 colgar
-
+información
 principalmente
 máximo
 ofreciendo
@@ -27540,7 +27540,7 @@ deuda
 doméstico
 histórico
 hogares
-
+lanzamiento
 nativo
 supremo
 encuesta
@@ -28236,7 +28236,7 @@ uniforme
 de madera
 anuncios
 aparente
-
+pum
 huesos
 
 siglos
@@ -30910,7 +30910,7 @@ apodo
 observador
 costa afuera
 opcional
-
+papá
 aparcado
 pasta
 pionero
@@ -34470,7 +34470,7 @@ ardiente
 
 
 
-
+bobo
 
 
 
@@ -35691,4 +35691,17 @@ elitismo
 prístino
 cruzado
 Mazmorras
+arcanita
+múrloc
+múrlocs
+forzar cerradura
+ustedes
+seguramente
+requisito previo
+requisito
+nv
+abrazo
+abrazos
+abrazado
+el bro está
 ]==])

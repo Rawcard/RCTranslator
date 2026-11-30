@@ -20336,7 +20336,7 @@ Fjord Hurlant
 
 serrer dans ses bras
 énorme
-
+hein
 
 Humain
 déchet humain
@@ -23758,7 +23758,7 @@ servers en bas
 serving regarde
 ensemble
 ensemble bonus
-
+réglage
 configuration
 sept
 dix-sept
@@ -26205,7 +26205,7 @@ oui3
 hier
 encore
 
-
+wesh
 yo gars
 
 
@@ -26987,7 +26987,7 @@ divertissement
 champs
 marchandises
 pendre
-
+infos
 principalement
 
 
@@ -28236,7 +28236,7 @@ uniforme
 en bois
 pubs
 
-
+pan
 
 marques
 siècles
@@ -34470,7 +34470,7 @@ ardent
 
 
 
-
+loufoque
 
 
 
@@ -35691,4 +35691,17 @@ canadien
 immaculé
 croisé
 Prison
+
+
+
+crochetage de serrure
+vous tous
+sûrement
+prérequis
+prérequis
+niv
+câlin
+câlins
+câliné
+le frère est
 ]==])

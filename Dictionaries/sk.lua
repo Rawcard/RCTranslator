@@ -26205,7 +26205,7 @@ kričať
 včera
 ešte
 
-
+čau
 yo chlapci
 
 joga
@@ -28236,7 +28236,7 @@ uniforma
 drevený
 reklamy
 
-
+bum
 kosti
 značky
 storočia
@@ -30910,7 +30910,7 @@ prezývka
 pozorovateľ
 
 voliteľný
-
+oci
 zaparkovaný
 
 priekopník
@@ -32618,7 +32618,7 @@ podpisy
 
 
 
-
+nočné mory
 
 
 
@@ -34470,7 +34470,7 @@ ohnivý
 
 
 
-
+šašovský
 
 
 
@@ -35691,4 +35691,17 @@ elitárstvo
 nedotknutý
 križiak
 Žalár
+arkanit
+
+murloci
+páčiť zámok
+vy všetci
+asi tak
+predpoklad
+požiadavka
+lvl
+túliť
+objatia
+pritúlený
+brácho je
 ]==])

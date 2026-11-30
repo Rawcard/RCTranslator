@@ -26205,7 +26205,7 @@ sí3
 ahir
 encara
 
-
+ei
 yo nois
 
 ioga
@@ -26987,7 +26987,7 @@ entreteniment
 camps
 béns
 penjar
-
+informació
 principalment
 màxim
 oferint
@@ -28236,7 +28236,7 @@ uniforme
 de fusta
 anuncis
 aparent
-
+pam
 ossos
 marques
 segles
@@ -34470,7 +34470,7 @@ ardent
 
 
 
-
+ximple
 
 
 
@@ -35691,4 +35691,17 @@ elitisme
 immaculat
 croat
 Masmorra
+arcanita
+
+
+forçar pany
+vosaltres
+segurament
+requisit previ
+requisit
+nv
+abraçada
+abraçades
+abraçat
+el bro és
 ]==])
