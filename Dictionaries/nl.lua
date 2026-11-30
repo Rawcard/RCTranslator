@@ -21679,7 +21679,7 @@ meesters
 meesterschap
 meesterschap statistiek
 wedstrijd
-
+maat
 wiskunde
 mathematically beter
 mat
@@ -22238,7 +22238,7 @@ non-profit
 noedels
 Middag
 nee
-
+noch
 normaal
 normal kerker
 normal modus
@@ -23852,7 +23852,7 @@ zou moeten wij neem een breek
 zou moeten wij probeer opnieuw
 schouder
 schouders
-
+zou niet moeten
 
 schreeuw
 toon
@@ -26702,33 +26702,33 @@ getekend
 draag
 dieren
 verschijnt
-
+ideeën
 houden
 aantekeningen
-
+opgevoed
 oplossing
 liedjes
 verscheen
 wordt
 bedekt
 mentaal
-
-
+genoemd
+meestal
 eigenaar
-
-
+foto's
+eerder
 beseffen
 blijven
 schaal
-
+apart
 meningen
 acteren
 acties
 generatie
-
+groter
 profiel
 teruggekeerd
-
+zitplaats
 leek
 begrip
 
@@ -26739,32 +26739,32 @@ stijgen
 gediend
 voorraad
 verspilling
-
+gebeurt
 methode
 biedt
-
+blijft
 gebruikers
 
 aangekomen
 gaat door
-
+grootste
 inderdaad
 films
 voorkomen
-
+verwijderd
 tot
 moeilijkheden
 video's
 klanten
 invloed
 produceren
-
-
+schietpartij
+sluiten
 achtergrond
 klassen
 voltooid
 kopie
-
+beste
 honden
 inspanningen
 gastheer
@@ -26774,7 +26774,7 @@ eenheden
 balans
 kaarten
 veranderen
-
+collega
 gelukt
 verzoek
 stok
@@ -26787,7 +26787,7 @@ betalen
 verhogen
 verantwoordelijkheid
 een beetje
-
+voorstellen
 gedachten
 behandelen
 verscheidenheid
@@ -26801,7 +26801,7 @@ referentie
 publiek
 dichterbij
 kern
-
+eerlijk
 leugens
 noemen
 bevelen
@@ -26811,9 +26811,9 @@ stappen
 smaak
 beslissingen
 binnengegaan
+helemaal
 
-
-
+eerste
 
 doet ertoe
 paar
@@ -26823,32 +26823,32 @@ bovenste
 gekeken
 bereid
 ongeluk
-
+alternatief
 brengen
-
+capaciteit
 discussie
 plicht
 gevoelens
-
+vliegen
 mengen
 opties
-
+verwijderen
 tekens
 uitgeven
 ondersteunen
 behandeld
 draaien
-
+menigte
 elementen
 gevuld
 bedoeld
-
-
+krachten
+winst
 pak
 gedrag
 lichamen
 broers
-
+creëren
 groeide
 vermeld
 
@@ -26857,10 +26857,10 @@ gepland
 
 gebruiker
 jonger
-
+aanvallen
 gecombineerd
-
-
+bevat
+stroom
 toenemend
 methoden
 geselecteerd
@@ -26872,8 +26872,8 @@ geleerd
 toevoegen
 staat toe
 toegepast
-
-
+bevestigd
+toegang
 hoofden
 hopend
 liegen
@@ -26885,21 +26885,21 @@ testen
 waarden
 gelopen
 je
-
+zorg
 ontwikkelend
 geweren
 gat
 belangen
 intern
 brieven
-
+luisteren
 
 roedel
 opgenomen
 relatief
 delen
-
-
+toegewijd
+vertrouwen
 treffers
 identiteit
 leidt
@@ -26913,23 +26913,23 @@ taak
 getroffen
 goedgekeurd
 beweerd
-
+gezien
 verlengd
 factoren
-
-
+fout schuld
+leggen
 lichten
 miljoenen
 gemengd
-
+goed
 verminderd
 vereisten
 beveiligen
-
+bovendien
 de schuld geven
 verzameld
 bepalen
-
+scherm
 voorbeelden
 ontslagen
 geïdentificeerd
@@ -26943,39 +26943,39 @@ gescoord
 schoten
 visie
 wanneer ook
-
-
-
+bezorgd
+toestaan
+begint
 
 geleverd
 geschat
 klein
 momenten
-
+tegenovergesteld
 pagina's
-
+bleef
 selectie
 serveren
 strijd
 thema
-
+doorgaans
 gebruikelijk
-
-
+dragen
+gekozen
 combinatie
-
+klant
 snijden
 verlangen
 verleend
-
+mensen
 honderden
 verbeterd
 grotendeels
 lachen
-
+perfect
 aanbevelen
 verwezen
-
+zoeken
 
 niet in staat
 overstuur
@@ -26997,13 +26997,13 @@ rij
 aandelen
 kaartjes
 opzij
-
-
-
+hulp
+klap
+band
 gecontroleerd
 
 levering
-
+verdienen
 apparaten
 dromen
 genoten
@@ -27011,18 +27011,18 @@ uitgelegd
 gezichten
 wedstrijden
 mijl
-
+beweging
 besefte
 registreren
 sparen
-
-
-
+zingen
+gereedschap
+waarschuwing
 oorlogen
 decennia
 tekening
 gunst
-
+gast
 hemel
 
 mogelijkheid
@@ -27031,43 +27031,43 @@ vertegenwoordigen
 recensies
 scènes
 zoekend
-
+zin
 fooi
 getraind
 stel
-
+favoriet
 rommel
-
+normaal
 gebeurde
+ouder
 
-
-
-
+plezier
+dienst
 opslag
 neigen
 strak
-
+uiteindelijk
 in tegenstelling tot
 knop
-
+gevecht
 huilen
 afhankelijk van
 excuus
 
-
-
+vaak
+genade
 hopelijk
 identificeren
 belang
 gelegd
 laatstgenoemde
-
+voorwerp
 
 optreden
 perspectief
 promoten
 kamers
-
+ernstig
 veronderstellen
 slachtoffer
 slachtoffers
@@ -27076,7 +27076,7 @@ bijwonen
 koos
 diepte
 verdiend
-
+bestaan
 ervaringen
 uitdrukking
 ging richting
@@ -27084,51 +27084,51 @@ manier
 oorsprong
 praktijken
 opluchting
-
+vervangen
 weerstand
 wegen
 enigszins
-
-
+blijven
+zeker
 fooi
+bijgewerkt
+gecontroleerd
 
-
-
-
+data
 deuren
 gedreven
-
+rijk
 spannend
-
+zwaar
 
 gekoppeld
 berichtjes
 afdrukken
-
-
+stoppen
+geweigerd
 melden
 zicht
 aanzienlijk
 wijd
 tijdperken
 aantrekkelijk
-
-
+fiets
+breed
 nauw
 voortdurend
-
-
+wedstrijd
+doden
 hangt ervan af
-
-
+getekend
+kosten
 hoogte
 laten
-
+officieel
 portie
 rauw
 regio's
 vertegenwoordigd
-
+monster
 stoelen
 lijden
 ultiem
@@ -27137,14 +27137,14 @@ me afvragend
 bijgevoegd
 aangevallen
 automatisch
-
-
+kort
+gedrag
 decennium
 verschillen
 
 uitgedrukt
-
-
+fantasie
+onmiddellijk
 introductie
 herkennen
 herkend
@@ -27163,8 +27163,8 @@ vergoeding
 gewond
 soorten
 muzikaal
-
-
+objecten
+tegen
 georganiseerd
 beschermd
 doeleinden
@@ -27179,12 +27179,12 @@ stropdas
 goedkeuring
 pogingen
 kampioenen
-
+bevatten
 eieren
 
-
+redelijk
 opgericht
-
+functies
 hangend
 innerlijk
 eilanden
@@ -27440,10 +27440,10 @@ moord
 noordelijk
 voorafgaand
 religieus
-
+soort
 toespraak
 steden
-
+vraag
 motor
 bronnen
 zuidelijk
@@ -27459,7 +27459,7 @@ werknemers
 stichting
 individuen
 leiders
-
+voornaamste
 projecten
 voorzitter
 editie
@@ -27469,7 +27469,7 @@ firma
 televisie
 
 oostelijk
-
+functie
 
 materialen
 normen
@@ -27484,13 +27484,13 @@ voertuig
 cellen
 crimineel
 cultureel
-
-
+onderzoek
+werkend
 gepresenteerd
 geweld
-
+jeugd
 fondsen
-
+tijdschrift
 modellen
 religie
 
@@ -27499,9 +27499,9 @@ leraren
 
 baai
 
-
+cijfers
 formulieren
-
+uitgegeven
 geneeskunde
 nucleair
 portaal
@@ -27515,7 +27515,7 @@ regionaal
 lesgeven
 ramen
 artikelen
-
+prijzen
 klimaat
 gemeenschappen
 gouverneur
@@ -27523,7 +27523,7 @@ industrieel
 gezamenlijk
 planten
 beleidslijnen
-
+voorgesteld
 aankoop
 
 kunsten
@@ -27546,17 +27546,17 @@ opperste
 enquête
 
 bomen
-
+schrijver
 aanklachten
 communicatie
-
+uitdrukken
 gevormd
 ambtenaren
 uitgevoerd
 relaties
 vervoer
-
-
+zaken
+beroep
 kunstenaars
 apparaat
 tijdperk
@@ -27566,7 +27566,7 @@ jurist
 maatregelen
 organisaties
 betrekkingen
-
+vereist
 wetenschappelijk
 
 misbruik
@@ -27582,7 +27582,7 @@ financiën
 eigenschappen
 belastingen
 handelingen
-
+vliegtuig
 toepassingen
 gearresteerd
 
@@ -27598,25 +27598,25 @@ troepen
 vrachtwagen
 stemmen
 autoriteiten
-
+dekking
 verkozen
 financiering
 ministerie
 stadion
 winkels
 redacteur
-
+gevangenis
 zelfmoord
 voertuigen
 gestemd
-
+stemmen
 muren
 
-
+vergadering
 conservatief
 markten
 
-
+kansen
 papieren
 
 educatief
@@ -27630,13 +27630,13 @@ volwassenen
 beïnvloeden
 benoemd
 gewapend
-
+omstandigheden
 communicaties
-
+zorgen
 
 geslacht
 landelijk
-
+uitgevoerd
 definitie
 onafhankelijkheid
 instellingen
@@ -27658,7 +27658,7 @@ gedefinieerd
 chauffeurs
 werkgelegenheid
 exclusief
-
+productie
 personeel
 
 revolutie
@@ -27670,7 +27670,7 @@ elektronisch
 fabriek
 interieur
 wetgeving
-
+paneel
 persoonlijkheid
 detailhandel
 schepen
@@ -27679,7 +27679,7 @@ reclame
 bureaus
 kabel
 politici
-
+wereldwijd
 
 
 ponden
