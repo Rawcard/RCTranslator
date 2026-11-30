@@ -13849,7 +13849,7 @@ elendilad triệu hồi script
 elevator đẩy lùi
 
 tiên tộc
-
+tinh nhuệ
 elite quivering bẩn thỉu
 thuốc tiên
 thuốc tiên bậc thầy
@@ -14936,7 +14936,7 @@ eric's túi thuốc
 
 eroding mưa
 
-
+lỗi
 error - không trong khi mounted
 
 erunak thị giác hào quang 01
@@ -21109,7 +21109,7 @@ giữ tôi posted
 Cứ thử tiếp đi
 giữ của bạn đầu
 giữ của bạn đầu lên
-
+cứ
 
 thùng đập
 
@@ -23377,7 +23377,7 @@ Reset đi
 quyết tâm conflict
 
 
-
+tẩy điểm
 
 tôn trọng
 
@@ -26158,7 +26158,7 @@ wrap của bạn đầu around nó
 Đang kết thúc
 cơn thịnh nộ
 
-
+bị đập
 
 viết
 
@@ -26761,7 +26761,7 @@ sản xuất
 bắn
 
 nền
-
+các lớp nhân vật
 đã hoàn thành
 
 thân mến
@@ -28026,7 +28026,7 @@ hợp lệ
 nông nghiệp
 bị cáo buộc
 ban nhạc
-
+thương mại
 cảnh sát
 con lạch
 
@@ -29310,7 +29310,7 @@ bị nhiễm
 háo hức
 kém hơn
 những người theo chủ nghĩa tự do
-
+bắt buộc
 
 
 chỉ là
@@ -29712,7 +29712,7 @@ một cách đẹp đẽ
 quang học
 
 nhỏ nhen
-
+có cổng
 được bảo tồn
 chương trình truyền hình
 viễn cảnh
@@ -30999,7 +30999,7 @@ con tin
 nóng nhất
 riêng lẻ
 
-
+kéo dài
 
 
 biết chữ
@@ -32356,7 +32356,7 @@ con tàu
 
 
 
-
+gắn vào
 đang chờ
 
 sôi
@@ -32593,7 +32593,7 @@ sử dụng
 
 
 sắc tộc
-
+sau cùng
 
 
 trước hết
@@ -34824,7 +34824,7 @@ nhét vào
 nhiễu động
 không bằng phẳng
 sự cấp bách
-
+bầu không khí
 đồ gốm sứ
 chống nước
 chào đón ai
@@ -35061,7 +35061,7 @@ cú sốc
 bị tàn sát
 giật lấy
 giày thể thao
-
+gai
 
 bóp chặt
 
@@ -35704,4 +35704,21 @@ yêu cầu
 những cái ôm
 được ôm
 ông anh
+giả kim
+cổng dịch chuyển
+chuyển hóa
+lính gác
+quả cầu
+hiệp sĩ
+phút
+solo
+spam
+chiến binh hắc ám
+người chơi giao lưu
+nhắn riêng PM
+thứ Ba
+thứ Năm
+địa ngục
+nhảm nhí
+kiên định
 ]==])

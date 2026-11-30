@@ -21109,7 +21109,7 @@ garder moi posted
 Continue d'essayer
 garder ton tête
 garder ton tête haut
-
+garde
 
 tonneau fracasser
 
@@ -23377,7 +23377,7 @@ Résolution\32
 resolve le conflict
 réapparaître
 en train de réapparaître
-
+réinitialiser les talents
 
 respect
 
@@ -25322,7 +25322,7 @@ vingt cumuls
 Deux fois plus vite
 
 jumeau pics
-
+reroll bas niveau
 
 torsion et tour
 
@@ -26752,7 +26752,7 @@ en effet
 films
 empêcher
 
-
+jusqu'à
 
 vidéos
 clients
@@ -27701,7 +27701,7 @@ clinique
 
 
 intitulé
-
+allons-y
 prêts
 plastique
 
@@ -29256,7 +29256,7 @@ disposition
 libérant
 
 révisé
-
+tige
 
 fixant
 
@@ -29712,7 +29712,7 @@ joliment
 optique
 perspectives
 mesquin
-
+portails dispo
 préservé
 
 perspectives d'avenir
@@ -30544,7 +30544,7 @@ requins
 jupe
 socialement
 
-
+pointe
 remuer
 farci
 substantiellement
@@ -31467,7 +31467,7 @@ vietnamien
 analystes
 atmosphérique
 
-
+tranche
 de marque
 cardiaque
 catholiques
@@ -33915,6 +33915,7 @@ critiquer
 
 
 
+avantages
 
 
 
@@ -34207,8 +34208,7 @@ critiquer
 
 
 
-
-
+dispo
 
 
 
@@ -34824,7 +34824,7 @@ compos
 
 
 
-
+ambiance
 
 
 
@@ -35061,7 +35061,7 @@ métiers
 
 
 
-
+pointes
 
 
 
@@ -35704,4 +35704,21 @@ câlin
 câlins
 câliné
 le frère est
+alchi
+portails
+transmutation
+sentinelle
+orbe
+pal
+min
+en solo
+spammé
+démonistes
+joueurs sociaux
+MP
+mar
+jeu
+
+conneries
+inébranlable
 ]==])

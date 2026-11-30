@@ -1975,7 +1975,7 @@ blindat skyscreamer
 blindat Cu zăpadă grifon
 blindat titanium ochelari
 armuri
-
+armurier
 brațe
 brațe în spate spate
 brațe războinic
@@ -14936,7 +14936,7 @@ eric's buzunar poțiune
 
 eroding ploaie
 
-
+eroare
 error - nu în timp ce mounted
 erunak succes ping
 erunak viziune aură 01
@@ -23377,7 +23377,7 @@ rezoluție
 hotărâre conflict
 reapariție
 
-
+resetare talente
 
 respect
 răspunde
@@ -26752,7 +26752,7 @@ a sosit
 filme
 preveni
 eliminat
-
+până
 necaz
 videoclipuri
 clienți
@@ -28026,7 +28026,7 @@ potrivit
 agricultură
 
 
-
+comerț
 polițist
 
 emoții
@@ -30544,7 +30544,7 @@ rechini
 fustă
 social
 centru spa
-
+țeapă
 a amesteca
 
 
@@ -33915,6 +33915,7 @@ cusut
 
 
 
+avantaje
 
 
 
@@ -34207,8 +34208,7 @@ cusut
 
 
 
-
-
+disponibil
 
 
 
@@ -34824,7 +34824,7 @@ materiale
 
 
 
-
+atmosferă
 
 
 
@@ -35061,7 +35061,7 @@ profesii
 
 
 
-
+țepi
 
 
 
@@ -35704,4 +35704,21 @@ nv
 îmbrățișări
 alintat
 frate e
+alchimist
+portaluri
+transmutare
+santinelă
+glob
+pala
+min
+jucând solo
+a spamat
+vrăjitori
+jucători sociali
+
+mar
+joi
+
+prostii
+neclintit
 ]==])

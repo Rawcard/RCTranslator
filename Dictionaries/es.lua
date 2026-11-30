@@ -21109,7 +21109,7 @@ mantener Yo posted
 Sigue intentando
 mantener tu cabeza
 mantener tu cabeza arriba
-
+sigue
 
 barril aplastar
 
@@ -26158,7 +26158,7 @@ wrap tu cabeza alrededor ello
 Ya voy terminando
 Cólera
 
-
+destrozado
 
 escribir
 
@@ -26752,7 +26752,7 @@ de hecho
 películas
 prevenir
 
-
+hasta
 
 
 clientes
@@ -27701,7 +27701,7 @@ clínico
 clubes
 
 titulado
-
+vamos
 préstamos
 plástico
 
@@ -28026,7 +28026,7 @@ válido
 agricultura
 presunto
 bandas
-
+comercio
 poli
 arroyo
 emociones
@@ -28590,7 +28590,7 @@ periódicos
 exterior
 oxígeno
 
-
+impulsado
 promesas
 
 racismo
@@ -30544,7 +30544,7 @@ dispara
 falda
 socialmente
 balneario
-
+púa
 remover
 relleno
 sustancialmente
@@ -33915,6 +33915,7 @@ costura
 
 
 
+ventajas
 
 
 
@@ -34207,8 +34208,7 @@ costura
 
 
 
-
-
+disponible
 
 
 
@@ -34824,7 +34824,7 @@ materiales
 
 
 
-
+buen rollo
 
 
 
@@ -35061,7 +35061,7 @@ profesiones
 
 
 
-
+púas
 
 
 
@@ -35704,4 +35704,21 @@ abrazo
 abrazos
 abrazado
 el bro está
+alqui
+portales
+transmutación
+centinela
+orbe
+pala
+min
+en solitario
+spameado
+brujos
+jugadores sociales
+MP
+mar
+jue
+
+tonterías
+firme
 ]==])

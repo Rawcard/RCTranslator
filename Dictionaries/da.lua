@@ -1975,7 +1975,7 @@ pansret skyscreamer
 pansret Sneklædt grif
 pansret titanium briller
 
-
+rustningssmed
 arme
 arme bag tilbage
 arme kriger
@@ -23377,7 +23377,7 @@ nulstil2
 beslutsomhed conflict
 
 
-
+respecce
 
 respekt
 
@@ -26158,7 +26158,7 @@ wrap din hoved omkring det
 Runder af
 vrede
 
-
+smadret
 
 skrive
 
@@ -26783,7 +26783,7 @@ samtale
 slutter
 eksisterende
 
-
+betaler
 hæve
 ansvar
 
@@ -27701,7 +27701,7 @@ klinisk
 klubber
 
 
-
+lad os
 
 plastik
 
@@ -29256,7 +29256,7 @@ bestemmelse
 frigiver
 
 revideret
-
+stang
 skrige
 stirrer
 statistisk
@@ -30999,7 +30999,7 @@ gidsel
 varmeste
 individuelt
 uundgåeligt
-
+varer
 ligaer
 
 læsefærdighed
@@ -33915,6 +33915,7 @@ holdbar
 
 
 
+fordele
 
 
 
@@ -34207,8 +34208,7 @@ holdbar
 
 
 
-
-
+tilgængelig
 
 
 
@@ -35061,7 +35061,7 @@ fag
 
 
 
-
+pigge
 
 
 
@@ -35704,4 +35704,21 @@ kram
 krammere
 krammet
 bror er
+alki
+portaler
+transmutation
+vagtpost
+kugle
+pala
+min
+soloer
+spammede
+heksemestre
+sociale spillere
+PB
+tirs
+tors
+helvedes
+bullshit
+standhaftig
 ]==])

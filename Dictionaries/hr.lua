@@ -14936,7 +14936,7 @@ eric's džep napitak
 
 eroding kiša
 
-
+greška
 error - ne dok mounted
 
 erunak vizija aura 01
@@ -23377,7 +23377,7 @@ razlučivost
 odlučnost conflict
 ponovno pojavljivanje
 
-
+resetirati talente
 
 poštovanje
 odgovoriti
@@ -26752,7 +26752,7 @@ doista
 filmovi
 spriječiti
 uklonjen
-
+do
 nevolja
 videi
 kupci
@@ -27701,7 +27701,7 @@ klinički
 klubovi
 
 naslovljen
-
+idemo
 zajmovi
 plastika
 polu
@@ -28026,7 +28026,7 @@ valjan
 poljoprivreda
 navodni
 bendovi
-
+trgovina
 murjak
 
 emocije
@@ -29756,7 +29756,7 @@ dovršavajući
 savjetovanje
 
 kutovi
-
+manjak
 
 demonstracija
 
@@ -32337,6 +32337,7 @@ gostoljubiv
 
 
 
+otključan
 
 
 
@@ -32355,8 +32356,7 @@ gostoljubiv
 
 
 
-
-
+pričvrstiti
 
 
 
@@ -32593,7 +32593,7 @@ potpisi
 
 
 
-
+eventualan
 
 
 
@@ -33915,6 +33915,7 @@ kritizirati
 
 
 
+pogodnosti
 
 
 
@@ -34207,8 +34208,7 @@ kritizirati
 
 
 
-
-
+dostupno
 
 
 
@@ -34824,7 +34824,7 @@ matsi
 
 
 
-
+vibra
 
 
 
@@ -35061,7 +35061,7 @@ zanimanja
 
 
 
-
+šiljci
 
 
 
@@ -35704,4 +35704,21 @@ maziti
 zagrljaji
 mažen
 brat je
+alki
+portali
+transmutacija
+stražar
+kugla
+pala
+min
+solo igranje
+spamao
+vještci
+društveni igrači
+PP
+uto
+čet
+paklen
+sranje
+nepokolebljiv
 ]==])

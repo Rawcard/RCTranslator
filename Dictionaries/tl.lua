@@ -21109,7 +21109,7 @@ itago ako posted
 Magpatuloy sa pagsubok
 itago iyong ulo
 itago iyong ulo pataas
-
+patuloy
 
 bariles durugin
 
@@ -26158,7 +26158,7 @@ wrap iyong ulo paligid ito
 Tinatapos na
 poot
 
-
+nawasak
 
 sumulat
 
@@ -26783,7 +26783,7 @@ usapan
 nagtatapos
 umiiral
 mga imahe
-
+nagbabayad
 
 responsibilidad
 bahagya
@@ -28590,7 +28590,7 @@ mga pahayagan
 panlabas na bahagi
 
 pulbos
-
+pinatatakbo ng
 mga pangako
 mga quote
 rasismo
@@ -29756,7 +29756,7 @@ kinukumpleto
 pagkonsulta
 pagpapalamig
 mga sulok
-
+kakulangan
 
 pagpapakita
 
@@ -33915,7 +33915,7 @@ mga misyonero
 
 sementado
 pabilyon
-
+mga perk
 mga pilosopo
 mga haligi
 
@@ -34208,7 +34208,7 @@ binabago
 
 
 awtoritaryan
-
+available
 
 siningil
 pagsingil
@@ -35061,7 +35061,7 @@ mga propesyon
 
 
 
-
+mga tinik
 
 
 
@@ -35704,4 +35704,21 @@ yakap
 mga yakap
 niyakap
 si bro ay
+alkimista
+mga portal
+transmutasyon
+bantay
+bola ng ilaw
+pala
+minuto
+pag-solo
+nag-spam
+mga warlock
+mga sosyal na manlalaro
+
+Mar
+Huw
+impyerno
+kalokohan
+matatag
 ]==])

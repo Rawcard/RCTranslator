@@ -21109,7 +21109,7 @@ behalten mich posted
 Weiter versuchen
 behalten dein Kopf
 behalten dein Kopf hoch
-
+hält
 
 Fass zerschlagen
 
@@ -23377,7 +23377,7 @@ Auflösung
 resolve der conflict
 wiederbelebung
 
-
+umskillen
 
 Respekt
 
@@ -26752,7 +26752,7 @@ in der Tat
 Filme
 verhindern
 entfernt
-
+bis
 Ärger
 
 Kunden
@@ -26893,7 +26893,7 @@ Interessen
 intern
 Briefe
 
-
+maximal
 Rudel
 aufgenommen
 relativ
@@ -27701,7 +27701,7 @@ klinisch
 Vereine
 
 berechtigt
-
+lass uns
 Kredite
 Plastik
 halb
@@ -28026,7 +28026,7 @@ gültig
 Landwirtschaft
 angeblich
 
-
+Handel
 Polizist
 Bach
 Emotionen
@@ -28590,7 +28590,7 @@ Zeitungen
 äußere
 Sauerstoff
 Pulver
-
+angetrieben
 
 Zitate
 Rassismus
@@ -29256,7 +29256,7 @@ Bereitstellung
 freigebend
 erfordernd
 überarbeitet
-
+Rute
 
 starrend
 statistisch
@@ -32593,7 +32593,7 @@ beschäftigend
 
 fliehend
 ethnische Zugehörigkeit
-
+letztendlich
 
 trainierend
 erstens
@@ -33915,6 +33915,7 @@ langlebig
 
 
 
+Vorteile
 
 
 
@@ -34207,8 +34208,7 @@ langlebig
 
 
 
-
-
+verfügbar
 
 
 
@@ -34824,7 +34824,7 @@ Materialien
 
 
 
-
+Stimmung
 
 
 
@@ -35061,7 +35061,7 @@ Berufe
 
 
 
-
+Dornen
 
 
 
@@ -35704,4 +35704,21 @@ kuscheln
 Kuscheleinheiten
 gekuschelt
 Bro ist
+Alchi
+Portale
+Transmutation
+Wachposten
+Kugel
+Pala
+Minuten
+solo spielen
+gespammt
+Hexenmeister
+Gelegenheitsspieler
+PN
+Di
+Do
+höllisch
+Bullshit
+unerschütterlich
 ]==])

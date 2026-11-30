@@ -1975,7 +1975,7 @@ oklepljen skyscreamer
 oklepljen snowy gryphon
 oklepljen titanium očala
 
-
+oklepar
 orožje
 orožje za hrbet
 orožje bojevnik
@@ -14936,7 +14936,7 @@ eric's žep napoj
 
 eroding dež
 
-
+napaka
 error - ne medtem mounted
 erunak uspeh ping
 erunak vizija aura 01
@@ -23377,7 +23377,7 @@ ločljivost
 odločnost the conflict
 ponovno pojavljanje
 
-
+ponovno razporediti talente
 
 spoštovanje
 odzvati se
@@ -27701,7 +27701,7 @@ kliničen
 klubi
 
 
-
+gremo
 posojila
 plastika
 pol
@@ -28026,7 +28026,7 @@ veljaven
 kmetijstvo
 domnevni
 
-
+trgovina
 policaj
 potok
 
@@ -29256,7 +29256,7 @@ določba
 sproščanje
 zahtevanje
 revidiran
-
+palica
 
 strmenje
 statističen
@@ -32337,6 +32337,7 @@ gostoljuben
 
 
 
+odklenjen
 
 
 
@@ -32355,8 +32356,7 @@ gostoljuben
 
 
 
-
-
+pritrditi
 
 
 
@@ -32593,7 +32593,7 @@ podpisi
 
 
 
-
+morebiten
 
 
 
@@ -33915,6 +33915,7 @@ nočne more
 
 
 
+ugodnosti
 
 
 
@@ -34207,8 +34208,7 @@ nočne more
 
 
 
-
-
+na voljo
 
 
 
@@ -34824,7 +34824,7 @@ matsi
 
 
 
-
+vzdušje
 
 
 
@@ -35061,7 +35061,7 @@ poklici
 
 
 
-
+konice
 
 
 
@@ -35704,4 +35704,21 @@ crkljanje
 objemi
 pocrkljan
 brat je
+alki
+portali
+transmutacija
+stražar
+krogla
+pala
+min
+soliranje
+spamal
+čarovniki teme
+družabni igralci
+ZS
+tor
+čet
+peklenski
+neumnosti
+neomajen
 ]==])

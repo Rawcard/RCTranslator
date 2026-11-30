@@ -1975,7 +1975,7 @@ opancerzony skyscreamer
 opancerzony Śnieżnie gryf
 opancerzony titanium gogle
 zbroje
-
+płatnerz
 ramiona
 ramiona za z powrotem
 ramiona wojownik
@@ -14936,7 +14936,7 @@ eric's kieszeń mikstura
 
 eroding deszcz
 
-
+błąd
 error - nie podczas mounted
 erunak sukces ping
 erunak wizja aura 01
@@ -23377,7 +23377,7 @@ rozdzielczość
 determinacja conflict
 odrodzenie
 
-
+przetalentować
 
 szacunek
 odpowiadać
@@ -26752,7 +26752,7 @@ rzeczywiście
 filmy
 zapobiec
 
-
+aż do
 kłopot
 filmiki
 klienci
@@ -27701,7 +27701,7 @@ kliniczny
 kluby
 
 zatytułowany
-
+chodźmy
 pożyczki
 plastik
 pół
@@ -28026,7 +28026,7 @@ ssie
 rolnictwo
 rzekomy
 zespoły
-
+handel
 glina
 potok
 emocje
@@ -30544,7 +30544,7 @@ strzela
 spódnica
 społecznie
 
-
+kolec
 
 nadziewany
 
@@ -32337,6 +32337,7 @@ gościnny
 
 
 
+odblokowany
 
 
 
@@ -32355,8 +32356,7 @@ gościnny
 
 
 
-
-
+przymocować
 
 
 
@@ -32593,7 +32593,7 @@ podpisy
 
 
 
-
+ewentualny
 
 
 
@@ -33915,6 +33915,7 @@ szycie
 
 
 
+perki
 
 
 
@@ -34207,8 +34208,7 @@ szycie
 
 
 
-
-
+dostępny
 
 
 
@@ -34824,7 +34824,7 @@ matsy
 
 
 
-
+klimat
 
 
 
@@ -35061,7 +35061,7 @@ profesje
 
 
 
-
+kolce
 
 
 
@@ -35704,4 +35704,21 @@ przytulić
 przytulasy
 przytulony
 ziomek jest
+alchi
+portale
+transmutacja
+wartownik
+kula
+pal
+min
+solowanie
+spamował
+czarnoksiężnicy
+gracze towarzyscy
+PW
+wt
+czw
+piekielny
+bzdury
+niezłomny
 ]==])

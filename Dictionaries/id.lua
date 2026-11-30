@@ -13849,7 +13849,7 @@ gajah
 elevator dorongan
 
 peri
-
+elit
 elite quivering kotoran
 ramuan
 ramuan tuan
@@ -14936,7 +14936,7 @@ eric's saku ramuan
 
 eroding hujan
 
-
+galat
 error - tidak sementara mounted
 Erunak sukses ping
 Erunak penglihatan aura 01
@@ -21109,7 +21109,7 @@ simpan saya posted
 Terus coba
 jaga milikmu kepala
 jaga milikmu kepala atas
-
+terus
 
 tong hancurkan
 
@@ -23377,7 +23377,7 @@ atur ulang2
 tekad conflict
 
 
-
+reset talenta
 
 hormat
 
@@ -26158,7 +26158,7 @@ wrap kamu kepala sekitar itu
 Lagi menyelesaikan
 murka
 
-
+hancur
 
 tulis
 
@@ -26761,7 +26761,7 @@ menghasilkan
 menembak
 
 latar belakang
-
+kelas-kelas
 
 salinan
 sayang
@@ -26783,7 +26783,7 @@ percakapan
 
 yang ada
 
-
+membayar
 menaikkan
 tanggung jawab
 
@@ -27701,7 +27701,7 @@ klinis
 klub
 
 berhak
-
+ayo
 pinjaman
 plastik
 
@@ -29256,7 +29256,7 @@ steker
 merilis
 
 direvisi
-
+tongkat
 
 menatap
 
@@ -29712,7 +29712,7 @@ kewajiban
 optik
 
 picik
-
+portal ada
 dilestarikan
 
 
@@ -30999,7 +30999,7 @@ sandera
 terpanas
 secara individu
 
-
+bertahan
 
 
 literasi
@@ -32593,7 +32593,7 @@ aib
 memperkerjakan
 
 etnisitas
-
+akhirnya nanti
 
 berolahraga
 
@@ -33915,7 +33915,7 @@ militan
 sampul lunak
 beraspal
 paviliun
-
+keuntungan
 para filsuf
 pilar-pilar
 penunjuk
@@ -34824,7 +34824,7 @@ menyelipkan
 turbulensi
 tidak rata
 urgensi
-
+suasana
 
 tahan air
 menyambut
@@ -35704,4 +35704,21 @@ pelukan
 peluk-pelukan
 dipeluk
 bro itu
+alkemis
+portal-portal
+transmutasi
+penjaga
+bola
+pala
+menit
+main solo
+nyepam
+penyihir gelap
+pemain sosial
+
+Sel
+Kam
+neraka
+omong kosong
+teguh
 ]==])

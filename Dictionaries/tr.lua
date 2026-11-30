@@ -1975,7 +1975,7 @@ zırhlı skyscreamer
 zırhlı Karlı grifon
 zırhlı titanium gözlük
 
-
+zırh ustası
 kollar
 kollar arkasında back
 kollar savaşçı
@@ -14936,7 +14936,7 @@ eric's cep iksir
 
 eroding yağmur
 
-
+hata
 error - değil iken mounted
 erunak başarı ping
 erunak görüş aura 01
@@ -23377,7 +23377,7 @@ direnmek
 kararlılık conflict
 yeniden doğma
 
-
+yetenek sıfırlama
 
 saygı
 yanıt vermek
@@ -27701,7 +27701,7 @@ klinik
 kulüpler
 
 hakkı olan
-
+hadi
 krediler
 plastik
 yarı
@@ -28026,7 +28026,7 @@ geçerli
 tarım
 iddia edilen
 
-
+ticaret
 polis memuru
 dere
 
@@ -28590,7 +28590,7 @@ gazeteler
 dış
 oksijen
 
-
+güçlendirilmiş
 vaatler
 alıntılar
 ırkçılık
@@ -29256,7 +29256,7 @@ hüküm
 serbest bırakan
 gerektiren
 revize edilmiş
-
+çubuk
 çığlık atmak
 bakakalmak
 istatistiksel
@@ -29310,7 +29310,7 @@ enfekte
 
 daha az
 liberaller
-
+zorunlu
 
 mekanikler
 
@@ -30544,7 +30544,7 @@ ateş eder
 etek
 sosyal olarak
 kaplıca
-
+diken
 
 doldurulmuş
 
@@ -32337,6 +32337,7 @@ misafirperver
 
 
 
+açıldı
 
 
 
@@ -32355,8 +32356,7 @@ misafirperver
 
 
 
-
-
+takmak
 
 
 
@@ -32593,7 +32593,7 @@ imzalar
 
 
 
-
+nihai
 
 
 
@@ -33915,6 +33915,7 @@ dikiş
 
 
 
+avantajlar
 
 
 
@@ -34207,8 +34208,7 @@ dikiş
 
 
 
-
-
+mevcut
 
 
 
@@ -34824,7 +34824,7 @@ malzemeler
 
 
 
-
+vibe
 
 
 
@@ -35061,7 +35061,7 @@ meslekler
 
 
 
-
+dikenler
 
 
 
@@ -35704,4 +35704,21 @@ sarılmak
 sarılmalar
 sarılınmış
 kanka
+simyacı
+portallar
+dönüştürme
+nöbetçi
+küre
+pala
+dk
+solo kasmak
+spamladı
+büyücüler karanlık
+sosyal oyuncular
+ÖM
+sal
+per
+cehennemi
+saçmalık
+sarsılmaz
 ]==])

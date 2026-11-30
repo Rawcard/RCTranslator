@@ -1975,7 +1975,7 @@ pansrad skyscreamer
 pansrad Snörikt grip
 pansrad titanium skyddsglasögon
 
-
+rustningssmed
 armar
 armar bakom tillbaka
 armar krigare
@@ -23377,7 +23377,7 @@ Nollställ
 beslutsamhet conflict
 
 
-
+respecca
 
 respekt
 
@@ -26158,7 +26158,7 @@ wrap din huvud omkring det
 Avrundar
 vrede
 
-
+förstörd
 
 skriva
 
@@ -26783,7 +26783,7 @@ samtal
 slutar
 befintlig
 
-
+betalar
 höja
 ansvar
 
@@ -27701,7 +27701,7 @@ klinisk
 klubbar
 
 
-
+låt oss
 
 plast
 halv
@@ -29256,7 +29256,7 @@ bestämmelse
 släpper
 
 reviderad
-
+stav
 
 stirrar
 statistisk
@@ -30544,7 +30544,7 @@ hajar
 kjol
 socialt
 
-
+spik
 röra om
 
 väsentligt
@@ -33915,6 +33915,7 @@ trummis
 
 
 
+förmåner
 
 
 
@@ -34207,8 +34208,7 @@ trummis
 
 
 
-
-
+tillgänglig
 
 
 
@@ -34824,7 +34824,7 @@ material
 
 
 
-
+vibbar
 
 
 
@@ -35061,7 +35061,7 @@ yrken
 
 
 
-
+spikar
 
 
 
@@ -35704,4 +35704,21 @@ gos
 kramar
 gosad
 brorsan är
+alkis
+portaler
+transmutering
+vaktpost
+klot
+pala
+min
+solar
+spammade
+häxmästare
+sociala spelare
+
+tis
+tors
+helvetisk
+skitsnack
+ståndaktig
 ]==])

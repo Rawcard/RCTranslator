@@ -1975,7 +1975,7 @@ obrnený skyscreamer
 obrnený snowy gryphon
 obrnený titanium okuliare
 
-
+zbrojár
 zbrane
 zbrane za chrbát
 zbrane bojovník
@@ -14936,7 +14936,7 @@ eric's vrecko elixír
 
 eroding dážď
 
-
+chyba
 error - nie zatiaľ mounted
 erunak úspech ping
 erunak videnie aura 01
@@ -23377,7 +23377,7 @@ rozlíšenie
 odhodlanie the conflict
 znovuzrodenie
 
-
+preskillovať
 
 rešpekt
 odpovedať
@@ -27701,7 +27701,7 @@ klinický
 kluby
 
 
-
+poďme
 pôžičky
 plast
 polo
@@ -28026,7 +28026,7 @@ platný
 poľnohospodárstvo
 údajný
 kapely
-
+obchod
 policajt
 potok
 emócie
@@ -28590,7 +28590,7 @@ napriek tomu
 vonkajší
 kyslík
 prášok
-
+poháňaný
 sľuby
 citáty
 rasizmus
@@ -29256,7 +29256,7 @@ ustanovenie
 uvoľňujúci
 vyžadujúci
 revidovaný
-
+tyč
 
 zízajúci
 štatistický
@@ -32337,6 +32337,7 @@ priateľský
 
 
 
+odomknutý
 
 
 
@@ -32355,8 +32356,7 @@ priateľský
 
 
 
-
-
+pripevniť
 
 
 
@@ -32593,7 +32593,7 @@ podpisy
 
 
 
-
+prípadný
 
 
 
@@ -33915,6 +33915,7 @@ nočné mory
 
 
 
+výhody
 
 
 
@@ -34207,8 +34208,7 @@ nočné mory
 
 
 
-
-
+dostupný
 
 
 
@@ -34824,7 +34824,7 @@ matsy
 
 
 
-
+atmosféra
 
 
 
@@ -35061,7 +35061,7 @@ profesie
 
 
 
-
+hroty
 
 
 
@@ -35704,4 +35704,21 @@ túliť
 objatia
 pritúlený
 brácho je
+alchy
+portály
+transmutácia
+hliadka
+guľa
+pala
+min
+sólovanie
+spamoval
+černokňažníci
+sociálni hráči
+SS
+ut
+št
+pekelný
+kecy
+neochvejný
 ]==])

@@ -1975,7 +1975,7 @@ panssaroitu skyscreamer
 panssaroitu Luminen aarnikotka
 panssaroitu titanium suojalasit
 haarniskat
-
+panssariseppä
 kädet
 kädet takana takaisin
 kädet soturi
@@ -14936,7 +14936,7 @@ eric's tasku juoma
 
 eroding sade
 
-
+virhe
 error - ei kun mounted
 erunak menestys ping
 erunak näky aura 01
@@ -23377,7 +23377,7 @@ resoluutio
 päättäväisyys conflict
 uudelleensyntyminen
 
-
+talenttien nollaus
 
 kunnioitus
 vastata
@@ -26752,7 +26752,7 @@ todellakin
 elokuvat
 estää
 
-
+asti
 vaikeuksia
 videot
 asiakkaat
@@ -26893,7 +26893,7 @@ kiinnostuksen kohteet
 sisäinen
 kirjeet
 kuuntelen
-
+maks
 
 nauhoitettu
 suhteellisen
@@ -27701,7 +27701,7 @@ kliininen
 seurat
 
 
-
+mennään
 lainat
 muovi
 puoli
@@ -28026,7 +28026,7 @@ voimassa oleva
 maatalous
 väitetty
 bändit
-
+kauppa
 kyttä
 puro
 
@@ -28590,7 +28590,7 @@ sanomalehdet
 ulompi
 happi
 jauhe
-
+käyttövoimana
 lupaukset
 lainaukset
 rasismi
@@ -29256,7 +29256,7 @@ säännös
 vapauttava
 vaativa
 
-
+sauva
 
 tuijottava
 tilastollinen
@@ -30999,7 +30999,7 @@ panttivanki
 kuumin
 yksilöllisesti
 väistämättä
-
+kestää
 liigat
 ilmoitukset
 lukutaito
@@ -32337,6 +32337,7 @@ vieraanvarainen
 
 
 
+avattu
 
 
 
@@ -32355,8 +32356,7 @@ vieraanvarainen
 
 
 
-
-
+kiinnittää
 
 
 
@@ -32593,7 +32593,7 @@ allekirjoitukset
 
 
 
-
+lopullinen
 
 
 
@@ -33915,6 +33915,7 @@ ompelu
 
 
 
+edut
 
 
 
@@ -34207,8 +34208,7 @@ ompelu
 
 
 
-
-
+saatavilla
 
 
 
@@ -34824,7 +34824,7 @@ matskut
 
 
 
-
+fiilis
 
 
 
@@ -35061,7 +35061,7 @@ ammatit
 
 
 
-
+piikit
 
 
 
@@ -35704,4 +35704,21 @@ halata
 halit
 halattu
 veli on
+alkemisti
+portaalit
+transmutaatio
+vartio
+kuula
+pala
+min
+soolona
+spämmäsi
+manaajat
+sosiaaliset pelaajat
+YV
+ti
+to
+helvetillinen
+paskapuhe
+horjumaton
 ]==])

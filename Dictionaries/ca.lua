@@ -1975,7 +1975,7 @@ blindat skyscreamer
 blindat snowy gryphon
 blindat titanium ulleres
 
-
+armer
 armes
 armes darrere esquena
 armes guerrer
@@ -23377,7 +23377,7 @@ resolució
 resolució el conflict
 reaparició
 
-
+reespecialitzar
 
 respecte
 respondre
@@ -26752,7 +26752,7 @@ de fet
 pel·lícules
 prevenir
 eliminat
-
+fins
 
 vídeos
 clients
@@ -27701,7 +27701,7 @@ clínic
 
 
 titulat
-
+anem
 préstecs
 plàstic
 
@@ -28026,7 +28026,7 @@ vàlid
 agricultura
 presumpte
 bandes
-
+comerç
 poli
 riera
 emocions
@@ -28590,7 +28590,7 @@ diaris
 exterior
 oxigen
 
-
+impulsat
 promeses
 
 racisme
@@ -29712,7 +29712,7 @@ obligació
 òptic
 
 mesquí
-
+portals ja
 conservat
 
 perspectives
@@ -33915,6 +33915,7 @@ costura
 
 
 
+avantatges
 
 
 
@@ -34207,8 +34208,7 @@ costura
 
 
 
-
-
+disponible
 
 
 
@@ -34824,7 +34824,7 @@ materials
 
 
 
-
+bon rotllo
 
 
 
@@ -35061,7 +35061,7 @@ oficis
 
 
 
-
+punxes
 
 
 
@@ -35704,4 +35704,21 @@ abraçada
 abraçades
 abraçat
 el bro és
+alqui
+
+transmutació
+sentinella
+orbe
+pala
+min
+en solitari
+spamejat
+bruixots
+jugadors socials
+MP
+dt
+dj
+
+bajanades
+ferm
 ]==])

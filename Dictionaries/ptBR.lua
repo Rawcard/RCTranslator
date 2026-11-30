@@ -21109,7 +21109,7 @@ manter Eu posted
 Continua tentando
 manter seu cabeça
 manter seu cabeça cima
-
+continua
 
 barril esmagar
 
@@ -25216,7 +25216,7 @@ trânsito jam
 
 trem
 trem station
-
+instrutor
 Treinamento
 
 
@@ -26158,7 +26158,7 @@ wrap seu cabeça em volta isso
 Finalizando
 Ira
 
-
+destruído
 
 escrever
 
@@ -26752,7 +26752,7 @@ de fato
 filmes
 prevenir
 removido
-
+até
 
 vídeos
 clientes
@@ -27701,7 +27701,7 @@ clínico
 clubes
 
 intitulado
-
+bora
 empréstimos
 plástico
 
@@ -28026,7 +28026,7 @@ válido
 agricultura
 alegado
 bandas
-
+comércio
 polícia
 riacho
 emoções
@@ -28590,7 +28590,7 @@ jornais
 exterior
 oxigênio
 pó
-
+movido a
 promessas
 citações
 racismo
@@ -30544,7 +30544,7 @@ dispara
 saia
 socialmente
 
-
+espeto
 
 recheado
 substancialmente
@@ -31467,7 +31467,7 @@ anúncio publicitário
 analistas
 atmosférico
 batida
-
+faixa
 de marca
 cardíaco
 católicos
@@ -33915,6 +33915,7 @@ costura
 
 
 
+vantagens
 
 
 
@@ -34207,8 +34208,7 @@ costura
 
 
 
-
-
+disponível
 
 
 
@@ -34824,7 +34824,7 @@ materiais
 
 
 
-
+vibe
 
 
 
@@ -35061,7 +35061,7 @@ profissões
 
 
 
-
+espetos
 
 
 
@@ -35704,4 +35704,21 @@ abraço
 abraços
 abraçado
 o mano tá
+alqui
+portais
+transmutação
+sentinela
+orbe
+pala
+min
+solando
+spammado
+bruxos
+jogadores sociais
+
+ter
+qui
+
+papo furado
+resoluto
 ]==])

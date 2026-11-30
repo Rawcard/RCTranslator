@@ -1975,7 +1975,7 @@ obrněný skyscreamer
 obrněný Zasněženo gryf
 obrněný titanium brýle
 brnění
-
+zbrojíř
 paže
 paže za zpět
 paže válečník
@@ -23377,7 +23377,7 @@ resetuj2
 odhodlání conflict
 
 
-
+přeskillovat
 
 respekt
 
@@ -26158,7 +26158,7 @@ wrap tvůj hlava kolem to
 Balím to
 hněv
 
-
+rozdrcený
 
 psát
 
@@ -27701,7 +27701,7 @@ klinický
 kluby
 
 
-
+pojďme
 půjčky
 plast
 polo
@@ -28026,7 +28026,7 @@ platný
 zemědělství
 údajný
 kapely
-
+obchod
 polda
 potok
 emoce
@@ -28590,7 +28590,7 @@ nicméně
 vnější
 kyslík
 prášek
-
+poháněný
 sliby
 citáty
 rasismus
@@ -29256,7 +29256,7 @@ ustanovení
 uvolňující
 vyžadující
 revidovaný
-
+tyč
 křičet
 zírající
 statistický
@@ -32356,7 +32356,7 @@ archa
 zbroj
 
 atomy
-
+připevnit
 
 
 vařící
@@ -33915,6 +33915,7 @@ dusit se
 
 
 
+výhody
 
 
 
@@ -34207,8 +34208,7 @@ dusit se
 
 
 
-
-
+dostupný
 
 
 
@@ -34824,7 +34824,7 @@ matsy
 
 
 
-
+atmosféra
 
 
 
@@ -35061,7 +35061,7 @@ profese
 
 
 
-
+bodce
 
 
 
@@ -35704,4 +35704,21 @@ mazlení
 mazlíčky
 pomazlený
 brácha je
+alchy
+portály
+transmutace
+hlídka
+koule
+pala
+min
+sólování
+spamoval
+černokněžníci
+sociální hráči
+SZ
+út
+čt
+pekelný
+kecy
+neochvějný
 ]==])

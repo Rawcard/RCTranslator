@@ -1975,7 +1975,7 @@ pansret skyscreamer
 pansret Snørikt grip
 pansret titanium briller
 
-
+rustningssmed
 armer
 armer bak tilbake
 armer kriger
@@ -23377,7 +23377,7 @@ tilbakestill2
 besluttsomhet conflict
 
 
-
+respecce
 
 respekt
 
@@ -26158,7 +26158,7 @@ wrap din hode rundt det
 Runder av
 vrede
 
-
+knust
 
 skrive
 
@@ -26752,7 +26752,7 @@ fortsetter
 filmer
 forhindre
 fjernet
-
+til
 trøbbel
 videoer
 kunder
@@ -26783,7 +26783,7 @@ samtale
 slutter
 eksisterende
 
-
+betaler
 heve
 ansvar
 
@@ -27059,7 +27059,7 @@ ekspert
 forhåpentligvis
 identifisere
 
-
+avslappet
 sistnevnte
 objekt
 partnere
@@ -27701,7 +27701,7 @@ klinisk
 klubber
 
 
-
+la oss
 
 plast
 
@@ -29256,7 +29256,7 @@ bestemmelse
 
 
 revidert
-
+stang
 skrike
 stirrer
 statistisk
@@ -30544,7 +30544,7 @@ haier
 skjørt
 sosialt
 
-
+pigg
 røre
 
 vesentlig
@@ -30999,7 +30999,7 @@ gissel
 varmeste
 individuelt
 
-
+varer
 ligaer
 
 leseferdighet
@@ -33915,6 +33915,7 @@ slitesterk
 
 
 
+fordeler
 
 
 
@@ -34207,8 +34208,7 @@ slitesterk
 
 
 
-
-
+tilgjengelig
 
 
 
@@ -34824,7 +34824,7 @@ materialer
 
 
 
-
+vibber
 
 
 
@@ -35061,7 +35061,7 @@ yrker
 
 
 
-
+pigger
 
 
 
@@ -35704,4 +35704,21 @@ kos
 klemmer
 koset
 bror er
+alki
+portaler
+transmutasjon
+vaktpost
+kule
+pala
+min
+soloer
+spammet
+heksemestere
+sosiale spillere
+
+tirs
+tors
+helvetes
+tull
+standhaftig
 ]==])

@@ -1975,7 +1975,7 @@ páncélos skyscreamer
 páncélos Havas griff
 páncélos titanium szemüveg
 páncélok
-
+páncélkovács
 karok
 karok mögött hát
 karok harcos
@@ -14936,7 +14936,7 @@ eric's zseb bájital
 
 eroding eső
 
-
+hiba
 error - nem amíg mounted
 erunak siker ping
 erunak látomás aura 01
@@ -23377,7 +23377,7 @@ felbontás
 eltökéltség a conflict
 újraéledés
 
-
+újraosztani
 
 tisztelet
 válaszol
@@ -26752,7 +26752,7 @@ folytatódik
 filmek
 megakadályoz
 eltávolítva
-
+amíg
 baj
 videók
 ügyfelek
@@ -27701,7 +27701,7 @@ klinikai
 klubok
 
 jogosult
-
+gyerünk
 kölcsönök
 műanyag
 fél
@@ -29256,7 +29256,7 @@ rendelkezés
 kiadó
 igénylő
 felülvizsgált
-
+rúd
 sikítani
 bámuló
 statisztikai
@@ -29756,7 +29756,7 @@ kompakt
 tanácsadás
 hűtés
 sarkok
-
+hiány
 demó
 
 
@@ -30999,7 +30999,7 @@ túsz
 legforróbb
 egyénileg
 elkerülhetetlenül
-
+tart
 ligák
 
 írástudás
@@ -32337,6 +32337,7 @@ barátságos
 
 
 
+feloldva
 
 
 
@@ -32355,8 +32356,7 @@ barátságos
 
 
 
-
-
+felszerelni
 
 
 
@@ -32593,7 +32593,7 @@ aláírások
 
 
 
-
+esetleges
 
 
 
@@ -33915,6 +33915,7 @@ varrás
 
 
 
+előnyök
 
 
 
@@ -34207,8 +34208,7 @@ varrás
 
 
 
-
-
+elérhető
 
 
 
@@ -34824,7 +34824,7 @@ matsok
 
 
 
-
+hangulat
 
 
 
@@ -35061,7 +35061,7 @@ szakmák
 
 
 
-
+tüskék
 
 
 
@@ -35704,4 +35704,21 @@ szint
 ölelések
 megölelt
 tesó
+alki
+portálok
+transzmutáció
+őrszem
+gömb
+pala
+perc
+szólózás
+spammelt
+boszorkánymesterek
+közösségi játékosok
+PÜ
+kedd
+csüt
+pokoli
+baromság
+rendíthetetlen
 ]==])
