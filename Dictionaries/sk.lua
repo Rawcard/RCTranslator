@@ -561,7 +561,7 @@ pripevniť
 affixes toto týždeň
 trápenie černokňažník
 dovoliť si
-
+preč od klávesnice
 afk skontrolovať
 afk farmenie
 
@@ -1019,7 +1019,7 @@ alysrazor kozmetický vajce xplosion
 alysrazor energia plný
 alysrazor bežať slučka
 alysrazor začať kúzlo
-
+som
 am ja mŕtvy
 amakkar's kidney výstrel
 amakkar's vrecko elixír
@@ -1975,7 +1975,7 @@ obrnený skyscreamer
 obrnený snowy gryphon
 obrnený titanium okuliare
 
-
+zbrojár
 zbrane
 zbrane za chrbát
 zbrane bojovník
@@ -2176,7 +2176,7 @@ aspekt fáza kúzlo
 aspekty
 
 zadusenie
-
+zadok
 ass klaun
 útočník bowshot
 útočník periodický bowshot
@@ -3661,7 +3661,7 @@ narodeniny
 narodeniny koláč
 narodeniny skupina
 birthing plameň
-
+najlepšia výbava
 bis výstroj
 sučka
 frflanie
@@ -3837,7 +3837,7 @@ blackrock prevlek
 blackrock ork prevlek
 kováč
 kováč nákova
-
+kováčstvo
 blacksmithing šablóna
 blackstorm nohavice
 blackstrike náramky
@@ -5311,7 +5311,7 @@ ohnisko of tancujúci plamene
 ohnisko dym
 Brazília
 brazílsky
-
+hneď som späť
 brb dva minúty
 prielom brnenie
 prielom dvere
@@ -5741,7 +5741,7 @@ beštia úder
 
 brutusk reťaz blesk
 brutusk privolať aura
-
+mimochodom
 bublina
 bublina a abscess privolať - majster
 bublina lúč
@@ -10527,7 +10527,7 @@ poškodený potápanie prilba
 poškodený hrozba kópia
 poškodený tonk
 damaging tunnel nudiť kosť pasívny
-
+sakra
 damn to
 dampen ublížiť
 dampen ublížiť kozmetický
@@ -14936,7 +14936,7 @@ eric's vrecko elixír
 
 eroding dážď
 
-
+chyba
 error - nie zatiaľ mounted
 erunak úspech ping
 erunak videnie aura 01
@@ -15555,7 +15555,7 @@ oči of the hrom kráľ
 oči of súmrak
 oči vidieť ty
 eyesore blaster
-
+ľahké
 ez tlieskať
 ez-thro dynamit
 ez-thro dynamit spätný výbuch
@@ -18232,14 +18232,14 @@ frustratingly tvrdý
 frustrácia
 vyprážať
 frying pan úder
-
+kurva
 fuck vypnuté
 fuck že
 fuck toto
 fuck ty
 posratý
 fucked hore
-
+kurevsky
 fucking odpad
 fucking peklo
 fucking idiot
@@ -18567,7 +18567,7 @@ rukavice of unbound oddanosť
 dal
 gavis greyshield kredit
 
-
+gej
 gazban voda podoba
 pohľad
 pohľad of occu'thar
@@ -18913,7 +18913,7 @@ gizlock's figurína posmech
 gizlock's figurína posmech efekt
 
 gjalerbron väzeň duša relay
-
+veľa šťastia
 
 ľadovcový vak
 ľadovcový výbuch
@@ -19822,7 +19822,7 @@ rásť od to
 rásť hore
 grudging rešpekt
 
-
+musím ísť
 stráž
 strážca druid
 strážca of starodávny králi
@@ -19867,7 +19867,7 @@ chlapci
 chlapci my môcť robiť toto
 posilňovňa
 gymnastika
-
+gratulujem
 
 
 biotop
@@ -20110,7 +20110,7 @@ preto
 
 jej
 bylina
-
+bylinkárstvo
 
 bylinky
 stádo
@@ -20146,7 +20146,7 @@ hej chlapci
 hej tam
 hej y'all
 hej2
-
+bav sa
 Ahoj
 ahoj priateľ
 
@@ -20742,7 +20742,7 @@ nápad
 identify the problém
 
 idiot
-
+neviem
 ak
 ak ty spýtať sa mňa
 ak ty insist
@@ -20761,20 +20761,20 @@ ill robiť to zajtra
 nelegálny
 nelogický
 
-
+som
 im umierajúci
 im dobre s že
 im nie unavený
 im onemený
 
-
+podľa môjho skromného názoru
 nezrelý
 okamžite
 imigrácia
 
 nesmrteľný
 imúnny
-
+podľa mňa
 
 impending víťazstvo
 cisársky vizier
@@ -21033,7 +21033,7 @@ jazz
 
 kretén
 jerk vypnuté
-
+klenotníctvo
 klenotník
 klenotník online
 
@@ -21356,8 +21356,8 @@ list
 úroveň hore
 leveling a povolanie
 levitovať
-
-
+hľadám skupinu
+hľadám členov
 knižnica
 library kniha
 
@@ -21436,9 +21436,9 @@ lived hore na the hype
 živý miestnosť
 živý pod a skala
 jašterica
+haha
 
-
-
+hahaha
 načítať
 načítavanie
 načítavanie v
@@ -22136,7 +22136,7 @@ Nabudúce
 ďalší týždeň
 ďalší víkend
 
-
+nebudem klamať
 Pekné
 pekný chat
 pekný komunita
@@ -22340,7 +22340,7 @@ teraz alebo nikdy
 teraz že ty mention to
 teraz2
 nikde
-
+v pohode
 
 
 nuclear energia
@@ -22350,7 +22350,7 @@ nuke ich
 číslo crunching
 číslo jeden
 číslo dva
-
+nevadí
 námietka
 cieľ
 cieľ achieved
@@ -22393,7 +22393,7 @@ ofsajd
 často
 často2
 og hráč
-
+och
 oh prísť na
 oh drahý
 oh muž
@@ -22425,7 +22425,7 @@ starý2
 oliva
 
 
-
+ó bože
 
 na
 na a iný úroveň
@@ -22867,18 +22867,18 @@ pleased na stretnúť ty
 hojnosť
 plenty of čas
 sprisahanie zvrat
-
+prosím
 plus pätnásť kľúč
 plus desať kľúč
 plus dvadsať kľúč
 plus dva kľúč
-
+prosím ťa
 pm mňa
 vrecko vybrať
 báseň
+bomba
 
-
-
+bomba
 bod
 bod of nie vrátiť
 jed
@@ -23011,7 +23011,7 @@ priorita
 priorita cieľ
 väzenie
 cena
-
+profík
 pro hráč
 
 pravdepodobne
@@ -23313,8 +23313,8 @@ releasing duch
 relevantný
 spoľahlivý
 uľavený
-
-
+prihlásiť znova
+prihlasovanie znova
 zdráhavý
 remake
 pamätať
@@ -23377,7 +23377,7 @@ rozlíšenie
 odhodlanie the conflict
 znovuzrodenie
 
-
+preskillovať
 
 rešpekt
 odpovedať
@@ -23452,7 +23452,7 @@ riskantný
 rieka
 
 rl volanie
-
+práve teraz
 
 rng požehnaný mňa
 rng hates mňa
@@ -24014,7 +24014,7 @@ chytrý
 chytrý ass
 chytrý2
 rozdrviť
-
+bože môj
 úsmev
 zraziť
 dym
@@ -24464,7 +24464,7 @@ sunk cena
 slnečný
 východ slnka
 západ slnka
-
+čau
 super ľahký
 vynikajúci
 nadradený
@@ -24634,7 +24634,7 @@ krčma
 daň
 taxík
 
-
+úprimne
 čaj
 učiť
 učiteľ
@@ -25337,7 +25337,7 @@ dva kus bonus
 dva secs
 dva thirds
 dva-handed
-
+vďaka
 typ
 typ v chat
 tajfún
@@ -26091,7 +26091,7 @@ woke hore neskoro
 vlk
 žena
 vyhral
-
+nebude
 won't stať sa znova
 nádherný
 drevo
@@ -26148,11 +26148,11 @@ by mať
 by nie
 by ty páčiť sa
 by ty myseľ
-
+nechcel by
 rana
 wau
 wow žetón
-
+dobre zahrané
 wrap a dar
 wrap tvoj hlava okolo to
 wrapping hore
@@ -26170,10 +26170,10 @@ zlý preklad
 zlý2
 napísal
 wrote the zlý vec
-
-
-
-
+kúpim
+čo kurva
+predám
+vymením
 
 wyvern žihadlo
 x marks the cieľ
@@ -26187,7 +26187,7 @@ x marks the cieľ
 
 
 
-
+jo jo
 
 rok
 rok2
@@ -26205,7 +26205,7 @@ kričať
 včera
 ešte
 
-
+čau
 yo chlapci
 
 joga
@@ -26388,25 +26388,25 @@ zoned von
 
 
 nie
-
+nie
 som
 je to
-
+to je
 si
-
-
+sme
+nie je
 nemôžem
 zvyk
 pane
 chlapík
 
-
-
+ne ne
+jop
 volanie
 ruža
 získaný
 
-
+idem
 chcem
 daj mi
 neviem
@@ -26431,55 +26431,55 @@ dáma
 vypnuté
 použitý
 niekedy
-
-
+preč
+veľa
 verejný
 ženy
 prípad
 vrátane
 muži
-
+práca
 služba
 používam
-
+za
 kurz
 najmenej
 znamená
 správy
-
+schopný
 ostatní
 sociálny
 fakt
 jediný
-
-
+inak
+vec
 trochu
 minulosť
 kvôli
 budúcnosť
 či
 ďalej
-
+hlavný
 umenie
 dostupný
 bývalý
-
-
+deti
+zoznam
 aktuálny
 počul
 študovať
-
+seba
 študenti
 slová
 doska
-
+cena
 zdá sa
-
+problém
 body
 výsledky
 termín
 dátum
-
+stránka
 zahrnúť
 rodičia
 celkom
@@ -26487,13 +26487,13 @@ stalo sa
 osobný
 bezpečnosť
 pár
-
+stať sa
 
 súkromný
 problémy
 práva
 zmysel
-
+pohľad
 dizajn
 asi
 záujem
@@ -26512,13 +26512,13 @@ sadzba
 
 obrázok
 skupiny
-
+na
 rôzne
 viedol
 nižší
 kvalita
 zapojený
-
+jazyk
 pán
 súvisiaci
 podmienky
@@ -26533,12 +26533,12 @@ zdať sa
 jednoducho
 
 začal
-
-
+postava
+tie
 časti
 pravidlá
-
-
+úspech
+k
 spôsoby
 vytvorený
 nasledoval
@@ -26549,7 +26549,7 @@ lopta
 karta
 prípady
 poznámka
-
+percento
 nedávny
 rovno
 navštíviť
@@ -26557,15 +26557,15 @@ povolené
 fanúšikovia
 rast
 zahrnuté
-
+odpoveď
 konkrétny
 štandardný
 obmedzený
 vyžadované
-
-
+strávil
+cez
 pozerám
-
+pridanie
 rozdiel
 plány
 tlak
@@ -26574,35 +26574,35 @@ tlak
 individuálny
 popredný
 míle
-
+konkrétny
 región
 sekcia
-
+druh
 všade
 turné
 za hranicou
-
+podmienky
 sily
 čísla
 významný
-
+obľúbený
 úrovne
 manažér
 fotka
 zverejnil
-
+bezpečnosť
 znie
 tímy
 oznámil
 pýtam sa
 zbierka
 pokračoval
-
+náklady
 navrhnutý
 očakávaný
 stáva sa
 zahŕňa
-
+najmä
 hodiť sa
 všeobecne
 ciele
@@ -26614,7 +26614,7 @@ materiál
 pomenovaný
 
 produkt
-
+bežný
 jednotka
 robotníci
 funkcie
@@ -26625,7 +26625,7 @@ myslel
 otvorenie
 názor
 fyzický
-
+dosiahnuť
 najväčší
 dôvody
 víkend
@@ -26633,29 +26633,29 @@ zaujímalo by ma
 v porovnaní
 úsilie
 skončil
-
+fanúšik
 predstaviť si
 dopad
 nedostatok
 najnovší
-
+viacnásobný
 starší
 prešiel
 obrázky
 aktivity
 súťaž
 priamy
-
+veľký
 zvýšený
 šťastie
 mená
 zdroje
-
-
+údajný
+chytený
 priamo
 šoférovanie
-
-
+väčší
+najväčší
 stroj
 všimnúť si
 plánovanie
@@ -26663,12 +26663,12 @@ ukázaný
 základný
 autá
 efekty
-
-
+úplne
+vysoko
 držím
 mužský
 realita
-
+miesto
 postavy
 kopa
 ceny
@@ -26681,7 +26681,7 @@ misia
 aktivita
 aplikácia
 tvrdí
-
+stav
 horúčava
 najvyšší
 umiestnený
@@ -26691,8 +26691,8 @@ sekundy
 hviezdy
 chodím
 výmena
-
-
+zistenie
+umiestnený
 ochrana
 dosiahol
 jazdiť
@@ -26884,7 +26884,7 @@ uložené
 testujem
 hodnoty
 išiel
-
+jo
 obava
 rozvíjajúci
 
@@ -26949,7 +26949,7 @@ umožňujúci
 kríza
 doručený
 odhadovaný
-
+menší
 chvíle
 oproti
 stránky
@@ -27118,7 +27118,7 @@ atraktívny
 neustále
 
 úmrtia
-
+záleží
 nakreslený
 poplatky
 výška
@@ -27239,7 +27239,7 @@ bez ohľadu
 predstavuje
 záchrana
 výsledný
-
+zhon
 zásoby
 otestované
 trik
@@ -27327,7 +27327,7 @@ chodník
 štáty
 národný
 spojený
-
+súd
 univerzita
 medzinárodný
 vývoj
@@ -27346,12 +27346,12 @@ priemysel
 záležitosti
 spoločnosti
 vyšší
-
-
+politika
+spoločnosť
 pridané
 lekársky
-
-
+účet
+výroba
 krajiny
 federálny
 vedenie
@@ -27362,7 +27362,7 @@ ekonomický
 článok
 technológia
 webová stránka
-
+rada
 finančný
 únia
 kariéra
@@ -27374,9 +27374,9 @@ ministr
 produkty
 kultúra
 storočie
-
+sieť
 poskytnuté
-
+predaj
 
 združenie
 hlavné mesto
@@ -27399,26 +27399,26 @@ vyvinutý
 tajomník
 príbehy
 ročný
-
+zmluva
 rodiny
-
+administratíva
 rakovina
 civilný
-
+zásoba
 komerčný
-
+operácia
 organizácia
 analýza
 komisia
 manželstvo
 pacienti
-
+založený
 programy
-
-
+záznamy
+správy
 pridružený
 zákony
-
+strany
 rastlina
 dohoda
 národ
@@ -27433,12 +27433,12 @@ hmota
 dôstojníci
 prevádzka
 
-
+vyrobený
 prihláška
-
-
+rozhovor
+vražda
 severný
-
+predchádzajúci
 náboženský
 
 prejav
@@ -27504,7 +27504,7 @@ formuláre
 
 medicína
 jadrový
-
+portál
 prítomnosť
 občania
 elektrický
@@ -27701,7 +27701,7 @@ klinický
 kluby
 
 
-
+poďme
 pôžičky
 plast
 polo
@@ -28026,7 +28026,7 @@ platný
 poľnohospodárstvo
 údajný
 kapely
-
+obchod
 policajt
 potok
 emócie
@@ -28041,7 +28041,7 @@ zlepšujúci
 
 predstaviť
 
-
+odkaz
 iba
 väzni
 programovanie
@@ -28206,7 +28206,7 @@ flotila
 pestúnsky
 zásadný
 génius
-
+veľmi
 
 nemocnice
 zámer
@@ -28236,7 +28236,7 @@ uniforma
 drevený
 reklamy
 
-
+bum
 kosti
 značky
 storočia
@@ -28590,7 +28590,7 @@ napriek tomu
 vonkajší
 kyslík
 prášok
-
+poháňaný
 sľuby
 citáty
 rasizmus
@@ -29089,7 +29089,7 @@ nehody
 ovplyvňuje
 ročne
 ospravedlniť sa
-
+oceňovaný
 priblížil sa
 
 kupci
@@ -29256,7 +29256,7 @@ ustanovenie
 uvoľňujúci
 vyžadujúci
 revidovaný
-
+tyč
 
 zízajúci
 štatistický
@@ -29308,7 +29308,7 @@ vrtuľník
 domácnosti
 nakazený
 
-
+nižší
 liberáli
 povinný
 
@@ -29488,7 +29488,7 @@ citrón
 zdvihnutý
 
 
-
+mocný
 menový
 romány
 výživa
@@ -29619,7 +29619,7 @@ uzol
 
 vyšetrujúci
 štítky
-
+chýbajúci
 smeje sa
 rozloženie
 lemovaný
@@ -30537,7 +30537,7 @@ usilujúci
 hlavolam
 rekonštrukcia
 preslávený
-
+zjavenie
 učenec
 žraloky
 strieľa
@@ -30910,7 +30910,7 @@ prezývka
 pozorovateľ
 
 voliteľný
-
+oci
 zaparkovaný
 
 priekopník
@@ -30945,7 +30945,7 @@ tretiny
 slovný
 porušený
 spev
-
+vlna
 
 obhajoba
 agresia
@@ -32237,6 +32237,7 @@ prohibícia
 
 
 
+priateľský
 
 
 
@@ -32336,6 +32337,7 @@ prohibícia
 
 
 
+odomknutý
 
 
 
@@ -32354,6 +32356,7 @@ prohibícia
 
 
 
+pripevniť
 
 
 
@@ -32380,6 +32383,7 @@ prohibícia
 
 
 
+drahokamy
 
 
 
@@ -32427,6 +32431,7 @@ prohibícia
 
 
 
+podpisy
 
 
 
@@ -32487,6 +32492,7 @@ prohibícia
 
 
 
+utopený
 
 
 
@@ -32587,6 +32593,7 @@ prohibícia
 
 
 
+prípadný
 
 
 
@@ -32611,6 +32618,7 @@ prohibícia
 
 
 
+nočné mory
 
 
 
@@ -33101,6 +33109,7 @@ prohibícia
 
 
 
+šitie
 
 
 
@@ -33906,6 +33915,7 @@ prohibícia
 
 
 
+výhody
 
 
 
@@ -34126,4 +34136,1594 @@ prohibícia
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+dostupný
+
+
+
+
+
+prehliadať
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ohnivý
+
+
+
+šašovský
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+matsy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+atmosféra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+profesie
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+hroty
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+jazdecké zvieratá
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nie
+nie
+nerobí
+nerobí
+nie je
+mám
+mám
+budem
+chcel by som
+si
+to je
+nebol
+nebol
+on je
+on je
+ona je
+ona je
+je tam
+je tam
+oni sú
+oni sú
+čo je
+čo je
+nemám
+nemám
+nie sú
+nie sú
+nemohol
+nechcel by
+máme
+budeš
+budeš
+máš
+tu je
+tu je
+kto je
+kto je
+nemá
+nemá
+budú
+majú
+budeme
+nie je to
+nie je to
+ty
+tvoj
+vďaka
+vďaka
+ďakujem veľmi pekne
+ľudia
+asi
+asi
+hľadám
+hľadám prácu
+úroveň
+pozvánka
+profesie
+profesia
+alty
+ale
+jasné
+gratulujem
+vitaj späť
+prepáč
+prepáč
+ok
+ok
+som na ceste
+náhodná skupina
+šepni mi
+viaže sa pri nasadení
+viaže sa pri zdvihnutí
+viazané na účet
+liečenie
+začarovanie
+jo
+jo
+jo
+zatiaľ
+ako sa máš
+a ty
+hľadanie raidu
+vyvolania
+remeselník
+doba obnovy
+ukradnutý loot
+podliezanie cien
+drahý
+raidovanie
+
+tvorenie skupiny
+preskočil vrstvu
+páčenie zámkov
+zamknutá schránka
+zamknuté schránky
+kopy
+buffy
+nerfnutý
+páni
+oklamaný
+ufňukaný
+príležitostní hráči
+puntičkárstvo
+schéma
+elixíry
+tórium
+
+náramok
+začarovania
+levelovanie
+levelovanie
+mágovia
+štatistiky
+výdrž
+obratnosť
+sila
+sila kúziel
+holy paladin
+správa
+ostrohy
+kanadský
+elitárstvo
+nedotknutý
+križiak
+Žalár
+arkanit
+
+murloci
+páčiť zámok
+vy všetci
+asi tak
+predpoklad
+požiadavka
+lvl
+túliť
+objatia
+pritúlený
+brácho je
+alchy
+portály
+transmutácia
+hliadka
+guľa
+pala
+min
+sólovanie
+spamoval
+černokňažníci
+sociálni hráči
+SS
+ut
+št
+pekelný
+kecy
+neochvejný
+prihlásil sa znova
+paladinovia
+
+šťava
+rozštiepiť zbroj
 ]==])

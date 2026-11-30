@@ -3006,7 +3006,7 @@ Lamento da Banshee
 Espelho Mágico da Banshee
 Escudo da Banshee
 Provocação
-
+barra
 Poção de Cura de Baradin
 baradin segurar closure warning
 Poção de Mana de Baradin
@@ -3661,7 +3661,7 @@ aniversário
 aniversário Bolo
 Festa de aniversário
 Chama Nascente
-
+melhor equipamento
 bis equipamento
 vadia
 
@@ -5230,7 +5230,7 @@ namorado
 chicos
 
 Bracelete de Jade e Moedas
-
+braçadeiras
 Braçadeiras da Força Destrutiva
 Braçadeiras da Serenidade Fluida
 Braçadeiras da Tormenta
@@ -5741,7 +5741,7 @@ Batida de Bruto
 Tiro com Arco do Brucutu
 Cadeia de Raios do Brucutu
 Aura de Evocação do Brucutu
-
+aliás
 Bolha
 Bolha e Abcesso Evocar - Mestre
 Raio de Bolha
@@ -6479,7 +6479,7 @@ não posso parar rindo
 não posso tipo rápido
 não posso trabalho
 poder2
-
+Canadá
 cancelar 85149
 Cancelar Ativação
 Cancelar Ágata
@@ -8372,7 +8372,7 @@ comunicação é chave
 Comunhão
 Comunicado – Evocar Outro Alvo
 comunidade
-
+PC
 Ceifa-colheitas Compacto
 Kit de Ceifa-colheitas Compacto
 Compactado
@@ -16857,7 +16857,7 @@ cinco minutos
 cinco por cento wipe
 cinco acúmulos
 Cinco disparos
-
+consertar
 Establecer nodo ritual
 Fijar
 Fijar ira
@@ -17725,7 +17725,7 @@ Esferas fortuitas
 felizmente
 Galleta de la fortuna
 cuarenta
-
+frente
 Propulsión delantera
 
 Buscafósiles 3000
@@ -18564,7 +18564,7 @@ Guanteletes de orden de combate
 Guanteletes de la Torre de Hierro
 Guanteletes del mar
 Guanteletes de devoción desatada
-
+deu
 gavis greyshield crédito
 Romperrunas de Gavrock
 
@@ -18680,7 +18680,7 @@ pegar bem logo
 pegar com o vezes
 pegar wrecked
 pegar seu cabeça fora
-
+consegue
 ficando
 Haciendo migas con el Shadopan
 Melhorando
@@ -18901,7 +18901,7 @@ dar2
 dado
 dado direita clique instrução
 dado que
-
+dá
 dando
 dando a mão
 gizelton caravana
@@ -18913,7 +18913,7 @@ gizlock's Boneco Provocação
 gizlock's Boneco Provocação efeito
 bom trabalho
 gjalerbron prisoner alma relay
-
+boa sorte
 
 Bolsa Glacial
 glacial explosão
@@ -19860,7 +19860,7 @@ Colega de guilda
 guildas
 Culpa
 culpado
-
+arma
 Pressentimento
 maluco
 galera
@@ -20102,7 +20102,7 @@ ajuda nós
 ajuda você mesmo para comida
 ajudar2
 ajudar3
-
+ajudou
 Prestativo como sempre
 ayudando
 ayuda
@@ -20146,7 +20146,7 @@ ei pessoal
 ei lá
 ei y'all
 ei2
-
+divirta-se
 oi
 oi amigo
 
@@ -20335,8 +20335,8 @@ howling explosão
 Fiorde Uivante
 
 
-
-
+enorme
+hein
 
 Humano
 humano lixo
@@ -20360,7 +20360,7 @@ rápido
 doer
 machucando
 dói
-
+marido
 
 hymn de esperar
 empolgação
@@ -20767,7 +20767,7 @@ estou bem com que
 estou não cansado
 estou sem palavras
 
-
+na minha humilde opinião
 Imaturo
 Imediatamente
 
@@ -20844,7 +20844,7 @@ incomparably Braçadeiras Mais Fortes e Mais Rápidas
 aumento
 incrível
 
-
+independente
 
 Índigo
 Dentro de casa
@@ -20884,8 +20884,8 @@ instancias
 Instantâneo
 instantâneo conjurar
 Clássico instantâneo
-
-
+em vez disso
+seguro
 Intelecto
 
 intentional alimentador
@@ -21019,7 +21019,7 @@ seu un tie
 seu un Aprimorar
 seu não un Aprimorar
 seu não rocket Ciência
-
+próprio
 
 
 jumento
@@ -21091,7 +21091,7 @@ apenas asa isto
 apenas acordei cima
 só2
 só3
-
+justiça
 pontos de justiça
 
 justificar que
@@ -21109,11 +21109,11 @@ manter Eu posted
 Continua tentando
 manter seu cabeça
 manter seu cabeça cima
-
+continua
 
 barril esmagar
 
-
+manteve
 kept deles legal
 chave
 chave nível
@@ -21248,7 +21248,7 @@ Lava
 lava surto
 lava chicote
 
-
+lei
 Imposição das Mãos
 
 preguiçoso
@@ -21356,8 +21356,8 @@ nível limite
 Passar de nível
 upando a profissão
 
-
-
+procurando grupo
+procurando membros
 biblioteca
 biblioteca livro
 
@@ -21392,7 +21392,7 @@ gostar comparing
 gostar para example
 Como eu disse
 
-
+provável
 gusta
 
 
@@ -21413,7 +21413,7 @@ ouvir para o estratégia
 Escutem
 listening para Música
 
-
+literalmente
 
 pouco
 vadiazinha
@@ -21426,9 +21426,9 @@ ao vivo música
 ao vivo com isto
 morar
 viver3
-
+viveu
 lived acima para el empolgação
-
+vidas
 vivo
 vivo bomba
 vivo em un fantasy
@@ -21438,7 +21438,7 @@ vivo sob a rocha
 
 kkkkk
 
-
+kkkkk
 
 Carregando
 Carregando
@@ -21491,7 +21491,7 @@ olhar em o brilhante lado
 Cuidado
 olhar o outro jeito
 olhar2
-
+olhou
 Procurando
 olhando para a guilda
 Procurando grupo
@@ -21539,7 +21539,7 @@ amor isto
 amor que
 Amo esse jogo
 amar2
-
+amado
 
 ama
 amando este
@@ -21661,7 +21661,7 @@ mercado preço
 marcação alvos
 marksmanship caçador
 
-
+casado
 
 
 
@@ -21678,7 +21678,7 @@ Mestre de ghouls
 
 Maestria
 maestria atributo
-
+partida
 parceiro
 
 mathematically Braçadeiras Mais Fortes e Mais Rápidas
@@ -21753,7 +21753,7 @@ mensagem
 mensagem received
 
 messy correr
-
+conheceu
 Meta
 meta mudou
 escolha meta
@@ -21802,7 +21802,7 @@ mente sear
 mente espinho
 menteJogos
 minar
-
+mineiro
 Mínimo
 Minimizar
 Nível de Item mínimo
@@ -21861,7 +21861,7 @@ moderno abordagem
 mogu runa
 
 Núcleo Derretido
-
+mãe
 momento
 Momento de silêncio
 momento de o ano
@@ -22136,7 +22136,7 @@ Próximo assunto
 próximo semana
 No próximo fim de semana
 
-
+não vou mentir
 legal
 legal
 Comunidade legal
@@ -22384,7 +22384,7 @@ ofendido
 
 oferta
 
-
+escritório
 Oficial
 Bate-papo de oficiais
 Oficial drama
@@ -22393,7 +22393,7 @@ offline para a enquanto
 frequentemente
 bastante
 og jogador
-
+ah
 Ah qual é
 Ai meu Deus
 oh cara
@@ -22405,7 +22405,7 @@ Fazer o quê
 Nossa
 oh sim
 oh sim
-
+óleo
 tá bom
 tá bom boomer
 ok estou pronto
@@ -22537,7 +22537,7 @@ abrir mundo
 abrir mundo pvp
 abrir seu olhos
 aberto2
-
+abriu
 abertura a portal
 
 operation Sucesso
@@ -22615,7 +22615,7 @@ Já superei
 acabou meu morto corpo
 acabou o topo
 Ali
-
+geral
 acaboulançou
 acabouvir
 acaboucura
@@ -22634,7 +22634,7 @@ avassalador
 overwhelming força
 
 
-
+próprio
 own seu mistakes
 humilhado
 pack de wolves
@@ -22703,7 +22703,7 @@ paciente
 patrulha
 patrulha aqui
 
-
+molde
 Pause
 pawn pontuação
 pagar
@@ -22746,8 +22746,8 @@ Timing perfeito
 
 
 desempenho
-
-
+talvez
+período
 
 
 perpetual Perícia issue
@@ -22876,18 +22876,18 @@ por favor
 Me manda PM
 bolso escolher
 
+brabo
 
-
-
+brabo
 ponto
 ponto de não retornar
 veneno
 Envenenado
 
-
+polícia
 Educado
 political grupo
-
+política
 
 
 Polimorfia
@@ -22917,7 +22917,7 @@ portals são acima
 
 português
 posição
-
+positivo
 possível
 
 poste
@@ -22977,9 +22977,9 @@ preparar para o pior
 
 
 presença de mente
+presente
 
-
-
+presidente
 pressionar
 Aperte F
 pressionar o vantagem
@@ -23019,7 +23019,7 @@ provavelmente2
 problema
 ativação
 proceed com caution
-
+processo
 
 Procrastinador
 
@@ -23033,7 +23033,7 @@ progressão morte
 progressão raiding
 progressão correr
 progressão equipa
-
+projeto
 promessa
 
 Promoção
@@ -23189,7 +23189,7 @@ Reagrupem em mim
 
 rallying chorar
 ram usage Alto
-
+correu
 Campo de Batalha aleatório
 random pergunta
 alcance
@@ -23206,7 +23206,7 @@ raro montaria
 
 
 CB Ranqueado
-
+em vez
 rather não
 Ranque
 proporção
@@ -23313,8 +23313,8 @@ releasing Espírito
 Relevante
 Confiável
 aliviado
-
-
+relogar
+relogando
 
 
 lembrar
@@ -23359,7 +23359,7 @@ rerolled para
 reviver
 Me ressuscita
 me ressuscita por favor
-
+pesquisa
 
 
 Reiniciar
@@ -23381,10 +23381,10 @@ reespecializar
 
 respeito
 
-
+responsável
 resucitar
-
-
+resto
+reiniciar
 
 
 Descansar
@@ -23412,7 +23412,7 @@ Jogador que voltou
 
 Reverenciado
 Reverenciado com
-
+avaliação
 reviewing ese wipe
 
 Reviver
@@ -23452,7 +23452,7 @@ Arriscado
 rio
 
 rl chamado
-
+agora
 sorte
 sorte abençoado mim
 sorte hates Eu
@@ -23499,7 +23499,7 @@ difícil correr
 difícil sessão hoje
 difícil tradução
 roughly falando
-
+rodada
 
 RPG
 Lixo
@@ -23545,7 +23545,7 @@ corre
 
 correndo jade vento
 correndo para máximo nível
-
+Rússia
 Russo
 enferrujado hoje
 s nível
@@ -23568,7 +23568,7 @@ safety em numbers
 disse
 
 salário
-
+venda
 Sal
 salgado
 salgado jogador
@@ -23704,7 +23704,7 @@ até logo
 até amanhã
 ver2
 
-
+vendo
 seeing el grande picture
 Parece que
 visto
@@ -23735,13 +23735,13 @@ enviando
 enviando isto
 enviando vibe
 
-
+idoso
 sensível
 sensível tópico
 enviou
 enviou para o sombra reino
 Sequência
-
+série
 sério
 sério
 serpente picada
@@ -23758,14 +23758,14 @@ servers abaixo
 serving parece
 conjunto
 conjunto bônus
-
+configuração
 configuração
 sete
 
 
 setenta
 setenta cinco por cento
-
+vários
 
 
 sha de raiva
@@ -23790,7 +23790,7 @@ sombraforma
 sombraFuria
 sombralua vale
 sombrapasso
-
+deverá
 Vamos então
 
 Xamã
@@ -23858,8 +23858,8 @@ grito
 mostrar
 mostrar cima em tempo
 mostrar2
-
-
+mostrou
+mostra
 
 Santuário de Sete Estrelas
 Santuário de Duas Luas
@@ -23881,7 +23881,7 @@ Cerco a Orgrimmar
 
 
 
-
+sinal
 Inscrever-se
 sign acima para raide
 sinal
@@ -23908,7 +23908,7 @@ sim resultado
 sim você mesmo
 
 
-
+semelhante
 
 
 
@@ -23931,9 +23931,9 @@ irmã3
 sentar
 senta
 
-
+sentado
 sitting Saída
-
+situação
 Abdominais
 seis
 
@@ -24079,7 +24079,7 @@ suave contador
 solar raio
 Energia Solar
 Sistema solar
-
+vendido
 Esgotado
 soldado
 
@@ -24140,7 +24140,7 @@ source por favor
 sul
 sul lado
 
-
+espaço
 
 spam o chat
 español
@@ -24174,7 +24174,7 @@ feitiço pressa
 Poder mágico
 feitiço reflexão
 Feitiços
-
+gastar
 
 aranha
 Abrir o jogo
@@ -24206,7 +24206,7 @@ Espalhar
 espalhar para penalidade
 espalhar de o grupo
 se espalhem
-
+primavera
 corrida
 só que não
 esquadrão
@@ -24223,8 +24223,8 @@ acúmulo para imunidade
 juntem em mim
 acúmulo em o chefe
 se juntem
-
-
+equipe
+palco
 
 Vigor
 
@@ -24397,11 +24397,11 @@ mais forte juntos
 
 Teimoso
 stuck em trânsito
-
+estudante
 study grupo
 
 studying Todas noite
-
+coisas
 Atordoar
 atordoa ele
 atordoar isto
@@ -24409,7 +24409,7 @@ Tubarão Furioso e Atordoado
 estúpido
 estúpido fucker
 estúpido2
-
+estilo
 
 sub tempo
 assunto
@@ -24425,8 +24425,8 @@ Substituto jogador
 sutileza ladino
 
 
-
-
+bem-sucedido
+tal
 such como
 Assim é a vida
 você é ruim
@@ -24439,7 +24439,7 @@ suggestion para el grupo
 Como quiser
 
 
-
+verão
 summer escola
 invocar
 invocar Ruínaguarda
@@ -24533,7 +24533,7 @@ Tabardo
 mesa
 
 
-
+alfaiate
 Alfaiataria
 pegar
 pegar un hike
@@ -24559,8 +24559,8 @@ pegar el plunge
 sem pressa
 levar
 pegar3
-
-
+levado
+leva
 pegando
 pegando a bio
 pegando a quebrar
@@ -24631,13 +24631,13 @@ troca de taunt
 taunting agora
 
 
-
+imposto
 táxi
 
 pra falar a verdade
 chá
 ensinar
-
+professora
 
 equipa
 equipa comp
@@ -24659,7 +24659,7 @@ dizer
 dime
 dizer mim sobre isto
 dizer2
-
+contando
 
 temperatura
 temperatura soltando
@@ -24873,7 +24873,7 @@ o pior é acabou
 deles
 
 eles
-
+si mesmos
 então
 pues
 theoretically Braçadeiras Mais Fortes e Mais Rápidas
@@ -25028,7 +25028,7 @@ TrovãoBlefe
 
 Trovãotempestade
 Quinta-feira
-
+assim
 bilhete
 tied el recorde
 tier peça
@@ -25149,7 +25149,7 @@ também muitos
 demais
 também muito ameaça
 também suave para este jogo
-
+levou
 Até que enfim
 
 dente
@@ -25196,7 +25196,7 @@ hacia
 hacia2
 torre
 torre2
-
+cidade
 Estepes de Tong Long
 tóxico
 tóxico chat
@@ -25216,7 +25216,7 @@ trânsito jam
 
 comboio
 comboio station
-
+instrutor
 Treinamento
 
 
@@ -25304,7 +25304,7 @@ vez isto cima
 Virar para a esquerda
 Virar para a direita
 vez o chefe
-
+virou
 virando baixo gráficos
 Ponto de virada
 
@@ -25416,7 +25416,7 @@ unironically terrível
 united nós levantar
 
 unleashed Furia
-
+a menos que
 
 
 azar
@@ -25487,7 +25487,7 @@ inútil membro
 usando recarga
 usando poção
 usando pré poção
-
+geralmente
 utgarde manter
 total falha
 total idiota
@@ -25607,7 +25607,7 @@ querer
 querer comida
 querer2
 querer3
-
+queria
 
 quer
 guerra
@@ -25764,7 +25764,7 @@ arma2
 armas frio
 armas livre
 armas quente
-
+usar
 Desgaste
 Clima
 casamento
@@ -26014,7 +26014,7 @@ por quê não tentar
 por quê em terra
 por que2
 largo
-
+esposa
 
 
 Animal selvagem
@@ -26081,7 +26081,7 @@ com você
 com você todos o jeito
 com2
 com3
-
+dentro de
 sem
 Testemunhas
 
@@ -26110,7 +26110,7 @@ Trabalhar de casa
 trabalho isto fora
 trabalho isto através
 trabalho smarter não harder
-
+trabalhou
 Trabalhando
 Trabalhando sobre logros
 funcionando em reputação
@@ -26148,9 +26148,9 @@ faria ter
 faria não
 faria você como
 faria você mente
-
+não faria isso
 ferida
-
+uau
 Ficha de WoW
 bem jogado
 Embrulhar um presente
@@ -26158,22 +26158,22 @@ wrap seu cabeça em volta isso
 Finalizando
 Ira
 
-
+destruído
 
 escrever
 
-
+escrita
 escrito
 errado
 errado posição
 errado tradução
 errado2
-
+escreveu
 wrote el errado coisa
-
+compro
 que porra é essa
-
-
+vendo
+troco
 
 
 x marks el Alvo
@@ -26358,7 +26358,7 @@ seu funeral
 seu correio
 seu savior é aqui
 você é também tipo
-
+seu
 tú mismo
 
 
@@ -26387,33 +26387,33 @@ zona volta em
 zoned Saída
 Geração Z
 
+não faz
+não
+eu sou
+é
+isso é
+você é
+nós somos
+não é
+não posso
+não vai
+senhor
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+não não
+aham
 chamado
 
 
 
+vou
+quero
+me dá
+sei lá
+meio que
+mais ou menos
 
-
-
-
-
-
-
-
+mais agora
 cadacorpo
 
 
@@ -26426,13 +26426,13 @@ cadacorpo
 
 
 
-
+senhora
 
 desligado
 usado
 alguma vez
-
-
+longe
+muito
 público
 mulheres
 caso
@@ -26441,29 +26441,29 @@ homens
 emprego
 serviço
 usando
-
+por
 curso
-
+menos
 significa
 notícias
-
+capaz
 outros
 
 facto
-
-
-
-
+solteiro
+mais
+assunto
+pouco
 passado
 devido
 futuro
-
-
-
+se
+além
+principal
 arte
 disponível
 antigo
-
+crianças
 lista
 atual
 ouvi
@@ -26473,8 +26473,8 @@ estudantes
 palavras
 quadro
 custo
-
-
+parece
+problema
 pontos
 resultados
 termo
@@ -26484,7 +26484,7 @@ incluir
 pais
 
 aconteceu
-
+pessoal
 segurança
 casal
 acontecer
@@ -26498,7 +26498,7 @@ vista
 acho
 interesse
 mais tempo
-
+vale
 áreas
 tornou-se
 livros
@@ -26507,18 +26507,18 @@ perguntas
 relação
 fonte
 valor
-
+oficial
 taxa
 modelo
 imagem
 grupos
-
+sobre
 vários
 liderou
 inferior
 qualidade
 envolvido
-
+idioma
 senhor
 relacionado
 termos
@@ -26532,12 +26532,12 @@ raça
 parecer
 simplesmente
 
-
+começou
 figura
-
+aqueles
 partes
 regras
-
+sucesso
 em direção a
 maneiras
 criado
@@ -26546,9 +26546,9 @@ profissional
 lançado
 risco
 bola
-
+cartão
 casos
-
+nota
 por cento
 recente
 reto
@@ -26561,7 +26561,7 @@ resposta
 específico
 padrão
 limitado
-
+necessário
 gasto
 
 a ver
@@ -26572,26 +26572,26 @@ pressão
 texto
 feminino
 
-
+líder
 milhas
-
+específico
 região
 secção
-
+tipo
 por todo
-
+turnê
 além
 condições
 forças
 números
 significativo
-
+favorito
 níveis
 gerente
 foto
 publicado
-
-
+segurança
+parece bom
 equipas
 anunciado
 a perguntar
@@ -26600,7 +26600,7 @@ continuou
 custa
 projetado
 esperado
-
+acontece
 inclui
 particularmente
 caber
@@ -26611,22 +26611,22 @@ interessado
 juiz
 linhas
 
-
-
+chamado
+mais
 produto
-
+normal
 unidade
 trabalhadores
 recursos
 a crescer
-
-
+imagem
+maioria
 quis dizer
 abertura
 opinião
 físico
-
-
+alcançar
+maior de todos
 razões
 fim de semana
 pergunto-me
@@ -26635,26 +26635,26 @@ esforço
 terminou
 fã
 imaginar
-
-
-
-
+impacto
+falta
+mais recente
+múltiplos
 mais velho
 passou
 fotos
 atividades
 competição
-
-
+direto
+grande
 aumentado
-
+sorte
 nomes
-
+recursos
 suposto
 apanhado
 diretamente
 a conduzir
-
+maior
 o maior
 máquina
 notar
@@ -26663,21 +26663,21 @@ mostrado
 básico
 carros
 efeitos
-
+totalmente
 altamente
 a segurar
 masculino
 realidade
-
+lugar
 personagens
-
+muitos
 preços
 propósito
 a mostrar
 usa
 comentários
 significado
-
+missão
 atividade
 
 afirma
@@ -26690,13 +26690,13 @@ a pôr
 segundos
 estrelas
 a andar
-
-
+troca
+descoberta
 colocado
 proteção
 alcançado
 montar
-
+real da coroa
 assinado
 tipos
 a usar
@@ -26752,7 +26752,7 @@ de facto
 filmes
 prevenir
 removido
-
+até
 
 vídeos
 clientes
@@ -26884,7 +26884,7 @@ guardado
 a testar
 valores
 andou
-
+sim
 preocupação
 a desenvolver
 armas de fogo
@@ -26987,7 +26987,7 @@ entretenimento
 campos
 bens
 pendurar
-
+informações
 
 máximo
 a oferecer
@@ -27118,7 +27118,7 @@ de perto
 constantemente
 concurso
 mortes
-
+depende
 desenhado
 taxas
 altura
@@ -27326,14 +27326,14 @@ bosque
 estado
 estados
 nacional
-
+unido
 tribunal
 universidade
 internacional
 desenvolvimento
 serviços
 média
-
+não
 político
 educação
 faculdade
@@ -27345,12 +27345,12 @@ condado
 indústria
 questões
 empresas
-
+mais alto
 política
 sociedade
 adicionado
 médico
-
+conta
 produção
 países
 
@@ -27361,12 +27361,12 @@ propriedade
 económico
 artigo
 tecnologia
-
-
+site web
+conselho
 financeiro
 união
 carreira
-
+publicado
 sistemas
 escolas
 distrito
@@ -27391,10 +27391,10 @@ campanha
 descrito
 empregos
 estudos
-
+construção
 rendimento
 declaração
-
+centro
 desenvolvido
 secretário
 histórias
@@ -27404,13 +27404,13 @@ famílias
 administração
 cancro
 
-
+estoque
 comercial
 operação
 organização
-
+análise
 comissão
-
+casamento
 pacientes
 estabelecido
 programas
@@ -27422,14 +27422,14 @@ partidos
 planta
 acordo
 nação
-
+taxas
 agência
 célula
 costa
-
+droga
 executivo
 salão
-
+massa
 oficiais
 operações
 
@@ -27437,8 +27437,8 @@ produzido
 candidatura
 entrevista
 homicídio
-
-
+do norte
+anterior
 religioso
 espécie
 discurso
@@ -27504,7 +27504,7 @@ formulários
 emitido
 medicina
 
-
+portal
 presença
 cidadãos
 elétrico
@@ -27701,7 +27701,7 @@ clínico
 clubes
 
 intitulado
-
+bora
 empréstimos
 plástico
 
@@ -27797,7 +27797,7 @@ procedimento
 a empurrar
 substituição
 reformado
-
+funções
 poupanças
 resolvido
 
@@ -28026,7 +28026,7 @@ válido
 agricultura
 alegado
 bandas
-
+comércio
 bófia
 riacho
 emoções
@@ -28590,7 +28590,7 @@ jornais
 exterior
 oxigénio
 pó
-
+movido a
 promessas
 citações
 racismo
@@ -28599,7 +28599,7 @@ recuperado
 refere-se
 parafuso
 abrigo
-
+assinatura
 
 greves
 a sugerir
@@ -29308,7 +29308,7 @@ helicóptero
 agregados familiares
 infetado
 entusiasta
-
+menor
 liberais
 obrigatório
 
@@ -29488,7 +29488,7 @@ limão
 
 pulmão
 a condizer
-
+poderoso
 monetário
 romances
 nutrição
@@ -30544,7 +30544,7 @@ dispara
 saia
 socialmente
 
-
+espeto
 
 recheado
 substancialmente
@@ -30885,7 +30885,7 @@ exótico
 
 
 
-
+fonte
 genocídio
 olhadela
 
@@ -30910,7 +30910,7 @@ alcunha
 observador
 ao largo
 opcional
-
+papai
 estacionado
 
 pioneiro
@@ -31467,7 +31467,7 @@ anúncio publicitário
 analistas
 atmosférico
 batida
-
+faixa
 de marca
 cardíaco
 católicos
@@ -33109,6 +33109,7 @@ colesterol
 
 
 
+costura
 
 
 
@@ -33914,6 +33915,7 @@ colesterol
 
 
 
+vantagens
 
 
 
@@ -34126,4 +34128,1602 @@ colesterol
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+disponível
+
+
+
+
+
+navegar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+flamejante
+
+
+
+bobo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+materiais
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vibe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+profissões
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+espetos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+montarias
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+não
+não
+não
+não
+não é
+eu tenho
+eu tenho
+eu vou
+eu queria
+você é
+isso é
+não era
+não era
+ele é
+ele é
+ela é
+ela é
+há
+há
+eles são
+eles são
+o que é
+o que é
+não tenho
+não tenho
+não são
+não são
+não podia
+não faria
+nós temos
+você vai
+você vai
+você tem
+aqui está
+aqui está
+quem é
+quem é
+não tem
+não tem
+eles vão
+eles têm
+nós vamos
+não é não
+não é não
+você
+seu
+obrigado
+obrigado
+muito obrigado
+pessoal
+provavelmente
+provavelmente
+procuro
+procuro trabalho
+nível
+convite
+profissões
+profissão
+
+mas
+claro
+parabéns
+bem-vindo de volta
+desculpa
+desculpa
+ok
+ok
+a caminho
+grupo aleatório
+me sussurre
+vinculado ao equipar
+vinculado ao pegar
+vinculado à conta
+curas
+encantamento
+sim
+sim
+sim
+até mais
+como vai
+e você
+localizador de raide
+invocações
+artesão
+tempo de recarga
+loot roubado
+baixar preços
+caro
+raides
+
+formar grupo
+mudou de camada
+arrombamento
+cofre
+cofres
+pilhas
+bônus
+nerfado
+uau
+enganado
+chorão
+jogadores casuais
+implicar
+esquema
+elixires
+tório
+
+braçadeira
+encantamentos
+upar
+upar
+magos
+atributos
+vigor
+agilidade
+força
+poder mágico
+paladino sagrado
+mensagem
+esporas
+canadense
+elitismo
+imaculado
+cruzado
+Cárcere
+arcanita
+
+
+arrombar
+vocês
+provavelmente
+pré-requisito
+requisito
+nv
+abraço
+abraços
+abraçado
+o mano tá
+alqui
+portais
+transmutação
+sentinela
+orbe
+pala
+min
+solando
+spammado
+bruxos
+jogadores sociais
+
+ter
+qui
+
+papo furado
+resoluto
+relogou
+palas
+
+energia
+fender armadura
 ]==])

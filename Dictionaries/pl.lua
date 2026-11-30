@@ -1975,7 +1975,7 @@ opancerzony skyscreamer
 opancerzony Śnieżnie gryf
 opancerzony titanium gogle
 zbroje
-
+płatnerz
 ramiona
 ramiona za z powrotem
 ramiona wojownik
@@ -3661,7 +3661,7 @@ urodziny
 urodziny ciasto
 Impreza urodzinowa
 birthing płomień
-
+najlepszy sprzęt
 bis ekwipunek
 suka
 narzekanie
@@ -5741,7 +5741,7 @@ brutal walnij
 brutusk strzał z łuku
 brutusk łańcuch błyskawica
 brutusk przyzwij aura
-
+przy okazji
 bańka
 bańka i abscess przyzwij - mistrz
 bańka promień
@@ -14936,7 +14936,7 @@ eric's kieszeń mikstura
 
 eroding deszcz
 
-
+błąd
 error - nie podczas mounted
 erunak sukces ping
 erunak wizja aura 01
@@ -15555,7 +15555,7 @@ oczy z grzmot król
 oczy z zmierzch
 oczy widzieć ty
 eyesore miotacz
-
+łatwo
 łatwizna
 ez-thro dynamit
 ez-thro dynamite odwrotny skutek
@@ -18567,7 +18567,7 @@ rękawice z unbound oddanie
 dał
 gavis greyshield zaliczenie
 
-
+gej
 gazban woda forma
 spojrzenie
 spojrzenie z occu'thar
@@ -18913,7 +18913,7 @@ gizlock's manekin prowokacja
 gizlock's manekin prowokacja efekt
 dobra robota
 gjalerbron więzień dusza relay
-
+powodzenia
 
 lodowcowy torba
 lodowcowy wybuch
@@ -19822,7 +19822,7 @@ rośnij od to
 rośnij w górę
 grudging szacunek
 
-
+muszę lecieć
 strażnik
 strażnik druid
 strażnik z starożytny królowie
@@ -20110,7 +20110,7 @@ stąd
 
 jej
 zioło
-
+zielarstwo
 Zielarz
 zioła
 stado
@@ -20146,7 +20146,7 @@ hej ludzie
 hej tam
 hej y'all
 hej2
-
+baw się dobrze
 cześć
 cześć przyjaciel
 
@@ -20742,7 +20742,7 @@ pomysł
 identify problem
 
 idiota
-
+nie wiem
 jeśli
 jeśli ty zapytaj mnie
 Skoro nalegasz
@@ -20767,14 +20767,14 @@ jestem dobry z że
 jestem nie zmęczony
 jestem speechless
 
-
+moim skromnym zdaniem
 Niedojrzały
 Natychmiast
 imigracja
 
 nieśmiertelny
 odporny
-
+moim zdaniem
 
 impending zwycięstwo
 cesarski vizier
@@ -21033,7 +21033,7 @@ zazdrość
 
 palant
 jerk wyłącz
-
+jubilerstwo
 jubiler
 jubiler online
 
@@ -21356,8 +21356,8 @@ poziom limit
 poziom w górę
 leveling profesja
 lewitować
-
-
+szukam grupy
+szukam ludzi
 biblioteka
 biblioteka książka
 
@@ -21436,9 +21436,9 @@ lived w górę do hype
 żywy pokój
 żywy pod skała
 jaszczurka
+haha
 
-
-
+hahaha
 ładować
 ładowanie
 Ładuję się
@@ -22136,7 +22136,7 @@ Następny temat
 następny tydzień
 W następny weekend
 
-
+nie będę kłamał
 fajnie
 miło chat
 Miła społeczność
@@ -22393,7 +22393,7 @@ spalony
 często
 często2
 og gracz
-
+och
 No weź
 O jej
 oh człowiek
@@ -22872,13 +22872,13 @@ plus piętnaście klucz
 plus dziesięć klucz
 plus dwadzieścia klucz
 plus dwa klucz
-
+proszę cię
 Napisz priv
 kieszeń wybierz
 wiersz
+sztos
 
-
-
+sztos
 punkt
 punkt z nie powrót
 trucizna
@@ -23011,7 +23011,7 @@ priorytet
 priorytet cel
 więzienie
 nagroda
-
+zawodowiec
 pro gracz
 
 prawdopodobnie
@@ -23313,8 +23313,8 @@ releasing duch
 Istotny
 Niezawodny
 ulżony
-
-
+przelogować
+przelogowanie
 niechętny
 remake
 pamiętaj
@@ -23377,7 +23377,7 @@ rozdzielczość
 determinacja conflict
 odrodzenie
 
-
+przetalentować
 
 szacunek
 odpowiadać
@@ -23452,7 +23452,7 @@ Ryzykowne
 rzeka
 
 rl wołanie
-
+teraz
 
 rng błogosławiony mnie
 rng hates mnie
@@ -23881,7 +23881,7 @@ westchnienie
 zwiedzanie
 
 
-
+znak
 sign w górę
 sign w górę dla rajd
 sygnał
@@ -24014,7 +24014,7 @@ mądry
 mądry dupa
 mądry2
 roztrzaskaj
-
+eh
 uśmiech
 uderzyć
 dym
@@ -24464,7 +24464,7 @@ sunk koszt
 słoneczny
 wschód słońca
 zachód słońca
-
+siema co tam
 super łatwy
 znakomity
 lepszy
@@ -24634,7 +24634,7 @@ tawerna
 podatek
 taksówka
 
-
+szczerze
 herbata
 naucz
 nauczyciel
@@ -26148,11 +26148,11 @@ by mieć
 by nie
 by ty lubić
 by ty umysł
-
+nie zrobiłby
 rana
 wow
 wow żeton
-
+dobrze zagrane
 Zapakować prezent
 wrap twój głowa wokół to
 Kończę
@@ -26170,10 +26170,10 @@ zły tłumaczenie
 zły2
 napisał
 wrote zły rzecz
-
+kupię
 co do diabła
-
-
+sprzedam
+wymienię
 wiwerna
 wiwerna żądło
 x marks cel
@@ -26187,7 +26187,7 @@ x marks cel
 
 
 
-
+no
 
 rok
 rok2
@@ -26205,7 +26205,7 @@ tak3
 wczoraj
 jeszcze
 
-
+siema
 yo ludzie
 
 
@@ -26358,7 +26358,7 @@ twój pogrzeb
 twój poczta
 twój savior jest tutaj
 youre też miły
-
+twój własny
 siebie
 
 
@@ -26400,15 +26400,15 @@ nie będę
 panie
 chłopak
 
-
-
+nie no
+jup
 wołanie
 róża
 otrzymany
 
-
+zamierzam
 chcę
-
+daj mi
 nie wiem
 trochę
 trochę
@@ -26428,11 +26428,11 @@ nadchodzi
 
 pani
 
-
+wyłączony
 używany
 kiedykolwiek
-
-
+daleko
+dużo
 publiczny
 kobiety
 przypadek
@@ -26441,48 +26441,48 @@ mężczyźni
 praca
 usługa
 używając
-
+na
 kurs
 najmniej
 znaczy
 wiadomości
-
+w stanie
 inni
 społeczny
 fakt
 pojedynczy
-
+jeszcze
 sprawa
-
+trochę
 przeszłość
 z powodu
-
+przyszłość
 czy
 dalej
-
+główny
 sztuka
 dostępny
 były
-
+dzieci
 lista
-
-
-
-
+obecny
+słyszał
+badanie
+siebie
 studenci
 słowa
 tablica
 koszt
 wydaje się
-
+problem
 punkty
 wyniki
 termin
 data
-
+strona
 zawierać
 rodzice
-
+całkowity
 stało się
 osobisty
 bezpieczeństwo
@@ -26494,7 +26494,7 @@ problemy
 prawa
 sens
 widok
-
+projekt
 chyba
 zainteresowanie
 dłużej
@@ -26512,14 +26512,14 @@ stawka
 
 obrazek
 grupy
-
+na
 różne
 prowadził
 niższy
 jakość
 zaangażowany
-
-
+język
+pan
 powiązany
 warunki
 urodzony
@@ -26532,9 +26532,9 @@ rasa
 wydawać się
 po prostu
 
-
-
-
+zaczął
+postać
+te
 części
 zasady
 sukces
@@ -26551,21 +26551,21 @@ przypadki
 notatka
 procent
 niedawny
-
+prosto
 odwiedzić
 dozwolone
 fani
 wzrost
 zawarty
-
+odpowiedź
 konkretny
 standardowy
 ograniczony
 wymagany
-
-
+spędzony
+przez
 oglądam
-
+dodatek
 różnica
 plany
 presja
@@ -26581,16 +26581,16 @@ rodzaj
 wszędzie
 trasa
 poza
-
+warunki
 siły
 liczby
-
+znaczący
 ulubiony
 poziomy
 menedżer
 zdjęcie
 opublikowany
-
+bezpieczeństwo
 brzmi
 drużyny
 ogłoszony
@@ -26604,17 +26604,17 @@ dzieje się
 zawiera
 szczególnie
 pasować
-
+ogólnie
 cele
 muszę
 zainteresowany
-
+sędzia
 linie
 materiał
 nazwany
 
 produkt
-
+zwykły
 jednostka
 pracownicy
 funkcje
@@ -26638,7 +26638,7 @@ wyobrazić
 wpływ
 brak
 najnowszy
-
+wiele
 starszy
 zdał
 zdjęcia
@@ -26650,29 +26650,29 @@ zwiększony
 szczęście
 imiona
 zasoby
-
-
+rzekomy
+złapany
 bezpośrednio
-
-
-
+jazda
+większy
+największy
 maszyna
 zauważyć
 planowanie
 pokazany
-
+podstawowy
 samochody
 efekty
-
-
+całkowicie
+wysoce
 trzymam
 męski
 rzeczywistość
-
+miejsce
 postacie
-
+mnóstwo
 ceny
-
+cel
 pokazuję
 używa
 komentarze
@@ -26691,7 +26691,7 @@ sekundy
 gwiazdy
 chodzę
 wymiana
-
+odkrycie
 umieszczony
 ochrona
 osiągnął
@@ -26752,7 +26752,7 @@ rzeczywiście
 filmy
 zapobiec
 
-
+aż do
 kłopot
 filmiki
 klienci
@@ -26884,7 +26884,7 @@ zapisany
 testuję
 wartości
 szedł
-
+no
 troska
 rozwijający
 pistolety
@@ -27239,7 +27239,7 @@ niezależnie
 reprezentuje
 ratunek
 wynikający
-
+pośpiech
 
 przetestowany
 sztuczka
@@ -27333,7 +27333,7 @@ międzynarodowy
 rozwój
 usługi
 
-
+nie
 polityczny
 edukacja
 uczelnia
@@ -27346,7 +27346,7 @@ przemysł
 kwestie
 firmy
 wyższy
-
+polityka
 społeczeństwo
 dodany
 medyczny
@@ -27362,20 +27362,20 @@ ekonomiczny
 artykuł
 technologia
 strona internetowa
-
+rada
 finansowy
 unia
 kariera
-
+opublikowany
 systemy
 szkoły
 dzielnica
 
 produkty
 kultura
-
-
-
+wiek
+sieć
+dostarczony
 sprzedaż
 anty
 stowarzyszenie
@@ -27385,7 +27385,7 @@ konferencja
 ludność
 
 stacja
-
+leczenie
 zachodni
 kampania
 opisany
@@ -27404,9 +27404,9 @@ rodziny
 administracja
 rak
 cywilny
-
+zapas
 komercyjny
-
+operacja
 organizacja
 analiza
 komisja
@@ -27416,8 +27416,8 @@ ustanowiony
 programy
 rejestry
 raporty
-
-
+powiązany
+prawa
 partie
 roślina
 porozumienie
@@ -27427,14 +27427,14 @@ agencja
 komórka
 wybrzeże
 narkotyk
-
+dyrektor
 hala
 masa
 oficerowie
 operacje
 
 wyprodukowany
-
+aplikacja
 wywiad
 morderstwo
 północny
@@ -27504,7 +27504,7 @@ formularze
 
 medycyna
 jądrowy
-
+portal
 obecność
 obywatele
 elektryczny
@@ -27701,7 +27701,7 @@ kliniczny
 kluby
 
 zatytułowany
-
+chodźmy
 pożyczki
 plastik
 pół
@@ -28026,7 +28026,7 @@ ssie
 rolnictwo
 rzekomy
 zespoły
-
+handel
 glina
 potok
 emocje
@@ -28236,7 +28236,7 @@ mundur
 drewniany
 reklamy
 pozorny
-
+bum
 kości
 marki
 stulecia
@@ -29308,7 +29308,7 @@ helikopter
 gospodarstwa domowe
 zarażony
 zapalony
-
+pomniejszy
 liberałowie
 obowiązkowy
 
@@ -29488,7 +29488,7 @@ cytryna
 
 płuco
 pasujący
-
+potężny
 monetarny
 powieści
 odżywianie
@@ -29619,7 +29619,7 @@ węzeł
 nieunikniony
 badając
 etykiety
-
+brakujący
 śmieje się
 
 wyłożony
@@ -30537,14 +30537,14 @@ dążąc
 łamigłówka
 odbudowa
 słynny
-
+objawienie
 uczony
 rekiny
 strzela
 spódnica
 społecznie
 
-
+kolec
 
 nadziewany
 
@@ -30910,7 +30910,7 @@ przezwisko
 obserwator
 
 opcjonalny
-
+tato
 zaparkowany
 wklej
 pionier
@@ -31610,7 +31610,7 @@ uderzony
 rampa
 reaktor
 rafa
-
+rafinowany
 orzeźwiający
 odmowa
 
@@ -32237,6 +32237,7 @@ prohibicja
 
 
 
+gościnny
 
 
 
@@ -32336,6 +32337,7 @@ prohibicja
 
 
 
+odblokowany
 
 
 
@@ -32354,6 +32356,7 @@ prohibicja
 
 
 
+przymocować
 
 
 
@@ -32380,6 +32383,7 @@ prohibicja
 
 
 
+klejnoty
 
 
 
@@ -32427,6 +32431,7 @@ prohibicja
 
 
 
+podpisy
 
 
 
@@ -32487,6 +32492,7 @@ prohibicja
 
 
 
+utopiony
 
 
 
@@ -32587,6 +32593,7 @@ prohibicja
 
 
 
+ewentualny
 
 
 
@@ -32611,6 +32618,7 @@ prohibicja
 
 
 
+koszmary
 
 
 
@@ -33101,6 +33109,7 @@ prohibicja
 
 
 
+szycie
 
 
 
@@ -33906,6 +33915,7 @@ prohibicja
 
 
 
+perki
 
 
 
@@ -34126,4 +34136,1594 @@ prohibicja
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+dostępny
+
+
+
+
+
+przeglądać
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ognisty
+
+
+
+głupkowaty
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+matsy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+klimat
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+profesje
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+kolce
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+wierzchowce
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nie
+nie
+nie robi
+nie robi
+nie jest
+mam
+mam
+zrobię
+chciałbym
+jesteś
+to jest
+nie był
+nie był
+on jest
+on jest
+ona jest
+ona jest
+jest
+jest
+oni są
+oni są
+co to
+co to
+nie mam
+nie mam
+nie są
+nie są
+nie mógł
+nie chciałby
+mamy
+będziesz
+będziesz
+masz
+oto
+oto
+kto to
+kto to
+nie ma
+nie ma
+będą
+mają
+będziemy
+nie jest wcale
+nie jest wcale
+ty
+twój
+dzięki
+dzięki
+wielkie dzięki
+ludzie
+pewnie
+pewnie
+szukam
+szukam pracy
+poziom
+zaproszenie
+profesje
+profesja
+alty
+jednak
+oczywiście
+gratulacje
+witaj z powrotem
+sorki
+sorki
+okej
+okej
+już idę
+losowa grupa
+pisz pw
+wiąże się po założeniu
+wiąże się po podniesieniu
+związany z kontem
+leczenie
+zaklęcie
+tak
+tak
+tak
+na razie
+jak leci
+a ty
+wyszukiwarka rajdów
+przywołania
+rzemieślnik
+czas odnowienia
+ukradziony loot
+zaniżanie cen
+drogi
+rajdowanie
+rajder
+tworzenie grupy
+zmienił warstwę
+otwieranie zamków
+zamknięta skrzynka
+zamknięte skrzynki
+stosy
+wzmocnienia
+znerfiony
+łał
+oszukany
+marudny
+gracze casualowi
+czepiać się
+schemat
+eliksiry
+tor
+
+naramiennik
+zaklęcia
+levelowanie
+levelowanie
+magowie
+statystyki
+wytrzymałość
+zręczność
+siła
+moc zaklęć
+holy paladyn
+wiadomość
+ostrogi
+kanadyjski
+elitaryzm
+nieskazitelny
+krzyżowiec
+Loch
+arkanit
+murlok
+murloki
+otwierać zamki
+wy wszyscy
+pewnie
+wymaganie wstępne
+wymaganie
+lvl
+przytulić
+przytulasy
+przytulony
+ziomek jest
+alchi
+portale
+transmutacja
+wartownik
+kula
+pal
+min
+solowanie
+spamował
+czarnoksiężnicy
+gracze towarzyscy
+PW
+wt
+czw
+piekielny
+bzdury
+niezłomny
+przelogował
+palki
+
+kop
+rozłupanie zbroi
 ]==])

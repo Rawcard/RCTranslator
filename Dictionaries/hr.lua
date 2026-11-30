@@ -3661,7 +3661,7 @@ rođendan
 rođendan torta
 Rođendanska zabava
 birthing plamen
-
+najbolja oprema
 bis oprema
 kurva
 
@@ -5741,7 +5741,7 @@ grubijan tresni
 brutusk hitac iz luka
 brutusk lanac munja
 brutusk prizovi aura
-
+usput
 mjehur
 mjehur i abscess prizovi - gospodar
 mjehur zraka
@@ -6126,7 +6126,7 @@ bwonsamdi kosti periodični strah
 bwonsamdi's čizma
 bwonsamdi's juriš
 bwonsamdi's ulaz učinak
-
+od
 Uglavnom
 Po pravilima
 Po utvrđenom redu
@@ -11350,7 +11350,7 @@ defile uther's grobnica
 defiled tlo
 defiling aura
 
-
+definitivno
 definitely posljednji igra
 definitely radi
 deflecting vjetrovi
@@ -11736,7 +11736,7 @@ očajan bijes
 očajan odlučnost
 očajan brzina
 očajan stoj
-
+unatoč
 dessawn vazal
 desert
 dest prašina eksplozija
@@ -13267,7 +13267,7 @@ durak štit kanal
 durak štit preobrazi pozornica2
 durak štit vizualni
 durak preobrazi
-
+tijekom
 
 durotar gotički - krella
 durotar gotički - lok'lub
@@ -14936,7 +14936,7 @@ eric's džep napitak
 
 eroding kiša
 
-
+greška
 error - ne dok mounted
 
 erunak vizija aura 01
@@ -17876,7 +17876,7 @@ smrzavanje voda
 smrzavanje vjetar
 smrzavanje vjetrovi
 freezya eksplozija
-
+francuski
 frenetic juriš
 pomaman napad
 pomaman žeđ za krvlju
@@ -18567,7 +18567,7 @@ rukavice od unbound predanost
 dao
 gavis greyshield kredit
 
-
+gej
 gazban voda oblik
 pogled
 pogled od occu'thar
@@ -18913,7 +18913,7 @@ gizlock's lutka provokacija
 gizlock's lutka provokacija učinak
 dobar posao
 gjalerbron zatvorenik duša relay
-
+sretno
 
 ledenjački torba
 ledenjački eksplozija
@@ -19822,7 +19822,7 @@ rasti od to
 rasti gore
 grudging poštovanje
 
-
+moram ići
 stražar
 čuvar druid
 čuvar od drevni kraljevi
@@ -20110,7 +20110,7 @@ stoga
 
 nju
 biljka
-
+travarstvo
 Travar
 bilje
 stado
@@ -20146,7 +20146,7 @@ hej ljudi
 hej tamo
 hej y'all
 hej2
-
+zabavi se
 ćao
 bok prijatelj
 
@@ -20336,7 +20336,7 @@ howling eksplozija
 
 zagrljaj
 golem
-
+ha
 
 čovjek
 čovjek smeće
@@ -20742,7 +20742,7 @@ ideja
 identify problem
 
 idiot
-
+ne znam
 ako
 ako ti pitaj mene
 Ako inzistiraš
@@ -20767,14 +20767,14 @@ ja dobro s da
 ja ne umoran
 ja speechless
 
-
+po mom skromnom mišljenju
 Nezreo
 Odmah
 useljavanje
 
 besmrtan
 imun
-
+po meni
 
 impending pobjeda
 carski vizier
@@ -21019,7 +21019,7 @@ njegov tie
 njegov jedan nadogradi
 njegov ne jedan nadogradi
 njegov ne raketa Znanost
-
+sam
 
 ubod
 
@@ -21033,7 +21033,7 @@ ljubomora
 
 kreten
 jerk isključi
-
+draguljarstvo
 draguljar
 draguljar online
 
@@ -21356,8 +21356,8 @@ razina granica
 razina gore
 leveling zanimanje
 lebdjeti
-
-
+tražim grupu
+tražim članove
 knjižnica
 library knjiga
 
@@ -21413,7 +21413,7 @@ slušaj do strategija
 Slušajte
 listening do glazba
 
-
+doslovno
 književnost
 malen
 malen kuja
@@ -21436,9 +21436,9 @@ lived gore do hype
 Dnevni boravak
 živ ispod kamen
 gušter
+haha
 
-
-
+hahaha
 učitati
 učitavanje
 Učitavam
@@ -21861,7 +21861,7 @@ izmijeniti
 mogu runa
 
 molten jezgra
-
+mama
 trenutak
 Trenutak tišine
 trenutak od godina
@@ -22136,7 +22136,7 @@ Sljedeća tema
 sljedeći tjedan
 Sljedeći vikend
 
-
+neću lagati
 lijepo
 lijepo chat
 Draga zajednica
@@ -22232,12 +22232,12 @@ bučan
 nijedan
 publicistika
 neprofitan
-
+početnik
 
 
 rezanci
 Podne
-
+ne ne
 
 normalan
 normal tamnica
@@ -22393,7 +22393,7 @@ offline za dok
 često
 često2
 og igrač
-
+o
 Ma daj
 Joj
 oh čovjek
@@ -22872,13 +22872,13 @@ plus petnaest ključ
 plus deset ključ
 plus dvadeset ključ
 plus dva ključ
-
+molim te
 Pošalji mi PM
 džep odaberi
 pjesma
+brutalno
 
-
-
+brutalno
 bod
 bod od ne povratak
 otrov
@@ -23011,7 +23011,7 @@ prioritet
 prioritet meta
 zatvor
 nagrada
-
+profesionalac
 pro igrač
 
 vjerojatno
@@ -23313,8 +23313,8 @@ releasing duh
 Relevantno
 Pouzdan
 olakšan
-
-
+ponovno se prijaviti
+ponovna prijava
 nevoljak
 preradba
 zapamti
@@ -23377,7 +23377,7 @@ razlučivost
 odlučnost conflict
 ponovno pojavljivanje
 
-
+resetirati talente
 
 poštovanje
 odgovoriti
@@ -23452,7 +23452,7 @@ Riskantno
 rijeka
 
 rl zov
-
+upravo sad
 rng
 rng blagoslovljen mene
 rng hates mene
@@ -23790,7 +23790,7 @@ sjenaoblik
 sjenabijes
 shadowmoon dolina
 sjenakorak
-
+hoće
 Hoćemo li
 plitak
 šaman
@@ -23824,7 +23824,7 @@ brod
 košulja
 sranje
 sranje događa se
-
+sranje
 šok
 
 Šokantno
@@ -24014,7 +24014,7 @@ pametan
 pametan guzica
 pametan2
 razbij
-
+joj
 osmijeh
 udariti
 dim
@@ -24464,7 +24464,7 @@ sunk cijena
 sunčano
 izlazak sunca
 zalazak sunca
-
+šta ima
 super lak
 izvrstan
 nadmoćan
@@ -24634,7 +24634,7 @@ krčma
 porez
 taksi
 
-
+iskreno
 čaj
 poduči
 učitelj
@@ -26090,7 +26090,7 @@ probudio gore rano
 probudio gore kasno
 vuk
 žena
-
+pobijedio
 neću
 neću dogoditi opet
 divan
@@ -26148,7 +26148,7 @@ bi imati
 bi ne
 bi ti sviđati
 bi ti um
-
+ne bi htio
 rana
 wow
 wow žeton
@@ -26170,10 +26170,10 @@ pogrešan prijevod
 pogrešan2
 napisao
 wrote pogrešan stvar
-
+kupujem
 što po vragu
-
-
+prodajem
+mijenjam
 wyvern
 wyvern žalac
 x marks meta
@@ -26187,7 +26187,7 @@ x marks meta
 
 
 
-
+aha
 
 godina
 godina2
@@ -26205,7 +26205,7 @@ da3
 jučer
 još
 
-
+bok
 yo ljudi
 
 
@@ -26358,7 +26358,7 @@ tvoj pogreb
 tvoj pošta
 tvoj savior je ovdje
 youre previše ljubazan
-
+tvoj vlastiti
 sebe
 
 
@@ -26397,11 +26397,11 @@ mi smo
 nije
 ne mogu
 neću
-
+gospodine
 momak
 
-
-
+ma ne
+aha da
 zov
 ruža
 dobiven
@@ -26409,11 +26409,11 @@ dobiven
 ću
 želim
 daj mi
+nemam pojma
+nekako
+otprilike
 
-
-
-
-
+više ne
 svakitijelo
 pogrebnik
 
@@ -26431,14 +26431,14 @@ gospođa
 isključeno
 korišten
 ikad
-
-
+daleko
+puno
 javni
 žene
 slučaj
 uključujući
 muškarci
-
+posao
 usluga
 koristeći
 po
@@ -26446,40 +26446,40 @@ tečaj
 najmanje
 znači
 vijesti
-
-
+sposoban
+drugi
 društveni
 činjenica
-
+jedan
 inače
-
-
+stvar
+malo
 prošlost
 zbog
-
+budućnost
 da li
 dalje
-
+glavni
 umjetnost
 dostupno
 bivši
-
-
+djeca
+popis
 trenutni
 čuo
 učiti
-
+sebe
 studenti
 riječi
-
-
-
-
+ploča
+cijena
+čini se
+problem
 bodovi
 rezultati
 pojam
 datum
-
+stranica
 uključiti
 roditelji
 ukupno
@@ -26493,7 +26493,7 @@ privatni
 problemi
 prava
 smisao
-
+pogled
 dizajn
 valjda
 interes
@@ -26504,7 +26504,7 @@ postao
 knjige
 pružiti
 pitanja
-
+veza
 izvor
 vrijednost
 službeni
@@ -26512,13 +26512,13 @@ stopa
 
 slika
 grupe
-
+na
 razni
 vodio
 niži
 kvaliteta
 uključen
-
+jezik
 gospodar
 povezan
 uvjeti
@@ -26532,13 +26532,13 @@ rasa
 činiti se
 jednostavno
 
-
+počeo
 figura
-
+oni
 dijelovi
 pravila
 uspjeh
-
+prema
 načini
 stvoren
 slijedio
@@ -26546,7 +26546,7 @@ profesionalan
 izdan
 rizik
 lopta
-
+kartica
 slučajevi
 bilješka
 posto
@@ -26557,15 +26557,15 @@ dozvoljeno
 fanovi
 rast
 uključeno
-
+odgovor
 specifičan
 standardni
 ograničen
-
+potreban
 potrošio
-
+preko
 gledam
-
+dodatak
 razlika
 planovi
 pritisak
@@ -26574,14 +26574,14 @@ tekst
 individualni
 vodeći
 milje
-
+određen
 regija
 odjeljak
 vrsta
 posvuda
 turneja
 izvan
-
+uvjeti
 snage
 brojevi
 značajan
@@ -26590,7 +26590,7 @@ razine
 menadžer
 fotka
 objavio
-
+sigurnost
 zvuči
 timovi
 najavio
@@ -26600,26 +26600,26 @@ nastavio
 košta
 dizajniran
 očekivan
-
+događa se
 uključuje
-
+posebno
 pristajati
-
+općenito
 ciljevi
 moram
 zainteresiran
-
+sudac
 linije
 materijal
 nazvan
 
 proizvod
-
+redovan
 jedinica
 radnici
 značajke
 rastući
-
+slika
 većina
 mislio
 otvaranje
@@ -26633,13 +26633,13 @@ pitam se
 u usporedbi
 trud
 završio
-
+navijač
 zamisliti
 utjecaj
 nedostatak
 najnoviji
-
-
+višestruk
+stariji
 prošao
 slike
 aktivnosti
@@ -26651,11 +26651,11 @@ sreća
 imena
 resursi
 trebao bi
-
+uhvaćen
 izravno
 vožnja
-
-
+veći
+najveći
 stroj
 primijetiti
 planiranje
@@ -26663,18 +26663,18 @@ prikazan
 osnovni
 auti
 efekti
-
-
+potpuno
+vrlo
 držim
 muški
 stvarnost
-
+mjesto
 likovi
-
+puno toga
 cijene
 svrha
 pokazujem
-
+koristi
 komentari
 značenje
 misija
@@ -26752,7 +26752,7 @@ doista
 filmovi
 spriječiti
 uklonjen
-
+do
 nevolja
 videi
 kupci
@@ -26884,7 +26884,7 @@ spremljeno
 testiram
 vrijednosti
 hodao
-
+da
 
 razvijajući
 puške
@@ -26949,7 +26949,7 @@ dopuštajući
 kriza
 isporučen
 procijenjen
-
+manji
 trenuci
 
 stranice
@@ -27034,7 +27034,7 @@ tražeći
 rečenica
 savjeti
 treniran
-
+hrpa
 omiljen
 nered
 normalno
@@ -27118,7 +27118,7 @@ pomno
 neprestano
 
 smrti
-
+ovisi
 nacrtan
 naknade
 visina
@@ -27239,7 +27239,7 @@ bez obzira
 predstavlja
 spašavanje
 rezultirajući
-
+žurba
 zalihe
 testirano
 trik
@@ -27327,13 +27327,13 @@ država
 države
 nacionalni
 ujedinjen
-
+sud
 sveučilište
 međunarodni
 razvoj
 usluge
 mediji
-
+ne
 politički
 obrazovanje
 koledž
@@ -27343,14 +27343,14 @@ seks
 vojni
 okrug
 industrija
-
+problemi
 tvrtke
 viši
-
+politika
 društvo
 dodano
 medicinski
-
+račun
 proizvodnja
 zemlje
 savezni
@@ -27374,9 +27374,9 @@ ministar
 proizvodi
 kultura
 stoljeće
-
+mreža
 pruženo
-
+prodaja
 
 udruga
 glavni grad
@@ -27385,7 +27385,7 @@ konferencija
 stanovništvo
 
 postaja
-
+liječenje bolesti
 zapadni
 kampanja
 opisan
@@ -27399,27 +27399,27 @@ razvijen
 tajnik
 priče
 godišnji
-
+ugovor
 obitelji
 uprava
-
+rak
 civilni
-
+zaliha
 komercijalni
-
+operacija
 organizacija
 analiza
 komisija
 brak
 pacijenti
-
+osnovan
 programi
 zapisi
 izvješća
-
+povezan
 zakoni
 stranke
-
+biljka
 sporazum
 nacija
 stope
@@ -27434,7 +27434,7 @@ masa
 operacije
 
 proizveden
-
+aplikacija
 intervju
 ubojstvo
 sjeverni
@@ -27504,7 +27504,7 @@ obrasci
 
 medicina
 nuklearni
-
+portal
 prisutnost
 građani
 električni
@@ -27701,7 +27701,7 @@ klinički
 klubovi
 
 naslovljen
-
+idemo
 zajmovi
 plastika
 polu
@@ -28026,7 +28026,7 @@ valjan
 poljoprivreda
 navodni
 bendovi
-
+trgovina
 murjak
 
 emocije
@@ -28206,7 +28206,7 @@ flota
 udomiteljski
 temeljni
 genij
-
+uvelike
 smjernice
 bolnice
 namjera
@@ -28236,7 +28236,7 @@ uniforma
 drven
 oglasi
 očit
-
+bum
 kosti
 marke
 stoljeća
@@ -29308,7 +29308,7 @@ helikopter
 kućanstva
 
 
-
+slabiji
 liberali
 obvezan
 
@@ -29488,7 +29488,7 @@ limun
 
 
 
-
+moćan
 monetarni
 romani
 prehrana
@@ -29566,7 +29566,7 @@ prodaje
 
 
 lubanja
-
+utor
 kip
 predaja
 
@@ -29756,7 +29756,7 @@ dovršavajući
 savjetovanje
 
 kutovi
-
+manjak
 
 demonstracija
 
@@ -30910,7 +30910,7 @@ nadimak
 promatrač
 na moru
 neobavezan
-
+tata
 parkiran
 zalijepi
 pionir
@@ -31107,7 +31107,7 @@ pozitivno
 sprječava
 profili
 progonjen
-
+raidovi
 
 sjedeći
 oštro
@@ -32237,6 +32237,7 @@ zabrana
 
 
 
+gostoljubiv
 
 
 
@@ -32336,6 +32337,7 @@ zabrana
 
 
 
+otključan
 
 
 
@@ -32354,6 +32356,7 @@ zabrana
 
 
 
+pričvrstiti
 
 
 
@@ -32380,6 +32383,7 @@ zabrana
 
 
 
+dragulji
 
 
 
@@ -32427,6 +32431,7 @@ zabrana
 
 
 
+potpisi
 
 
 
@@ -32487,6 +32492,7 @@ zabrana
 
 
 
+utopljen
 
 
 
@@ -32587,6 +32593,7 @@ zabrana
 
 
 
+eventualan
 
 
 
@@ -32611,6 +32618,7 @@ zabrana
 
 
 
+noćne more
 
 
 
@@ -33101,15 +33109,7 @@ zabrana
 
 
 
-
-
-
-
-
-
-
-
-
+šivanje
 
 
 
@@ -33915,6 +33915,7 @@ kritizirati
 
 
 
+pogodnosti
 
 
 
@@ -34126,4 +34127,1603 @@ kritizirati
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+dostupno
+
+
+
+
+
+pregledavati
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vatren
+
+
+
+smiješan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+matsi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vibra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+zanimanja
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+šiljci
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+jahaće životinje
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nije
+nije
+ne radi
+ne radi
+nije to
+imam
+imam
+hoću
+htio bih
+ti si
+to je
+nije bio
+nije bio
+on je
+on je
+ona je
+ona je
+ima
+ima
+oni su
+oni su
+što je
+što je
+nemam
+nemam
+nisu
+nisu
+nije mogao
+ne bi
+imamo
+ti ćeš
+ti ćeš
+ti imaš
+evo
+evo
+tko je
+tko je
+nema
+nema
+oni će
+oni imaju
+mi ćemo
+nije baš
+nije baš
+ti
+tvoj
+hvala
+hvala
+puno hvala
+ljudi
+vjerojatno
+vjerojatno
+tražim
+tražim posao
+razina
+pozivnica
+zanimanja
+zanimanje
+altovi
+ipak
+naravno
+čestitam
+dobrodošao natrag
+sori
+sori
+ok
+ok
+na putu sam
+nasumična grupa
+šapni mi
+veže se pri opremanju
+veže se pri podizanju
+vezano za račun
+liječenje
+čaranje
+da
+da
+da
+vidimo se
+kako si
+a ti
+pretraživač raidova
+prizivanja
+obrtnik
+vrijeme hlađenja
+ukraden plijen
+rušenje cijena
+skup
+raidanje
+
+okupljanje grupe
+promijenio sloj
+obijanje brava
+zaključana kutija
+zaključane kutije
+hrpe
+pojačanja
+oslabljen
+opa
+prevaren
+cmizdrav
+povremeni igrači
+cjepidlačiti
+shema
+eliksiri
+torij
+mitril
+narukvica
+čaranja
+levelanje
+levelanje
+čarobnjaci
+statistike
+izdržljivost
+okretnost
+snaga
+snaga čarolija
+sveti paladin
+poruka
+ostruge
+kanadski
+elitizam
+netaknut
+križar
+Tamnica
+arkanit
+
+murloci
+obijati brave
+vi svi
+vjerojatno
+preduvjet
+zahtjev
+lvl
+maziti
+zagrljaji
+mažen
+brat je
+alki
+portali
+transmutacija
+stražar
+kugla
+pala
+min
+solo igranje
+spamao
+vještci
+društveni igrači
+PP
+uto
+čet
+paklen
+sranje
+nepokolebljiv
+ponovno prijavljen
+paladini
+igranje uloga
+snaga
+rascijepi oklop
 ]==])

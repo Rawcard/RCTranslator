@@ -1975,7 +1975,7 @@ páncélos skyscreamer
 páncélos Havas griff
 páncélos titanium szemüveg
 páncélok
-
+páncélkovács
 karok
 karok mögött hát
 karok harcos
@@ -3661,7 +3661,7 @@ születésnap
 születésnap torta
 Szülinapi buli
 birthing láng
-
+legjobb felszerelés
 bis felszerelés
 ribanc
 nyafogás
@@ -5741,7 +5741,7 @@ vadállat csapás
 brutusk nyíllövés
 brutusk lánc villám
 brutusk idézés aura
-
+amúgy
 buborék
 buborék és abscess idézés - mester
 buborék sugár
@@ -14936,7 +14936,7 @@ eric's zseb bájital
 
 eroding eső
 
-
+hiba
 error - nem amíg mounted
 erunak siker ping
 erunak látomás aura 01
@@ -18567,7 +18567,7 @@ vaskesztyű unbound odaadás
 adott
 gavis greyshield kredit
 
-
+meleg
 gazban víz forma
 pillantás
 pillantás occu'thar
@@ -18913,7 +18913,7 @@ gizlock's báb gúny
 gizlock's báb gúny hatás
 jó munka
 gjalerbron fogoly lélek relay
-
+sok sikert
 
 jeges táska
 jeges robbanás
@@ -19822,7 +19822,7 @@ nő -tól az
 nő fel
 grudging tisztelet
 
-
+mennem kell
 őr
 őrző druida
 őrző ősi királyok
@@ -20110,7 +20110,7 @@ ezért
 
 őt
 gyógynövény
-
+gyógynövénygyűjtés
 Gyűjtögető
 gyógynövények
 csorda
@@ -20146,7 +20146,7 @@ hé srácok
 hé ott
 hé y'all
 hé2
-
+jó szórakozást
 szia
 szia barát
 
@@ -20767,14 +20767,14 @@ logikátlan
 én nem fáradt
 én speechless
 
-
+szerény véleményem szerint
 Éretlen
 Azonnal
 bevándorlás
 
 halhatatlan
 immunis
-
+szerintem
 
 impending győzelem
 birodalmi vizier
@@ -21033,7 +21033,7 @@ féltékenység
 
 bunkó
 jerk ki
-
+ékszerkészítés
 ékszerész
 ékszerész online
 
@@ -21356,8 +21356,8 @@ szint határ
 szint fel
 leveling egy szakma
 lebeg
-
-
+csapatot keresek
+tagokat keresek
 könyvtár
 library könyv
 
@@ -21436,9 +21436,9 @@ lived fel a hype
 Nappali
 élő alatt egy kő
 gyík
+haha
 
-
-
+hahaha
 betölt
 betöltés
 Betöltés
@@ -22136,7 +22136,7 @@ Következő téma
 következő hét
 Jövő hétvégén
 
-
+nem hazudok
 szép
 szép csevegés
 Kedves közösség
@@ -22876,9 +22876,9 @@ légyszi
 Írj priviben
 zseb választ
 vers
+király
 
-
-
+király
 pont
 pont nem visszatérés
 méreg
@@ -23011,7 +23011,7 @@ prioritás
 prioritás célpont
 börtön
 díj
-
+profi
 pro játékos
 
 valószínűleg
@@ -23313,8 +23313,8 @@ releasing szellem
 Releváns
 Megbízható
 megkönnyebbült
-
-
+újra belépni
+újrabelépés
 vonakodó
 remake
 emlékezz
@@ -23377,7 +23377,7 @@ felbontás
 eltökéltség a conflict
 újraéledés
 
-
+újraosztani
 
 tisztelet
 válaszol
@@ -23452,7 +23452,7 @@ Kockázatos
 folyó
 valóság
 rl hívás
-
+most éppen
 rng
 rng áldott engem
 rng hates engem
@@ -24014,7 +24014,7 @@ okos
 okos segg
 okos2
 zúz
-
+jaj
 mosoly
 lesújt
 füst
@@ -24464,7 +24464,7 @@ sunk költség
 napos
 napkelte
 napnyugta
-
+mizu
 super könnyű
 kiváló
 felsőbbrendű
@@ -24634,7 +24634,7 @@ kocsma
 adó
 taxi
 
-
+őszintén
 tea
 tanít
 tanár
@@ -26148,7 +26148,7 @@ volna van
 volna nem
 volna te tetszeni
 volna te elme
-
+nem tenné
 seb
 hűha
 wow zseton
@@ -26170,10 +26170,10 @@ rossz fordítás
 rossz2
 írt
 wrote a rossz dolog
-
+vennék
 mi a fene
-
-
+eladó
+cserélnék
 wyvern
 wyvern csípés
 x marks a célpont
@@ -26187,7 +26187,7 @@ x marks a célpont
 
 
 
-
+aha
 
 év
 év2
@@ -26205,7 +26205,7 @@ igen3
 tegnap
 még
 
-
+szia
 yo srácok
 
 
@@ -26358,7 +26358,7 @@ tiéd temetés
 tiéd posta
 tiéd savior van itt
 youre túl kedves
-
+a tiéd
 magad
 
 
@@ -26400,15 +26400,15 @@ nem fogok
 uram
 fiú
 
-
-
+á nem
+aha igen
 hívás
 rózsa
 kapott
 
 fog
 akarok
-
+add ide
 nemtom
 amolyan
 amolyan
@@ -26429,10 +26429,10 @@ jön
 úrnő
 
 kikapcsolva
-
+használt
 valaha
 el
-
+sok
 nyilvános
 nők
 eset
@@ -26446,7 +26446,7 @@ tanfolyam
 legkevésbé
 jelenti
 hírek
-
+képes
 mások
 társadalmi
 tény
@@ -26458,28 +26458,28 @@ múlt
 miatt
 jövő
 vajon
-
-
+további
+fő
 művészet
 elérhető
 korábbi
-
+gyerekek
 lista
 jelenlegi
-
+hallott
 tanulni
 önmaga
 diákok
 szavak
 tábla
 költség
-
-
+úgy tűnik
+probléma
 pontok
 eredmények
 kifejezés
 dátum
-
+oldal
 tartalmaz
 szülők
 összesen
@@ -26492,33 +26492,33 @@ történik
 privát
 problémák
 jogok
-
+érzék
 nézet
 dizájn
 azt hiszem
 érdeklődés
-
+hosszabb
 megéri
 területek
 lett
 könyvek
 biztosít
 kérdések
-
+kapcsolat
 forrás
 érték
 hivatalos
-
+arány
 modell
 kép
 csoportok
-
+-on
 különféle
 vezette
 alacsonyabb
 minőség
 érintett
-
+nyelv
 úr
 kapcsolódó
 feltételek
@@ -26532,13 +26532,13 @@ faj
 tűnik
 egyszerűen
 szuper
-
+kezdett
 alak
-
+azok
 részek
 szabályok
 siker
-
+felé
 módok
 létrehozva
 követte
@@ -26550,18 +26550,18 @@ kártya
 esetek
 jegyzet
 százalék
-
+friss
 egyenesen
 meglátogat
 engedélyezett
 rajongók
 növekedés
 benne van
-
+válasz
 konkrét
 alap
 korlátozott
-
+szükséges
 elköltött
 keresztül
 nézem
@@ -26572,16 +26572,16 @@ nyomás
 szöveg
 női
 egyéni
-
+vezető
 mérföld
-
+bizonyos
 régió
 szakasz
 fajta
-
+végig
 turné
-
-
+túl
+feltételek
 erők
 számok
 jelentős
@@ -26590,7 +26590,7 @@ szintek
 menedzser
 fotó
 posztolta
-
+biztonság
 hangzik
 csapatok
 bejelentette
@@ -26600,13 +26600,13 @@ folytatta
 kerül
 tervezett
 várható
-
+történik
 tartalmazza
-
+különösen
 illik
-
+általában
 célok
-
+kell
 érdekel
 bíró
 vonalak
@@ -26619,7 +26619,7 @@ egység
 munkások
 funkciók
 növekvő
-
+kép
 többség
 úgy értette
 nyitás
@@ -26627,73 +26627,73 @@ vélemény
 fizikai
 elér
 legnagyobb
-
+okok
 hétvége
 kíváncsi vagyok
 összehasonlítva
 erőfeszítés
 véget ért
-
+rajongó
 elképzel
-
+hatás
 hiány
 legújabb
-
-
+több
+idősebb
 átment
 képek
 tevékenységek
 verseny
 közvetlen
-
+nagy
 megnövelt
 szerencse
 nevek
 erőforrások
-
-
+állítólagos
+elkapott
 közvetlenül
 vezetés
-
-
+nagyobb
+legnagyobb
 gép
 észrevesz
 tervezés
-
-
+mutatott
+alap
 autók
 hatások
-
-
+teljesen
+nagyon
 tartom
-
-
-
+férfi
+valóság
+hely
 karakterek
-
+sok minden
 árak
-
+cél
 mutatom
 használja
 kommentek
-
-
+jelentés
+küldetés
 tevékenység
 
 állítja
-
+állapot
 hőség
 legmagasabb
 található
 felajánlotta
 teszem
-
+másodpercek
 csillagok
 sétálok
-
+csere
 megtalál
 elhelyezett
-
+védelem
 elérte
 lovagol
 királyi
@@ -26752,7 +26752,7 @@ folytatódik
 filmek
 megakadályoz
 eltávolítva
-
+amíg
 baj
 videók
 ügyfelek
@@ -26884,7 +26884,7 @@ mentve
 tesztelek
 értékek
 sétált
-
+ja
 
 fejlődő
 
@@ -26949,7 +26949,7 @@ engedve
 válság
 kiszállított
 becsült
-
+kisebb
 pillanatok
 
 
@@ -27118,7 +27118,7 @@ szorosan
 folyamatosan
 
 halálesetek
-
+attól függ
 rajzolt
 díjak
 magasság
@@ -27159,7 +27159,7 @@ gyerekkor
 összehasonlítás
 lefedi
 részletes
-
+díj
 
 fajták
 zenei
@@ -27333,28 +27333,28 @@ nemzetközi
 fejlesztés
 szolgáltatások
 média
-
+nem
 politikai
 oktatás
 főiskola
 
-
+osztály
 szex
 katonai
 megye
 ipar
-
+problémák
 cégek
 magasabb
-
+szabályzat
 társadalom
 hozzáadva
 orvosi
-
+számla
 gyártás
 országok
 szövetségi
-
+vezetés
 központi
 
 ingatlan
@@ -27362,7 +27362,7 @@ gazdasági
 cikk
 technológia
 weboldal
-
+tanács
 pénzügyi
 unió
 karrier
@@ -27399,12 +27399,12 @@ fejlesztett
 titkár
 történetek
 éves
-
+szerződés
 családok
 adminisztráció
-
+rák
 polgári
-
+készlet
 kereskedelmi
 művelet
 szervezet
@@ -27427,9 +27427,9 @@ díjtételek
 sejt
 part
 drog
-
+vezérigazgató
 csarnok
-
+tömeg
 tisztek
 műveletek
 
@@ -27438,7 +27438,7 @@ jelentkezés
 interjú
 gyilkosság
 északi
-
+előző
 vallásos
 
 
@@ -27504,7 +27504,7 @@ számadatok
 kiadott
 orvostudomány
 nukleáris
-
+portál
 jelenlét
 polgárok
 elektromos
@@ -27701,10 +27701,10 @@ klinikai
 klubok
 
 jogosult
-
+gyerünk
 kölcsönök
 műanyag
-
+fél
 érlelt
 egyezmény
 dokumentum
@@ -28041,7 +28041,7 @@ javítva
 utasítások
 bemutat
 földek
-
+örökség
 csupán
 foglyok
 programozás
@@ -29089,7 +29089,7 @@ balesetek
 érinti
 évente
 bocsánatot kér
-
+nagyra értékelt
 közeledett
 
 vevők
@@ -29256,7 +29256,7 @@ rendelkezés
 kiadó
 igénylő
 felülvizsgált
-
+rúd
 sikítani
 bámuló
 statisztikai
@@ -29308,7 +29308,7 @@ helikopter
 háztartások
 
 
-
+kisebbik
 liberálisok
 kötelező
 
@@ -29488,7 +29488,7 @@ citrom
 felemelt
 
 egyező
-
+hatalmas
 monetáris
 regények
 táplálkozás
@@ -29619,7 +29619,7 @@ csomópont
 elkerülhetetlen
 nyomozva
 címkék
-
+hiányzó
 
 
 bélelt
@@ -29756,7 +29756,7 @@ kompakt
 tanácsadás
 hűtés
 sarkok
-
+hiány
 demó
 
 
@@ -30150,7 +30150,7 @@ megőrzés
 papok
 magánúton
 
-
+húz
 selejtező
 érvelés
 riporterek
@@ -30910,7 +30910,7 @@ becenév
 megfigyelő
 
 választható
-
+apu
 parkolt
 beillesztés
 úttörő
@@ -30999,7 +30999,7 @@ túsz
 legforróbb
 egyénileg
 elkerülhetetlenül
-
+tart
 ligák
 
 írástudás
@@ -32237,6 +32237,7 @@ tilalom
 
 
 
+barátságos
 
 
 
@@ -32336,6 +32337,7 @@ tilalom
 
 
 
+feloldva
 
 
 
@@ -32354,6 +32356,7 @@ tilalom
 
 
 
+felszerelni
 
 
 
@@ -32380,6 +32383,7 @@ tilalom
 
 
 
+drágakövek
 
 
 
@@ -32427,6 +32431,7 @@ tilalom
 
 
 
+aláírások
 
 
 
@@ -32487,6 +32492,7 @@ tilalom
 
 
 
+vízbe fulladt
 
 
 
@@ -32587,6 +32593,7 @@ tilalom
 
 
 
+esetleges
 
 
 
@@ -32611,6 +32618,7 @@ tilalom
 
 
 
+rémálmok
 
 
 
@@ -33101,6 +33109,7 @@ tilalom
 
 
 
+varrás
 
 
 
@@ -33906,6 +33915,7 @@ tilalom
 
 
 
+előnyök
 
 
 
@@ -34126,4 +34136,1594 @@ tilalom
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+elérhető
+
+
+
+
+
+böngészni
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tüzes
+
+
+
+bolondos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+matsok
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+hangulat
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+szakmák
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tüskék
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+hátasok
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nem
+nem
+nem csinál
+nem csinál
+nem az
+nekem van
+nekem van
+majd
+szeretnék
+te vagy
+az
+nem volt
+nem volt
+ő az
+ő az
+ő nő
+ő nő
+van
+van
+ők
+ők
+mi az
+mi az
+nincs
+nincs
+nem azok
+nem azok
+nem tudott
+nem tenné
+nekünk van
+te fogsz
+te fogsz
+neked van
+itt van
+itt van
+ki az
+ki az
+neki nincs
+neki nincs
+ők fognak
+nekik van
+mi fogunk
+nem is
+nem is
+te
+a te
+kösz
+kösz
+nagyon köszönöm
+emberek
+valószínűleg
+valószínűleg
+keresek
+munkát keresek
+szint
+meghívás
+szakmák
+szakma
+altok
+mégis
+persze
+gratula
+üdv újra
+bocs
+bocs
+oké
+oké
+úton vagyok
+véletlen csapat
+suttogj nekem
+felvételkor kötődik
+felszedéskor kötődik
+fiókhoz kötött
+gyógyítás
+bűvölés
+ja
+ja
+ja
+szia később
+hogy vagy
+és te
+raidkereső
+idézések
+mesterember
+újratöltési idő
+elcsórt zsákmány
+alákínálás
+drága
+raidelés
+
+csapatalakítás
+réteget váltott
+zárnyitás
+zárt ládika
+zárt ládikák
+halmok
+erősítések
+gyengített
+hűha
+becsapva
+nyafogós
+alkalmi játékosok
+szőrszálhasogatás
+tervrajz
+elixírek
+tórium
+
+karvédő
+bűvölések
+szintlépés
+szintlépés
+mágusok
+statok
+állóképesség
+ügyesség
+erő
+varázserő
+szent paladin
+üzenet
+sarkantyúk
+kanadai
+elitizmus
+érintetlen
+keresztes
+Börtön
+arkanit
+
+murlocok
+zárat feltörni
+ti mind
+valószínű
+előfeltétel
+követelmény
+szint
+ölelkezni
+ölelések
+megölelt
+tesó
+alki
+portálok
+transzmutáció
+őrszem
+gömb
+pala
+perc
+szólózás
+spammelt
+boszorkánymesterek
+közösségi játékosok
+PÜ
+kedd
+csüt
+pokoli
+baromság
+rendíthetetlen
+újra belépett
+palák
+szerepjáték
+lendület
+páncélhasítás
 ]==])

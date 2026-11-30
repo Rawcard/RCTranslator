@@ -3661,7 +3661,7 @@ Geburtstag
 Geburtstag Kuchen
 Geburtstagsparty
 Geburtsflamme
-
+beste Ausrüstung
 bis Ausrüstung
 Schlampe
 
@@ -5230,7 +5230,7 @@ freund
 jungs
 
 Jadearmband mit Münzen
-
+Armschienen
 Armschienen der zerstörerischen Stärke
 Armschienen der fließenden Ruhe
 Armschienen der Verwüstung
@@ -5741,7 +5741,7 @@ Rohlingsschlag
 brutusk Bogenschuss
 brutusk Kette Blitz
 brutusk beschwören aura
-
+übrigens
 Blase
 Blase und Abszess beschwören - Meister
 Blasenstrahl
@@ -6479,7 +6479,7 @@ kann nicht stopp lachend
 kann nicht Typ schnell
 kann nicht Arbeit
 können2
-
+Kanada
 abbrechen 85149
 cancel Aktivierung
 abbrechen agatha
@@ -8372,7 +8372,7 @@ Kommunikation ist Schlüssel
 Kommunion
 Bericht - anderes Ziel beschwören
 Gemeinschaft
-
+PC
 Kompakter Ernteschnitter
 Kompaktes Ernteschnitterset
 Komprimiert.
@@ -9269,7 +9269,7 @@ Könnte besser sein
 Könnte schlimmer sein
 könnte nicht
 könnte du bitte
-
+konnte nicht
 couldn't geben a Scheiße
 couldn't schlafen
 Rat Energie entziehen
@@ -13372,7 +13372,7 @@ Dynamitexplosion
 Dynamitbündelanzeige
 Dynamiteffekt
 Dynastie des Stahls
-
+jeder
 einander
 eadric Erfolg
 eifrig
@@ -19860,7 +19860,7 @@ Gildenkamerad
 Gilden
 Schuldgefühl
 schuldig
-
+Waffe
 Bauchgefühl
 Typ
 Leute
@@ -20336,7 +20336,7 @@ Heulender Fjord
 
 umarmen
 riesig
-
+hä
 
 Mensch
 Mensch Müll
@@ -20360,7 +20360,7 @@ beeil dich2
 verletzen
 verletzend
 verletzt
-
+Ehemann
 
 hymn von hoffen
 
@@ -20767,7 +20767,7 @@ ich bin gut mit dass
 ich bin nicht müde
 ich bin sprachlos
 
-
+meiner bescheidenen Meinung nach
 Unreif
 Sofort
 
@@ -20844,7 +20844,7 @@ incomparably besser
 erhöhen
 unglaublich
 
-
+unabhängig
 
 Indigo
 Drinnen
@@ -20885,7 +20885,7 @@ Spontan
 sofort wirken
 Sofort ein Klassiker
 statt
-
+Versicherung
 Intelligenz
 
 intentional Zubringer
@@ -21019,7 +21019,7 @@ sein a tie
 sein an Aufwerten
 sein nicht an Aufwerten
 sein nicht Rakete Wissenschaft
-
+selbst
 
 Hieb
 esel
@@ -21109,11 +21109,11 @@ behalten mich posted
 Weiter versuchen
 behalten dein Kopf
 behalten dein Kopf hoch
-
+hält
 
 Fass zerschlagen
 
-
+behielt
 kept ihr cool
 Schlüssel
 Schlüssel Stufe
@@ -21248,7 +21248,7 @@ Lava
 Lava Ausbruch
 Lava Peitsche
 
-
+Gesetz
 Handauflegung
 
 faul
@@ -21392,7 +21392,7 @@ mögen comparing
 mögen für example
 Wie gesagt
 
-
+wahrscheinlich
 mag
 
 
@@ -21413,7 +21413,7 @@ zuhören zu der Strategie
 Hört mal her
 listening zu Musik
 
-
+buchstäblich
 
 klein
 kleine schlampe
@@ -21426,7 +21426,7 @@ lebendig Musik
 lebendig mit es
 leben2
 leben3
-
+lebte
 lived oben zu der hype
 lebt
 lebend
@@ -21436,9 +21436,9 @@ lebend Miete frei
 Wohnzimmer
 lebend unter a Fels
 
+lol
 
-
-
+lol
 
 Lade
 Lädt
@@ -21491,7 +21491,7 @@ schauen an der hell Seite
 Vorsicht
 schauen der andere Weg
 schauen2
-
+schaute
 Sehen
 suchend für a Gilde
 Suche nach Gruppe
@@ -21539,7 +21539,7 @@ Liebe es
 Liebe dass
 Ich liebe dieses Spiel
 lieben2
-
+geliebt
 reizend
 liebt
 liebend dies
@@ -21661,7 +21661,7 @@ Markt Preis
 Markierung Ziele
 marksmanship Jäger
 
-
+verheiratet
 
 
 Maske
@@ -21678,7 +21678,7 @@ Meister von ghouls
 
 Meisterschaft
 Meisterschaft Wert
-
+Spiel
 kumpel
 
 mathematically besser
@@ -21753,7 +21753,7 @@ Nachricht
 Nachricht received
 chaotisch
 chaotisch laufen
-
+traf
 Meta
 Meta geändert
 Meta-Pick
@@ -21802,7 +21802,7 @@ Geist sear
 Geist Stachel
 GeistSpiele
 Mine
-
+Bergarbeiter
 Minimal
 Ausblenden
 Minimalgegenstandsstufe
@@ -21861,7 +21861,7 @@ modern nähern
 mogu rune
 
 Geschmolzener Kern
-
+Mama
 
 Schweigeminute
 Moment von der Jahr
@@ -21877,7 +21877,7 @@ Mönch Klasse
 Affe
 Monster
 Monat
-
+Monate
 denkmal
 Stimmung
 Mond
@@ -22384,7 +22384,7 @@ beleidigt
 offensiv
 anbieten
 Nebenhand
-
+Büro
 Offizier
 Offizierschat
 Offizier Drama
@@ -22405,7 +22405,7 @@ Na ja
 Oh wow
 oh ja
 oh ja
-
+Öl
 okay
 okay boomer
 ok ich bin bereit
@@ -22537,7 +22537,7 @@ offen
 öffnen Welt pvp
 öffnen dein Augen
 offen2
-
+öffnete
 Öffnung a Portal
 
 operation Fertig
@@ -22615,7 +22615,7 @@ Drüber weg
 vorbei mein tot Körper
 vorbei der oben
 Da drüben
-
+insgesamt
 vorbeiZauber
 vorbeikommen
 vorbeiHeilung
@@ -22634,7 +22634,7 @@ overwhelmed Gefühl
 overwhelming Kraft
 
 
-
+eigen
 own dein mistakes
 
 pack von wolves
@@ -22703,7 +22703,7 @@ geduldig
 Patrouille
 Patrouille hier
 
-
+Muster
 PAUSE
 pawn Punktzahl
 bezahlen
@@ -22747,7 +22747,7 @@ Perfektes Timing
 
 leistung
 vielleicht
-
+Zeitraum
 
 
 ewig Fähigkeit Problem
@@ -22814,7 +22814,7 @@ angepisst
 
 Ort
 
-
+Orte
 Seuche Blutegel
 Seuche Schlag
 plan
@@ -22876,18 +22876,18 @@ bitte
 Schreib mir 'ne PN
 Tasche wählen
 
+geil
 
-
-
+geil
 Punkt
 Punkt von nein zurückkehren
 Gift
 Vergiftet
 Stangenwaffe
-
+Polizei
 Höflich
 political Gruppe
-
+Politik
 
 
 Verwandlung
@@ -22903,7 +22903,7 @@ benutzen Musik
 gezündet
 popping an ziehen
 
-
+beliebt
 Bevölkerung ist tot
 Bevölkerung ist hoch
 Bevölkerung ist niedrig
@@ -22917,7 +22917,7 @@ portals sind oben
 
 
 
-
+positiv
 möglich
 
 Pfosten
@@ -22977,9 +22977,9 @@ vorbereiten für der schlimmste
 
 
 Präsenz von Geist
+Gegenwart
 
-
-
+Präsident
 drücken
 Drück F
 drücken der Vorteil
@@ -23011,7 +23011,7 @@ Priorität
 Priorität Ziel
 gefängnis
 Preis
-
+Profi
 Pro Spieler
 
 wahrscheinlich
@@ -23019,7 +23019,7 @@ wahrscheinlich2
 
 auslösung
 proceed mit caution
-
+Prozess
 
 Aufschieber
 
@@ -23033,7 +23033,7 @@ Fortschritt töten
 Fortschritt raiding
 Fortschritt laufen
 Fortschritt Team
-
+Projekt
 Versprechen
 
 Promotion
@@ -23189,7 +23189,7 @@ Sammelt euch bei mir
 
 rallying weinen
 ram usage hoch
-
+rannte
 Zufälliges Schlachtfeld
 zufällig Frage
 Reichweite
@@ -23253,7 +23253,7 @@ rebuilding der Gilde
 
 erhalten
 erhalten2
-
+erhalten
 
 Kürzlich
 
@@ -23313,8 +23313,8 @@ releasing Willenskraft
 Relevant
 Zuverlässig
 erleichtert
-
-
+neu einloggen
+neu einloggen
 
 
 erinnern
@@ -23359,7 +23359,7 @@ rerolled zu
 Ressi
 Res mich
 bitte wiederbeleben
-
+Forschung
 
 
 Zurücksetzen
@@ -23377,14 +23377,14 @@ Auflösung
 resolve der conflict
 wiederbelebung
 
-
+umskillen
 
 Respekt
 
+verantwortlich
 
 
-
-
+Neustart
 
 
 Ruhen
@@ -23412,7 +23412,7 @@ Rückkehrer
 
 Respektvoll
 Respektvoll mit
-
+Bewertung
 reviewing dass wipe
 
 Wiederbelebung
@@ -23452,7 +23452,7 @@ Riskant
 Fluss
 
 rl ruf
-
+gerade
 Zufall
 Zufall gesegnet mich
 Zufall hates mich
@@ -23545,7 +23545,7 @@ läuft
 
 stürmend Jade Wind
 stürmend zu Max Stufe
-
+Russland
 Russisch
 rostig heute
 s Stufe
@@ -23568,7 +23568,7 @@ sicher ziehen
 gesagt
 
 gehalt
-
+Verkauf
 Salz
 salzig
 salzig Spieler
@@ -23704,7 +23704,7 @@ bis bald
 bis morgen
 sehen2
 Samen
-
+sehen
 seeing der groß picture
 Sieht aus wie
 gesehen
@@ -23735,13 +23735,13 @@ sendend
 sendend es
 sendend Stimmung
 
-
+älter
 empfindlich
 empfindlich topic
 geschickt
 gesendet zu der Schatten Reich
 Fortsetzung
-
+Serie
 ernst
 ernsthaft
 Schlange Stich
@@ -23758,14 +23758,14 @@ servers unten
 serving schaut
 Satz
 Satz Bonus
-
+Einstellung
 Aufbau
 sieben
 
 
 siebzig
 siebzig fünf Prozent
-
+mehrere
 
 
 sha von Zorn
@@ -23858,8 +23858,8 @@ Schrei
 zeigen
 zeigen hoch an Zeit
 zeigen2
-
-
+zeigte
+zeigt
 
 Schrein der Sieben Sterne
 Schrein der Zwei Monde
@@ -23881,7 +23881,7 @@ seufzen
 
 
 
-
+Zeichen
 Anmelden
 sign oben für Schlachtzug
 
@@ -23908,7 +23908,7 @@ Sim Ergebnis
 Sim dich
 
 
-
+ähnlich
 
 
 
@@ -23931,7 +23931,7 @@ Schwester3
 sitzen
 setz dich
 
-
+sitzen
 sitting Nicht dabei
 
 Sit-ups
@@ -24079,7 +24079,7 @@ weich Zähler
 
 Solarenergie
 Sonnensystem
-
+verkauft
 Ausverkauft
 Soldat
 fest
@@ -24140,7 +24140,7 @@ source bitte
 Süden
 Süden Seite
 
-
+Raum
 
 Spam der Chat
 
@@ -24174,7 +24174,7 @@ Zauber Tempo
 Zaubermacht
 Zauber Reflexion
 Zauber
-
+ausgeben
 
 Spinne
 Pack aus
@@ -24206,7 +24206,7 @@ Verteilen
 verteilen für Schwächung
 verteilen von der Gruppe
 auseinander gehen
-
+Frühling
 sprinten
 
 Trupp
@@ -24401,7 +24401,7 @@ feststeckend in Verkehr
 study Gruppe
 
 studying Alle Nacht
-
+Zeug
 Betäubung
 betäube ihn
 betäuben es
@@ -24409,7 +24409,7 @@ Betäubter wütender Hai
 dumm
 dumm fucker
 dumm2
-
+Stil
 
 Sub Zeit
 Subjekt
@@ -24425,8 +24425,8 @@ Ersatz Spieler
 Täuschung Schurke
 
 
-
-
+erfolgreich
+solche
 such wie
 So ist das Leben
 du bist schlecht
@@ -24467,7 +24467,7 @@ sonnig
 was geht
 super leicht
 
-
+überlegen
 Supermarkt
 
 supply und demand
@@ -24533,7 +24533,7 @@ Wappenrock
 Tisch
 
 
-
+Schneider
 Schneiderei
 nehmen
 nehmen a hike
@@ -24631,13 +24631,13 @@ Spott-Wechsel
 taunting jetzt
 
 
-
+Steuer
 taxi
 
 ehrlich gesagt
 Tee
 lehren
-
+Lehrer
 
 Mannschaft
 Mannschaft comp
@@ -24659,7 +24659,7 @@ erzählen
 Sag es mir
 sagen mich über es
 erzählen2
-
+erzählt
 erzählt
 Temperatur
 Temperatur fallend
@@ -24873,7 +24873,7 @@ der schlimmste ist vorbei
 ihr
 
 ihnen
-
+sich selbst
 dann
 dann2
 theoretically besser
@@ -24985,7 +24985,7 @@ Hier entlang
 Diese Woche
 Dieses Wochenende
 dies Wille Arbeit
-
+jene
 those waren der Tage
 jedoch
 gedacht
@@ -25028,7 +25028,7 @@ DonnerTäuschen
 
 DonnerSturm
 Donnerstag
-
+somit
 Fahrkarte
 tied der aufzeichnen
 Stufe Stück
@@ -25196,7 +25196,7 @@ nach
 nach2
 Turm
 Turm2
-
+Stadt
 Tonlongsteppe
 toxisch
 giftig Chat
@@ -25269,7 +25269,7 @@ trollen meme
 wahr
 wahr und falsch
 wahr2
-
+wirklich
 Trumpfkarte
 vertrauen
 Vertrau mir
@@ -25304,7 +25304,7 @@ Runde es hoch
 Nach links wenden
 Nach rechts wenden
 Runde der Boss
-
+drehte
 drehend runter Grafik
 Wendepunkt
 
@@ -25487,7 +25487,7 @@ nutzlos Mitglied
 benutzend Abklingzeit
 benutzend Trank
 benutzend vor Trank
-
+normalerweise
 utgarde behalten
 völlig Versagen
 völlig Idiot
@@ -25776,7 +25776,7 @@ Woche2
 Wöchentlich
 Wöchentlich Boss
 Wochenquest
-
+Wochen
 Gewicht
 
 seltsam
@@ -26014,7 +26014,7 @@ warum nicht versuchen
 warum an Erde
 warum2
 breit
-
+Ehefrau
 
 
 Wildtier
@@ -26081,7 +26081,7 @@ mit du
 mit du alle der Weg
 mit2
 mit3
-
+innerhalb
 ohne
 Zeugen
 
@@ -26091,7 +26091,7 @@ aufgewacht hoch spät
 
 Frau
 gewonnen
-
+wird nicht
 won't happen wieder
 wunderbar
 Holz
@@ -26110,7 +26110,7 @@ Homeoffice
 Arbeit es aus
 Arbeit es durch
 Arbeit smarter nicht harder
-
+arbeitete
 Arbeitet
 Arbeitet auf Erfolge
 funktionierend an Ruf
@@ -26148,7 +26148,7 @@ hätte
 würde nicht
 würde du wie
 würde du Geist
-
+würde nicht
 Wunde
 
 WoW-Marke
@@ -26162,18 +26162,18 @@ zerstört
 
 schreiben
 
-
+Schreiben
 geschrieben
 falsch
 falsch Position
 falsch Übersetzung
 falsch2
-
+schrieb
 wrote der falsch Ding
 suche zu kaufen
 was zum Teufel
 biete an
-
+tausche
 
 
 x marks der Ziel
@@ -26205,7 +26205,7 @@ ja3
 gestern
 noch
 
-
+hey
 yo Leute
 
 
@@ -26358,7 +26358,7 @@ dein funeral
 dein Post
 dein savior ist hier
 du bist auch Art
-
+deins
 dich
 
 
@@ -26387,33 +26387,33 @@ Zone zurück in
 zoned Nicht dabei
 Gen Z
 
+nicht
+nicht
+ich bin
+es ist
+das ist
+du bist
+wir sind
+ist nicht
+kann nicht
+wird nicht
+Herr
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+nö
+jep
 ruf
 
 
 
+werde
+will
+gib mir
+keine Ahnung
+irgendwie
+irgendwie so
 
-
-
-
-
-
-
-
+nicht mehr
 jedeKörper
 
 
@@ -26426,13 +26426,13 @@ einigedünn
 
 
 
-
+Dame
 
 aus
 benutzt
 je
-
-
+weg
+viel
 öffentlich
 Frauen
 Fall
@@ -26446,12 +26446,12 @@ Kurs
 am wenigsten
 bedeutet
 Neuigkeiten
-
+fähig
 andere
 sozial
 Tatsache
 einzeln
-
+sonst
 Sache
 bisschen
 Vergangenheit
@@ -26459,15 +26459,15 @@ fällig
 Zukunft
 ob
 weiter
-
+groß
 Kunst
 verfügbar
 ehemalig
-
+Kinder
 Liste
 aktuell
 gehört
-
+Studie
 selbst
 Studenten
 Wörter
@@ -26479,12 +26479,12 @@ Punkte
 Ergebnisse
 Begriff
 Datum
-
-
+Seite
+enthalten
 Eltern
-
+gesamt
 passiert
-
+persönlich
 Sicherheit
 Paar
 passieren
@@ -26498,21 +26498,21 @@ Ansicht
 schätze
 Interesse
 länger
-
+wert
 Gebiete
 wurde
 Bücher
 bereitstellen
-
+Fragen
 Beziehung
 Quelle
-
+Wert
 offiziell
 
 Modell
 Bild
 Gruppen
-
+auf
 verschiedene
 führte
 niedriger
@@ -26530,14 +26530,14 @@ Ereignisse
 fremd
 Volk
 scheinen
+einfach
 
-
-
+begann
 Figur
-
+die
 Teile
 Regeln
-
+Erfolg
 in Richtung
 Wege
 erstellt
@@ -26546,12 +26546,12 @@ professionell
 veröffentlicht
 Risiko
 
-
+Karte
 Fälle
 Notiz
 Prozent
-
-
+neu
+gerade
 besuchen
 erlaubt
 
@@ -26563,25 +26563,25 @@ spezifisch
 begrenzt
 erforderlich
 ausgegeben
-
+über
 schaue
 Ergänzung
-
+Unterschied
 Pläne
 Druck
 
 weiblich
-
+einzeln
 führend
 Meilen
-
+bestimmt
 
 Abschnitt
 Art
-
+überall
 
 jenseits
-
+Bedingungen
 Kräfte
 Zahlen
 bedeutend
@@ -26590,42 +26590,42 @@ Level
 
 Foto
 gepostet
-
+Sicherheit
 klingt
 
 angekündigt
-
+fragt
 Sammlung
 fortgesetzt
 kostet
 entworfen
 erwartet
-
+passiert
 enthält
+besonders
 
-
-
+allgemein
 Ziele
-
+muss
 interessiert
 Richter
 Linien
 
-
+genannt
 
 Produkt
-
+normal
 Einheit
 Arbeiter
 Funktionen
 wachsend
-
+Bild
 Mehrheit
 gemeint
 Öffnung
 Meinung
 körperlich
-
+erreichen
 größte
 Gründe
 Wochenende
@@ -26645,17 +26645,17 @@ Bilder
 Aktivitäten
 Wettbewerb
 direkt
-
+groß artig
 erhöht
 Glück
 Namen
 Ressourcen
-
-
-
-
-
-
+angeblich
+gefangen
+direkt
+fahren
+größer
+größte
 Maschine
 bemerken
 Planung
@@ -26663,18 +26663,18 @@ gezeigt
 grundlegend
 Autos
 Effekte
-
-
+vollständig
+höchst
 halte
 männlich
 Realität
 Stelle
 Charaktere
-
+jede Menge
 Preise
 Zweck
 zeige
-
+benutzt
 Kommentare
 Bedeutung
 
@@ -26689,13 +26689,13 @@ angeboten
 lege
 Sekunden
 Sterne
-
+gehen
 Austausch
-
+Ergebnis
 platziert
 Schutz
 erreicht
-
+Fahrt
 königlich
 unterschrieben
 Typen
@@ -26752,7 +26752,7 @@ in der Tat
 Filme
 verhindern
 entfernt
-
+bis
 Ärger
 
 Kunden
@@ -26884,7 +26884,7 @@ gespeichert
 testen
 Werte
 gelaufen
-
+ja
 
 
 
@@ -26893,11 +26893,11 @@ Interessen
 intern
 Briefe
 
-
+maximal
 Rudel
 aufgenommen
 relativ
-
+teilen
 
 
 Treffer
@@ -26987,7 +26987,7 @@ Unterhaltung
 Felder
 
 hängen
-
+Infos
 hauptsächlich
 
 
@@ -27333,12 +27333,12 @@ Universität
 Entwicklung
 Dienstleistungen
 Medien
-
+nicht-
 politisch
 Bildung
 Hochschule
 Programm
-
+Abteilung
 
 Militär
 Landkreis
@@ -27362,11 +27362,11 @@ wirtschaftlich
 Artikel
 Technologie
 Webseite
-
+Rat
 finanziell
 
 Karriere
-
+veröffentlicht
 Systeme
 Schulen
 Bezirk
@@ -27378,7 +27378,7 @@ Netzwerk
 bereitgestellt
 Verkäufe
 
-
+Verband
 Hauptstadt
 Ausschuss
 Konferenz
@@ -27393,7 +27393,7 @@ beschrieben
 Studien
 Bau
 Einkommen
-
+Aussage
 Zentrum
 entwickelt
 Sekretär
@@ -27401,7 +27401,7 @@ Geschichten
 jährlich
 Vertrag
 Familien
-
+Verwaltung
 Krebs
 zivil
 Bestand
@@ -27412,11 +27412,11 @@ Analyse
 Kommission
 Ehe
 Patienten
-
+gegründet
 Programme
 Aufzeichnungen
 Berichte
-
+verbunden
 Gesetze
 Parteien
 Pflanze
@@ -27504,7 +27504,7 @@ Formen
 ausgestellt
 Medizin
 nuklear
-
+Portal
 Anwesenheit
 Bürger
 elektrisch
@@ -27701,10 +27701,10 @@ klinisch
 Vereine
 
 berechtigt
-
+lass uns
 Kredite
 Plastik
-
+halb
 gealtert
 Konvention
 Dokument
@@ -27797,7 +27797,7 @@ Verfahren
 
 
 im Ruhestand
-
+Rollen
 Ersparnisse
 beigelegt
 
@@ -27856,7 +27856,7 @@ Kürzungen
 angezogen
 
 angestellt
-
+genießen
 
 Einrichtung
 
@@ -28008,7 +28008,7 @@ Listen
 gepflegt
 Mühle
 Anlass
-
+Tempo
 Passagier
 Besitztum
 
@@ -28026,7 +28026,7 @@ gültig
 Landwirtschaft
 angeblich
 
-
+Handel
 Polizist
 Bach
 Emotionen
@@ -28127,7 +28127,7 @@ bevorzugt
 gerankt
 verweisend
 Entfernung
-
+Ruf
 
 Risiken
 Sequenz
@@ -28198,7 +28198,7 @@ verfassungsmäßig
 Überquerung
 Dichte
 
-
+Beute
 
 ethnisch
 Ausgaben
@@ -28206,7 +28206,7 @@ Flotte
 
 
 Genie
-
+sehr
 Anleitung
 Krankenhäuser
 Absicht
@@ -28590,7 +28590,7 @@ Zeitungen
 äußere
 Sauerstoff
 Pulver
-
+angetrieben
 
 Zitate
 Rassismus
@@ -29089,7 +29089,7 @@ Unfälle
 betrifft
 
 entschuldigen
-
+geschätzt
 näherte sich
 ankommend
 Käufer
@@ -29256,7 +29256,7 @@ Bereitstellung
 freigebend
 erfordernd
 überarbeitet
-
+Rute
 
 starrend
 statistisch
@@ -29488,7 +29488,7 @@ Zitrone
 gehoben
 Lunge
 übereinstimmend
-
+mächtig
 monetär
 Romane
 Ernährung
@@ -30150,7 +30150,7 @@ Erhaltung
 
 
 
-
+zieht
 Qualifikation
 Argumentation
 Reporter
@@ -30537,7 +30537,7 @@ verfolgend
 
 Wiederaufbau
 renommiert
-
+Offenbarung
 Gelehrter
 Haie
 schießt
@@ -30885,7 +30885,7 @@ exotisch
 Außenseite
 
 Schusswaffen
-
+Brunnen
 Völkermord
 Blick
 Glühen
@@ -32492,7 +32492,7 @@ trägt bei
 geheilt
 stammte ab
 
-
+ertrunken
 trocknend
 Behausung
 beigefügt
@@ -32593,7 +32593,7 @@ beschäftigend
 
 fliehend
 ethnische Zugehörigkeit
-
+letztendlich
 
 trainierend
 erstens
@@ -33915,6 +33915,7 @@ langlebig
 
 
 
+Vorteile
 
 
 
@@ -34126,4 +34127,1603 @@ langlebig
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+verfügbar
+
+
+
+
+
+durchsuchen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+feurig
+
+
+
+albern
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Materialien
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Stimmung
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Berufe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dornen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Reittiere
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nicht
+nicht
+nicht
+nicht
+ist nicht
+ich habe
+ich habe
+ich werde
+ich würde
+du bist
+das ist
+war nicht
+war nicht
+er ist
+er ist
+sie ist
+sie ist
+es gibt
+es gibt
+sie sind
+sie sind
+was ist
+was ist
+habe nicht
+habe nicht
+sind nicht
+sind nicht
+konnte nicht
+würde nicht
+wir haben
+du wirst
+du wirst
+du hast
+hier ist
+hier ist
+wer ist
+wer ist
+hat nicht
+hat nicht
+sie werden
+sie haben
+wir werden
+ist nicht
+ist nicht
+du
+dein
+danke
+danke
+vielen Dank
+Leute
+wahrscheinlich
+wahrscheinlich
+suche
+suche Arbeit
+Stufe
+Einladung
+Berufe
+Beruf
+Twinks
+aber
+natürlich
+Glückwunsch
+willkommen zurück
+sorry
+sorry
+okay
+okay
+bin unterwegs
+Zufallsgruppe
+flüster mir
+beim Anlegen gebunden
+beim Aufheben gebunden
+accountgebunden
+Heilung
+Verzauberung
+ja
+ja
+ja
+bis dann
+wie geht's
+und du
+Schlachtzugsbrowser
+Beschwörungen
+Handwerker
+Abklingzeit
+Loot geklaut
+unterbieten
+teuer
+Raiden
+
+Gruppenbildung
+gelayert
+Schlossknacken
+Schließkassette
+Schließkassetten
+Stapel
+
+generft
+wow
+ausgetrickst
+weinerlich
+Gelegenheitsspieler
+Haarspalterei
+Bauplan
+Elixiere
+
+
+Armschiene
+Verzauberungen
+Leveln
+Leveln
+Magier
+Werte
+Ausdauer
+Beweglichkeit
+Stärke
+Zaubermacht
+Heilig-Paladin
+Nachricht
+Sporen
+kanadisch
+Elitedenken
+makellos
+Kreuzfahrer
+Verlies
+Arkanit
+
+
+Schlossknacken
+ihr alle
+wahrscheinlich
+Voraussetzung
+Voraussetzung
+Stufe
+kuscheln
+Kuscheleinheiten
+gekuschelt
+Bro ist
+Alchi
+Portale
+Transmutation
+Wachposten
+Kugel
+Pala
+Minuten
+solo spielen
+gespammt
+Hexenmeister
+Gelegenheitsspieler
+PN
+Di
+Do
+höllisch
+Bullshit
+unerschütterlich
+neu eingeloggt
+Palas
+Rollenspiel
+Wumms
+Rüstung zerreißen
 ]==])

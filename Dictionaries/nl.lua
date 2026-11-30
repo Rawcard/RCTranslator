@@ -1975,7 +1975,7 @@ gepantserd skyscreamer
 gepantserd Besneeuwd griffioen
 gepantserd titanium bril
 
-
+wapensmid
 armen
 armen achter back
 armen krijger
@@ -3661,7 +3661,7 @@ verjaardag
 verjaardag taart
 Verjaardagsfeest
 birthing vlam
-
+beste uitrusting
 bis uitrusting
 slet
 gezeur
@@ -3837,7 +3837,7 @@ blackrock vermomming
 blackrock ork vermomming
 smid
 smid aambeeld
-
+smeden
 blacksmithing sjabloon
 blackstorm beenkappen
 blackstrike armbanden
@@ -5741,7 +5741,7 @@ bruut ram
 brutusk boogschot
 brutusk ketting bliksem
 brutusk oproepen aura
-
+trouwens
 bel
 bel en abscess oproepen - meester
 bel straal
@@ -11988,7 +11988,7 @@ lul
 lulhoofd
 dicteren
 dictatuur
-
+deed
 did anyone sterf daar
 did niet
 did niet zie dat coming
@@ -14936,7 +14936,7 @@ eric's zak drankje
 
 eroding regen
 
-
+fout
 error - niet terwijl mounted
 erunak succes ping
 erunak visioen aura 01
@@ -18567,7 +18567,7 @@ handschoenen van unbound toewijding
 gaf
 gavis greyshield krediet
 
-
+homo
 gazban water vorm
 blik
 blik van occu'thar
@@ -18913,7 +18913,7 @@ gizlock's dummy honende
 gizlock's dummy honende effect
 goed werk
 gjalerbron gevangene ziel relay
-
+succes
 
 ijzig tas
 ijzig explosie
@@ -19665,7 +19665,7 @@ godin
 goddelijk
 gaat
 
-
+gaan
 going AFK
 going achterwaarts
 going omlaag in history
@@ -19822,7 +19822,7 @@ groei van het
 groei omhoog
 grudging respect
 
-
+moet gaan
 wacht
 bewaker druïde
 bewaker van oud koningen
@@ -20110,7 +20110,7 @@ vandaar
 
 haar
 kruid
-
+kruidenkunde
 Kruidenkenner
 kruiden
 kudde
@@ -20146,7 +20146,7 @@ hey jongens
 hey daar
 hey y'all
 hey2
-
+veel plezier
 hoi
 hoi vriend
 
@@ -20336,7 +20336,7 @@ gehuil fjord
 
 knuffel
 enorm
-
+hè
 
 mens
 mens afval
@@ -20742,7 +20742,7 @@ idee
 identify de probleem
 
 idioot
-
+weet ik niet
 als
 als jij vraag mij
 Als je erop staat
@@ -20767,14 +20767,14 @@ ik prima met dat
 ik niet moe
 ik speechless
 
-
+naar mijn bescheiden mening
 Onvolwassen
 Onmiddellijk
 immigratie
 
 onsterfelijk
 immuun
-
+volgens mij
 
 impending overwinning
 keizerlijk vizier
@@ -20923,7 +20923,7 @@ invites going uit
 aanroeping
 factuur
 aanroepen xuen
-
+in het echt
 irl vriend
 irl probleem
 irl spullen
@@ -21033,7 +21033,7 @@ jaloezie
 
 klootzak
 jerk uit
-
+juweliersvak
 juwelier
 juwelier online
 
@@ -21327,7 +21327,7 @@ laat mij trek
 laat slapend honden leugen
 laat dat werp ga
 laat de tank trek
-
+laten we
 let's eens naar disagree
 let's profiteren
 let's doen het
@@ -21356,8 +21356,8 @@ niveau limiet
 niveau omhoog
 leveling een beroep
 zweven
-
-
+zoek groep
+zoek leden
 bibliotheek
 bibliotheek boek
 
@@ -21436,9 +21436,9 @@ levend rent vrij
 Woonkamer
 levend onder een rots
 hagedis
+lol
 
-
-
+lol
 laden
 laden
 Aan het laden
@@ -22136,7 +22136,7 @@ Volgend onderwerp
 volgende week
 Volgend weekend
 
-
+eerlijk is eerlijk
 leuk
 leuk chat
 Fijne community
@@ -22393,7 +22393,7 @@ buitenspel
 vaak
 vaak2
 og speler
-
+o
 Ach kom op
 O jee
 oh man
@@ -22872,13 +22872,13 @@ plus vijftien sleutel
 plus tien sleutel
 plus twintig sleutel
 plus twee sleutel
-
+alsjeblieft
 Stuur me een PM
 zak kies
 gedicht
+vet
 
-
-
+vet
 punt
 punt van nee terugkeer
 gif
@@ -23011,7 +23011,7 @@ prioriteit
 prioriteit doel
 gevangenis
 prijs
-
+prof
 pro speler
 
 waarschijnlijk
@@ -23313,8 +23313,8 @@ releasing geest
 Relevant
 Betrouwbaar
 opgelucht
-
-
+opnieuw inloggen
+opnieuw inloggen
 terughoudend
 remake
 herinner
@@ -23377,7 +23377,7 @@ resolutie
 vastberadenheid de conflict
 respawn
 
-
+respeccen
 
 respect
 reageren
@@ -23452,7 +23452,7 @@ riskant
 rivier
 
 rl roep
-
+nu
 
 rng gezegend mij
 rng hates mij
@@ -23790,7 +23790,7 @@ schaduwvorm
 schaduwwoede
 shadowmoon vallei
 schaduwstap
-
+zal
 Zullen we
 ondiep
 sjamaan
@@ -23881,7 +23881,7 @@ zucht
 bezichtiging
 
 
-
+teken
 sign omhoog
 sign omhoog voor raid
 signaal
@@ -24014,7 +24014,7 @@ slim
 slim kont
 slim2
 verpletter
-
+zucht
 glimlach
 slaan
 rook
@@ -24464,7 +24464,7 @@ sunk kosten
 zonnig
 zonsopgang
 zonsondergang
-
+hoe is het
 super makkelijk
 voortreffelijk
 superieur
@@ -24634,7 +24634,7 @@ herberg
 belasting
 taxi
 
-
+eerlijk gezegd
 thee
 onderwijs
 leraar
@@ -25041,7 +25041,7 @@ Op tilt
 gekanteld
 
 kantelen
-
+tijd
 time en plaats
 time bloeddorst
 De tijd vliegt
@@ -26148,7 +26148,7 @@ zou hebben
 zou niet
 zou jij leuk vinden
 zou jij mind
-
+zou niet
 wond
 wow
 wow penning
@@ -26170,10 +26170,10 @@ fout vertaling
 fout2
 schreef
 wrote de fout ding
-
+koop
 wat de hel
-
-
+verkoop
+ruil
 wyvern
 wyvern steek
 x marks de doel
@@ -26187,7 +26187,7 @@ x marks de doel
 
 
 
-
+jaja
 
 jaar
 jaar2
@@ -26400,16 +26400,16 @@ zal niet
 meneer
 knaap
 
-
-
+nee joh
+jep
 roep
 roos
 gekregen
 
-
+ga
 wil
-
-
+geef me
+geen idee
 soort van
 soort van
 
@@ -26428,17 +26428,17 @@ komt
 kijkt
 dame
 
-
+uit
 gebruikt
 ooit
-
-
+weg
+veel
 openbaar
 vrouwen
 geval
 inclusief
 mannen
-
+baan
 dienst
 gebruikend
 
@@ -26451,40 +26451,40 @@ anderen
 sociaal
 feit
 enkel
-
+anders
 zaak
 beetje
 verleden
 vanwege
 toekomst
-
-
-
+of
+verder
+groot
 kunst
 beschikbaar
 voormalig
-
-
+kinderen
+lijst
 huidig
 gehoord
-
+studie
 zelf
 studenten
 woorden
 bord
 kosten
 lijkt
-
+probleem
 punten
 resultaten
-
+termijn
 datum
 
 bevatten
 ouders
 totaal
 gebeurd
-
+persoonlijk
 beveiliging
 stel
 gebeuren
@@ -26502,7 +26502,7 @@ waard
 gebieden
 werd
 boeken
-
+bieden
 vragen
 relatie
 bron
@@ -26512,7 +26512,7 @@ tarief
 
 plaatje
 groepen
-
+op
 verschillende
 leidde
 lager
@@ -26530,24 +26530,24 @@ evenementen
 buitenlands
 ras
 lijken
+gewoon
 
-
-
+begon
 figuur
-
-
+die
+delen
 regels
 succes
-
+naar
 manieren
-
+gemaakt
 gevolgd
 professioneel
 uitgebracht
 risico
 bal
-
-
+kaart
+gevallen
 notitie
 procent
 
@@ -26555,10 +26555,10 @@ recht
 bezoeken
 toegestaan
 
-
+groei
 inbegrepen
-
-
+antwoord
+specifiek
 standaard
 beperkt
 vereist
@@ -26568,7 +26568,7 @@ kijkend
 toevoeging
 verschil
 plannen
-
+druk
 tekst
 vrouwelijk
 individueel
@@ -26578,15 +26578,15 @@ bijzonder
 regio
 sectie
 soort
-
+door heel
 
 voorbij
 omstandigheden
 krachten
 nummers
-
+belangrijk
 favoriet
-
+niveaus
 
 foto
 gepost
@@ -26599,22 +26599,22 @@ collectie
 ging door
 kost
 ontworpen
-
+verwacht
 gebeurt
 bevat
-
+vooral
 passen
-
+over het algemeen
 doelen
-
+moet
 geïnteresseerd
 rechter
 lijnen
 materiaal
+genoemd
 
 
-
-
+gewoon soort
 eenheid
 arbeiders
 functies
@@ -26625,7 +26625,7 @@ bedoelde
 
 mening
 fysiek
-
+bereiken
 grootste
 redenen
 
@@ -26643,27 +26643,27 @@ ouder
 geslaagd
 foto's
 activiteiten
-
+competitie
 
 groots
 verhoogd
 geluk
 namen
 grondstoffen
-
-
+zogenaamd
+gevangen
 rechtstreeks
-
-
-
+rijden
+groter
+grootste
 
 merken
 
 getoond
-
+basis
 auto's
 effecten
-
+volledig
 zeer
 vasthouden
 mannelijk
@@ -26672,9 +26672,9 @@ plek
 personages
 heel veel
 prijzen
-
+doel
 tonen
-
+gebruikt
 reacties
 betekenis
 missie
@@ -26689,13 +26689,13 @@ aangeboden
 leggen
 seconden
 sterren
-
+lopen
 ruil
-
+bevinding
 geplaatst
 bescherming
 bereikt
-
+rit
 koninklijk
 getekend
 
@@ -26752,7 +26752,7 @@ inderdaad
 films
 voorkomen
 
-
+tot
 moeilijkheden
 video's
 klanten
@@ -26897,12 +26897,12 @@ brieven
 roedel
 opgenomen
 relatief
-
+delen
 
 
 treffers
 identiteit
-
+leidt
 meten
 talrijke
 eigenaren
@@ -26949,7 +26949,7 @@ wanneer ook
 
 geleverd
 geschat
-
+klein
 momenten
 
 pagina's
@@ -27032,9 +27032,9 @@ recensies
 scènes
 zoekend
 
-
+fooi
 getraind
-
+stel
 
 rommel
 
@@ -27239,7 +27239,7 @@ ongeacht
 vertegenwoordigt
 redding
 resulterend
-
+haast
 voorraden
 getest
 truc
@@ -27323,7 +27323,7 @@ lijden aan
 
 
 
-
+staat
 staten
 nationaal
 verenigd
@@ -27333,9 +27333,9 @@ internationaal
 ontwikkeling
 diensten
 
-
-
-
+niet
+politiek
+onderwijs
 hogeschool
 programma
 afdeling
@@ -27376,7 +27376,7 @@ cultuur
 eeuw
 netwerk
 verstrekt
-
+verkoop
 
 vereniging
 hoofdstad
@@ -27394,7 +27394,7 @@ banen
 bouw
 inkomen
 verklaring
-
+centrum
 ontwikkeld
 secretaris
 verhalen
@@ -27404,15 +27404,15 @@ gezinnen
 administratie
 kanker
 burgerlijk
-
+voorraad
 commercieel
-
+operatie
 organisatie
 analyse
-
+commissie
 huwelijk
 patiënten
-
+opgericht
 programma's
 archieven
 rapporten
@@ -27504,7 +27504,7 @@ formulieren
 
 geneeskunde
 nucleair
-
+portaal
 aanwezigheid
 burgers
 elektrisch
@@ -27797,7 +27797,7 @@ plukken
 duwen
 vervanging
 gepensioneerd
-
+rollen
 spaargeld
 geregeld
 
@@ -28026,7 +28026,7 @@ geldig
 landbouw
 vermeend
 
-
+handel
 agent
 kreek
 emoties
@@ -28206,7 +28206,7 @@ vloot
 pleeg
 fundamenteel
 genie
-
+enorm
 begeleiding
 ziekenhuizen
 bedoeling
@@ -28236,7 +28236,7 @@ transmissie
 houten
 advertenties
 schijnbaar
-
+pang
 botten
 
 eeuwen
@@ -29308,7 +29308,7 @@ helikopter
 huishoudens
 besmet
 
-
+minder
 liberalen
 verplicht
 vervaardigd
@@ -30150,7 +30150,7 @@ behoud
 priesters
 
 
-
+trekt
 kwalificatie
 redenering
 verslaggevers
@@ -30537,14 +30537,14 @@ nastrevend
 puzzel
 wederopbouw
 befaamd
-
+openbaring
 geleerde
 haaien
 schiet
 rok
 
 
-
+pin
 roeren
 
 
@@ -31610,7 +31610,7 @@ gestompt
 oprit
 
 rif
-
+geraffineerd
 verfrissend
 weigering
 
@@ -32356,7 +32356,7 @@ geadverteerd
 
 
 atomen
-
+bevestigen
 in afwachting
 zegeningen
 kokend
@@ -32593,7 +32593,7 @@ in dienst nemend
 heeft in dienst
 ontsnappend
 etniciteit
-
+uiteindelijk
 uitblinken
 uitoefenend
 ten eerste
@@ -33109,6 +33109,7 @@ stijlvol
 
 
 
+naaien
 
 
 
@@ -33914,6 +33915,7 @@ stijlvol
 
 
 
+voordelen
 
 
 
@@ -34126,4 +34128,1602 @@ stijlvol
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+beschikbaar
+
+
+
+
+
+bladeren
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vurig
+
+
+
+maf
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+materialen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+beroepen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pinnen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+rijdieren
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+niet
+niet
+niet
+niet
+is niet
+ik heb
+ik heb
+ik zal
+ik zou
+je bent
+dat is
+was niet
+was niet
+hij is
+hij is
+zij is
+zij is
+er is
+er is
+ze zijn
+ze zijn
+wat is
+wat is
+heb niet
+heb niet
+zijn niet
+zijn niet
+kon niet
+zou niet
+we hebben
+je zult
+je zult
+je hebt
+hier is
+hier is
+wie is
+wie is
+heeft niet
+heeft niet
+ze zullen
+ze hebben
+we zullen
+is niet hoor
+is niet hoor
+jij
+jouw
+bedankt
+bedankt
+heel erg bedankt
+mensen
+waarschijnlijk
+waarschijnlijk
+zoek
+zoek werk
+niveau
+uitnodiging
+beroepen
+beroep
+
+toch
+natuurlijk
+gefeliciteerd
+welkom terug
+sorry
+sorry
+oké
+oké
+onderweg
+willekeurige groep
+fluister me
+gebonden bij dragen
+gebonden bij oppakken
+accountgebonden
+
+betovering
+ja
+ja
+ja
+tot ziens
+hoe gaat het
+en jij
+raidzoeker
+oproepingen
+vakman
+afkoeltijd
+buit gestolen
+onderbieden
+prijzig
+raiden
+
+groepen vormen
+van laag gewisseld
+slotenkraken
+kistje
+kistjes
+stapels
+
+generfd
+wauw
+beetgenomen
+zeurderig
+casual spelers
+muggenziften
+schema
+elixers
+
+
+armschutter
+betoveringen
+levelen
+levelen
+magiërs
+
+uithoudingsvermogen
+behendigheid
+kracht
+spreukkracht
+holy paladin
+bericht
+sporen
+Canadees
+elitarisme
+ongerept
+kruisvaarder
+Kerker
+arcaniet
+
+
+slotopenen
+jullie
+waarschijnlijk
+voorwaarde
+vereiste
+lvl
+knuffel
+knuffels
+geknuffeld
+bro is
+alchi
+portalen
+transmutatie
+schildwacht
+bol
+pala
+min
+solo spelen
+gespamd
+
+sociale spelers
+PB
+di
+do
+hels
+onzin
+standvastig
+opnieuw ingelogd
+pala's
+rollenspel
+pit
+wapenrusting splijten
 ]==])

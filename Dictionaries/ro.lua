@@ -561,7 +561,7 @@ afix
 affixes acesta săptămână
 suferință vrăjitor
 permite
-
+plecat
 afk verifică
 afk farming
 
@@ -1975,7 +1975,7 @@ blindat skyscreamer
 blindat Cu zăpadă grifon
 blindat titanium ochelari
 armuri
-
+armurier
 brațe
 brațe în spate spate
 brațe războinic
@@ -3661,7 +3661,7 @@ zi de naștere
 zi de naștere tort
 Petrecere de ziua de naștere
 birthing flacără
-
+cel mai bun echipament
 bis echipament
 curvă
 văicăreală
@@ -5741,7 +5741,7 @@ brută izbește
 brutusk tras cu arcul
 brutusk lanț fulger
 brutusk invocă aură
-
+apropo
 bulă
 bulă și abscess invocă - maestru
 bulă rază
@@ -13661,7 +13661,7 @@ opt
 
 
 
-
+oricare
 either sau
 expulzează
 expulzează tot pasageri
@@ -14936,7 +14936,7 @@ eric's buzunar poțiune
 
 eroding ploaie
 
-
+eroare
 error - nu în timp ce mounted
 erunak succes ping
 erunak viziune aură 01
@@ -18913,7 +18913,7 @@ gizlock's manechin batjocură
 gizlock's manechin batjocură efect
 bună treabă
 gjalerbron prizonier suflet relay
-
+baftă
 
 glaciar geantă
 glaciar explozie
@@ -19822,7 +19822,7 @@ crește din acesta
 crește sus
 grudging respect
 
-
+trebuie să plec
 gardă
 gardian druid
 gardian de străvechi regi
@@ -20110,7 +20110,7 @@ prin urmare
 
 ei
 iarbă
-
+botanică
 Culegător de plante
 ierburi
 turmă
@@ -20146,7 +20146,7 @@ hei băieți
 hei acolo
 hei y'all
 hei2
-
+distracție plăcută
 salut
 salut prieten
 
@@ -20336,7 +20336,7 @@ urlet fjord
 
 îmbrățișare
 uriaș
-
+ha
 
 om
 om gunoi
@@ -20742,7 +20742,7 @@ idee
 identify problemă
 
 idiot
-
+nu știu
 dacă
 dacă tu întreabă mine
 Dacă insiști
@@ -20767,14 +20767,14 @@ eu bine cu că
 eu nu obosit
 eu speechless
 
-
+după umila mea părere
 Imatur
 Imediat
 imigrare
 
 nemuritor
 imun
-
+după mine
 
 impending victorie
 imperial vizier
@@ -21033,7 +21033,7 @@ gelozie
 
 nemernic
 jerk oprit
-
+bijuterii
 bijutier
 bijutier online
 
@@ -21356,8 +21356,8 @@ nivel limită
 nivel sus
 leveling un profesie
 levita
-
-
+caut grup
+caut membri
 bibliotecă
 library carte
 
@@ -21436,9 +21436,9 @@ viu rent liber
 Sufragerie
 viu sub un stâncă
 șopârlă
+haha
 
-
-
+hahaha
 încărca
 încărcând
 Se încarcă
@@ -22136,7 +22136,7 @@ Următorul subiect
 următorul săptămână
 Weekendul viitor
 
-
+nu mint
 frumos
 frumos chat
 Comunitate plăcută
@@ -22232,12 +22232,12 @@ zgomotos
 niciunul
 non-ficțiune
 nonprofit
-
+începător
 
 
 tăiței
 Amiază
-
+ba nu
 
 normal
 normal temniță
@@ -22872,13 +22872,13 @@ plus cincisprezece cheie
 plus zece cheie
 plus douăzeci cheie
 plus doi cheie
-
+te rog
 Dă-mi PM
 buzunar alege
 poezie
+tare
 
-
-
+tare
 punct
 punct de nu întoarcere
 otravă
@@ -23011,7 +23011,7 @@ prioritate
 prioritate țintă
 închisoare
 premiu
-
+profesionist
 pro jucător
 
 probabil
@@ -23313,8 +23313,8 @@ releasing spirit
 Relevant
 De încredere
 ușurat
-
-
+a se reloga
+relogare
 reticent
 refacere
 amintește
@@ -23377,7 +23377,7 @@ rezoluție
 hotărâre conflict
 reapariție
 
-
+resetare talente
 
 respect
 răspunde
@@ -23452,7 +23452,7 @@ Riscant
 râu
 
 rl chemare
-
+acum
 rng
 rng binecuvântat mine
 rng hates mine
@@ -24014,7 +24014,7 @@ deștept
 deștept fund
 deștept2
 zdrobește
-
+of
 zâmbet
 lovi
 fum
@@ -24464,7 +24464,7 @@ sunk cost
 însorit
 răsărit
 apus
-
+ce faci
 super ușor
 superb
 superior
@@ -24634,7 +24634,7 @@ tavernă
 taxă
 taxi
 
-
+sincer
 ceai
 predă
 profesor
@@ -26148,7 +26148,7 @@ ar avea
 ar nu
 ar tu place
 ar tu minte
-
+n-ar vrea
 rană
 wow
 wow jeton
@@ -26170,10 +26170,10 @@ greșit traducere
 greșit2
 a scris
 wrote greșit lucru
-
+cumpăr
 ce dracu
-
-
+vând
+schimb
 viveră
 viveră înțepătură
 x marks țintă
@@ -26187,7 +26187,7 @@ x marks țintă
 
 
 
-
+aha
 
 an
 an2
@@ -26205,7 +26205,7 @@ da3
 ieri
 încă
 
-
+salut
 yo băieți
 
 
@@ -26358,7 +26358,7 @@ tău înmormântare
 tău poștă
 tău savior este aici
 youre prea amabil
-
+al tău
 tu însuți
 
 
@@ -26400,18 +26400,18 @@ nu voi
 domnule
 flăcău
 
-
-
+nu nu
+da da
 chemare
 trandafir
 obținut
 gif
-
+o să
 vreau
-
-
-
-
+dă-mi
+habar n-am
+cam
+oarecum
 
 mai
 fiecarecorp
@@ -26428,11 +26428,11 @@ uniisubțire
 
 doamnă
 
-
+oprit
 folosit
 vreodată
-
-
+departe
+mult
 
 femei
 caz
@@ -26441,40 +26441,40 @@ bărbați
 slujbă
 serviciu
 folosind
-
+pe
 curs
 cel mai puțin
-
+înseamnă
 știri
-
+capabil
 alții
 
 fapt
-
+singur
 altceva
 chestiune
 puțin
 trecut
 din cauza
-
-
+viitor
+dacă
 mai departe
 
 artă
 disponibil
-
-
-
+fost
+copii
+listă
 actual
 auzit
 studia
 sine
 studenți
 cuvinte
+consiliu
 
-
-
-
+pare
+problemă
 puncte
 rezultate
 termen
@@ -26493,7 +26493,7 @@ privat
 probleme
 drepturi
 sens
-
+vedere
 
 presupun
 interes
@@ -26512,33 +26512,33 @@ rată
 
 poză
 grupuri
-
+pe baza
 diverse
 a condus
 mai jos
 calitate
 implicat
+limbă
 
-
-
+legat
 termeni
 născut
 a decis
 considerat
 în prezent
 evenimente
-
+străin
 rasă
 părea
 pur și simplu
 
-
+a început
 figură
-
+cele
 părți
 reguli
 succes
-
+spre
 moduri
 creat
 urmat
@@ -26548,7 +26548,7 @@ risc
 minge
 
 cazuri
-
+notă
 la sută
 
 drept
@@ -26557,13 +26557,13 @@ permis
 fani
 creștere
 inclus
-
+răspuns
 
 
 limitat
-
+necesar
 cheltuit
-
+prin
 mă uit
 adăugare
 diferență
@@ -26572,23 +26572,23 @@ presiune
 
 feminin
 
-
+principal
 mile
-
+anume
 regiune
 secțiune
 fel
 peste tot
-
+turneu
 dincolo
 condiții
 forțe
 numere
-
+semnificativ
 preferat
 niveluri
 
-
+poză
 postat
 siguranță
 sună
@@ -26600,13 +26600,13 @@ a continuat
 costă
 proiectat
 așteptat
-
+se întâmplă
 include
-
+mai ales
 potrivi
-
+în general
 obiective
-
+trebuie
 interesat
 judecător
 linii
@@ -26614,7 +26614,7 @@ linii
 numit
 
 produs
-
+obișnuit
 unitate
 muncitori
 funcții
@@ -26625,7 +26625,7 @@ voiam să spun
 deschidere
 părere
 fizic
-
+atinge
 cel mai mare
 motive
 
@@ -26636,7 +26636,7 @@ s-a terminat
 
 imagina
 
-
+lipsă
 cel mai nou
 mai multe
 mai în vârstă
@@ -26645,43 +26645,43 @@ poze
 activități
 competiție
 
-
+mare
 crescut
-
-
+noroc
+nume
 resurse
-
-
-
+presupus
+prins
+direct de
 condus
-
-
+mai mare
+cel mai mare
 mașinărie
 observa
 planificare
-
+arătat
 de bază
 mașini
 efecte
-
-
+complet
+foarte
 țin
 masculin
 realitate
-
+loc
 personaje
 o grămadă
 prețuri
 scop
 arăt
-
+folosește
 comentarii
-
-
+sens
+misiune
 activitate
 aplicație
 susține
-
+condiție
 căldură
 cel mai înalt
 situat
@@ -26752,7 +26752,7 @@ a sosit
 filme
 preveni
 eliminat
-
+până
 necaz
 videoclipuri
 clienți
@@ -26884,7 +26884,7 @@ salvat
 testez
 valori
 
-
+da
 
 în dezvoltare
 arme de foc
@@ -27118,7 +27118,7 @@ atractiv
 în mod constant
 concurs
 decese
-
+depinde
 desenat
 taxe
 înălțime
@@ -27148,7 +27148,7 @@ fantezie
 introducere
 
 recunoscut
-
+înregistrat
 regulat
 
 sezoane
@@ -27159,7 +27159,7 @@ copilărie
 comparație
 
 detaliat
-
+taxă
 rănit
 feluri
 muzical
@@ -27239,7 +27239,7 @@ indiferent
 reprezintă
 salvare
 
-
+grabă
 
 testat
 truc
@@ -27323,7 +27323,7 @@ suferi
 piese
 potecă
 
-
+stat
 state
 național
 unit
@@ -27333,7 +27333,7 @@ internațional
 dezvoltare
 servicii
 
-
+ne
 politic
 educație
 colegiu
@@ -27343,14 +27343,14 @@ departament
 militar
 comitat
 industrie
-
+probleme
 companii
 mai înalt
-
+politică
 societate
 adăugat
 
-
+factură
 producție
 țări
 
@@ -27394,7 +27394,7 @@ studii
 construcție
 venit
 declarație
-
+centru
 dezvoltat
 secretar
 povești
@@ -27422,23 +27422,23 @@ partide
 plantă
 acord
 națiune
-
+rate
 agenție
 celulă
 coastă
 drog
 executiv
 sală
-
+masă
 ofițeri
 operațiuni
 
-
-
+produs
+aplicație
 interviu
-
+crimă
 nordic
-
+anterior
 religios
 specie
 discurs
@@ -27504,7 +27504,7 @@ formulare
 emis
 medicină
 
-
+portal
 prezență
 cetățeni
 
@@ -27540,7 +27540,7 @@ clădiri
 casnic
 istoric
 
-
+lansare
 nativ
 
 sondaj
@@ -27900,7 +27900,7 @@ cel mai jos
 
 minoritate
 opinii
-
+modele
 cadouri
 șină
 cititori
@@ -28026,7 +28026,7 @@ potrivit
 agricultură
 
 
-
+comerț
 polițist
 
 emoții
@@ -28041,7 +28041,7 @@ imigranți
 instrucțiuni
 
 
-
+moștenire
 
 prizonieri
 
@@ -29308,7 +29308,7 @@ elicopter
 gospodării
 infectat
 dornic
-
+mai mic
 liberali
 obligatoriu prin lege
 
@@ -29488,7 +29488,7 @@ lămâie
 
 plămân
 asortat
-
+puternic
 monetar
 romane
 nutriție
@@ -29726,7 +29726,7 @@ domnie
 răspunzând la
 
 
-
+economisește
 a scana
 a speria
 sectoare
@@ -30150,7 +30150,7 @@ precizie
 preoți
 în privat
 
-
+trage
 calificare
 raționament
 reporteri
@@ -30537,14 +30537,14 @@ urmărind
 
 reconstrucție
 renumit
-
+revelație
 savant
 rechini
 
 fustă
 social
 centru spa
-
+țeapă
 a amesteca
 
 
@@ -30885,7 +30885,7 @@ redactat
 
 
 
-
+fântână
 genocid
 
 
@@ -32237,7 +32237,7 @@ venă
 catifea
 
 privitor
-
+primitor
 balene
 
 contabil
@@ -33109,6 +33109,7 @@ colesterol
 
 
 
+cusut
 
 
 
@@ -33914,6 +33915,7 @@ colesterol
 
 
 
+avantaje
 
 
 
@@ -34126,4 +34128,1602 @@ colesterol
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+disponibil
+
+
+
+
+
+a răsfoi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+înflăcărat
+
+
+
+caraghios
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+materiale
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+atmosferă
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+profesii
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+țepi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+călării
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nu
+nu
+nu face
+nu face
+nu e
+am
+am
+voi
+aș vrea
+ești
+asta e
+nu era
+nu era
+el e
+el e
+ea e
+ea e
+există
+există
+ei sunt
+ei sunt
+ce e
+ce e
+n-am
+n-am
+nu sunt
+nu sunt
+nu putea
+n-ar
+avem
+vei
+vei
+ai
+iată
+iată
+cine e
+cine e
+nu are
+nu are
+vor
+au
+vom
+nu-i
+nu-i
+tu
+tău
+mersi
+mersi
+mulțumesc mult
+oameni
+probabil
+probabil
+caut
+caut de lucru
+nivel
+invitație
+profesii
+profesie
+alturi
+totuși
+desigur
+felicitări
+bine ai revenit
+scuze
+scuze
+ok
+ok
+vin acum
+grup aleatoriu
+șoptește-mi
+legat la echipare
+legat la ridicare
+legat de cont
+vindecări
+vrajă
+da
+da
+da
+pe curând
+ce faci
+și tu
+căutare raid
+invocări
+meșteșugar
+timp de reîncărcare
+loot furat
+subcotare
+scump
+raiduri
+
+formare grup
+schimbat stratul
+descuierea lacătelor
+cutie încuiată
+cutii încuiate
+teancuri
+bonusuri
+slăbit
+uau
+păcălit
+plângăcios
+jucători ocazionali
+a cârcoti
+schemă
+elixire
+toriu
+
+brățară
+vrăji
+nivelare
+nivelare
+magi
+statistici
+rezistență
+agilitate
+forță
+putere magică
+paladin sfânt
+mesaj
+pinteni
+
+
+imaculat
+cruciat
+Temnița
+arcanit
+
+murloci
+a descuia
+voi toți
+probabil
+precondiție
+cerință
+nv
+îmbrățișare
+îmbrățișări
+alintat
+frate e
+alchimist
+portaluri
+transmutare
+santinelă
+glob
+pala
+min
+jucând solo
+a spamat
+vrăjitori
+jucători sociali
+
+mar
+joi
+
+prostii
+neclintit
+relogat
+paladini
+joc de rol
+forță
+despicare armură
 ]==])

@@ -1975,7 +1975,7 @@ pansrad skyscreamer
 pansrad Snörikt grip
 pansrad titanium skyddsglasögon
 
-
+rustningssmed
 armar
 armar bakom tillbaka
 armar krigare
@@ -3531,7 +3531,7 @@ bg förstärkningar - ondeath proc aura
 
 partiskhet
 cykel
-
+bud
 bidding guld
 stor
 stor baby
@@ -3661,7 +3661,7 @@ födelsedag
 födelsedag tårta
 Födelsedagsfest
 birthing låga
-
+bästa utrustning
 bis utrustning
 hora
 
@@ -5741,7 +5741,7 @@ brutal smäll
 brutusk bågskott
 brutusk kedja blixt
 brutusk åkalla aura
-
+förresten
 bubbla
 bubbla och abscess åkalla - mästare
 bubbla stråle
@@ -6479,7 +6479,7 @@ kan inte stopp skrattar
 kan inte typ snabb
 kan inte arbeta
 kan2
-
+Kanada
 avbryt 85149
 avbryt aktivering
 avbryt agatha
@@ -8372,7 +8372,7 @@ kommunikation är nyckel
 nattvard
 communique - åkalla en annan mål
 gemenskap
-
+dator
 compact skörd skördeman
 compact skörd skördeman sats
 komprimerad
@@ -18913,7 +18913,7 @@ gizlock's docka håna
 gizlock's docka håna effekt
 bra jobbat
 gjalerbron fånge själ relay
-
+lycka till
 
 glacial väska
 glacial explosion
@@ -19822,7 +19822,7 @@ växa från det
 växa upp
 grudging respekt
 
-
+måste dra
 vakt
 väktare druid
 väktare av forntida kungar
@@ -20146,7 +20146,7 @@ hej gubbar
 hej där
 hej y'all
 hej2
-
+ha kul
 hej
 hej vän
 
@@ -20336,7 +20336,7 @@ ylande fjord
 
 
 enorm
-
+va
 
 människa
 människa skräp
@@ -20767,14 +20767,14 @@ jag fin med att
 jag inte trött
 jag speechless
 
-
+enligt min ödmjuka åsikt
 Omogen
 Omedelbart
 invandring
 
 odödlig
 immun
-
+enligt mig
 
 impending seger
 kejserlig vizier
@@ -21133,7 +21133,7 @@ sparkade
 sparkade från grupp
 sparkade från gille
 sparkade från raid
-
+unge
 kidney skott
 kids dessa dagar
 döda
@@ -21356,8 +21356,8 @@ nivå gräns
 nivå upp
 leveling en yrke
 strävande
-
-
+söker grupp
+söker medlemmar
 bibliotek
 bibliotek bok
 
@@ -21436,9 +21436,9 @@ levande rent fri
 Vardagsrum
 levande under en sten
 ödla
+hahaha
 
-
-
+haha
 last
 laddar
 Laddar in
@@ -21753,7 +21753,7 @@ meddelande
 meddelande received
 stökig
 messy spring
-
+träffade
 
 meta ändrad
 Meta-val
@@ -21861,7 +21861,7 @@ modern närma
 mogu runa
 mogu'shan valv
 molten kärna
-
+mamma
 ögonblick
 En tyst minut
 ögonblick av år
@@ -22136,7 +22136,7 @@ Nästa ämne
 nästa vecka
 Nästa helg
 
-
+ska inte ljuga
 trevlig
 trevlig chatt
 Trevlig gemenskap
@@ -22229,10 +22229,10 @@ nod capped
 nod inkommande
 buller
 bullrig
-
+ingen
 facklitteratur
 ideell
-
+nybörjare
 
 
 nudlar
@@ -22393,7 +22393,7 @@ offside
 ofta
 ofta2
 og spelare
-
+åh
 Åh kom igen
 Åh nej då
 oh man
@@ -22634,7 +22634,7 @@ overwhelmed känsla
 overwhelming kraft
 
 uggla
-
+egen
 own din misstag
 ägd
 flock av wolves
@@ -22872,13 +22872,13 @@ plus femton nyckel
 plus tio nyckel
 plus tjugo nyckel
 plus två nyckel
-
+snälla
 PM:a mig
 ficka välj
 dikt
+grymt
 
-
-
+grymt
 poäng
 poäng av nej återvända
 gift
@@ -23140,7 +23140,7 @@ snabbt2
 tyst
 sluta spel
 sluta spel för nu
-
+ganska
 quite hård
 
 kanin
@@ -23189,7 +23189,7 @@ Samlas på mig
 
 rallying rop
 bagge usage hög
-
+sprang
 slumpmässig slagfält
 slumpmässig fråga
 räckvidd
@@ -23206,7 +23206,7 @@ sällsynt riddjur
 
 råtta
 rated slagfält
-
+hellre
 rather inte
 
 förhållande
@@ -23227,7 +23227,7 @@ läs taktik
 läs dem
 läs2
 läs3
-
+läsning
 
 redo
 redo kolla
@@ -23244,7 +23244,7 @@ verkligen2
 verkligen3
 rike
 rike rang
-
+anledning
 Rimlig
 pånyttfödelse
 
@@ -23253,7 +23253,7 @@ rebuilding gille
 
 ta emot
 ta emot2
-
+mottagen
 
 Nyligen
 
@@ -23313,8 +23313,8 @@ releasing ande
 
 Pålitlig
 
-
-
+logga in igen
+loggar in igen
 
 
 komma ihåg
@@ -23348,7 +23348,7 @@ repairs här
 rapportera
 melden
 rapport papper
-
+rapporterad
 repositioning boss
 rykte
 
@@ -23359,7 +23359,7 @@ rerolled till
 återuppliva
 Res mig
 återuppliva mig snälla
-
+forskning
 
 reserv fläck
 återställ
@@ -23377,14 +23377,14 @@ Nollställ
 beslutsamhet conflict
 
 
-
+respecca
 
 respekt
 
-
+ansvarig
 
 vila
-
+starta om
 
 
 
@@ -23412,7 +23412,7 @@ returned till spel
 hämnd
 
 revered med
-
+recension
 reviewing att torka
 
 
@@ -23452,7 +23452,7 @@ Riskabelt
 flod
 
 rl kallar
-
+just nu
 rng
 rng välsignad mig
 rng hates mig
@@ -23506,7 +23506,7 @@ Skräp
 rubin
 
 
-
+regel
 regler är regler
 rumor har det
 springa
@@ -23545,8 +23545,8 @@ springer
 
 rushing jade vind
 rushing till max nivå
-
-
+Ryssland
+rysk
 rusty idag
 s nivå
 
@@ -23568,7 +23568,7 @@ safety i numbers
 sa
 
 lön
-
+rea
 
 salt
 salt spelare
@@ -23600,7 +23600,7 @@ safir
 
 
 Tillfredsställande
-
+lördag
 vild försvar
 vild vrål
 rädda
@@ -23704,7 +23704,7 @@ se du snart
 se du imorgon
 se2
 frö
-
+ser
 seeing stor bild
 Verkar som
 sedd
@@ -23719,7 +23719,7 @@ själv-conscious
 sälja
 sälj pris
 sälj2
-
+säljer
 selling på auktion
 selling springer
 
@@ -23735,15 +23735,15 @@ skickar
 sending det
 sending vibbar
 
-
+äldre
 känslig
 sensitive ämne
 skickad
 skickad till skugga rike
 Uppföljare
-
+serie
 allvarlig
-
+seriöst
 orm sting
 
 server
@@ -23758,14 +23758,14 @@ servers ner
 portion ser ut
 ställ in
 ställ in bonus
-
+inställning
 uppställning
 sju
 
 
 
 seventy fem procent
-
+flera
 
 
 sha av ilska
@@ -23790,7 +23790,7 @@ skuggaform
 skuggaraseri
 shadowmoon dal
 skuggasteg
-
+skall
 Ska vi
 
 shaman
@@ -23798,7 +23798,7 @@ shaman klass
 skam
 skammindre
 
-
+dela
 share detta
 haj
 
@@ -23858,8 +23858,8 @@ rop
 visa
 visa upp på tid
 visa2
-
-
+visade
+visar
 
 shrine av sju stjärnor
 shrine av två moons
@@ -23881,7 +23881,7 @@ belägring av orgrimmar
 
 
 
-
+skylt
 sign upp
 sign upp för raid
 signal
@@ -23908,11 +23908,11 @@ sim resultat
 sim dig själv
 
 
+liknande
 
 
 
-
-
+enkel
 
 sedan
 sedan Klassiskt
@@ -23931,7 +23931,7 @@ syster3
 sitta
 sätt dig
 
-
+sitter
 sitting ut
 
 Situps
@@ -24014,7 +24014,7 @@ smart
 smart röv
 smart2
 krossa
-
+suck
 
 
 rök
@@ -24079,7 +24079,7 @@ mjuk räknare
 sol stråle
 sol energi
 Solsystemet
-
+såld
 Slutsålt
 soldat
 solid
@@ -24140,7 +24140,7 @@ source snälla
 söder
 söder sida
 
-
+rymd
 
 spam chatt
 
@@ -24174,7 +24174,7 @@ besvärjelse hast
 besvärjelse kraft
 besvärjelse spegling
 besvärjelser
-
+spendera
 
 spindel
 Avslöja hemligheten
@@ -24238,7 +24238,7 @@ stå på markör
 stå på runa
 stå på x
 
-
+står
 
 stjärna
 stjärna märke
@@ -24374,7 +24374,7 @@ ström
 
 strömning
 streaming tjänst
-
+gata
 styrka
 styrka i numbers
 
@@ -24409,10 +24409,10 @@ bedövad
 dum
 dum fucker
 dum2
-
+stil
 
 sub tid
-
+ämne
 subjectively bättre
 suboptimal val
 prenumeration
@@ -24425,8 +24425,8 @@ Ersättare spelare
 subtlety skurk
 
 lyckas
-
-
+framgångsrik
+sådan
 such som
 Sånt är livet
 suger
@@ -24458,16 +24458,16 @@ sommar skola
 åkallande spelare
 åkallande sten
 sol
-
+söndag
 klyv rustning
 sunk kostnad
 solig
 
 
-
+läget
 super lätt
 
-
+överlägsen
 Snabbköp
 
 supply och demand
@@ -24530,7 +24530,7 @@ svärd och sköld
 system
 
 vapenrock
-
+bord
 
 
 skräddare
@@ -24585,7 +24585,7 @@ prata det ut
 prata skit
 prata till varje annan
 
-
+pratar
 talking skit
 
 talks skit
@@ -24634,7 +24634,7 @@ taunting nu
 skatt
 taxi
 
-
+ärligt talat
 te
 lär ut
 lärare
@@ -24659,7 +24659,7 @@ berätta
 berätta mig
 berätta mig om det
 berätta2
-
+berättar
 
 temperatur
 temperature tappar
@@ -24873,7 +24873,7 @@ sämst är över
 deras
 
 dem
-
+sig själva
 sedan
 sedan2
 theoretically bättre
@@ -24893,7 +24893,7 @@ där ska vara
 där ya gå
 där du gå
 där2
-
+därför
 dessa
 Avhandling
 de
@@ -25028,7 +25028,7 @@ kastar spel
 
 åskastorm
 
-
+således
 
 tied spela in
 nivå bit
@@ -25068,7 +25068,7 @@ trött som helvete
 trött2
 
 titan runsten
-
+titel
 tuttar
 Kort sagt
 
@@ -25149,7 +25149,7 @@ för många
 för mycket
 för mycket hot
 för mjuk för detta spel
-
+tog
 Det var på tiden
 
 tand
@@ -25236,7 +25236,7 @@ skräp mobb
 skräp spelare
 skräp prata
 skräp nivå
-
+resa
 travel form
 skatt
 
@@ -25269,7 +25269,7 @@ trollande meme
 sant
 sant och falskt
 sant2
-
+verkligen
 Trumfkort
 tillit
 Lita på mig
@@ -25304,7 +25304,7 @@ vänd det upp
 vänd vänster
 vänd höger
 vänd boss
-
+vände
 vänder ner graphics
 Vändpunkt
 
@@ -25416,7 +25416,7 @@ unironically hemsk
 united vi stå
 
 unleashed raseri
-
+om inte
 
 
 Otur
@@ -25433,7 +25433,7 @@ Orimlig
 instabil lidande
 instabil anslutning
 Ostoppbar
-
+tills
 Tills nästa gång
 
 upp
@@ -25487,7 +25487,7 @@ användarnamn
 using nedkylning
 using trolldryck
 using pre gryta
-
+vanligtvis
 utgarde behåll
 yttra misslyckande
 yttra idiot
@@ -25607,9 +25607,9 @@ vill
 vill mat
 vill2
 vill3
+ville
 
-
-
+vill ha
 krig
 krig och fred
 
@@ -25764,7 +25764,7 @@ vapen2
 vapen kall
 vapen fri
 vapen het
-
+ha på sig
 Slitage
 väder
 
@@ -25776,7 +25776,7 @@ vecka2
 
 weekly boss
 weekly uppdrag
-
+veckor
 vikt
 
 konstig
@@ -26001,7 +26001,7 @@ helnågra meme
 
 
 hora
-
+vars
 varför
 varför är jag fortfarande awake
 varför är du här
@@ -26014,7 +26014,7 @@ varför inte försök
 varför på jord
 varför2
 bred
-
+fru
 
 
 Vilt djur
@@ -26046,7 +26046,7 @@ vin
 vinge det
 
 vinnare
-
+vinnande
 vinner
 vinter
 vintergrepp
@@ -26081,7 +26081,7 @@ med du
 med du alla väg
 med2
 med3
-
+inom
 utan
 Vittnen
 trollkarl
@@ -26090,7 +26090,7 @@ vaknade upp tidig
 vaknade upp sen
 varg
 kvinna
-
+vann
 ska inte
 ska inte hända igen
 underbar
@@ -26148,32 +26148,32 @@ skulle ha
 skulle inte
 skulle du gilla
 skulle du sinne
-
+skulle inte vilja
 sår
 
 wow pollett
-
+bra spelat
 Slå in en present
 wrap din huvud omkring det
 Avrundar
 vrede
 
-
+förstörd
 
 skriva
 
-
-
+skrivande
+skriven
 fel
 fel position
 fel översättning
 fel2
-
+skrev
 wrote fel sak
-
+köper
 vad i helvete
-
-
+säljer
+byter
 wyvern
 wyvern sting
 x marks mål
@@ -26187,7 +26187,7 @@ x marks mål
 
 
 
-
+japp
 
 år
 år2
@@ -26205,7 +26205,7 @@ ja3
 igår
 ännu
 
-
+tjena
 yo gubbar
 
 
@@ -26358,7 +26358,7 @@ din begravning
 din post
 din savior är här
 youre för snäll
-
+din egen
 dig själv
 
 
@@ -26397,23 +26397,23 @@ vi är
 är inte
 kan inte
 ska inte
+herrn
 
 
-
-
-
+nä
+japp
 kallar
 
 
 
-
-
-
-
+ska
+vill
+ge mig
+vet inte
 lite
+typ
 
-
-
+längre
 varjekropp
 
 
@@ -26428,11 +26428,11 @@ någratunn
 
 dam
 
-
+av
 använt
 någonsin
 bort
-
+mycket
 offentlig
 kvinnor
 fall
@@ -26446,38 +26446,38 @@ kurs
 minst
 betyder
 nyheter
-
+kapabel
 andra
 
 faktum
 enkel
-
-
-
+annars
+sak
+lite
 förflutna
 på grund av
-
+framtid
 huruvida
-
-
+ytterligare
+stor
 konst
 tillgänglig
 före detta
-
-
+ungar
+lista
 nuvarande
 hört
 studera
 själv
 studenter
-
+ord
 bräda
 kostnad
 verkar
-
-
-
-
+problem
+poäng
+resultat
+termin
 datum
 sajt
 inkludera
@@ -26490,7 +26490,7 @@ par
 hända
 
 privat
-
+problemen
 rättigheter
 mening
 utsikt
@@ -26504,7 +26504,7 @@ blev
 böcker
 tillhandahålla
 frågor
-
+förhållande
 källa
 värde
 officiell
@@ -26512,9 +26512,9 @@ takt
 modell
 bild
 grupper
-
+på
 olika
-
+ledde
 lägre
 kvalitet
 inblandad
@@ -26532,13 +26532,13 @@ ras
 verka
 helt enkelt
 
-
+började
 figur
-
+dem
 delar
 regler
 framgång
-
+mot
 sätt
 skapad
 följde
@@ -26546,80 +26546,80 @@ professionell
 släppt
 
 boll
-
-
+kort
+fall
 anteckning
 procent
-
+nyligen
 rakt
 besöka
 tillåtet
 
 tillväxt
 inkluderat
-
+svar
 specifik
 
 begränsad
 krävs
 spenderat
 
-
-
+tittar
+tillägg
 skillnad
 planer
-
+tryck
 
 kvinnlig
 individuell
 ledande
-
+mil
 särskild
 
-
+avsnitt
 
 överallt
 turné
 bortom
 förhållanden
 krafter
-
+nummer
 betydande
 favorit
 nivåer
 chef
 foto
 postade
-
+säkerhet
 låter
-
+lag
 meddelade
-
+frågar
 samling
 fortsatte
 kostar
 designad
 förväntad
-
+händer
 inkluderar
-
+särskilt
 passa
 generellt
-
-
+mål
+måste
 intresserad
-
+domare
 linjer
 
 namngiven
 
 produkt
-
+vanlig
 enhet
 arbetare
 funktioner
 växande
-
+bild
 majoritet
 menade
 öppning
@@ -26645,17 +26645,17 @@ bilder
 aktiviteter
 tävling
 direkt
-
+storslagen
 ökad
 tur
-
+namn
 resurser
-
-
-
-
-
-
+förmodad
+fångad
+direkt
+körning
+större
+största
 maskin
 märka
 planering
@@ -26663,25 +26663,25 @@ visad
 grundläggande
 bilar
 effekter
-
-
-
+helt
+mycket hög
+håller
 manlig
 verklighet
-
+plats
 karaktärer
 massor
 priser
 syfte
 visar
-
+använder
 kommentarer
 betydelse
-
+uppdrag
 aktivitet
 
 påstår
-
+tillstånd
 värme
 högsta
 belägen
@@ -26689,9 +26689,9 @@ erbjöd
 lägger
 sekunder
 stjärnor
-
+går
 utbyte
-
+fynd
 placerad
 skydd
 nådde
@@ -26783,7 +26783,7 @@ samtal
 slutar
 befintlig
 
-
+betalar
 höja
 ansvar
 
@@ -26884,7 +26884,7 @@ sparad
 testar
 värden
 
-
+ja
 
 utvecklande
 
@@ -26897,7 +26897,7 @@ lyssnar
 
 inspelad
 relativt
-
+delning
 engagerad
 självförtroende
 träffar
@@ -26949,7 +26949,7 @@ närhelst
 kris
 levererad
 uppskattad
-
+mindre
 stunder
 motsatt
 
@@ -27032,9 +27032,9 @@ recensioner
 scener
 söker
 
-
+dricks
 tränad
-
+gäng
 
 röra
 normalt
@@ -27323,7 +27323,7 @@ lida
 spår
 
 
-
+stat
 stater
 nationell
 förenad
@@ -27343,8 +27343,8 @@ avdelning
 militär
 län
 industri
-
-
+problem flera
+företag
 högre
 
 samhälle
@@ -27360,14 +27360,14 @@ ledning
 egendom
 ekonomisk
 artikel
-
+teknik
 webbplats
-
+råd
 finansiell
 
 karriär
 publicerad
-
+system
 skolor
 distrikt
 
@@ -27389,12 +27389,12 @@ behandling
 västerländsk
 kampanj
 beskriven
-
+jobb
 studier
 byggnation
 inkomst
 uttalande
-
+centrum
 utvecklad
 sekreterare
 berättelser
@@ -27420,14 +27420,14 @@ associerad
 lagar
 partier
 växt
+avtal
 
-
-
+priser
 byrå
 
 kust
 drog
-
+chef
 
 massa
 officerare
@@ -27438,7 +27438,7 @@ ansökan
 intervju
 mord
 nordlig
-
+tidigare än
 religiös
 art
 tal
@@ -27504,7 +27504,7 @@ formulär
 utfärdad
 
 kärn
-
+portal
 närvaro
 medborgare
 elektrisk
@@ -27701,10 +27701,10 @@ klinisk
 klubbar
 
 
-
+låt oss
 
 plast
-
+halv
 lagrad
 konvention
 dokumentet
@@ -27900,7 +27900,7 @@ lägsta
 minnesmärke
 minoritet
 
-
+mönster
 presenter
 räls
 läsare
@@ -28206,7 +28206,7 @@ utgifter
 
 
 geni
-
+mycket
 vägledning
 
 avsikt
@@ -28236,7 +28236,7 @@ temperaturer
 
 annonser
 uppenbar
-
+pang
 
 märken
 århundraden
@@ -28818,7 +28818,7 @@ ljög
 lyssnade
 hanar
 
-
+mätare
 spik
 förhandlingar
 nonsens
@@ -29089,7 +29089,7 @@ olyckor
 påverkar
 årligen
 be om ursäkt
-
+uppskattad
 närmade sig
 anländer
 köpare
@@ -29256,7 +29256,7 @@ bestämmelse
 släpper
 
 reviderad
-
+stav
 
 stirrar
 statistisk
@@ -29308,7 +29308,7 @@ helikopter
 
 infekterad
 
-
+mindre värd
 liberaler
 obligatorisk
 
@@ -29566,7 +29566,7 @@ säljer
 dömd till
 tjänare
 skalle
-
+plats
 staty
 kapitulation
 
@@ -29634,7 +29634,7 @@ partiklar
 
 
 permanent
-
+husdjur
 fickor
 förutsäga
 presenterande
@@ -30150,7 +30150,7 @@ dyna
 präster
 
 
-
+drar
 kvalificerande
 resonemang
 reportrar
@@ -30308,7 +30308,7 @@ förbjuden
 
 
 kvartalsvis
-
+recept
 vägrande
 rehabilitering
 motståndskraftig
@@ -30537,14 +30537,14 @@ eftersträvande
 pussel
 återuppbyggnad
 
-
+uppenbarelse
 lärd
 hajar
 
 kjol
 socialt
 
-
+spik
 röra om
 
 väsentligt
@@ -30910,7 +30910,7 @@ smeknamn
 observatör
 till havs
 valfri
-
+pappa
 parkerad
 klistra in
 pionjär
@@ -33915,6 +33915,7 @@ trummis
 
 
 
+förmåner
 
 
 
@@ -34126,4 +34127,1603 @@ trummis
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tillgänglig
+
+
+
+
+
+bläddra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+brinnande
+
+
+
+knasig
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+material
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vibbar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+yrken
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+spikar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+riddjur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+inte
+inte
+inte
+inte
+är inte
+jag har
+jag har
+jag ska
+jag skulle
+du är
+det är
+var inte
+var inte
+han är
+han är
+hon är
+hon är
+det finns
+det finns
+de är
+de är
+vad är
+vad är
+har inte
+har inte
+är inte de
+är inte de
+kunde inte
+skulle inte
+vi har
+du kommer
+du kommer
+du har
+här är
+här är
+vem är
+vem är
+har inte han
+har inte han
+de kommer
+de har
+vi ska
+är inte alls
+är inte alls
+du
+din
+tack
+tack
+tack så mycket
+folk
+förmodligen
+förmodligen
+söker
+söker jobb
+nivå
+inbjudan
+yrken
+yrke
+
+ändå
+såklart
+grattis
+välkommen tillbaka
+förlåt
+förlåt
+okej
+okej
+på väg
+slumpgrupp
+viska mig
+binds vid utrustning
+binds vid upplockning
+kontobunden
+helningar
+förtrollning
+ja
+ja
+ja
+vi ses
+hur mår du
+och du
+raidsökare
+åkallanden
+hantverkare
+nedkylning
+stulen loot
+underbjuda
+dyr
+raida
+raidare
+gruppbildning
+bytt lager
+låsdyrkning
+låsbox
+låsboxar
+högar
+buffar
+nerfad
+oj
+lurad
+gnällig
+casualspelare
+hårklyveri
+schema
+elixir
+torium
+
+armskydd
+förtrollningar
+levla
+levla
+magiker
+
+uthållighet
+smidighet
+styrka
+besvärjelsekraft
+holy paladin
+meddelande
+sporrar
+kanadensisk
+
+orörd
+korsfarare
+Fängelset
+arkanit
+
+
+dyrka lås
+ni alla
+antagligen
+förkunskapskrav
+krav
+lvl
+gos
+kramar
+gosad
+brorsan är
+alkis
+portaler
+transmutering
+vaktpost
+klot
+pala
+min
+solar
+spammade
+häxmästare
+sociala spelare
+
+tis
+tors
+helvetisk
+skitsnack
+ståndaktig
+loggade in igen
+palas
+rollspel
+kraft
+klyva rustning
 ]==])

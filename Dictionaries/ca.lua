@@ -561,7 +561,7 @@ afegir
 affixes aquest setmana
 aflicció bruixot
 permetre's
-
+absent
 afk comprovar
 afk recol·lectant
 
@@ -1019,7 +1019,7 @@ alysrazor cosmètic ou xplosion
 alysrazor energia ple
 alysrazor córrer bucle
 alysrazor iniciar encanteri
-
+sóc
 am jo mort
 amakkar's kidney tret
 amakkar's butxaca poció
@@ -1975,7 +1975,7 @@ blindat skyscreamer
 blindat snowy gryphon
 blindat titanium ulleres
 
-
+armer
 armes
 armes darrere esquena
 armes guerrer
@@ -2176,7 +2176,7 @@ aspecte fase encanteri
 aspectes
 
 asfíxia
-
+cul
 ass pallasso
 agressor tret d'arc
 agressor periòdic tret d'arc
@@ -3661,7 +3661,7 @@ aniversari
 aniversari pastís
 aniversari grup
 birthing flama
-
+millor equip
 bis equip
 malparida
 queixa
@@ -3837,7 +3837,7 @@ blackrock disfressa
 blackrock orc disfressa
 ferrer
 ferrer enclusa
-
+forja
 blacksmithing plantilla
 blackstorm camals
 blackstrike braçals
@@ -5311,7 +5311,7 @@ braser de ballant flames
 braser fum
 Brasil
 
-
+ara torno
 brb dos minuts
 bretxa armadura
 bretxa porta
@@ -5741,7 +5741,7 @@ brutal cop
 brutusk tret d'arc
 brutusk cadena llamp
 brutusk invocar aura
-
+per cert
 bombolla
 bombolla i abscess invocar - mestre
 bombolla raig
@@ -10527,7 +10527,7 @@ danyat capbussar casc
 danyat amenaça còpia
 danyat tonk
 damaging tunnel avorrir os passiu
-
+maleït
 damn ho
 dampen mal
 dampen mal cosmètic
@@ -15161,7 +15161,7 @@ tot2
 cadaon
 evict ànima
 evicted ànima
-
+prova
 evidence marcador
 evidence marcador invisible
 malvat
@@ -15555,7 +15555,7 @@ ulls de el tro rei
 ulls de crepuscle
 ulls veure tu
 eyesore blàster
-
+fàcil
 ez aplaudir
 ez-thro dinamita
 ez-thro dinamita contraproduent
@@ -18232,14 +18232,14 @@ frustratingly dur
 frustració
 fregir
 frying pan cop
-
+collons
 fuck apagat
 fuck que
 fuck aquest
 fuck tu
 fotut
 fucked amunt
-
+puto
 fucking escombraries
 fucking infern
 fucking idiota
@@ -18567,7 +18567,7 @@ manyoples de unbound devoció
 va donar
 gavis greyshield crèdit
 
-
+gai
 gazban aigua forma
 mirada
 mirada de occu'thar
@@ -18913,7 +18913,7 @@ gizlock's maniquí provocar
 gizlock's maniquí provocar efecte
 
 gjalerbron presoner ànima relay
-
+sort
 
 glacial bossa
 glacial explosió
@@ -19822,7 +19822,7 @@ créixer de ho
 créixer amunt
 grudging respecte
 
-
+me n'he d'anar
 guàrdia
 guardià druida
 guardià de antic reis
@@ -19867,7 +19867,7 @@ nois
 nois nosaltres poder fer aquest
 gimnàs
 gimnàstica
-
+enhorabona
 
 
 hàbitat
@@ -20110,7 +20110,7 @@ per tant
 
 seu
 herba
-
+herboristeria
 
 herbes
 ramat
@@ -20146,7 +20146,7 @@ ei nois
 ei allà
 ei y'all
 ei2
-
+diverteix-te
 Hola
 hola amic
 
@@ -20742,7 +20742,7 @@ idea
 identify el problema
 
 idiota
-
+no ho sé
 si
 si tu preguntar em
 si tu insist
@@ -20761,20 +20761,20 @@ ill fer ho demà
 il·legal
 il·lògic
 
-
+sóc
 im morint
 im bé amb que
 im no cansat
 im sense paraules
 
-
+en la meva humil opinió
 immadur
 immediatament
 immigració
 
 immortal
 immune
-
+per mi
 
 impending victòria
 imperial vizier
@@ -20923,7 +20923,7 @@ invites anant fora
 invocació
 factura
 invocar xuen
-
+a la vida real
 irl amic
 irl problema
 irl coses
@@ -21033,7 +21033,7 @@ gelosia
 
 imbècil
 jerk apagat
-
+joieria
 joier
 joier en línia
 
@@ -21356,8 +21356,8 @@ nivell límit
 nivell amunt
 leveling a professió
 levitar
-
-
+busco grup
+busco membres
 biblioteca
 library llibre
 
@@ -21436,9 +21436,9 @@ vivent rent lliure
 vivent habitació
 vivent sota a roca
 llangardaix
+haha
 
-
-
+hahaha
 carregar
 carregant
 carregant en
@@ -21467,7 +21467,7 @@ lògic
 inici de sessió
 
 registres
-
+jaja
 
 
 
@@ -22136,7 +22136,7 @@ següent tema
 següent setmana
 següent cap de setmana
 
-
+no mentiré
 Genial
 agradable chat
 agradable comunitat
@@ -22232,12 +22232,12 @@ sorollós
 cap
 no-ficció
 sense ànim de lucre
-
+novell
 
 
 fideus
 migdia
-
+nop
 
 normal
 normal masmorra
@@ -22340,7 +22340,7 @@ ara o mai
 ara que tu mention ho
 ara2
 enlloc
-
+de res
 
 
 nuclear energia
@@ -22350,7 +22350,7 @@ número
 número crunching
 número un
 número dos
-
+és igual
 objecció
 objectiu
 objectiu achieved
@@ -22425,7 +22425,7 @@ vell2
 oliva
 
 
-
+mare meva
 
 a
 a a diferent nivell
@@ -22867,18 +22867,18 @@ pleased a trobar tu
 abundància
 plenty de temps
 trama torçar
-
+si us plau
 més quinze clau
 més deu clau
 més vint clau
 més dos clau
-
+sisplau
 pm em
 butxaca triar
 poema
+brutal
 
-
-
+brutal
 punt
 punt de no tornar
 verí
@@ -23011,7 +23011,7 @@ prioritat
 prioritat objectiu
 presó
 premi
-
+professional del joc
 pro jugador
 
 probablement
@@ -23313,8 +23313,8 @@ releasing esperit
 rellevant
 fiable
 alleujat
-
-
+reconnectar
+reconnectant
 reticent
 refer
 recordar
@@ -23377,7 +23377,7 @@ resolució
 resolució el conflict
 reaparició
 
-
+reespecialitzar
 
 respecte
 respondre
@@ -23452,7 +23452,7 @@ arriscat
 riu
 
 rl crida
-
+ara mateix
 
 rng beneït em
 rng hates em
@@ -23790,7 +23790,7 @@ ombraforma
 ombrafúria
 shadowmoon vall
 ombrapas
-
+farà
 shall nosaltres
 superficial
 xaman
@@ -23822,7 +23822,7 @@ escut2
 brillant
 nau
 camisa
-
+merda
 shit passa
 merdós
 xoc
@@ -23881,7 +23881,7 @@ sospir
 turisme
 
 
-
+senyal
 sign amunt
 sign amunt per incursió
 senyal
@@ -24014,7 +24014,7 @@ intel·ligent
 intel·ligent ass
 intel·ligent2
 esclafar
-
+quin pal
 somriure
 colpejar
 fum
@@ -24464,7 +24464,7 @@ sunk cost
 assolellat
 alba
 posta de sol
-
+què tal
 super fàcil
 superb
 superior
@@ -24634,7 +24634,7 @@ taverna
 impost
 taxi
 
-
+sincerament
 te
 ensenyar
 professor
@@ -25337,7 +25337,7 @@ dos peça bonus
 dos secs
 dos thirds
 dos-handed
-
+gràcies
 tipus
 tipus en chat
 tifó
@@ -25764,7 +25764,7 @@ arma2
 armes fred
 armes lliure
 armes calent
-
+portar
 wear i tear
 temps
 casament
@@ -26091,7 +26091,7 @@ woke amunt tard
 llop
 dona
 va guanyar
-
+no farà
 won't passar de nou
 meravellós
 fusta
@@ -26148,11 +26148,11 @@ faria tenir
 faria no
 faria tu agradar
 faria tu ment
-
+no voldria
 ferida
 wow
 wow testimoni
-
+ben jugat
 wrap a regal
 wrap teu cap al voltant ho
 wrapping amunt
@@ -26170,10 +26170,10 @@ incorrecte traducció
 incorrecte2
 va escriure
 wrote el incorrecte cosa
-
-
-
-
+compro
+què collons
+venc
+canvio
 
 wyvern picada
 x marks el objectiu
@@ -26187,7 +26187,7 @@ x marks el objectiu
 
 
 
-
+sí sí
 
 any
 any2
@@ -26205,7 +26205,7 @@ sí3
 ahir
 encara
 
-
+ei
 yo nois
 
 ioga
@@ -26388,29 +26388,29 @@ zoned fora
 
 
 no
-
+no
 soc
 és
-
+això és
 ets
-
-
+som
+no és
 no puc
-
+no farà
 senyor
 noi
 
-
-
+que no
+sip
 crida
 rosa
 obtingut
 
-
+vaig a
 vull
-
-
-
+dona'm
+ni idea
+una mica
 una mica
 
 més
@@ -26430,9 +26430,9 @@ dama
 
 apagat
 usat
-
-
-
+mai
+lluny
+molt
 públic
 dones
 cas
@@ -26443,38 +26443,38 @@ servei
 utilitzant
 
 curs
-
+menys
 vol dir
 notícies
-
+capaç
 altres
 
-
-
-
+fet
+sol
+més
 assumpte
 mica
 passat
 degut
 futur
-
-
+si
+més enllà
 
 
 disponible
-
-
-
+antic
+nens
+llista
 actual
-
+sentit
 estudiar
-
+un mateix
 estudiants
 paraules
 tauler
 
-
-
+sembla
+problema
 punts
 resultats
 terme
@@ -26487,12 +26487,12 @@ ha passat
 
 seguretat
 parella
-
+passar
 en línia
 privat
 problemes
 drets
-
+sentit comú
 vista
 disseny
 suposo
@@ -26507,23 +26507,23 @@ preguntes
 relació
 font
 valor
-
+oficial
 taxa
 
 imatge
 grups
-
-
+sobre
+diversos
 va dirigir
 inferior
 qualitat
 implicat
-
-
+llengua
+senyor
 relacionat
 termes
 nascut
-
+decidit
 considerat
 actualment
 esdeveniments
@@ -26534,21 +26534,21 @@ simplement
 súper
 va començar
 figura
-
+aquells
 
 regles
 èxit
-
+cap a
 maneres
 creat
 seguit
 
-
+llançat
 risc
 pilota
-
+targeta
 casos
-
+nota
 per cent
 
 recte
@@ -26557,7 +26557,7 @@ permès
 
 creixement
 inclòs
-
+resposta
 específic
 estàndard
 limitat
@@ -26567,30 +26567,30 @@ gastat
 mirant
 addició
 diferència
-
+plànols
 pressió
 
 femení
 
-
+líder
 milles
 
 regió
 secció
 mena
 arreu
-
+gira
 més enllà de
 condicions
 
 nombres
-
+significatiu
 preferit
 nivells
 gerent
 foto
 publicat
-
+seguretat
 sona
 equips
 anunciat
@@ -26599,10 +26599,10 @@ col·lecció
 va continuar
 costa
 dissenyat
-
+esperat
 passa
 inclou
-
+especialment
 encaixar
 generalment
 objectius
@@ -26611,50 +26611,50 @@ interessat
 jutge
 línies
 
-
-
+anomenat
+més a més
 producte
-
+normal
 unitat
 treballadors
 funcions
 creixent
-
+imatge
 majoria
 volia dir
 obertura
 opinió
 físic
-
-
+arribar
+el més gran
 raons
 cap de setmana
 em pregunto
 comparat
 esforç
-
+acabat
 
 imaginar
-
+impacte
 manca
-
+últim
 múltiples
-
-
+més gran
+passat
 fotos
 activitats
 competició
 directe
-
+gran
 augmentat
 sort
 noms
 recursos
-
-
+suposat
+atrapat
 directament
 conduint
-
+més gran que
 el més gran
 màquina
 notar
@@ -26663,23 +26663,23 @@ mostrat
 bàsic
 cotxes
 efectes
-
-
+completament
+molt
 aguantant
 masculí
 realitat
-
+lloc
 personatges
-
+molts
 preus
 propòsit
 mostrant
 utilitza
-
+comentaris
 significat
-
+missió
 activitat
-
+aplicació
 afirma
 condició
 calor
@@ -26687,11 +26687,11 @@ més alt
 situat
 ofert
 posant
-
+segons
 estrelles
 caminant
 intercanvi
-
+descoberta
 col·locat
 protecció
 arribat
@@ -26752,7 +26752,7 @@ de fet
 pel·lícules
 prevenir
 eliminat
-
+fins
 
 vídeos
 clients
@@ -26760,7 +26760,7 @@ influència
 produir
 
 
-
+fons
 
 completat
 
@@ -26884,7 +26884,7 @@ desat
 provant
 valors
 ha caminat
-
+sí
 
 desenvolupant
 armes de foc
@@ -26987,7 +26987,7 @@ entreteniment
 camps
 béns
 penjar
-
+informació
 principalment
 màxim
 oferint
@@ -27239,7 +27239,7 @@ independentment
 representa
 rescat
 resultant
-
+pressa
 subministraments
 provat
 truc
@@ -27323,7 +27323,7 @@ patir
 
 sender
 
-
+estat
 estats
 nacional
 unit
@@ -27333,7 +27333,7 @@ internacional
 desenvolupament
 serveis
 mitjans
-
+no
 polític
 educació
 col·legi
@@ -27345,12 +27345,12 @@ comtat
 indústria
 qüestions
 empreses
-
-
+més alt
+política
 societat
 afegit
 mèdic
-
+factura
 producció
 països
 
@@ -27361,12 +27361,12 @@ propietat
 econòmic
 
 tecnologia
-
-
+lloc web
+consell
 financer
 unió
 carrera
-
+publicat
 sistemes
 escoles
 districte
@@ -27374,14 +27374,14 @@ ministre
 productes
 cultura
 segle
-
+xarxa
 proporcionat
 vendes
 
 associació
 
 comitè
-
+conferència
 població
 ràdio
 estació
@@ -27414,7 +27414,7 @@ matrimoni
 pacients
 establert
 programes
-
+registres
 informes
 associat
 lleis
@@ -27422,10 +27422,10 @@ partits
 planta
 acord
 nació
-
+taxes
 agència
 cel·la
-
+costa
 droga
 executiu
 sala
@@ -27434,10 +27434,10 @@ oficials
 operacions
 
 produït
-
+sol·licitud
 entrevista
-
-
+assassinat
+del nord
 previ
 religiós
 espècie
@@ -27504,7 +27504,7 @@ formularis
 emès
 medicina
 
-
+portal
 presència
 ciutadans
 elèctric
@@ -27701,7 +27701,7 @@ clínic
 
 
 titulat
-
+anem
 préstecs
 plàstic
 
@@ -28026,7 +28026,7 @@ vàlid
 agricultura
 presumpte
 bandes
-
+comerç
 poli
 riera
 emocions
@@ -28236,7 +28236,7 @@ uniforme
 de fusta
 anuncis
 aparent
-
+pam
 ossos
 marques
 segles
@@ -28590,7 +28590,7 @@ diaris
 exterior
 oxigen
 
-
+impulsat
 promeses
 
 racisme
@@ -29308,7 +29308,7 @@ helicòpter
 
 infectat
 
-
+menor
 
 obligatori
 fabricat
@@ -29488,7 +29488,7 @@ llimona
 
 pulmó
 a joc
-
+poderós
 monetari
 novel·les
 nutrició
@@ -29712,7 +29712,7 @@ obligació
 òptic
 
 mesquí
-
+portals ja
 conservat
 
 perspectives
@@ -30885,7 +30885,7 @@ exòtic
 
 
 
-
+font
 genocidi
 ullada
 
@@ -32237,7 +32237,7 @@ vena
 vellut
 
 espectador
-
+acollidor
 balenes
 zombis
 comptable
@@ -33109,6 +33109,7 @@ colesterol
 
 
 
+costura
 
 
 
@@ -33914,6 +33915,7 @@ colesterol
 
 
 
+avantatges
 
 
 
@@ -34126,4 +34128,1602 @@ colesterol
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+disponible
+
+
+
+
+
+navegar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ardent
+
+
+
+ximple
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+materials
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+bon rotllo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+oficis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+punxes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+muntures
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+no
+no
+no fa
+no fa
+no és
+he
+he
+faré
+m'agradaria
+ets
+això és
+no era
+no era
+ell és
+ell és
+ella és
+ella és
+hi ha
+hi ha
+són
+són
+què és
+què és
+no he
+no he
+no són
+no són
+no podia
+no faria
+hem
+faràs
+faràs
+has
+aquí està
+aquí està
+qui és
+qui és
+no ha
+no ha
+faran
+han
+farem
+no és pas
+no és pas
+tu
+teu
+gràcies
+gràcies
+moltes gràcies
+gent
+probablement
+probablement
+busco
+busco feina
+nivell
+invitació
+oficis
+ofici
+
+però
+és clar
+felicitats
+benvingut de nou
+perdó
+perdó
+d'acord
+d'acord
+vaig de camí
+grup aleatori
+xiuxiueja'm
+es lliga en equipar
+es lliga en recollir
+lligat al compte
+curacions
+encanteri
+sí
+sí
+sí
+ens veiem
+com va
+i tu
+cercador de bandes
+invocacions
+artesà
+temps de recàrrega
+botí robat
+abaixar preus
+car
+bandes
+incursor
+formar grup
+canviat de capa
+forçar panys
+cofret
+cofrets
+piles
+millores
+afeblit
+uau
+enganyat
+ploraner
+jugadors ocasionals
+ser primmirat
+esquema
+
+tori
+mitril
+braçal
+encanteris
+pujar de nivell
+pujar de nivell
+mags
+estadístiques
+aguant
+agilitat
+força
+poder màgic
+paladí sagrat
+missatge
+esperons
+canadenc
+elitisme
+immaculat
+croat
+Masmorra
+arcanita
+
+
+forçar pany
+vosaltres
+segurament
+requisit previ
+requisit
+nv
+abraçada
+abraçades
+abraçat
+el bro és
+alqui
+
+transmutació
+sentinella
+orbe
+pala
+min
+en solitari
+spamejat
+bruixots
+jugadors socials
+MP
+dt
+dj
+
+bajanades
+ferm
+reconnectat
+paladins
+rol
+empenta
+esberlar armadura
 ]==])

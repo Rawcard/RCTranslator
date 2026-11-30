@@ -313,7 +313,7 @@ acorn ihagis
 
 acquiring target
 acrid bagyo
-
+tapat
 across transborea kumpleto
 kilos
 kilos ngayon
@@ -1113,10 +1113,10 @@ bala
 bala kariton rockets
 amnennar's poot
 amnesya
-
+kabilang
 maibigin
 maibigin rooster
-
+halaga
 
 amplifier
 palakasin pinsala
@@ -1435,7 +1435,7 @@ apparatus ng khaz'goroth
 
 apparently sila sabihin
 mga multo
-
+lumitaw
 
 appearance - horde mangkukulam
 appearance - horde malapitan
@@ -2616,7 +2616,7 @@ naghihiganti galit
 naghihiganti galit
 naghihiganti espiritu
 naghihiganti poot
-
+karaniwan
 avert pinsala
 
 aviana's kalooban
@@ -5143,7 +5143,7 @@ boss anino portal kalagayan
 boss bulong sa tapik listahan
 boss2
 boss3
-
+mga boss
 
 pareho
 pareho at
@@ -5169,7 +5169,7 @@ ilalim linya
 Pinakamababang antas
 bottomless bag
 bottomless hukay
-
+binili
 bought ang account
 malaking bato
 malaking bato pagsalakay
@@ -5227,7 +5227,7 @@ Boksing
 lalaki
 lalaki2
 nobyo
-
+mga lalaki
 
 bracelet ng jade at coins
 panangga sa braso
@@ -5682,7 +5682,7 @@ broomstick pagbabago
 kapatid na lalaki
 kapatid na lalaki2
 kapatid na lalaki3
-
+dinala
 kayumanggi
 kayumanggi dragon pagong
 kayumanggi elekk
@@ -5741,7 +5741,7 @@ halimaw bagsak
 brutusk putok ng pana
 brutusk kadena kidlat
 brutusk tawagin aura
-
+siya nga pala
 bula
 bula at abscess tawagin - amo
 bula sinag
@@ -5851,7 +5851,7 @@ gusali bilis
 gusali bilis epekto
 gusali bilis pumutok
 mga build
-
+itinayo
 bulging bag ng charms
 bulging ng basagulero purse
 bull dagsa
@@ -6078,7 +6078,7 @@ ilibing ang hatchet
 
 bus tigil
 palumpong
-
+negosyo
 
 
 abala
@@ -6112,10 +6112,10 @@ bilhin
 bilhin damit
 bilhin presyo
 bilhin2
-
+bumibili
 buying isang takbo
 
-
+bilhin agad
 buzzard kagat
 buzzer sapilitang paggawa
 lagari
@@ -6874,7 +6874,7 @@ talon
 talon ng ebon petals
 talon ng petals
 talon ng roses
-
+pera
 cash agos
 
 bariles ng matanda dalaran pula
@@ -7098,7 +7098,7 @@ centrifuge ubod pasibo
 centrifuge ubod biswal
 centrifuge kalasag
 ceramic libing urn
-
+tiyak
 tiyak na
 certificate ng ownership
 certified basura
@@ -7220,7 +7220,7 @@ ng kampeon tigre opal
 ng kampeon pula oniks
 kampeonbarko
 championship palakasan
-
+pagkakataon
 chance sa ibalik kalusugan sa tama
 chance sa ibalik mana sa spellcast
 palitan
@@ -7526,7 +7526,7 @@ manok tumalon
 manok lokasyon ping
 manok lambat
 manok iba
-
+hepe
 
 chieftain's totem kalagayan
 chieftan's tawag
@@ -7538,7 +7538,7 @@ bata ng tortolla
 bata2
 Parang bata
 batagusto wonder
-
+mga bata
 children ng deathwing
 children ng ang libingan
 children's kostyum aura
@@ -8714,7 +8714,7 @@ nilalaman drought
 
 konteksto
 kontinente
-
+magpatuloy
 contributing wala
 kontrol
 kontrol akil'darah
@@ -9379,7 +9379,7 @@ ginawa masama ng gladiator koreo helmet
 ginawa masama ng gladiator redoubt
 ginawa masama ng gladiator sutla talukbong
 ginawa masama ng gladiator sutla balabal
-
+paggawa
 crafting kagamitan
 
 tuso
@@ -10467,7 +10467,7 @@ cyrukh apoy kit
 d antas
 d'uuurps pampaganda
 da voodoo shuffle
-
+tatay
 dadanga's basbas
 
 daedalian pakpak
@@ -11350,7 +11350,7 @@ defile uther's libingan
 defiled lupa
 defiling aura
 
-
+tiyak na tiyak
 definitely huli laro
 definitely gumagana
 deflecting hangin
@@ -11840,7 +11840,7 @@ mapanira pananggalang powerup
 
 detalye
 
-
+detalye
 detained kultista kredito
 detaunt pagsubok
 tuklasin
@@ -13259,7 +13259,7 @@ piitan tumakas
 piitan tagahanap
 piitan2
 dungeoneering gabay
-
+mga dungeon
 dunk maibigin rooster
 
 durak pumutok
@@ -13267,7 +13267,7 @@ durak kalasag channel
 durak kalasag baguhin entablado2
 durak kalasag biswal
 durak baguhin
-
+habang
 
 
 
@@ -13493,7 +13493,7 @@ lupahampas
 
 easier sinabi kaysa tapos
 easier sinabi kaysa tapos parirala
-
+madali
 silangan
 silangan frostwolf warmaster
 silangan gilid
@@ -13602,7 +13602,7 @@ eclipse biswal
 
 
 
-
+ekonomiya
 
 
 eden paglago
@@ -13618,7 +13618,7 @@ eerie hamog
 eerie bungo
 eerie smolderthorn idolo
 epekto
-
+epektibo
 effective koponan
 
 kahusayan
@@ -13661,7 +13661,7 @@ walo
 
 
 
-
+alinman
 either o
 ilabas
 ilabas lahat pasahero
@@ -13695,7 +13695,7 @@ elder Interaksyon
 elder shu benda biswal
 elderberry pie
 elecrticity aura
-
+halalan
 elektrik pagsabog
 elektrik salakay
 elektrik paglabas
@@ -14797,7 +14797,7 @@ mahiwaga primal brilyante
 mahiwaga anino brilyante
 mahiwaga skyfire brilyante
 mahiwaga skyflare brilyante
-
+mag-enjoy
 
 enjoying isang malamig isa
 
@@ -14878,7 +14878,7 @@ entering aura
 entering larangan
 
 
-
+buong
 
 entrails baguhin
 pasukan
@@ -14901,7 +14901,7 @@ bumabalot hangin
 envenomed punyal ihagis
 envenomed aninohakbang
 envenomed putok
-
+kapaligiran
 
 envoker's kalasag
 Inggit
@@ -14928,7 +14928,7 @@ isuot puntable marmot
 isuot ang sampu paa poste
 isuot sandata
 isuot2
-
+kagamitan
 
 eranikus ang nakakadena invisiibility
 eric's salakay
@@ -14982,7 +14982,7 @@ pagbabantay ang prinsipe
 pagbabantay zen'kiki
 eskhandar's galit
 eskhandar's kalaykay
-
+lalo na
 
 espresso alikabok
 
@@ -15094,7 +15094,7 @@ ettin's bibig
 etymidian labasan manika
 etymidian mananakay kaligtasan
 
-
+Europa
 lumikas mawala
 lumikas random aksyon
 lumikas reaches dragonblight
@@ -15126,7 +15126,7 @@ kaganapan simulan
 kaganapan success
 kaganapan timer palakas
 
-
+sa huli
 kailanman narinig ng nag-iisip
 kailanman-nasusunog sulo
 evergrove druid baguhin uwak
@@ -15205,14 +15205,14 @@ Pagsusulit
 Pagsusulit paghahanda
 examine jade estatwa
 
-
+halimbawa
 exarch's kulam
 exceeded aking expectations
 exceeded ang hype
 
 Napakagaling na trabaho
 excelsior umupo
-
+maliban
 exception sa ang rule
 pambihira kalusugan
 pambihira mana
@@ -15464,7 +15464,7 @@ patayin apoy
 patayin apoy pagtatangka
 patayin liyab
 
-
+dagdag
 extra aksyon pindutan takpan orasyon
 extra pinsala panghina
 extra malaki helmet kislap
@@ -15555,7 +15555,7 @@ mga mata ng ang kulog hari
 mga mata ng takipsilim
 mga mata tingnan ikaw
 eyesore blaster
-
+madali
 ez palakpak
 ez-thro dinamita
 ez-thro dinamita sumabog
@@ -16156,7 +16156,7 @@ felsteel stabilizer
 
 felstrom muling pagkabuhay
 felsworn gas maskara
-
+naramdaman
 
 
 
@@ -16474,12 +16474,12 @@ laman walang laman jar
 laman prasko
 laman bariles
 laman marmot butas
-
+pelikula
 
 
 filthling pasibo
 
-
+huling
 Final answer
 Final boss
 
@@ -17201,7 +17201,7 @@ prasko ng ang hangin
 prasko ng titanic lakas
 prasko ng winter's kagat
 prasko pataas
-
+mga prasko
 
 flat pinsala pagbawas
 flat umikot kalagayan
@@ -17474,7 +17474,7 @@ sundan kami
 sundan iyong gut
 sundan2
 
-
+sumusunod
 following na
 
 sundansa pamamagitan
@@ -17788,7 +17788,7 @@ frail kaluluwa
 
 frak's pandapog
 kuwadro
-
+Pransya
 
 
 frantic lundag
@@ -17876,7 +17876,7 @@ pagyeyelo tubig
 pagyeyelo hangin
 nagyeyelo hangin
 freezya pagsabog
-
+Pranses
 frenetic dagsa
 baliw pagsalakay
 baliw uhaw sa dugo
@@ -17923,7 +17923,7 @@ freya manika berde
 freya manika dilaw
 freya tawagin kaban
 freya's pananggalang
-
+Biyernes
 friday's braso ng batas
 
 kaibigan
@@ -17938,7 +17938,7 @@ palakaibigan guild
 palakaibigan horde spectators
 palakaibigan npc depensibo orasyon
 palakaibigan nukes
-
+mga kaibigan
 
 
 
@@ -18445,7 +18445,7 @@ laro plan
 laro pandama
 laro palakasan
 laro oras baraha
-
+mga laro
 paglalaro chair
 paglalaro keyboard
 paglalaro daga
@@ -18633,8 +18633,8 @@ genuinely masaya
 
 Heograpiya
 geosynchronous mundo spinner
-
-
+Aleman
+Alemanya
 kunin
 kunin isang hawak
 kunin isang hogtied razormane
@@ -18680,7 +18680,7 @@ kunin balon malapit na
 kunin kasama ang beses
 kunin wrecked
 kunin iyong ulo labas
-
+nakakakuha
 pagkuha
 pagkuha paligid kasama ang shado-pan
 Umuunlad na
@@ -18855,7 +18855,7 @@ sinturon ng ang bukang-liwayway
 babae
 babae2
 babaekaibigan
-
+mga babae
 giselda baguhin dnd
 
 ibigay
@@ -18913,7 +18913,7 @@ gizlock's manika panunukso
 gizlock's manika panunukso epekto
 magandang trabaho
 gjalerbron bilanggo kaluluwa relay
-
+goodluck
 
 glasyal bag
 glasyal pagsabog
@@ -18972,7 +18972,7 @@ kumikislap lason
 kumikislap sparks
 tumpok ng makina likido
 tumpok ng sticky goo
-
+pandaigdig
 global palamig
 global siya
 global thermal sapper salakay
@@ -19690,7 +19690,7 @@ ginto
 ginto pagkakataon
 
 
-
+wala na
 mabuti
 magandang hapon
 mabuti at masama
@@ -19745,7 +19745,7 @@ nakuha ikaw
 kailangan lumundag
 kailangan takbo
 kailangan trabaho bukas
-
+gobyerno
 
 
 agawin
@@ -20084,7 +20084,7 @@ mabigat
 
 
 heirloom kagamitan
-
+ginanap
 impiyerno
 apoy ng impyerno peninsula
 kamusta
@@ -20102,7 +20102,7 @@ tulong kami
 tulong ikaw mismo sa pagkain
 tulong2
 tulong3
-
+tumulong
 Matulungin gaya ng dati
 
 
@@ -20110,9 +20110,9 @@ Matulungin gaya ng dati
 
 kanya
 halaman
-
+pangangalap ng halamang gamot
 Herbolaryo
-
+mga halamang gamot
 
 dito
 dito sa tulong
@@ -20146,7 +20146,7 @@ uy mga tsong
 uy doon
 uy y'all
 uy
-
+enjoy
 hi
 hi kaibigan
 
@@ -20175,14 +20175,14 @@ Hiking
 
 
 siya
-
+kanyang sarili
 
 
 
 kanya
 kanya hers
 kanya anak
-
+kasaysayan
 tama
 tama capped
 tama chance
@@ -20329,14 +20329,14 @@ kumusta tuso
 paano2
 paano3
 
-
+gayunpaman
 alulong ng lagim
 howling pagsabog
 
 
 
 napakalaki
-
+ha
 
 tao
 tao basura
@@ -20767,14 +20767,14 @@ ako ayos kasama na
 ako hindi pagod
 ako speechless
 
-
+sa aking hamak na opinyon
 Immature
 Kaagad
 
 
 
 
-
+sa tingin ko
 
 impending tagumpay
 imperyal vizier
@@ -20844,7 +20844,7 @@ incomparably mas mabuti
 dagdagan
 
 
-
+malaya
 
 Indigo
 Sa loob
@@ -20884,7 +20884,7 @@ instance i-reset
 instant
 instant gawin
 Instant classic
-
+sa halip na
 
 talino
 
@@ -20954,7 +20954,7 @@ ay ito tunay
 ay ito kanan
 ay ito timed
 ay ito iyong pangunahing
-
+isla
 pulo ng pananakop
 pulo ng higante
 pulo ng kulog
@@ -21019,7 +21019,7 @@ nito isang tie
 nito isang upgrade
 nito hindi isang upgrade
 nito hindi rocket Agham
-
+mismo
 
 
 gago
@@ -21033,7 +21033,7 @@ Naiinggit
 
 kupal
 kupal sarado
-
+paggawa ng alahas
 
 
 
@@ -21109,11 +21109,11 @@ itago ako posted
 Magpatuloy sa pagsubok
 itago iyong ulo
 itago iyong ulo pataas
-
+patuloy
 
 bariles durugin
 
-
+itinago
 kept kanila cool
 susi
 susi antas
@@ -21133,7 +21133,7 @@ sinipa
 sinipa mula grupo
 sinipa mula guild
 sinipa mula raid
-
+bata
 kidney putok
 kids these araw
 patayin
@@ -21189,8 +21189,8 @@ Kilala ko itong laban
 alam2
 nalalaman
 kaalaman
-
-
+kilala
+alam
 korea bansa
 
 
@@ -21356,8 +21356,8 @@ antas limitasyon
 antas pataas
 leveling isang propesyon
 
-
-
+naghahanap ng grupo
+naghahanap ng kasama
 aklatan
 aklatan aklat
 
@@ -21392,7 +21392,7 @@ gusto comparing
 gusto para example
 Gaya ng sabi ko
 
-
+malamang na
 
 
 
@@ -21413,7 +21413,7 @@ makinig sa ang estratehiya
 Makinig kayo
 listening sa musika
 
-
+literal
 
 maliit
 maliit puta
@@ -21426,9 +21426,9 @@ mabuhay musika
 mabuhay kasama ito
 mabuhay2
 mabuhay3
-
+nanirahan
 lived pataas sa ang hype
-
+mga buhay
 buhay
 buhay bomba
 buhay sa isang fantasy
@@ -21438,13 +21438,13 @@ buhay ilalim isang bato
 
 hahahaha
 
-
+hahahaha
 
 naglo-load
 Naglo-load
 naglo-load screen
 
-
+lokal
 
 local pagkain
 lokasyon
@@ -21491,7 +21491,7 @@ tingnan sa ang maliwanag gilid
 Mag-ingat
 tingnan ang iba daan
 tingnan2
-
+tumingin
 tumitingin
 tumitingin para isang guild
 Naghahanap ng grupo
@@ -21539,7 +21539,7 @@ pag-ibig ito
 pag-ibig na
 Gustong-gusto ko ang laro na ito
 pag-ibig2
-
+minahal
 kaibig-ibig
 
 loving ito
@@ -21595,7 +21595,7 @@ mahika kaligtasan
 Kamangha-mangha
 koreo
 koreo ako
-
+hulugan ng sulat
 pangunahing
 pangunahing account
 pangunahing pagtatalo
@@ -21656,12 +21656,12 @@ marginally mas mabuti
 marka
 marka ng ang mabangis
 marked para kamatayan
-
+palengke
 market presyo
 marking target
 marksmanship mangangaso
 
-
+kasal
 
 
 maskara
@@ -21678,7 +21678,7 @@ amo ng ghouls
 
 kahusayan
 kahusayan stat
-
+laban
 pre
 
 mathematically mas mabuti
@@ -21731,12 +21731,12 @@ Meeting stone
 
 
 
-
+okay lang
 
 malapitan
 malapitan dps
 miyembro
-
+mga miyembro
 
 mend alaga
 mental pagkasira
@@ -21753,7 +21753,7 @@ mensahe
 mensahe tinanggap
 
 messy takbo
-
+nakilala
 
 meta binago
 Meta pick
@@ -21827,7 +21827,7 @@ napalampas
 napalampas pagkakataon
 napalampas ito laro
 
-
+nawawala
 missing ang gubat para ang trees
 misyon accomplished
 misyon briefing
@@ -21854,14 +21854,14 @@ Mobile ayusin
 
 
 
-
+moderno
 modern lapitan
 
 
 mogu rune
 
 molten ubod
-
+nanay
 sandali
 Sandaling katahimikan
 sandali ng ang taon
@@ -21877,7 +21877,7 @@ monghe klase
 unggoy
 
 buwan
-
+mga buwan
 
 Mood
 buwan
@@ -21932,9 +21932,9 @@ gumalaw nakaraan ito
 gumalaw sa posisyon
 gumalaw sa ang marka
 gumalaw2
+lumipat
 
-
-
+kilusan
 
 pelikula
 gumagalaw
@@ -21984,7 +21984,7 @@ aking pleasure
 aking puntos ay
 aking sides
 aking sides saktan
-
+aking sarili
 misteryo
 misteryo libro
 misteryo solved
@@ -22021,11 +22021,11 @@ malapit
 malapit ang boss
 malapit2
 Malapit lang
-
+halos
 nearly nakalimutan
 nearly spat aking inumin
-
-
+kailangan
+leeg
 kuwintas
 
 necrotic salot
@@ -22136,7 +22136,7 @@ Susunod na topic
 susunod linggo
 Sa susunod na weekend
 
-
+di ako magsisinungaling
 maganda
 maganda chat
 Magandang komunidad
@@ -22229,15 +22229,15 @@ node capped
 node parating
 
 
+wala
 
 
-
-
+baguhan
 
 
 
 Tanghali
-
+hindi
 
 
 normal piitan
@@ -22384,13 +22384,13 @@ sarado-kamay
 
 alok
 
-
-
+opisina
+opisyal
 officer chat
 officer drama
 offline para isang habang
 
-
+madalas
 
 og manlalaro
 
@@ -22537,7 +22537,7 @@ buksan mundo
 buksan mundo pvp
 buksan iyong mga mata
 buksan2
-
+binuksan
 pambungad isang portal
 
 operation kumpleto
@@ -22567,7 +22567,7 @@ Ayusin
 
 Orihinal
 iba pa
-
+kung hindi
 
 
 Aray
@@ -22615,7 +22615,7 @@ Move on na
 sa ibabaw aking patay katawan
 sa ibabaw ang tuktok
 Doon
-
+sa kabuuan
 sa ibabawgawin
 sa ibabawhalika
 sa ibabawpaggaling
@@ -22634,15 +22634,15 @@ overwhelmed pakiramdam
 overwhelming lakas
 
 kuwago
-
+sariling
 own iyong pagkakamali
 binugbog
 pangkat ng wolves
 packet pagkawala
 padding troso
 
-
-
+pahina
+binayaran
 paid serbisyo
 sakit
 sakit suppression
@@ -22665,7 +22665,7 @@ paralisis
 
 Paumanhin
 
-
+parke
 
 
 loro
@@ -22703,7 +22703,7 @@ May bunga ang pasensya
 patrol
 patrol dito
 
-
+padron
 
 pawn iskor
 bayaran
@@ -22745,13 +22745,13 @@ perpekto
 Tamang-tama
 perfectly malalaro
 
-
-
-
+pagganap
+marahil
+panahon
 
 
 perpetual kasanayan problema
-
+tao
 Personal best
 personal palamig
 personal samsam
@@ -22814,10 +22814,10 @@ lumayas ka
 
 lugar
 
-
+mga lugar
 salot linta
 salot hampas
-
+plano
 
 plan nabigo
 eroplano
@@ -22872,13 +22872,13 @@ plus labinlima susi
 plus sampu susi
 plus dalawampu susi
 plus dalawa susi
-
+pakiusap naman
 I-PM mo ako
 bulsa piliin
 
+astig
 
-
-
+astig
 puntos
 puntos ng hindi balik
 lason
@@ -22887,11 +22887,11 @@ Nalason
 pulis
 Magalang
 political grupo
-
+pulitika
 
 poly
 
-
+mahirap
 pumutok uhaw sa dugo
 pumutok cds
 pumutok palamig
@@ -22903,7 +22903,7 @@ pumutok quiz
 pumutok
 popping sa hilahin
 
-
+sikat
 populasyon ay patay
 populasyon ay mataas
 populasyon ay mababa
@@ -22917,7 +22917,7 @@ portals ay pataas
 
 
 posisyon
-
+positibo
 posible
 
 poste
@@ -22943,7 +22943,7 @@ kapangyarihan tusok
 kapangyarihan hampas
 kapangyarihan pumunta labas
 kapangyarihan2
-
+makapangyarihan
 kapangyarihanputok
 
 practically mas mabuti
@@ -22971,24 +22971,24 @@ gusto hindi sa
 
 
 paghahanda
-
+maghanda
 prepare para kahit ano
 prepare para ang pinakamasama
 
 
 presensya ng isip
+kasalukuyan
 
-
-
+pangulo
 pindutin
 Press F
 pindutin ang bentahe
 pindutin ang pindutan
 pretend ikaw didnt tingnan na
-
+medyo maganda
 pretty masama
 pretty mabuti
-
+nakaraan
 biktima
 presyo
 pagmamalaki
@@ -23014,18 +23014,18 @@ bilangguan
 
 pro manlalaro
 
-
+malamang
 
 problema
 
 proceed kasama caution
-
+proseso
 
 Palahuli
 
 Produktibong session
 propesyon
-
+propesor
 pag-unlad
 pag-unlad hindi perfection
 pag-usad
@@ -23033,7 +23033,7 @@ pag-usad patayin
 pag-usad raiding
 pag-usad takbo
 pag-usad koponan
-
+proyekto
 pangako
 
 
@@ -23135,12 +23135,12 @@ mabilis explanation
 mabilis tanong
 Mabilis na session
 mabilis nag-iisip
-
+mabilis
 
 tahimik
 tumigil ang laro
 tumigil ang laro para ngayon
-
+lubos
 quite mahirap
 
 
@@ -23189,7 +23189,7 @@ Magtipon kayo sa akin
 
 rallying sigaw
 lalaking tupa usage mataas
-
+tumakbo
 random larangan
 random tanong
 saklaw
@@ -23206,7 +23206,7 @@ rare sasakyan
 
 daga
 rated larangan
-
+sa halip
 rather hindi
 
 ratio
@@ -23227,7 +23227,7 @@ basahin ang taktika
 basahin sila
 basahin2
 basahin3
-
+pagbabasa
 
 handa
 handa suriin
@@ -23244,7 +23244,7 @@ totoo
 seryoso
 kaharian
 kaharian ranggo
-
+dahilan
 Makatuwiran
 muling pagsilang
 
@@ -23313,8 +23313,8 @@ releasing espiritu
 Kaugnay
 Maaasahan
 
-
-
+mag-relog
+nagre-relog
 
 
 alalahanin
@@ -23359,7 +23359,7 @@ rerolled sa
 pagbuhay
 Buhayin mo ako
 pagbuhay ako pakiusap
-
+pananaliksik
 
 reserba lugar
 i-reset
@@ -23381,10 +23381,10 @@ muling magsilang
 
 paggalang
 
-
+responsable
 
 magpahinga
-
+i-restart
 
 restawran
 
@@ -23412,7 +23412,7 @@ Bumabalik na player
 
 
 revered kasama
-
+pagsusuri
 reviewing na punasan
 
 
@@ -23423,7 +23423,7 @@ revive alaga
 rez ako
 rezzing sa utos
 kanin
-
+mayaman
 
 
 
@@ -23452,7 +23452,7 @@ Delikado
 ilog
 
 rl tawag
-
+ngayon na
 rng
 rng pinagpala ako
 rng hates ako
@@ -23506,7 +23506,7 @@ round
 rubi
 
 
-
+patakaran
 patakaran ay patakaran
 rumor mayroon ito
 takbo
@@ -23545,8 +23545,8 @@ tumatakbo
 
 rushing jade hangin
 rushing sa max antas
-
-
+Rusya
+Ruso
 rusty ngayon
 s antas
 
@@ -23568,8 +23568,8 @@ safety sa numbers
 sinabi
 
 
-
-
+benta
+asin
 maalat
 maalat manlalaro
 maalat kuskusin
@@ -23600,7 +23600,7 @@ sapiro
 
 
 Nakakabusog sa pakiramdam
-
+Sabado
 mabangis depensa
 mabangis atungal
 iligtas
@@ -23719,7 +23719,7 @@ sarili-conscious
 ibenta
 ibenta presyo
 ibenta2
-
+nagbebenta
 selling sa subasta
 selling tumatakbo
 
@@ -23735,13 +23735,13 @@ nagpapadala
 nagpapadala ito
 nagpapadala vibes
 
-
+nakatatanda
 
 sensitive paksa
 ipinadala
 ipinadala sa ang anino kaharian
 Sequel
-
+serye
 seryoso
 seryoso
 ahas kagat
@@ -23765,7 +23765,7 @@ pito
 
 
 seventy lima porsyento
-
+ilang
 sige
 
 sha ng galit
@@ -23790,7 +23790,7 @@ aninoanyo
 aninogalit
 shadowmoon lambak
 aninohakbang
-
+dapat
 Tara na ba
 
 shaman
@@ -23798,7 +23798,7 @@ shaman klase
 
 
 
-
+ibahagi
 share ito
 pating
 
@@ -23832,7 +23832,7 @@ gulatalon
 sapatos
 sholazar palanggana
 
-
+tindahan
 
 
 maikli
@@ -23858,8 +23858,8 @@ sigaw
 ipakita
 ipakita pataas sa oras
 ipakita2
-
-
+ipinakita
+ipinapakita
 
 shrine ng pito bituin
 shrine ng dalawa moons
@@ -23881,7 +23881,7 @@ pagsalakay ng orgrimmar
 
 
 
-
+palatandaan
 sign pataas
 sign pataas para raid
 senyales
@@ -23908,7 +23908,7 @@ sim resulta
 sim ikaw mismo
 
 
-
+katulad
 
 
 
@@ -23931,15 +23931,15 @@ kapatid na babae3
 umupo
 umupo ka
 
-
+nakaupo
 sitting labas
-
+sitwasyon
 Situps
 anim
 
 
 
-
+sukat
 size hindi bagay
 
 kalansay
@@ -23957,7 +23957,7 @@ Magaling
 kasanayan
 balat
 tagatalop
-
+pagbabalat
 
 laktawan
 laktawan lahat
@@ -24014,7 +24014,7 @@ matalino
 matalino pwet
 matalino2
 durugin
-
+hay naku
 
 
 usok
@@ -24079,7 +24079,7 @@ malambot kontra
 solar sinag
 solar enerhiya
 Solar system
-
+naibenta
 Ubos na
 sundalo
 matigas
@@ -24140,7 +24140,7 @@ source pakiusap
 timog
 timog gilid
 
-
+espasyo
 
 spam ang chat
 
@@ -24174,7 +24174,7 @@ orasyon pagmamadali
 orasyon kapangyarihan
 orasyon repleksyon
 orasyon
-
+gumastos
 
 gagamba
 Ibunyag ang sikreto
@@ -24238,7 +24238,7 @@ tumayo sa marka
 tumayo sa ang rune
 tumayo sa ang x
 
-
+nakatayo
 
 bituin
 bituin marka
@@ -24263,7 +24263,7 @@ stat
 stat prayoridad
 stat weights
 statistically mas mabuti
-
+katayuan
 manatili
 manatili likod
 manatili kalmado
@@ -24409,10 +24409,10 @@ natulala
 bobo
 tanga fucker
 bobo2
-
+estilo
 
 sub oras
-
+paksa
 subjectively mas mabuti
 suboptimal pagpili
 
@@ -24425,8 +24425,8 @@ Kapalit manlalaro
 subtlety magnanakaw
 
 
-
-
+matagumpay
+ganoong
 such bilang
 Ganyan talaga ang buhay
 pangit laro mo
@@ -24458,7 +24458,7 @@ pagtawag
 pagtawag manlalaro
 pagtawag bato
 araw
-
+Linggo
 biyakin baluti
 sunk halaga
 
@@ -24467,7 +24467,7 @@ sunk halaga
 musta
 super madali
 
-
+nakatataas
 Supermarket
 
 supply at demand
@@ -24530,11 +24530,11 @@ espada at kalasag
 sistema
 
 tabard
-
+mesa
 
 
 mananahi
-
+pananahi
 kunin
 kunin isang hike
 Magpahinga ka
@@ -24585,7 +24585,7 @@ usap ito labas
 usap putangina
 usap sa bawat isa iba
 
-
+nagsasalita
 talking tae
 
 talks tae
@@ -24631,7 +24631,7 @@ panunukso palitan
 taunting ngayon
 
 
-
+buwis
 
 
 para sabihin sa totoo
@@ -24659,7 +24659,7 @@ sabihin
 sabihin ako
 sabihin ako tungkol ito
 sabihin2
-
+sinasabi
 
 
 temperature paghulog
@@ -24873,7 +24873,7 @@ ang pinakamasama ay sa ibabaw
 kanila
 
 sila
-
+kanilang sarili
 tapos
 tapos2
 theoretically mas mabuti
@@ -24893,8 +24893,8 @@ doon kalooban maging
 doon ya pumunta
 doon ikaw pumunta
 doon2
-
-
+samakatuwid
+ang mga ito
 
 sila
 sila ay
@@ -24985,7 +24985,7 @@ ito daan
 ito linggo
 Ngayong weekend
 ito gagawin trabaho
-
+ang mga iyon
 those ay ang araw
 kahit
 isipan
@@ -25028,7 +25028,7 @@ kulogpagsisinungaling
 
 kulogbagyo
 
-
+kaya
 tiket
 tied ang itala
 antas piraso
@@ -25068,7 +25068,7 @@ pagod bilang impyerno
 pagod2
 
 titan runestone
-
+pamagat
 dede
 Sa madaling salita
 
@@ -25196,7 +25196,7 @@ torneo palakasan
 
 tore
 tore2
-
+bayan
 
 nakakalason
 nakakalason chat
@@ -25214,7 +25214,7 @@ Tradisyonal
 
 
 
-
+tren
 
 tagasanay
 Pagsasanay
@@ -25236,7 +25236,7 @@ kalat na mob
 basura ka
 basura usap
 basura antas
-
+paglalakbay
 travel anyo
 kayamanan
 
@@ -25269,7 +25269,7 @@ troll
 totoo
 totoo at mali
 totoo2
-
+tunay
 Panalong baraha
 tiwala
 Maniwala ka sa akin
@@ -25304,7 +25304,7 @@ ikot ito pataas
 ikot kaliwa
 ikot kanan
 ikot ang boss
-
+lumiko
 paikot pababa graphics
 Turning point
 
@@ -25346,7 +25346,7 @@ Typical
 
 tyrannical linggo
 u-lumingon
-
+hay
 pangit
 
 
@@ -25416,7 +25416,7 @@ unironically nakakadiri
 united kami tumayo
 
 unleashed galit
-
+maliban kung
 
 
 Malas
@@ -25433,7 +25433,7 @@ Walang katuwiran
 hindi matatag pagdurusa
 hindi matatag koneksyon
 Hindi mapigilan
-
+hanggang
 Hanggang sa muli
 
 pataas
@@ -25487,7 +25487,7 @@ walang silbi miyembro
 using palamig
 using inumin
 using pre palayok
-
+karaniwan na
 utgarde itago
 bigkasin kabiguan
 bigkasin tanga
@@ -25519,7 +25519,7 @@ tindero2
 
 
 
-
+bersyon
 napaka
 napaka rewarding
 napaka malapit na
@@ -25538,7 +25538,7 @@ vibe suriin
 
 tagumpay
 tagumpay dagsa
-
+bidyo
 video laro
 
 
@@ -25607,9 +25607,9 @@ gusto
 gusto pagkain
 gusto2
 gusto3
-
+gusto noon
 gustong-gusto
-
+gusto
 digmaan
 digmaan at kapayapaan
 
@@ -25764,7 +25764,7 @@ sandata2
 mga sandata malamig
 mga sandata libre
 mga sandata mainit
-
+isuot
 Pagkaluma
 panahon
 
@@ -25776,7 +25776,7 @@ linggo2
 
 weekly boss
 weekly misyon
-
+mga linggo
 timbang
 
 
@@ -26001,7 +26001,7 @@ buoilan meme
 
 
 
-
+kanino
 bakit
 bakit ay ako pa rin awake
 bakit ay ikaw dito
@@ -26081,7 +26081,7 @@ kasama ikaw
 kasama ikaw lahat ang daan
 kasama2
 kasama3
-
+sa loob ng
 walang
 Mga saksi
 salamangkero
@@ -26148,7 +26148,7 @@ gusto mayroon
 gusto hindi
 gusto ikaw gusto
 gusto ikaw isip
-
+hindi gagawin
 sugat
 
 wow token
@@ -26158,22 +26158,22 @@ wrap iyong ulo paligid ito
 Tinatapos na
 poot
 
-
+nawasak
 
 sumulat
 
-
-
+pagsulat
+nakasulat
 mali
 mali posisyon
 mali pagsasalin
 mali2
-
+sumulat
 wrote ang mali bagay
-
+bibili
 anong nangyari
-
-
+nagbebenta
+palit
 wyvern
 wyvern kagat
 x marks ang target
@@ -26187,7 +26187,7 @@ x marks ang target
 
 
 
-
+oo nga
 
 taon
 taon2
@@ -26205,7 +26205,7 @@ sige
 kahapon
 pa
 
-
+uy
 yo mga tsong
 
 
@@ -26358,7 +26358,7 @@ iyong libing
 iyong koreo
 iyong savior ay dito
 youre masyado mabait
-
+sa iyo
 ikaw mismo
 
 
@@ -26397,23 +26397,23 @@ kami ay
 hindi
 hindi kaya
 ayaw
+ginoo
 
 
-
-
-
+di na
+yup
 tawag
 
 
 
+gagawin
+gusto
+bigay mo
+ewan
+medyo
+parang
 
-
-
-
-
-
-
-
+na
 bawatkatawan
 
 
@@ -26428,55 +26428,55 @@ bawatkatawan
 
 ginang
 
-
+patay
 ginamit
 kailanman
-
-
+malayo
+marami
 pampubliko
 mga babae
 kaso
 kasama ang
 mga lalaki
-
+trabaho
 serbisyo
 gumagamit
-
+bawat
 kurso
 pinakakaunti
 ibig sabihin
 balita
-
-
+kaya
+iba pa
 panlipunan
-
-
-
-
-
+katotohanan
+walang asawa
+iba
+bagay
+kaunti
 nakaraan
 dahil sa
 kinabukasan
-
-
-
+kung
+higit pa
+pangunahin
 sining
 
 dating
 mga bata
-
+listahan
 kasalukuyan
 narinig
 mag-aral
 sarili
 mga estudyante
 mga salita
-
+lupon
 gastos
 parang
 isyu
-
-
+mga puntos
+mga resulta
 termino
 petsa
 
@@ -26492,17 +26492,17 @@ mangyari
 pribado
 mga problema
 karapatan
-
+pakiramdam
 tanawin
 disenyo
-
+hula
 interes
 mas matagal
 sulit
 mga lugar
-
+naging
 mga libro
-
+magbigay
 mga tanong
 relasyon
 pinagmulan
@@ -26512,15 +26512,15 @@ opisyal
 modelo
 larawan
 mga grupo
-
+sa
 iba't iba
 pinamunuan
 mas mababa
 kalidad
 kasangkot
 wika
-
-
+panginoon
+kaugnay
 mga tuntunin
 ipinanganak
 nagpasya
@@ -26530,17 +26530,17 @@ mga event
 banyaga
 lahi
 tila
+simple lang
 
-
-
+nagsimula
 pigura
-
+mga iyon
 mga bahagi
 mga patakaran
-
+tagumpay
 patungo
 mga paraan
-
+nilikha
 sinundan
 propesyonal
 inilabas
@@ -26548,36 +26548,36 @@ panganib
 bola
 
 mga kaso
-
+tala
 porsyento
-
+kamakailan
 diretso
 bisitahin
 pinapayagan
 mga fan
 paglago
-
-
-
+kasama
+tugon
+tiyak na
 pamantayan
 limitado
-
+kinakailangan
 ginastos
-
+sa pamamagitan ng
 nanonood
 dagdag
 pagkakaiba
 mga plano
 presyon
 teksto
-
+babae
 indibidwal
 nangunguna
 milya
 partikular
 rehiyon
 seksyon
-
+uri
 sa buong
 
 lampas
@@ -26604,7 +26604,7 @@ nangyayari
 kasama na
 lalo na
 magkasya
-
+sa pangkalahatan
 mga layunin
 kailangan ko
 interesado
@@ -26612,16 +26612,16 @@ hukom
 mga linya
 materyal
 pinangalanan
-
+dagdag pa
 produkto
 
-
+yunit
 mga manggagawa
 mga feature
 lumalaki
 imahe
 karamihan
-
+ibig sabihin
 pagbubukas
 opinyon
 pisikal
@@ -26634,8 +26634,8 @@ kumpara
 pagsisikap
 natapos
 
-
-
+isipin
+epekto
 kakulangan
 pinakabago
 maramihan
@@ -26650,11 +26650,11 @@ tumaas
 swerte
 mga pangalan
 mga resources
-
+dapat sana
 nahuli
 direktang
 nagmamaneho
-
+mas malaki
 pinakamalaking
 makina
 mapansin
@@ -26664,39 +26664,39 @@ ipinakita
 mga kotse
 mga epekto
 ganap
-
+lubhang
 hawak
-
+lalaki
 realidad
-
+lugar
 mga karakter
 napakarami
 mga presyo
-
+layunin
 ipinapakita
 gumagamit ng
 mga komento
 kahulugan
-
+misyon
 aktibidad
 
-
+mga pahayag
 kondisyon
 init
 pinakamataas
 matatagpuan
 inalok
 naglalagay
-
+segundo
 mga bituin
 naglalakad
-
+palitan
 paghahanap
 inilagay
 proteksyon
 naabot
 sumakay
-
+maharlika
 pinirmahan
 mga uri
 suot
@@ -26760,7 +26760,7 @@ impluwensya
 
 pagbaril
 
-
+likuran
 mga klase
 
 
@@ -26783,7 +26783,7 @@ usapan
 nagtatapos
 umiiral
 mga imahe
-
+nagbabayad
 
 responsibilidad
 bahagya
@@ -26884,7 +26884,7 @@ na-save
 
 mga halaga
 naglakad
-
+oo
 
 umuunlad
 mga baril
@@ -26902,7 +26902,7 @@ nagbabahagi
 tiwala sa sarili
 mga tama
 pagkakakilanlan
-
+humahantong
 sukatin
 
 mga may-ari
@@ -26949,7 +26949,7 @@ pinapahintulutan
 krisis
 naihatid
 tinantya
-
+maliit
 mga sandali
 kabila
 mga pahina
@@ -26987,7 +26987,7 @@ libangan
 mga bukid
 mga kalakal
 isabit
-
+impormasyon
 pangunahin
 
 nag-aalok
@@ -27159,7 +27159,7 @@ pagkabata
 paghahambing
 sumasaklaw
 detalyado
-
+bayad
 nasugatan
 
 musikal
@@ -27239,7 +27239,7 @@ anuman
 kumakatawan
 pagsagip
 nagresulta
-
+pagmamadali
 mga supply
 nasubok
 
@@ -27330,10 +27330,10 @@ nagkakaisa
 korte
 unibersidad
 internasyonal
-
+pag-unlad
 mga serbisyo
-
-
+midya
+hindi
 pampulitika
 edukasyon
 kolehiyo
@@ -27341,7 +27341,7 @@ programa
 departamento
 
 militar
-
+lalawigan
 industriya
 mga isyu
 mga kumpanya
@@ -27350,7 +27350,7 @@ patakaran
 lipunan
 idinagdag
 medikal
-
+bayarin
 produksyon
 mga bansa
 pederal
@@ -27365,7 +27365,7 @@ teknolohiya
 konseho
 pinansyal
 unyon
-
+karera
 inilathala
 mga sistema
 mga paaralan
@@ -27375,7 +27375,7 @@ mga produkto
 kultura
 siglo
 
-
+ibinigay
 benta
 
 samahan
@@ -27392,7 +27392,7 @@ inilarawan
 mga trabaho
 pag-aaral
 konstruksyon
-
+kita
 pahayag
 sentro
 binuo
@@ -27412,16 +27412,16 @@ pagsusuri
 komisyon
 kasal
 mga pasyente
-
+itinatag
 mga programa
 mga rekord
 mga ulat
-
+nauugnay
 mga batas
 mga partido
-
-
-
+halaman
+kasunduan
+bansa
 mga rate
 ahensya
 selula
@@ -27433,10 +27433,10 @@ masa
 mga opisyal
 mga operasyon
 
-
+ginawa
 aplikasyon
 panayam
-
+pagpatay
 hilagang
 nauna
 relihiyoso
@@ -27704,7 +27704,7 @@ may karapatan
 tara
 mga pautang
 plastik
-
+kalahati
 luma na
 kombensyon
 dokumento
@@ -27856,7 +27856,7 @@ taga-disenyo
 nakabihis
 
 
-
+nag-eenjoy
 pumapasok
 establisimyento
 
@@ -28008,7 +28008,7 @@ mga listahan
 pinananatili
 gilingan
 okasyon
-
+bilis
 pasahero
 pag-aari
 mga karera
@@ -28590,7 +28590,7 @@ mga pahayagan
 panlabas na bahagi
 
 pulbos
-
+pinatatakbo ng
 mga pangako
 mga quote
 rasismo
@@ -28926,7 +28926,7 @@ paggalugad
 pagkuha ng pelikula
 
 katatawanan
-
+kaunawaan
 namuhunan
 
 
@@ -29308,7 +29308,7 @@ helikopter
 mga sambahayan
 nahawahan
 masigasig
-
+mas mababa
 mga liberal
 sapilitan
 
@@ -29756,7 +29756,7 @@ kinukumpleto
 pagkonsulta
 pagpapalamig
 mga sulok
-
+kakulangan
 
 pagpapakita
 
@@ -31610,7 +31610,7 @@ sinuntok
 rampa
 reaktor
 bahura
-
+pinino
 nakakapresko
 pag-ayaw
 pinatibay
@@ -33915,7 +33915,7 @@ mga misyonero
 
 sementado
 pabilyon
-
+mga perk
 mga pilosopo
 mga haligi
 
@@ -34126,4 +34126,1604 @@ konsul
 
 nilinang
 kulot
+pinagdebatehan
+naglalaho
+mga disc
+mga tagapamahagi
+mga elektron
+
+ekilibriyo
+maliwanag na
+mga ekstra
+
+
+mga bakod
+
+kapintasan
+walang kapintasan
+
+mga gig
+
+apong babae
+mga helmet
+sa pamamagitan nito
+mas mainit pa
+
+
+
+
+
+ihiwalay
+mga hurisdiksyon
+
+
+pagpapadala ng sulat
+minanipula
+kabayong babae
+mga parang
+mga ministeryo
+udyukan
+punso
+maputik
+mistiko
+
+ordinansa
+mga balangkas
+pagpapares
+may kinalaman sa
+sundutin
+mas mahirap
+pinupuri
+masagana
+proporsyonal
+maunlad
+tibagan
+
+
+hindi mapakali
+baku-bako
+sarkastiko
+maka-iskolar
+segregasyon
+nayanig
+
+
+masama ang balak
+
+kipot
+
+nagsanib
+mga tolda
+
+mas makapal
+
+
+manghahabi
+sinulid
+
+akumulasyon
+paghanga
+
+binabago
+
+
+awtoritaryan
+available
+
+siningil
+pagsingil
+mga bracket
+katapangan
+mag-browse
+nang malupit
+
+
+pagkukulay
+
+pagkakatugma
+may kondisyon
+batiin ng tagumpay
+mga nagbalik-loob
+
+
+
+mapangutya
+
+
+nagbibigay ng donasyon
+mga drill
+duplikado
+mga alingawngaw
+matipid
+elastiko
+sinusuri nang mabuti
+lumalampas sa
+eksposisyon
+takot sa
+mga pag-aayos
+
+
+
+pinakanakakatawa
+mga gadget
+kasuotang damit
+heometriko
+mga kilos
+
+ngisi
+pinakamasaya
+bunton
+mga rurok
+
+kababaang-loob
+
+likas na
+mga insulto
+imbentor
+
+mga hiyas na mahalaga
+leopardo
+
+paglo-lobby
+tabla
+
+pangmag-asawa
+
+musa
+nukleo
+
+organismo
+
+pag-overhaul
+mga pancake
+pagkamakabayan
+pana-panahong
+mga tambak
+tubero
+mga pag-iingat
+mga hinalinhan
+nagprotesta
+nagkarera
+kahandaan
+kalabisan
+mga regulator
+tinatanggihan ang
+
+pagkakahawig
+nagpahinga na
+tadyang
+mga baras
+mga sako
+
+
+balingkinitan
+burara
+mga sosyalista
+
+mga Sobyet
+espongha
+mga araw
+kahigitan
+pinangasiwaan
+
+biruin
+mga hilig
+mga transisyon
+transmiter
+
+hindi totoo
+pinagtibay
+pagbabakuna
+mga balbula
+mga bampira
+
+panahon ng digmaan
+pinakamahina
+pang-tiyan
+nagdadalaga
+mga patalastasero
+
+tagapagpahayag
+hinihintay
+
+nagmakaawa na
+mga brush
+mga palumpong
+kartel
+pumipili ng aktor
+
+
+
+baduy
+sitrus
+
+mga orasan
+tinuruan
+naka-code
+kolumnista
+kakayahan sa trabaho
+pakikiramay
+bumubuong bahagi
+binuo ng
+pakikipag-ugnayan
+
+mga konteksto
+
+silid ng hukuman
+unan
+siklista
+pinakamadilim
+diktahan
+
+may diskwento
+namamahagi
+
+dormitoryo
+mga draft
+daluyan
+sira-ulo
+
+elektromagnetiko
+sagisag
+tiniis
+
+mga tela
+pasismo
+mga taba
+natatakot
+
+leaflet
+mga taya ng panahon
+kapatas
+pagkakabalangkas
+
+hinabol at hinuli
+
+
+
+
+nagbibigay-alam
+hulugan
+mga pulo
+Hudaismo
+butil ng mais
+
+tagapag-ugnay
+mga memoir
+mosaiko
+
+
+mga pagkakasala
+optika
+ulila
+mga hilig sa buhay
+mga pie
+pinya
+mga nagsasakdal
+mga plastik
+potasyo
+walang kapantay
+nagpapakita ng larawan
+mapagnilay
+mga upa
+naninirahan
+
+mga bubong
+gunting
+tabing-dagat
+
+
+
+nangangamoy
+pananaksak
+hagdanan
+tinatakan
+mga steroid
+mga tahi
+mga subsidiary
+
+
+mas mahigpit
+mapagparaya
+mga touchdown
+
+trumpeta
+tuberkulosis
+sumailalim na
+kusang-loob na pumayag
+pagbabalot
+
+mga punto
+manindigan
+nagpapayo
+mga alarma
+mga alyansa
+malabo ang kahulugan
+
+awtopsiya
+mga berry
+blokeo
+
+sinuklay
+nagkakalkula
+mga kampus
+
+kahera
+
+mga sipi ng sanggunian
+
+konsesyon
+gasuklay
+mga krisis
+pinupuna ang
+depektibo
+deportasyon
+
+
+itinatapon pagkatapos
+nababahala
+manahan
+nagpapatupad
+mga pangunahing pangangailangan
+pag-aayuno
+maapoy
+mga finalist
+pagbaliktad
+pinasigla
+tanga-tanga
+sulat-kamay
+
+nakakadurog ng puso
+mga libangan
+
+mga may-ari ng bahay
+
+inagurasyon
+nang hindi tama
+nagpapahiwatig ng
+
+mga instruktor
+
+intuitibo
+mag-imbento
+hinete
+
+mga kasero
+latitud
+libertaryan
+marilag
+pinagdalubhasaan
+mga banig
+
+mumya
+
+makasakit ng loob
+taniman
+tagapag-ayos
+
+sobrang dosis
+
+mga pagkakatulad
+parametro
+mga password
+patolohiya
+pagbubutas
+nagbabalak
+nakalalason
+kumakabog
+nagkunwari
+prusisyon
+tumutugon nang
+
+
+
+
+kinuskos
+batong buhangin
+
+kasiya-siya
+iskuter
+mga eskultura
+pagiging lihim
+
+naghihiwalay ng
+
+pinakamaikli
+paglaktaw
+mga palda
+hiniwa
+mga lupa
+mga staple
+pag-iimbak
+binuod
+mga superbisor
+sinta
+
+mga tekniko
+mga transformer
+biyahero
+walang pahintulot
+
+hindi pinangalanan
+
+mga van
+kamandag
+
+mga baging
+maingat
+pagdidilig
+kagalingan
+mga bulong
+
+mga pambalot
+mga kabataan ngayon
+puson
+dinukot
+biglaan
+mga alerto
+
+Antartiko
+mga antibody
+akwaryum
+nangangarap
+oras ng pagtulog
+mga gamit
+pamumula
+
+
+
+mahinahon
+pagkabihag
+
+kemoterapiya
+mga sinehan
+umiikot sa merkado
+
+nililinis
+na-click
+pag-commute
+magkatugma
+
+
+konsulado
+
+
+
+panluto
+
+paalis
+
+nakabalatkayo
+pagtutol
+guluhin
+
+
+mga emerhensiya
+
+
+
+mga mahilig
+tumatakas sa
+iniluwas
+eskrima
+pagsasala
+mga kislap ng ilaw
+mga prangkisa
+
+mga weirdo
+mga palaka
+mga harapan
+kinang
+binitay
+
+inahin
+implikasyon
+magdulot
+kawalan ng kapanatagan
+interogasyon
+nakakatakot na anyo
+mga imbensyon
+hindi makatwiran
+mga panga
+letsugas
+mga pananagutan
+
+kumikita nang malaki
+
+ipinag-utos
+mangga
+mga militante
+
+
+
+multinasyonal
+mga nasyonalista
+
+kakatwa
+inaapi
+mga tagalabas
+labas ng bayan
+nagsasapawan
+may bilis
+pagano
+mga pintor
+
+planetaryo
+porselana
+mga processor
+
+
+salmo
+saykayatriya
+mga sikologo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mga propesyon
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mga tinik
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pagwawaksi
+
+maghabi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mga sasakyan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+hindi
+hindi
+hindi ginagawa
+hindi ginagawa
+hindi
+ako ay nakapag
+ako ay nakapag
+gagawin ko
+gusto ko sana
+ikaw ay
+iyan ay
+hindi noon
+hindi noon
+siya ay
+siya ay
+siya ay babae
+siya ay babae
+mayroon
+mayroon
+sila ay
+sila ay
+ano ang
+ano ang
+hindi pa ako
+hindi pa ako
+hindi sila
+hindi sila
+hindi kaya
+hindi gagawin
+kami ay nakapag
+gagawin mo
+gagawin mo
+nakapag ka
+heto
+heto
+sino ang
+sino ang
+hindi pa siya
+hindi pa siya
+gagawin nila
+nakapag sila
+gagawin natin
+hindi naman
+hindi naman
+ikaw
+iyong
+salamat
+salamat
+maraming salamat
+mga tao
+siguro
+siguro
+naghahanap
+naghahanap ng trabaho
+antas
+imbitasyon
+mga propesyon
+propesyon
+alt na karakter
+pero
+syempre
+congrats
+maligayang pagbabalik
+sori
+sori
+sige
+sige
+papunta na
+random na grupo
+i-whisper mo ako
+nakatali kapag sinuot
+nakatali kapag kinuha
+nakatali sa account
+mga paggaling
+enchant
+oo
+oo
+oo
+kita tayo
+kumusta ka
+ikaw naman
+tagahanap ng raid
+mga pagtawag
+manggagawa
+cooldown
+ninakaw na loot
+pagbabagsak ng presyo
+mahal
+pagra-raid
+
+pagbuo ng grupo
+lumipat ng layer
+pagbubukas ng kandado
+kahong may kandado
+mga kahong may kandado
+mga patong
+mga buff
+na-nerf
+wow
+naloko
+reklamador
+mga kaswal na manlalaro
+pamimintas
+eskematiko
+mga eliksir
+
+
+pulsera
+mga enchant
+pag-level
+pag-level
+mga salamangkero
+
+tibay
+liksi
+lakas
+kapangyarihan ng spell
+banal na paladin
+mensahe
+espuwela
+
+elitismo
+malinis
+krusada
+Kulungan
+
+
+mga murloc
+magbukas ng kandado
+kayong lahat
+siguro
+kinakailangan muna
+kailangan
+
+yakap
+mga yakap
+niyakap
+si bro ay
+alkimista
+mga portal
+transmutasyon
+bantay
+bola ng ilaw
+pala
+minuto
+pag-solo
+nag-spam
+mga warlock
+mga sosyal na manlalaro
+
+Mar
+Huw
+impyerno
+kalokohan
+matatag
+nag-relog
+mga paladin
+roleplay
+lakas
+
 ]==])

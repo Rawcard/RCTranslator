@@ -1826,7 +1826,7 @@ kutup rüzgarlar
 kutup wristguards
 arcurion beliren görsel
 ardent savunucu
-
+dır
 değil
 biz kapat
 biz yapma bu sağ
@@ -1975,7 +1975,7 @@ zırhlı skyscreamer
 zırhlı Karlı grifon
 zırhlı titanium gözlük
 
-
+zırh ustası
 kollar
 kollar arkasında back
 kollar savaşçı
@@ -3661,7 +3661,7 @@ doğum günü
 doğum günü kek
 Doğum günü partisi
 birthing alev
-
+en iyi ekipman
 bis teçhizat
 orospu
 şikayet
@@ -3837,7 +3837,7 @@ blackrock kılık
 blackrock ork kılık
 demirci
 demirci örs
-
+demircilik
 blacksmithing şablon
 blackstorm pantolon
 blackstrike bileklik
@@ -5741,7 +5741,7 @@ kaba kuvvet çarp
 brutusk ok atışı
 brutusk zincir şimşek
 brutusk çağır aura
-
+bu arada
 kabarcık
 kabarcık ve abscess çağır - usta
 kabarcık ışın
@@ -11988,7 +11988,7 @@ yarak
 yarakbaş
 dikte etme
 diktatörlük
-
+yaptı
 did anyone öl orada
 did değil
 did değil gör o coming
@@ -14936,7 +14936,7 @@ eric's cep iksir
 
 eroding yağmur
 
-
+hata
 error - değil iken mounted
 erunak başarı ping
 erunak görüş aura 01
@@ -18567,7 +18567,7 @@ eldiven unbound bağlılık
 verdi
 gavis greyshield kredi
 
-
+gey
 gazban su biçim
 bakış
 bakış occu'thar
@@ -18913,7 +18913,7 @@ gizlock's dummy alay
 gizlock's dummy alay etki
 iyi iş
 gjalerbron tutsak ruh relay
-
+bol şans
 
 buzul çanta
 buzul patlama
@@ -19822,7 +19822,7 @@ büyü -den o
 büyü yukarı
 grudging saygı
 defol
-
+gitmem lazım
 muhafız
 koruyucu druid
 koruyucu kadim krallar
@@ -20110,7 +20110,7 @@ dolayısıyla
 
 onun
 ot
-
+şifalı bitki toplama
 Ot toplayıcı
 otlar
 sürü
@@ -20146,7 +20146,7 @@ hey arkadaşlar
 hey orada
 hey y'all
 hey2
-
+iyi eğlenceler
 selam
 selam arkadaş
 
@@ -20767,14 +20767,14 @@ ben iyi ile o
 ben değil yorgun
 ben speechless
 
-
+naçizane fikrimce
 Olgunlaşmamış
 Hemen
 göç
 
 ölümsüz
 bağışık
-
+bence
 imo ama
 impending zafer
 imparatorluk vizier
@@ -20934,7 +20934,7 @@ ironik olarak
 ironically korkunç
 ironi
 sinir bozucu
-
+dir
 anyone orada
 her şey tamam
 o mümkün
@@ -21033,7 +21033,7 @@ kıskançlık
 
 pislik
 jerk kapalı
-
+kuyumculuk
 kuyumcu
 kuyumcu çevrimiçi
 
@@ -21356,8 +21356,8 @@ seviye sınır
 seviye yukarı
 leveling meslek
 havada süzülmek
-
-
+grup arıyorum
+üye arıyorum
 kütüphane
 kütüphane kitap
 
@@ -21436,9 +21436,9 @@ yaşayan rent özgür
 Oturma odası
 yaşayan altında kaya
 kertenkele
+haha
 
-
-
+ahahaha
 yüklemek
 yükleme
 Yükleniyor
@@ -22136,7 +22136,7 @@ Sıradaki konu
 sonraki hafta
 Gelecek hafta sonu
 
-
+yalan yok
 güzel
 güzel sohbet
 Güzel topluluk
@@ -22878,7 +22878,7 @@ cep seç
 şiir
 pog
 
-
+efsane
 puan
 puan hayır dönüş
 zehir
@@ -23313,8 +23313,8 @@ releasing ruh
 İlgili
 Güvenilir
 rahatlamış
-
-
+yeniden giriş
+yeniden giriş yapıyor
 isteksiz
 yeniden yapım
 hatırla
@@ -23377,7 +23377,7 @@ direnmek
 kararlılık conflict
 yeniden doğma
 
-
+yetenek sıfırlama
 
 saygı
 yanıt vermek
@@ -23452,7 +23452,7 @@ Riskli
 nehir
 
 rl çağrı
-
+şu an
 
 rng kutsanmış beni
 rng hates beni
@@ -24014,7 +24014,7 @@ akıllı
 akıllı kıç
 akıllı2
 parçala
-
+offf
 gülümseme
 vurmak
 duman
@@ -24464,7 +24464,7 @@ sunk maliyet
 güneşli
 gün doğumu
 gün batımı
-
+naber
 super kolay
 muhteşem
 üstün
@@ -24634,7 +24634,7 @@ meyhane
 vergi
 taksi
 
-
+açıkçası
 çay
 öğret
 öğretmen
@@ -26170,10 +26170,10 @@ yanlış çeviri
 yanlış2
 yazdı
 wrote yanlış şey
-
+alıyorum
 ne halt
-
-
+satılık
+takaslık
 vivern
 vivern iğne
 x marks hedef
@@ -26187,7 +26187,7 @@ x marks hedef
 
 
 
-
+hı hı
 
 yıl
 yıl2
@@ -26205,7 +26205,7 @@ evet3
 dün
 henüz
 
-
+selam
 yo arkadaşlar
 
 yoga
@@ -26401,7 +26401,7 @@ efendim
 delikanlı
 
 yok
-
+hı hı evet
 çağrı
 gül
 alınmış
@@ -26428,57 +26428,57 @@ geliyor
 
 leydi
 
-
-
+kapalı
+kullanılmış
 hiç
 uzakta
-
+çok
 halka açık
 kadınlar
-
+durum
 dahil
 erkekler
-
+iş
 hizmet
 kullanarak
 başına
 kurs
 en az
-
+demek
 haberler
-
+yapabilir
 diğerleri
 sosyal
-
+gerçek
 tek
-
+başka
 mesele
-
+biraz
 geçmiş
 nedeniyle
-
+gelecek
 olup olmadığı
 daha fazla
-
+büyük
 sanat
-
-
-
+mevcut
+eski
+çocuklar
 liste
 güncel
 duydum
-
-
+çalışma
+kendi
 öğrenciler
 kelimeler
 tahta
 maliyet
-
-
+görünüyor
+sorun
 puanlar
 sonuçlar
 terim
-
+tarih
 
 dahil etmek
 ebeveynler
@@ -26486,29 +26486,29 @@ toplam
 oldu
 kişisel
 güvenlik
-
-
+çift
+olmak
 çevrimiçi
-
+özel
 sorunlar
 haklar
 anlam
-
+görüş
 tasarım
 sanırım
 ilgi
 daha uzun
 değer
 alanlar
-
+oldu
 kitaplar
 sağlamak
 sorular
 ilişki
 kaynak
-
+değer
 resmi
-
+oran
 
 resim
 gruplar
@@ -26518,7 +26518,7 @@ yönetti
 daha düşük
 kalite
 ilgili
-
+dil
 
 bağlantılı
 şartlar
@@ -26527,70 +26527,70 @@ karar verdi
 kabul edilen
 şu anda
 etkinlikler
-
+yabancı
 ırk
 gibi görünmek
 basitçe
 süper
-
+başladı
 figür
-
+olanlar
 parçalar
 kurallar
-
-
+başarı
+doğru
 yollar
 oluşturuldu
 takip etti
+profesyonel
+yayınlandı
 
-
-
-
+top
 kart
 vakalar
-
+not
 yüzde
 yakın zamanda
-
+düz
 ziyaret
 izin verildi
 hayranlar
 büyüme
 dahil edildi
-
+cevap
 belirli
 standart
 sınırlı
-
+gerekli
 harcadım
 aracılığıyla
 izliyorum
-
+ekleme
 fark
 planlar
 baskı
 metin
-
+kadın
 bireysel
 önde gelen
 mil
-
-
-
-
+belirli
+bölge
+kısım
+tür
 her yerde
-
+tur
 ötesinde
 koşullar
 kuvvetler
 sayılar
-
+önemli
 favori
 seviyeler
-
+müdür
 fotoğraf
 paylaştı
-
+güvenlik
 kulağa geliyor
 takımlar
 duyurdu
@@ -26602,19 +26602,19 @@ tasarlanmış
 beklenen
 oluyor
 içerir
-
+özellikle
 uymak
-
+genellikle
 hedefler
 lazım
-
+ilgili
 hakim
 çizgiler
 malzeme
 adlı
 artı
 ürün
-
+normal
 birim
 işçiler
 özellikler
@@ -26623,7 +26623,7 @@ görüntü
 çoğunluk
 demek istedim
 açılış
-
+fikir
 fiziksel
 ulaşmak
 en büyük
@@ -26632,10 +26632,10 @@ hafta sonu
 merak ediyorum
 kıyasla
 çaba
-
-
+bitti
+hayran
 hayal etmek
-
+etki
 eksiklik
 en son
 birden fazla
@@ -26645,44 +26645,44 @@ resimler
 aktiviteler
 rekabet
 doğrudan
-
+büyük çaplı
 artırılmış
-
+şans
 isimler
 kaynaklar
 gerekiyor
-
-
+yakalandı
+doğrudan
 sürüş
-
-
+daha büyük
+en büyük
 makine
 fark etmek
 planlama
 gösterildi
-
+temel
 arabalar
 efektler
-
-
+tamamen
+son derece
 tutuyorum
 erkek
 gerçeklik
-
+yer
 karakterler
 bir sürü
 fiyatlar
-
+amaç
 gösteriyorum
 kullanır
 yorumlar
-
-
-
+anlam
+görev
+etkinlik
 uygulama
 iddia ediyor
-
-
+koşul
+ısı
 en yüksek
 bulunan
 teklif etti
@@ -26690,8 +26690,8 @@ koyuyorum
 saniye
 yıldızlar
 yürüyorum
-
-
+takas
+bulgu
 yerleştirildi
 koruma
 ulaştı
@@ -26884,7 +26884,7 @@ kaydedildi
 test ediyorum
 değerler
 yürüdü
-
+evet
 
 gelişen
 
@@ -26949,7 +26949,7 @@ başlıyor
 kriz
 teslim edildi
 tahmini
-
+küçük
 
 
 sayfalar
@@ -26987,7 +26987,7 @@ yönetilen
 
 mallar
 asmak
-
+bilgi
 esas olarak
 maksimum
 sunarak
@@ -27032,9 +27032,9 @@ incelemeler
 sahneler
 arayan
 cümle
-
+bahşişler
 eğitimli
-
+bir sürü
 
 dağınıklık
 normalde
@@ -27118,7 +27118,7 @@ yakından
 
 yarışma
 ölümler
-
+duruma bağlı
 çizilmiş
 ücretler
 yükseklik
@@ -27239,7 +27239,7 @@ ne olursa olsun
 temsil ediyor
 
 sonuçlanan
-
+acele
 malzemeler
 test edildi
 numara
@@ -27326,7 +27326,7 @@ acı çekmek
 devlet
 eyaletler
 ulusal
-
+birleşik
 mahkeme
 üniversite
 uluslararası
@@ -27338,7 +27338,7 @@ siyasi
 eğitim
 kolej
 
-
+bölüm
 seks
 askeri
 ilçe
@@ -27350,8 +27350,8 @@ politika
 toplum
 eklendi
 tıbbi
-
-
+fatura
+üretim
 ülkeler
 
 yönetim
@@ -27374,7 +27374,7 @@ bakan
 ürünler
 kültür
 yüzyıl
-
+ağ
 sağlandı
 satışlar
 
@@ -27385,16 +27385,16 @@ konferans
 nüfus
 radyo
 istasyon
-
-
+tedavi
+batı
 kampanya
 tarif edildi
 işler
 çalışmalar
 inşaat
-
-
-
+gelir
+açıklama
+merkez
 geliştirildi
 sekreter
 hikayeler
@@ -27420,7 +27420,7 @@ ilişkili
 yasalar
 partiler
 bitki
-
+anlaşma
 millet
 oranlar
 ajans
@@ -27437,8 +27437,8 @@ operasyonlar
 başvuru
 röportaj
 cinayet
-
-
+kuzey
+önceki
 dini
 
 
@@ -27504,7 +27504,7 @@ formlar
 düzenlendi
 tıp
 nükleer
-
+ışınlama
 
 vatandaşlar
 
@@ -27701,7 +27701,7 @@ klinik
 kulüpler
 
 hakkı olan
-
+hadi
 krediler
 plastik
 yarı
@@ -28026,7 +28026,7 @@ geçerli
 tarım
 iddia edilen
 
-
+ticaret
 polis memuru
 dere
 
@@ -28127,7 +28127,7 @@ boyanmış
 sıralanmış
 atıfta bulunan
 kaldırma
-
+itibar
 muhabir
 riskler
 
@@ -28206,7 +28206,7 @@ filo
 koruyucu
 esaslı
 dahi
-
+büyük ölçüde
 rehberlik
 hastaneler
 niyet
@@ -28236,7 +28236,7 @@ sıcaklıklar
 ahşap
 reklamlar
 görünen
-
+bam
 kemikler
 markalar
 yüzyıllar
@@ -28590,7 +28590,7 @@ gazeteler
 dış
 oksijen
 
-
+güçlendirilmiş
 vaatler
 alıntılar
 ırkçılık
@@ -28609,7 +28609,7 @@ takip
 anma
 değişmek
 mekan
-
+ücretler
 kuyular
 tekerlekler
 kürtaj
@@ -28818,7 +28818,7 @@ yalan söyledi
 dinledi
 
 imalatçı
-
+sayaçlar
 çivi
 müzakereler
 
@@ -29256,9 +29256,9 @@ hüküm
 serbest bırakan
 gerektiren
 revize edilmiş
-
+çubuk
 çığlık atmak
-
+bakakalmak
 istatistiksel
 sopalar
 yabancılar
@@ -29308,9 +29308,9 @@ helikopter
 haneler
 enfekte
 
-
+daha az
 liberaller
-
+zorunlu
 
 mekanikler
 
@@ -29566,7 +29566,7 @@ satar
 mahkum edildi
 hizmetçi
 kafatası
-
+yuva
 heykel
 teslimiyet
 
@@ -30544,7 +30544,7 @@ ateş eder
 etek
 sosyal olarak
 kaplıca
-
+diken
 
 doldurulmuş
 
@@ -30910,7 +30910,7 @@ lakap
 gözlemci
 açık deniz
 isteğe bağlı
-
+baba
 park edilmiş
 yapıştır
 öncü
@@ -32237,6 +32237,7 @@ olay örgüleri
 
 
 
+misafirperver
 
 
 
@@ -32336,6 +32337,7 @@ olay örgüleri
 
 
 
+açıldı
 
 
 
@@ -32354,6 +32356,7 @@ olay örgüleri
 
 
 
+takmak
 
 
 
@@ -32380,6 +32383,7 @@ olay örgüleri
 
 
 
+mücevherler
 
 
 
@@ -32427,6 +32431,7 @@ olay örgüleri
 
 
 
+imzalar
 
 
 
@@ -32487,6 +32492,7 @@ olay örgüleri
 
 
 
+boğulmuş
 
 
 
@@ -32587,6 +32593,7 @@ olay örgüleri
 
 
 
+nihai
 
 
 
@@ -32611,6 +32618,7 @@ olay örgüleri
 
 
 
+kabuslar
 
 
 
@@ -33101,6 +33109,7 @@ olay örgüleri
 
 
 
+dikiş
 
 
 
@@ -33906,6 +33915,7 @@ olay örgüleri
 
 
 
+avantajlar
 
 
 
@@ -34126,4 +34136,1594 @@ olay örgüleri
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mevcut
+
+
+
+
+
+göz atmak
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ateşli
+
+
+
+aptalca
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+malzemeler
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vibe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+meslekler
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+dikenler
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+binekler
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+yapmadı
+yapmadı
+yapmıyor
+yapmıyor
+değil
+bende var
+bende var
+yapacağım
+isterdim
+sensin
+bu
+değildi
+değildi
+o
+o
+o kız
+o kız
+var
+var
+onlar
+onlar
+ne
+ne
+bende yok
+bende yok
+değiller
+değiller
+yapamadı
+yapmazdı
+bizde var
+yapacaksın
+yapacaksın
+sende var
+işte
+işte
+kim
+kim
+onda yok
+onda yok
+yapacaklar
+onlarda var
+yapacağız
+değil ki
+değil ki
+sen
+senin
+sağol
+sağol
+çok teşekkürler
+insanlar
+muhtemelen
+muhtemelen
+arıyorum
+iş arıyorum
+seviye
+davet
+meslekler
+meslek
+altlar
+yine de
+tabii ki
+tebrikler
+tekrar hoş geldin
+pardon
+pardon
+tamam
+tamam
+yoldayım
+rastgele grup
+fısılda bana
+giyince bağlanır
+alınca bağlanır
+hesaba bağlı
+iyileştirmeler
+büyü
+evet
+evet
+evet
+görüşürüz
+nasılsın
+ya sen
+baskın bulucu
+çağırmalar
+zanaatkar
+bekleme süresi
+çalınan ganimet
+fiyat kırma
+pahalı
+baskın yapma
+baskıncı
+grup kurma
+katman değiştirdi
+kilit açma
+kilitli kutu
+kilitli kutular
+yığınlar
+güçlendirmeler
+zayıflatılmış
+vay
+kandırılmış
+mızmız
+sıradan oyuncular
+kılı kırk yarmak
+şema
+iksirler
+toryum
+
+bileklik
+efsunlar
+seviye atlama
+seviye atlama
+büyücüler
+statlar
+dayanıklılık
+çeviklik
+güç
+büyü gücü
+kutsal paladin
+mesaj
+mahmuzlar
+Kanadalı
+elitizm
+bozulmamış
+haçlı
+Zindan
+arkanit
+
+murloclar
+kilit açmak
+hepiniz
+muhtemelen
+ön koşul
+gereklilik
+sv
+sarılmak
+sarılmalar
+sarılınmış
+kanka
+simyacı
+portallar
+dönüştürme
+nöbetçi
+küre
+pala
+dk
+solo kasmak
+spamladı
+büyücüler karanlık
+sosyal oyuncular
+ÖM
+sal
+per
+cehennemi
+saçmalık
+sarsılmaz
+yeniden girdi
+palalar
+rol yapma
+enerji
+zırh yarma
 ]==])

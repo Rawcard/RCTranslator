@@ -1,4 +1,11 @@
-# RC-Translator 3.4.64
+# RC-Translator 3.4.65
+
+- **Real trade chat translates much better.** Checked against a live trade chat log: everyday words like *yeah, kids, ones, else, lot, gonna, usually* were empty in many languages because another word already used the same translation. About 6,000 of these gaps in the 1,500 most common English words are filled, so 81–90% of the words in that log now translate in every language (it was 68–80%).
+- **Chat shorthand and contractions** in every language: *didn't, i've, they're, there's, havent, thats, u, ur, thx, ppl, lf, LFW, lvl, inv, profs, alts, BoE, BoP, pst, PuG, omw, grats*, and filled-in *LFG, WTS, WTB, mats, rn, idk, btw, tbh, gl hf*.
+- **Trade and crafting words**: professions, recipes, patterns, crafting, fiery, browse, signatures, tips, dungeons and more filled in, plus new words *bracer, enchants, leveling, stats, agi, str, stam, sp, hpal, msg, mages, thorium, mithril, arcanite, elixirs, schematic, murloc, lockpick, yall, prolly, prereq, lv, portals, transmute, pally, alc, mins, soloing, spammed, warlocks, socials, tues, thurs, bs, relogged, pallys, RP, sunder, oomph*; and *vibes, perks, avail, lets, till, respec, twink, spikes, attach, max, unlocked, classes, trainer, mandatory, relogging, restart, depends, slot, fee, rep* filled in where they were blank.
+- About 2,900 more words for Vietnamese, Arabic, Hebrew, Thai, Hindi, Farsi, Indonesian, Malay and Tagalog. **Every language now knows over 30,000 words.**
+
+## RC-Translator 3.4.64
 
 - **Words in other alphabets now translate.** Russian, Ukrainian, Bulgarian, Serbian, Greek, Arabic, Hebrew, Persian, Hindi and Korean words weren't recognised as words at all, so lines in those languages came through untranslated. Words with accents (é, ü, ő, ș, ę, ầ...) were cut in half at the accent, so many French, German, Polish, Czech, Hungarian, Turkish, Romanian and Vietnamese words were missed too. Both are fixed.
 - Capitalised and ALL-CAPS words in those languages are recognised ("Привет", "ПРИВЕТ"), and the translation keeps the capitals.

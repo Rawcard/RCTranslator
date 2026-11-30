@@ -220,14 +220,14 @@ Accettato
 invito accettato
 accettando resurrezione
 accettando spirito guaritore
-
+accesso
 Consola de control de acceso
 Aclimatación
 realizzazione
 según
 selon
 secondo a il guida
-
+conto
 Condivisione account
 Precisione
 Precisione Falloff
@@ -640,7 +640,7 @@ Agilità Training
 Agilità Viii
 Agitar charca
 Agmar invisibilità
-
+fa
 agogridon uccidere credito
 Armadura agonizante
 Llamas agonizantes
@@ -1855,7 +1855,7 @@ sono tu certo
 sono tu prendendo applicants
 sono tu tankando
 Ci sei
-
+zona
 area aura prova
 Incendiar área
 Disparition de la zone
@@ -2152,7 +2152,7 @@ Pedir a Hakmud que se vaya
 Pedir a Mojodishu que se vaya
 chiedere mystic birdhat a partire
 domandare
-
+chiesto
 chiede
 Durmiendo en el trabajo
 aspetto
@@ -2473,7 +2473,7 @@ atacando giocatori
 tentativo
 presenza opzionale
 
-
+attenzione
 Intervalo de atención
 Pérdida de capacidad de atención
 Capacidad de atención perdida
@@ -3302,7 +3302,7 @@ Beast's marchio
 Lanzamiento de clamabestias
 Bestia Deck
 Destripadora de bestias
-
+battere
 beat un morto cavallo
 Pegar fuerte
 Ho battuto il mio record
@@ -3581,7 +3581,7 @@ Big Voodoo pantaloni
 Big Voodoo veste
 Aura de burbujas de agua grandes
 Almeja de boca grande
-
+più grande
 bigger è mieux
 Quadro generale
 Bijou sparizione
@@ -3661,7 +3661,7 @@ compleanno
 compleanno Pastel
 Festa di compleanno
 Birthing fiamma
-
+miglior equipaggiamento
 bis equipaggiamento
 puttana
 râler
@@ -5741,7 +5741,7 @@ Embate brutal
 Tiro con arco de Brutusk
 Brutusk Chain fulmine
 brutusk evocare aura
-
+a proposito
 Bulle
 Bulle e abscess evocare - Maestro
 Bubble raggio
@@ -5844,7 +5844,7 @@ Construir máquina de asedio
 Build vento Break
 costruire2
 Confirmation de construction
-
+edificio
 Construyendo un ensamblaje
 Building fuoco
 Velocidad de edificación
@@ -6874,7 +6874,7 @@ cascata
 Cascada de pétalos de ébano
 Cascada de pétalos
 Cascada de rosas
-
+contanti
 Fuente de ingresos
 cash boutique
 Cask Of Aged Dalaran rosso
@@ -6977,7 +6977,7 @@ Purificar la caldera
 Corde du chaudron
 Selector de caldera
 Remover caldera
-
+causa
 cause e effetto
 Provocar demencia
 causato
@@ -8372,14 +8372,14 @@ comunicazione è chiave
 Comunión
 Comunicación - invocar a otro objetivo
 comunità
-
+PC
 Segador de la cosecha compacto
 Juego de segador de la cosecha compacto
 Compactado
 compagno
 Hechizo de chat de compañía
 Sanación periódica de compañía
-
+azienda
 Confrontare
 Comparar runas
 bussola
@@ -8412,7 +8412,7 @@ Completar vulnerabilidad
 completa Canto di Guerra gola giornaliero missione
 completa Canto di Guerra gola missione
 Prueba completada
-
+completamente
 completely diverso
 Completamente imbuida
 Cogorza
@@ -9360,7 +9360,7 @@ Crear estandarte de la Luna Negra
 Crear premio de la Luna Negra
 creare Me uno
 Craft scintillante 'gemstone'
-
+creato
 
 Armatura Inanellata Artigianale del Gladiatore Truce
 Elmo Inanellato Artigianale del Gladiatore Truce
@@ -10859,7 +10859,7 @@ Sonrisa irresistible
 Dashing colpo
 Arrasar colpo non used
 Dashing colpo Protection
-
+dati
 
 La alegría del extractor de datos
 Escanear datos
@@ -20335,8 +20335,8 @@ esplosione ululante
 Fiordo Urlante
 
 abbracciare
-
-
+enorme
+eh
 
 Umano
 déchet humain
@@ -20360,7 +20360,7 @@ rápido
 dolore
 ferendo
 fa male
-
+marito
 
 inno della speranza
 
@@ -20767,7 +20767,7 @@ sono bene con che
 sono non stanco
 sono senza parole
 
-
+a mio modesto parere
 Immaturo
 Immediatamente
 
@@ -20844,7 +20844,7 @@ incomparably mieux
 aumento
 incredibile
 
-
+indipendente
 
 Indaco
 Al chiuso
@@ -20885,7 +20885,7 @@ istantaneo
 istantaneo lancia
 Un classico istantaneo
 au lieu de
-
+assicurazione
 intelletto
 
 intentional alimentatore
@@ -21091,7 +21091,7 @@ solo ala esso
 solo svegliato su
 appena2
 appena3
-
+giustizia
 punti giustizia
 
 giustifica che
@@ -21109,11 +21109,11 @@ tenere Me posted
 Continua a provare
 tieni tuo testa
 tieni tuo testa su
-
+continua
 
 frantumazione del barile
 
-
+tenuto
 kept su figo
 chiave
 chiave livello
@@ -21248,7 +21248,7 @@ Lava
 eruzione lavica
 frustata di lava
 
-
+legge
 Imposizione delle Mani
 
 pigro
@@ -21297,7 +21297,7 @@ Ha lasciato la gilda
 sinistra turno
 gamba
 spazzata
-
+legale
 leggenda
 légendaire
 leggendario mantello
@@ -21392,7 +21392,7 @@ piacere comparing
 piacere per example
 Come ho detto
 aimé
-
+probabile
 gusta
 
 
@@ -21413,7 +21413,7 @@ ascolta a il strategia
 Ascoltate
 listening a Musica
 de ouf
-
+letteralmente
 
 piccolo
 troietta
@@ -21661,7 +21661,7 @@ mercato prezzo
 marcatura bersagli
 marksmanship cacciatore
 
-
+sposato
 
 
 
@@ -21678,7 +21678,7 @@ Maestro di ghouls
 
 maestria
 maestria statistica
-
+partita
 amico
 
 mathematically mieux
@@ -21753,7 +21753,7 @@ messaggio
 messaggio received
 
 messy correre
-
+incontrato
 Meta
 meta cambiato
 scelta meta
@@ -21802,7 +21802,7 @@ combustione mentale
 punta mentale
 mentejeux
 minar
-
+minatore
 Minimo
 Minimizza
 Livello oggetti minimo
@@ -21854,14 +21854,14 @@ mobile ripara
 
 Modera
 
-
+moderno
 modern avvicinarsi
 
 
 mogu runa
 Cripte Mogu'shan
 Nucleo Fuso
-
+mamma
 momento
 Momento di silenzio
 momento di il anno
@@ -22136,7 +22136,7 @@ Prossimo argomento
 prossimo settimana
 Il prossimo weekend
 
-
+non mento
 simpatico
 bello
 Bella comunità
@@ -22384,7 +22384,7 @@ offeso
 offensivo
 offrire
 
-
+ufficio
 ufficiale
 Chat degli ufficiali
 ufficiale dramma
@@ -22405,7 +22405,7 @@ Vabbè
 Wow
 oh sì
 oh sì
-
+olio
 va bene
 va bene boomer
 va bene i'm pronto
@@ -22615,7 +22615,7 @@ Superato
 finito mio morto corpo
 finito il cima
 Laggiù
-
+complessivo
 au-dessusincantesimo
 au-dessusvenire
 au-dessuscura
@@ -22634,7 +22634,7 @@ overwhelmed sensazione
 overwhelming forza
 
 
-
+proprio
 own tuo mistakes
 
 pack di wolves
@@ -22703,7 +22703,7 @@ La pazienza paga
 pattuglia
 pattuglia qui
 
-
+modello
 Pausa
 pawn punteggio
 pagare
@@ -22747,7 +22747,7 @@ Tempismo perfetto
 
 prestazione
 forse
-
+periodo
 
 
 perpetuo abilità problema
@@ -22876,18 +22876,18 @@ por favor
 Scrivimi in privato
 tasca scegli
 
+fortissimo
 
-
-
+fortissimo
 punto
 punto di no ritorna
 veleno
 Avvelenato
 arma inastata
-
+polizia
 Educato
 political gruppo
-
+politica
 
 
 Metamorfosi
@@ -22903,7 +22903,7 @@ usa musica
 usato
 popping a tirare
 
-
+popolare
 popolazione è morto
 popolazione è alto
 popolazione è basso
@@ -22917,7 +22917,7 @@ portals sono su
 
 
 posizione
-
+positivo
 possibile
 
 palo
@@ -22977,9 +22977,9 @@ prepara per il peggiore
 
 
 presenza mentale
+presente
 
-
-
+presidente
 premi
 Premi F
 premi il vantaggio
@@ -23019,13 +23019,13 @@ probabilmente2
 problema
 attivazione
 proceed con caution
-
+processo
 
 Procrastinatore
 
 Sessione produttiva
 Professioni
-
+professore
 progresso
 progresso non perfection
 progressione
@@ -23033,7 +23033,7 @@ progressione uccisione
 progressione raiding
 progressione corri
 progressione squadra
-
+progetto
 promessa
 
 Promozioni
@@ -23253,7 +23253,7 @@ rebuilding el gilda
 
 ricevere
 ricevere2
-
+ricevuto
 
 Di recente
 
@@ -23313,8 +23313,8 @@ releasing spirito
 Rilevante
 Affidabile
 sollevato
-
-
+rientrare
+rientrando
 
 
 ricordare
@@ -23359,7 +23359,7 @@ rerolled a
 rez
 Rianimami
 rianimami per favore
-
+ricerca
 
 
 ripristinare
@@ -23381,10 +23381,10 @@ reespecializar
 
 rispetto
 
-
+responsabile
 resucitar
-
-
+resto
+riavviare
 
 
 Riposo
@@ -23412,7 +23412,7 @@ Giocatore di ritorno
 vendetta
 Riverito
 Riverito con
-
+recensione
 reviewing ese disfatta
 rinascita
 Rianimazione
@@ -23452,7 +23452,7 @@ Rischioso
 fiume
 
 rl chiamata
-
+adesso
 fortuna
 fortuna benedetto me
 fortuna déteste Me
@@ -23568,7 +23568,7 @@ sicuro tira
 detto
 
 stipendio
-
+vendita
 Sale
 salato
 salato giocatore
@@ -23704,7 +23704,7 @@ a presto
 a domani
 vedere2
 
-
+vedendo
 seeing el grande picture
 Pare che
 visto
@@ -23735,13 +23735,13 @@ inviando
 inviando esso
 inviando vibrazioni
 envoie
-
+anziano
 sensibile
 sensibile topic
 envoyé
 inviato a il ombra reame
 Sequel
-
+serie
 serio
 seriamente
 puntura del serpente
@@ -23756,9 +23756,9 @@ server popolazione
 servidor Trasferisci
 servers giù
 serving regarde
-
+insieme
 set Bonus
-
+impostazione
 configurazione
 sette
 dix-sept
@@ -23790,7 +23790,7 @@ forma d'ombra
 furia dell'ombra
 Valle di Ombraluna
 passo nell'ombra
-
+dovrà
 Andiamo
 peu profond
 sciamano
@@ -23881,7 +23881,7 @@ sospirare
 
 
 
-
+segno
 Iscriviti
 sign su per Incursione
 segnale
@@ -23908,7 +23908,7 @@ sim risultato
 sim te stesso
 
 
-
+simile
 
 
 
@@ -23931,9 +23931,9 @@ sorella3
 sedersi
 siediti
 
-
+seduto
 sitting dehors
-
+situazione
 Addominali
 sei
 seize
@@ -24079,7 +24079,7 @@ morbido contatore
 raggio solare
 Energia solare
 Sistema solare
-
+venduto
 Esaurito
 soldato
 
@@ -24140,7 +24140,7 @@ source per favore
 sud
 sud lato
 
-
+spazio
 
 spam il chat
 español
@@ -24206,7 +24206,7 @@ separazione
 disperdi per penalità
 disperdi da il gruppo
 sparpagliatevi
-
+primavera
 scatto
 
 squadra
@@ -24224,7 +24224,7 @@ raggruppatevi su di me
 cumulo su il boss
 raggruppatevi
 bastone
-
+palco
 
 tempra
 carica selvaggia
@@ -24397,11 +24397,11 @@ asshole
 
 Testardo
 bloccato in traffico
-
+studente
 study gruppo
 
 studying tout notte
-
+roba
 stordimento
 stordiscilo
 stordimento esso
@@ -24409,7 +24409,7 @@ Squalo Arrabbiato e Stordito
 stupido
 stupido fucker
 stupido2
-
+stile
 
 sub tempo
 soggetto
@@ -24425,8 +24425,8 @@ sotterfugio
 astuzia ladro
 
 réussir
-
-
+di successo
+tale
 such come
 Così è la vita
 fai schifo
@@ -24439,7 +24439,7 @@ suggestion per el gruppo
 Fai come ti pare
 
 
-
+estate
 summer scuola
 evocare
 evoca guardia funesta
@@ -24467,7 +24467,7 @@ soleggiato
 come butta
 super facile
 
-
+superiore
 Supermercato
 
 supply e demand
@@ -24533,7 +24533,7 @@ tabardo
 tavolo
 
 
-
+sarto
 Sartoria
 prendere
 prendere un hike
@@ -24631,13 +24631,13 @@ cambio taunt
 taunting adesso
 
 
-
+tassa
 taxi
 
 onestamente
 
 insegnare
-
+insegnante
 
 squadra
 squadra comp
@@ -24659,7 +24659,7 @@ raconter
 dime
 dì me circa esso
 raconter2
-
+dicendo
 dit
 temperatura
 temperatura lasciando
@@ -25028,7 +25028,7 @@ tuonoEngaño
 
 tempesta di fulmini
 Giovedì
-
+quindi
 biglietto
 tied el registra
 livello pezzo
@@ -25304,7 +25304,7 @@ turno esso su
 Gira a sinistra
 Gira a destra
 turno il boss
-
+girato
 girando giù grafica
 Punto di svolta
 
@@ -25487,7 +25487,7 @@ inutile membro
 usando ricarica
 usando pozione
 usando pre pozione
-
+di solito
 Fortezza di Utgarde
 totale fallimento
 totale idiota
@@ -25994,7 +25994,7 @@ chi dovrebbe tank che
 chi vorrei avere pensiero
 chi è chiamando esso
 chi è su il aggiungi
-
+intero
 sano
 sano chat
 sano meme
@@ -26014,7 +26014,7 @@ perché non prova
 perché su terra
 perché2
 largo
-
+moglie
 
 
 Animale selvatico
@@ -26046,7 +26046,7 @@ ventoso
 ala esso
 fare l'occhiolino
 
-
+vincente
 gana
 inverno
 Conquista Invernale
@@ -26081,7 +26081,7 @@ con tu
 con tu tutto il modo
 con2
 con3
-
+entro
 senza
 Testimoni
 
@@ -26148,7 +26148,7 @@ aurait
 vorrei non
 vorrei tu come
 vorrei tu mente
-
+non vorrebbe
 
 
 Gettone WoW
@@ -26162,18 +26162,18 @@ détruit
 
 scrivere
 
-
+scrittura
 scritto
 sbagliato
 sbagliato posizione
 sbagliato traduzione
 sbagliato2
-
+scritto
 wrote el sbagliato cosa
 cerco acquistare
 ma che cazzo
 cerco vendere
-
+scambio
 
 puntura della viverna
 x marks el Bersaglio
@@ -26387,33 +26387,33 @@ zona indietro in
 zoned dehors
 Generazione Z
 
+non
+non
+sono
+è
+cioè
+sei
+siamo
+non è
+non posso
+non vuole
+signore
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+sì sì
 chiamata
 
 
 
+sto per
+voglio
+dammi
+boh
+tipo
+più o meno
 
-
-
-
-
-
-
-
+più ormai
 cadacorpo
 
 
@@ -26426,30 +26426,30 @@ algunosottile
 
 
 
-
+signora
 
 spento
-
-
-
-
+usato
+mai
+via
+molto
 pubblico
-
+donne
 caso
 incluso
 uomini
-
+lavoro
 servizio
 usando
 
 corso
-
+meno
 significa
 notizie
-
+capace
 altri
 sociale
-
+fatto
 singolo
 altro
 questione
@@ -26457,13 +26457,13 @@ po'
 passato
 dovuto
 futuro
-
+se
 ulteriore
 maggiore
 arte
 disponibile
 ex
-
+bambini
 lista
 attuale
 sentito
@@ -26474,7 +26474,7 @@ parole
 tavola
 costo
 sembra
-
+problema
 punti
 risultati
 termine
@@ -26498,7 +26498,7 @@ vista
 immagino
 interesse
 più a lungo
-
+vale
 aree
 è diventato
 libri
@@ -26507,18 +26507,18 @@ domande
 relazione
 fonte
 valore
-
+ufficiale
 tasso
 modello
 immagine
 gruppi
-
+su
 vari
 guidato
 inferiore
 qualità
 coinvolto
-
+lingua
 signore
 correlato
 termini
@@ -26532,13 +26532,13 @@ razza
 sembrare
 semplicemente
 
-
+iniziato
 figura
-
-
+quelli
+parti
 regole
-
-
+successo
+verso
 modi
 creato
 seguito
@@ -26546,17 +26546,17 @@ professionale
 rilasciato
 rischio
 palla
-
+carta
 casi
 nota
 per cento
 recente
-
+dritto
 visitare
 permesso
 fan
 crescita
-
+incluso
 risposta
 specifico
 
@@ -26569,16 +26569,16 @@ aggiunta
 differenza
 piani
 pressione
-
+testo
 femminile
 individuale
-
+principale
 miglia
 particolare
 regione
 sezione
-
-
+tipo
+durante
 giro
 oltre
 condizioni
@@ -26590,8 +26590,8 @@ livelli
 
 foto
 pubblicato
-
-
+sicurezza
+suona
 squadre
 annunciato
 chiedendo
@@ -26606,57 +26606,57 @@ particolarmente
 adattarsi
 generalmente
 obiettivi
-
+devo
 interessato
 giudice
 linee
 materiale
-
-
+chiamato
+più
 prodotto
-
+normale
 unità
 lavoratori
 funzionalità
 crescente
-
+immagine
 maggioranza
 voleva dire
 apertura
 opinione
 fisico
-
+raggiungere
 più grande
 ragioni
 fine settimana
 mi chiedo
 confrontato
 sforzo
-
+finito
 
 immaginare
-
+impatto
 mancanza
-
+ultimo
 multipli
 più vecchio
-
-
+passato
+foto
 attività
 competizione
-
-
+diretto
+grande
 aumentato
-
+fortuna
 nomi
 risorse
 dovrebbe
 preso
 direttamente
 guidando
-
+maggiore
 il più grande
-
+macchina
 notare
 pianificazione
 mostrato
@@ -26664,11 +26664,11 @@ base
 auto
 effetti
 completamente
-
+altamente
 tenendo
 maschio
 realtà
-
+posto
 personaggi
 tanti
 prezzi
@@ -26677,8 +26677,8 @@ mostrando
 usa
 commenti
 significato
-
-
+missione
+attività
 
 afferma
 condizione
@@ -26690,13 +26690,13 @@ mettendo
 secondi
 stelle
 camminando
-
-
+scambio
+scoperta
 piazzato
 protezione
 raggiunto
-
-
+giro
+reale
 firmato
 tipi
 indossando
@@ -26752,7 +26752,7 @@ infatti
 
 prevenire
 rimosso
-
+fino a
 guai
 
 clienti
@@ -26884,7 +26884,7 @@ percorso
 testando
 valori
 camminato
-
+sì
 preoccupazione
 sviluppando
 pistole
@@ -26987,7 +26987,7 @@ intrattenimento
 campi
 merci
 appendere
-
+informazioni
 principalmente
 massimo
 offrendo
@@ -27118,7 +27118,7 @@ da vicino
 costantemente
 gara
 morti
-
+dipende
 disegnato
 tariffe
 altezza
@@ -27148,7 +27148,7 @@ immediato
 introduzione
 riconoscere
 riconosciuto
-
+registrato
 regolarmente
 in aumento
 stagioni
@@ -27323,7 +27323,7 @@ soffrire
 tracce
 
 bosco
-
+stato
 stati
 nazionale
 unito
@@ -27336,7 +27336,7 @@ servizi
 
 politico
 istruzione
-
+università
 programma
 dipartimento
 sesso
@@ -27345,7 +27345,7 @@ contea
 industria
 questioni
 aziende
-
+più alto
 politica
 società
 aggiunto
@@ -27358,15 +27358,15 @@ gestione
 centrale
 
 proprietà
-
+economico
 articolo
 tecnologia
 sito web
-
+consiglio
 finanziario
 unione
 carriera
-
+pubblicato
 sistemi
 scuole
 distretto
@@ -27394,7 +27394,7 @@ studi
 costruzione
 reddito
 dichiarazione
-
+centro
 sviluppato
 segretario
 storie
@@ -27404,13 +27404,13 @@ famiglie
 amministrazione
 cancro
 civile
-
+scorta
 commerciale
 operazione
 organizzazione
-
+analisi
 commissione
-
+matrimonio
 pazienti
 stabilito
 programmi
@@ -27422,10 +27422,10 @@ partiti
 pianta
 accordo
 nazione
-
+tassi
 agenzia
 cella
-
+costa
 droga
 dirigente
 sala
@@ -27433,12 +27433,12 @@ massa
 ufficiali
 operazioni
 
-
+prodotto
 candidatura
 intervista
 omicidio
 settentrionale
-
+precedente
 religioso
 specie
 discorso
@@ -27504,7 +27504,7 @@ moduli
 emesso
 medicina
 nucleare
-
+porto
 presenza
 cittadini
 elettrico
@@ -27540,7 +27540,7 @@ debito
 domestico
 storico
 abitazioni
-
+lancio
 nativo
 supremo
 sondaggio
@@ -27701,7 +27701,7 @@ clinico
 club
 
 intitolato
-
+andiamo
 prestiti
 plastica
 
@@ -28026,7 +28026,7 @@ valido
 agricoltura
 
 band
-
+commercio
 poliziotto
 torrente
 emozioni
@@ -29308,7 +29308,7 @@ elicottero
 
 infetto
 appassionato
-
+minore
 liberali
 obbligatorio
 fabbricato
@@ -29488,7 +29488,7 @@ limone
 
 polmone
 abbinato
-
+possente
 monetario
 romanzi
 nutrizione
@@ -29619,7 +29619,7 @@ snodo
 inevitabile
 indagando
 etichette
-
+mancante
 ride
 impaginazione
 foderato
@@ -30544,7 +30544,7 @@ squali
 gonna
 socialmente
 centro benessere
-
+punta
 
 imbottito
 sostanzialmente
@@ -30910,7 +30910,7 @@ soprannome
 osservatore
 al largo
 facoltativo
-
+papà
 parcheggiato
 incollare
 pioniere
@@ -33109,6 +33109,7 @@ colesterolo
 
 
 
+cucito
 
 
 
@@ -33914,6 +33915,7 @@ colesterolo
 
 
 
+vantaggi
 
 
 
@@ -34126,4 +34128,1602 @@ colesterolo
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+disponibile
+
+
+
+
+
+sfogliare
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+infuocato
+
+
+
+sciocco
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+materiali
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vibrazioni
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+professioni
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+punte
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+cavalcature
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+non
+non
+non
+non
+non è
+ho
+ho
+farò
+vorrei
+sei
+quello è
+non era
+non era
+lui è
+lui è
+lei è
+lei è
+c'è
+c'è
+sono
+sono
+cos'è
+cos'è
+non ho
+non ho
+non sono
+non sono
+non poteva
+non vorrebbe
+abbiamo
+farai
+farai
+hai
+ecco
+ecco
+chi è
+chi è
+non ha
+non ha
+faranno
+hanno
+faremo
+non è mica
+non è mica
+tu
+tuo
+grazie
+grazie
+grazie mille
+gente
+probabilmente
+probabilmente
+cerco
+cerco lavoro
+livello
+invito
+professioni
+professione
+alt
+però
+certo
+complimenti
+bentornato
+scusa
+scusa
+ok
+ok
+arrivo
+gruppo casuale
+sussurrami
+vincolato all'equipaggiamento
+vincolato alla raccolta
+vincolato all'account
+cure
+incantamento
+sì
+sì
+sì
+ci vediamo
+come stai
+e tu
+ricerca incursioni
+evocazioni
+artigiano
+tempo di recupero
+bottino rubato
+svendere
+costoso
+incursioni
+incursore
+formare gruppi
+cambiato livello
+scassinare
+cassetta
+cassette
+pile
+potenziamenti
+indebolito
+wow
+ingannato
+piagnucoloso
+giocatori casual
+cavillare
+schema
+elisir
+torio
+
+bracciale
+incantamenti
+livellare
+livellare
+maghi
+statistiche
+tempra
+agilità
+forza
+potere magico
+paladino sacro
+messaggio
+speroni
+canadese
+elitarismo
+immacolato
+crociato
+Segrete
+
+
+murloc vari
+scasso
+voi tutti
+probabilmente
+prerequisito
+requisito
+liv
+coccola
+coccole
+coccolato
+il fratello è
+alchi
+portali
+trasmutazione
+sentinella
+globo
+pala
+min
+in solo
+spammato
+stregoni
+giocatori sociali
+
+mar
+gio
+infernale
+stronzate
+risoluto
+rientrato
+pala
+gioco di ruolo
+grinta
+fendere armatura
 ]==])

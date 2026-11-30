@@ -1975,7 +1975,7 @@ panssaroitu skyscreamer
 panssaroitu Luminen aarnikotka
 panssaroitu titanium suojalasit
 haarniskat
-
+panssariseppä
 kädet
 kädet takana takaisin
 kädet soturi
@@ -3661,7 +3661,7 @@ syntymäpäivä
 syntymäpäivä kakku
 Syntymäpäiväjuhlat
 birthing liekki
-
+paras varuste
 bis varuste
 narttu
 valittaminen
@@ -5741,7 +5741,7 @@ raakalainen iske
 brutusk jousilaukaus
 brutusk ketju salama
 brutusk kutsu aura
-
+muuten
 kupla
 kupla ja abscess kutsu - mestari
 kupla säde
@@ -6126,7 +6126,7 @@ bwonsamdi luut jaksollinen pelko
 bwonsamdi's saapas
 bwonsamdi's rynnäkkö
 bwonsamdi's sisäänkäynti vaikutus
-
+toimesta
 Suurin piirtein
 Sääntöjen mukaan
 Kaavan mukaan
@@ -14936,7 +14936,7 @@ eric's tasku juoma
 
 eroding sade
 
-
+virhe
 error - ei kun mounted
 erunak menestys ping
 erunak näky aura 01
@@ -18567,7 +18567,7 @@ panssarihansikkaat unbound omistautuminen
 antoi
 gavis greyshield krediitti
 
-
+homo
 gazban vesi muoto
 katse
 katse occu'thar
@@ -18913,7 +18913,7 @@ gizlock's nukke pilkka
 gizlock's nukke pilkka vaikutus
 hyvä työ
 gjalerbron vanki sielu relay
-
+onnea
 
 jäätikkö laukku
 jäätikkö räjähdys
@@ -19822,7 +19822,7 @@ kasva -sta se
 kasva ylös
 grudging kunnioitus
 
-
+pakko mennä
 vartija
 vartija druidi
 vartija muinainen kuninkaat
@@ -20110,7 +20110,7 @@ siten
 
 hänet
 yrtti
-
+yrttien keruu
 Yrttiläinen
 yrtit
 lauma
@@ -20146,7 +20146,7 @@ hei kaverit
 hei siellä
 hei y'all
 hei2
-
+pidä hauskaa
 moi
 moi ystävä
 
@@ -20767,14 +20767,14 @@ minä hyvä kanssa että
 minä ei väsynyt
 minä speechless
 
-
+nöyrän mielipiteeni mukaan
 Kypsymätön
 Välittömästi
 maahanmuutto
 
 kuolematon
 immuuni
-
+mielestäni
 
 impending voitto
 keisarillinen vizier
@@ -20789,7 +20789,7 @@ improving minun taidot
 Improvisoida
 Improvisoida plan
 Improvisoida adapt overcome
-
+sisällä
 Ihan kohta
 erilainen liiga
 luola
@@ -21033,7 +21033,7 @@ mustasukkaisuus
 
 mulkku
 jerk pois
-
+jalokiviseppä
 jalokivaseppä
 jalokivaseppä online
 
@@ -21356,8 +21356,8 @@ taso raja
 taso ylös
 leveling ammatti
 leijua
-
-
+etsin ryhmää
+etsin jäseniä
 kirjasto
 kirjasto kirja
 
@@ -21436,9 +21436,9 @@ elävä rent vapaa
 Olohuone
 elävä alla kivi
 lisko
+haha
 
-
-
+hahaha
 ladata
 lataa
 Ladataan sisään
@@ -22136,7 +22136,7 @@ Seuraava aihe
 seuraava viikko
 Ensi viikonloppuna
 
-
+en valehtele
 kiva
 kiva chatti
 Mukava yhteisö
@@ -22872,13 +22872,13 @@ plus viisitoista avain
 plus kymmenen avain
 plus kaksikymmentä avain
 plus kaksi avain
-
+pliis
 Laita mulle PM
 tasku valitse
 runo
+siistiä
 
-
-
+siistiä
 piste
 piste ei palaa
 myrkky
@@ -23313,8 +23313,8 @@ releasing henki
 Olennainen
 Luotettava
 helpottunut
-
-
+kirjaudu uudelleen
+uudelleenkirjautuminen
 haluton
 uusintaversio
 muista
@@ -23377,7 +23377,7 @@ resoluutio
 päättäväisyys conflict
 uudelleensyntyminen
 
-
+talenttien nollaus
 
 kunnioitus
 vastata
@@ -23452,7 +23452,7 @@ Riskialtista
 joki
 
 rl kutsu
-
+just nyt
 rng
 rng siunattu minua
 rng hates minua
@@ -24014,7 +24014,7 @@ pienempi
 älykäs perse
 älykäs2
 murskaa
-
+huoh
 hymy
 iskeä
 savu
@@ -24464,7 +24464,7 @@ sunk hinta
 aurinkoinen
 auringonnousu
 auringonlasku
-
+mitä kuuluu
 super helppo
 loistava
 ylivoimainen
@@ -24634,7 +24634,7 @@ taverna
 vero
 taksi
 
-
+rehellisesti sanottuna
 tee
 opeta
 opettaja
@@ -26148,7 +26148,7 @@ olisi olla
 olisi ei
 olisi sinä pitää
 tekisi sinä mieli
-
+ei tekisi
 haava
 vau
 wow poletti
@@ -26170,10 +26170,10 @@ väärä käännös
 väärä2
 kirjoitti
 wrote väärä asia
-
+ostetaan
 mitä helvettiä
-
-
+myydään
+vaihdetaan
 wyvern
 wyvern pisto
 x marks kohde
@@ -26187,7 +26187,7 @@ x marks kohde
 
 
 
-
+joo joo
 
 vuosi
 vuosi2
@@ -26205,7 +26205,7 @@ kyllä3
 eilen
 vielä
 
-
+moi
 yo kaverit
 
 
@@ -26358,7 +26358,7 @@ sinun hautajaiset
 sinun posti
 sinun savior on täällä
 youre liian kiltti
-
+sinun omasi
 itsesi
 
 
@@ -26400,15 +26400,15 @@ en aio
 herra
 nuorukainen
 
-
-
+ei
+jep
 kutsu
 ruusu
 saatu
 
 aio
 haluta
-
+anna mulle
 en tiiä
 vähän
 vähän
@@ -26429,10 +26429,10 @@ tekee
 rouva
 
 pois päältä
-
+käytetty
 koskaan
-
-
+pois
+paljon
 julkinen
 naiset
 tapaus
@@ -26442,40 +26442,40 @@ työ
 palvelu
 käyttäen
 
-
+kurssi
 vähiten
-
+tarkoittaa
 uutiset
-
+kykenevä
 muut
 sosiaalinen
 tosiasia
 yksittäinen
-
-
-
+muu
+asia
+vähän
 menneisyys
 johtuen
-
+tulevaisuus
 onko
-
-
+lisää
+suuri
 taide
 saatavilla
 entinen
-
+lapset
 lista
 nykyinen
 kuulin
 opiskella
-
+itse
 opiskelijat
 sanat
 lauta
-
-
-
-
+hinta
+näyttää
+ongelma
+pisteet
 tulokset
 termi
 päivämäärä
@@ -26500,31 +26500,31 @@ kiinnostus
 pidempään
 arvoinen
 alueet
-
+tuli
 kirjat
 tarjota
 kysymykset
-
-
-
+suhde
+lähde
+arvo
 virallinen
-
+hinta-arvo
 malli
 kuva
 ryhmät
-
+päälle
 erilaiset
-
+johti
 alempi
 laatu
 mukana
-
-
+kieli
+herra
 liittyvä
 ehdot
 syntynyt
 päätti
-
+pidetty
 tällä hetkellä
 tapahtumat
 ulkomainen
@@ -26533,12 +26533,12 @@ vaikuttaa
 yksinkertaisesti
 
 alkoi
-
-
+hahmo
+ne
 osat
 säännöt
 menestys
-
+kohti
 tavat
 luotu
 seurasi
@@ -26557,12 +26557,12 @@ sallittu
 fanit
 kasvu
 sisältyy
-
+vastaus
 tietty
 vakio
 rajoitettu
 vaaditaan
-
+käytti
 kautta
 katson
 lisäys
@@ -26574,8 +26574,8 @@ naispuolinen
 yksilöllinen
 johtava
 mailia
-
-
+tietty
+alue
 osio
 laji
 kaikkialla
@@ -26590,23 +26590,23 @@ tasot
 manageri
 valokuva
 postasi
-
+turvallisuus
 kuulostaa
 joukkueet
 ilmoitti
 kysyn
 kokoelma
 jatkoi
-
+kulut
 suunniteltu
 odotettu
 tapahtuu
 sisältää
-
+erityisesti
 sopia
-
+yleensä
 tavoitteet
-
+pitää
 kiinnostunut
 tuomari
 linjat
@@ -26614,12 +26614,12 @@ materiaali
 nimetty
 
 tuote
-
+tavallinen
 yksikkö
 työntekijät
 ominaisuudet
 kasvava
-
+kuva
 enemmistö
 tarkoitti
 avaus
@@ -26627,61 +26627,61 @@ mielipide
 fyysinen
 saavuttaa
 suurin
-
+syyt
 viikonloppu
 ihmettelen
 verrattuna
 vaiva
 päättyi
-
+fani
 kuvitella
-
+vaikutus
 puute
 uusin
-
-
+useita
+vanhempi
 läpäisi
 kuvat
 aktiviteetit
 kilpailu
 suora
-
+suuri juhla
 lisääntynyt
 onni
 nimet
 resurssit
-
+oletettu
 kiinni
-
+suoraan
 ajaminen
 suurempi
-
+suurin
 kone
 huomata
-
+suunnittelu
 näytetty
 perus
 autot
 efektit
-
-
+täysin
+erittäin
 pitelen
 miespuolinen
 todellisuus
-
+paikka
 hahmot
-
+paljon kaikkea
 hinnat
 tarkoitus
 näytän
-
+käyttää
 kommentit
 merkitys
-
+tehtävä
 aktiviteetti
 sovellus
 väittää
-
+kunto
 lämpö
 korkein
 sijaitsee
@@ -26691,7 +26691,7 @@ sekuntia
 tähdet
 kävelen
 vaihto
-
+löytö
 sijoitettu
 suojaus
 saavutti
@@ -26752,7 +26752,7 @@ todellakin
 elokuvat
 estää
 
-
+asti
 vaikeuksia
 videot
 asiakkaat
@@ -26893,7 +26893,7 @@ kiinnostuksen kohteet
 sisäinen
 kirjeet
 kuuntelen
-
+maks
 
 nauhoitettu
 suhteellisen
@@ -26949,7 +26949,7 @@ salliessa
 kriisi
 toimitettu
 arvioitu
-
+pieni
 hetket
 
 sivut
@@ -26987,7 +26987,7 @@ viihde
 kentät
 tavarat
 roikkua
-
+infoa
 pääasiassa
 maksimi
 tarjoten
@@ -27118,7 +27118,7 @@ tarkasti
 jatkuvasti
 
 kuolemat
-
+riippuu
 
 maksut
 korkeus
@@ -27159,7 +27159,7 @@ lapsuus
 vertailu
 kattaa
 yksityiskohtainen
-
+maksu
 
 lajit
 musiikillinen
@@ -27239,7 +27239,7 @@ riippumatta
 
 
 tuloksena oleva
-
+kiire
 
 testattu
 temppu
@@ -27333,7 +27333,7 @@ kansainvälinen
 kehitys
 palvelut
 
-
+ei
 poliittinen
 koulutus
 korkeakoulu
@@ -27343,14 +27343,14 @@ seksi
 sotilaallinen
 piirikunta
 teollisuus
-
-
+ongelmat
+yritykset
 korkeampi
-
+politiikka
 yhteiskunta
 lisätty
 lääketieteellinen
-
+lasku
 tuotanto
 maat
 liittovaltion
@@ -27366,7 +27366,7 @@ neuvosto
 rahoituksellinen
 unioni
 ura
-
+julkaistu
 järjestelmät
 koulut
 piiri
@@ -27391,20 +27391,20 @@ kampanja
 kuvattu
 työpaikat
 opinnot
-
+rakentaminen
 tulot
 lausunto
-
+keskus
 kehitetty
 sihteeri
 tarinat
 vuotuinen
-
+sopimus
 perheet
 hallinto
 syöpä
 siviili
-
+varasto
 kaupallinen
 operaatio
 organisaatio
@@ -27412,32 +27412,32 @@ analyysi
 komissio
 avioliitto
 potilaat
-
+perustettu
 ohjelmat
 tiedot
 raportit
-
+liittyvä
 lait
 puolueet
 kasvi
-
+sopimus asiasta
 kansakunta
-
+hinnat
 virasto
 solu
 rannikko
 huume
-
+johtaja
 halli
 massa
 upseerit
-
+toiminnot
 
 tuotettu
 hakemus
 haastattelu
 murha
-
+pohjoinen
 aiempi
 uskonnollinen
 
@@ -27504,7 +27504,7 @@ lomakkeet
 
 lääketiede
 
-
+portti
 läsnäolo
 kansalaiset
 sähköinen
@@ -27701,10 +27701,10 @@ kliininen
 seurat
 
 
-
+mennään
 lainat
 muovi
-
+puoli
 ikääntynyt
 sopimuskokous
 
@@ -28026,7 +28026,7 @@ voimassa oleva
 maatalous
 väitetty
 bändit
-
+kauppa
 kyttä
 puro
 
@@ -28236,7 +28236,7 @@ univormu
 puinen
 mainokset
 ilmeinen
-
+pam
 luut
 
 vuosisadat
@@ -28590,7 +28590,7 @@ sanomalehdet
 ulompi
 happi
 jauhe
-
+käyttövoimana
 lupaukset
 lainaukset
 rasismi
@@ -28926,7 +28926,7 @@ tutkimusmatka
 
 
 huumori
-
+oivallus
 
 
 ateriat
@@ -29256,7 +29256,7 @@ säännös
 vapauttava
 vaativa
 
-
+sauva
 
 tuijottava
 tilastollinen
@@ -29488,7 +29488,7 @@ sitruuna
 
 keuhko
 yhteensopiva
-
+mahtava
 rahallinen
 romaanit
 ravitsemus
@@ -29566,7 +29566,7 @@ turvallisempi
 tuomittu vankeuteen
 palvelija
 kallo
-
+paikka
 patsas
 antautuminen
 
@@ -30150,7 +30150,7 @@ säilyttäminen
 papit
 yksityisesti
 
-
+vetää
 karsinta
 päättely
 toimittajat lehdessä
@@ -30910,7 +30910,7 @@ lempinimi
 tarkkailija
 avomeri
 valinnainen
-
+isi
 pysäköity
 liitä
 edelläkävijä
@@ -30999,7 +30999,7 @@ panttivanki
 kuumin
 yksilöllisesti
 väistämättä
-
+kestää
 liigat
 ilmoitukset
 lukutaito
@@ -32237,6 +32237,7 @@ kielto
 
 
 
+vieraanvarainen
 
 
 
@@ -32336,6 +32337,7 @@ kielto
 
 
 
+avattu
 
 
 
@@ -32354,6 +32356,7 @@ kielto
 
 
 
+kiinnittää
 
 
 
@@ -32380,6 +32383,7 @@ kielto
 
 
 
+jalokivet
 
 
 
@@ -32427,6 +32431,7 @@ kielto
 
 
 
+allekirjoitukset
 
 
 
@@ -32487,6 +32492,7 @@ kielto
 
 
 
+hukkunut
 
 
 
@@ -32587,6 +32593,7 @@ kielto
 
 
 
+lopullinen
 
 
 
@@ -32611,6 +32618,7 @@ kielto
 
 
 
+painajaiset
 
 
 
@@ -33101,6 +33109,7 @@ kielto
 
 
 
+ompelu
 
 
 
@@ -33906,6 +33915,7 @@ kielto
 
 
 
+edut
 
 
 
@@ -34126,4 +34136,1594 @@ kielto
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+saatavilla
+
+
+
+
+
+selata
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tulinen
+
+
+
+hölmö
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+matskut
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fiilis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ammatit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+piikit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ratsut
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ei tehnyt
+ei tehnyt
+ei
+ei
+ei ole
+olen
+olen
+aion
+haluaisin
+olet
+se on
+ei ollut
+ei ollut
+hän on
+hän on
+hän on nainen
+hän on nainen
+on olemassa
+on olemassa
+he ovat
+he ovat
+mikä on
+mikä on
+en ole
+en ole
+eivät ole
+eivät ole
+ei voinut
+ei haluaisi
+meillä on
+sinä tulet
+sinä tulet
+sinulla on
+tässä on
+tässä on
+kuka on
+kuka on
+ei ole hänellä
+ei ole hänellä
+he tulevat
+heillä on
+me tulemme
+ei oo
+ei oo
+sinä
+sinun
+kiitti
+kiitti
+kiitos paljon
+ihmiset
+luultavasti
+luultavasti
+etsin
+etsin töitä
+taso
+kutsu
+ammatit
+ammatti
+altit
+kuitenkin
+tietenkin
+onnittelut
+tervetuloa takaisin
+sori
+sori
+okei
+okei
+tulossa
+satunnainen ryhmä
+kuiskaa minulle
+sitoutuu varustettaessa
+sitoutuu poimittaessa
+tilisidonnainen
+parannukset
+lumous
+joo
+joo
+joo
+nähdään
+mitä kuuluu
+entä sinä
+raidihaku
+kutsunnat
+käsityöläinen
+jäähtymisaika
+varastettu loot
+alihinnoittelu
+kallis
+raidaaminen
+raidaaja
+ryhmittyminen
+vaihtanut kerrosta
+tiirikointi
+lukkolaatikko
+lukkolaatikot
+pinot
+buffit
+nerfattu
+vau
+huijattu
+valittava
+satunnaispelaajat
+saivarrella
+piirustus
+eliksiirit
+torium
+
+rannesuoja
+lumoukset
+tasojen nosto
+tasojen nosto
+velhot
+statsit
+kestävyys
+ketteryys
+voima
+loitsuvoima
+pyhä paladiini
+viesti
+kannukset
+kanadalainen
+elitismi
+koskematon
+ristiretkeläinen
+Vankila
+arkaniitti
+
+murlocit
+tiirikoida
+te kaikki
+varmaan
+esivaatimus
+vaatimus
+taso
+halata
+halit
+halattu
+veli on
+alkemisti
+portaalit
+transmutaatio
+vartio
+kuula
+pala
+min
+soolona
+spämmäsi
+manaajat
+sosiaaliset pelaajat
+YV
+ti
+to
+helvetillinen
+paskapuhe
+horjumaton
+kirjautui uudelleen
+palat
+roolipeli
+potku
+halkaise panssari
 ]==])
