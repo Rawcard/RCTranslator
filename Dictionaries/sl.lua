@@ -22238,7 +22238,7 @@ noob2
 rezanci
 poldan
 ne
-
+niti
 normalen
 normal ječa
 normal način
@@ -23852,7 +23852,7 @@ bi moral mi vzemi a zlomi
 bi moral mi poskusi ponovno
 rama
 naramnice
-
+ne bi smel
 
 krik
 pokaži
@@ -26698,7 +26698,7 @@ dosegel
 jahati
 kraljevski
 podpisan
-
+vrste
 nosim
 živali
 se pojavi
@@ -26706,7 +26706,7 @@ ideje
 obdržim
 zapiski
 dvignjen
-
+rešitev
 pesmi
 se je pojavil
 postane
@@ -26716,7 +26716,7 @@ omenil
 večinoma
 lastnik
 fotografije
-
+prej
 spoznati
 ostati
 lestvica
@@ -26725,7 +26725,7 @@ pogledi
 delujem
 dejanja
 generacija
-
+večji
 profil
 vrnil se
 sedež
@@ -26735,7 +26735,7 @@ razumevanje
 oblast
 postajati
 spomin
-
+vzpon
 služil
 zaloga
 zapravljanje
@@ -26744,25 +26744,25 @@ metoda
 zagotavlja
 ostaja
 uporabniki
-
+divji
 prispel
 nadaljuje
-
-
+največji
+res
 filmi
 preprečiti
 odstranjen
 do
-
+težave
 videi
 stranke
-
+vpliv
 proizvajati
-
+streljanje
 zapreti
 ozadje
 razredi
-
+končan
 kopija
 dragi
 psi
@@ -26776,32 +26776,32 @@ karte
 spreminjam
 tovariš
 uspelo
-
-
+zahteva
+palica
 lepota
 pogovor
 se konča
 obstoječ
-
+slike
 plačam
-
+dvigniti
 odgovornost
 rahlo
 predlagati
-
+misli
 zdraviti
 raznolikost
-
+orožje
 poškodba
 ponudbe
 naročil
-
+pripravljen
 referenca
-
+računi
 občinstvo
 bližje
 jedro
-
+iskren
 laži
 omeniti
 ukazi
@@ -26811,28 +26811,28 @@ stres
 okus
 odločitve
 vstopil
-
+povsem
 
 začeten
 povezave
 šteje
-
+par
 kosi
 seja
 zgornji
 gledal
-
-
+pripravljen na
+nesreča
 alternativa
 prinašam
-
+zmogljivost
 razprava
 dolžnost
 čustva
 letim
 mešati
 možnosti
-
+odstraniti
 znaki
 zapravljam
 podpiram
@@ -26840,11 +26840,11 @@ zdravljen
 obračam
 množica
 elementi
-
+napolnjen
 namenjen
 moči
 dobiček
-
+obleka
 vedenje
 telesa
 bratje
@@ -26856,14 +26856,14 @@ prvotno
 načrtovan
 kompleti
 uporabnik
-
+mlajši
 napadi
 kombiniran
 vsebuje
-
+tok
 naraščajoč
 metode
-
+izbran
 deljen
 obtičal
 predlagan
@@ -26871,21 +26871,21 @@ podprt
 učil
 dodajam
 omogoča
-
+uporabljen
 potrjeno
-
+vhod
 glave
 upam
 lažem
 bazen
 pullan
-
+pot
 shranjeno
 testiram
 vrednosti
 hodil
 ja
-
+skrb
 razvijajoč
 puške
 luknja
@@ -26898,7 +26898,7 @@ trop
 posnet
 razmeroma
 delim
-
+predan
 samozavest
 zadetki
 identiteta
@@ -26909,14 +26909,14 @@ lastniki
 objave
 razkrit
 razdeliti
-
+naloga
 prizadet
 odobren
 trdil
-
+glede na
 podaljšan
 dejavniki
-
+krivda
 ležati
 luči
 milijoni
@@ -26925,12 +26925,12 @@ pravilno
 zmanjšan
 zahteve
 zavarovati
-
+poleg tega
 kriviti
 zbran
 določiti
-
-
+zaslon
+primeri
 odpuščen
 identificiran
 lansiran
@@ -26942,37 +26942,37 @@ preostali
 zadel
 streli
 vizija
-
-
+kadarkoli
+zaskrbljen
 dovoljujoč
-
+začne
 kriza
 dostavljen
 ocenjen
 manjši
 trenutki
 nasproti
-
-
+strani
+ostal
 izbor
 streže
-
-
-
-
-
-
-
-
+boj
+tema
+običajno
+navaden
+nošenje
+izbrani
+kombinacija
+stranka
 režem
-
+želja
 odobreno
-
+ljudje
 stotine
 izboljšan
 v veliki meri
 smejem se
-
+popolno
 priporočiti
 napoten
 iskati
@@ -26983,7 +26983,7 @@ krilo
 ptice
 se ukvarjam
 režiran
-
+zabava
 polja
 blago
 viseti
@@ -26993,25 +26993,25 @@ maksimum
 ponujanje
 rezerva
 vračila
-
+vrsta vrstica
 delnice
 vstopnice
 ob strani
-
-
+pomoč
+udarec
 vez
 nadzorovan
 posli
 dostava
-
+zaslužiti
 naprave
-
+sanje
 užival
 razložil
 obrazi
 tekme
 milja
-
+gibanje
 spoznal
 registrirati se
 varčujem
@@ -27025,7 +27025,7 @@ usluga
 gost
 nebesa
 zaplet
-
+možnost
 naključen
 predstavljati
 ocene
@@ -27035,7 +27035,7 @@ stavek
 nasveti
 izurjen
 kup
-
+najljubši
 nered
 normalno
 zgodilo se je
@@ -27054,20 +27054,20 @@ jočem
 odvisno od
 izgovor
 strokovnjak
-
-
+pogosto
+milost
 upajmo
 prepoznati
 pomembnost
 položil
 slednji
-
+predmet
 partnerji
 nastopam
 perspektiva
 promovirati
 sobe
-
+hud
 domnevati
 žrtev
 žrtve
@@ -27077,10 +27077,10 @@ izbral
 globina
 zaslužil
 obstoj
-
-
+izkušnje
+izraz
 se odpravil
-
+način
 izvor
 prakse
 olajšanje
@@ -27089,34 +27089,34 @@ odpor
 ceste
 nekoliko
 ostajam
-
+gotovo
 napitnina
 posodobljeno
 preverjeno
 stalen
 datumi
-
+vrata
 gnan
 imperij
 razburljiv
+močno
 
-
-
+povezan
 sporočila
 tiskati
 nehati
 zavrnil
 poročam
-
+vid
 bistveno
 široko
 starosti
 privlačen
-
-
-
+kolo
+širok
+natančno
 nenehno
-
+tekmovanje
 smrti
 odvisno
 narisan
@@ -27128,7 +27128,7 @@ porcija
 surov
 regije
 zastopan
-
+vzorec
 sedeži
 trpljenje
 končen
@@ -27137,34 +27137,34 @@ se sprašujem
 priložen
 napaden
 samodejno
-
+kratek
 ravnanje
 desetletje
 razlike
 strokovnjaki
 izrazil
 fantazija
-
+takojšen
 uvod
-
+prepoznati
 prepoznan
 registriran
 redno
-
+naraščajoč
 sezone
 preživeti
 priča
-
+možnosti
 otroštvo
 primerjava
 pokriva
 podroben
 pristojbina
-
-
+poškodovan
+vrste stvari
 glasben
-
-
+predmeti
+nasproten
 organiziran
 zaščiten
 nameni
@@ -27177,14 +27177,14 @@ kravata
 
 jardi
 odobritev
-
+poskusi
 prvaki
 vsebovati
 jajca
 enakovreden
-
+precej
 ustanovljen
-
+funkcije
 viseč
 notranjost
 otoki
@@ -27440,12 +27440,12 @@ umor
 severni
 predhoden
 verski
-
+vrsta
 govor
 mesta
 povpraševanje
 motor
-
+viri
 južni
 blagovna znamka
 
@@ -27459,9 +27459,9 @@ zaposleni
 fundacija
 posamezniki
 voditelji
-
+glavni
 projekti
-
+predsednik
 izdaja
 inštitut
 narodi
@@ -27469,7 +27469,7 @@ firma
 televizija
 dolarji
 vzhodni
-
+funkcija
 trženje
 materiali
 standardi
@@ -27477,7 +27477,7 @@ koncept
 droge
 stanovanja
 revija
-
+delo
 vodstvo
 programska oprema
 vozilo
@@ -27492,16 +27492,16 @@ mladina
 sredstva
 magazin
 modeli
-
+vera
 spletišča
 navedeno
 učitelji
 splet
 zaliv
 
-
+številke
 obrazci
-
+izdan
 medicina
 jedrski
 portal
@@ -27523,12 +27523,12 @@ industrijski
 skupen
 rastline
 politike
-
+predlagan
 nakup
 podpredsednik
 umetnosti
 zmenki
-
+zagotoviti
 okoljski
 inteligenca
 delovna sila
@@ -27536,8 +27536,8 @@ vojaki
 odvetnik
 banke
 stavbe
-
-
+dolg
+domač
 zgodovinski
 domovi
 izid
@@ -27561,36 +27561,36 @@ umetniki
 naprava
 doba
 nepovratna sredstva
-
+odrasel
 pravnik
 ukrepi
 organizacije
 razmerja
-
+zahteva da
 znanstven
 testi
 zloraba
-
-
+podjetja
+volitve
 objekti
 liberalen
 sektor
 ulice
 
-
+pod
 
 lastnosti
 davki
-
-
+dejanja
+letalo
 aplikacije
 aretiran
 konflikt
 korporativen
-
+razprava
 distribucija
 dokumenti
-
+filmi
 dame
 prebivalci
 prihodki
@@ -27624,11 +27624,11 @@ objekt
 časopis
 slikarstvo
 republika
-
+statistika
 ozemlje
 odrasli
 vplivati
-
+imenovan
 oborožen
 okoliščine
 komunikacije
@@ -27650,15 +27650,15 @@ predstavnik
 shema
 transport
 dvorišče
-
+sredstva
 kandidati
 potrošnik
-
+ustvarjanje
 opredeljen
 vozniki
 zaposlitev
 ekskluziven
-
+proizvodnja
 osebje
 
 revolucija
@@ -27668,9 +27668,9 @@ namestnik
 zdravniki
 elektronski
 tovarna
-
+notranjost
 zakonodaja
-
+plošča
 osebnost
 maloprodaja
 ladje
@@ -27690,7 +27690,7 @@ zunanji
 licenca
 predsedniški
 predstavniki
-
+dostava
 kajenje
 para
 utrpel
@@ -27699,8 +27699,8 @@ posvojen
 kampus
 kliničen
 klubi
-
-
+obramba
+upravičen
 gremo
 posojila
 plastika

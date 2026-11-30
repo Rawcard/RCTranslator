@@ -21679,7 +21679,7 @@ mestres
 domini
 domini estadística
 partit
-
+col·lega
 matemàtiques
 mathematically millor
 mat
@@ -22238,7 +22238,7 @@ novell
 fideus
 migdia
 nop
-
+ni
 normal
 normal masmorra
 normal mode
@@ -22664,7 +22664,7 @@ paper
 paràlisi
 
 perdó
-
+París
 parc
 aparcament
 parlament
@@ -23637,7 +23637,7 @@ escarlata monastery
 scatter tret
 escenari
 escena
-
+horari
 beca
 
 escola
@@ -23852,7 +23852,7 @@ hauria nosaltres agafar a trencar
 hauria nosaltres intentar de nou
 espatlla
 espatlleres
-
+no hauria de
 
 crit
 mostrar
@@ -25757,7 +25757,7 @@ feble
 
 
 debilitat
-
+riquesa
 arma
 arma dany
 arma2
@@ -26698,8 +26698,8 @@ arribat
 muntar
 reial
 signat
-
-
+tipus
+portant
 
 apareix
 idees
@@ -26715,17 +26715,17 @@ cobert
 esmentat
 majoritàriament
 propietari
-
+fotos
 anteriorment
 adonar-se
 quedar-se
-
+escala
 separat
 opinions
 actuant
 accions
 generació
-
+més gran
 perfil
 ha tornat
 seient
@@ -26746,25 +26746,25 @@ queda
 usuaris
 salvatge
 ha arribat
-
-
+continua
+més gran de tots
 de fet
 pel·lícules
 prevenir
 eliminat
 fins
-
+problemes
 vídeos
 clients
 influència
 produir
-
-
+tiroteig
+tancar
 fons
 
 completat
-
-
+còpia
+estimat
 gossos
 esforços
 amfitrió
@@ -26774,31 +26774,31 @@ unitats
 equilibri
 cartes
 canviant
-
+company
 ha aconseguit
 sol·licitud
-
+pal
 bellesa
 conversa
 acaba
 existent
 imatges
 pagant
-
+alçar
 responsabilitat
 lleugerament
 suggerir
 pensaments
 tractar
 varietat
-
+armes
 lesió
 ofertes
 demanat
 preparat
 referència
 comptes
-
+públic
 més a prop
 nucli
 
@@ -26811,7 +26811,7 @@ estrès
 gust
 
 ha entrat
-
+del tot
 
 inicial
 enllaços
@@ -26819,12 +26819,12 @@ importa
 parell
 peces
 sessió
-
+superior
 he vist
 disposat
 
 alternativa
-
+portant cap
 capacitat
 discussió
 deure
@@ -26836,22 +26836,22 @@ treure
 senyals
 gastant
 donant suport
-
+tractat
 girant
 multitud
 
-
+ple
 previst
 poders
-
-
+benefici
+vestit
 comportament
 cossos
 germans
 creant
 va créixer
 llistat
-
+mínim
 originalment
 planificat
 conjunts
@@ -26860,8 +26860,8 @@ més jove
 atacs
 combinat
 conté
-
-
+flux
+creixent
 mètodes
 seleccionat
 compartit
@@ -26873,9 +26873,9 @@ afegint
 permet
 aplicat
 confirmat
-
-
-
+entrada
+caps
+esperant
 mentint
 piscina
 pullejat
@@ -26885,21 +26885,21 @@ provant
 valors
 ha caminat
 sí
-
+preocupació
 desenvolupant
 armes de foc
 forat
 interessos
 intern
-
+cartes
 escoltant
 màx
-
+paquet
 enregistrat
 relativament
 compartint
-
-
+compromès
+confiança
 cops
 identitat
 pistes
@@ -26916,7 +26916,7 @@ reclamat
 tenint en compte
 allargat
 
-
+culpa
 estirar-se
 llums
 milions
@@ -26925,30 +26925,30 @@ correctament
 reduït
 requisits
 assegurar
-
+a més
 culpar
 recollit
 determinar
-
+pantalla
 exemples
 acomiadat
 identificat
-
+llançat
 
 m'he adonat
-
+passant
 posicions
 restant
 ha marcat
 trets
 visió
 sempre que
-
+preocupat
 permetent
-
+comença
 crisi
 lliurat
-
+estimat aprox
 menor
 
 oposat
@@ -26956,29 +26956,29 @@ pàgines
 va romandre
 selecció
 servint
-
+lluita
 tema
 típicament
 habitual
-
-
+portant
+escollit
 combinació
-
+client
 tallant
-
+desig
 concedit
 
 centenars
-
+millorat
 en gran part
 rient
 perfectament
 recomanar
 referit
 buscar
-
+sol
 incapaç
-
+molest
 ala
 ocells
 gestionant
@@ -26991,14 +26991,14 @@ informació
 principalment
 màxim
 oferint
-
+reserva
 devolucions
 fila
-
+accions
 entrades
-
+a part
 assistència
-
+cop
 vincle
 controlat
 tractes
@@ -27011,33 +27011,33 @@ ha explicat
 cares
 partides
 milla
-
+moviment
 s'ha adonat
 registrar-se
 estalviant
-
+cantant
 eines
 avís
 guerres
 dècades
 dibuix
 
-
-
+convidat
+cel
 trama
 possibilitat
 aleatori
 representar
 ressenyes
 escenes
-
+buscant
 frase
 consells
 entrenat
 munt
 preferida
 desordre
-
+normalment
 va passar
 progenitor
 
@@ -27054,20 +27054,20 @@ plorant
 depenent de
 excusa
 
-
+sovint
 gràcia
 tant de bo
 identificar
 importància
 va posar
 aquest últim
-
+objecte
 socis
-
+actuant
 perspectiva
 promoure
 habitacions
-
+greu
 suposar
 víctima
 víctimes
@@ -27085,9 +27085,9 @@ origen
 pràctiques
 alleujament
 substituït
-
+resistència
 carreteres
-
+una mica
 quedant-me
 segurament
 propina
@@ -27099,7 +27099,7 @@ portes
 impulsat
 imperi
 emocionant
-
+molt
 
 enllaçat
 missatges
@@ -27107,13 +27107,13 @@ imprimir
 deixar-ho
 va refusar
 informant
-
+vista
 significativament
 àmpliament
 edats
 atractiu
 bici
-
+ampli
 de prop
 constantment
 concurs
@@ -27128,11 +27128,11 @@ porció
 cru
 
 representat
-
+mostra
 seients
 patiment
 definitiu
-
+desconegut
 preguntant-me
 adjunt
 atacat
@@ -27153,7 +27153,7 @@ regularment
 en augment
 temporades
 sobreviure
-
+testimoni
 possibilitats
 infància
 comparació
@@ -27161,16 +27161,16 @@ cobreix
 detallat
 tarifa
 ferit
+tipus de coses
 
-
-
-
+objectes
+oposat
 organitzat
 protegit
 propòsits
-
+cita
 declaracions
-
+sospitós
 jurar
 tècniques
 corbata
@@ -27182,9 +27182,9 @@ campions
 contenir
 ous
 
-
+bastant
 fundat
-
+funcions
 penjat
 interior
 illes
@@ -27446,22 +27446,22 @@ ciutats
 demanda
 motor
 fonts
-
-
+del sud
+marca
 cèntim
 
 finca
 moda
+fons
 
-
-
+base
 empleats
 fundació
 individus
 líders
-
+principal
 projectes
-
+president
 edició
 institut
 nacions
@@ -27477,7 +27477,7 @@ concepte
 drogues
 habitatge
 revista
-
+treball
 lideratge
 programari
 
@@ -27489,11 +27489,11 @@ operant
 presentat
 violència
 joventut
-
+fons diners
 magazín
 
 religió
-
+llocs
 declarat
 professors
 
@@ -27520,15 +27520,15 @@ clima
 comunitats
 governador
 
-
+conjunt
 plantes
 polítiques
 proposat
-
+compra
 
 
 cites
-
+assegurar
 ambiental
 intel·ligència
 mà d'obra
@@ -27582,7 +27582,7 @@ finances
 propietats
 impostos
 actes
-
+avió
 aplicacions
 arrestat
 conflicte
@@ -27590,7 +27590,7 @@ corporatiu
 debat
 distribució
 
-
+pel·lícules
 senyores
 
 recaptació
@@ -27605,7 +27605,7 @@ ministeri
 estadi
 botigues
 
-
+presó
 suïcidi
 
 va votar
@@ -27621,8 +27621,8 @@ oportunitats
 
 educatiu
 instal·lació
-
-
+diari
+pintura
 república
 estadístiques
 territori
@@ -27634,7 +27634,7 @@ circumstàncies
 comunicacions
 preocupacions
 dòlar
-
+gènere
 
 va dur a terme
 definició
@@ -27658,7 +27658,7 @@ definit
 conductors
 ocupació
 exclusiu
-
+fabricació
 personal
 primer ministre
 revolució
@@ -27699,7 +27699,7 @@ adoptat
 
 clínic
 
-
+defensa
 titulat
 anem
 préstecs

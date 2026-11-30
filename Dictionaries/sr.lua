@@ -2922,7 +2922,7 @@ balnazzar preobrazi ošamuti
 bum
 bambina's osveta
 prevaren
-
+zabrana
 ban to
 
 ban's bomba
@@ -3493,7 +3493,7 @@ dodela of ironstar
 dodela of moltenfist
 dodela of shadowforge
 dodela of thaurissan
-
+oklada
 beta
 beta mužjak
 bethekk's blagoslov
@@ -13205,7 +13205,7 @@ dual sečiva
 dvostruk rukovati
 dual wield 2h test
 ducal's konj okini
-
+stari
 due na
 dvoboj
 dvoboj aura proveri
@@ -22238,7 +22238,7 @@ početnik
 rezanci
 podne
 ne ne
-
+niti
 normalan
 normal tamnica
 normal režim
@@ -23597,7 +23597,7 @@ krvav pools
 ošamuti
 ošamuti to
 safir
-
+sjedio
 zadovoljan
 zadovoljavajuć
 subota
@@ -23852,7 +23852,7 @@ trebalo bi mi uzmi a slomi
 trebalo bi mi pokušaj ponovo
 rame
 naramenice
-
+ne bi trebao
 
 povik
 pokaži
@@ -26716,7 +26716,7 @@ pomenuo
 uglavnom
 vlasnik
 fotke
-
+prethodno
 shvatiti
 ostati
 skala
@@ -26725,7 +26725,7 @@ stavovi
 glumim
 akcije
 generacija
-
+veći
 profil
 vratio se
 sedište
@@ -26739,15 +26739,15 @@ uspon
 služio
 zaliha
 otpad
-
+događa se
 metod
 pruža
-
+ostaje
 korisnici
 divlji
 stigao
 nastavlja
-
+najveći
 zaista
 filmovi
 sprečiti
@@ -26756,9 +26756,9 @@ do
 nevolja
 video snimci
 kupci
-
+utjecaj
 proizvoditi
-
+pucnjava
 zatvoriti
 pozadina
 klase
@@ -26777,21 +26777,21 @@ menjam
 
 uspeo
 zahtev
-
+štap
 lepota
 razgovor
 završava se
 postojeći
-
+slike
 plaćam
 podići
 odgovornost
-
+malo
 predložiti
-
+misli
 lečiti
 raznolikost
-
+oružje
 povreda
 ponude
 naručio
@@ -26801,7 +26801,7 @@ nalozi
 publika
 bliže
 jezgro
-
+iskren
 laži
 pomenuti
 naređenja
@@ -26811,21 +26811,21 @@ stres
 ukus
 odluke
 ušao
-
+potpuno
 
 početni
 linkovi
 bitno je
-
+par
 komadi
 sesija
 gornji
 gledao
-
-
+spreman
+nesreća
 alternativa
 donosim
-
+kapacitet
 diskusija
 dužnost
 osećanja
@@ -26842,7 +26842,7 @@ gužva
 elementi
 
 namenjen
-
+moći
 
 odelo
 ponašanje
@@ -26861,7 +26861,7 @@ napadi
 kombinovan
 sadrži
 tok
-
+rastući
 metode
 izabran
 deljen
@@ -26873,7 +26873,7 @@ dodajem
 dozvoljava
 primenjen
 potvrđeno
-
+ulaz
 glave
 nadam se
 lažem
@@ -26885,7 +26885,7 @@ testiram
 vrednosti
 hodao
 da
-
+briga
 razvijajući
 puške
 rupa
@@ -26907,9 +26907,9 @@ meriti
 brojni
 vlasnici
 objave
-
-
-
+otkriven
+podijeljen
+zadatak
 pogođen
 odobren
 tvrdio
@@ -26929,11 +26929,11 @@ osim toga
 kriviti
 prikupljen
 odrediti
-
+zaslon
 primeri
 otpušten
 identificiran
-
+pokrenut
 način rada
 primetio
 prolazeći
@@ -26943,9 +26943,9 @@ zabio
 pucnji
 vizija
 kad god
-
+zabrinut
 dopuštajući
-
+počinje
 kriza
 isporučen
 procenjen
@@ -26953,21 +26953,21 @@ manji
 trenuci
 nasuprot
 stranice
-
+ostao
 
 posluživanje
-
+borba
 tema
-
+obično
 uobičajen
-
-
-
+noseći
+izabran
+kombinacija
 kupac
 režem
-
+želja
 odobreno
-
+ljudi
 stotine
 poboljšan
 umnogome
@@ -26983,23 +26983,23 @@ krilo
 ptice
 nosim se s
 režiran
-
+zabava
 polja
 roba
 visiti
 
-
+uglavnom pretežno
 maksimum
 nudeći
 
 povrati
-
+red
 
 ulaznice
 po strani
-
-
-
+pomoć
+udarac
+veza
 kontroliran
 poslovi
 dostava
@@ -27021,9 +27021,9 @@ upozorenje
 ratovi
 decenije
 crtež
-
+usluga
 gost
-
+raj
 radnja
 mogućnost
 nasumičan
@@ -27054,8 +27054,8 @@ plačem
 ovisno o
 izgovor
 stručnjak
-
-
+često
+milost
 nadam se da
 identificirati
 važnost
@@ -27067,7 +27067,7 @@ nastupam
 perspektiva
 promovirati
 sobe
-
+težak
 pretpostaviti
 žrtva
 žrtve
@@ -27095,16 +27095,16 @@ ažurirano
 provereno
 stalan
 datumi
-
+vrata
 vođen
 
 uzbudljiv
 jako
 
-
+povezan
 poruke
 odštampati
-
+odustati
 odbio
 prijavljujem
 prizor
@@ -27112,8 +27112,8 @@ značajno
 široko
 doba
 privlačan
-
-
+bicikl
+širok
 pomno
 neprestano
 natjecanje
@@ -27128,7 +27128,7 @@ porcija
 sirov
 regije
 zastupljen
-
+uzorak
 sedišta
 patnja
 konačan
@@ -27137,8 +27137,8 @@ pitajući se
 priložen
 napadnut
 automatski
-
-
+kratak
+ponašanje
 decenija
 razlike
 stručnjaci
@@ -27150,7 +27150,7 @@ prepoznati
 prepoznat
 registriran
 redovno
-
+rastući gore
 sezone
 preživeti
 svedok
@@ -27163,8 +27163,8 @@ naknada
 povređen
 vrste
 muzički
-
-
+objekti
+protiv
 organiziran
 zaštićen
 svrhe
@@ -27182,7 +27182,7 @@ prvaci
 sadržavati
 jaja
 ekvivalent
-
+prilično
 osnovan
 
 viseći
@@ -27440,7 +27440,7 @@ ubistvo
 severni
 prethodni
 verski
-
+vrsta
 govor
 gradovi
 potražnja
@@ -27459,9 +27459,9 @@ zaposleni
 fondacija
 pojedinci
 vođe
-
+glavni
 projekti
-
+predsednik
 izdanje
 institut
 narodi
@@ -27523,12 +27523,12 @@ industrijski
 zajednički
 biljke
 politike
-
-
+predložen
+kupovina
 potpredsednik
 umetnosti
 izlasci
-
+osigurati
 ekološki
 inteligencija
 radna snaga
@@ -27536,7 +27536,7 @@ vojnici
 advokat
 banke
 zgrade
-
+dug
 domaći
 istorijski
 domovi
@@ -27555,7 +27555,7 @@ zvaničnici
 izveden
 odnosi
 prevoz
-
+poslovi
 žalba
 umetnici
 uređaj
@@ -27565,32 +27565,32 @@ odrastao
 pravnik
 mere
 organizacije
-
+odnosi
 zahteva
 naučni
 testovi
 zlostavljanje
 preduzeća
-
+izbori
 objekti
 liberalan
 sektor
 ulice
 
-
+pod
 finansije
 svojstva
 porezi
 dela
-
+avion
 aplikacije
 uhapšen
-
+sukob
 korporativni
 rasprava
 distribucija
 dokumenti
-
+filmovi
 dame
 stanovnici
 prihodi
@@ -27605,7 +27605,7 @@ ministarstvo
 stadion
 prodavnice
 urednik
-
+zatvor
 samoubistvo
 vozila
 glasao
@@ -27620,13 +27620,13 @@ prilike
 papiri
 
 obrazovni
-
+objekt
 novine
 slikarstvo
 republika
-
+statistika
 teritorija
-
+odrasli
 uticati
 imenovan
 naoružan
@@ -27645,12 +27645,12 @@ akademija
 hemijski
 indeks
 opozicija
-
+program
 predstavnik
 shema
 transport
 dvorište
-
+imovina
 kandidati
 potrošač
 stvaranje
@@ -27658,7 +27658,7 @@ definisan
 vozači
 zaposlenje
 ekskluzivan
-
+proizvodnja
 osoblje
 premijer
 revolucija
@@ -27670,7 +27670,7 @@ elektronski
 fabrika
 unutrašnjost
 zakonodavstvo
-
+ploča
 ličnost
 maloprodaja
 brodovi
@@ -27699,7 +27699,7 @@ usvojen
 kampus
 klinički
 klubovi
-
+odbrana
 naslovljen
 idemo
 zajmovi

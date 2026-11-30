@@ -2922,7 +2922,7 @@ balnazzar preobrazi omami
 bum
 bambina's osveta
 prevaren
-
+zabrana
 ban to
 ban taunts mogu
 ban's bomba
@@ -3493,7 +3493,7 @@ dodjela od ironstar
 dodjela od moltenfist
 dodjela od shadowforge
 dodjela od thaurissan
-
+oklada
 beta
 beta muško
 bethekk's blagoslov
@@ -13205,7 +13205,7 @@ dual oštrice
 dvostruk rukovati
 dual wield 2h test
 ducal's konj okidač
-
+stari
 due do
 dvoboj
 dvoboj aura provjeri
@@ -21009,7 +21009,7 @@ to je windy
 to je vrijedan to
 to je tvoj odluka
 talijanski
-
+Italija
 predmet
 predmet razina
 predmeti
@@ -22238,7 +22238,7 @@ početnik
 rezanci
 Podne
 ne ne
-
+niti
 normalan
 normal tamnica
 normal način
@@ -22919,7 +22919,7 @@ portugalski
 pozicija
 pozitivan
 moguć
-
+možda
 stup
 stup da
 lonac podijeli
@@ -23597,7 +23597,7 @@ krvavocrven pools
 sok
 sok to
 safir
-
+sjedio
 zadovoljan
 Zadovoljavajuće
 subota
@@ -23852,7 +23852,7 @@ trebao mi uzmi slomi
 trebao mi pokušaj opet
 rame
 ramena
-
+ne bi trebao
 
 vika
 pokaži
@@ -26713,10 +26713,10 @@ postaje
 pokriven
 mentalni
 spomenuo
-
+uglavnom
 vlasnik
 fotke
-
+prethodno
 shvatiti
 ostati
 skala
@@ -26725,7 +26725,7 @@ stavovi
 glumim
 akcije
 generacija
-
+veći
 profil
 vratio se
 sjedalo
@@ -26738,16 +26738,16 @@ memorija
 uspon
 služio
 zaliha
-
-
+otpad
+događa se
 metoda
 pruža
-
+ostaje
 korisnici
 divlji
 stigao
 nastavlja
-
+najveći
 doista
 filmovi
 spriječiti
@@ -26756,9 +26756,9 @@ do
 nevolja
 videi
 kupci
-
+utjecaj
 proizvoditi
-
+pucnjava
 zatvoriti
 pozadina
 klase
@@ -26776,32 +26776,32 @@ karte
 mijenjam
 drug
 uspio
-
-
+zahtjev
+štap
 ljepota
 razgovor
 završava
 postojeći
-
+slike
 plaćam
 podići
 odgovornost
-
+malo
 predložiti
-
+misli
 liječiti
 raznolikost
-
+oružje
 ozljeda
 ponude
 naručio
 pripremljen
 referenca
-
+računi
 publika
 bliže
 jezgra
-
+iskren
 laži
 spomenuti
 naredbe
@@ -26811,21 +26811,21 @@ stres
 okus
 odluke
 ušao
-
+potpuno
 
 početni
 linkovi
 bitno je
-
+par
 komadi
 sesija
 gornji
 gledao
-
-
+spreman
+nesreća
 alternativa
 donosim
-
+kapacitet
 rasprava
 dužnost
 osjećaji
@@ -26842,7 +26842,7 @@ gomila
 elementi
 napunjen
 namijenjen
-
+moći
 
 odijelo
 ponašanje
@@ -26860,10 +26860,10 @@ mlađi
 napadi
 kombiniran
 sadrži
-
-
+tok
+rastući
 metode
-
+odabran
 dijeljen
 zapeo
 predložen
@@ -26872,8 +26872,8 @@ učio
 dodajem
 dopušta
 primijenjen
-
-
+potvrđen
+ulaz
 glave
 nadam se
 lažem
@@ -26885,7 +26885,7 @@ testiram
 vrijednosti
 hodao
 da
-
+briga
 razvijajući
 puške
 rupa
@@ -26898,7 +26898,7 @@ maks
 snimljen
 relativno
 dijelim
-
+predan
 samopouzdanje
 pogoci
 identitet
@@ -26907,9 +26907,9 @@ mjeriti
 brojni
 vlasnici
 objave
-
-
-
+otkriven
+podijeljen
+zadatak
 pogođen
 odobren
 tvrdio
@@ -26929,11 +26929,11 @@ osim toga
 kriviti
 prikupljen
 odrediti
-
+zaslon
 primjeri
 otpušten
 identificiran
-
+pokrenut
 način rada
 primijetio
 prolazeći
@@ -26943,31 +26943,31 @@ zabio
 hici
 vizija
 kad god
-
+zabrinut
 dopuštajući
-
+počinje
 kriza
 isporučen
 procijenjen
 manji
 trenuci
-
+suprotan
 stranice
-
+ostao
 odabir
 posluživanje
-
+borba
 tema
-
+obično
 uobičajen
-
-
-
+noseći
+izabran
+kombinacija
 kupac
 režem
-
+želja
 odobreno
-
+ljudi
 stotine
 poboljšan
 uvelike
@@ -26983,23 +26983,23 @@ krilo
 ptice
 nosim se s
 režiran
-
+zabava
 polja
 roba
 visjeti
 
-
+uglavnom pretežno
 maksimum
 nudeći
 rezerva
 povrati
-
+red
 dionice
 ulaznice
 po strani
-
-
-
+pomoć
+udarac
+veza
 kontroliran
 poslovi
 dostava
@@ -27021,9 +27021,9 @@ upozorenje
 ratovi
 desetljeća
 crtež
-
+usluga
 gost
-
+raj
 radnja
 mogućnost
 nasumičan
@@ -27038,7 +27038,7 @@ hrpa
 omiljen
 nered
 normalno
-
+dogodilo se
 roditelj
 trajan
 zadovoljstvo
@@ -27054,8 +27054,8 @@ plačem
 ovisno o
 izgovor
 stručnjak
-
-
+često
+milost
 nadam se da
 identificirati
 važnost
@@ -27067,7 +27067,7 @@ nastupam
 perspektiva
 promovirati
 sobe
-
+težak
 pretpostaviti
 žrtva
 žrtve
@@ -27095,16 +27095,16 @@ ažurirano
 provjereno
 stalan
 datumi
-
+vrata
 vođen
 carstvo
 uzbudljiv
 jako
 
-
+povezan
 poruke
 ispisati
-
+odustati
 odbio
 prijavljujem
 prizor
@@ -27112,11 +27112,11 @@ značajno
 široko
 doba
 privlačan
-
-
+bicikl
+širok
 pomno
 neprestano
-
+natjecanje
 smrti
 ovisi
 nacrtan
@@ -27128,7 +27128,7 @@ porcija
 sirov
 regije
 zastupljen
-
+uzorak
 sjedala
 patnja
 konačan
@@ -27137,8 +27137,8 @@ pitajući se
 priložen
 napadnut
 automatski
-
-
+kratak
+ponašanje
 desetljeće
 razlike
 stručnjaci
@@ -27150,7 +27150,7 @@ prepoznati
 prepoznat
 registriran
 redovito
-
+rastući gore
 sezone
 preživjeti
 svjedok
@@ -27163,8 +27163,8 @@ naknada
 ozlijeđen
 vrste
 glazbeni
-
-
+objekti
+protiv
 organiziran
 zaštićen
 svrhe
@@ -27182,7 +27182,7 @@ prvaci
 sadržavati
 jaja
 ekvivalent
-
+prilično
 osnovan
 funkcije
 viseći
@@ -27440,7 +27440,7 @@ ubojstvo
 sjeverni
 prethodni
 vjerski
-
+vrsta
 govor
 gradovi
 potražnja
@@ -27459,9 +27459,9 @@ zaposlenici
 zaklada
 pojedinci
 vođe
-
+glavni
 projekti
-
+predsjednik
 izdanje
 institut
 narodi
@@ -27493,7 +27493,7 @@ sredstva
 magazin
 modeli
 religija
-
+stranice
 navedeno
 učitelji
 
@@ -27501,7 +27501,7 @@ zaljev
 
 brojke
 obrasci
-
+izdan
 medicina
 nuklearni
 portal
@@ -27523,12 +27523,12 @@ industrijski
 zajednički
 biljke
 politike
-
-
+predložen
+kupnja
 potpredsjednik
 umjetnosti
 izlasci
-
+osigurati
 ekološki
 inteligencija
 radna snaga
@@ -27536,7 +27536,7 @@ vojnici
 odvjetnik
 banke
 zgrade
-
+dug
 domaći
 povijesni
 domovi
@@ -27555,7 +27555,7 @@ dužnosnici
 izveden
 odnosi
 prijevoz
-
+poslovi
 žalba
 umjetnici
 uređaj
@@ -27565,32 +27565,32 @@ odrastao
 pravnik
 mjere
 organizacije
-
+odnosi
 zahtijeva
 znanstveni
 testovi
 zlostavljanje
 poduzeća
-
+izbori
 objekti
 liberalan
 sektor
 ulice
 
-
+pod
 financije
 svojstva
 porezi
 djela
-
+zrakoplov
 aplikacije
 uhićen
-
+sukob
 korporativni
-
+rasprava
 distribucija
 dokumenti
-
+filmovi
 dame
 stanovnici
 prihodi
@@ -27605,7 +27605,7 @@ ministarstvo
 stadion
 trgovine
 urednik
-
+zatvor
 samoubojstvo
 vozila
 glasao
@@ -27620,13 +27620,13 @@ prilike
 papiri
 
 obrazovni
-
+objekt
 novine
 slikarstvo
 republika
-
+statistika
 teritorij
-
+odrasli
 utjecati
 imenovan
 naoružan
@@ -27645,12 +27645,12 @@ akademija
 kemijski
 indeks
 oporba
-
+program
 predstavnik
 shema
 transport
 dvorište
-
+imovina
 kandidati
 potrošač
 stvaranje
@@ -27658,7 +27658,7 @@ definiran
 vozači
 zaposlenje
 ekskluzivan
-
+proizvodnja
 osoblje
 premijer
 revolucija
@@ -27670,7 +27670,7 @@ elektronički
 tvornica
 unutrašnjost
 zakonodavstvo
-
+ploča
 osobnost
 maloprodaja
 brodovi
@@ -27699,7 +27699,7 @@ usvojen
 kampus
 klinički
 klubovi
-
+obrana
 naslovljen
 idemo
 zajmovi

@@ -22238,7 +22238,7 @@ noob2
 rezance
 poludnie
 nie
-
+ani
 normálny
 normal kobka
 normal režim
@@ -23852,7 +23852,7 @@ mal by my vziať a zlomiť
 mal by my skúsiť znova
 rameno
 náplecníky
-
+nemal by
 
 výkrik
 ukázať
@@ -26703,13 +26703,13 @@ nosím
 zvieratá
 objavuje sa
 nápady
-
+držiac
 poznámky
-
+zdvihnutý
 riešenie
 piesne
 objavil sa
-
+stáva sa
 pokrytý
 duševný
 spomenul
@@ -26718,14 +26718,14 @@ majiteľ
 fotky
 predtým
 uvedomiť si
-
+zostať
 mierka
 oddelený
 názory
 konám
 akcie
 generácia
-
+väčší
 profil
 vrátil sa
 sedadlo
@@ -26735,38 +26735,38 @@ porozumenie
 autorita
 stávajúci sa
 pamäť
-
+vzostup
 slúžil
 zásoba
 plytvanie
 deje sa
 metóda
 poskytuje
-
+zostáva
 používatelia
 divoký
 dorazil
 pokračuje
-
-
+najväčší
+skutočne
 filmy
 zabrániť
 odstránený
 až do
-
+problémy
 videá
 zákazníci
-
+vplyv
 vyrábať
-
-
+streľba
+zavrieť
 pozadie
 triedy
 dokončené
 kópia
-
+drahý
 psy
-
+úsilie
 hostiteľ
 dokázať
 tisíce
@@ -26774,34 +26774,34 @@ jednotky
 rovnováha
 karty
 mením
-
+kolega
 zvládol
 žiadosť
-
+palica
 krása
 rozhovor
 končí
 existujúci
-
+obrázky
 platím
-
+zdvihnúť
 zodpovednosť
 mierne
 navrhnúť
 myšlienky
-
+pochúťka
 rozmanitosť
-
+zbrane
 zranenie
 ponuky
 objednal
-
-
-
+pripravený
+odkaz
+účty
 publikum
 bližšie
 jadro
-
+úprimný
 klamstvá
 spomenúť
 rozkazy
@@ -26811,12 +26811,12 @@ stres
 chuť
 rozhodnutia
 vstúpil
-
+úplne
 
 počiatočný
 odkazy
 záleží
-
+pár
 kusy
 relácia
 horný
@@ -26825,7 +26825,7 @@ ochotný
 nehoda
 alternatíva
 prinášam
-
+kapacita
 diskusia
 povinnosť
 pocity
@@ -26838,11 +26838,11 @@ míňam
 podporujem
 liečený
 otáčam
-
+dav
 prvky
 naplnený
 zamýšľaný
-
+právomoci
 zisk
 oblek
 správanie
@@ -26861,17 +26861,17 @@ mladší
 kombinovaný
 obsahuje
 tok
-
+rastúci
 metódy
-
+vybraný
 zdieľaný
 zaseknutý
-
+navrhol
 podporovaný
 učil
 pridávam
 umožňuje
-
+aplikovaný
 potvrdené
 vstup
 hlavy
@@ -26887,18 +26887,18 @@ išiel
 jo
 obava
 rozvíjajúci
-
+zbrane strelné
 diera
 záujmy
 vnútorný
-
+listy
 počúvam
 
 svorka
 nahraný
 relatívne
 zdieľam
-
+oddaný
 sebavedomie
 zásahy
 identita
@@ -26907,16 +26907,16 @@ merať
 početné
 majitelia
 príspevky
-
+odhalený
 rozdeliť
-
+úloha
 postihnutý
 schválený
 tvrdil
 vzhľadom na
 predĺžený
 faktory
-
+vina
 ležať
 svetlá
 milióny
@@ -26925,7 +26925,7 @@ poriadne
 znížený
 požiadavky
 zabezpečiť
-
+okrem toho
 obviňovať
 zozbieraný
 určiť
@@ -26933,7 +26933,7 @@ displej
 príklady
 vyhodený
 identifikovaný
-
+spustený
 režim
 všimol si
 prechádzajúci
@@ -26942,10 +26942,10 @@ zostávajúci
 skóroval
 výstrely
 vízia
-
+kedykoľvek
 ustarostený
 umožňujúci
-
+začína
 kríza
 doručený
 odhadovaný
@@ -26953,10 +26953,10 @@ menší
 chvíle
 oproti
 stránky
-
+zostal
 výber
 podávajúci
-
+boj
 téma
 typicky
 obvyklý
@@ -26967,23 +26967,23 @@ zákazník
 režem
 túžba
 udelený
-
+ľudia
 stovky
-
+vylepšený
 z veľkej časti
 smejem sa
 dokonale
 odporučiť
 odkazovaný
-
+hľadať
 sólo
 neschopný
-
+rozrušený
 krídlo
 vtáky
 riešim
 režírovaný
-
+zábava
 polia
 tovar
 visieť
@@ -26993,14 +26993,14 @@ hlavne
 ponúkajúci
 rezerva
 vrátenia
-
-
+rad
+akcie
 lístky
 bokom
-
-
+pomoc
+úder
 puto
-
+riadený
 obchody
 doručenie
 zaslúžiť si
@@ -27011,7 +27011,7 @@ vysvetlil
 tváre
 zápasy
 míľa
-
+pohyb
 uvedomil si
 zaregistrovať
 šetrím
@@ -27025,37 +27025,37 @@ láskavosť
 hosť
 nebo
 zápletka
-
+možnosť
 náhodný
 reprezentovať
 recenzie
 scény
-
+hľadajúci
 veta
 tipy
 vycvičený
 hromada
-
+obľúbený
 neporiadok
 normálne
 došlo k
 rodič
-
+trvalý
 potešenie
 zmena
 úložisko
 mať sklon
 tesný
-
+nakoniec
 na rozdiel od
 tlačidlo
-
+boj zbraňou
 plačem
 v závislosti
 výhovorka
 
-
-
+často
+milosť
 snáď
 identifikovať
 dôležitosť
@@ -27067,9 +27067,9 @@ vystupujem
 perspektíva
 propagovať
 izby
-
-
-
+vážny
+predpokladať
+obeť
 obete
 agenti
 navštevovať
@@ -27085,38 +27085,38 @@ pôvod
 praktiky
 úľava
 nahradený
-
+odpor
 cesty
-
+trochu
 zostávam
-
+určite
 prepitné
 aktualizované
 skontrolované
 neustály
 dátumy
-
+dvere
 poháňaný
-
+ríša
 vzrušujúci
 silno
 
 prepojený
-
-
+správy
+tlač
 skončiť
 odmietol
 hlásim
-
+zrak
 výrazne
 široko
 veky
 atraktívny
-
-
-
+bicykel
+široký
+pozorne
 neustále
-
+súťaž
 úmrtia
 záleží
 nakreslený
@@ -27134,23 +27134,23 @@ utrpenie
 konečný
 neznámy
 premýšľam
-
+pripojený
 napadnutý
 automaticky
 stručný
-
+správanie
 desaťročie
 rozdiely
 odborníci
 vyjadril
-
-
+fantázia
+okamžitý
 úvod
 spoznať
 spoznaný
 registrovaný
 pravidelne
-
+stúpajúci
 sezóny
 prežiť
 svedok
@@ -27163,14 +27163,14 @@ poplatok
 zranený
 druhy
 hudobný
-
-
+objekty
+proti
 organizovaný
 chránený
 účely
 citát
 vyhlásenia
-
+podozrivý
 prisahať
 techniky
 kravata
@@ -27182,9 +27182,9 @@ pokusy
 obsahovať
 vajcia
 ekvivalent
-
-
-
+dosť
+založený
+funkcie
 visiaci
 vnútro
 ostrovy
@@ -27440,14 +27440,14 @@ vražda
 severný
 predchádzajúci
 náboženský
-
+druh
 prejav
 mestá
 dopyt
 motor
-
+zdroje
 južný
-
+značka
 
 digitálny
 statok
@@ -27459,7 +27459,7 @@ zamestnanci
 nadácia
 jednotlivci
 vodcovia
-
+hlavný
 projekty
 predseda
 vydanie
@@ -27469,7 +27469,7 @@ firma
 televízia
 doláre
 východný
-
+funkcia
 
 materiály
 normy
@@ -27477,9 +27477,9 @@ koncept
 drogy
 bývanie
 časopis
-
-
-
+práca
+vedenie
+softvér
 vozidlo
 bunky
 kriminálny
@@ -27493,15 +27493,15 @@ prostriedky
 magazín
 modely
 náboženstvo
-
-
+stránky
+uvedený
 učitelia
 
 záliv
 
-
+čísla
 formuláre
-
+vydaný
 medicína
 jadrový
 portál
@@ -27524,17 +27524,17 @@ spoločný
 rastliny
 zásady
 navrhovaný
+nákup
 
-
-
+umenie
 zoznamovanie
-
+zabezpečiť
 environmentálny
 inteligence
 pracovná sila
 vojaci
 advokát
-
+banky
 budovy
 dlh
 domáci
@@ -27542,47 +27542,47 @@ historický
 domovy
 spustenie
 rodený
-
+najvyšší
 prieskum
-
+technika
 stromy
 spisovateľ
 obvinenia
 komunikácia
 expres
-
+vytvorený
 úradníci
 vykonaný
 vzťahy
 doprava
-
+záležitosti
 odvolanie
 umelci
 zariadenie
 éra
 
-
+dospelý
 právnik
 opatrenia
-
-
+organizácie
+vzťahy
 vyžaduje
 vedecký
 testy
 zneužívanie
 podniky
-
-
+voľby
+zariadenia
 liberálny
 sektor
 ulice
-
-
-
+štúdio
+pod
+financie
 vlastnosti
 dane
 činy
-
+lietadlo
 aplikácie
 zatknutý
 konflikt
@@ -27590,7 +27590,7 @@ firemný
 debata
 distribúcia
 dokumenty
-
+filmy
 dámy
 obyvatelia
 príjmy
@@ -27599,13 +27599,13 @@ nákladné auto
 hlasy
 úrady
 pokrytie
-
+zvolený
 financovanie
 ministerstvo
 stadion
-
+obchody
 redaktor
-
+väzenie
 samovražda
 vozidlá
 hlasoval
@@ -27620,19 +27620,19 @@ príležitosti
 papiere
 
 vzdelávací
-
+zariadenie objekt
 noviny
 maľba
 republika
-
+štatistika
 územie
 dospelí
 ovplyvniť
 menovaný
 ozbrojený
 okolnosti
-
-
+komunikácia
+obavy
 dolar
 pohlavie
 vidiecky
@@ -27658,13 +27658,13 @@ definovaný
 vodiči
 zamestnanie
 exkluzívny
-
+výroba
 personál
 premiér
 revolúcia
-
+uhlík
 vyhlásil
-
+zástupca
 lekári
 elektronický
 továreň
@@ -27690,7 +27690,7 @@ externý
 licencia
 prezidentský
 zástupcovia
-
+doprava
 fajčenie
 para
 utrpel
@@ -27699,15 +27699,15 @@ adoptovaný
 kampus
 klinický
 kluby
-
-
+obrana
+oprávnený
 poďme
 pôžičky
 plast
 polo
-
+vo veku
 dohovor
-
+dokument
 zamestnanec
 
 mesačný

@@ -21679,7 +21679,7 @@ mistrzowie
 mistrzostwo
 mistrzostwo statystyka
 mecz
-
+kumpel
 matematyka
 mathematically lepszy
 matowy
@@ -22238,7 +22238,7 @@ noobsy
 makaron
 Południe
 nie
-
+ani
 normalny
 normal loch
 tryb normalny
@@ -23852,7 +23852,7 @@ powinien my weź złam
 powinien my spróbuj znowu
 ramię
 barki
-
+nie powinien
 
 okrzyk
 pokaż
@@ -26703,7 +26703,7 @@ noszę
 zwierzęta
 pojawia się
 pomysły
-
+trzymając
 notatki
 podniesiony
 rozwiązanie
@@ -26715,8 +26715,8 @@ psychiczny
 wspomniał
 głównie
 właściciel
-
-
+zdjęcia
+wcześniej
 zdać sobie sprawę
 pozostać
 skala
@@ -26725,21 +26725,21 @@ poglądy
 działam
 akcje
 pokolenie
-
+większy
 profil
 wrócił
-
+siedzenie
 wydawało się
 zrozumienie
 
 władza
 stając się
 pamięć
-
+wzrost
 służył
 zapas
 marnowanie
-
+dzieje się
 metoda
 zapewnia
 pozostaje
@@ -26747,24 +26747,24 @@ użytkownicy
 dziki
 przybył
 kontynuuje
-
+największy
 rzeczywiście
 filmy
 zapobiec
-
+usunięty
 aż do
 kłopot
 filmiki
 klienci
-
+wpływ
 produkować
-
-
+strzelanina
+zamknąć
 tło
 klasy
 ukończony
 kopia
-
+drogi
 psy
 wysiłki
 gospodarz
@@ -26774,24 +26774,24 @@ jednostki
 równowaga
 karty
 zmieniam
-
-
+kolega
+udało się
 prośba
 kij
 piękno
-
+rozmowa
 kończy się
 istniejący
 obrazy
 płacę
-
+podnieść
 odpowiedzialność
 lekko
 zasugerować
-
-
+myśli
+smakołyk
 różnorodność
-
+broń
 kontuzja
 oferty
 zamówił
@@ -26801,7 +26801,7 @@ konta
 publiczność
 bliżej
 rdzeń
-
+szczery
 kłamstwa
 wspomnieć
 rozkazy
@@ -26811,21 +26811,21 @@ stres
 smak
 decyzje
 wszedł
+całkowicie
 
-
-
+początkowy
 linki
 ma znaczenie
-
+para
 kawałki
 sesja
 górny
 oglądałem
-
+chętny
 wypadek
 alternatywa
 przynoszę
-
+pojemność
 dyskusja
 obowiązek
 uczucia
@@ -26838,7 +26838,7 @@ wydaję
 wspieram
 leczony
 skręcam
-
+tłum
 elementy
 wypełniony
 zamierzony
@@ -26858,12 +26858,12 @@ zestawy
 użytkownik
 młodszy
 ataki
-
-
+połączony
+zawiera
 przepływ
-
+rosnący
 metody
-
+wybrany
 udostępniony
 utknąłem
 zasugerowany
@@ -26873,13 +26873,13 @@ dodaję
 pozwala
 zastosowany
 potwierdzony
-
+wejście
 głowy
-
+mając nadzieję
 kłamię
 basen
 pullnięty
-
+trasa
 zapisany
 testuję
 wartości
@@ -26892,13 +26892,13 @@ dziura
 zainteresowania
 wewnętrzny
 listy
+słuchając
 
-
-
+paczka
 nagrany
 stosunkowo
 dzielę się
-
+oddany
 pewność siebie
 trafienia
 tożsamość
@@ -26909,7 +26909,7 @@ właściciele
 posty
 ujawniony
 podzielić
-
+zadanie
 dotknięty
 zatwierdzony
 twierdził
@@ -26942,7 +26942,7 @@ pozostały
 zdobył
 strzały
 wizja
-
+kiedykolwiek
 zmartwiony
 pozwalając
 zaczyna się
@@ -26952,22 +26952,22 @@ szacowany
 drobny
 chwile
 naprzeciwko
-
+strony książki
 pozostał
-
+wybór
 serwując
-
+walka
 motyw
 zazwyczaj
-
+zwykły
 niosę
-
-
-
+wybrany przez
+kombinacja
+klient
 tnę
 pragnienie
 przyznany
-
+ludzie
 setki
 ulepszony
 w dużej mierze
@@ -26975,7 +26975,7 @@ w dużej mierze
 idealnie
 polecić
 skierowany
-
+szukać
 
 niezdolny
 zdenerwowany
@@ -26988,17 +26988,17 @@ pola
 towary
 wisieć
 
-
+głównie
 maksimum
 oferując
 rezerwa
 zwroty
-
+rząd
 udziały
 bilety
 na bok
-
-
+pomoc
+cios
 więź
 kontrolowany
 umowy
@@ -27011,7 +27011,7 @@ wyjaśnił
 twarze
 mecze
 mila
-
+ruch
 zrozumiał
 zarejestrować
 oszczędzam
@@ -27022,8 +27022,8 @@ wojny
 dekady
 rysunek
 przysługa
-
-
+gość
+niebo
 fabuła
 możliwość
 losowy
@@ -27035,7 +27035,7 @@ zdanie
 porady
 wyszkolony
 kupa
-
+ulubiony
 bałagan
 normalnie
 wydarzyło się
@@ -27046,7 +27046,7 @@ zmiana
 magazyn
 mieć tendencję
 ciasny
-
+ostatecznie
 w przeciwieństwie do
 przycisk
 walka zbrojna
@@ -27054,11 +27054,11 @@ płaczę
 w zależności
 wymówka
 ekspert
-
-
+często
+łaska
 oby
 zidentyfikować
-
+znaczenie
 położył
 ten drugi
 obiekt
@@ -27067,7 +27067,7 @@ występuję
 perspektywa
 promować
 pokoje
-
+ciężki
 przypuszczać
 ofiara
 ofiary
@@ -27085,36 +27085,36 @@ pochodzenie
 praktyki
 ulga
 zastąpiony
-
-
+opór
+drogi
 nieco
 zostaję
-
+na pewno
 napiwek
 zaktualizowany
 sprawdzony
-
+stały
 daty
-
+drzwi
 napędzany
 imperium
 ekscytujący
-
+mocno
 incydent
-
-
+powiązany
+wiadomości
 drukować
 rzucić
 odmówił
 zgłaszam
-
+wzrok
 znacząco
 szeroko
 wieki
 atrakcyjny
-
-
-
+rower
+szeroki
+uważnie
 ciągle
 konkurs
 zgony
@@ -27125,32 +27125,32 @@ wysokość
 pozwalając sobie
 oficjalnie
 porcja
-
+surowy
 regiony
 reprezentowany
 próbka
-
+miejsca
 cierpienie
-
+ostateczny
 nieznany
 zastanawiając się
 załączony
 zaatakowany
 automatycznie
-
-
+krótki
+zachowanie
 dekada
 różnice
 eksperci
 wyraził
-
-
+fantastyka
+natychmiastowy
 wprowadzenie
 rozpoznać
 rozpoznany
 zarejestrowany
 regularnie
-
+wschodzący
 sezony
 przetrwać
 świadek
@@ -27163,14 +27163,14 @@ opłata
 ranny
 rodzaje
 muzyczny
-
+obiekty
 przeciwny
 zorganizowany
 chroniony
-
+cele
 cytat
 oświadczenia
-
+podejrzany
 przysięgać
 techniki
 remis
@@ -27178,13 +27178,13 @@ remis
 jardy
 aprobata
 próby
-
-
+mistrzowie
+zawierać
 jajka
 odpowiednik
-
+dość
 założony
-
+funkcje
 wiszący
 wewnętrzna
 wyspy
@@ -27440,7 +27440,7 @@ morderstwo
 północny
 wcześniejszy
 religijny
-
+gatunek
 przemówienie
 miasta
 popyt
@@ -27455,11 +27455,11 @@ moda
 fundusz
 seksualny
 podstawa
-
+pracownicy
 fundacja
 osoby
 liderzy
-
+główny
 projekty
 przewodniczący
 wydanie
@@ -27469,7 +27469,7 @@ firma
 telewizja
 dolary
 wschodni
-
+funkcja
 
 materiały
 standardy
@@ -27477,7 +27477,7 @@ koncepcja
 narkotyki
 mieszkalnictwo
 czasopismo
-
+praca
 przywództwo
 oprogramowanie
 pojazd
@@ -27490,18 +27490,18 @@ przedstawiony
 przemoc
 młodzież
 fundusze
-
+magazyn
 modele
 religia
-
+strony
 stwierdzony
 nauczyciele
-
+sieć
 zatoka
 
-
+liczby
 formularze
-
+wydany
 medycyna
 jądrowy
 portal
@@ -27516,7 +27516,7 @@ nauczanie
 okna
 artykuły
 nagrody
-
+klimat
 społeczności
 gubernator
 przemysłowy
@@ -27528,7 +27528,7 @@ zakup
 wice
 sztuki
 randki
-
+zapewnić
 środowiskowy
 inteligencja
 siła robocza
@@ -27542,9 +27542,9 @@ historyczny
 domostwa
 premiera
 rodzimy
-
+najwyższy
 ankieta
-
+technologia
 drzewa
 pisarz
 zarzuty
@@ -27552,7 +27552,7 @@ komunikacja
 ekspres
 utworzony
 urzędnicy
-
+wykonany
 relacje
 
 sprawy
@@ -27561,7 +27561,7 @@ artyści
 urządzenie
 
 dotacja
-
+dorosły
 adwokat
 środki
 organizacje
@@ -27570,19 +27570,19 @@ wymaga
 naukowy
 testy
 nadużycie
-
-
+firmy
+wybory
 obiekty
 liberalny
 sektor
 ulice
 
-
+pod
 finanse
 nieruchomości
 podatki
 czyny
-
+samolot
 aplikacje
 aresztowany
 konflikt
@@ -27590,22 +27590,22 @@ korporacyjny
 debata
 dystrybucja
 dokumenty
-
-
+filmy
+panie
 mieszkańcy
 przychody
 wojska
 ciężarówka
 głosy
 władze
-
-
+zasięg
+wybrany w wyborach
 finansowanie
 ministerstwo
 stadion
 sklepy
 redaktor
-
+więzienie
 samobójstwo
 pojazdy
 głosował
@@ -27653,12 +27653,12 @@ podwórko
 aktywa
 kandydaci
 konsument
-
+tworzenie
 zdefiniowany
 kierowcy
 zatrudnienie
 ekskluzywny
-
+produkcja
 personel
 
 rewolucja
@@ -27680,11 +27680,11 @@ agencje
 kabel
 politycy
 na całym świecie
-
+morski
 motorowy
 funty
 reforma
-
+słoneczny
 debiut
 zewnętrzny
 licencja
@@ -27692,14 +27692,14 @@ prezydencki
 przedstawiciele
 wysyłka
 palenie
-
+para
 ucierpiał
 teatr
 adoptowany
 kampus
 kliniczny
 kluby
-
+obrona
 zatytułowany
 chodźmy
 pożyczki
@@ -27707,7 +27707,7 @@ plastik
 pół
 leżakowany
 konwencja
-
+dokument
 pracownik
 
 miesięczny
