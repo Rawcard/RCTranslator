@@ -13490,7 +13490,7 @@ Martèle-sol
 Bottes d'âmeterre
 Choc de terre
 Eruption de terre
-
+plus facile
 easier dit que fait
 easier dit que fait phrase
 facilement
@@ -17602,7 +17602,7 @@ lancer forcé invoquer chaman
 forcecast invoquer zepik
 lancer forcé changer à siège 3
 forceincantation trapcap
-
+forcé
 Travail forcé
 Édit de tempérance forcé
 forced à choisir
@@ -20172,7 +20172,7 @@ autoroute
 
 Randonnée
 hilarant
-
+colline
 hillsbrad contreforts
 lui
 lui-même
@@ -20873,7 +20873,7 @@ dedans dehors
 dedans le cercle
 dedans le donjon
 inspect moi
-
+inspiré
 insta tuer
 
 Instance
@@ -20909,7 +20909,7 @@ interromps l'incantation
 dans
 invite-moi
 invalid point
-
+investissement
 
 invisibilité
 invisible
@@ -21008,8 +21008,8 @@ c'est chaud
 c'est windy
 c'est vaut ça
 c'est ton décision
-
-
+italien
+Italie
 objet
 Niveau d’objet
 objets
@@ -21053,7 +21053,7 @@ blague
 blague
 blague aside
 voyage
-
+joie
 
 Jugement
 jus
@@ -21163,7 +21163,7 @@ gentil de mauvais
 gentil de bon
 kinda suspect
 roi
-
+royaume
 embrasser
 embrasse mon cul
 cuisine
@@ -21187,7 +21187,7 @@ assommé retour
 savoir
 Je connais ce combat
 savoir2
-
+sachant
 savoir
 connu
 sait
@@ -21307,7 +21307,7 @@ Authentique
 Gambettes
 
 prêter
-
+longueur
 moins
 Moins c'est mieux
 moindre charme
@@ -21414,7 +21414,7 @@ lien ça dans chat
 listening à Musique
 de ouf
 littéralement
-
+littérature
 petit
 petite salope
 petit par petit
@@ -21439,11 +21439,11 @@ vivant sous a roche
 ptdr
 
 mort de rire
-
+charge
 Chargement
 Chargement
 chargement écran
-
+prêt
 local
 local culture
 local nourriture
@@ -21608,7 +21608,7 @@ Quête principale
 Spé principale
 tank principal
 principal-main
-
+maintenir
 
 
 
@@ -21644,7 +21644,7 @@ mana à vingt
 Potion de mana
 Mana tide totem
 Mana2
-
+gérer
 mandatory Bannir
 
 
@@ -21762,7 +21762,7 @@ métal musique
 
 métavers
 
-
+Mexique
 Test du micro
 
 moyen
@@ -21935,7 +21935,7 @@ bouger2
 déplacé
 déplacé émotionnellement
 Déplacement
-
+mouvements
 film
 bougeant
 À l'avenir
@@ -21958,7 +21958,7 @@ multijoueur
 
 
 Mémoire musculaire
-
+musée
 Musique
 devoir
 doit pas
@@ -22014,7 +22014,7 @@ Nature calls
 Réserve naturelle
 
 nausée
-
+marine
 
 
 près de
@@ -22334,7 +22334,7 @@ rien à faire
 rien2
 
 
-
+roman
 maintenant
 Maintenant ou jamais
 maintenant que tu mentionner ça
@@ -22363,7 +22363,7 @@ objectively mieux
 Obstacle
 Évident
 Choix évident
-
+évidemment
 obviously oui
 océan
 pieuvre
@@ -22667,7 +22667,7 @@ Pardon
 
 parc
 
-
+parlement
 perroquet
 parer
 parer2
@@ -22676,7 +22676,7 @@ parse chasse
 partie
 partie et colis
 partie temps
-
+partenaire
 Groupe
 Groupe
 Passer
@@ -22744,7 +22744,7 @@ pour cent compte
 parfait
 Timing parfait
 
-
+effectuer
 performance
 peut-être
 période
@@ -22788,7 +22788,7 @@ choisir poche
 choisir haut
 choisir haut le drapeau
 
-
+choisi
 
 pièce
 Les doigts dans le nez
@@ -22919,7 +22919,7 @@ portals sont en haut
 
 positif
 
-
+peut-être
 poteau
 poteau que
 potion diviser
@@ -23010,7 +23010,7 @@ prioriser bataille ressusciter sur
 priorité
 priorité cible
 prison
-
+prix
 
 pro joueur
 
@@ -23038,7 +23038,7 @@ promesse
 
 Promotion
 preuve
-
+approprié
 proper nul
 props à tu
 Le pour et le contre
@@ -23046,7 +23046,7 @@ Protagoniste
 protéger
 protection paladin
 protection guerrier
-
+protéine
 fier
 Fier de toi
 Prouve-le
@@ -23078,7 +23078,7 @@ Volée de coups
 frappant au-dessus poids
 frappant en dessous poids
 
-
+pur
 
 purger
 purge le buff
@@ -23109,7 +23109,7 @@ Explosion pyrotechnique
 
 
 La qualité avant la quantité
-
+quart
 quarter Vie
 
 reine
@@ -23254,7 +23254,7 @@ rebuilding le guilde
 recevoir
 recevoir2
 reçu
-
+recevant
 Récemment
 
 
@@ -23263,7 +23263,7 @@ Recette
 
 Reconnexion
 enregistrer
-
+enregistrement
 
 
 récupération
@@ -23279,7 +23279,7 @@ rouge alias
 Signal d'alarme
 Rédemption
 redridge montagnes
-
+réduire
 
 Arbitre
 Retouche
@@ -23288,7 +23288,7 @@ refresh maladies
 rafraîchit
 
 refuser
-
+concernant
 
 regret il
 Regroupement
@@ -23351,7 +23351,7 @@ signaler papier
 signalé
 repositioning Boss
 réputation
-
+exiger
 
 requirements à rejoindre
 rerolled à
@@ -23380,7 +23380,7 @@ en train de réapparaître
 réinitialiser les talents
 
 respect
-
+répondre
 responsable
 
 reste
@@ -23399,7 +23399,7 @@ ressusciter moi
 Résurrection
 attardé
 attardé
-
+retraite
 battre en retraite
 retribution paladin
 revenir
@@ -23597,7 +23597,7 @@ sanguin pools
 assommer
 assommer ça
 saphir
-
+assis
 
 Satisfaisant
 Samedi
@@ -23637,7 +23637,7 @@ Monastère Écarlate
 disperser tir
 Scénario
 scène
-
+horaire
 Bourse d'études
 
 école
@@ -23745,7 +23745,7 @@ série
 sérieux
 sérieusement
 serpent piqûre
-
+servir
 serveur
 serveur premier
 le serveur est down
@@ -23795,9 +23795,9 @@ On y va
 peu profond
 chaman
 chaman classe
+honte
 
-
-
+forme
 partager
 partager ce
 requin
@@ -23852,7 +23852,7 @@ devrait nous prendre a casser
 devrait nous essayer encore
 épaule
 Épaules
-
+ne devrait pas
 
 cri
 montrer
@@ -23978,7 +23978,7 @@ dormir
 dormir est pour le faible
 dormir bien
 dormir quand tu es mort
-
+dormant
 dort
 dormi
 dormi bien
@@ -24009,7 +24009,7 @@ petit
 petit cerveau
 petit Détails
 Le monde est petit
-
+plus petit
 intelligent
 petit malin
 intelligent2
@@ -24082,7 +24082,7 @@ Système solaire
 vendu
 Épuisé
 soldat
-
+solide
 Bon choix
 solo porter
 quelques
@@ -24141,9 +24141,9 @@ sud
 sud côté
 
 espace
-
+Espagne
 spam le chat
-
+espagnol
 
 parler
 parle français
@@ -24162,7 +24162,7 @@ spé rang
 spécial
 spécial cas
 Spécialisation
-
+spécifiquement
 Spectaculaire
 sans voix
 vitesse
@@ -24239,7 +24239,7 @@ rester sur le rune
 rester sur le x
 En attente
 Position
-
+se tient
 étoile
 étoile marque
 étoile joueur
@@ -24317,7 +24317,7 @@ pierre
 Garde de pierre
 pierre2
 pierreserre montagnes
-
+debout
 arrêter
 arrêter et aller
 arrête de râler
@@ -24480,7 +24480,7 @@ sûr
 Pas de souci
 
 
-
+chirurgie
 
 Fête surprise
 surpris
@@ -24647,7 +24647,7 @@ Synergie d'équipe
 équipepote
 équipetravail fait le rêve travail
 tears de laughter
-
+technique
 Techniquement
 Techniquement mieux
 Technique
@@ -24882,7 +24882,7 @@ théorie artisanat
 Théoriefabriqué
 Théorieartisanat
 
-
+thérapie
 là
 là sont
 là sont non raccourcis
@@ -25061,7 +25061,7 @@ fois
 fois avoir changé
 timing était éteint
 
-
+minuscule
 
 fatigué
 fatigué comme enfer
@@ -25151,7 +25151,7 @@ aussi beaucoup menace
 aussi doux pour ce jeu
 pris
 C'est pas trop tôt
-
+outil
 dent
 dent et clou
 Haut
@@ -25209,7 +25209,7 @@ Suivi
 échange canal
 échange chat
 échange-moi l'objet
-
+commerce
 Traditionnel
 trafic
 trafic jam
@@ -25307,7 +25307,7 @@ tour le boss
 tourné
 tournant bas graphismes
 Tournant
-
+tourne
 Il s'avère que
 
 
@@ -25318,7 +25318,7 @@ vingt
 vingt cinq homme
 vingt cinq pour cent
 vingt cumuls
-
+deux fois
 Deux fois plus vite
 
 jumeau pics
@@ -25400,7 +25400,7 @@ unflag moi
 
 
 malheureux
-
+malheureusement
 
 Inamical
 impie aura
@@ -25414,7 +25414,7 @@ désinstalle
 Unique
 unironically affreux
 united nous se lever
-
+univers
 unleashed Fureur
 à moins que
 
@@ -25757,7 +25757,7 @@ faible
 
 
 
-
+richesse
 arme
 Dégâts de l'arme
 arme2
@@ -26042,7 +26042,7 @@ fenêtre
 ventmarcher totem
 windwalker moine
 venteux
-
+vin
 aile ça
 faire un clin d'œil
 gagnant
@@ -26061,7 +26061,7 @@ anéanti dans le final phase
 Connexion filaire
 wireless connexion
 sagesse
-
+sage
 souhaiter
 souhait moi chance
 souhait plus gens joué ce
@@ -26127,7 +26127,7 @@ monde rang
 monde enregistrer
 worlds à part
 
-
+s'inquiéter
 pire
 pire que avant
 pire que attendu
@@ -26699,11 +26699,11 @@ balade
 
 signé
 
-
+portant
 animaux
 apparaît
 idées
-
+gardant
 
 levé
 
@@ -26713,19 +26713,19 @@ devient
 couvert
 
 mentionné
-
+surtout
 propriétaire
 
 auparavant
 réaliser
-
+rester
 échelle
 séparé
 vues
-
+jouer la comédie
 
 génération
-
+plus grand
 profil
 revenu
 siège
@@ -26733,38 +26733,38 @@ semblait
 compréhension
 
 autorité
-
+devenant
 mémoire
-
+hausse
 servi
 provision
 gaspillage
 se passe
 méthode
 fournit
-
+reste
 utilisateurs
 sauvage
-
-
-
+arrivé
+continue
+le plus grand
 en effet
 films
 empêcher
-
+supprimé
 jusqu'à
-
+ennui
 vidéos
 clients
 
 produire
-
+fusillade
 fermer
 arrière-plan
-
-
+cours
+terminé
 copie
-
+cher
 chiens
 
 hôte
@@ -26773,26 +26773,26 @@ milliers
 unités
 équilibre
 cartes
-
+changeant
 camarade
 réussi
-
-
+demande officielle
+bâton
 beauté
 
 finit
 existant
 
 paie
-
+augmenter
 responsabilité
 légèrement
 suggérer
 pensées
-
+friandise
 variété
-
-
+armes
+blessure
 offres
 commandé
 préparé
@@ -26811,57 +26811,57 @@ côtés
 goût
 décisions
 entré
-
+entièrement
 
 
 liens
-
+compte
 paire
 morceaux
 
+supérieur
+regardé
+disposé
 
 
+apportant
+capacité
 
-
-
-
-
-
-
+devoir
 sentiments
-
+volant
 mélanger
 
 enlever
 signes
-
+dépenses
 soutenir
 soigné
-
+tournant
 foule
 éléments
 rempli
-
+destiné
 pouvoirs
 
 costume
 comportement
-
+corps
 frères
-
+créant
 a grandi
 listé
 
 à l'origine
-
+prévu
 ensembles
 utilisateur
 plus jeune
 attaques
 combiné
 contient
-
-
+flux
+croissant
 méthodes
 sélectionné
 partagé
@@ -26869,37 +26869,37 @@ coincé
 suggéré
 soutenu
 enseigné
-
+ajoutant
 permet
 appliqué
 confirmé
-
+entrée
 têtes
 j'espère
 mentir
 piscine
 pull
-
+itinéraire
 sauvegardé
 tester
 valeurs
-
+marché
 ouais
 inquiétude
-
+développant
 armes à feu
 trou
 intérêts
 interne
 lettres
-
+écoutant
 
 meute
 enregistré
 relativement
 partage
 engagé
-
+confiance
 coups
 identité
 pistes
@@ -26916,7 +26916,7 @@ réclamé
 considérant
 prolongé
 facteurs
-
+faute
 poser
 lumières
 
@@ -26939,13 +26939,13 @@ remarqué
 passant
 
 restant
-
+marqué
 tirs
 
 chaque fois que
-
-
-
+inquiet
+permettant
+commence
 crise
 livré
 estimé
@@ -26953,35 +26953,35 @@ mineur
 
 opposé
 
-
+resté
 sélection
 servir
 lutte
 thème
 typiquement
 habituel
-
+portant avec
 choisi
 combinaison
-
-
-
+client
+coupant
+désir
 accordé
 humains
 centaines
-
+amélioré
 largement
-
+riant
 parfaitement
 recommander
 référé
-
+chercher
 
 incapable
 vexé
 aile
 oiseaux
-
+gérant
 dirigé
 divertissement
 champs
@@ -26990,18 +26990,18 @@ pendre
 infos
 principalement
 
-
+offre
 réserve
 retours
 rangée
 parts
 billets
 de côté
-
-
-
+aide
+coup
+lien
 contrôlé
-
+offres
 livraison
 mériter
 appareils
@@ -27015,14 +27015,14 @@ mouvement
 réalisé
 s'inscrire
 économiser
-
+chantant
 outils
 avertissement
 guerres
 décennies
 dessin
 faveur
-
+invité
 paradis
 intrigue
 possibilité
@@ -27030,56 +27030,56 @@ aléatoire
 représenter
 critiques
 scènes
-
+cherchant
 phrase
 astuces
 entraîné
 tas
-
+favori
 bazar
 normalement
 survenu
 
 
 plaisir
-
+poste
 stockage
 avoir tendance
 serré
-
+finalement
 contrairement à
 bouton
 
-
-
+pleurant
+selon
 
 
 fréquemment
 grâce
-
+j'espère
 identifier
 
 posé
 ce dernier
-
+objet
 partenaires
-
+performant
 
 promouvoir
 chambres
 sévère
-
+supposer
 victime
 victimes
 
-
+assister
 choisit
 profondeur
-
+gagné
 
 expériences
 
-
+en route
 manière
 origine
 pratiques
@@ -27087,8 +27087,8 @@ soulagement
 remplacé
 résistance
 routes
-
-
+quelque peu
+restant
 sûrement
 astuce
 mis à jour
@@ -27101,31 +27101,31 @@ motivé
 excitant
 fortement
 
-
+lié
 
 imprimer
-
-
-
-
+quitter
+refusé
+signalement
+vue
 nettement
 largement répandu
 âges
 attirant
-
-
+vélo
+large
 de près
 constamment
 concours
 morts
 ça dépend
 dessiné
-
+frais
 hauteur
-
+laissant
 officiellement
 
-
+cru
 régions
 représenté
 échantillon
@@ -27137,7 +27137,7 @@ me demandant
 attaché
 attaqué
 automatiquement
-
+bref
 conduite
 décennie
 différences
@@ -27163,8 +27163,8 @@ tarif
 blessé
 genres
 
-
-
+objets
+opposé
 organisé
 protégé
 buts
@@ -27182,7 +27182,7 @@ tentatives
 contenir
 œufs
 équivalent
-
+assez
 fondé
 fonctions
 suspendu
@@ -27443,23 +27443,23 @@ religieux
 espèce
 discours
 villes
-
+demande
 moteur
 
-
-
+du sud
+marque
 centime
 numérique
 domaine
 mode
 fonds
 sexuel
-
+base
 employés
 fondation
 individus
 dirigeants
-
+principal
 projets
 président
 édition
@@ -27477,19 +27477,19 @@ normes
 drogues
 logement
 
-
-
+travail
+direction
 logiciel
 véhicule
 cellules
 criminel
 culturel
 enquête
-
+fonctionnant
 présenté
 
 jeunesse
-
+fonds
 
 modèles
 
@@ -27524,7 +27524,7 @@ conjoint
 plantes
 politiques
 proposé
-
+achat
 
 
 rencontres
@@ -27538,7 +27538,7 @@ banques
 bâtiments
 dette
 domestique
-
+historique
 foyers
 lancement
 natif
@@ -27549,19 +27549,19 @@ arbres
 écrivain
 accusations
 
-
+exprimer
 formé
 fonctionnaires
 effectué
 relations
 
-
+affaires
 appel
 artistes
 appareil
 ère
 subvention
-
+adulte
 juriste
 mesures
 organisations
@@ -27577,14 +27577,14 @@ libéral
 secteur
 rues
 
-
+sous
 
 propriétés
 impôts
 actes
+avion
 
-
-
+arrêté
 conflit
 corporatif
 débat
@@ -27598,14 +27598,14 @@ troupes
 camion
 
 autorités
-
+couverture
 élu
 financement
 ministère
 stade
 magasins
 éditeur
-
+prison
 
 véhicules
 voté
@@ -27615,28 +27615,28 @@ alcool
 assemblée
 conservateur
 marchés
-
+moyen
 opportunités
 papiers
 
 éducatif
 établissement
 journal
-
+peinture
 république
 statistiques
 territoire
 adultes
 affecter
-
+nommé
 armé
 circonstances
 
 préoccupations
 
+genre
 
-
-
+mené
 définition
 indépendance
 
@@ -27647,7 +27647,7 @@ chimique
 
 émission
 représentant
-
+plan
 transports
 cour
 actifs
@@ -27668,9 +27668,9 @@ adjoint
 médecins
 électronique
 usine
-
+intérieur
 législation
-
+panneau
 personnalité
 vente au détail
 navires
@@ -27685,7 +27685,7 @@ moteurs
 livres sterling
 réforme
 solaire
-
+début
 externe
 licence
 présidentiel
@@ -27699,7 +27699,7 @@ adopté
 
 clinique
 
-
+défense
 intitulé
 allons-y
 prêts

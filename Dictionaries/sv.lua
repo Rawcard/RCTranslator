@@ -2922,7 +2922,7 @@ balnazzar förvandla bedöva
 
 bambina's hämnd
 lurad
-
+förbud
 ban det
 ban taunts en mogu
 ban's bomb
@@ -3493,7 +3493,7 @@ skänkande av ironstar
 skänkande av moltenfist
 skänkande av shadowforge
 skänkande av thaurissan
-
+vad
 beta
 beta manlig
 bethekk's välsignelse
@@ -15900,7 +15900,7 @@ feathery cyklon utbrott
 feathery detonation
 funktion
 
-
+matad
 feeble kropp
 feeble vapen
 mata
@@ -21053,7 +21053,7 @@ skämt
 skämtar
 skämtar aside
 resa
-
+glädje
 styrspak
 dom
 juice
@@ -22238,7 +22238,7 @@ nybörjare
 nudlar
 Middag
 nej
-
+inte heller
 normal
 normal fängelsehåla
 normal läge
@@ -23078,7 +23078,7 @@ Taggad
 punching ovan vikt
 punching nedan vikt
 straff
-
+ren
 
 rensa
 rensa förstärkning
@@ -23098,7 +23098,7 @@ lägg i arbeta
 lägg det bakom du
 lägg2
 lägg3
-
+lägger
 puts saker i context
 puts saker i perspektiv
 
@@ -23109,7 +23109,7 @@ eldexplosion
 
 
 Kvalitet framför kvantitet
-
+kvart
 quarter hälsa
 
 drottning
@@ -23254,7 +23254,7 @@ rebuilding gille
 ta emot
 ta emot2
 mottagen
-
+tar emot
 Nyligen
 
 
@@ -23263,7 +23263,7 @@ Recept
 
 Återansluter
 spela in
-
+inspelning
 
 
 återhämtning
@@ -23279,7 +23279,7 @@ röd aka
 Varningssignal
 Upprättelse
 redridge berg
-
+minska
 
 Domare
 
@@ -23288,7 +23288,7 @@ refresh sjukdomar
 
 
 
-
+angående
 
 regret det
 Omgruppera
@@ -23332,7 +23332,7 @@ slit
 
 renewable energi
 renewing dimma
-
+hyra
 rent fri
 rep slit
 reparera
@@ -23343,7 +23343,7 @@ reparera2
 reparera3
 
 repairs här
-
+ersätta
 
 rapportera
 melden
@@ -23351,7 +23351,7 @@ rapport papper
 rapporterad
 repositioning boss
 rykte
-
+kräva
 
 requirements till gå med
 rerolled till
@@ -23373,20 +23373,20 @@ Nollställ
 
 
 
-
+upplösning
 beslutsamhet conflict
 
 
 respecca
 
 respekt
-
+svara
 ansvarig
 
 vila
 starta om
 
-
+restaurang
 
 resto druid
 resto shaman
@@ -23399,7 +23399,7 @@ results inte ljug
 återuppståndelse
 efterbliven
 
-
+pension
 reträtt
 vedergällning paladin
 återvända
@@ -23473,7 +23473,7 @@ roll
 rulla
 rolling på golv
 romance film
-
+tak
 rum
 rota
 rota det
@@ -23597,7 +23597,7 @@ blodröd pools
 sav
 sav det
 safir
-
+satt
 
 Tillfredsställande
 lördag
@@ -23637,7 +23637,7 @@ scharlakan monastery
 scatter skott
 scenario
 scen
-
+schema
 
 
 skola
@@ -23709,7 +23709,7 @@ seeing stor bild
 Verkar som
 sedd
 sedd detta arbete före
-
+ser
 
 seize ögonblick
 
@@ -23745,7 +23745,7 @@ serie
 allvarlig
 seriöst
 orm sting
-
+servera
 server
 server först
 server är ner
@@ -23797,7 +23797,7 @@ shaman
 shaman klass
 skam
 skammindre
-
+form
 dela
 share detta
 haj
@@ -23829,9 +23829,9 @@ chock
 
 Chockerande
 chockvåg
-
+skor
 sholazar bäcken
-
+skjuta
 affär
 shopping
 shopping mall
@@ -23852,7 +23852,7 @@ borde vi ta en bryt
 borde vi försök igen
 axel
 axlar
-
+borde inte
 
 rop
 visa
@@ -23919,7 +23919,7 @@ sedan Klassiskt
 sedan början
 sedan vanilla
 
-
+sjunga
 Sångare
 
 sinister slag
@@ -24009,13 +24009,13 @@ liten
 liten hjärna
 liten details
 Så liten världen är
-
+mindre
 smart
 smart röv
 smart2
 krossa
 suck
-
+leende
 
 rök
 rök bomb
@@ -24088,7 +24088,7 @@ solo bär
 några
 några av tid
 någrakropp
-
+på något sätt
 somehow även värre
 någon
 någon vid dörr
@@ -24141,9 +24141,9 @@ söder
 söder sida
 
 rymd
-
+Spanien
 spam chatt
-
+spansk
 gnista
 prata
 tala french
@@ -24162,7 +24162,7 @@ specialisering rang
 speciell
 speciell fall
 specialisering
-
+specifikt
 
 talmindre
 fart
@@ -24194,7 +24194,7 @@ dela tryck
 dela spring
 
 Spoilervarning
-
+talade
 Sponsrad
 
 sport
@@ -24239,7 +24239,7 @@ stå på runa
 stå på x
 
 står
-
+står
 stjärna
 stjärna märke
 stjärna spelare
@@ -24282,7 +24282,7 @@ stanna tillsammans
 stanna tuned
 stanna2
 stanna3
-
+stannade
 
 Lugnt
 stadig skott
@@ -24317,7 +24317,7 @@ sten
 sten vakta
 sten2
 stonetalon berg
-
+stod
 stanna
 stopp och gå
 sluta gnäll
@@ -24338,7 +24338,7 @@ stopp kastar
 stopp verbing
 stopp2
 stopp3
-
+stoppade
 
 
 butik
@@ -24390,11 +24390,11 @@ stark vid alla stages
 stark tidig
 stark sen
 stark2
-
+starkare
 stronger tillsammans
 
 
-
+struktur
 Envis
 stuck i traffic
 elev
@@ -24432,7 +24432,7 @@ Sånt är livet
 suger
 suger min kuk
 
-
+plötsligt
 socker
 suggestion för grupp
 
@@ -24478,9 +24478,9 @@ stöd2
 
 visst
 Absolut
+yta
 
-
-
+operation
 överraskning
 Överraskningsfest
 överraskad
@@ -24584,12 +24584,12 @@ prata i chatt
 prata det ut
 prata skit
 prata till varje annan
-
+pratade
 pratar
 talking skit
-
+samtal
 talks skit
-
+lång
 tame best
 
 
@@ -24647,7 +24647,7 @@ lag2
 lagkompis
 teamwork gör dröm arbete
 tears av laughter
-
+teknisk
 Tekniskt sett
 Tekniskt sett bättre
 Teknik
@@ -24660,7 +24660,7 @@ berätta mig
 berätta mig om det
 berätta2
 berättar
-
+berättar
 temperatur
 temperature tappar
 temperatur rising
@@ -24882,7 +24882,7 @@ Teori crafting
 Teoritillverkad
 Teorihantverk
 
-
+terapi
 där
 där är
 där är nej shortcuts
@@ -24949,7 +24949,7 @@ tänk2
 tänk3
 tänker
 tänker på din fötter
-
+tänker
 tredje
 
 
@@ -25027,9 +25027,9 @@ kastar spel
 åskabluff
 
 åskastorm
-
+torsdag
 således
-
+biljett
 tied spela in
 nivå bit
 tiger
@@ -25061,7 +25061,7 @@ gånger
 gånger ha ändrad
 timing var av
 tenn
-
+pytteliten
 
 trött
 trött som helvete
@@ -25151,7 +25151,7 @@ för mycket hot
 för mjuk för detta spel
 tog
 Det var på tiden
-
+verktyg
 tand
 tand och nail
 topp
@@ -25209,8 +25209,8 @@ handla
 handel kanal
 handel chatt
 handel mig föremål
-
-
+handel
+traditionell
 trafik
 trafik jam
 
@@ -25221,7 +25221,7 @@ Träning
 
 
 tranquilizing skott
-
+överföring
 
 översätt
 
@@ -25294,7 +25294,7 @@ försök2
 försöker
 
 
-
+tisdag
 vänd
 vänd ond
 vänd i
@@ -25307,7 +25307,7 @@ vänd boss
 vände
 vänder ner graphics
 Vändpunkt
-
+vänder
 Det visar sig
 
 sköldpadda
@@ -25318,7 +25318,7 @@ tjugo
 tjugo fem man
 tjugo fem procent
 tjugo staplar
-
+två gånger
 Dubbelt så snabbt
 tvilling consorts
 tvilling peaks
@@ -25388,7 +25388,7 @@ Underskattad
 förstå
 förstå2
 
-
+förstod
 understood uppdrag
 oändlig beslutsamhet
 
@@ -25400,7 +25400,7 @@ unflag mig
 
 
 olycklig
-
+tyvärr
 
 
 oheliga aura
@@ -25411,10 +25411,10 @@ oheliga runa
 
 avinstallera
 
-
+unik
 unironically hemsk
 united vi stå
-
+universum
 unleashed raseri
 om inte
 
@@ -25480,7 +25480,7 @@ använd din prydnad
 använd2
 använd till
 använd till vara bättre
-
+användbar
 oanvändbar
 oanvändbar medlem
 användarnamn
@@ -25500,7 +25500,7 @@ valid poäng
 dal
 dal av fyra vindar
 tapperhet poäng
-
+värdefull
 valuable medlem
 vampyrisk blod
 vampyrisk omfamna
@@ -25565,7 +25565,7 @@ tomrum skifta
 
 
 Volleyboll
-
+volym
 volume ner
 volume upp
 
@@ -25757,7 +25757,7 @@ svag
 
 
 svaghet
-
+rikedom
 vapen
 vapen skada
 vapen2
@@ -25767,13 +25767,13 @@ vapen het
 ha på sig
 Slitage
 väder
-
+bröllop
 wedding jubileum
-
+onsdag
 
 vecka
 vecka2
-
+veckovis
 weekly boss
 weekly uppdrag
 veckor
@@ -25998,7 +25998,7 @@ hel
 helnågra
 wholesome chatt
 helnågra meme
-
+vem
 
 hora
 vars
@@ -26038,7 +26038,7 @@ vind
 vind energi
 vind herre
 vind shear
-
+fönster
 windwalk totem
 windwalker munk
 blåsig
@@ -26061,7 +26061,7 @@ utplånad i final fas
 Trådbunden anslutning
 wireless anslutning
 visdom
-
+klok
 önskan
 önskan mig tur
 önskan mer folk spelade detta
@@ -26403,7 +26403,7 @@ herrn
 nä
 japp
 kallar
-
+ros
 
 
 ska
@@ -26700,10 +26700,10 @@ kunglig
 signerad
 typer
 bär
-
+djur
 dyker upp
 idéer
-
+behåller
 anteckningar
 höjd
 lösning
@@ -26716,50 +26716,50 @@ nämnde
 mestadels
 ägare
 foton
-
+tidigare
 inse
-
+förbli
 skala
 separat
 åsikter
 agerar
 handlingar
 
-
+större
 profil
 återvände
-
+säte
 verkade
 förståelse
 
 auktoritet
-
+blir
 minne
 stiga
 tjänade
 förråd
 slöseri
-
+händer
 metod
-
+ger
 kvarstår
 användare
-
+vild
 anlände
 fortsätter
-
-
+störst
+verkligen
 filmer
 förhindra
 borttagen
 tills
-
+problem
 videor
 kunder
-
+inflytande
 producera
 skjuta
-
+stänga
 bakgrund
 klasser
 slutförd
@@ -26772,7 +26772,7 @@ bevisa
 tusentals
 enheter
 balans
-
+kort
 ändrar
 kamrat
 lyckades
@@ -26782,17 +26782,17 @@ skönhet
 samtal
 slutar
 befintlig
-
+bilder
 betalar
 höja
 ansvar
-
+lite grann
 föreslå
 tankar
 behandla
 variation
-
-
+vapen
+skada
 erbjudanden
 beställde
 förberedd
@@ -26804,26 +26804,26 @@ kärna
 ärlig
 lögner
 nämna
-
+beställningar
 sidor
-
+steg
 
 smak
-
+beslut
 gick in
+helt och hållet
 
-
-
+inledande
 länkar
 spelar roll
-
+par
 bitar
 
 övre
-
+tittade
 villig
 olycka
-
+alternativ
 tar med
 kapacitet
 diskussion
@@ -26831,7 +26831,7 @@ plikt
 känslor
 flyger
 blanda
-
+alternativ val
 ta bort
 tecken
 spenderar
@@ -26839,10 +26839,10 @@ stöttar
 behandlad
 vänder
 folkmassa
-
+element
 fylld
 avsedd
-
+krafter
 vinst
 kostym
 beteende
@@ -26855,25 +26855,25 @@ listad
 ursprungligen
 planerad
 set
-
+användare
 yngre
 attacker
 kombinerad
 innehåller
-
+flöde
 ökande
 metoder
 vald
 delad
-
+fast
 föreslagen
 stöttad
-
+lärde ut
 lägger till
 tillåter
 tillämpad
 bekräftad
-
+inträde
 huvuden
 hoppas
 ljuger
@@ -26883,18 +26883,18 @@ rutt
 sparad
 testar
 värden
-
+gick
 ja
-
+oro
 utvecklande
-
+vapen gevär
 hål
 intressen
 intern
-
+brev
 lyssnar
 
-
+paket
 inspelad
 relativt
 delning
@@ -26904,33 +26904,33 @@ träffar
 identitet
 ledtrådar
 mäta
-
-
+många
+ägare
 inlägg
-
+avslöjade
 dela upp
-
+uppgift
 påverkad
 godkänd
 hävdade
 med tanke på
 förlängd
 faktorer
-
+fel
 ligga
-
+ljus
 miljoner
 blandad
 ordentligt
 minskad
 krav
 säkra
-
+dessutom
 skylla
 insamlad
 avgöra
-
-
+skärm
+exempel
 avskedad
 identifierad
 lanserad
@@ -26940,42 +26940,42 @@ passerar
 positioner
 återstående
 gjorde mål
-
+skott
 
 närhelst
-
-
-
+orolig
+tillåter
+börjar
 kris
 levererad
 uppskattad
 mindre
 stunder
 motsatt
-
+sidor
 förblev
 urval
 serverar
 kamp
 tema
-
-
-
-
+typiskt
+vanlig
+bär
+utvald
 kombination
 kund
-
-
+skär
+önskan
 beviljad
 människor
 hundratals
 förbättrad
 till stor del
 skrattar
-
+perfekt
 rekommendera
 hänvisad
-
+söka
 
 oförmögen
 upprörd
@@ -26984,7 +26984,7 @@ fåglar
 hanterar
 regisserad
 underhållning
-
+fält
 varor
 hänga
 
@@ -26997,45 +26997,45 @@ rad
 aktier
 biljetter
 åt sidan
-
-
-
+hjälp
+slag
+band
 kontrollerad
 affärer
 leverans
 förtjäna
-
+enheter
 drömmar
 njöt
 förklarade
 ansikten
 matcher
 mil
-
+rörelse
 insåg
 registrera
 sparar
 sjunger
 verktyg
-
-
+varning
+krig
 årtionden
 teckning
-
+tjänst
 gäst
-
-
+himmel
+handling i film
 möjlighet
 slumpmässig
 representera
 recensioner
 scener
 söker
-
+mening
 dricks
 tränad
 gäng
-
+favorit
 röra
 normalt
 inträffade
@@ -27045,20 +27045,20 @@ nöje
 skift
 lagring
 tendera
-
+tajt
 i slutändan
 till skillnad från
 knapp
-
+strid
 gråter
 beroende på
 ursäkt
 
-
-
+ofta
+nåd
 förhoppningsvis
 identifiera
-
+betydelse
 lade
 den senare
 objekt
@@ -27066,35 +27066,35 @@ objekt
 uppträder
 perspektiv
 främja
-
-
-
+rum
+allvarlig
+anta
 offer
 offren
 agenter
 delta
-
-
-
+valde
+djup
+tjänade
 existens
 upplevelser
 uttryck
 begav sig
-
-
-
+sätt
+ursprung
+metoder
 lättnad
 ersatt
 motstånd
 vägar
-
+något
 stannar
 säkert
 dricks
 uppdaterad
-
+kontrollerad
 konstant
-
+datum
 dörrar
 
 imperium
@@ -27112,39 +27112,39 @@ betydligt
 allmänt
 åldrar
 attraktiv
-
-
+cykel
+bred
 noga
 ständigt
-
-
+tävling
+dödsfall
 beror på
 ritad
 avgifter
-
-
+höjd
+låter
 officiellt
 
 rå
 regioner
 representerad
-
+prov
 säten
 lidande
 ultimat
 okänd
-
+undrar
 bifogad
 attackerad
 automatiskt
-
+kort
 uppförande
 decennium
 skillnader
 experter
 uttryckte
 
-
+omedelbar
 introduktion
 känna igen
 igenkänd
@@ -27160,10 +27160,10 @@ jämförelse
 täcker
 detaljerad
 avgift
-
+skadad
 sorter
 musikalisk
-
+objekt
 emot
 organiserad
 skyddad
@@ -27177,14 +27177,14 @@ slips
 
 
 godkännande
-
-
+försök
+mästare
 innehålla
-
+ägg
 motsvarande
 ganska
 grundad
-
+funktioner
 hängande
 inre
 öar
@@ -27458,9 +27458,9 @@ grund
 anställda
 stiftelse
 individer
-
+ledare
 främsta
-
+projekt
 ordförande
 upplaga
 institut
@@ -27469,7 +27469,7 @@ firma
 tv
 dollar
 östlig
-
+funktion
 marknadsföring
 material
 standarder
@@ -27495,20 +27495,20 @@ modeller
 
 sajter
 angiven
-
+lärare
 webb
 vik
 blogg
 siffror
 formulär
 utfärdad
-
+medicin
 kärn
 portal
 närvaro
 medborgare
 elektrisk
-
+hus
 införd
 tillhandahåller
 
@@ -27523,13 +27523,13 @@ industriell
 gemensam
 växter
 riktlinjer
-
+föreslagen
 köp
 
-
+konst
 dejting
 säkerställa
-
+miljö
 intelligens
 arbetskraft
 soldater
@@ -27539,17 +27539,17 @@ byggnader
 skuld
 inhemsk
 historisk
-
+hem
 lansering
 infödd
-
+högsta
 undersökning
-
-
-
+teknik
+träd
+författare
 anklagelser
 kommunikation
-
+uttrycka
 bildad
 tjänstemän
 utförd
@@ -27558,10 +27558,10 @@ relationer
 angelägenheter
 överklagande
 konstnärer
-
+enhet
 
 bidrag
-
+vuxen
 jurist
 åtgärder
 organisationer
@@ -27571,18 +27571,18 @@ vetenskaplig
 tester
 missbruk
 småföretag
-
+val
 anläggningar
 
 sektor
 gator
 
-
+under
 finans
 fastigheter
 skatter
-
-
+handlingar
+flygplan
 applikationer
 arresterad
 konflikt
@@ -27590,7 +27590,7 @@ företags
 debatt
 
 dokument
-
+filmer
 damer
 invånare
 intäkter
@@ -27599,13 +27599,13 @@ lastbil
 röster
 myndigheter
 täckning
-
+vald
 finansiering
 ministerium
 stadion
 butiker
 redaktör
-
+fängelse
 självmord
 fordonen
 röstade
@@ -27617,7 +27617,7 @@ konservativ
 marknader
 
 möjligheter
-
+papper
 
 pedagogisk
 anläggning
@@ -27647,15 +27647,15 @@ kemisk
 
 programutbud
 representant
-
+plan
 transportering
-
+gård
 tillgångar
 kandidater
 konsument
 skapelse
 definierad
-
+förare
 sysselsättning
 exklusiv
 tillverkning
@@ -27663,7 +27663,7 @@ personal
 premiärminister
 
 kol
-
+förklarade
 ställföreträdare
 läkare
 elektronisk
@@ -27684,7 +27684,7 @@ marin
 
 pund
 
-
+sol
 
 extern
 licens
@@ -27699,10 +27699,10 @@ adopterad
 
 klinisk
 klubbar
-
-
+försvar
+berättigad
 låt oss
-
+lån
 plast
 halv
 lagrad
