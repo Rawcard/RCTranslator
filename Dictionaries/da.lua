@@ -2922,7 +2922,7 @@ balnazzar forvandl lam
 
 bambina's hævn
 narret
-
+forbud
 ban det
 ban taunts en mogu
 ban's bombe
@@ -3493,7 +3493,7 @@ tildeling af ironstar
 tildeling af moltenfist
 tildeling af shadowforge
 tildeling af thaurissan
-
+væddemål
 beta
 beta mandlig
 bethekk's velsignelse
@@ -15900,7 +15900,7 @@ feathery cyklon udbrud
 feathery detonation
 funktion
 
-
+fodret
 feeble krop
 feeble våben
 fodr
@@ -21053,7 +21053,7 @@ vittighed
 laver sjov
 laver sjov aside
 rejse
-
+glæde
 joystick
 dom
 juice
@@ -22238,7 +22238,7 @@ nybegynder
 nudler
 Middag
 nej
-
+heller ikke
 normal
 normal fangehul
 normal tilstand
@@ -23078,7 +23078,7 @@ Peppet op
 punching over vægt
 punching nedenfor vægt
 straf
-
+ren
 
 udrens
 udrens forstærkning
@@ -23098,7 +23098,7 @@ læg i arbejd
 læg det bakom du
 læg2
 læg3
-
+lægger
 puts ting i context
 puts ting i perspektiv
 
@@ -23109,7 +23109,7 @@ ildeksplosion
 
 
 Kvalitet frem for kvantitet
-
+kvart
 quarter helbred
 
 dronning
@@ -23254,7 +23254,7 @@ rebuilding laug
 ta emot
 ta emot2
 modtaget
-
+modtager
 For nylig
 
 
@@ -23263,7 +23263,7 @@ Opskrift
 
 Genopretter forbindelse
 optag
-
+optagelse
 
 
 genoprettelse
@@ -23279,7 +23279,7 @@ rød aka
 Advarselstegn
 Oprejsning
 redridge bjerge
-
+reducere
 
 Dommer
 
@@ -23288,7 +23288,7 @@ refresh sygdomme
 
 
 
-
+angående
 
 regret det
 Saml jer igen
@@ -23332,7 +23332,7 @@ flæng
 
 renewable energi
 renewing tåge
-
+husleje
 rent fri
 rep slid
 reparere
@@ -23343,7 +23343,7 @@ reparer2
 reparer3
 
 repairs her
-
+erstatte
 
 anmelde
 melden
@@ -23351,7 +23351,7 @@ rapport papir
 rapporteret
 repositioning boss
 omdømme
-
+kræve
 
 requirements til tilslut
 rerolled til
@@ -23373,14 +23373,14 @@ nulstil2
 
 
 
-
+opløsning
 beslutsomhed conflict
 
 
 respecce
 
 respekt
-
+svare
 ansvarlig
 
 hvile
@@ -23399,7 +23399,7 @@ results ikke lyv
 genopstandelse
 efterbliven
 
-
+pension
 tilbagetog
 gengældelse paladin
 återvända
@@ -23473,7 +23473,7 @@ rolle
 rul
 rolling på gulv
 romance film
-
+tag
 rum
 rota
 rota det
@@ -23597,7 +23597,7 @@ blodrød pools
 saft
 saft det
 safir
-
+sad
 
 Tilfredsstillende
 lørdag
@@ -23637,7 +23637,7 @@ skarlagen monastery
 scatter skud
 scenarie
 scene
-
+skema
 
 
 skole
@@ -23709,7 +23709,7 @@ seeing stor billede
 Ser ud som
 set
 set dette arbejde før
-
+ser
 
 seize øjeblik
 
@@ -23745,7 +23745,7 @@ serie
 alvorlig
 seriøst
 slange stik
-
+servere
 server
 server først
 server er ned
@@ -23797,7 +23797,7 @@ shaman
 shaman klasse
 skam
 skammindre
-
+form
 dele
 share dette
 haj
@@ -23829,9 +23829,9 @@ chok
 
 Chokerende
 chokbølge
-
+sko
 sholazar bassin
-
+skyde
 butik
 shopping
 shopping mall
@@ -23852,7 +23852,7 @@ bør vi tag en bræk
 bør vi prøv igen
 axel
 skuldre
-
+burde ikke
 
 råb
 vis
@@ -23919,7 +23919,7 @@ siden Klassisk
 siden begyndelse
 siden vanilla
 
-
+synge
 Sanger
 
 sinister slag
@@ -24009,13 +24009,13 @@ lille
 lille hjerne
 lille details
 Hvor er verden lille
-
+mindre
 smart
 smart røv
 smart2
 knus
 suk
-
+smil
 
 røg
 røg bombe
@@ -24088,7 +24088,7 @@ solo bær
 nogle
 nogle af tid
 noglekropp
-
+på en eller anden måde
 somehow selv værre
 nogen
 nogen ved dør
@@ -24141,9 +24141,9 @@ syd
 syd side
 
 rum
-
+Spanien
 spam chat
-
+spansk
 gnist
 tale
 tal french
@@ -24162,7 +24162,7 @@ specialisering rang
 speciell
 speciel sag
 specialisering
-
+specifikt
 Spektakulær
 talemindre
 fart
@@ -24194,7 +24194,7 @@ del skub
 del løb
 
 Spoileradvarsel
-
+talte med
 Sponsoreret
 
 sport
@@ -24239,7 +24239,7 @@ stå på rune
 stå på x
 
 står
-
+står
 stjerne
 stjerne mærke
 stjerne spiller
@@ -24282,7 +24282,7 @@ bliv sammen
 bliv tuned
 bliv2
 bliv3
-
+blev
 
 Rolig
 stabil skud
@@ -24317,7 +24317,7 @@ sten
 sten vagt
 sten2
 stonetalon bjerge
-
+stod
 stoppe
 stop og gå
 sluta gnäll
@@ -24338,7 +24338,7 @@ stop kaster
 stop verbing
 stop2
 stop3
-
+stoppede
 
 
 butik
@@ -24390,11 +24390,11 @@ stærk ved alle stages
 stærk tidlig
 stærk sen
 stærk2
-
+stærkere
 stronger sammen
 
 
-
+struktur
 Stædig
 stuck i traffic
 elev
@@ -24432,7 +24432,7 @@ Sådan er livet
 suger
 suger min pik
 
-
+pludselig
 sukker
 suggestion for gruppe
 
@@ -24478,9 +24478,9 @@ støtte2
 
 klart
 Helt sikkert
+overflade
 
-
-
+operation
 överraskning
 Overraskelsesfest
 overrasket
@@ -24584,12 +24584,12 @@ tal i chat
 tal det ud
 tal lort
 tal til hver anden
-
+talte
 snakker
 talking lort
-
+forhandlinger
 talks lort
-
+høj
 tame bæst
 
 
@@ -24647,7 +24647,7 @@ hold2
 holdkompis
 teamwork laver drøm arbejde
 tears af laughter
-
+teknisk
 Teknisk set
 Teknisk set bedre
 Teknik
@@ -24660,7 +24660,7 @@ fortæl mig
 fortæl mig om det
 fortæl2
 fortæller
-
+fortæller
 temperatur
 temperature taber
 temperatur rising
@@ -24882,7 +24882,7 @@ Teori crafting
 Teorilavet
 Teorihåndværk
 
-
+terapi
 der
 der er
 der er nej shortcuts
@@ -24949,7 +24949,7 @@ tænk2
 tænk3
 tænker
 tænker på din fødder
-
+tænker
 tredje
 
 
@@ -25027,9 +25027,9 @@ torden konge
 tordenbluff
 
 tordenstorm
-
+torsdag
 således
-
+billet
 tied optag
 niveau stykke
 tiger
@@ -25061,7 +25061,7 @@ gange
 gange have ændret
 timing var fra
 tenn
-
+lillebitte
 
 træt
 træt som helvede
@@ -25151,7 +25151,7 @@ for meget hot
 for blød for dette spil
 tog
 Det tog sin tid
-
+værktøj
 tand
 tand og nail
 top
@@ -25209,7 +25209,7 @@ handla
 handel kanal
 handel chat
 handel mig genstand
-
+handel
 Traditionel
 trafik
 trafik jam
@@ -25221,7 +25221,7 @@ Træning
 
 
 tranquilizing skud
-
+overførsel
 
 oversæt
 
@@ -25294,7 +25294,7 @@ prøv2
 prøver
 
 
-
+tirsdag
 drej
 drej ond
 drej i
@@ -25307,7 +25307,7 @@ drej boss
 vendte
 drejer ned graphics
 Vendepunkt
-
+drejer
 Det viser sig
 
 skilpadde
@@ -25318,7 +25318,7 @@ tyve
 tyve fem mand
 tyve fem procent
 tyve stabler
-
+to gange
 Dobbelt så hurtigt
 tvilling consorts
 tvilling peaks
@@ -25388,7 +25388,7 @@ Undervurderet
 forstå
 forstå2
 
-
+forstod
 understood opgave
 endeløs beslutsomhed
 
@@ -25400,7 +25400,7 @@ unflag mig
 
 
 uheldig
-
+desværre
 
 
 uhellig aura
@@ -25411,10 +25411,10 @@ uhellig rune
 
 avinstallera
 
-
+unik
 unironically grusom
 united vi stå
-
+univers
 unleashed raseri
 medmindre
 
@@ -25480,7 +25480,7 @@ brug din pyntegenstand
 brug2
 brugt til
 brugt til være bedre
-
+nyttig
 oanvändbar
 oanvändbar medlem
 användarnamn
@@ -25500,7 +25500,7 @@ valid point
 dal
 dal af fire vinde
 tapperhed point
-
+værdifuld
 valuable medlem
 vampyrisk blod
 vampyrisk omfavn
@@ -25565,7 +25565,7 @@ tomrum skift
 
 
 
-
+lydstyrke
 volume ned
 volume op
 
@@ -25757,7 +25757,7 @@ svag
 
 
 svaghed
-
+rigdom
 våben
 våben skade
 våben2
@@ -25767,13 +25767,13 @@ våben varm
 have på
 Slid
 väder
-
+bryllup
 wedding jubilæum
-
+onsdag
 
 vecka
 uge2
-
+ugentlig
 weekly boss
 weekly opgave
 uger
@@ -25998,7 +25998,7 @@ hel
 helnogle
 wholesome chat
 helnogle meme
-
+hvem
 
 luder
 hvis
@@ -26038,7 +26038,7 @@ vind
 vind energi
 vind herre
 vind shear
-
+vindue
 windwalk totem
 windwalker munk
 blæsende
@@ -26061,7 +26061,7 @@ udslettet i final fase
 Kablet forbindelse
 wireless forbindelse
 visdom
-
+klog
 ønske
 ønske mig held
 ønske mere folk spillede dette
@@ -26700,10 +26700,10 @@ kongelig
 underskrevet
 typer
 har på
-
+dyr
 dukker op
 ideer
-
+holder
 noter
 hævet
 løsning
@@ -26713,10 +26713,10 @@ bliver
 dækket
 
 nævnte
-
+for det meste
 ejer
 fotos
-
+tidligere
 indse
 forblive
 skala
@@ -26725,7 +26725,7 @@ synspunkter
 handler
 handlinger
 
-
+større
 profil
 vendte tilbage
 sæde
@@ -26733,46 +26733,46 @@ syntes
 forståelse
 
 autoritet
-
+bliver
 hukommelse
-
+stigning
 tjente
 forsyning
 spild
-
+sker
 metode
-
+giver
 forbliver
 brugere
-
-
+vild
+ankom
 fortsætter
-
+største
 ganske vist
-
+film
 forhindre
 fjernet
 indtil
-
+problemer
 videoer
 kunder
-
+indflydelse
 producere
 skyde
-
+lukke
 baggrund
 klasser
-
+fuldført
 kopi
 kære
 hunde
-
+indsats
 vært
 bevise
 tusinder
 enheder
 
-
+kort
 ændrer
 kammerat
 klarede
@@ -26782,17 +26782,17 @@ skønhed
 samtale
 slutter
 eksisterende
-
+billeder
 betaler
 hæve
 ansvar
-
+lidt
 foreslå
 tanker
 behandle
 variation
-
-
+våben
+skade
 tilbud
 bestilte
 forberedt
@@ -26806,25 +26806,25 @@ løgne
 nævne
 ordrer
 sider
-
+trin
 
 smag
 beslutninger
 gik ind
+helt og aldeles
 
-
-
+indledende
 
 betyder noget
-
+par
 stykker
 
 øvre
-
+så
 villig
 ulykke
 alternativ
-
+bringer
 kapacitet
 diskussion
 pligt
@@ -26842,25 +26842,25 @@ menneskemængde
 elementer
 fyldt
 tiltænkt
-
-
+kræfter
+overskud
 jakkesæt
 opførsel
 kroppe
 brødre
-
+skabe
 voksede
 opført
 
 oprindeligt
 planlagt
-
-
+sæt
+bruger
 yngre
 angreb
 kombineret
 indeholder
-
+strøm
 stigende
 metoder
 valgt
@@ -26868,12 +26868,12 @@ delt
 fast
 foreslået
 støttet
-
+lærte
 tilføjer
 tillader
 anvendt
-
-
+bekræftet
+indgang
 hoveder
 håber
 lyver
@@ -26883,19 +26883,19 @@ rute
 gemt
 tester
 værdier
-
+gik
 ja
-
+bekymring
 udviklende
-
+våben skydevåben
 hul
 interesser
 intern
 breve
 lytter
 maks
-
-
+pakke
+optaget
 relativt
 deler
 engageret
@@ -26907,75 +26907,75 @@ måle
 talrige
 ejere
 opslag
-
+afsløret
 dele op
-
+opgave
 påvirket
 godkendt
 hævdede
 i betragtning af
 forlænget
 faktorer
-
+fejl
 ligge
-
+lys
 millioner
 blandet
 ordentligt
 reduceret
 krav
 sikre
-
+desuden
 bebrejde
 indsamlet
 bestemme
-
+skærm
 eksempler
 fyret
 identificeret
 lanceret
-
+tilstand
 bemærkede
 passerer
 positioner
 resterende
 scorede
+skud
 
-
-
-
-
-
+når som helst
+bekymret
+tillade
+begynder
 krise
 leveret
 anslået
 mindre
 øjeblikke
 modsat
-
+sider
 forblev
 udvalg
 serverer
-
+kamp
 tema
-
+typisk
 sædvanlig
 bærer
-
+valgt ud
 kombination
 kunde
 skærer
-
+ønske
 bevilget
 mennesker
 hundredvis
 forbedret
-
+stort set
 griner
-
+perfekt
 anbefale
 henvist
-
+søge
 
 ude af stand
 ked af det
@@ -26997,35 +26997,35 @@ række
 aktier
 billetter
 til side
-
-
-
+hjælp
+slag
+bånd
 kontrolleret
 aftaler
 levering
 fortjene
-
+enheder
 drømme
 nød
 forklarede
 ansigter
 kampe
 mil
-
+bevægelse
 indså
 registrere
 sparer
 synger
 værktøjer
-
+advarsel
 krige
 årtier
 tegning
-
+tjeneste
 gæst
+himmel
 
-
-
+mulighed
 tilfældig
 repræsentere
 anmeldelser
@@ -27035,30 +27035,30 @@ sætning
 drikkepenge
 trænet
 flok
-
+favorit
 rod
 normalt
 skete der
 forælder
 
 fornøjelse
-
+vagt
 opbevaring
 have tendens
 stram
 i sidste ende
 i modsætning til
 knap
-
+kamp våben
 græder
 afhængigt af
 undskyldning
 ekspert
-
-
+ofte
+nåde
 forhåbentlig
 identificere
-
+betydning
 lagde
 sidstnævnte
 objekt
@@ -27067,28 +27067,28 @@ optræder
 perspektiv
 fremme
 værelser
-
+alvorlig
 antage
 offer
 ofre
 agenter
 deltage
-
+valgte
 dybde
-
+tjent
 eksistens
 oplevelser
-
+udtryk
 tog mod
 måde
-
+oprindelse
 praksis
 lettelse
 erstattet
 modstand
 veje
-
-
+noget
+bliver
 sikkert
 drikkepenge
 opdateret
@@ -27112,12 +27112,12 @@ betydeligt
 bredt
 aldre
 attraktiv
-
-
+cykel
+bred
 nøje
-
-
-
+konstant
+konkurrence
+dødsfald
 afhænger
 tegnet
 gebyrer
@@ -27128,7 +27128,7 @@ officielt
 rå
 regioner
 repræsenteret
-
+prøve
 sæder
 lidelse
 ultimativ
@@ -27137,20 +27137,20 @@ undrer
 vedhæftet
 angrebet
 automatisk
-
+kort
 adfærd
 årti
 forskelle
 eksperter
 udtrykte
 
-
+øjeblikkelig
 introduktion
 genkende
 genkendt
 registreret
 regelmæssigt
-
+stigende
 sæsoner
 overleve
 vidne
@@ -27161,13 +27161,13 @@ dækker
 detaljeret
 gebyr
 såret
-
+slags
 musikalsk
-
+objekter
 imod
 organiseret
 beskyttet
-
+formål
 citat
 udtalelser
 mistænkt
@@ -27177,14 +27177,14 @@ slips
 
 
 godkendelse
-
-
+forsøg
+mestre
 indeholde
-
+æg
 tilsvarende
 ret
 grundlagt
-
+funktioner
 hængende
 indre
 øer
@@ -27441,13 +27441,13 @@ nordlig
 forudgående
 religiøs
 art
-
+tale
 byer
 efterspørgsel
 motor
 kilder
 sydlig
-
+mærke
 
 
 gods
@@ -27459,7 +27459,7 @@ ansatte
 stiftelse
 individer
 ledere
-
+primær
 projekter
 formand
 udgave
@@ -27469,7 +27469,7 @@ firma
 tv
 
 østlig
-
+funktion
 markedsføring
 materialer
 standarder
@@ -27477,7 +27477,7 @@ koncept
 stoffer
 boliger
 tidsskrift
-
+arbejde
 lederskab
 
 køretøj
@@ -27493,16 +27493,16 @@ midler
 magasin
 modeller
 
-
+sider
 angivet
 lærere
-
+net
 bugt
 
-
+tal
 formularer
 udstedt
-
+medicin
 nuklear
 havn
 tilstedeværelse
@@ -27515,7 +27515,7 @@ leverende
 undervisning
 vinduer
 artikler
-
+priser
 klima
 fællesskaber
 guvernør
@@ -27523,12 +27523,12 @@ industriel
 fælles
 planter
 politikker
-
+foreslået
 køb
 
+kunst
 
-
-
+sikre
 miljømæssig
 intelligens
 arbejdskraft
@@ -27539,29 +27539,29 @@ bygninger
 gæld
 indenlandsk
 historisk
-
+hjem
 lancering
 indfødt
-
+højeste
 undersøgelse
-
+teknologi
 træer
-
+forfatter
 anklager
 kommunikation
 ekspres
 dannet
 embedsmænd
 udført
-
+forhold
 
 anliggender
 appel
 kunstnere
-
+enhed
 æra
 tilskud
-
+voksen
 jurist
 foranstaltninger
 organisationer
@@ -27571,26 +27571,26 @@ videnskabelig
 
 misbrug
 forretninger
-
+valg
 faciliteter
 
 sektor
 gader
 studie
-
+under
 finans
 ejendomme
 skatter
-
-
+handlinger
+fly
 applikationer
-
+anholdt
 konflikt
 virksomheds
 debat
 
 dokumenter
-
+film
 damer
 beboere
 indtægter
@@ -27599,7 +27599,7 @@ lastbil
 stemmer
 myndigheder
 dækning
-
+valgt
 finansiering
 ministerium
 stadion
@@ -27649,7 +27649,7 @@ programlægning
 repræsentant
 ordning
 transportering
-
+gård
 aktiver
 kandidater
 forbruger
@@ -27684,7 +27684,7 @@ verdensomspændende
 
 pund
 
-
+sol
 
 ekstern
 licens
@@ -27699,10 +27699,10 @@ adopteret
 
 klinisk
 klubber
-
-
+forsvar
+berettiget
 lad os
-
+lån
 plastik
 
 lagret
@@ -27790,7 +27790,7 @@ ideel
 
 løjtnant
 
-
+lidenskab
 plukker
 
 
@@ -27886,7 +27886,7 @@ oberst
 komfort
 kontroller
 
-
+kortspil
 
 ingeniører
 fødevarer
@@ -28227,7 +28227,7 @@ satellit
 ryste
 
 pletter
-
+kæmper
 væsentlig
 teenager
 temperaturer
@@ -30614,7 +30614,7 @@ filosofisk
 
 
 
-
+straffe
 
 
 
@@ -33251,6 +33251,7 @@ holdbar
 
 
 
+troende
 
 
 
@@ -33491,6 +33492,7 @@ holdbar
 
 
 
+sprut
 
 
 
@@ -33582,9 +33584,7 @@ holdbar
 
 
 
-
-
-
+forvandlende
 
 
 
@@ -35726,4 +35726,29 @@ palas
 rollespil
 kraft
 kløve rustning
+healere
+fjerne magi
+lad mig
+karakter
+
+nok sagt
+Kristus
+
+prut
+vedtage
+latterliggørelse
+væv
+kones
+tigger
+fortryllere
+
+jeg skal
+kom nu
+eller bedste bud
+transmutation
+hvor er
+tiden
+
+ubønhørlig
+nuggets
 ]==])

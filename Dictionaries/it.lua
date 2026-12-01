@@ -497,7 +497,7 @@ Adorno de escudos
 Adrenalina
 Bomba de adrenalina
 scarica di adrenalina
-
+adulto
 Avance
 Avancer à l’étape 3
 avanzato
@@ -1432,7 +1432,7 @@ Tarros de boticario
 Apothecary's ardente acqua
 Apothecary's veleno
 Artefacto de Khaz'goroth
-
+a quanto pare
 apparently loro dire
 Apariciones
 apparire
@@ -1440,7 +1440,7 @@ Aspetto
 Apparence - Lanceur de sorts de la Horde
 Aspetto - Orda mischia
 Apparence - Tank de la Horde
-
+mela
 Cubo de manzanas
 Apple schiacciamento
 Lanzar manzana al suelo
@@ -2224,7 +2224,7 @@ Compito
 Asistir
 Assist campione
 Asistir el Tank
-
+assistente
 assumere
 Supponendo che
 Asteroide
@@ -8553,7 +8553,7 @@ Objetos creados
 Acqua Evocata
 evocando cibo
 evocando acqua
-
+connesso
 connected reino
 connessione
 Problemi di connessione
@@ -9406,7 +9406,7 @@ Bendición de la grulla
 Gru canzone
 Placa de cocción craneal
 merda
-
+incidente
 Crash Of furia
 Colisión de olas
 crashato
@@ -13074,7 +13074,7 @@ Goteo
 guidare
 Dirigir bombardero
 Clavar pica de Nimboya
-
+autista
 Crédit de conduite
 driving casa
 Drizle escapa
@@ -17602,7 +17602,7 @@ lancio forzato evoca sciamano
 forzaincantesimo evocare zepik
 lancio forzato cambia a posto 3
 forzaincantesimo trapcap
-
+costretto
 Trabajos forzados
 Édit de tempérance forcé
 forced a scegliere
@@ -19798,7 +19798,7 @@ dolore
 sabotare
 grave
 griglia
-
+farmare
 grindare per ore
 
 grind a massimo
@@ -20873,7 +20873,7 @@ dentro fuori
 dentro il cerchio
 dentro il dungeon
 inspect Me
-
+ispirato
 insta uccidere
 
 istanza
@@ -20909,7 +20909,7 @@ intimidazione
 dans
 invitami
 invalid punto
-
+investimento
 
 invisibilità
 invisibile
@@ -21009,7 +21009,7 @@ it's ventoso
 è vale esso
 è tuo decisione
 italiano
-
+Italia
 oggetto
 Livello oggetto
 oggetti
@@ -21053,7 +21053,7 @@ scherzo
 scherzando
 scherzando aside
 viaggio
-
+gioia
 
 Giudizio
 succo
@@ -21163,7 +21163,7 @@ tipo di cattivo
 tipo di buono
 kinda sospetto
 re
-
+regno
 baciare
 baciami il culo
 cucina
@@ -21187,7 +21187,7 @@ buttato indietro
 sapere
 Conosco questo scontro
 conoscere
-
+sapendo
 conoscenza
 conosciuto
 sa
@@ -21307,7 +21307,7 @@ Autentico
 gambali
 
 prêter
-
+lunghezza
 meno
 Il meno è più
 lesser Embelesar
@@ -21396,7 +21396,7 @@ probabile
 gusta
 
 
-
+limite
 
 linea
 linea di vista
@@ -21414,7 +21414,7 @@ Ascoltate
 listening a Musica
 de ouf
 letteralmente
-
+letteratura
 piccolo
 troietta
 piccolo da piccolo
@@ -21439,11 +21439,11 @@ vivente sotto a roccia
 jajajaja
 
 mort de rire
-
+carico
 Caricamento...
 In caricamento
 caricando schermo
-
+prestito
 locale
 locale cultura
 locale cibo
@@ -21540,7 +21540,7 @@ amore che
 Adoro questo gioco
 amare2
 aimé
-
+adorabile
 ama
 amando questo
 basso
@@ -21608,7 +21608,7 @@ Missione principale
 Spec principale
 tank principale
 principale-mano
-
+mantenere
 manutenzione
 
 
@@ -21644,7 +21644,7 @@ mana a venti
 Pozione di Mana
 totem della marea di mana
 Mana2
-
+gestire
 mandatory prohibir
 mutilare
 
@@ -21762,7 +21762,7 @@ metallo musica
 metamorfosi
 
 
-
+Messico
 Prova microfono
 
 mediocre
@@ -21935,7 +21935,7 @@ muovere2
 spostato
 spostato emotivamente
 Movimento
-
+mosse
 film
 muovendo
 D'ora in avanti
@@ -21958,7 +21958,7 @@ multigiocatore
 
 
 Memoria muscolare
-
+museo
 Musica
 dovere
 deve non
@@ -22014,7 +22014,7 @@ natura calls
 Riserva naturale
 vigore della natura
 nausea
-
+marina
 
 
 vicino
@@ -22088,7 +22088,7 @@ nerf ça
 nerves di acciaio
 nervoso
 
-
+rete
 
 tempesta fatua
 Tempesta Fatua
@@ -22334,7 +22334,7 @@ niente a fare
 nulla
 
 nutrire
-
+romanzo
 adesso
 Ora o mai più
 ora che tu menziona esso
@@ -22363,7 +22363,7 @@ obliterazione
 Ostacolo
 Ovvio
 Scelta ovvia
-
+ovviamente
 obviously sì
 oceano
 polpo
@@ -22547,7 +22547,7 @@ ottimale rotazione
 
 
 optimize tuo tempo
-
+opzione
 opzionale boss
 o
 o altro
@@ -22636,7 +22636,7 @@ overwhelming forza
 
 proprio
 own tuo mistakes
-
+posseduto
 pack di wolves
 packet Sconfitta
 padding log
@@ -22649,7 +22649,7 @@ soppressione del dolore
 doloroso
 doloroso lezione
 
-
+vernice
 
 paladino
 paladino classe
@@ -22664,10 +22664,10 @@ carta
 paralisi
 
 Prego
-
+Parigi
 parco
 
-
+parlamento
 pappagallo
 parare
 parare2
@@ -22699,7 +22699,7 @@ sentiero di gelo
 patetico
 patience è un virtue
 La pazienza paga
-
+paziente
 pattuglia
 pattuglia qui
 
@@ -22711,7 +22711,7 @@ Fai attenzione
 pagare per vincere
 pagare2
 
-
+pagamento
 
 pc gioco
 pea cervello
@@ -22744,7 +22744,7 @@ percento conteggio
 perfetto
 Tempismo perfetto
 
-
+eseguire
 prestazione
 forse
 periodo
@@ -22788,7 +22788,7 @@ borseggiare
 scegli su
 scegli su il bandiera
 
-
+scelto
 
 pezzo
 Una passeggiata
@@ -22919,7 +22919,7 @@ portals sono su
 posizione
 positivo
 possibile
-
+forse
 palo
 palo che
 pozione dividi
@@ -23001,7 +23001,7 @@ primario
 
 principe
 principessa
-
+preside
 priorità su guaritore
 priorità su tank
 prior a
@@ -23010,7 +23010,7 @@ dai priorità battaglia resurrezione su
 priorità
 priorità bersaglio
 prigione
-
+premio
 profesional
 pro giocatore
 profesional2
@@ -23038,7 +23038,7 @@ promessa
 
 Promozioni
 prova
-
+appropriato
 proper scarso
 props a tu
 Pro e contro
@@ -23046,7 +23046,7 @@ Protagonista
 proteggere
 protezione paladino
 protezione guerriero
-
+proteina
 orgoglioso
 Sono fiero di te
 Dimostralo
@@ -23078,7 +23078,7 @@ Carico
 colpendo sopra peso
 colpendo sotto peso
 
-
+puro
 purgatorio
 epurazione
 purga il buff
@@ -23109,7 +23109,7 @@ Pirocolpo
 
 
 Qualità più che quantità
-
+quarto
 quarter salute
 
 regina
@@ -23254,7 +23254,7 @@ rebuilding el gilda
 ricevere
 ricevere2
 ricevuto
-
+ricevendo
 Di recente
 
 
@@ -23263,7 +23263,7 @@ Ricetta
 
 Riconnessione
 registra
-
+registrazione
 
 
 recupero
@@ -23279,7 +23279,7 @@ rosso noto anche come
 Campanello d'allarme
 redenzione
 Montagne Crestarossa
-
+ridurre
 
 Arbitro
 Riforgia
@@ -23288,7 +23288,7 @@ refresh malattie
 rinnova
 
 rifiutare
-
+riguardo a
 
 regret esso
 Riorganizzarsi
@@ -23351,7 +23351,7 @@ segnalare carta
 segnalato
 repositioning Boss
 reputazione
-
+richiedere
 
 requirements a unirsi
 rerolled a
@@ -23380,13 +23380,13 @@ rinascere
 reespecializar
 
 rispetto
-
+rispondere
 responsabile
 resucitar
 resto
 riavviare
 
-
+ristorante
 Riposo
 resto druido
 resto sciamano
@@ -23399,7 +23399,7 @@ risorgere Me
 Resurrezione
 ritardato
 retrasado
-
+pensione
 ritirarsi
 retribution paladino
 tornare
@@ -23597,7 +23597,7 @@ sanguigno pools
 tramortire
 tramortisci esso
 
-
+seduto
 
 Soddisfacente
 Sabato
@@ -23637,7 +23637,7 @@ Monastero Scarlatto
 colpo dispersivo
 Scenari
 scena
-
+programma
 Borsa di studio
 
 scuola
@@ -23745,7 +23745,7 @@ serie
 serio
 seriamente
 puntura del serpente
-
+servire
 servidor
 server primo
 il server è giù
@@ -23795,9 +23795,9 @@ Andiamo
 peu profond
 sciamano
 sciamano classe
+vergogna
 
-
-
+forma
 condividere
 condividere este
 
@@ -23852,7 +23852,7 @@ dovrebbe noi prendi a interrompi
 dovrebbe noi prova ancora
 spalla
 spallacci
-
+non dovrebbe
 
 grido
 mostrare
@@ -23978,7 +23978,7 @@ dormire
 sonno è per il debole
 sonno bene
 sonno quando sei morto
-
+dormendo
 dort
 dormi
 dormi bene
@@ -24009,7 +24009,7 @@ piccolo
 piccolo cervello
 piccolo Dettagli
 Che piccolo il mondo
-
+più piccolo
 intelligente
 petit malin
 intelligente2
@@ -24082,7 +24082,7 @@ Sistema solare
 venduto
 Esaurito
 soldato
-
+solido
 Buona scelta
 solo portare
 alguno
@@ -24141,7 +24141,7 @@ sud
 sud lato
 
 spazio
-
+Spagna
 spam il chat
 español
 
@@ -24162,7 +24162,7 @@ spec grado
 speciale
 speciale caso
 specializzazione
-
+specificamente
 Spettacolare
 senza parole
 Velocità
@@ -24239,7 +24239,7 @@ stai su il runa
 stai su il x
 In attesa
 Prestigio
-
+sta
 stella
 stella segno
 stella giocatore
@@ -24317,7 +24317,7 @@ pietra
 Guardia di Pietra
 pietra2
 Montagne Artigliadiroccia
-
+stava in piedi
 fermare
 ferma e vai
 smettila di lamentarti
@@ -24394,7 +24394,7 @@ più forte
 più forte insieme
 
 asshole
-
+struttura
 Testardo
 bloccato in traffico
 studente
@@ -24478,10 +24478,10 @@ supporto2
 
 sicuro
 Certamente
+superficie
 
-
-
-
+chirurgia
+sorpresa
 Festa a sorpresa
 sorpreso
 
@@ -24635,7 +24635,7 @@ tassa
 taxi
 
 onestamente
-
+tè
 insegnare
 insegnante
 
@@ -24647,7 +24647,7 @@ squadra2
 squadraamico
 squadralavoro fait el sogno lavoro
 tears di laughter
-
+tecnico
 Tecnicamente
 Tecnicamente mieux
 Tecnica
@@ -24882,7 +24882,7 @@ teoria creazione
 
 Teoriafabricación
 
-
+terapia
 lì
 ci sono
 lì sono no scorciatoie
@@ -25061,7 +25061,7 @@ veces
 volte avere cambiato
 tempismo era spento
 
-
+minuscolo
 tío
 stanco
 stanco come inferno
@@ -25151,7 +25151,7 @@ troppo molto minaccia
 troppo morbido per questo gioco
 pris
 Era ora
-
+strumento
 dente
 dente e chiodo
 arriba
@@ -25307,7 +25307,7 @@ turno il boss
 girato
 girando giù grafica
 Punto di svolta
-
+gira
 A quanto pare
 
 
@@ -25318,7 +25318,7 @@ venti
 venti cinque uomo
 venti cinque percento
 venti cumuli
-
+due volte
 Il doppio più veloce
 
 
@@ -25400,7 +25400,7 @@ unflag Me
 
 
 sfortunato
-
+purtroppo
 
 Avverso
 empio aura
@@ -25414,7 +25414,7 @@ disinstalla
 Unico
 unironically terribile
 united noi alzarsi
-
+universo
 furia scatenata
 à moins que
 
@@ -25757,7 +25757,7 @@ debole
 
 
 
-
+ricchezza
 arma
 Danni dell'arma
 arma2
@@ -26042,10 +26042,10 @@ finestra
 totem del camminare nel vento
 windwalker Monaco
 ventoso
-
+vino
 ala esso
 fare l'occhiolino
-
+vincitore
 vincente
 gana
 inverno
@@ -26061,7 +26061,7 @@ wipato in il finale fase
 Connessione cablata
 wireless connessione
 
-
+saggio
 desiderare
 desiderio me fortuna
 desiderio più persone giocato questo
@@ -26127,7 +26127,7 @@ mondo grado
 mondo registra
 worlds separato
 
-
+preoccuparsi
 pire
 peggio di prima
 peggio di previsto
@@ -26403,7 +26403,7 @@ signore
 
 sì sì
 chiamata
-
+rosa
 
 
 sto per
@@ -26703,7 +26703,7 @@ indossando
 animali
 appare
 idee
-
+tenendo
 note
 alzato
 soluzione
@@ -26715,20 +26715,20 @@ mentale
 menzionato
 per lo più
 proprietario
-
+foto
 in precedenza
 rendersi conto
-
+rimanere
 scala
-
+separato
 viste
 recitando
 azioni
 generazione
-
+più grande
 profilo
 tornato
-
+posto a sedere
 sembrava
 comprensione
 agente
@@ -26746,15 +26746,15 @@ resta
 utenti
 selvaggio
 arrivato
-
-
+continua
+il più grande
 infatti
-
+film
 prevenire
 rimosso
 fino a
 guai
-
+video
 clienti
 influenza
 produrre
@@ -26770,14 +26770,14 @@ sforzi
 ospite
 dimostrare
 migliaia
-
+unità
 equilibrio
 carte
 cambiando
-
+compagno
 riuscito
 richiesta
-
+bastone
 bellezza
 conversazione
 finisce
@@ -26791,14 +26791,14 @@ suggerire
 pensieri
 trattare
 varietà
-
+armi
 ferita
 offerte
 ordinato
 preparato
 riferimento
 account
-
+pubblico
 più vicino
 nucleo
 onesto
@@ -26826,8 +26826,8 @@ incidente
 alternativa
 portando
 capacità
-
-
+discussione
+dovere
 sentimenti
 volando
 mescolare
@@ -26841,7 +26841,7 @@ girando
 folla
 elementi
 riempito
-
+inteso
 poteri
 profitto
 abito
@@ -26851,7 +26851,7 @@ fratelli
 creando
 cresciuto
 elencato
-
+minimo
 originariamente
 pianificato
 set
@@ -26860,12 +26860,12 @@ più giovane
 attacchi
 combinato
 contiene
-
-
+flusso
+crescente
 metodi
 selezionato
 condiviso
-
+bloccato
 suggerito
 supportato
 insegnato
@@ -26880,7 +26880,7 @@ mentendo
 piscina
 pullato
 percorso
-
+salvato
 testando
 valori
 camminato
@@ -26909,7 +26909,7 @@ proprietari
 post
 rivelato
 dividere
-
+compito
 colpito
 approvato
 rivendicato
@@ -26924,12 +26924,12 @@ misto
 correttamente
 ridotto
 requisiti
-
-
+sicuro
+inoltre
 incolpare
 raccolto
 determinare
-
+schermo
 esempi
 licenziato
 identificato
@@ -26943,9 +26943,9 @@ segnato
 tiri
 visione
 ogni volta che
-
+preoccupato
 permettendo
-
+inizia
 crisi
 consegnato
 stimato
@@ -26960,10 +26960,10 @@ lotta
 tema
 tipicamente
 solito
-
+portando
 scelto
 combinazione
-
+cliente
 tagliando
 desiderio
 concesso
@@ -26975,14 +26975,14 @@ ridendo
 perfettamente
 raccomandare
 riferito
-
+cercare
 assolo
 incapace
 turbato
 ala
 uccelli
 affrontando
-
+diretto
 intrattenimento
 campi
 merci
@@ -26991,18 +26991,18 @@ informazioni
 principalmente
 massimo
 offrendo
-
+riserva
 ritorni
 fila
 quote
 biglietti
 da parte
 assistenza
-
+colpo
 legame
 controllato
-
-
+offerte
+consegna
 meritare
 dispositivi
 sogni
@@ -27011,7 +27011,7 @@ spiegato
 facce
 partite
 miglio
-
+movimento
 realizzato
 registrarsi
 risparmiando
@@ -27022,7 +27022,7 @@ guerre
 decenni
 disegno
 favore
-
+ospite
 paradiso
 trama
 possibilità
@@ -27030,7 +27030,7 @@ casuale
 rappresentare
 recensioni
 scene
-
+cercando
 frase
 consigli
 addestrato
@@ -27041,18 +27041,18 @@ normalmente
 accaduto
 genitore
 permanente
-
+piacere
 turno
 magazzino
 tendere
-
-
+stretto
+alla fine
 a differenza di
 pulsante
 combattimento
 piangendo
 a seconda
-
+scusa
 esperto
 frequentemente
 grazia
@@ -27061,13 +27061,13 @@ identificare
 importanza
 posato
 quest'ultimo
-
+oggetto
 partner
 esibendosi
 prospettiva
 promuovere
 stanze
-
+grave
 supporre
 vittima
 vittime
@@ -27087,27 +27087,27 @@ sollievo
 sostituito
 resistenza
 strade
-
+alquanto
 restando
 sicuramente
 mancia
 aggiornato
-
+controllato
 costante
 date
 porte
-
+guidato
 impero
 emozionante
 pesantemente
-
+incidente
 collegato
 messaggi
 stampare
-
-
+mollare
+rifiutato
 segnalando
-
+vista
 significativamente
 ampiamente
 età
@@ -27128,7 +27128,7 @@ porzione
 crudo
 regioni
 rappresentato
-
+campione
 posti
 sofferenza
 definitivo
@@ -27161,9 +27161,9 @@ copre
 dettagliato
 tariffa
 ferito
-
+tipi
 musicale
-
+oggetti
 contrario
 organizzato
 protetto
@@ -27182,7 +27182,7 @@ campioni
 contenere
 uova
 equivalente
-
+abbastanza
 fondato
 funzioni
 appeso
@@ -27442,24 +27442,24 @@ precedente
 religioso
 specie
 discorso
-
-
+città
+domanda
 motore
 fonti
 meridionale
-
+marchio
 centesimo
 digitale
 tenuta
 moda
 fondo
 sessuale
-
+base
 dipendenti
 fondazione
 individui
 leader
-
+primo
 progetti
 presidente
 edizione
@@ -27477,7 +27477,7 @@ concetto
 droghe
 alloggi
 rivista
-
+lavoro
 
 
 veicolo
@@ -27490,7 +27490,7 @@ presentato
 violenza
 gioventù
 fondi
-
+rivista
 modelli
 religione
 siti
@@ -27515,16 +27515,16 @@ regionale
 insegnamento
 finestre
 articoli
-
+premi
 clima
-
+comunità
 governatore
 industriale
 congiunto
 piante
 politiche
 proposto
-
+acquisto
 
 arti
 appuntamenti
@@ -27544,45 +27544,45 @@ lancio
 nativo
 supremo
 sondaggio
-
+tecnologia
 alberi
 scrittore
 accuse
 comunicazione
-
+esprimere
 formato
 funzionari
 eseguito
 relazioni
 trasporto
-
+affari
 appello
 artisti
 dispositivo
 
 sovvenzione
-
+cresciuto
 giurista
 misure
 organizzazioni
-
+relazioni
 richiede
 scientifico
 test
 abuso
-
+aziende
 elezioni
 strutture
 liberale
 settore
-
+strade
 
 
 finanza
 immobili
 tasse
 atti
-
+aereo
 applicazioni
 arrestato
 conflitto
@@ -27590,14 +27590,14 @@ aziendale
 dibattito
 distribuzione
 documenti
-
-
+pellicole
+signore
 residenti
 entrate
 truppe
 camion
 voti
-
+autorità
 copertura
 eletto
 finanziamento
@@ -27605,7 +27605,7 @@ ministero
 stadio
 negozi
 redattore
-
+prigione
 suicidio
 veicoli
 votato
@@ -27615,9 +27615,9 @@ alcol
 assemblea
 conservatore
 mercati
-
-
-
+medio
+opportunità
+documenti
 
 educativo
 struttura
@@ -27634,7 +27634,7 @@ circostanze
 comunicazioni
 preoccupazioni
 dollaro
-
+genere
 rurale
 condotto
 definizione
@@ -27643,7 +27643,7 @@ istituzioni
 accademico
 accademia
 chimico
-
+indice
 opposizione
 palinsesto
 rappresentante
@@ -27659,7 +27659,7 @@ autisti
 occupazione
 esclusivo
 manifattura
-
+personale
 
 rivoluzione
 carbonio
@@ -27668,7 +27668,7 @@ vice
 medici
 elettronico
 fabbrica
-
+interno
 legislazione
 pannello
 personalità
@@ -27690,16 +27690,16 @@ esterno
 licenza
 presidenziale
 rappresentanti
-
+spedizione
 fumare
 vapore
-
+sofferto
 teatro
 adottato
 
 clinico
 club
-
+difesa
 intitolato
 andiamo
 prestiti
@@ -27751,7 +27751,7 @@ iscrizione
 provincia
 acquistato
 valutazione
-
+amministratore delegato
 tribunali
 estensione
 anca
@@ -27981,7 +27981,7 @@ risorsa
 scienze
 serve
 conchiglia
-
+sciocco
 successivo
 
 traduzione
@@ -28587,7 +28587,7 @@ mantenendo
 misurato
 
 giornali
-
+esterno
 ossigeno
 
 alimentato
@@ -28739,7 +28739,7 @@ aquile
 datore di lavoro
 fluido
 
-
+bello
 vacanze
 hotel
 immaginazione
@@ -30447,7 +30447,7 @@ si esibisce
 portatile
 prezzato
 a caso
-
+classifiche
 rendendosi conto
 dimettersi
 rivelando
@@ -33251,6 +33251,7 @@ cucito
 
 
 
+credente
 
 
 
@@ -33491,6 +33492,7 @@ cucito
 
 
 
+alcol
 
 
 
@@ -33582,9 +33584,7 @@ cucito
 
 
 
-
-
-
+trasformante
 
 
 
@@ -35726,4 +35726,29 @@ pala
 gioco di ruolo
 grinta
 fendere armatura
+guaritori
+dissolvere
+fammi
+personaggio
+ret
+basta così
+Cristo
+Gesù
+scoreggia
+emanare
+ridicolo
+telaio
+di sua moglie
+mendicante
+incantatori
+ladri
+sto per
+dai
+o miglior offerta
+trasmutazione
+dov'è
+il tempo
+marcia
+inesorabile
+nuggets
 ]==])

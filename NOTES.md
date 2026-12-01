@@ -1,0 +1,1 @@
+- 2026-11-30: seventh log (l7) pass — 12 new keys + 8 blank fills; coverage 80–87% → 83–90%.

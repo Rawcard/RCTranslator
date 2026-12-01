@@ -3493,7 +3493,7 @@ Concessão de Ferrastro
 Concessão de Magmacarpo
 Concessão de Umbraforja
 Concessão de Thaurissan
-
+aposta
 beta
 beta macho
 Bênção de Bethekk
@@ -15618,7 +15618,7 @@ facção mudar
 facção substituir
 facção swapped
 fator
-
+fatos
 Desvanecer
 Desvanecer Armadura
 Sumir
@@ -15649,7 +15649,7 @@ Enxame Feérico
 Fumaça de Fah Jarakk
 Morte de Fahrad
 Forma Verdadeira de Fahrad
-
+falhar
 Conquista Falha
 Falhar Missão
 Fracasso
@@ -16533,7 +16533,7 @@ Encontrar zombi
 encontrar2
 finding jaina crédito
 finding sylvanas crédito
-
+encontra
 bem
 Cubertería Sangrapellejo refinada
 Candelabro de cristal refinado
@@ -17761,7 +17761,7 @@ quatro peça bônus
 Brebaje de los Cuatro Sentidos
 quatorze
 quarto
-
+raposa
 Vulpix
 Astucia del zorro
 Zorrocóptero
@@ -18796,7 +18796,7 @@ Arre
 Piedra de hogar de Gidwin
 Aceite para armas de Gidwin
 Lanzar geist
-
+presente
 Ofrenda de ámbar
 Ofrenda de Arthas
 Obsequio de Chi-Ji
@@ -20873,7 +20873,7 @@ dentro fora
 dentro o círculo
 dentro o masmorra
 inspect Eu
-
+inspirado
 insta matar
 
 instancia
@@ -20909,7 +20909,7 @@ interrompe o cast
 em
 me convida
 invalid ponto
-
+investimento
 
 invisibilidade
 invisível
@@ -21008,8 +21008,8 @@ it's ensolarado
 it's ventoso
 é vale isto
 é seu decisão
-
-
+italiano
+Itália
 Item
 Nível de Item
 itens
@@ -21053,7 +21053,7 @@ piada
 brincando
 brincando aside
 jornada
-
+alegria
 
 Julgamento
 sumo
@@ -21163,8 +21163,8 @@ tipo de ruim
 tipo de bom
 kinda suspeito
 rei
-
-
+reino
+beijo
 beija minha bunda
 cozinha
 kitar
@@ -21187,7 +21187,7 @@ derrubado volta
 saber
 Conheço esta luta
 conhecer
-
+sabendo
 conhecimento
 conhecido
 sabe
@@ -21283,7 +21283,7 @@ sair nada sobre el mesa
 sair grupo e rejoin
 ir embora
 
-
+folhas
 saindo
 saindo grupo
 Saindo do grupo agora
@@ -21307,7 +21307,7 @@ Genuíno
 Pernas
 
 
-
+comprimento
 menos
 Menos é mais
 lesser Encantar
@@ -21391,7 +21391,7 @@ gostar
 gostar comparing
 gostar para example
 Como eu disse
-
+gostou
 provável
 gusta
 
@@ -21414,7 +21414,7 @@ Escutem
 listening para Música
 
 literalmente
-
+literatura
 pouco
 vadiazinha
 pouco por pouco
@@ -21439,11 +21439,11 @@ vivo sob a rocha
 kkkkk
 
 kkkkk
-
+carga
 Carregando
 Carregando
 carregando ecrã
-
+empréstimo
 local
 local cultura
 local comida
@@ -21540,7 +21540,7 @@ amor que
 Amo esse jogo
 amar2
 amado
-
+adorável
 ama
 amando este
 Baixo
@@ -21608,8 +21608,8 @@ Missão principal
 Spec principal
 tank principal
 principal-mão
-
-
+manter
+manutenção
 
 
 A maioria decide
@@ -21644,7 +21644,7 @@ mana em vinte
 Poção de Mana
 Mana tide totem
 Mana2
-
+gerenciar
 mandatory prohibir
 
 mântide
@@ -21762,7 +21762,7 @@ metal música
 
 
 
-
+México
 Teste de microfone
 
 mediano
@@ -21935,7 +21935,7 @@ mexer
 movido
 movido emocionalmente
 Movimentação
-
+movimentos
 filme
 movendo
 Daqui pra frente
@@ -21958,7 +21958,7 @@ multijogador
 
 
 Memória muscular
-
+museu
 Música
 dever
 deve não
@@ -22014,7 +22014,7 @@ Natureza calls
 Reserva natural
 
 náusea
-
+marinha
 
 
 perto
@@ -22088,7 +22088,7 @@ nerf isso
 nerves de steel
 nervoso
 
-
+rede
 
 
 
@@ -22227,7 +22227,7 @@ nobody's perfeito
 ninguém2
 nó limitado
 nó chegando
-
+barulho
 
 Nenhum
 
@@ -22334,7 +22334,7 @@ nada para fazer
 nada2
 
 
-
+romance
 agora
 Agora ou nunca
 agora que você mencionar isto
@@ -22363,7 +22363,7 @@ objectively Braçadeiras Mais Fortes e Mais Rápidas
 Obstáculo
 Óbvio
 Escolha óbvia
-
+obviamente
 obviously sim
 oceano
 polvo
@@ -22539,7 +22539,7 @@ abrir seu olhos
 aberto2
 abriu
 abertura a portal
-
+abre
 operation Sucesso
 oportunidade
 ótimo escolha
@@ -22547,7 +22547,7 @@ oportunidade
 
 
 optimize seu tempo
-
+opção
 opcional chefe
 ou
 ou outro
@@ -22573,7 +22573,7 @@ senão
 Ai
 nosso
 
-
+nós mesmos
 Saída
 fora e fora
 fora em o mundo
@@ -22649,7 +22649,7 @@ dor suppression
 doloroso
 doloroso lição
 
-
+tinta
 
 paladino
 paladino classe
@@ -22667,7 +22667,7 @@ Como disse
 
 parque
 
-
+parlamento
 papagaio
 aparar
 aparar2
@@ -22676,7 +22676,7 @@ parse caçando
 parte
 parte e parcel
 parte tempo
-
+parceiro
 grupo
 Bate-papo do grupo
 pasar
@@ -22711,7 +22711,7 @@ Presta atenção
 pagar para vencer
 pagar2
 
-
+pagamento
 paga
 pc jogos
 pea cérebro
@@ -22744,7 +22744,7 @@ por cento contagem
 perfeito
 Timing perfeito
 
-
+executar
 desempenho
 talvez
 período
@@ -22788,7 +22788,7 @@ escolher bolso
 escolher cima
 escolher cima o bandeira
 
-
+escolheu
 
 peça
 Moleza
@@ -22919,7 +22919,7 @@ português
 posição
 positivo
 possível
-
+possivelmente
 poste
 poste que
 poção dividir
@@ -22953,7 +22953,7 @@ A prática leva à perfeição
 prática mais
 prática correr
 Sessão de treino
-
+orar
 oração
 oração de cura
 oração de reparo
@@ -23001,7 +23001,7 @@ Principal
 
 príncipe
 princesa
-
+diretor
 prioridade em curandeiro
 prioridade em tanque
 prior para
@@ -23010,7 +23010,7 @@ priorizar batalha reviver em
 prioridade
 prioridade alvo
 prisão
-
+prêmio
 profesional
 pro jogador
 profesional2
@@ -23038,7 +23038,7 @@ promessa
 
 Promoção
 prova
-
+adequado
 proper ruim
 props para tu
 Prós e contras
@@ -23046,7 +23046,7 @@ Protagonista
 proteger
 proteção paladino
 proteção guerreiro
-
+proteína
 orgulhoso
 Orgulhoso de você
 Prova
@@ -23078,7 +23078,7 @@ Empolgado
 socando acima peso
 socando abaixo peso
 
-
+puro
 
 
 purga o buff
@@ -23109,7 +23109,7 @@ Piroblasto
 
 
 Qualidade acima de quantidade
-
+quarto
 quarter Vida
 
 rainha
@@ -23254,7 +23254,7 @@ rebuilding el guilda
 receber
 receber2
 recebido
-
+recebendo
 Recentemente
 
 
@@ -23263,7 +23263,7 @@ Receita
 
 Reconectando
 recorde
-
+gravação
 
 
 recuperação
@@ -23279,7 +23279,7 @@ vermelho aka
 Sinal de alerta
 Redenção
 redridge montanhas
-
+reduzir
 
 Árbitro
 Reforjar
@@ -23288,7 +23288,7 @@ refresh doenças
 atualizado
 
 recusar
-
+sobre
 
 regret isso
 Reagrupar
@@ -23351,7 +23351,7 @@ denunciar papel
 reportado
 repositioning chefe
 reputação
-
+exigir
 
 requirements para juntar
 rerolled para
@@ -23380,13 +23380,13 @@ renascer
 reespecializar
 
 respeito
-
+responder
 responsável
 resucitar
 resto
 reiniciar
 
-
+restaurante
 Descansar
 resto druida
 resto xamã
@@ -23399,7 +23399,7 @@ ressuscitar Eu
 Ressurreição
 retardado
 retrasado
-
+aposentadoria
 recuar
 retribution paladino
 voltar
@@ -23597,7 +23597,7 @@ sanguíneo pools
 sabotar
 sabotar isto
 
-
+sentou
 
 Satisfatório
 Sábado
@@ -23637,7 +23637,7 @@ Monastério Escarlate
 dispersar tiro
 Cenário
 cena
-
+horário
 Bolsa de estudos
 
 escola
@@ -23745,7 +23745,7 @@ série
 sério
 sério
 serpente picada
-
+servir
 servidor
 servidor primeiro
 o servidor caiu
@@ -23795,9 +23795,9 @@ Vamos então
 
 Xamã
 xamã classe
+vergonha
 
-
-
+forma
 compartilhar
 compartilhar este
 tubarão
@@ -23829,9 +23829,9 @@ choque
 
 Chocante
 onda de choque
-
+sapatos
 Sholazar bacia
-
+atirar
 Loja
 compras
 compras mall
@@ -23852,7 +23852,7 @@ deveria nós pegar a quebrar
 deveria nós tentar de novo
 Ombros
 Ombros
-
+não deveria
 
 grito
 mostrar
@@ -23978,7 +23978,7 @@ dormir
 dormir é para o fraco
 dormir bem
 dormir quando você é morto
-
+dormindo
 
 
 slept bem
@@ -24009,13 +24009,13 @@ pequeno
 pequeno cérebro
 pequeno Detalhes
 Mundo pequeno
-
+menor
 esperto
 esperto bunda
 inteligente
 esmagar
 menea la cabeza
-
+sorriso
 
 fumaça
 Bomba de Fumaça
@@ -24082,7 +24082,7 @@ Sistema solar
 vendido
 Esgotado
 soldado
-
+sólido
 Boa escolha
 solo carregar
 alguno
@@ -24141,7 +24141,7 @@ sul
 sul lado
 
 espaço
-
+Espanha
 spam o chat
 español
 
@@ -24162,7 +24162,7 @@ especialização rank
 especial
 especial caso
 Especialização
-
+especificamente
 Espetacular
 sem palavras
 Velocidade
@@ -24194,7 +24194,7 @@ dividir empurrar
 dividir correr
 
 Alerta de spoiler
-
+falou
 Patrocinado
 colher
 Esporte
@@ -24239,7 +24239,7 @@ ficar em o runa
 ficar em o x
 Em espera
 Situação atual
-
+fica
 estrela
 estrela marca
 estrela jogador
@@ -24257,7 +24257,7 @@ começando
 começando lineup
 começando acabou
 começando o raide
-
+começa
 Startup
 atributo
 atributo prioridade
@@ -24282,14 +24282,14 @@ fiquem juntos
 ficar tuned
 ficar2
 ficar3
-
+ficou
 
 Firme
 firme tiro
 steal someone's Trovão
 Furtividade
 furtividade pular
-
+aço
 passo
 Passo a passo
 passo Saída de quakes
@@ -24317,7 +24317,7 @@ pedra
 Guarda Pétreo
 pedra2
 pedragarra montanhas
-
+ficou de pé
 parar
 parar e ir
 para de reclamar
@@ -24338,7 +24338,7 @@ parar jogando
 parar verbing
 parar2
 parar3
-
+parou
 
 
 loja
@@ -24394,7 +24394,7 @@ mais forte
 mais forte juntos
 
 
-
+estrutura
 Teimoso
 stuck em trânsito
 estudante
@@ -24432,7 +24432,7 @@ Assim é a vida
 você é ruim
 chupa meu pau
 
-
+de repente
 açúcar
 suggestion para el grupo
 
@@ -24478,10 +24478,10 @@ suporte2
 
 com certeza
 Pode deixar
+superfície
 
-
-
-
+cirurgia
+surpresa
 Festa surpresa
 surpreso
 
@@ -24584,10 +24584,10 @@ falar em chat
 falar isto fora
 falar merda
 falar para cada outro
-
+conversou
 Falar
 Falar merda
-
+negociações
 talks merda
 alto
 domar besta
@@ -24647,7 +24647,7 @@ equipe
 timeparceiro
 timetrabalho faz el sonho trabalho
 tears de laughter
-
+técnico
 Tecnicamente
 Tecnicamente Braçadeiras Mais Fortes e Mais Rápidas
 Técnica
@@ -24660,7 +24660,7 @@ dime
 dizer mim sobre isto
 dizer2
 contando
-
+conta
 temperatura
 temperatura soltando
 temperatura nascente
@@ -24882,7 +24882,7 @@ teoria criação
 Teoriafabricado
 Teoriafabricación
 
-
+terapia
 ali
 hay
 lá são não atalhos
@@ -25061,7 +25061,7 @@ veces
 vezes ter mudou
 tempo era desligado
 
-
+minúsculo
 tío
 cansado
 cansado como inferno
@@ -25151,7 +25151,7 @@ também muito ameaça
 também suave para este jogo
 levou
 Até que enfim
-
+ferramenta
 dente
 dente e prego
 arriba
@@ -25307,7 +25307,7 @@ vez o chefe
 virou
 virando baixo gráficos
 Ponto de virada
-
+vira
 Acontece que
 
 
@@ -25318,7 +25318,7 @@ vinte
 vinte cinco cara
 vinte cinco por cento
 vinte acúmulos
-
+duas vezes
 Duas vezes mais rápido
 
 gêmeo picos
@@ -25400,7 +25400,7 @@ unflag Eu
 
 
 infeliz
-
+infelizmente
 
 Ignorado
 profano aura
@@ -25414,7 +25414,7 @@ desinstala
 Único
 unironically terrível
 united nós levantar
-
+universo
 unleashed Furia
 a menos que
 
@@ -25757,7 +25757,7 @@ fraco
 
 
 
-
+riqueza
 arma
 Dano da arma
 arma2
@@ -26042,7 +26042,7 @@ janela
 ventoandar totem
 windwalker Monge
 ventoso
-
+vinho
 asa isto
 
 vencedor
@@ -26061,7 +26061,7 @@ wipou em o final fase
 Conexão com fio
 wireless conexão
 sabedoria
-
+sábio
 desejar
 desejo mim sorte
 desejo mais pessoas jogou este
@@ -26127,7 +26127,7 @@ mundo rank
 mundo recorde
 worlds separado
 
-
+preocupar
 pior
 pior que antes
 pior que esperado
@@ -26403,7 +26403,7 @@ senhor
 não não
 aham
 chamado
-
+rosa
 
 
 vou
@@ -26715,17 +26715,17 @@ coberto
 mencionado
 principalmente
 dono
-
+fotos
 anteriormente
 perceber
-
-
-
+permanecer
+escala
+separado
 vistas
 a agir
 ações
 geração
-
+maior
 perfil
 voltou
 assento
@@ -26735,7 +26735,7 @@ agente
 autoridade
 a tornar-se
 memória
-
+aumento
 servido
 abastecimento
 desperdício
@@ -26747,21 +26747,21 @@ utilizadores
 selvagem
 chegou
 continua
-
+o maior
 de facto
 filmes
 prevenir
 removido
 até
-
+problema
 vídeos
 clientes
-
+influência
 produzir
 a disparar
-
+fechar
 fundo
-
+aulas
 concluído
 cópia
 querido
@@ -26774,11 +26774,11 @@ unidades
 equilíbrio
 cartas
 a mudar
-
+colega
 conseguiu
 pedido
-
-
+vara
+beleza
 conversa
 acaba
 existente
@@ -26791,14 +26791,14 @@ sugerir
 pensamentos
 tratar
 variedade
-
+armas
 lesão
 ofertas
 encomendado
 preparado
 referência
-
-
+contas
+público
 mais perto
 núcleo
 honesto
@@ -26807,7 +26807,7 @@ mencionar
 ordens
 lados
 passos
-
+estresse
 sabor
 decisões
 entrou
@@ -26827,7 +26827,7 @@ alternativa
 a trazer
 capacidade
 discussão
-
+dever
 sentimentos
 a voar
 misturar
@@ -26840,7 +26840,7 @@ tratado
 a virar
 multidão
 elementos
-
+cheio
 pretendido
 poderes
 lucro
@@ -26851,21 +26851,21 @@ irmãos
 a criar
 cresceu
 listado
-
+mínimo
 originalmente
 planeado
 conjuntos
 utilizador
 mais novo
 ataques
-
+combinado
 contém
 fluxo
 a aumentar
 métodos
 selecionado
 partilhado
-
+preso
 sugerido
 apoiado
 ensinado
@@ -26873,7 +26873,7 @@ a adicionar
 permite
 aplicado
 confirmado
-
+entrada
 cabeças
 a esperar
 a mentir
@@ -26891,7 +26891,7 @@ armas de fogo
 buraco
 interesses
 interno
-
+cartas
 a ouvir
 máx
 matilha
@@ -26909,14 +26909,14 @@ proprietários
 publicações
 revelado
 dividir
-
+tarefa
 afetado
 aprovado
 reivindicado
 considerando
 prolongado
 fatores
-
+culpa
 pousar
 luzes
 milhões
@@ -26924,16 +26924,16 @@ misturado
 corretamente
 reduzido
 requisitos
-
-
+seguro
+além disso
 culpar
 recolhido
 determinar
-
+tela
 exemplos
 despedido
 identificado
-
+lançado
 modo
 reparei
 a passar
@@ -26943,7 +26943,7 @@ marcou
 tiros
 visão
 sempre que
-
+preocupado
 a permitir
 começa
 crise
@@ -26963,19 +26963,19 @@ habitual
 a carregar
 escolhido
 combinação
-
+cliente
 a cortar
 desejo
 concedido
 humanos
 centenas
-
+melhorado
 em grande parte
 a rir
 perfeitamente
 recomendar
 referido
-
+buscar
 
 incapaz
 chateado
@@ -26988,18 +26988,18 @@ campos
 bens
 pendurar
 informações
-
+principalmente
 máximo
 a oferecer
-
+reserva
 devoluções
 fila
-
+ações
 bilhetes
 de lado
 assistência
-
-
+golpe
+vínculo
 controlado
 negócios
 entrega
@@ -27023,7 +27023,7 @@ décadas
 desenho
 
 convidado
-
+céu
 enredo
 possibilidade
 aleatório
@@ -27036,7 +27036,7 @@ dicas
 treinado
 monte
 favorita
-
+bagunça
 normalmente
 ocorreu
 pai ou mãe
@@ -27052,9 +27052,9 @@ botão
 combate
 a chorar
 dependendo
-
+desculpa
 especialista
-
+frequentemente
 graça
 espero que
 identificar
@@ -27075,28 +27075,28 @@ agentes
 assistir
 escolheu
 profundidade
-
+ganhou
 existência
 experiências
-
+expressão
 dirigiu-se
 maneira
 origem
 práticas
 alívio
 substituído
-
+resistência
 estradas
 um tanto
 a ficar
-
+certamente
 gorjeta
-
+atualizado
 verificado
 constante
 datas
 portas
-
+dirigido
 império
 emocionante
 fortemente
@@ -27105,14 +27105,14 @@ ligado
 mensagens
 imprimir
 desistir
-
+recusou
 a reportar
-
+visão
 significativamente
 amplamente
 idades
-
-
+atraente
+bicicleta
 amplo
 de perto
 constantemente
@@ -27129,7 +27129,7 @@ cru
 regiões
 representado
 amostra
-
+assentos
 sofrimento
 definitivo
 desconhecido
@@ -27157,23 +27157,23 @@ testemunha
 hipóteses
 infância
 comparação
-
+cobre
 detalhado
 tarifa
 ferido
-
+tipos
 
 objetos
-
+contrário
 organizado
 protegido
 finalidades
 citação
 declarações
-
+suspeito
 jurar
 técnicas
-
+gravata
 tendência
 jardas
 aprovação
@@ -27182,7 +27182,7 @@ campeões
 conter
 ovos
 equivalente
-
+bastante
 fundado
 funções
 pendurado
@@ -27446,20 +27446,20 @@ cidades
 procura
 motor
 fontes
-
-
+do sul
+marca
 cêntimo
 
-
+propriedade
 moda
+fundo
 
-
-
+base
 funcionários
 fundação
 indivíduos
 líderes
-
+principal
 projetos
 presidente
 edição
@@ -27469,7 +27469,7 @@ firma
 televisão
 dólares
 oriental
-
+função
 
 materiais
 normas
@@ -27477,7 +27477,7 @@ conceito
 drogas
 habitação
 jornal
-
+trabalho
 liderança
 
 veículo
@@ -27499,7 +27499,7 @@ professores
 
 baía
 
-
+números
 formulários
 emitido
 medicina
@@ -27516,11 +27516,11 @@ ensino
 janelas
 artigos
 prémios
-
+clima
 comunidades
 governador
 
-
+conjunto
 plantas
 políticas
 proposto
@@ -27530,7 +27530,7 @@ artes
 namoro
 garantir
 ambiental
-
+inteligência
 mão de obra
 soldados
 advogado
@@ -27544,19 +27544,19 @@ lançamento
 nativo
 supremo
 inquérito
-
+tecnologia
 árvores
 escritor
 acusações
 comunicação
-
+expressar
 formado
-
+autoridades
 realizado
 relações
 transporte
 assuntos
-
+apelo
 artistas
 dispositivo
 
@@ -27570,7 +27570,7 @@ requer
 científico
 testes
 abuso
-
+empresas
 eleições
 instalações
 
@@ -27582,30 +27582,30 @@ finanças
 propriedades
 impostos
 atos
-
+aeronave
 aplicações
-
+preso pela polícia
 conflito
 corporativo
 
 distribuição
 documentos
-
+filmes
 senhoras
 residentes
-
+receita
 tropas
 camião
 votos
 autoridades
-
+cobertura
 eleito
 financiamento
 ministério
 estádio
 lojas
 
-
+cadeia
 suicídio
 veículos
 votou
@@ -27615,13 +27615,13 @@ paredes
 assembleia
 conservador
 mercados
-
+médio
 oportunidades
 papéis
 
 educativo
 instalação
-
+jornal
 pintura
 república
 estatísticas
@@ -27656,10 +27656,10 @@ consumidor
 criação
 definido
 condutores
-
+emprego
 exclusivo
 fabrico
-
+pessoal
 primeiro-ministro
 revolução
 carbono
@@ -27677,7 +27677,7 @@ navios
 escritores
 publicidade
 agências
-
+cabo
 políticos
 mundial
 marinho
@@ -27699,7 +27699,7 @@ adotado
 
 clínico
 clubes
-
+defesa
 intitulado
 bora
 empréstimos
@@ -27981,7 +27981,7 @@ investigadores
 ciências
 serve
 concha
-
+bobo
 subsequente
 vilas
 tradução
@@ -28739,7 +28739,7 @@ cavar
 empregador
 fluido
 
-
+bonito
 
 hotéis
 imaginação
@@ -31638,7 +31638,7 @@ utilizado
 
 vitórias
 
-
+vrum
 acidental
 contabilizado
 
@@ -33251,6 +33251,7 @@ costura
 
 
 
+crente
 
 
 
@@ -33491,6 +33492,7 @@ costura
 
 
 
+bebida
 
 
 
@@ -33582,9 +33584,7 @@ costura
 
 
 
-
-
-
+transformador
 
 
 
@@ -35726,4 +35726,29 @@ palas
 
 energia
 fender armadura
+curandeiros
+dissipar
+deixa eu
+personagem
+
+já disse tudo
+Cristo
+
+peido
+promulgar
+ridículo
+tear
+da esposa
+mendigo
+encantadores
+ladinos
+vou
+qual é
+ou melhor oferta
+transmutação
+cadê
+o tempo
+marcha
+inexorável
+nuggets
 ]==])

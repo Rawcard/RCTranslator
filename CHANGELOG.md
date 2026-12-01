@@ -1,4 +1,10 @@
-# RC-Translator 3.4.65
+# RC-Translator 3.4.66
+
+- **More everyday words translate.** The next tier of common English words (ranked 1,500 to 3,000) had about 6,600 empty spots across the languages, for the same reason as before: another word already used the translation. Words like *shouldn't, larger, entirely, worried, unfortunately, besides, surely* now translate in every language.
+- **Words from a sixth trade chat log**: *healers, dispelling, lemme, toon, rets, nuff, GCD, AoE, DoT, tldr, grind, rankings* and more.
+- **Words from a seventh trade chat log**: *beggar, enchanters, rogues, imma, cmon, obo, xmute, where's, time's, nuggies* and more, plus missing translations for *booze, veteran, spare, zoom, handsome, slot, cart*.
+
+## RC-Translator 3.4.65
 
 - **Real trade chat translates much better.** Checked against a live trade chat log: everyday words like *yeah, kids, ones, else, lot, gonna, usually* were empty in many languages because another word already used the same translation. About 6,000 of these gaps in the 1,500 most common English words are filled, so 81–90% of the words in that log now translate in every language (it was 68–80%).
 - **Chat shorthand and contractions** in every language: *didn't, i've, they're, there's, havent, thats, u, ur, thx, ppl, lf, LFW, lvl, inv, profs, alts, BoE, BoP, pst, PuG, omw, grats*, and filled-in *LFG, WTS, WTB, mats, rn, idk, btw, tbh, gl hf*.

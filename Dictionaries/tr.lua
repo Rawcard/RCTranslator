@@ -22238,7 +22238,7 @@ acemiler
 erişte
 Öğlen
 hayır
-
+ne de
 normal
 normal zindan
 normal mod
@@ -23852,7 +23852,7 @@ Yapmamalı
 -meli biz dene tekrar
 omuz
 omuzlar
-
+yapmamalı
 
 bağır
 göster
@@ -26703,9 +26703,9 @@ giyiyorum
 hayvanlar
 görünür
 fikirler
-
+tutarak
 notlar
-
+yükseltilmiş
 çözüm
 şarkılar
 göründü
@@ -26716,16 +26716,16 @@ bahsetti
 çoğunlukla
 sahip
 fotoğraflar
-
+daha önce
 farkına varmak
 kalmak
 ölçek
-
+ayrı
 görüşler
 davranıyorum
 eylemler
 nesil
-
+daha geniş
 profil
 geri döndü
 koltuk
@@ -26733,22 +26733,22 @@ görünüyordu
 anlayış
 ajan
 otorite
-
+oluyor
 hafıza
-
+yükseliş
 hizmet etti
 tedarik
 israf
-
+oluyor şu an
 yöntem
 sağlar
-
+kalır
 kullanıcılar
-
-
+vahşi
+geldi
 devam ediyor
-
-
+en büyük
+gerçekten
 filmler
 önlemek
 kaldırıldı
@@ -26756,10 +26756,10 @@ kadar
 dert
 videolar
 müşteriler
-
-
-
-
+etki
+üretmek
+ateş etme
+kapat
 arka plan
 sınıflar
 tamamlandı
@@ -26774,19 +26774,19 @@ birimler
 denge
 kartlar
 değiştiriyorum
-
+dost
 başardı
 istek
-
+sopa
 güzellik
-
+sohbet
 biter
-
+mevcut olan
 görüntüler
 ödüyorum
-
+kaldırmak
 sorumluluk
-
+biraz
 önermek
 düşünceler
 tedavi etmek
@@ -26811,28 +26811,28 @@ stres
 tat
 kararlar
 girdi
+tamamen
 
-
-
+ilk
 bağlantılar
-
-
-
+önemli
+çift
+parçalar
 oturum
-
+üst
 izledim
-
+istekli
 kaza
 alternatif
 getiriyorum
 kapasite
-
-
+tartışma
+görev
 duygular
 uçuyorum
 karıştırmak
 seçenekler
-
+kaldır
 işaretler
 harcıyorum
 destekliyorum
@@ -26840,7 +26840,7 @@ tedavi edildi
 dönüyorum
 kalabalık
 öğeler
-
+dolu
 amaçlanan
 güçler
 kâr
@@ -26852,15 +26852,15 @@ oluşturuyorum
 büyüdü
 listelenmiş
 
-
+aslen
 planlanmış
 setler
 kullanıcı
 daha genç
 saldırılar
 birleşik
-
-
+içerir
+akış
 artan
 yöntemler
 seçilmiş
@@ -26872,33 +26872,33 @@ desteklenen
 ekliyorum
 izin verir
 uygulandı
-
-
+onaylandı
+giriş
 kafalar
 umuyorum
 yalan söylüyorum
 havuz
 çekildi
-
+rota
 kaydedildi
 test ediyorum
 değerler
 yürüdü
 evet
-
+endişe
 gelişen
-
+silahlar
 delik
 ilgi alanları
 dahili
 mektuplar
 dinliyorum
 maks
-
+paket
 kaydedilmiş
 nispeten
 paylaşıyorum
-
+bağlı
 özgüven
 vuruşlar
 kimlik
@@ -26909,9 +26909,9 @@ sahipler
 gönderiler
 ortaya çıktı
 bölmek
-
+görev işi
 etkilenmiş
-
+onaylı
 iddia etti
 göz önüne alındığında
 uzatıldı
@@ -26925,12 +26925,12 @@ düzgünce
 azaltılmış
 gereksinimler
 güvence altına almak
-
+ayrıca
 suçlamak
 toplanmış
 belirlemek
-
-
+ekran
+örnekler
 kovuldu
 tespit edildi
 başlatıldı
@@ -26943,31 +26943,31 @@ gol attı
 atışlar
 vizyon
 ne zaman olursa
-
+endişeli
 izin vererek
 başlıyor
 kriz
 teslim edildi
 tahmini
 küçük
-
-
+anlar
+zıt
 sayfalar
-
-
+kaldı
+seçim
 servis ederek
 mücadele
 tema
-
+genellikle
 olağan
 taşıyorum
-
+seçilen
 kombinasyon
-
+müşteri
 kesiyorum
 arzu
 verildi
-
+insanlar
 yüzlerce
 geliştirilmiş
 büyük ölçüde
@@ -26978,26 +26978,26 @@ atıfta bulunulan
 aramak
 
 yapamayan
-
+üzgün
 kanat
 kuşlar
 uğraşıyorum
 yönetilen
-
-
+eğlence
+alanlar
 mallar
 asmak
 bilgi
 esas olarak
 maksimum
 sunarak
-
+rezerv
 iadeler
-
+sıra
 hisseler
 biletler
 bir kenara
-
+yardım
 darbe
 bağ
 kontrollü
@@ -27010,14 +27010,14 @@ keyif aldım
 açıkladı
 yüzler
 maçlar
-
-
+mil
+hareket
 fark etti
 kayıt olmak
 biriktiriyorum
 şarkı söylüyorum
 aletler
-
+uyarı
 savaşlar
 on yıllar
 çizim
@@ -27035,7 +27035,7 @@ cümle
 bahşişler
 eğitimli
 bir sürü
-
+favori
 dağınıklık
 normalde
 meydana geldi
@@ -27049,15 +27049,15 @@ sıkı
 sonuçta
 aksine
 düğme
-
+savaş
 ağlıyorum
 bağlı olarak
 bahane
 uzman
-
+sıklıkla
 zarafet
 umarım
-
+tanımlamak
 önem
 koydu
 ikincisi
@@ -27067,15 +27067,15 @@ performans gösteriyorum
 bakış açısı
 tanıtmak
 odalar
-
-
+şiddetli
+varsaymak
 kurban
 kurbanlar
 ajanlar
 katılmak
 seçti
 derinlik
-
+kazanıldı
 varoluş
 deneyimler
 ifade
@@ -27086,10 +27086,10 @@ uygulamalar
 rahatlama
 değiştirildi
 direnç
-
-
+yollar
+biraz da
 kalıyorum
-
+kesinlikle
 bahşiş
 güncellendi
 kontrol edildi
@@ -27101,7 +27101,7 @@ imparatorluk
 heyecan verici
 yoğun şekilde
 olay
-
+bağlantılı
 mesajlar
 yazdırmak
 bırakmak
@@ -27112,23 +27112,23 @@ manzara
 yaygın olarak
 çağlar
 çekici
-
-
+bisiklet
+geniş
 yakından
-
+sürekli
 yarışma
 ölümler
 duruma bağlı
 çizilmiş
 ücretler
 yükseklik
-
+izin vererek
 resmi olarak
 porsiyon
 çiğ
 bölgeler
 temsil edilen
-
+örnek
 koltuklar
 acı çekme
 nihai
@@ -27137,15 +27137,15 @@ merak ederek
 ekli
 saldırıya uğradı
 otomatik olarak
-
-
+kısa
+davranış
 on yıl
 farklılıklar
 uzmanlar
 ifade etti
-
-
-
+fantezi
+acil
+giriş bölümü
 tanımak
 tanındı
 kayıtlı
@@ -27161,7 +27161,7 @@ kapsıyor
 ayrıntılı
 ücret
 yaralı
-
+türler
 müzikal
 nesneler
 karşı çıkan
@@ -27170,19 +27170,19 @@ korumalı
 amaçlar
 alıntı
 açıklamalar
-
+şüpheli
 yemin etmek
 teknikler
 kravat
 
 yarda
-
+onay
 denemeler
 şampiyonlar
 içermek
 yumurtalar
 eşdeğer
-
+oldukça
 kuruldu
 işlevler
 asılı
@@ -27222,7 +27222,7 @@ okudu
 öne sürüyor
 çevreleyen
 ton
-
+konu
 geniş çaplı
 ziyaretçiler
 oto
@@ -27440,13 +27440,13 @@ cinayet
 kuzey
 önceki
 dini
-
-
+tür canlı
+konuşma
 şehirler
 talep
 motor
-
-
+kaynaklar
+güney
 marka
 sent
 dijital
@@ -27454,24 +27454,24 @@ malikane
 moda
 fon
 cinsel
-
+temel
 çalışanlar
 vakıf
 bireyler
 liderler
 asal
 projeler
-
-
+başkan
+baskı
 enstitü
 milletler
 firma
 televizyon
 dolarlar
-
+doğu
 işlev
 pazarlama
-
+malzemeler
 standartlar
 kavram
 uyuşturucular
@@ -27480,9 +27480,9 @@ dergi
 emek
 liderlik
 yazılım
-
+araç
 hücreler
-
+suçlu
 kültürel
 soruşturma
 işleten
@@ -27497,7 +27497,7 @@ siteler
 belirtildi
 öğretmenler
 
-
+körfez
 
 rakamlar
 formlar
@@ -27505,9 +27505,9 @@ düzenlendi
 tıp
 nükleer
 ışınlama
-
+varlık
 vatandaşlar
-
+elektrik
 evler
 tanıtıldı
 sağlayan
@@ -27520,17 +27520,17 @@ iklim
 topluluklar
 vali
 endüstriyel
-
+ortak
 bitkiler
 politikalar
-
-
+önerilen
+satın alma
 başkan yardımcısı
 sanatlar
 flört
-
+sağlamak
 çevresel
-
+zeka
 işgücü
 askerler
 avukat
@@ -27541,56 +27541,56 @@ yerli
 tarihi
 yuvalar
 fırlatma
-
-
+yerli
+yüce
 anket
 teknolojik
 ağaçlar
-
+yazar
 suçlamalar
 iletişim
 ekspres
-
+oluşturuldu
 yetkililer
 gerçekleştirildi
 ilişkiler
 ulaşım
-
+işler
 temyiz
 sanatçılar
 cihaz
-
+çağ
 hibe
-
+büyümüş
 hukukçu
 önlemler
 kuruluşlar
-
+ilişkiler
 gerektirir
 bilimsel
 testler
 istismar
 işletmeler
-
+seçimler
 tesisler
 
 sektör
 sokaklar
 stüdyo
-
+alt
 finans
-
+özellikler
 vergiler
-
-
-
+eylemler
+uçak
+uygulamalar
 tutuklandı
-
+çatışma
 kurumsal
-
+münazara
 dağıtım
 belgeler
-
+filmler
 bayanlar
 sakinler
 hasılat
@@ -27599,38 +27599,38 @@ kamyon
 oylar
 makamlar
 kapsam
-
+seçilmiş
 finansman
 bakanlık
 stadyum
 mağazalar
 editör
-
+hapishane
 intihar
 araçlar
 oy verdi
 oylama
 duvarlar
 alkol
-
+meclis
 muhafazakar
 piyasalar
-
+orta
 fırsatlar
 kağıtlar
 
 eğitici
 tesis
 gazete
-
+resim
 cumhuriyet
-
-
+istatistik
+bölge
 yetişkinler
 etkilemek
 atandı
 silahlı
-
+koşullar
 iletişimler
 endişeler
 dolar
@@ -27647,7 +27647,7 @@ dizin
 muhalefet
 programlama
 temsilci
-
+plan
 nakliye
 avlu
 varlıklar
@@ -27657,7 +27657,7 @@ yaratılış
 tanımlanmış
 sürücüler
 istihdam
-
+özel
 imalat
 personel
 başbakan
@@ -27680,14 +27680,14 @@ ajanslar
 kablo
 politikacılar
 dünya çapında
-
+deniz
 motorlu
 sterlin
 
 güneş enerjili
 ilk çıkış
 harici
-
+lisans
 başkanlık
 temsilciler
 kargo
@@ -27699,7 +27699,7 @@ evlat edinilmiş
 kampüs
 klinik
 kulüpler
-
+savunma
 hakkı olan
 hadi
 krediler
@@ -27981,7 +27981,7 @@ araştırmacılar
 bilimler
 hizmet eder
 
-
+aptalca şey
 
 kasabalar
 çeviri
@@ -28461,7 +28461,7 @@ tohumlar
 sinyaller
 kaymak
 
-
+fazladan
 
 hisse senetleri
 
@@ -28739,7 +28739,7 @@ kartallar
 işveren
 
 halk müziği
-
+yakışıklı
 tatiller
 oteller
 hayal gücü
@@ -33251,6 +33251,7 @@ dikiş
 
 
 
+inanan
 
 
 
@@ -33491,6 +33492,7 @@ dikiş
 
 
 
+içki
 
 
 
@@ -33582,9 +33584,7 @@ dikiş
 
 
 
-
-
-
+dönüştüren
 
 
 
@@ -35726,4 +35726,29 @@ palalar
 rol yapma
 enerji
 zırh yarma
+şifacılar
+dağıtma
+bırak ben
+karakter
+retler
+bu kadar
+İsa Mesih
+İsa
+osuruk
+yürürlüğe koymak
+alay
+dokuma tezgahı
+karısının
+dilenci
+efsuncular
+roguelar
+yapacağım
+hadi ya
+veya en iyi teklif
+dönüştürme
+nerede
+zaman
+yürüyüş
+amansız
+nugget
 ]==])

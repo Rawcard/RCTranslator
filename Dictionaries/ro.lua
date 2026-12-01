@@ -3493,7 +3493,7 @@ acordare de ironstar
 acordare de moltenfist
 acordare de shadowforge
 acordare de thaurissan
-
+pariu
 beta
 beta mascul
 bethekk's binecuvântare
@@ -16533,7 +16533,7 @@ găsește zombie
 găsește2
 finding jaina credit
 finding sylvanas credit
-
+găsește
 bine
 bine bloodscalp dinnerware
 bine cristal candelabra
@@ -21679,7 +21679,7 @@ maeștri
 măiestrie
 măiestrie stat
 meci
-
+amice
 matematică
 mathematically mai bun
 mat
@@ -22238,7 +22238,7 @@ nonprofit
 tăiței
 Amiază
 ba nu
-
+nici
 normal
 normal temniță
 normal mod
@@ -22919,7 +22919,7 @@ portugheză
 poziție
 pozitiv
 posibil
-
+posibil
 stâlp
 stâlp că
 oală împarte
@@ -23852,7 +23852,7 @@ ar trebui noi ia un rupe
 ar trebui noi încearcă din nou
 umăr
 umeri
-
+n-ar trebui
 
 strigăt
 arată
@@ -26699,9 +26699,9 @@ călări
 regal
 semnat
 tipuri
-
+purtând
 animale
-
+apare
 idei
 păstrez
 notițe
@@ -26715,39 +26715,39 @@ acoperit
 menționat
 în mare parte
 proprietar
-
-
+fotografii
+anterior
 realiza
-
+a rămâne
 scară
-
+separat
 păreri
 acționez
 acțiuni
 generație
-
+mai mare
 profil
 s-a întors
-
-
-
+loc
+părea
+înțelegere
 
 autoritate
 devenind
 memorie
-
+creștere
 servit
 provizii
 risipă
-
+se întâmplă
 metodă
 oferă
-
+rămâne
 utilizatori
 sălbatic
 a sosit
-
-
+continuă
+cel mai mare
 într-adevăr
 filme
 preveni
@@ -26757,9 +26757,9 @@ necaz
 videoclipuri
 clienți
 influență
-
+a produce
 împușcături
-
+a închide
 fundal
 clase
 completat
@@ -26772,9 +26772,9 @@ dovedi
 mii
 unități
 echilibru
-
-
-
+cărți
+schimbând
+coleg
 a reușit
 cerere
 băț
@@ -26786,13 +26786,13 @@ imagini
 plătesc
 ridica
 responsabilitate
-
+ușor
 sugera
 gânduri
 trata
 varietate
 arme
-
+rană
 oferte
 comandat
 pregătit
@@ -26801,17 +26801,17 @@ conturi
 public
 mai aproape
 nucleu
-
+cinstit
 minciuni
 menționa
 ordine
-
+părți
 pași
 stres
 gust
 decizii
 a intrat
-
+complet
 
 inițial
 linkuri
@@ -26819,24 +26819,24 @@ contează
 pereche
 bucăți
 sesiune
-
+superior
 m-am uitat
 dispus
 
 alternativă
 aduc
-
+capacitate
 discuție
 datorie
 sentimente
-
+zburând
 amesteca
 opțiuni
 elimina
 semne
 cheltuiesc
 susțin
-
+tratat
 întorc
 mulțime
 elemente
@@ -26851,8 +26851,8 @@ frați
 creez
 a crescut
 listat
-
-
+minim
+inițial
 planificat
 seturi
 utilizator
@@ -26860,20 +26860,20 @@ mai tânăr
 atacuri
 combinat
 conține
-
-
+flux
+crescând
 metode
 selectat
 partajat
-
+blocat
 sugerat
-
+susținut
 predat
 adaug
-
+permite
 aplicat
 confirmat
-
+intrare
 capete
 sper
 mint
@@ -26883,9 +26883,9 @@ traseu
 salvat
 testez
 valori
-
+a mers
 da
-
+îngrijorare
 în dezvoltare
 arme de foc
 gaură
@@ -26898,8 +26898,8 @@ haită
 înregistrat
 relativ
 împart
-
-
+dedicat
+încredere
 lovituri
 identitate
 piste
@@ -26908,8 +26908,8 @@ numeroși
 proprietari
 postări
 dezvăluit
-
-
+împărțit
+sarcină
 afectat
 aprobat
 pretins
@@ -26921,11 +26921,11 @@ zăcea
 lumini
 milioane
 amestecat
-
+corect
 redus
 cerințe
 asigura
-
+pe lângă
 învinovăți
 colectat
 determina
@@ -26933,7 +26933,7 @@ afișaj
 exemple
 concediat
 identificat
-
+lansat
 mod
 am observat
 trecând
@@ -26943,9 +26943,9 @@ a marcat
 focuri
 viziune
 ori de câte ori
-
+îngrijorat
 permițând
-
+începe
 criză
 livrat
 estimat
@@ -26953,32 +26953,32 @@ estimat
 momente
 opus
 pagini
-
+a rămas
 selecție
 servind
 luptă
 temă
-
+de obicei
 uzual
 duc
-
-
-
+ales din
+combinație
+client
 tai
-
+dorință
 acordat
-
+oameni
 sute
-
-
+îmbunătățit
+în mare parte
 râd
-
+perfect
 recomanda
-
+menționat
 căuta
 
 incapabil
-
+supărat
 aripă
 păsări
 mă descurc
@@ -26991,15 +26991,15 @@ atârna
 în principal
 maxim
 oferind
-
+rezervă
 returnări
 rând
-
+acțiuni
 bilete
 deoparte
 asistență
-
-
+lovitură
+legătură
 controlat
 afaceri
 livrare
@@ -27010,8 +27010,8 @@ mi-a plăcut
 a explicat
 fețe
 meciuri
-
-
+milă
+mișcare
 a realizat
 înregistra
 economisesc
@@ -27046,10 +27046,10 @@ tură
 depozitare
 tinde
 strâns
-
+în cele din urmă
 spre deosebire de
 buton
-
+luptă
 plâng
 în funcție de
 scuză
@@ -27061,14 +27061,14 @@ identifica
 importanță
 pus
 acesta din urmă
-
+obiect
 parteneri
 interpretez
 perspectivă
 promova
 camere
 sever
-
+a presupune
 victimă
 victime
 agenți
@@ -27085,35 +27085,35 @@ origine
 practici
 ușurare
 înlocuit
-
+rezistență
 drumuri
 oarecum
 rămân
 cu siguranță
 bacșiș
 actualizat
+verificat
 
-
-
+date
 uși
-
+condus
 imperiu
 captivant
+puternic
 
-
-
+legat
 mesaje
 imprima
-
+a renunța
 a refuzat
 raportez
 priveliște
-
+semnificativ
 larg
 vârste
 atractiv
-
-
+bicicletă
+larg
 îndeaproape
 în mod constant
 concurs
@@ -27123,13 +27123,13 @@ desenat
 taxe
 înălțime
 lăsând
-
+oficial
 porție
-
+crud
 regiuni
 reprezentat
 eșantion
-
+locuri
 suferință
 suprem
 necunoscut
@@ -27137,34 +27137,34 @@ necunoscut
 atașat
 atacat
 automat
-
+scurt
 conduită
 deceniu
 diferențe
 experți
 exprimat
 fantezie
-
+imediat
 introducere
-
+a recunoaște
 recunoscut
 înregistrat
 regulat
-
+în creștere
 sezoane
 supraviețui
 martor
 șanse
 copilărie
 comparație
-
+acoperă
 detaliat
 taxă
 rănit
 feluri
 muzical
-
-
+obiecte
+opus
 organizat
 protejat
 scopuri
@@ -27179,12 +27179,12 @@ yarzi
 aprobare
 încercări
 campioni
-
+a conține
 ouă
 echivalent
-
+destul de
 fondat
-
+funcții
 atârnând
 interior
 insule
@@ -27222,7 +27222,7 @@ a studiat
 sugerează
 înconjurător
 ton
-
+subiect
 
 vizitatori
 
@@ -27443,25 +27443,25 @@ religios
 specie
 discurs
 orașe
-
+cerere
 motor
 surse
 sudic
-
+marcă
 
 
 moșie
 modă
 fond
 
-
+bază
 angajați
 fundație
 indivizi
 lideri
 prim
 proiecte
-
+președinte
 ediție
 institut
 națiuni
@@ -27469,7 +27469,7 @@ firmă
 televiziune
 dolari
 estic
-
+funcție
 
 materiale
 standarde
@@ -27497,7 +27497,7 @@ site-uri
 declarat
 profesori
 
-
+golf
 
 cifre
 formulare
@@ -27520,15 +27520,15 @@ climă
 comunități
 guvernator
 
-
+comun
 plante
 politici
 propus
 achiziție
 
 arte
-
-
+întâlniri
+a asigura
 de mediu
 inteligență
 forță de muncă
@@ -27536,15 +27536,15 @@ soldați
 avocat
 bănci
 clădiri
-
+datorie
 casnic
 istoric
-
+case
 lansare
 nativ
-
+suprem
 sondaj
-
+tehnologie
 copaci
 scriitor
 acuzații
@@ -27555,13 +27555,13 @@ oficiali
 efectuat
 relații
 
-
+afaceri
 apel
 artiști
 dispozitiv
 eră
 
-
+crescut
 jurist
 măsuri
 organizații
@@ -27571,7 +27571,7 @@ necesită
 teste
 abuz
 firme
-
+alegeri
 facilități
 
 
@@ -27580,9 +27580,9 @@ străzi
 
 finanțe
 proprietăți
-
+taxe
 acte
-
+avion
 aplicații
 arestat
 
@@ -27590,8 +27590,8 @@ corporativ
 dezbatere
 distribuție
 documente
-
-
+filme
+doamne
 rezidenți
 venituri
 trupe
@@ -27599,28 +27599,28 @@ camion
 voturi
 autorități
 acoperire
-
+ales
 finanțare
 minister
 stadion
 magazine
 
-
+închisoare
 sinucidere
 vehicule
 a votat
-
+vot
 pereți
 alcool
-
+adunare
 conservator
 piețe
-
+mediu
 oportunități
 hârtii
 
 educațional
-
+facilitate
 ziar
 pictură
 republică
@@ -27628,13 +27628,13 @@ statistici
 teritoriu
 adulți
 afecta
-
+numit
 înarmat
 circumstanțe
 comunicații
 îngrijorări
 dolar
-
+gen
 
 a efectuat
 definiție
@@ -27645,7 +27645,7 @@ academie
 chimic
 
 opoziție
-
+program
 reprezentant
 schemă
 transporturi
@@ -27659,7 +27659,7 @@ definit
 angajare
 exclusiv
 fabricare
-
+personal
 
 revoluție
 
@@ -27670,7 +27670,7 @@ medici
 fabrică
 
 legislație
-
+panou
 personalitate
 
 nave
@@ -27699,13 +27699,13 @@ adoptat
 
 clinic
 cluburi
-
+apărare
 intitulat
 hai să
 împrumuturi
 
 
-
+în vârstă de
 convenție
 
 angajat
@@ -27751,7 +27751,7 @@ calitate de membru
 provincie
 
 
-
+director general
 
 extensie
 șold
@@ -27981,7 +27981,7 @@ resursă
 științe
 servește
 scoică
-
+prostuț
 ulterior
 orășele
 traducere
@@ -31638,7 +31638,7 @@ utilizat
 vicios
 victorii
 în întregime
-
+zum
 
 contabilizat
 
@@ -33251,6 +33251,7 @@ cusut
 
 
 
+credincios
 
 
 
@@ -33491,6 +33492,7 @@ cusut
 
 
 
+băutură
 
 
 
@@ -33582,9 +33584,7 @@ cusut
 
 
 
-
-
-
+transformator
 
 
 
@@ -35726,4 +35726,29 @@ paladini
 joc de rol
 forță
 despicare armură
+vindecători
+risipire
+lasă-mă
+personaj
+reti
+destul
+Hristos
+Isus
+pârț
+a adopta
+ridiculizare
+război de țesut
+soției
+cerșetor
+vrăjitori de echipament
+hoți
+o să
+haide
+sau cea mai bună ofertă
+transmutare
+unde e
+timpul
+marș
+inexorabil
+nuggets
 ]==])

@@ -248,7 +248,7 @@ aced nó
 acherus cổng dummy
 
 
-
+đạt được
 achieve chạy
 thành tựu
 thành tựu - chiến đấu cơn giận với cơn giận
@@ -392,7 +392,7 @@ hoạt động ability
 hoạt động buff
 hoạt động trò chuyện
 hoạt động ô
-
+diễn viên
 nữ diễn viên
 thực tế
 thực tế sát thương
@@ -497,7 +497,7 @@ adornment của shells
 
 adrenaline bom
 adrenaline lao tới
-
+người lớn
 tiến lên
 tiến lên đến bước 3
 nâng cao
@@ -565,7 +565,7 @@ vắng mặt
 vắng mặt check
 vắng mặt cày
 
-
+sợ
 châu Phi
 sau khi
 after một nghìn cố gắng
@@ -1276,7 +1276,7 @@ anima vụ nổ
 anima nhẫn
 
 anima hình ảnh
-
+động vật
 animal máu
 animal liên kết
 animal người điều khiển
@@ -1436,7 +1436,7 @@ hình như
 apparently họ nói
 bóng ma
 xuất hiện
-
+ngoại hình
 appearance - bộ lạc pháp sư
 appearance - bộ lạc melee
 appearance - bộ lạc tank
@@ -2225,7 +2225,7 @@ hỗ trợ
 hỗ trợ nhà vô địch
 hỗ trợ tank
 trợ lý
-
+cho rằng
 Giả sử rằng
 tiểu hành tinh
 hen suyễn
@@ -2922,7 +2922,7 @@ balnazzar biến đổi choáng
 
 bambina's báo thù
 bị lừa
-
+lệnh cấm
 ban nó
 ban taunts một mogu
 ban's bom
@@ -3428,7 +3428,7 @@ ghế dài warmer
 bị cho ngồi dự bị
 
 lời chúc phúc
-
+lợi ích
 các phúc lợi
 cuồng loạn
 cuồng loạn vo kích hoạt
@@ -3596,7 +3596,7 @@ bilgewater nhà vô địch
 bilgewater khen thưởng writ
 bilious đồ uống hơi thở
 Tỷ
-
+hóa đơn
 billy dê vụ nổ
 trói
 trói chương 1
@@ -4958,7 +4958,7 @@ boots của wintry sức bền
 
 booze nhổ
 bị đánh
-
+biên giới
 borderline khả thi
 làm chán
 borean giáp bộ dụng cụ
@@ -5163,7 +5163,7 @@ chai của wildfire
 chai toad
 đóng chai
 đóng chai cơn giận
-
+đáy
 
 bottom dòng
 Đẳng cấp thấp
@@ -6619,7 +6619,7 @@ hủy zone hào quang
 đã hủy
 
 
-
+ứng viên
 candied ngọt khoai tây
 nến
 nến vụ nổ
@@ -6683,7 +6683,7 @@ giới hạn của bắc
 giới hạn flag
 giới hạn nút
 giới hạn của bạn hit
-
+có khả năng
 điện dung
 tụ điện phóng
 tụ điện quá tải
@@ -6941,7 +6941,7 @@ bắt tôi
 bắt nước tinh thần
 bắt họ
 Gặp lại sau nhé
-
+danh mục
 cá trê
 nhà thờ lớn
 catseye thuốc tiên
@@ -7950,7 +7950,7 @@ nhấp tôi
 nhấp lever
 nhấp quả cầu
 nhấp đến cưỡi kích hoạt
-
+khách
 
 Kết mở gay cấn
 cliffwalker lửa
@@ -8056,7 +8056,7 @@ Suýt nữa
 đóng cửa
 closing cổng
 vải
-
+quần áo
 clothing cửa hàng
 đông máu
 mây
@@ -8577,7 +8577,7 @@ constant rune
 constellation giai đoạn hiệu ứng
 constellation giai đoạn kích hoạt
 táo bón
-
+hiến pháp
 siết chặt
 constricting xích
 
@@ -8860,7 +8860,7 @@ corefire tiểu quỷ
 corlok's hộp sọ loạt đạn
 corlok's hộp sọ loạt đạn knockdown
 
-
+góc
 bị dồn vào góc
 cornish rex mèo
 coronet của verdant ngọn lửa
@@ -9452,7 +9452,7 @@ crayfish cưỡi hào quang
 điên mana hồi phục
 điên suy nghĩ
 điên2
-
+kem
 tạo
 
 create quái vật
@@ -10012,7 +10012,7 @@ chí mạng đòn đánh sát thương phần trăm
 chí mạng mối đe dọa giảm melee
 chí mạng mối đe dọa giảm phép thuật
 
-
+quan trọng
 
 critical sức khỏe
 
@@ -10561,7 +10561,7 @@ nhảy múa rune vũ khí
 nhảy múa rune vũ khí hình ảnh
 nhảy múa thép
 
-
+nguy hiểm
 danger phía trước
 nguy hiểm
 nguy hiểm nước
@@ -11418,7 +11418,7 @@ vui mừng
 
 mê sảng
 delirious chém
-
+giao
 deliver say hươu đực
 deliver sư điểu
 
@@ -11615,7 +11615,7 @@ dertrok mind điều khiển
 khử bão hòa
 đi xuống
 descent vào điên loạn dịch chuyển
-
+mô tả
 sự mô tả
 
 báng bổ
@@ -11838,7 +11838,7 @@ tàn phá bùa hộ
 tàn phá bùa hộ giết tín dụng
 tàn phá bùa hộ powerup
 
-
+chi tiết
 
 chi tiết
 detained kẻ sùng bái tín dụng
@@ -11916,7 +11916,7 @@ tàn phá ném
 tàn phá đâm
 tàn phá
 tàn phá kích hoạt
-
+phát triển
 devestating cú đánh
 devestating đập
 lệch câu cá
@@ -12199,7 +12199,7 @@ giảm giá
 Khám phá
 đã được khám phá
 discreet phép thuật
-
+thảo luận
 khinh bỉ
 bệnh
 disease hơi thở
@@ -12694,7 +12694,7 @@ xuống draft
 Giản dị chân thành
 Đến phút chót
 downhill từ khi
-
+tải xuống
 Đang tải
 
 Tầng dưới
@@ -12731,7 +12731,7 @@ draenei tinh thần hình ảnh 2
 draenei survivor choáng
 draenei lăng mộ người bảo vệ phép thuật
 
-
+bản nháp
 drag cơ thể
 drag khai thác xe kéo
 drag khai thác xe kéo check
@@ -12907,7 +12907,7 @@ Câu lạc bộ kịch
 
 
 draught của chiến tranh
-
+vẽ
 draw cổ đại glyphs
 
 draw hư hỏng linh hồn
@@ -13205,7 +13205,7 @@ dual lưỡi kiếm
 
 
 ducal's ngựa kích hoạt
-
+ông bạn
 due đến
 đấu tay đôi
 đấu tay đôi hào quang check
@@ -13393,7 +13393,7 @@ sớm adoption giết tín dụng
 Đầu trận
 sớm buổi sáng ngày mai
 sớm cho xem
-
+kiếm tiền
 Tai nghe
 
 đất
@@ -13490,7 +13490,7 @@ earthshadow nhẫn
 đấtlinh hồn boots
 đấtđòn đánh
 
-
+dễ hơn
 easier đã nói hơn xong
 easier đã nói hơn xong cụm từ
 dễ dàng
@@ -14114,7 +14114,7 @@ emote nói chuyện
 emote nói chuyện exclamation
 emote nói chuyện câu hỏi
 emote làm việc
-
+cảm xúc
 emotional rào cản
 
 
@@ -14631,7 +14631,7 @@ kết thúc tinh thần hư vô
 kết thúc tấn công
 kết thúc2
 
-
+kết cục
 vô tận phước lành
 vô tận giấc mơ kẻ đi bộ
 vô tận cuồng nộ
@@ -14743,7 +14743,7 @@ enforced phục tùng
 enforcers sẵn sàng
 
 engage tại sẽ
-
+đính hôn
 
 engaging trong ba
 động cơ hiệu quả
@@ -14918,7 +14918,7 @@ sử thivào
 epicus co lại
 
 tập phim
-
+bằng nhau
 Đóng góp ngang nhau
 
 
@@ -15021,7 +15021,7 @@ tinh chất của wintergrasp
 tinh chất của wrathion
 tinh chất của y'shaarj
 tinh chất của yu'lon
-
+thiết yếu
 
 Ước tính
 Vân vân
@@ -15190,7 +15190,7 @@ eviscerator's giáp chân
 evoker lớp
 
 ewer của jormungar máu
-
+chính xác
 chính xác
 chính xác đúng
 chính xác phải
@@ -15209,7 +15209,7 @@ ví dụ
 exarch's phù phép
 exceeded của tôi expectations
 exceeded hype
-
+xuất sắc
 Làm tốt lắm
 excelsior ngồi
 ngoại trừ
@@ -15220,7 +15220,7 @@ phi thường mana oil
 phi thường stats
 exchange vật phẩm
 
-
+hào hứng
 excruciating đau đớn
 excuse tôi
 excuse tôi làm ơn
@@ -15249,7 +15249,7 @@ kiệt sức loại bỏ
 
 
 lưu đày
-
+tồn tại
 ra
 ra deathmatch
 ra giúp đỡ chế độ
@@ -15278,7 +15278,7 @@ trừ tà lông vũ
 exotic quái thú
 exp tăng
 
-
+mở rộng
 
 expansive linh hồn
 mong đợi
@@ -15299,7 +15299,7 @@ expelled hozu biến đổi
 kinh nghiệm
 kinh nghiệm là tốt nhất teacher
 kinh nghiệm2
-
+có kinh nghiệm
 experienced hướng dẫn despawn kích hoạt
 Người chơi kỳ cựu
 thí nghiệm 12-b
@@ -15491,7 +15491,7 @@ cực đoan hozen-fu hiệu ứng
 cực đoan prowling
 cực đoan unction
 cực đoan-tác động lỗ puncher
-
+cực kỳ
 extremely Đầy thử thách
 extremely quan trọng
 mắt
@@ -15617,8 +15617,8 @@ phe
 phe thay đổi
 phe ghi đè
 phe swapped
-
-
+yếu tố
+sự kiện thật
 phai
 phai giáp
 phai ra
@@ -15734,14 +15734,14 @@ sai2
 
 
 
-
+quen thuộc
 gia đình
 gia đình trò chơi time
 Guild gia đình
 Chuyện gia đình
 gia đình jewels
 gia đình2
-
+nổi tiếng lừng lẫy
 quạt của chuối
 quạt của lưỡi kiếm
 quạt của lông vũ
@@ -15762,7 +15762,7 @@ fandral's ngọn lửa
 nanh của pha lê nhện
 
 fangs của mặt trăng
-
+tuyệt diệu
 Sách giả tưởng
 xa
 xa away
@@ -15803,7 +15803,7 @@ nhanh internet
 nhanh lần theo
 nhanh2
 fastening xích
-
+nhanh hơn
 faster mọc lại tung
 béo
 béo mông
@@ -15898,9 +15898,9 @@ có lông raptor cánh tay
 lông vũ của cơn thịnh nộ
 
 feathery kích nổ
+tính năng
 
-
-
+đã cho ăn
 feeble cơ thể
 feeble vũ khí
 cho ăn
@@ -16386,7 +16386,7 @@ rực lửa cánh
 rực lửa cơn thịnh nộ
 mười lăm
 mười lăm stacks
-
+thứ năm
 năm mươi
 năm mươi lashings
 năm mươi phần trăm
@@ -16441,7 +16441,7 @@ tượng nhỏ - talasite cú
 tượng nhỏ - truesilver lợn rừng
 tượng nhỏ - truesilver cua
 tượng nhỏ - hoàng hôn rắn
-
+tệp
 
 filet của redgill
 lấp đầy
@@ -16533,7 +16533,7 @@ tìm zombie
 tìm2
 finding jaina tín dụng
 finding sylvanas tín dụng
-
+tìm thấy
 khỏe
 ổn bloodscalp dinnerware
 ổn pha lê candelabra
@@ -16873,7 +16873,7 @@ cố định
 cố định nhảy
 cố định cơn giận
 cố định cơn giận lớp lót
-
+đã sửa
 fixing vấn đề
 fizzcrank dù dịch chuyển mục tiêu
 fizzcrank Phi công - gett tắt máy bay
@@ -16883,7 +16883,7 @@ fizzcrank luyện tập dù
 fizzy đồ uống
 fizzy bong bóng
 fizzy năng lượng đồ uống
-
+cờ
 flag chiếm
 flag tàu sân bay
 flag rơi
@@ -17202,7 +17202,7 @@ lọ của titanic sức mạnh
 lọ của winter's cắn
 lọ lên
 bình thuốc
-
+phẳng
 flat sát thương giảm
 flat quay trạng thái
 flattery sẽ lấy bạn không đâu
@@ -17459,7 +17459,7 @@ Sương mù
 folded ma sắt
 
 folk nhạc
-
+mọi người ơi
 theo
 theo của cô ấy
 theo anh ấy
@@ -17476,7 +17476,7 @@ theo2
 
 sau đây
 following rằng
-
+theo sau
 
 
 thức ăn
@@ -17760,7 +17760,7 @@ bốn giờ đột kích
 bốn mảnh bonus
 bốn senses đồ uống
 
-
+thứ tư
 cáo
 cáo bộ dụng cụ
 
@@ -18411,7 +18411,7 @@ gahz'rilla gai
 gahz'rilla gai đẩy lùi
 gahz'rilla gai mục tiêu picker
 
-
+tăng
 
 gain mặt trời sức mạnh
 gain lốc xoáy vũ khí
@@ -18458,7 +18458,7 @@ gamon xích 2
 
 
 
-
+băng nhóm
 
 gank đội
 Bị phục kích
@@ -18854,7 +18854,7 @@ thắt lưng của ruination
 thắt lưng của bình minh
 cô gái
 
-
+bạn gái
 các cô gái
 giselda biến đổi dnd
 
@@ -19688,7 +19688,7 @@ vàng huy chương
 vàng2
 vàng
 vàng cơ hội
-
+gôn
 
 đã đi
 tốt
@@ -19754,8 +19754,8 @@ chộp chance
 grabbing một đồ uống
 grabbing thức ăn
 Duyên dáng
-
-
+lớp
+tốt nghiệp
 
 vĩ đại hoàng hậu
 Ông
@@ -19859,7 +19859,7 @@ hội2
 Đồng đội guild
 
 Cảm giác tội lỗi
-
+có tội
 súng
 Linh cảm
 gã
@@ -19880,7 +19880,7 @@ Môi trường sống
 
 
 
-
+kính chào
 tóc
 nửa
 Ngái ngủ
@@ -19939,7 +19939,7 @@ Hardcore
 Chơi game hardcore
 Hardcore hội
 Game thủ hardcore
-
+khó hơn
 Hầu như không
 
 hardstuck mãi mãi
@@ -20070,7 +20070,7 @@ Lành mạnh lifestyle
 nghe
 nghe tôi ra
 nghe2
-
+thính giác
 tim
 tim và linh hồn
 Đau tim
@@ -20104,8 +20104,8 @@ giúp đỡ2
 giúp đỡ3
 đã giúp
 Nhiệt tình như mọi khi
-
-
+đang giúp
+giúp đỡ
 
 
 của cô ấy
@@ -20136,7 +20136,7 @@ anh hùng đòn đánh
 chủ nghĩa anh hùng
 chủ nghĩa anh hùng bây giờ
 
-
+chính cô ấy
 
 
 hex nó
@@ -20151,7 +20151,7 @@ chào
 chào bạn
 
 
-
+ẩn
 hidden đá quý
 ẩn
 ẩn phía sau trụ
@@ -20172,7 +20172,7 @@ highkey ấn tượng
 
 Đi bộ đường dài
 
-
+đồi
 
 anh ấy
 chính anh ấy
@@ -20214,7 +20214,7 @@ Khoan đã
 giữ của bạn lửa
 Giữ vị trí
 giữ2
-
+giữ
 kỳ nghỉ
 kỳ nghỉ chiến trường
 Mùa lễ hội
@@ -20781,7 +20781,7 @@ impending chiến thắng
 quan trọng
 quan trọng điểm
 quan trọng2
-
+không thể nào
 ấn tượng
 Cải thiện
 improved bất khiết sự hiện diện
@@ -20842,7 +20842,7 @@ Thuế thu nhập
 đang đến enemies
 incomparably tốt hơn
 tăng
-
+không thể tin được
 
 độc lập
 
@@ -20873,7 +20873,7 @@ inside ra
 inside vòng tròn
 inside hầm ngục
 inspect tôi
-
+được truyền cảm hứng
 insta giết
 
 hầm ngục
@@ -20909,7 +20909,7 @@ interrupt tung
 vào
 inv tôi
 invalid điểm
-
+đầu tư
 
 tàng hình
 
@@ -20917,7 +20917,7 @@ mời
 mời tôi đến hội
 mời đã gửi
 mời đến nhóm
-
+được mời
 invited đến hội
 invites going ra
 
@@ -21008,11 +21008,11 @@ nó là ấm
 nó là windy
 nó là đáng giá nó
 nó là của bạn quyết định
-
-
+tiếng Ý
+Ý
 vật phẩm
 vật phẩm cấp độ
-
+vật phẩm
 của nó
 của nó một bất ngờ
 của nó một tie
@@ -21046,14 +21046,14 @@ tham gia
 tham gia của chúng ta discord
 tham gia của chúng ta hội
 tham gia giọng nói
-
+đã tham gia
 joining mới hội
 
 trò đùa
 đùa
 đùa aside
-
-
+hành trình
+niềm vui
 
 phán xét
 nước ép
@@ -21163,10 +21163,10 @@ tử tế của xấu
 tử tế của tốt
 
 vua
-
+vương quốc
 hôn
 hôn của tôi mông
-
+nhà bếp
 diều
 diều nó
 diều thêm
@@ -21187,7 +21187,7 @@ knock trên gỗ
 biết
 Tôi rành trận này
 biết2
-
+biết rõ
 kiến thức
 được biết
 biết
@@ -21208,7 +21208,7 @@ Giật lag
 trễ spiked
 
 
-
+hồ
 
 
 đất
@@ -21283,7 +21283,7 @@ rời không có gì trên table
 rời nhóm và rejoin
 rời2
 
-
+lá cây
 rời đi
 rời đi nhóm
 Rời nhóm bây giờ
@@ -21307,7 +21307,7 @@ Xịn thật
 chân
 
 
-
+chiều dài
 ít hơn
 Ít mà chất
 nhỏ hơn bùa
@@ -21391,12 +21391,12 @@ thích
 thích comparing
 thích cho example
 Như tôi đã nói
-
+đã thích
 có khả năng
+thích
 
 
-
-
+giới hạn
 
 dòng
 Bị khuất tầm nhìn
@@ -21414,7 +21414,7 @@ Nghe đây
 listening đến nhạc
 
 theo nghĩa đen
-
+văn học
 nhỏ
 nhỏ con khốn
 nhỏ bởi nhỏ
@@ -21439,11 +21439,11 @@ sống dưới một đá
 haha
 
 =))
-
+tải
 đang tải
 Đang vào game
 đang tải màn hình
-
+khoản vay
 địa phương
 
 local thức ăn
@@ -21541,7 +21541,7 @@ Mê game này
 yêu2
 được yêu
 đáng yêu
-
+yêu
 loving này
 thấp
 thấp máu pressure
@@ -21564,7 +21564,7 @@ Cấu hình thấp nhất
 
 lowkey ấn tượng
 
-
+may mắn
 
 
 Bữa trưa
@@ -21608,8 +21608,8 @@ Nhiệm vụ chính
 Hệ chính
 chính tank
 chính-tay
-
-
+duy trì
+bảo trì
 
 
 Đa số quyết định
@@ -21644,13 +21644,13 @@ mana tại hai mươi
 mana thuốc
 mana tide vật tổ
 mana2
-
+quản lý
 
 
 bọ ngựa
 nhiều
 nhiều2
-
+bản đồ
 marathon chơi game
 marginally tốt hơn
 dấu
@@ -21670,7 +21670,7 @@ khối entanglement
 khối hội đá
 khối invis
 khối phép thuật phản chiếu
-
+khổng lồ
 
 bậc thầy
 bậc thầy looter
@@ -21679,7 +21679,7 @@ bậc thầy của ghouls
 tinh thông
 tinh thông chỉ số
 trận đấu
-
+bạn hiền
 
 mathematically tốt hơn
 
@@ -21867,7 +21867,7 @@ Phút mặc niệm
 khoảnh khắc của năm
 đà
 đà là ours
-
+thứ Hai
 tiền
 tiền2
 màn hình
@@ -21935,7 +21935,7 @@ di chuyển2
 đã chuyển
 
 phong trào
-
+di chuyển
 phim
 di chuyển
 Từ giờ trở đi
@@ -21958,7 +21958,7 @@ nhiều tệ hơn hơn
 
 
 Trí nhớ cơ
-
+bảo tàng
 nhạc
 phải
 phải không
@@ -22014,7 +22014,7 @@ thiên nhiên cuộc gọi
 Khu bảo tồn thiên nhiên
 
 
-
+hải quân
 
 
 gần
@@ -22076,10 +22076,10 @@ kim
 needlessly khó
 cần
 Cần sửa
-
+tiêu cực
 negative tiến trình
 
-
+không cái nào
 
 
 
@@ -22227,7 +22227,7 @@ nobody's hoàn hảo
 không ai2
 nút capped
 nút đang đến
-
+tiếng ồn
 
 không ai
 
@@ -22238,7 +22238,7 @@ gà2
 
 Buổi trưa
 không đâu
-
+cũng không
 bình thường
 normal hầm ngục
 normal chế độ
@@ -22334,7 +22334,7 @@ không có gì đến làm
 không có gì2
 
 
-
+tiểu thuyết
 bây giờ
 Bây giờ hoặc không bao giờ
 bây giờ rằng bạn mention nó
@@ -22363,7 +22363,7 @@ objectively tốt hơn
 Chướng ngại vật
 Rõ ràng
 Lựa chọn hiển nhiên
-
+hiển nhiên
 obviously vâng
 đại dương
 
@@ -22539,7 +22539,7 @@ mở của bạn mắt
 mở2
 đã mở
 mở đầu một cổng
-
+mở
 
 cơ hội
 optimal lựa chọn
@@ -22547,7 +22547,7 @@ optimal xoay vòng
 
 
 optimize của bạn time
-
+tùy chọn
 optional trùm
 hoặc
 hoặc khác
@@ -22573,7 +22573,7 @@ nếu không thì
 Á
 của chúng ta
 
-
+chính chúng ta
 ra
 ra và ra
 ra trong thế giới
@@ -22636,7 +22636,7 @@ overwhelming lực
 cú
 riêng
 own của bạn sai lầm
-
+sở hữu
 bầy của wolves
 packet mất mát
 padding nhật ký
@@ -22667,7 +22667,7 @@ Xin lỗi, sao cơ
 
 công viên
 
-
+quốc hội
 vẹt
 
 
@@ -22676,7 +22676,7 @@ parse săn bắn
 phần
 phần và parcel
 phần time
-
+đối tác làm ăn
 nhóm
 Chat nhóm
 qua
@@ -22699,7 +22699,7 @@ lối đi của sương giá
 thảm hại
 patience là một virtue
 Kiên nhẫn sẽ được đền đáp
-
+bệnh nhân
 tuần tra
 tuần tra đây
 
@@ -22744,7 +22744,7 @@ phần trăm đếm
 hoàn hảo
 Đúng lúc ghê
 perfectly chơi được
-
+thực hiện
 màn trình diễn
 có thể là
 giai đoạn
@@ -22788,7 +22788,7 @@ chọn túi
 chọn lên
 chọn lên flag
 
-
+đã chọn
 
 mảnh
 Dễ như ăn kẹo
@@ -22852,7 +22852,7 @@ chơi đến Cải thiện
 chơi đến thắng
 
 
-
+chơi
 
 
 Bất ngờ thú vị
@@ -22919,7 +22919,7 @@ portals là lên
 vị trí
 tích cực
 có thể
-
+có thể là vậy
 cột
 cột rằng
 nồi tách
@@ -22953,7 +22953,7 @@ Có công mài sắt có ngày nên kim
 luyện tập nhiều hơn
 luyện tập chạy
 Buổi luyện tập
-
+cầu nguyện
 lời cầu nguyện
 lời cầu nguyện của chữa lành
 lời cầu nguyện của hàn gắn
@@ -22966,7 +22966,7 @@ predict của họ di chuyển
 thích hơn
 thích hơn không đến
 
-
+mang thai
 
 
 
@@ -23000,8 +23000,8 @@ chính
 
 
 hoàng tử
-
-
+công chúa
+hiệu trưởng
 prio trên người chữa
 prio trên tank
 prior đến
@@ -23010,7 +23010,7 @@ prioritize trận chiến rez trên
 ưu tiên
 ưu tiên mục tiêu
 nhà tù
-
+giải thưởng lớn
 chuyên nghiệp
 pro người chơi
 
@@ -23037,8 +23037,8 @@ dự án
 lời hứa
 
 
-
-
+bằng chứng
+đúng cách
 proper cọ rửa
 props đến bạn
 Ưu và nhược điểm
@@ -23046,7 +23046,7 @@ Nhân vật chính
 bảo vệ
 bảo vệ paladin
 bảo vệ chiến binh
-
+chất đạm
 tự hào
 Tự hào về bạn
 Chứng minh đi
@@ -23078,7 +23078,7 @@ Máu lửa lắm
 punching trên trọng lượng
 punching dưới trọng lượng
 
-
+tinh khiết
 
 thanh trừng
 thanh trừng buff
@@ -23098,7 +23098,7 @@ Cố vượt qua
 đặt nó phía sau bạn
 đặt2
 đặt3
-
+đặt
 puts đồ vật trong context
 puts đồ vật trong góc nhìn
 
@@ -23109,7 +23109,7 @@ pvp sức mạnh
 
 
 Chất hơn lượng
-
+một phần tư
 quarter sức khỏe
 
 hoàng hậu
@@ -23201,7 +23201,7 @@ hạng lên
 
 nhanh lửa
 
-
+hiếm
 rare thú cưỡi
 
 chuột
@@ -23254,7 +23254,7 @@ rebuilding hội
 nhận
 nhận2
 đã nhận
-
+đang nhận
 Gần đây
 
 
@@ -23263,7 +23263,7 @@ Công thức
 
 Đang kết nối lại
 ghi
-
+bản ghi âm
 
 
 phục hồi
@@ -23279,7 +23279,7 @@ tuyển mộ người chơi
 Dấu hiệu cảnh báo
 Chuộc lỗi
 redridge núi
-
+giảm
 
 Trọng tài
 
@@ -23288,7 +23288,7 @@ refresh bệnh tật
 
 
 
-
+về việc
 
 regret nó
 Tập hợp lại
@@ -23332,7 +23332,7 @@ removed từ hội
 
 renewable năng lượng
 renewing sương mù
-
+tiền thuê
 rent tự do
 rep cày
 sửa
@@ -23343,7 +23343,7 @@ sửa2
 sửa3
 
 repairs đây
-
+thay thế
 
 báo cáo
 báo cáo anh ấy
@@ -23351,7 +23351,7 @@ báo cáo giấy
 được báo cáo
 repositioning trùm
 danh tiếng
-
+yêu cầu phải
 
 requirements đến tham gia
 rerolled đến
@@ -23373,20 +23373,20 @@ Reset đi
 
 
 
-
+độ phân giải
 quyết tâm conflict
 
 
 tẩy điểm
 
 tôn trọng
-
+phản hồi
 chịu trách nhiệm
 
 nghỉ
 khởi động lại
 
-
+nhà hàng
 
 resto druid
 resto pháp sư
@@ -23399,7 +23399,7 @@ resurrect tôi
 
 
 
-
+nghỉ hưu
 rút lui
 trả thù paladin
 trở về
@@ -23422,7 +23422,7 @@ revive thú cưng
 
 rez tôi
 rezzing trong mệnh lệnh
-
+cơm
 giàu
 
 
@@ -23473,7 +23473,7 @@ vai trò
 lăn
 rolling trên sàn
 romance phim
-
+mái nhà
 phòng
 
 root nó
@@ -23597,7 +23597,7 @@ cát
 nhựa cây
 nhựa cây nó
 
-
+đã ngồi
 
 Đã ghê
 thứ Bảy
@@ -23631,13 +23631,13 @@ tỷ lệ
 
 Tai tiếng thật
 
-
+sợ hãi
 đỏ tươi
 đỏ tươi monastery
 
 kịch bản
 cảnh
-
+lịch trình
 Học bổng
 
 trường
@@ -23709,7 +23709,7 @@ seeing lớn hình ảnh
 Có vẻ như
 đã thấy
 đã thấy này làm việc before
-
+thấy
 
 seize khoảnh khắc
 
@@ -23731,7 +23731,7 @@ gửi tôi một thì thầm
 gửi memes
 gửi2
 gửi3
-
+đang gửi
 sending nó
 sending cảm giác
 
@@ -23745,7 +23745,7 @@ loạt
 nghiêm túc
 nghiêm túc
 rắn chích
-
+phục vụ
 máy chủ
 máy chủ đầu tiên
 máy chủ là xuống
@@ -23795,9 +23795,9 @@ Bắt đầu chứ
 
 pháp sư
 pháp sư lớp
+xấu hổ
 
-
-
+hình dạng
 chia sẻ
 share này
 cá mập
@@ -23829,11 +23829,11 @@ sốc
 
 Sốc thật
 sốcsóng
-
+giày dép
 sholazar lưu vực
-
+bắn
 cửa hàng
-
+mua sắm
 
 ngắn
 ngắn distance
@@ -23852,7 +23852,7 @@ nên chúng tôi lấy một phá
 nên chúng tôi thử lại
 
 vai
-
+không nên
 
 hét
 cho xem
@@ -23919,7 +23919,7 @@ từ khi Kinh điển
 từ khi khởi đầu
 từ khi vanilla
 
-
+hát
 Ca sĩ
 
 sinister đòn đánh
@@ -24002,20 +24002,20 @@ chậm2
 chậm3
 
 
-
+chậm rãi
 
 
 nhỏ
 nhỏ não
 nhỏ details
 Thế giới nhỏ bé thật
-
+nhỏ hơn
 thông minh
 thông minh mông
 thông minh2
 đập
 chán thật
-
+nụ cười
 
 khói
 khói bom
@@ -24088,7 +24088,7 @@ solo mang
 vài
 vài của time
 vàicơ thể
-
+bằng cách nào đó
 somehow thậm chí tệ hơn
 ai đó
 ai đó tại cửa
@@ -24141,9 +24141,9 @@ nam
 nam bên
 
 không gian
-
+Tây Ban Nha
 spam trò chuyện
-
+tiếng Tây Ban Nha
 tia lửa
 nói
 nói french
@@ -24162,7 +24162,7 @@ chuyên môn hạng
 đặc biệt
 đặc biệt trường hợp
 chuyên môn
-
+cụ thể
 Ngoạn mục
 
 tốc độ
@@ -24194,7 +24194,7 @@ tách đẩy
 tách chạy
 
 Cảnh báo tiết lộ
-
+đã nói
 Được tài trợ
 
 Thể thao
@@ -24239,7 +24239,7 @@ giẫm đạp
 đứng trên x
 
 đang đứng
-
+đứng
 ngôi sao
 ngôi sao dấu
 ngôi sao người chơi
@@ -24282,7 +24282,7 @@ Cố lên nhé
 ở lại tuned
 ở lại2
 ở lại3
-
+đã ở lại
 
 Bình tĩnh
 ổn định shot
@@ -24317,7 +24317,7 @@ giẫm
 đá lính gác
 đá2
 stonetalon núi
-
+đã đứng
 dừng
 dừng và đi
 dừng bitching
@@ -24338,7 +24338,7 @@ dừng ném
 dừng verbing
 dừng2
 dừng3
-
+đã dừng
 
 
 cửa hàng
@@ -24390,11 +24390,11 @@ mạnh tại tất cả stages
 mạnh sớm
 mạnh muộn
 mạnh2
-
+mạnh hơn
 stronger cùng nhau
 
 
-
+cấu trúc
 Bướng bỉnh
 stuck trong traffic
 học sinh
@@ -24432,8 +24432,8 @@ such như
 
 suck của tôi cặc
 
-
-
+đột nhiên
+đường
 suggestion cho nhóm
 
 Tùy bạn thôi
@@ -24478,12 +24478,12 @@ hỗ trợ2
 
 chắc chắn
 Chắc chắn rồi
+bề mặt
 
-
-
+phẫu thuật
 bất ngờ
 Tiệc bất ngờ
-
+ngạc nhiên
 
 Đáng ngạc nhiên là
 đáng ngạc nhiên enough
@@ -24573,7 +24573,7 @@ lấy nó seriously
 lấy rez bệnh
 lấy screenshot
 lấy shortcut
-
+tài năng
 talent xây
 talent cây
 
@@ -24584,12 +24584,12 @@ nói chuyện trong trò chuyện
 nói chuyện nó ra
 nói chuyện đéo
 nói chuyện đến mỗi khác
-
+đã nói chuyện
 đang nói
 talking cứt
-
+đàm phán
 talks cứt
-
+cao
 tame quái thú
 
 
@@ -24647,7 +24647,7 @@ Sự phối hợp đội
 
 teamwork làm giấc mơ làm việc
 tears của laughter
-
+kỹ thuật
 Về mặt kỹ thuật
 Về mặt kỹ thuật tốt hơn
 Kỹ thuật
@@ -24660,8 +24660,8 @@ kể tôi
 kể tôi về nó
 kể2
 đang kể
-
-
+nói
+nhiệt độ
 temperature thả rơi
 
 
@@ -24882,7 +24882,7 @@ Lý thuyết crafting
 Lý thuyếtchế tạo
 
 
-
+liệu pháp
 đó
 đó là
 đó là không shortcuts
@@ -24949,7 +24949,7 @@ nghĩ2
 nghĩ3
 suy nghĩ
 suy nghĩ trên của bạn bàn chân
-
+nghĩ
 thứ ba
 
 
@@ -25027,9 +25027,9 @@ sấm vua
 sấmlừa gạt
 
 sấmbão
-
+thứ Năm
 do đó
-
+vé
 tied ghi
 cấp bậc mảnh
 hổ
@@ -25061,7 +25061,7 @@ lần
 lần có đã thay đổi
 timing was tắt
 
-
+bé xíu
 
 mệt
 mệt như địa ngục
@@ -25151,7 +25151,7 @@ quá nhiều mối đe dọa
 quá mềm cho này trò chơi
 đã lấy
 Cuối cùng cũng xong
-
+công cụ
 răng
 răng và nail
 đầu
@@ -25192,7 +25192,7 @@ tourist hướng dẫn
 Cái bẫy du lịch
 giải đấu
 giải đấu thể thao
-
+về phía
 
 
 
@@ -25209,9 +25209,9 @@ giao dịch
 giao dịch kênh
 giao dịch trò chuyện
 giao dịch tôi vật phẩm
-
+giao dịch
 Truyền thống
-
+giao thông
 
 
 tàu hỏa
@@ -25221,7 +25221,7 @@ Luyện tập
 
 
 
-
+chuyển
 
 dịch
 
@@ -25294,7 +25294,7 @@ thử2
 cố gắng
 
 
-
+thứ Ba
 quay
 quay tà ác
 quay trong
@@ -25307,7 +25307,7 @@ quay trùm
 đã quay
 xoay xuống graphics
 Bước ngoặt
-
+xoay
 Hóa ra là
 
 rùa
@@ -25318,7 +25318,7 @@ hai mươi
 hai mươi năm đàn ông
 hai mươi năm phần trăm
 hai mươi stacks
-
+hai lần
 Nhanh gấp đôi
 
 
@@ -25388,7 +25388,7 @@ Bị đánh giá thấp
 hiểu
 hiểu2
 
-
+đã hiểu
 understood nhiệm vụ
 vô tận quyết tâm
 
@@ -25400,7 +25400,7 @@ unflag tôi
 
 
 
-
+thật không may
 
 
 bất khiết hào quang
@@ -25411,10 +25411,10 @@ bất khiết rune
 
 
 
-
+độc đáo
 unironically tồi tệ
 united chúng tôi đứng
-
+vũ trụ
 unleashed cơn thịnh nộ
 trừ khi
 
@@ -25480,7 +25480,7 @@ dùng của bạn đồ trang sức
 dùng2
 đã dùng đến
 đã dùng đến là tốt hơn
-
+hữu ích
 
 useless thành viên
 
@@ -25500,7 +25500,7 @@ valid điểm
 thung lũng
 thung lũng của bốn gió
 dũng cảm điểm
-
+quý giá
 valuable thành viên
 ma cà rồng máu
 ma cà rồng ôm
@@ -25565,7 +25565,7 @@ hư vô dịch chuyển
 
 
 Bóng chuyền
-
+âm lượng
 volume xuống
 volume lên
 
@@ -25757,7 +25757,7 @@ yếu
 
 
 điểm yếu
-
+sự giàu có
 vũ khí
 vũ khí sát thương
 vũ khí2
@@ -25767,19 +25767,19 @@ vũ khí nóng
 mặc
 Hao mòn
 thời tiết
+lễ cưới
 
-
-
+thứ Tư
 
 tuần
 tuần2
-
+hằng tuần
 weekly trùm
 weekly nhiệm vụ
 tuần
 trọng lượng
 
-
+kỳ lạ
 
 chào mừng
 chào mừng back
@@ -25803,7 +25803,7 @@ tây
 tây bên
 
 tâyngã
-
+ướt
 
 
 
@@ -25998,7 +25998,7 @@ toàn bộ
 toàn bộvài
 wholesome trò chuyện
 toàn bộvài meme
-
+người mà
 
 con điếm
 của ai
@@ -26038,14 +26038,14 @@ gió
 gió năng lượng
 gió chúa tể
 gió shear
-
+cửa sổ
 windwalk vật tổ
 windwalker tu sĩ
 
-
+rượu vang
 cánh nó
 
-
+người chiến thắng
 chiến thắng
 thắng
 mùa đông
@@ -26061,7 +26061,7 @@ bị xóa sổ trong final giai đoạn
 Kết nối có dây
 wireless kết nối
 trí tuệ
-
+khôn ngoan
 ước
 ước tôi may mắn
 ước nhiều hơn mọi người đã chơi này
@@ -26093,7 +26093,7 @@ phụ nữ
 đã thắng
 sẽ không
 sẽ không xảy ra lại
-
+tuyệt vời
 gỗ
 từ
 Một lời khuyên
@@ -26127,7 +26127,7 @@ thế giới hạng
 thế giới ghi
 worlds tách rời
 giun
-
+lo lắng
 tệ hơn
 tệ hơn hơn before
 tệ hơn hơn dự kiến
@@ -26382,7 +26382,7 @@ không
 không fucks được cho
 Không phần trăm
 
-
+vùng
 zone back trong
 zoned ra
 
@@ -26403,7 +26403,7 @@ thưa ông
 thôi
 yup
 tiếng gọi
-
+hoa hồng
 
 
 sẽ
@@ -26702,34 +26702,34 @@ kiểu
 đang mặc
 động vật
 xuất hiện
-
+ý tưởng
 đang giữ
 ghi chép
 đã nâng
 giải pháp
-
+bài hát
 đã xuất hiện
-
+trở thành
 được che
-
+tinh thần
 đã nhắc đến
 chủ yếu
 chủ sở hữu
 các bức ảnh
 trước đây
 nhận ra
-
+vẫn còn
 quy mô
 riêng biệt
 quan điểm
 diễn
-
+hành động
 thế hệ
 to hơn
 hồ sơ
 đã trở lại
 ghế
-
+dường như
 sự hiểu biết
 đặc vụ
 thẩm quyền
@@ -26745,11 +26745,11 @@ cung cấp cho
 vẫn còn
 người dùng
 hoang dã
-
+đã đến nơi
 tiếp tục
 vĩ đại nhất
 quả thật
-
+phim ảnh
 ngăn chặn
 đã xóa
 cho đến
@@ -26759,19 +26759,19 @@ khách hàng
 ảnh hưởng
 sản xuất
 bắn
-
+đóng
 nền
 các lớp nhân vật
 đã hoàn thành
-
+sao chép
 thân mến
-
+những con chó
 những nỗ lực
 chủ nhà
 chứng minh
 hàng nghìn
 các đơn vị
-
+cân bằng
 các thẻ
 đang thay đổi
 đồng đội
@@ -26780,7 +26780,7 @@ yêu cầu
 cây gậy
 vẻ đẹp
 cuộc trò chuyện
-
+kết thúc
 hiện có
 các hình ảnh
 đang trả
@@ -26788,36 +26788,36 @@ nâng lên
 trách nhiệm
 hơi
 gợi ý
-
-
+suy nghĩ
+món ngon
 đa dạng
-
+vũ khí
 chấn thương
 ưu đãi
 đã đặt hàng
 đã chuẩn bị
 tham khảo
-
+tài khoản
 khán giả
 gần hơn
 cốt lõi
 thành thật
 lời nói dối
 nhắc đến
-
+đơn hàng
 các bên
 các bước
 căng thẳng
 vị
-
+quyết định
 đã vào
 hoàn toàn luôn
 
 ban đầu
-
-
-
-
+liên kết
+quan trọng chứ
+cặp
+mảnh
 phiên
 phía trên
 đã xem
@@ -26836,17 +26836,17 @@ gỡ bỏ
 dấu hiệu
 đang tiêu
 đang hỗ trợ
-
+được điều trị
 đang rẽ
 đám đông
 yếu tố
 đã đầy
 dự định
-
+quyền năng
 lợi nhuận
 bộ vest
 hành vi
-
+cơ thể
 anh em
 đang tạo
 đã lớn lên
@@ -26858,7 +26858,7 @@ bộ
 người sử dụng
 trẻ hơn
 các đòn tấn công
-
+kết hợp
 chứa
 dòng chảy
 đang tăng
@@ -26873,32 +26873,32 @@ bị kẹt
 cho phép
 đã áp dụng
 đã xác nhận
-
-
-
+lối vào
+cái đầu
+hy vọng
 đang nói dối
 hồ bơi
 đã kéo
 tuyến đường
 đã lưu
 đang thử
-
+giá trị
 đã đi bộ
 ừ
 lo lắng
-
-
+đang phát triển
+súng ống
 lỗ
 sở thích riêng
 nội bộ
-
+thư
 đang nghe
 tối đa
 bầy
 đã ghi âm
 tương đối
 chia sẻ
-
+tận tụy
 tự tin
 cú đánh
 danh tính
@@ -26915,8 +26915,8 @@ bị ảnh hưởng
 đã tuyên bố
 xét đến
 đã gia hạn
-
-
+các yếu tố
+lỗi
 nằm
 đèn
 hàng triệu
@@ -26929,7 +26929,7 @@ ngoài ra
 đổ lỗi
 đã thu thập
 xác định
-
+màn hình hiển thị
 ví dụ
 bị sa thải
 đã xác định
@@ -26937,10 +26937,10 @@ bị sa thải
 chế độ
 đã để ý
 đi ngang qua
-
+vị trí
 còn lại
 đã ghi bàn
-
+phát súng
 tầm nhìn
 bất cứ khi nào
 lo âu
@@ -26948,47 +26948,47 @@ cho phép làm
 bắt đầu rồi
 khủng hoảng
 đã giao
-
+ước tính
 nhỏ
-
+khoảnh khắc
 đối diện
 trang
 vẫn ở lại
-
+lựa chọn
 phục vụ
 đấu tranh
 chủ đề
 thông thường
 như mọi khi
-
+mang theo
 được chọn
-
-
+sự kết hợp
+khách hàng
 đang cắt
 mong muốn
 được cấp
-
+loài người
 hàng trăm
-
+được cải thiện
 phần lớn
 đang cười
-
+hoàn hảo
 giới thiệu
 được nhắc đến
+tìm kiếm
 
-
-
+không thể
 buồn bực
 cánh
-
+chim
 đang xử lý
-
+đạo diễn
 giải trí
-
+cánh đồng
 hàng hóa
 treo
 thông tin
-
+chủ yếu
 tối đa hóa
 đang cung cấp
 dự trữ
@@ -26997,15 +26997,15 @@ hàng
 cổ phần
 vé
 sang một bên
-
+trợ giúp
 cú đòn
 mối liên kết
 được kiểm soát
-
+giao kèo
 giao hàng
-
+xứng đáng
 thiết bị
-
+giấc mơ
 đã thích
 đã giải thích
 khuôn mặt
@@ -27018,7 +27018,7 @@ tiết kiệm
 đang hát
 công cụ
 cảnh báo
-
+chiến tranh
 thập kỷ
 bản vẽ
 ân huệ
@@ -27029,7 +27029,7 @@ khả năng
 ngẫu nhiên
 đại diện
 đánh giá
-
+cảnh
 đang tìm
 câu
 mẹo
@@ -27045,11 +27045,11 @@ niềm vui
 ca làm
 lưu trữ
 có xu hướng
-
-
+chật
+rốt cuộc
 không giống như
 nút
-
+chiến đấu
 đang khóc
 tùy thuộc vào
 lý do bào chữa
@@ -27066,14 +27066,14 @@ vật thể
 đang biểu diễn
 góc độ
 quảng bá
-
+phòng
 nghiêm trọng
 giả sử
 nạn nhân
 các nạn nhân
-
+đặc vụ
 tham dự
-
+đã chọn lựa
 độ sâu
 đã kiếm được
 sự tồn tại
@@ -27089,26 +27089,26 @@ kháng cự
 đường sá
 hơi hơi
 đang ở lại
-
+chắc chắn rồi
 tiền boa
 đã cập nhật
 đã kiểm tra
 liên tục
 ngày tháng
-
+cửa
 được thúc đẩy
 đế chế
 thú vị
 nặng nề
-
+sự cố
 đã liên kết
-
+tin nhắn
 in
 bỏ cuộc
 đã từ chối
 đang báo cáo
 cảnh tượng
-
+đáng kể
 rộng rãi
 thời đại
 hấp dẫn
@@ -27116,21 +27116,21 @@ xe đạp
 rộng
 chặt chẽ
 không ngừng
-
-
+cuộc thi
+cái chết
 tùy
 đã vẽ
 phí
 chiều cao
 để cho
-
+chính thức
 khẩu phần
-
+sống
 các vùng
 được đại diện
 mẫu
 chỗ ngồi
-
+đau khổ
 tối thượng
 không rõ
 đang tự hỏi
@@ -27144,43 +27144,43 @@ khác biệt
 các chuyên gia
 đã bày tỏ
 giả tưởng
-
+tức thì
 giới thiệu chung
-
+nhận ra
 được công nhận
 đã đăng ký
 thường xuyên đều
-
-
+đang tăng
+mùa
 sống sót
-
-
+nhân chứng
+cơ hội có thể
 tuổi thơ
-
+so sánh
 bao phủ
 chi tiết
 lệ phí
 bị thương
 các loại
 âm nhạc
-
+đồ vật
 phản đối
 có tổ chức
 được bảo vệ
-
+mục đích
 trích dẫn
 tuyên bố chính thức
 nghi phạm
 thề
-
+kỹ thuật kỹ năng
 cà vạt
 xu hướng
 thước Anh
 sự chấp thuận
 nỗ lực thử
-
+nhà vô địch
 chứa đựng
-
+trứng
 tương đương
 khá
 được thành lập
@@ -27445,19 +27445,19 @@ bài phát biểu
 thành phố
 nhu cầu
 động cơ
-
+nguồn
 phía nam
 thương hiệu
-
+xu
 kỹ thuật số
 bất động sản
 thời trang
 quỹ
-
-
+tình dục
+nền tảng
 nhân viên
 quỹ từ thiện
-
+cá nhân
 lãnh đạo
 hàng đầu
 dự án
@@ -27469,10 +27469,10 @@ hãng
 truyền hình
 đô la
 phía đông
-
+chức năng
 tiếp thị
-
-
+vật liệu
+tiêu chuẩn
 khái niệm
 các loại ma túy
 nhà ở
@@ -27483,15 +27483,15 @@ phần mềm
 phương tiện
 các tế bào
 tội phạm
-
+văn hóa
 điều tra
 đang vận hành
 được trình bày
-
+bạo lực
 thanh niên
 quỹ tiền
 tạp chí
-
+mẫu
 tôn giáo học
 các trang
 đã nêu
@@ -27510,14 +27510,14 @@ công dân
 điện
 nhà cửa
 được giới thiệu
-
-
+cung cấp
+khu vực
 giảng dạy
 cửa sổ
 các bài báo
-
+giải thưởng
 khí hậu
-
+cộng đồng
 thống đốc
 công nghiệp hóa
 chung
@@ -27526,7 +27526,7 @@ các chính sách
 được đề xuất
 mua hàng
 phó
-
+nghệ thuật
 hẹn hò
 đảm bảo
 môi trường
@@ -27534,8 +27534,8 @@ trí thông minh
 nhân công
 binh lính
 luật sư
-
-
+ngân hàng
+tòa nhà
 nợ
 trong nước
 lịch sử
@@ -27557,8 +27557,8 @@ các mối quan hệ
 vận tải
 sự vụ
 kháng cáo
-
-
+nghệ sĩ
+thiết bị
 kỷ nguyên
 tài trợ
 trưởng thành
@@ -27567,13 +27567,13 @@ biện pháp
 các tổ chức
 quan hệ
 đòi hỏi
-
+khoa học
 bài kiểm tra
 lạm dụng
 doanh nghiệp
 bầu cử
 cơ sở vật chất
-
+tự do
 lĩnh vực
 đường phố
 phòng thu
@@ -27582,9 +27582,9 @@ tài chính học
 thuộc tính
 thuế
 đạo luật
-
-
-
+máy bay
+ứng dụng
+bị bắt giữ
 xung đột
 doanh nghiệp lớn
 tranh luận
@@ -27594,29 +27594,29 @@ phim ảnh
 các quý bà
 cư dân
 doanh thu
-
+quân lính
 xe tải
 phiếu bầu
 chính quyền địa phương
 phạm vi phủ sóng
 được bầu
 tài trợ vốn
-
+bộ
 sân vận động
-
+cửa hàng
 biên tập viên
-
+nhà tù
 tự sát
 xe cộ
 đã bỏ phiếu
-
+bỏ phiếu
 bức tường
 rượu bia
 hội đồng nhân dân
 bảo thủ
 thị trường
 trung bình
-
+cơ hội
 giấy tờ
 
 mang tính giáo dục
@@ -27643,11 +27643,11 @@ thể chế
 học thuật
 học viện
 hóa học
-
+chỉ mục
 phe đối lập
 lịch phát sóng
 người đại diện
-
+kế hoạch
 giao thông
 sân
 tài sản công ty
@@ -27655,17 +27655,17 @@ tài sản công ty
 người tiêu dùng
 sự sáng tạo
 được định nghĩa
-
+tài xế
 việc làm ổn định
 độc quyền
-
+sản xuất
 nhân sự
 thủ tướng
 cách mạng
 các-bon
 tuyên bố rằng
 phó chức
-
+bác sĩ
 điện tử
 nhà máy
 nội thất
@@ -27673,7 +27673,7 @@ pháp luật
 hội đồng chuyên gia
 tính cách
 bán lẻ
-
+tàu thuyền
 các nhà văn
 quảng cáo
 đại lý
@@ -27751,7 +27751,7 @@ tư cách thành viên
 tỉnh
 đã mua
 
-
+giám đốc điều hành
 các tòa án
 phần mở rộng
 hông
@@ -28461,7 +28461,7 @@ lặp đi lặp lại
 
 trượt chân
 không gian
-
+dư
 
 
 nộp
@@ -28587,7 +28587,7 @@ duy trì
 đã đo
 tuy nhiên
 báo chí
-
+bên ngoài
 oxy
 bột
 được cung cấp năng lượng
@@ -28839,7 +28839,7 @@ bẻ gãy
 đã lấy trộm
 
 sự biến đổi
-
+kỳ cựu
 giàu có
 
 thổi
@@ -30447,7 +30447,7 @@ biểu diễn
 
 được định giá
 
-
+bảng xếp hạng
 
 từ chức
 
@@ -33492,7 +33492,7 @@ nhân học
 động mạch
 tre
 húng quế
-
+rượu chè
 vo ve
 cỡ nòng
 điện thoại di động
@@ -33584,7 +33584,7 @@ hấp dẫn đầy cám dỗ
 mô-men xoắn
 
 đoạn giới thiệu
-
+biến đổi
 vi hiến
 
 đã trải qua
@@ -35726,4 +35726,29 @@ các hiệp sĩ
 nhập vai
 sức bật
 chém giáp
+người hồi máu
+xua tan
+để tôi
+nhân vật
+ret
+thế thôi
+Chúa Kitô
+Chúa Giêsu
+đánh rắm
+ban hành
+chế nhạo
+khung cửi
+của vợ
+kẻ ăn xin
+thợ phù phép
+đạo tặc
+tôi sẽ
+thôi nào
+hoặc giá tốt nhất
+chuyển hóa
+ở đâu
+thời gian
+cuộc diễu hành
+không thể cưỡng
+gà viên
 ]==])
