@@ -33492,7 +33492,7 @@ věřící
 
 
 
-
+chlast
 
 
 
@@ -35739,4 +35739,16 @@ uzákonit
 výsměch
 tkalcovský stav
 manželčin
+žebrák
+očarovatelé
+rogueové
+já budu
+no tak
+nebo nejlepší nabídka
+transmutace
+kde je
+čas
+pochod
+neúprosný
+nugetky
 ]==])

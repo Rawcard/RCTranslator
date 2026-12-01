@@ -28461,7 +28461,7 @@ tohumlar
 sinyaller
 kaymak
 
-
+fazladan
 
 hisse senetleri
 
@@ -28739,7 +28739,7 @@ kartallar
 işveren
 
 halk müziği
-
+yakışıklı
 tatiller
 oteller
 hayal gücü
@@ -33492,7 +33492,7 @@ inanan
 
 
 
-
+içki
 
 
 
@@ -35739,4 +35739,16 @@ yürürlüğe koymak
 alay
 dokuma tezgahı
 karısının
+dilenci
+efsuncular
+roguelar
+yapacağım
+hadi ya
+veya en iyi teklif
+dönüştürme
+nerede
+zaman
+yürüyüş
+amansız
+nugget
 ]==])

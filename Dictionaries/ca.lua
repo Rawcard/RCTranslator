@@ -31638,7 +31638,7 @@ utilitzat
 viciós
 victòries
 
-
+zum
 
 comptabilitzat
 addicte
@@ -33492,7 +33492,7 @@ creient
 
 
 
-
+beguda
 
 
 
@@ -35739,4 +35739,16 @@ promulgar
 burla
 teler
 de la seva dona
+captaire
+encantadors
+murris
+faré
+vinga
+o millor oferta
+transmutació
+on és
+el temps
+marxa
+
+nuggets
 ]==])

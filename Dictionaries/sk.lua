@@ -31638,7 +31638,7 @@ využitý
 
 víťazstvá
 
-
+zum
 
 zaúčtovaný
 
@@ -33492,7 +33492,7 @@ veriaci
 
 
 
-
+chľast
 
 
 
@@ -35739,4 +35739,16 @@ uzákoniť
 výsmech
 krosná
 manželkin
+žobrák
+začarovatelia
+rogueovia
+ja budem
+no tak
+alebo najlepšia ponuka
+transmutácia
+kde je
+čas
+pochod
+neúprosný
+nugetky
 ]==])

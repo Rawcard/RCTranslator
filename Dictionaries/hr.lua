@@ -33492,7 +33492,7 @@ vjernik
 
 
 
-
+cuga
 
 
 
@@ -35739,4 +35739,16 @@ donijeti
 ismijavanje
 tkalački stan
 ženin
+prosjak
+čarobnjaci za čaranje
+rogueovi
+ja ću
+ajde
+ili najbolja ponuda
+transmutacija
+gdje je
+vrijeme
+marš
+neumoljiv
+nuggetsi
 ]==])

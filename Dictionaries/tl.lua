@@ -33492,7 +33492,7 @@ antropolohiya
 arterya
 kawayan
 balanoy
-
+alak
 humuhugong
 kalibre
 
@@ -35739,4 +35739,16 @@ isabatas
 pangungutya
 habihan
 ng asawa niya
+pulubi
+mga enchanter
+mga rogue
+gagawin ko
+sige na
+o pinakamagandang alok
+transmute
+nasaan
+ang oras
+martsa
+hindi mapigilan
+nuggets
 ]==])

@@ -31638,7 +31638,7 @@ utilizado
 vicioso
 victorias
 
-
+zum
 
 contabilizado
 adicto
@@ -33492,7 +33492,7 @@ creyente
 
 
 
-
+alcohol
 
 
 
@@ -35739,4 +35739,16 @@ promulgar
 burla
 telar
 de su esposa
+mendigo
+encantadores
+pícaros
+voy a
+venga
+o mejor oferta
+transmutación
+dónde está
+el tiempo
+marcha
+
+nuggets
 ]==])

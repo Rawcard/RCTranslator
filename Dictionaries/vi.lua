@@ -28461,7 +28461,7 @@ lặp đi lặp lại
 
 trượt chân
 không gian
-
+dư
 
 
 nộp
@@ -28839,7 +28839,7 @@ bẻ gãy
 đã lấy trộm
 
 sự biến đổi
-
+kỳ cựu
 giàu có
 
 thổi
@@ -33492,7 +33492,7 @@ nhân học
 động mạch
 tre
 húng quế
-
+rượu chè
 vo ve
 cỡ nòng
 điện thoại di động
@@ -35739,4 +35739,16 @@ ban hành
 chế nhạo
 khung cửi
 của vợ
+kẻ ăn xin
+thợ phù phép
+đạo tặc
+tôi sẽ
+thôi nào
+hoặc giá tốt nhất
+chuyển hóa
+ở đâu
+thời gian
+cuộc diễu hành
+không thể cưỡng
+gà viên
 ]==])

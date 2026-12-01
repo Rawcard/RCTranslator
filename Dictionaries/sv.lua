@@ -28461,7 +28461,7 @@ frön
 signaler
 halka
 utrymmen
-
+över
 
 
 skicka in
@@ -33492,7 +33492,7 @@ troende
 
 
 
-
+sprit
 
 
 
@@ -35739,4 +35739,16 @@ stifta
 förlöjligande
 vävstol
 frus
+tiggare
+förtrollare
+
+jag ska
+kom igen
+eller bästa bud
+transmutation
+var är
+tiden
+marsch
+obeveklig
+nuggets
 ]==])

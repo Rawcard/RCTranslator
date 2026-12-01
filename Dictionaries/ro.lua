@@ -31638,7 +31638,7 @@ utilizat
 vicios
 victorii
 în întregime
-
+zum
 
 contabilizat
 
@@ -33492,7 +33492,7 @@ credincios
 
 
 
-
+băutură
 
 
 
@@ -35739,4 +35739,16 @@ a adopta
 ridiculizare
 război de țesut
 soției
+cerșetor
+vrăjitori de echipament
+hoți
+o să
+haide
+sau cea mai bună ofertă
+transmutare
+unde e
+timpul
+marș
+inexorabil
+nuggets
 ]==])

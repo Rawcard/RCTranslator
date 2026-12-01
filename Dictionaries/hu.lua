@@ -28461,7 +28461,7 @@ magok
 
 megcsúszik
 terek
-
+fölösleges
 szakember
 
 benyújt
@@ -33492,7 +33492,7 @@ hívő
 
 
 
-
+pia
 
 
 
@@ -35739,4 +35739,16 @@ elrendel
 gúny
 szövőszék
 feleségének
+koldus
+bűvölők
+rogue-ok
+majd
+na gyere
+vagy legjobb ajánlat
+transzmutáció
+hol van
+az idő
+menetelés
+könyörtelen
+nuggetek
 ]==])

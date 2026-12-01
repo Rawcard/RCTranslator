@@ -33492,7 +33492,7 @@ troende
 
 
 
-
+sprut
 
 
 
@@ -35739,4 +35739,16 @@ vedtage
 latterliggørelse
 væv
 kones
+tigger
+fortryllere
+
+jeg skal
+kom nu
+eller bedste bud
+transmutation
+hvor er
+tiden
+
+ubønhørlig
+nuggets
 ]==])

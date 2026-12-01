@@ -33492,7 +33492,7 @@ troende
 
 
 
-
+sprit
 
 
 
@@ -35739,4 +35739,16 @@ vedta
 latterliggjøring
 vevstol
 kones
+tigger
+fortryllere
+
+jeg skal
+kom igjen
+eller beste bud
+transmutasjon
+hvor er
+tiden
+marsj
+ubønnhørlig
+nuggets
 ]==])

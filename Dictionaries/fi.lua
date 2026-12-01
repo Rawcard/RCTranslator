@@ -28461,7 +28461,7 @@ siemenet
 signaalit
 liukastua
 
-
+ylimääräinen
 
 
 
@@ -33492,7 +33492,7 @@ uskova
 
 
 
-
+viina
 
 
 
@@ -35739,4 +35739,16 @@ säätää
 pilkka
 kangaspuut
 vaimon
+kerjäläinen
+lumoojat
+roguet
+aion
+no niin
+tai paras tarjous
+transmutaatio
+missä on
+aika
+marssi
+väistämätön
+nugetit
 ]==])

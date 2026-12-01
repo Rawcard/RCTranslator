@@ -28461,7 +28461,7 @@ diulang
 
 terpeleset
 
-
+lebih
 spesialis
 
 mengirimkan
@@ -33492,7 +33492,7 @@ antropologi
 arteri
 bambu
 kemangi
-
+minuman keras
 berdengung
 kaliber
 telepon seluler
@@ -35739,4 +35739,16 @@ memberlakukan
 ejekan
 alat tenun
 istrinya
+pengemis
+para enchanter
+para rogue
+aku mau
+ayolah
+atau penawaran terbaik
+transmutasi
+di mana
+waktu
+pawai
+tak terelakkan
+nugget
 ]==])

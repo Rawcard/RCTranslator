@@ -2,6 +2,7 @@
 
 - **More everyday words translate.** The next tier of common English words (ranked 1,500 to 3,000) had about 6,600 empty spots across the languages, for the same reason as before: another word already used the translation. Words like *shouldn't, larger, entirely, worried, unfortunately, besides, surely* now translate in every language.
 - **Words from a sixth trade chat log**: *healers, dispelling, lemme, toon, rets, nuff, GCD, AoE, DoT, tldr, grind, rankings* and more.
+- Seventh trade-chat log: added beggar, enchanters, rogues, imma, cmon, obo, xmute, where's, time's, nuggies and more, plus filled blanks for booze, veteran, spare, zoom, handsome, slot, cart.
 
 ## RC-Translator 3.4.65
 

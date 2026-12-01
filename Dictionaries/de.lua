@@ -28461,7 +28461,7 @@ Anfragen
 Signale
 ausrutschen
 Räume
-
+übrig
 Spezialist
 Aktien
 einreichen
@@ -33492,7 +33492,7 @@ Gläubiger
 
 
 
-
+Schnaps
 
 
 
@@ -35739,4 +35739,16 @@ erlassen
 Spott
 Webstuhl
 Frau ihr
+Bettler
+Verzauberer
+Schurken
+ich werd
+komm schon
+oder bestes Angebot
+Transmutation
+wo ist
+die Zeit
+Marsch
+unaufhaltsam
+Nuggets
 ]==])

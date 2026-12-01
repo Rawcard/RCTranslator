@@ -28461,7 +28461,7 @@ sementes
 
 escorregar
 espaços
-
+sobrando
 
 
 submeter
@@ -28739,7 +28739,7 @@ cavar
 empregador
 fluido
 
-
+bonito
 
 hotéis
 imaginação
@@ -31638,7 +31638,7 @@ utilizado
 
 vitórias
 
-
+vrum
 acidental
 contabilizado
 
@@ -33492,7 +33492,7 @@ crente
 
 
 
-
+bebida
 
 
 
@@ -35739,4 +35739,16 @@ promulgar
 ridículo
 tear
 da esposa
+mendigo
+encantadores
+ladinos
+vou
+qual é
+ou melhor oferta
+transmutação
+cadê
+o tempo
+marcha
+inexorável
+nuggets
 ]==])

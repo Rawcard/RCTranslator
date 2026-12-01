@@ -31638,7 +31638,7 @@ malček
 
 zmage
 
-
+brm
 
 obračunan
 
@@ -33492,7 +33492,7 @@ vernik
 
 
 
-
+pijača
 
 
 
@@ -35739,4 +35739,16 @@ uzakoniti
 posmeh
 statve
 ženin
+berač
+začaralci
+rogueji
+bom
+daj no
+ali najboljša ponudba
+transmutacija
+kje je
+čas
+pohod
+neizprosen
+nuggetsi
 ]==])

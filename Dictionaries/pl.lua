@@ -28839,7 +28839,7 @@ dusze
 ukradł
 transakcja
 transformacja
-
+weteran
 
 dodatkowo
 dmuchając
@@ -31638,7 +31638,7 @@ wykorzystany
 
 zwycięstwa
 
-
+brum
 przypadkowy
 rozliczony
 
@@ -33492,7 +33492,7 @@ wierzący
 
 
 
-
+gorzała
 
 
 
@@ -35739,4 +35739,16 @@ uchwalić
 kpina
 krosno
 żony
+żebrak
+zaklinacze
+łotrzykowie
+zamierzam
+no weź
+lub najlepsza oferta
+transmutacja
+gdzie jest
+czas
+marsz
+nieubłagany
+nuggetsy
 ]==])
