@@ -22539,7 +22539,7 @@ offen
 offen2
 öffnete
 Öffnung a Portal
-
+öffnet
 operation Fertig
 Gelegenheit
 optimal Wahl
@@ -27222,7 +27222,7 @@ studiert
 deutet an
 umgebend
 Ton
-
+Thema
 
 Besucher
 
@@ -27751,7 +27751,7 @@ Mitgliedschaft
 Provinz
 
 Bewertung
-
+Geschäftsführer
 Gerichte
 
 Hüfte
@@ -28227,7 +28227,7 @@ Satellit
 schütteln
 Ufer
 Flecken
-
+kämpfend
 erheblich
 Teenager
 Temperaturen
@@ -33251,6 +33251,7 @@ langlebig
 
 
 
+Gläubiger
 
 
 
@@ -33583,8 +33584,7 @@ langlebig
 
 
 
-
-
+verwandelnd
 
 
 
@@ -35726,4 +35726,17 @@ Palas
 Rollenspiel
 Wumms
 Rüstung zerreißen
+Heiler
+Bannen
+lass mich
+Charakter
+Vergelter
+genug gesagt
+Christus
+
+Furz
+erlassen
+Spott
+Webstuhl
+Frau ihr
 ]==])

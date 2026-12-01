@@ -22539,7 +22539,7 @@ abrir seu olhos
 aberto2
 abriu
 abertura a portal
-
+abre
 operation Sucesso
 oportunidade
 ótimo escolha
@@ -22953,7 +22953,7 @@ A prática leva à perfeição
 prática mais
 prática correr
 Sessão de treino
-
+orar
 oração
 oração de cura
 oração de reparo
@@ -27981,7 +27981,7 @@ pesquisadores
 ciências
 serve
 concha
-
+bobo
 subsequente
 vilas
 tradução
@@ -28227,7 +28227,7 @@ satélite
 abanar
 
 manchas
-
+lutando
 substancial
 adolescente
 temperaturas
@@ -33251,6 +33251,7 @@ costura
 
 
 
+crente
 
 
 
@@ -33583,8 +33584,7 @@ costura
 
 
 
-
-
+transformador
 
 
 
@@ -35726,4 +35726,17 @@ palas
 
 energia
 fender armadura
+curandeiros
+dissipar
+deixa eu
+personagem
+
+já disse tudo
+Cristo
+
+peido
+promulgar
+ridículo
+tear
+da esposa
 ]==])

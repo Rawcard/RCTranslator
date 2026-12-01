@@ -27222,7 +27222,7 @@ opiskeli
 viittaa
 ympäröivä
 sävy
-
+aihe
 
 vierailijat
 
@@ -33251,6 +33251,7 @@ ompelu
 
 
 
+uskova
 
 
 
@@ -33583,8 +33584,7 @@ ompelu
 
 
 
-
-
+muuttava
 
 
 
@@ -35726,4 +35726,17 @@ palat
 roolipeli
 potku
 halkaise panssari
+parantajat
+loitsujen poisto
+anna mun
+hahmo
+retit
+riittää
+Kristus
+Jeesus
+pieru
+säätää
+pilkka
+kangaspuut
+vaimon
 ]==])

@@ -13393,7 +13393,7 @@ awal adopsi bunuh kredit
 Awal permainan
 awal pagi besok
 awal tunjukkan
-
+menghasilkan
 Earphone
 
 tanah
@@ -19880,7 +19880,7 @@ punya tidak
 
 
 
-
+salam
 rambut
 setengah
 Setengah tidur
@@ -21187,7 +21187,7 @@ terpukul kembali
 tahu
 Aku tahu fight ini
 tahu2
-
+mengetahui
 pengetahuan
 dikenal
 tahu banyak
@@ -22539,7 +22539,7 @@ buka milikmu mata
 buka2
 membuka
 pembukaan a portal
-
+membuka
 operation selesai
 kesempatan
 optimal pilihan
@@ -22953,7 +22953,7 @@ Latihan membuat sempurna
 latihan lebih
 latihan lari
 Sesi latihan
-
+berdoa
 doa
 doa dari penyembuhan
 doa dari perbaikan
@@ -28587,7 +28587,7 @@ mempertahankan
 diukur
 namun demikian
 surat kabar
-
+luar
 oksigen
 bubuk
 bertenaga
@@ -30381,7 +30381,7 @@ teringat
 
 dibulatkan
 bergegas
-
+memuaskan
 timbangan
 musiman
 
@@ -33584,7 +33584,7 @@ mengakhiri
 torsi
 
 cuplikan film
-
+mengubah hidup
 inkonstitusional
 
 menjalani perawatan
@@ -35726,4 +35726,17 @@ paladin-paladin
 roleplay
 tenaga
 belah zirah
+para penyembuh
+menghilangkan sihir
+biar aku
+karakter
+ret
+cukup
+Kristus
+Yesus
+kentut
+memberlakukan
+ejekan
+alat tenun
+istrinya
 ]==])

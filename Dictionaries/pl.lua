@@ -27981,7 +27981,7 @@ zasób
 nauki
 służy
 muszla
-
+głupiutki
 kolejny
 miasteczka
 tłumaczenie
@@ -28587,7 +28587,7 @@ utrzymując
 zmierzony
 niemniej jednak
 gazety
-
+zewnętrzny
 tlen
 proszek
 zasilany
@@ -33251,6 +33251,7 @@ szycie
 
 
 
+wierzący
 
 
 
@@ -33583,8 +33584,7 @@ szycie
 
 
 
-
-
+przemieniający
 
 
 
@@ -35726,4 +35726,17 @@ palki
 
 kop
 rozłupanie zbroi
+healerzy
+rozpraszanie
+daj mi
+postać
+rety
+wystarczy
+Chrystus
+Jezus
+pierd
+uchwalić
+kpina
+krosno
+żony
 ]==])

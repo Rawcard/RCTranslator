@@ -19798,7 +19798,7 @@ dolore
 sabotare
 grave
 griglia
-
+farmare
 grindare per ore
 
 grind a massimo
@@ -27751,7 +27751,7 @@ iscrizione
 provincia
 acquistato
 valutazione
-
+amministratore delegato
 tribunali
 estensione
 anca
@@ -27981,7 +27981,7 @@ risorsa
 scienze
 serve
 conchiglia
-
+sciocco
 successivo
 
 traduzione
@@ -28587,7 +28587,7 @@ mantenendo
 misurato
 
 giornali
-
+esterno
 ossigeno
 
 alimentato
@@ -30447,7 +30447,7 @@ si esibisce
 portatile
 prezzato
 a caso
-
+classifiche
 rendendosi conto
 dimettersi
 rivelando
@@ -33251,6 +33251,7 @@ cucito
 
 
 
+credente
 
 
 
@@ -33583,8 +33584,7 @@ cucito
 
 
 
-
-
+trasformante
 
 
 
@@ -35726,4 +35726,17 @@ pala
 gioco di ruolo
 grinta
 fendere armatura
+guaritori
+dissolvere
+fammi
+personaggio
+ret
+basta così
+Cristo
+Gesù
+scoreggia
+emanare
+ridicolo
+telaio
+di sua moglie
 ]==])

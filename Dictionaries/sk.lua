@@ -25070,7 +25070,7 @@ tirisfal čistiny
 titan runakameň
 názov
 cecky
-
+príliš dlhé nečítal
 
 na
 na byť honest
@@ -27222,7 +27222,7 @@ vôňa
 naznačuje
 okolitý
 tón
-
+téma
 
 návštevníci
 
@@ -27981,7 +27981,7 @@ výskumníci
 vedy
 slúži
 škrupina
-
+hlúpy
 
 mestečká
 preklad
@@ -28227,7 +28227,7 @@ satelit
 triasť
 breh
 škvrny
-
+bojujúci
 podstatný
 tínedžer
 teploty
@@ -30447,7 +30447,7 @@ vystupuje
 prenosný
 
 náhodne
-
+rebríčky
 uvedomujúci si
 rezignovať
 odhaľujúci
@@ -30614,7 +30614,7 @@ filozofický
 rúry
 plazma
 prosba
-
+potrestať
 
 
 
@@ -33251,6 +33251,7 @@ nočné mory
 
 
 
+veriaci
 
 
 
@@ -33583,8 +33584,7 @@ nočné mory
 
 
 
-
-
+premieňajúci
 
 
 
@@ -35726,4 +35726,17 @@ paladinovia
 
 šťava
 rozštiepiť zbroj
+liečitelia
+rozptyľovanie
+nechaj ma
+postava
+reti
+dosť rečí
+Kristus
+Ježiš
+prd
+uzákoniť
+výsmech
+krosná
+manželkin
 ]==])

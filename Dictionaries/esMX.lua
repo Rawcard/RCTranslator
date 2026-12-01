@@ -22539,7 +22539,7 @@ abrir tu ojos
 abrir2
 abrió
 apertura a portal
-
+abre
 operation Completo
 oportunidad
 óptimo elección
@@ -27222,7 +27222,7 @@ estudiado
 sugiere
 
 tono
-
+tema
 vasto
 visitantes
 
@@ -27751,7 +27751,7 @@ membresía
 provincia
 comprado
 evaluación
-
+director ejecutivo
 tribunales
 extensión
 cadera
@@ -27981,7 +27981,7 @@ recurso
 ciencias
 sirve
 concha
-
+tonto
 posterior
 pueblos
 traducción
@@ -30614,7 +30614,7 @@ filosófico
 tuberías
 
 súplica
-
+castigar
 bolso
 mariscal de campo
 
@@ -33251,6 +33251,7 @@ costura
 
 
 
+creyente
 
 
 
@@ -33583,8 +33584,7 @@ costura
 
 
 
-
-
+transformador
 
 
 
@@ -35726,4 +35726,17 @@ palas
 rol
 chispa
 hender armadura
+sanadores
+disipar
+déjame
+personaje
+retris
+basta
+Cristo
+Jesús
+pedo
+promulgar
+burla
+telar
+de su esposa
 ]==])

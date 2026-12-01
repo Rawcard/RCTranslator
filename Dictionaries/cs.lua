@@ -27222,7 +27222,7 @@ studoval
 naznačuje
 okolní
 tón
-
+téma
 
 návštěvníci
 
@@ -27981,7 +27981,7 @@ výzkumníci
 vědy
 slouží
 skořápka
-
+hloupý
 následný
 městečka
 překlad
@@ -30447,7 +30447,7 @@ vystupuje
 přenosný
 naceněný
 náhodně
-
+žebříčky
 uvědomující si
 rezignovat
 odhalující
@@ -33251,6 +33251,7 @@ dusit se
 
 
 
+věřící
 
 
 
@@ -33583,8 +33584,7 @@ dusit se
 
 
 
-
-
+proměňující
 
 
 
@@ -35726,4 +35726,17 @@ paladinové
 
 šťáva
 rozštípnout zbroj
+léčitelé
+rozptylování
+nech mě
+postava
+reti
+dost řečí
+Kristus
+Ježíš
+prd
+uzákonit
+výsměch
+tkalcovský stav
+manželčin
 ]==])

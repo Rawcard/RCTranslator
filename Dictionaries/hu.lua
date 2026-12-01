@@ -27222,7 +27222,7 @@ szag
 arra utal
 környező
 hangnem
-
+téma
 
 látogatók
 
@@ -27981,7 +27981,7 @@ erőforrás
 tudományok
 
 kagyló
-
+buta
 későbbi
 kisvárosok
 fordítás
@@ -28587,7 +28587,7 @@ fenntartva
 mért
 ennek ellenére
 újságok
-
+külső
 oxigén
 
 meghajtású
@@ -33251,6 +33251,7 @@ varrás
 
 
 
+hívő
 
 
 
@@ -33583,8 +33584,7 @@ varrás
 
 
 
-
-
+átalakító
 
 
 
@@ -35726,4 +35726,17 @@ palák
 szerepjáték
 lendület
 páncélhasítás
+gyógyítók
+eloszlatás
+hadd
+karakter
+retek
+ennyi
+Krisztus
+Jézus
+fing
+elrendel
+gúny
+szövőszék
+feleségének
 ]==])

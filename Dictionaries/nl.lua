@@ -27222,7 +27222,7 @@ gestudeerd
 suggereert
 omringend
 
-
+onderwerp
 
 bezoekers
 
@@ -27751,7 +27751,7 @@ lidmaatschap
 provincie
 
 
-
+directeur
 rechtbanken
 
 heup
@@ -27981,7 +27981,7 @@ hulpbron
 wetenschappen
 dient
 schelp
-
+gek
 daaropvolgend
 stadjes
 vertaling
@@ -30614,7 +30614,7 @@ filosofisch
 leidingen
 
 pleidooi
-
+straffen
 
 
 
@@ -33251,6 +33251,7 @@ naaien
 
 
 
+gelovige
 
 
 
@@ -33583,8 +33584,7 @@ naaien
 
 
 
-
-
+transformerend
 
 
 
@@ -35726,4 +35726,17 @@ pala's
 rollenspel
 pit
 wapenrusting splijten
+
+dispellen
+laat me
+personage
+
+genoeg gezegd
+Christus
+Jezus
+scheet
+uitvaardigen
+spot
+weefgetouw
+van zijn vrouw
 ]==])

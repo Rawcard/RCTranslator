@@ -27886,7 +27886,7 @@ oberst
 komfort
 
 
-
+kortstokk
 
 ingeniører
 matvarer
@@ -33251,6 +33251,7 @@ slitesterk
 
 
 
+troende
 
 
 
@@ -33583,8 +33584,7 @@ slitesterk
 
 
 
-
-
+forvandlende
 
 
 
@@ -35726,4 +35726,17 @@ palas
 rollespill
 kraft
 kløyve rustning
+helere
+fjerne magi
+la meg
+karakter
+
+nok sagt
+Kristus
+
+fis
+vedta
+latterliggjøring
+vevstol
+kones
 ]==])

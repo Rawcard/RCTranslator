@@ -33251,6 +33251,7 @@ trummis
 
 
 
+troende
 
 
 
@@ -33583,8 +33584,7 @@ trummis
 
 
 
-
-
+förvandlande
 
 
 
@@ -35726,4 +35726,17 @@ palas
 rollspel
 kraft
 klyva rustning
+helare
+skingra
+låt mig
+karaktär
+
+nog sagt
+Kristus
+
+fis
+stifta
+förlöjligande
+vävstol
+frus
 ]==])

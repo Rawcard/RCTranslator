@@ -27222,7 +27222,7 @@ okudu
 öne sürüyor
 çevreleyen
 ton
-
+konu
 geniş çaplı
 ziyaretçiler
 oto
@@ -27981,7 +27981,7 @@ araştırmacılar
 bilimler
 hizmet eder
 
-
+aptalca şey
 
 kasabalar
 çeviri
@@ -33251,6 +33251,7 @@ dikiş
 
 
 
+inanan
 
 
 
@@ -33583,8 +33584,7 @@ dikiş
 
 
 
-
-
+dönüştüren
 
 
 
@@ -35726,4 +35726,17 @@ palalar
 rol yapma
 enerji
 zırh yarma
+şifacılar
+dağıtma
+bırak ben
+karakter
+retler
+bu kadar
+İsa Mesih
+İsa
+osuruk
+yürürlüğe koymak
+alay
+dokuma tezgahı
+karısının
 ]==])

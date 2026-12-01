@@ -13393,7 +13393,7 @@ maaga adoption patayin kredito
 Early game
 maaga umaga bukas
 maaga ipakita
-
+kumita
 Earphones
 
 lupa
@@ -19880,7 +19880,7 @@ nagkaroon hindi
 
 
 
-
+aba
 buhok
 kalahati
 Antok na antok
@@ -22539,7 +22539,7 @@ buksan iyong mga mata
 buksan2
 binuksan
 pambungad isang portal
-
+binubuksan
 operation kumpleto
 pagkakataon
 optimal pagpili
@@ -22953,7 +22953,7 @@ Ang practice ay nagpapahusay
 pagsasanay higit
 pagsasanay takbo
 Practice session
-
+magdasal
 panalangin
 panalangin ng paggaling
 panalangin ng pagkumpuni
@@ -27886,7 +27886,7 @@ koronel
 
 mga kontrol
 bitak
-
+baraha
 mga hinihingi
 mga inhinyero
 mga pagkain
@@ -29182,7 +29182,7 @@ may pag-iisip
 
 
 pagiging produktibo
-
+protokol
 
 pinapalitan
 mga responsibilidad
@@ -30447,7 +30447,7 @@ nag-oorganisa
 
 may presyo
 random
-
+ranggo
 napagtatanto
 magbitiw
 
@@ -33584,7 +33584,7 @@ wakasan
 
 mga tuwalya
 mga trailer
-
+nagbabago
 labag sa konstitusyon
 
 
@@ -35726,4 +35726,17 @@ mga paladin
 roleplay
 lakas
 
+mga manggagamot
+pag-alis ng sumpa
+hayaan mo ako
+karakter
+ret
+tama na
+Kristo
+Hesus
+utot
+isabatas
+pangungutya
+habihan
+ng asawa niya
 ]==])

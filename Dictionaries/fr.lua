@@ -27222,7 +27222,7 @@ odeur
 suggère
 environnant
 
-
+sujet
 vaste
 visiteurs
 
@@ -30447,7 +30447,7 @@ interprète
 
 tarifé
 au hasard
-
+classements
 
 démissionner
 révélant
@@ -33251,6 +33251,7 @@ batteur
 
 
 
+croyant
 
 
 
@@ -33583,8 +33584,7 @@ batteur
 
 
 
-
-
+transformant
 
 
 
@@ -35726,4 +35726,17 @@ palas
 jeu de rôle
 punch
 fracasser armure
+soigneurs
+dissipation
+laisse-moi
+perso
+
+bref
+
+Jésus
+pet
+promulguer
+
+métier à tisser
+de sa femme
 ]==])

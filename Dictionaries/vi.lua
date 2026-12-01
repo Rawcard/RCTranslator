@@ -13393,7 +13393,7 @@ sớm adoption giết tín dụng
 Đầu trận
 sớm buổi sáng ngày mai
 sớm cho xem
-
+kiếm tiền
 Tai nghe
 
 đất
@@ -19880,7 +19880,7 @@ Môi trường sống
 
 
 
-
+kính chào
 tóc
 nửa
 Ngái ngủ
@@ -21187,7 +21187,7 @@ knock trên gỗ
 biết
 Tôi rành trận này
 biết2
-
+biết rõ
 kiến thức
 được biết
 biết
@@ -22539,7 +22539,7 @@ mở của bạn mắt
 mở2
 đã mở
 mở đầu một cổng
-
+mở
 
 cơ hội
 optimal lựa chọn
@@ -22953,7 +22953,7 @@ Có công mài sắt có ngày nên kim
 luyện tập nhiều hơn
 luyện tập chạy
 Buổi luyện tập
-
+cầu nguyện
 lời cầu nguyện
 lời cầu nguyện của chữa lành
 lời cầu nguyện của hàn gắn
@@ -27751,7 +27751,7 @@ tư cách thành viên
 tỉnh
 đã mua
 
-
+giám đốc điều hành
 các tòa án
 phần mở rộng
 hông
@@ -28587,7 +28587,7 @@ duy trì
 đã đo
 tuy nhiên
 báo chí
-
+bên ngoài
 oxy
 bột
 được cung cấp năng lượng
@@ -30447,7 +30447,7 @@ biểu diễn
 
 được định giá
 
-
+bảng xếp hạng
 
 từ chức
 
@@ -33584,7 +33584,7 @@ hấp dẫn đầy cám dỗ
 mô-men xoắn
 
 đoạn giới thiệu
-
+biến đổi
 vi hiến
 
 đã trải qua
@@ -35726,4 +35726,17 @@ các hiệp sĩ
 nhập vai
 sức bật
 chém giáp
+người hồi máu
+xua tan
+để tôi
+nhân vật
+ret
+thế thôi
+Chúa Kitô
+Chúa Giêsu
+đánh rắm
+ban hành
+chế nhạo
+khung cửi
+của vợ
 ]==])

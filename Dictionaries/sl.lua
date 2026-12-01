@@ -25070,7 +25070,7 @@ tirisfal jase
 titan runakamen
 naslov
 joške
-
+predolgo nisem prebral
 
 na
 na biti honest
@@ -27222,7 +27222,7 @@ vonj
 nakazuje
 okoliški
 ton
-
+tema
 
 obiskovalci
 
@@ -27751,7 +27751,7 @@ vodje
 provinca
 
 
-
+izvršni direktor
 sodišča
 
 kolk
@@ -27981,7 +27981,7 @@ raziskovalci
 znanosti
 služi
 školjka
-
+neumen
 nadaljnji
 mesteca
 prevod
@@ -28587,7 +28587,7 @@ naložen
 izmerjen
 kljub temu
 časopisi
-
+zunanji
 kisik
 
 poganjan
@@ -30447,7 +30447,7 @@ nastopa
 prenosen
 
 
-
+lestvice
 zavedajoč se
 odstopiti
 razkrivajoč
@@ -30614,7 +30614,7 @@ filozofski
 cevi
 plazma
 prošnja
-
+kaznovati
 
 
 
@@ -33251,6 +33251,7 @@ nočne more
 
 
 
+vernik
 
 
 
@@ -33583,8 +33584,7 @@ nočne more
 
 
 
-
-
+preobražajoč
 
 
 
@@ -35726,4 +35726,17 @@ paladini
 igra vlog
 moč
 razcepi oklep
+zdravilci
+razpršitev
+daj mi
+lik
+reti
+dovolj rečeno
+Kristus
+Jezus
+prdec
+uzakoniti
+posmeh
+statve
+ženin
 ]==])

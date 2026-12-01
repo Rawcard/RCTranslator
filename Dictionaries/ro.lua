@@ -27222,7 +27222,7 @@ a studiat
 sugerează
 înconjurător
 ton
-
+subiect
 
 vizitatori
 
@@ -27751,7 +27751,7 @@ calitate de membru
 provincie
 
 
-
+director general
 
 extensie
 șold
@@ -27981,7 +27981,7 @@ resursă
 științe
 servește
 scoică
-
+prostuț
 ulterior
 orășele
 traducere
@@ -33251,6 +33251,7 @@ cusut
 
 
 
+credincios
 
 
 
@@ -33583,8 +33584,7 @@ cusut
 
 
 
-
-
+transformator
 
 
 
@@ -35726,4 +35726,17 @@ paladini
 joc de rol
 forță
 despicare armură
+vindecători
+risipire
+lasă-mă
+personaj
+reti
+destul
+Hristos
+Isus
+pârț
+a adopta
+ridiculizare
+război de țesut
+soției
 ]==])

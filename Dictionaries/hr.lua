@@ -27222,7 +27222,7 @@ studirao
 sugerira
 okolni
 ton
-
+tema
 
 posjetitelji
 
@@ -28587,7 +28587,7 @@ održavajući
 izmjeren
 ipak
 
-
+vanjski
 kisik
 prah
 pogonjen
@@ -30447,7 +30447,7 @@ nastupa
 prijenosni
 cijenjen u
 nasumično
-
+ljestvice
 shvaćajući
 dati ostavku
 otkrivajući
@@ -33251,6 +33251,7 @@ noćne more
 
 
 
+vjernik
 
 
 
@@ -33583,8 +33584,7 @@ noćne more
 
 
 
-
-
+preobražavajući
 
 
 
@@ -35726,4 +35726,17 @@ paladini
 igranje uloga
 snaga
 rascijepi oklop
+iscjelitelji
+raspršivanje
+daj mi
+lik
+reti
+dosta je rečeno
+Krist
+Isus
+prdež
+donijeti
+ismijavanje
+tkalački stan
+ženin
 ]==])

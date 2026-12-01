@@ -27790,7 +27790,7 @@ ideel
 
 løjtnant
 
-
+lidenskab
 plukker
 
 
@@ -27886,7 +27886,7 @@ oberst
 komfort
 kontroller
 
-
+kortspil
 
 ingeniører
 fødevarer
@@ -28227,7 +28227,7 @@ satellit
 ryste
 
 pletter
-
+kæmper
 væsentlig
 teenager
 temperaturer
@@ -30614,7 +30614,7 @@ filosofisk
 
 
 
-
+straffe
 
 
 
@@ -33251,6 +33251,7 @@ holdbar
 
 
 
+troende
 
 
 
@@ -33583,8 +33584,7 @@ holdbar
 
 
 
-
-
+forvandlende
 
 
 
@@ -35726,4 +35726,17 @@ palas
 rollespil
 kraft
 kløve rustning
+healere
+fjerne magi
+lad mig
+karakter
+
+nok sagt
+Kristus
+
+prut
+vedtage
+latterliggørelse
+væv
+kones
 ]==])

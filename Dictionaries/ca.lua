@@ -25070,7 +25070,7 @@ tirisfal clarianes
 titan runapedra
 títol
 
-
+massa llarg no ho he llegit
 
 a
 a ser honest
@@ -27222,7 +27222,7 @@ estudiat
 suggereix
 circumdant
 to
-
+tema
 
 visitants
 
@@ -27751,7 +27751,7 @@ afiliació
 província
 
 
-
+conseller delegat
 tribunals
 extensió
 maluc
@@ -27981,7 +27981,7 @@ recurs
 ciències
 serveix
 
-
+ximple
 posterior
 pobles
 traducció
@@ -28227,7 +28227,7 @@ satèl·lit
 sacsejar
 riba
 taques
-
+lluitant
 substancial
 adolescent
 
@@ -30614,7 +30614,7 @@ filosòfic
 canonades
 
 súplica
-
+castigar
 moneder
 
 
@@ -33251,6 +33251,7 @@ costura
 
 
 
+creient
 
 
 
@@ -33583,8 +33584,7 @@ costura
 
 
 
-
-
+transformador
 
 
 
@@ -35726,4 +35726,17 @@ paladins
 rol
 empenta
 esberlar armadura
+sanadors
+dissipar
+deixa'm
+personatge
+
+prou dit
+Crist
+Jesús
+pet
+promulgar
+burla
+teler
+de la seva dona
 ]==])
