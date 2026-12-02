@@ -22813,7 +22813,7 @@ piss mati
 
 
 tempat
-
+penempatan
 tempat-tempat
 wabah lintah
 wabah serangan
@@ -23796,7 +23796,7 @@ Kita mulai ya
 dukun
 dukun kelas
 malu
-
+tak tahu malu
 bentuk
 bagikan
 share ini
@@ -25351,7 +25351,7 @@ duh
 
 
 
-
+Ukraina
 
 ultra pengaturan
 
@@ -26150,7 +26150,7 @@ akan kamu suka
 akan kamu pikiran
 tidak akan mau
 luka
-
+wah
 wow tanda
 permainan bagus
 Membungkus kado
@@ -26488,7 +26488,7 @@ pribadi
 keamanan
 pasangan
 terjadi
-
+daring
 pribadi
 masalah-masalah
 hak
@@ -27837,7 +27837,7 @@ polos
 
 romantis
 
-
+saudari
 tahap
 strategis
 kesejahteraan
@@ -27912,7 +27912,7 @@ judul
 naik turun
 
 dikubur
-
+peduli
 kesimpulan
 
 yakin
@@ -28199,7 +28199,7 @@ penyeberangan
 kepadatan
 menjatuhkan
 tetes
-
+SD
 etnis
 pengeluaran
 armada
@@ -28341,7 +28341,7 @@ ekuitas
 
 menyelesaikan
 kekayaan
-
+gerbang
 perangkat keras
 intelektual
 keterlibatan
@@ -28650,7 +28650,7 @@ popularitas
 berhubungan
 
 sekuritas
-
+sepatu
 pengeras suara
 mata air
 mata-mata
@@ -29347,7 +29347,7 @@ meniup
 Karibia
 pendakian
 koloni
-
+mengeluh
 kue kering
 kurikulum
 
@@ -29842,7 +29842,7 @@ efektivitas
 tersingkir
 
 pengarsipan
-
+kabur
 terus terang
 
 meretas
@@ -31335,7 +31335,7 @@ mengawaki
 
 pola pikir
 
-
+para ibu
 
 moralitas
 fana
@@ -33980,7 +33980,7 @@ mengutip dari
 
 gedung pengadilan
 engkol
-
+Darnassus
 geladak
 
 berbeda-beda
@@ -34193,7 +34193,7 @@ syekh
 selat
 
 
-
+tenda
 testosteron
 lebih tebal
 
@@ -35751,4 +35751,34 @@ waktu
 pawai
 tak terelakkan
 nugget
+badaiangin
+
+anak-anak
+anak-anak
+
+orang California
+kecil
+senjata
+Demokrat
+tak berkelas
+kan?
+soalnya
+tunik
+original
+para ayah
+
+Republik
+eek
+kalung
+darah
+dtk
+
+mob
+buka kunci
+gelandangan
+
+juru lelang
+membuka
+
+
 ]==])

@@ -755,7 +755,7 @@ airy pale bere
 airy suflet
 aiyu vizual aură
 ak test
-
+alias
 akali imunitate
 akali ritual de anihilare
 akali amețește
@@ -32588,7 +32588,7 @@ meșteșuguri
 neagă
 dilemă
 descoperiri
-
+dezonora
 angajând
 angajează
 evadând
@@ -32914,7 +32914,7 @@ colesterol
 
 
 
-
+atenție
 
 
 
@@ -33457,6 +33457,7 @@ credincios
 
 
 
+hoț
 
 
 
@@ -33480,8 +33481,7 @@ credincios
 
 
 
-
-
+mai greu
 
 
 
@@ -33876,7 +33876,7 @@ transformator
 
 
 
-
+elite
 
 
 
@@ -33980,6 +33980,7 @@ avantaje
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ avantaje
 
 
 
-
-
+corturi
 
 
 
@@ -34679,6 +34679,7 @@ materiale
 
 
 
+îmblânzi
 
 
 
@@ -34715,8 +34716,7 @@ materiale
 
 
 
-
-
+tovarășe
 
 
 
@@ -35751,4 +35751,34 @@ timpul
 marș
 inexorabil
 nuggets
+stormwind
+
+pentru copii
+pentru copii
+
+californienii
+mic
+armă
+democrații
+fără clasă
+nu-i așa?
+pentru că
+tunică
+original
+tați
+parsare
+republicanii
+caca
+coliere
+sângiuri
+s
+
+mobi
+descuiat
+vagabondului
+
+licitator
+descuia
+
+ooh
 ]==])

@@ -755,7 +755,7 @@ airy pale øl
 airy sjæl
 aiyu visuel aura
 ak test
-
+alias
 akalis immunitet
 akalis ritual af udslettelse
 akalis lam
@@ -28199,7 +28199,7 @@ krydsning
 tæthed
 
 dråber
-
+folkeskole
 etnisk
 udgifter
 
@@ -29077,7 +29077,7 @@ mindet om
 
 revolutionær
 skandale
-
+pudse
 
 taktik
 vidneudsagn
@@ -29842,7 +29842,7 @@ kjoler
 elimineret
 exceptionel
 arkivering
-
+flygtede
 ærligt talt
 graf
 hacke
@@ -31335,7 +31335,7 @@ bemandende
 ahorn
 tankegang
 elskerinde
-
+mødre
 aber
 
 jordisk
@@ -32914,7 +32914,7 @@ alfabet
 udnævne
 basislinje
 bæster
-
+pas på
 
 biseksuel
 
@@ -33457,6 +33457,7 @@ troende
 
 
 
+slyngel
 
 
 
@@ -33480,8 +33481,7 @@ troende
 
 
 
-
-
+hårdere
 
 
 
@@ -33876,7 +33876,7 @@ forvandlende
 
 
 
-
+eliten
 
 
 
@@ -33980,6 +33980,7 @@ fordele
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ fordele
 
 
 
-
-
+telte
 
 
 
@@ -34679,6 +34679,7 @@ materialer
 
 
 
+tæmme
 
 
 
@@ -34715,8 +34716,7 @@ materialer
 
 
 
-
-
+kammerat
 
 
 
@@ -35751,4 +35751,34 @@ tiden
 
 ubønhørlig
 nuggets
+stormwind
+
+børne-
+børns
+Californien
+californiere
+lille
+våben
+demokrater
+klasseløs
+ikke?
+fordi
+tunika
+original
+fædre
+
+republikanere
+lorte
+halskæder
+blod
+sek
+
+
+dirke op
+vagabondens
+
+auktionarius
+dirke
+
+ooh
 ]==])

@@ -755,7 +755,7 @@ airy pale bier
 airy ziel
 aiyu visueel aura
 ak test
-
+alias
 akali's immuniteit
 akali's ritual van vernietiging
 akali's verdoof
@@ -28199,7 +28199,7 @@ oversteek
 dichtheid
 
 druppels
-
+basisschool
 etnisch
 uitgaven
 vloot
@@ -29347,7 +29347,7 @@ blies
 Caraïben
 
 kolonie
-
+klagen
 koekjes
 leerplan
 
@@ -31335,7 +31335,7 @@ bemannend
 esdoorn
 mentaliteit
 minnares
-
+moeders
 apen
 moraliteit
 sterfelijk
@@ -32588,7 +32588,7 @@ ambachten
 ontkent
 
 ontdekkingen
-
+schande
 in dienst nemend
 heeft in dienst
 ontsnappend
@@ -32914,7 +32914,7 @@ stijlvol
 
 
 
-
+pas op
 
 
 
@@ -33457,6 +33457,7 @@ gelovige
 
 
 
+schurk
 
 
 
@@ -33480,8 +33481,7 @@ gelovige
 
 
 
-
-
+zwaarder
 
 
 
@@ -33980,6 +33980,7 @@ voordelen
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ voordelen
 
 
 
-
-
+tenten
 
 
 
@@ -34679,6 +34679,7 @@ materialen
 
 
 
+temmen
 
 
 
@@ -34715,8 +34716,7 @@ materialen
 
 
 
-
-
+kameraad
 
 
 
@@ -35751,4 +35751,34 @@ de tijd
 mars
 onverbiddelijk
 nuggets
+stormwind
+
+kinder-
+kinder-
+Californië
+Californiërs
+kleine
+wapen
+democraten
+klasseloos
+toch?
+omdat
+tuniek
+origineel
+vaders
+parsen
+republikeinen
+poepen
+kettingen
+bloeds
+
+
+
+slot openen
+van de zwerver
+
+veilingmeester
+openen
+anaal
+ooh
 ]==])

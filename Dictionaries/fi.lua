@@ -755,7 +755,7 @@ airy pale olut
 airy sielu
 aiyu visuaalinen aura
 ak testi
-
+alias
 akali immuniteetti
 akali ritual tuho
 akali tainnuta
@@ -29842,7 +29842,7 @@ mekot
 eliminoitu
 
 arkistointi
-
+pakenivat
 suoraan sanottuna
 
 hakkeroida
@@ -31335,7 +31335,7 @@ miehittäen
 vaahtera
 ajattelutapa
 rakastajatar
-
+äidit
 apinat
 
 kuolevainen
@@ -32588,7 +32588,7 @@ hukkunut
 
 
 
-
+häpäistä
 
 
 
@@ -32914,7 +32914,7 @@ painajaiset
 
 
 
-
+varo
 
 
 
@@ -33457,6 +33457,7 @@ uskova
 
 
 
+roisto
 
 
 
@@ -33480,8 +33481,7 @@ uskova
 
 
 
-
-
+vaikeampi
 
 
 
@@ -33876,6 +33876,7 @@ muuttava
 
 
 
+eliitti
 
 
 
@@ -33903,8 +33904,7 @@ muuttava
 
 
 
-
-
+lootus
 
 
 
@@ -33980,6 +33980,7 @@ edut
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ edut
 
 
 
-
-
+teltat
 
 
 
@@ -34679,6 +34679,7 @@ matskut
 
 
 
+kesyttää
 
 
 
@@ -34715,8 +34716,7 @@ matskut
 
 
 
-
-
+toveri
 
 
 
@@ -35751,4 +35751,34 @@ aika
 marssi
 väistämätön
 nugetit
+stormwind
+
+lasten
+lasten
+Kalifornia
+kalifornialaiset
+pikku
+ase
+demokraatit
+tyylitön
+eikö?
+koska
+tunika
+alkuperäinen
+isät
+parsiminen
+republikaanit
+kakkia
+kaulakorut
+veret
+s
+
+mobit
+tiirikointi
+kulkurin
+
+huutokaupanpitäjä
+tiirikoida
+anaali
+ooh
 ]==])

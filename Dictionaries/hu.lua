@@ -755,7 +755,7 @@ airy pale sör
 airy lélek
 aiyu vizuális aura
 ak teszt
-
+alias
 akali immunitás
 akali ritual megsemmisítés
 akali kábítás
@@ -28199,7 +28199,7 @@ alkotmányos
 sűrűség
 leejtve
 cseppek
-
+általános iskola
 etnikai
 kiadások
 flotta
@@ -31342,7 +31342,7 @@ halandó
 
 olajok
 operatív
-
+tartozott
 
 átvétel
 portrék
@@ -32588,7 +32588,7 @@ vízbe fulladt
 
 
 
-
+megszégyeníteni
 
 
 
@@ -32914,7 +32914,7 @@ rémálmok
 
 
 
-
+vigyázat
 
 
 
@@ -33457,6 +33457,7 @@ hívő
 
 
 
+tolvaj
 
 
 
@@ -33480,8 +33481,7 @@ hívő
 
 
 
-
-
+nehezebb
 
 
 
@@ -33876,6 +33876,7 @@ pia
 
 
 
+elit
 
 
 
@@ -33903,8 +33904,7 @@ pia
 
 
 
-
-
+lótusz
 
 
 
@@ -33980,6 +33980,7 @@ előnyök
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ előnyök
 
 
 
-
-
+sátrak
 
 
 
@@ -34679,6 +34679,7 @@ matsok
 
 
 
+megszelídíteni
 
 
 
@@ -34715,8 +34716,7 @@ matsok
 
 
 
-
-
+elvtárs
 
 
 
@@ -35751,4 +35751,34 @@ az idő
 menetelés
 könyörtelen
 nuggetek
+stormwind
+
+gyerek
+gyerekeknek való
+Kalifornia
+kaliforniaiak
+kis
+fegyver
+demokraták
+stílustalan
+ugye?
+mert
+tunika
+eredeti
+apukák
+parse-olás
+republikánusok
+kakilni
+nyakláncok
+vérek
+mp
+
+mobok
+zárnyitás
+csavargóé
+
+árverező
+feltörni
+anál
+ooh
 ]==])

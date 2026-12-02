@@ -755,7 +755,7 @@ airy pale pivo
 airy duša
 aiyu vizuál aura
 ak test
-
+alias
 akali's imunita
 akali's rituál z zničenie
 akali's omráčiť
@@ -28199,7 +28199,7 @@ ochrana prírody
 hustota
 púšťajúci
 kvapky
-
+základná škola
 etnický
 výdavky
 flotila
@@ -29842,7 +29842,7 @@ bodka
 vyradený
 výnimočný
 
-
+utiekli
 úprimne povedané
 
 hacknúť
@@ -32588,7 +32588,7 @@ utopený
 
 
 
-
+zneuctiť
 
 
 
@@ -32914,7 +32914,7 @@ nočné mory
 
 
 
-
+pozor
 
 
 
@@ -33457,6 +33457,7 @@ veriaci
 
 
 
+zbojník
 
 
 
@@ -33480,8 +33481,7 @@ veriaci
 
 
 
-
-
+ťažší
 
 
 
@@ -33876,6 +33876,7 @@ premieňajúci
 
 
 
+elita
 
 
 
@@ -33903,8 +33904,7 @@ premieňajúci
 
 
 
-
-
+lotos
 
 
 
@@ -33980,6 +33980,7 @@ výhody
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ výhody
 
 
 
-
-
+stany
 
 
 
@@ -34679,6 +34679,7 @@ matsy
 
 
 
+skrotiť
 
 
 
@@ -34715,8 +34716,7 @@ matsy
 
 
 
-
-
+súdruh
 
 
 
@@ -35751,4 +35751,34 @@ kde je
 pochod
 neúprosný
 nugetky
+búrkavietor
+
+detská
+detská
+Kalifornia
+Kaliforňania
+malá
+zbraň
+demokrati
+bez triedy
+však?
+pretože
+tunika
+pôvodný
+otcovia
+parsovanie
+republikáni
+kakať
+náhrdelníky
+krvi
+s
+
+moby
+páčenie zámkov
+bezdomovcov
+
+dražiteľ
+páčiť
+análny
+ooh
 ]==])

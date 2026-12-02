@@ -755,7 +755,7 @@ airy pale pivo
 airy duša
 aiyu vizual aura
 ak test
-
+alias
 akali's imuniteta
 akali's obred od uničenje
 akali's omami
@@ -28199,7 +28199,7 @@ ustaven
 gostota
 spuščanje
 kapljice
-
+osnovna šola
 etničen
 stroški
 flota
@@ -28341,7 +28341,7 @@ lastniški kapital
 neuspešen
 
 
-
+vrata
 strojna oprema
 intelektualen
 vpletenost
@@ -29842,7 +29842,7 @@ pika
 izločen
 
 vlaganje
-
+pobegnili
 odkrito povedano
 graf
 vdreti
@@ -32588,7 +32588,7 @@ utopljen
 
 
 
-
+osramotiti
 
 
 
@@ -32914,7 +32914,7 @@ nočne more
 
 
 
-
+pazi
 
 
 
@@ -33457,6 +33457,7 @@ vernik
 
 
 
+lopov
 
 
 
@@ -33480,8 +33481,7 @@ vernik
 
 
 
-
-
+težji
 
 
 
@@ -33876,6 +33876,7 @@ preobražajoč
 
 
 
+elita
 
 
 
@@ -33903,8 +33904,7 @@ preobražajoč
 
 
 
-
-
+lotos
 
 
 
@@ -33980,6 +33980,7 @@ ugodnosti
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ ugodnosti
 
 
 
-
-
+šotori
 
 
 
@@ -34679,6 +34679,7 @@ matsi
 
 
 
+udomačiti
 
 
 
@@ -34715,8 +34716,7 @@ matsi
 
 
 
-
-
+tovariš
 
 
 
@@ -35751,4 +35751,34 @@ kje je
 pohod
 neizprosen
 nuggetsi
+nevihtaveter
+
+otroška
+otroška
+Kalifornija
+Kalifornijci
+mala
+orožje
+demokrati
+brez razreda
+kajne?
+ker
+tunika
+originalni
+očetje
+parsanje
+republikanci
+kakati
+ogrlice
+krvi
+s
+
+mobi
+odpiranje ključavnic
+potepuhov
+
+dražitelj
+odpirati
+analni
+ooh
 ]==])

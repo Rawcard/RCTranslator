@@ -22813,7 +22813,7 @@ lumayas ka
 
 
 lugar
-
+paglalagay
 mga lugar
 salot linta
 salot hampas
@@ -23796,7 +23796,7 @@ Tara na ba
 shaman
 shaman klase
 kahihiyan
-
+walang hiya
 hugis
 ibahagi
 share ito
@@ -28650,7 +28650,7 @@ mga reaksyon
 maiugnay
 
 mga seguridad
-
+sapatos
 mga speaker
 mga bukal
 espiya
@@ -29842,7 +29842,7 @@ pagiging epektibo
 na-eliminate
 pambihira
 pag-file
-
+tumakas
 tapatang sinasabi
 grap
 i-hack
@@ -32914,7 +32914,7 @@ mga anunsyo
 magtalaga
 
 
-
+mag-ingat
 
 bisekswal
 bulebar
@@ -34679,6 +34679,7 @@ mga sikologo
 
 
 
+paamuin
 
 
 
@@ -34715,8 +34716,7 @@ mga sikologo
 
 
 
-
-
+kasama
 
 
 
@@ -35751,4 +35751,34 @@ ang oras
 martsa
 hindi mapigilan
 nuggets
+stormwind
+
+pambata
+ng mga bata
+
+mga taga-California
+maliit
+armas
+mga Demokrata
+walang klase
+di ba?
+kasi
+tunika
+orihinal
+mga tatay
+
+mga Republikano
+tae
+mga kuwintas
+dugo
+seg
+
+mga mob
+pagbukas ng kandado
+ng palaboy
+
+subastador
+pagbukas
+
+
 ]==])

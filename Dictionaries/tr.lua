@@ -755,7 +755,7 @@ airy pale bira
 airy ruh
 aiyu görsel aura
 ak test
-
+namıdiğer
 akali's bağışıklık
 akali's ritual yok oluş
 akali's sersemlet
@@ -28199,7 +28199,7 @@ anayasal
 yoğunluk
 düşüren
 damlalar
-
+ilkokul
 etnik
 harcamalar
 filo
@@ -28341,7 +28341,7 @@ tahminler
 başarısız olan
 bitiren
 
-
+kapılar
 donanım
 entelektüel
 
@@ -29842,7 +29842,7 @@ elbiseler
 elenmiş
 
 dosyalama
-
+kaçtı
 
 
 hacklemek
@@ -31335,7 +31335,7 @@ personel sağlayan
 akçaağaç
 zihniyet
 metres
-
+anneler
 maymunlar
 ahlak
 ölümlü
@@ -32588,7 +32588,7 @@ boğulmuş
 
 
 
-
+rezil etmek
 
 
 
@@ -32914,7 +32914,7 @@ kabuslar
 
 
 
-
+dikkat
 
 
 
@@ -33457,6 +33457,7 @@ inanan
 
 
 
+haydut
 
 
 
@@ -33480,8 +33481,7 @@ inanan
 
 
 
-
-
+daha zor
 
 
 
@@ -33876,7 +33876,7 @@ dönüştüren
 
 
 
-
+seçkinler
 
 
 
@@ -33980,6 +33980,7 @@ avantajlar
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ avantajlar
 
 
 
-
-
+çadırlar
 
 
 
@@ -34679,6 +34679,7 @@ malzemeler
 
 
 
+evcilleştirmek
 
 
 
@@ -34715,8 +34716,7 @@ malzemeler
 
 
 
-
-
+yoldaş
 
 
 
@@ -35751,4 +35751,34 @@ zaman
 yürüyüş
 amansız
 nugget
+fırtınarüzgar
+Can
+çocuk
+çocukların
+Kaliforniya
+Kaliforniyalılar
+küçük
+silah
+demokratlar
+sınıfsız
+di mi?
+çünkü
+tunik
+orijinal
+babalar
+parse
+cumhuriyetçiler
+kaka
+kolyeler
+kanlar
+sn
+
+moblar
+kilit açma
+serserinin
+
+müzayedeci
+açma
+
+
 ]==])

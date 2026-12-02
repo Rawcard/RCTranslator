@@ -22813,7 +22813,7 @@ encabronado
 
 
 lugar
-
+colocación
 lugares
 plaga leech
 peste golpe
@@ -23796,7 +23796,7 @@ Empezamos
 Chamán
 chamán clase
 vergüenza
-
+sinvergüenza
 forma
 Compartir
 Compartir este
@@ -25351,7 +25351,7 @@ feo
 
 
 
-
+Ucrania
 
 
 
@@ -28199,7 +28199,7 @@ cruce
 densidad
 soltando
 gotas
-
+primaria
 étnico
 gastos
 flota
@@ -28341,7 +28341,7 @@ estimaciones
 fallando
 terminando
 fortuna
-
+puertas
 
 intelectual
 
@@ -31342,7 +31342,7 @@ moralidad
 creciente
 aceites
 
-
+debía
 parches
 recogida
 retratos
@@ -32914,7 +32914,7 @@ colesterol
 
 
 
-
+cuidado
 
 
 
@@ -33457,6 +33457,7 @@ creyente
 
 
 
+Pícaro
 
 
 
@@ -33480,8 +33481,7 @@ creyente
 
 
 
-
-
+más difícil
 
 
 
@@ -33876,6 +33876,7 @@ transformador
 
 
 
+élites
 
 
 
@@ -33903,8 +33904,7 @@ transformador
 
 
 
-
-
+loto
 
 
 
@@ -33980,6 +33980,7 @@ ventajas
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ ventajas
 
 
 
-
-
+tiendas de campaña
 
 
 
@@ -34679,6 +34679,7 @@ materiales
 
 
 
+domesticar
 
 
 
@@ -34715,8 +34716,7 @@ materiales
 
 
 
-
-
+camarada
 
 
 
@@ -35751,4 +35751,34 @@ el tiempo
 marcha
 
 nuggets
+Ventormenta
+PV
+infantil
+de niños
+
+californianos
+pequeño
+arma
+demócratas
+sin clase
+¿verdad?
+porque
+túnica
+original
+papás
+parseo
+republicanos
+caca
+collares
+sangres
+seg
+
+bichos
+forzar cerraduras
+del vagabundo
+
+subastador
+forzar
+
+ooh
 ]==])

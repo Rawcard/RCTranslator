@@ -755,7 +755,7 @@ airy pale øl
 airy sjel
 aiyu visuell aura
 ak test
-
+alias
 akalis immunitet
 akalis ritual av utslettelse
 akalis lam
@@ -25351,7 +25351,7 @@ ful
 
 
 
-
+Ukraina
 
 ultra innstillinger
 
@@ -28199,7 +28199,7 @@ kryssing
 tetthet
 slipper
 dråper
-
+barneskole
 etnisk
 utgifter
 flåte
@@ -28719,7 +28719,7 @@ oppgaver
 
 verdener
 ved et uhell
-
+rimelig
 amatør
 
 
@@ -29077,7 +29077,7 @@ minnet om
 
 revolusjonær
 skandale
-
+pusse
 
 taktikk
 vitnemål
@@ -31335,7 +31335,7 @@ bemannende
 
 tankesett
 elskerinne
-
+mødre
 aper
 
 jordisk
@@ -33457,6 +33457,7 @@ troende
 
 
 
+skurk
 
 
 
@@ -33480,8 +33481,7 @@ troende
 
 
 
-
-
+tøffere
 
 
 
@@ -33876,7 +33876,7 @@ forvandlende
 
 
 
-
+eliten
 
 
 
@@ -33980,6 +33980,7 @@ fordeler
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ fordeler
 
 
 
-
-
+telt
 
 
 
@@ -34679,6 +34679,7 @@ materialer
 
 
 
+temme
 
 
 
@@ -34715,8 +34716,7 @@ materialer
 
 
 
-
-
+kamerat
 
 
 
@@ -35751,4 +35751,34 @@ tiden
 marsj
 ubønnhørlig
 nuggets
+stormwind
+
+barne-
+barns
+
+californiere
+lille
+våpen
+demokrater
+klasseløs
+ikke sant?
+fordi
+tunika
+original
+fedre
+
+republikanere
+bæsje
+halskjeder
+blod
+sek
+
+
+dirke opp
+landstrykerens
+
+auksjonarius
+dirke
+
+ooh
 ]==])
