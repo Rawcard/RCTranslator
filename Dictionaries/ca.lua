@@ -755,7 +755,7 @@ airy pale cervesa
 airy ànima
 aiyu visual aura
 ak prova
-
+àlies
 akali's immunitat
 akali's ritual de annihilation
 akali's atordir
@@ -23102,7 +23102,7 @@ posa
 puts coses en context
 puts coses en perspectiva
 
-
+JcJ
 pvp joc
 pvp poder
 
@@ -28199,7 +28199,7 @@ creuament
 densitat
 deixant caure
 gotes
-
+primària
 ètnic
 despeses
 flota
@@ -28341,7 +28341,7 @@ estimacions
 fallant
 acabant
 fortuna
-
+portes
 maquinari
 intel·lectual
 implicació
@@ -31335,14 +31335,14 @@ ocupant
 auró
 mentalitat
 
-
+mares
 micos
 moralitat
 
 
 olis
 
-
+devia
 pedaços
 recollida
 retrats
@@ -32914,7 +32914,7 @@ colesterol
 
 
 
-
+compte
 
 
 
@@ -33457,6 +33457,7 @@ creient
 
 
 
+murri
 
 
 
@@ -33480,8 +33481,7 @@ creient
 
 
 
-
-
+més difícil
 
 
 
@@ -33876,7 +33876,7 @@ transformador
 
 
 
-
+elits
 
 
 
@@ -33980,6 +33980,7 @@ avantatges
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ avantatges
 
 
 
-
-
+tendes
 
 
 
@@ -34679,6 +34679,7 @@ materials
 
 
 
+domesticar
 
 
 
@@ -34715,8 +34716,7 @@ materials
 
 
 
-
-
+camarada
 
 
 
@@ -35751,4 +35751,34 @@ el temps
 marxa
 
 nuggets
+tempestavent
+PV
+infantil
+dels nens
+Califòrnia
+
+petit
+arma
+demòcrates
+sense classe
+oi?
+perquè
+túnica
+original
+pares
+parseig
+
+caca
+collarets
+sangs
+s
+
+bitxos
+forçar panys
+del rodamón
+
+subhastador
+forçar
+
+ooh
 ]==])

@@ -755,7 +755,7 @@ airy pale pivo
 airy duše
 aiyu vizuální aura
 ak test
-
+alias
 akali imunita
 akali ritual z zničení
 akali omrač
@@ -23796,7 +23796,7 @@ Půjdeme na to
 šaman
 šaman třída
 hanba
-
+nestydatý
 tvar
 sdílet
 share toto
@@ -25351,7 +25351,7 @@ u-otoč
 
 
 
-
+Ukrajina
 
 ultra nastavení
 
@@ -28199,7 +28199,7 @@ přechod
 hustota
 upouštějící
 kapky
-
+základní škola
 etnický
 výdaje
 flotila
@@ -28719,7 +28719,7 @@ výlety
 použití
 světy
 
-
+dostupný
 amatér
 
 ložisko
@@ -32914,7 +32914,7 @@ dusit se
 
 
 
-
+pozor
 
 
 
@@ -33457,6 +33457,7 @@ věřící
 
 
 
+darebák
 
 
 
@@ -33480,8 +33481,7 @@ věřící
 
 
 
-
-
+těžší
 
 
 
@@ -33876,6 +33876,7 @@ proměňující
 
 
 
+elita
 
 
 
@@ -33903,8 +33904,7 @@ proměňující
 
 
 
-
-
+lotos
 
 
 
@@ -33980,6 +33980,7 @@ výhody
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ výhody
 
 
 
-
-
+stany
 
 
 
@@ -34679,6 +34679,7 @@ matsy
 
 
 
+ochočit
 
 
 
@@ -34715,8 +34716,7 @@ matsy
 
 
 
-
-
+soudruhu
 
 
 
@@ -35751,4 +35751,34 @@ kde je
 pochod
 neúprosný
 nugetky
+stormwind
+
+dětská
+dětská
+Kalifornie
+Kaliforňané
+malá
+zbraň
+demokraté
+bez třídy
+že jo?
+protože
+tunika
+původní
+tátové
+parsování
+republikáni
+kakat
+náhrdelníky
+krve
+s
+
+moby
+páčení zámků
+bezdomovcův
+
+dražitel
+páčit
+anální
+ooh
 ]==])

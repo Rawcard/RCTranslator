@@ -755,7 +755,7 @@ Cerveja Clara Carbonatada
 Alma do Ar
 aiyu visual aura
 ak teste
-
+vulgo
 Imunidade de Akali
 Ritual de Aniquilação de Akali
 Atordoamento de Akali
@@ -22813,7 +22813,7 @@ puto da vida
 
 
 lugar
-
+posicionamento
 lugares
 plague Sorver
 praga golpe
@@ -23796,7 +23796,7 @@ Vamos então
 Xamã
 xamã classe
 vergonha
-
+sem-vergonha
 forma
 compartilhar
 compartilhar este
@@ -25351,7 +25351,7 @@ feio
 
 
 
-
+Ucrânia
 
 
 
@@ -31335,14 +31335,14 @@ guarnecendo
 bordo
 mentalidade
 
-
+mães
 macacos
 moralidade
 
 crescente
 óleos
 
-
+devia
 remendos
 recolha
 retratos
@@ -32914,7 +32914,7 @@ colesterol
 
 
 
-
+cuidado
 
 
 
@@ -33457,6 +33457,7 @@ crente
 
 
 
+ladino
 
 
 
@@ -33480,8 +33481,7 @@ crente
 
 
 
-
-
+mais difícil
 
 
 
@@ -33904,7 +33904,7 @@ transformador
 
 
 
-
+lótus
 
 
 
@@ -33980,6 +33980,7 @@ vantagens
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ vantagens
 
 
 
-
-
+barracas
 
 
 
@@ -34679,6 +34679,7 @@ materiais
 
 
 
+domar
 
 
 
@@ -34715,8 +34716,7 @@ materiais
 
 
 
-
-
+camarada
 
 
 
@@ -35751,4 +35751,34 @@ o tempo
 marcha
 inexorável
 nuggets
+Ventobravo
+PV
+infantil
+de crianças
+Califórnia
+californianos
+pequeno
+arma
+democratas
+sem classe
+né?
+porque
+túnica
+original
+pais
+parse
+republicanos
+cocô
+colares
+sangues
+seg
+
+
+arrombar
+do mendigo
+
+leiloeiro
+arrombar
+
+ooh
 ]==])

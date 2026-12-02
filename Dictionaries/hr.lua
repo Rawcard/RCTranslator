@@ -755,7 +755,7 @@ airy pale pivo
 airy duša
 aiyu vizualni aura
 ak test
-
+alias
 akali imunitet
 akali ritual od uništenje
 akali omami
@@ -25351,7 +25351,7 @@ ružan
 
 
 
-
+Ukrajina
 
 ultra postavke
 
@@ -28341,7 +28341,7 @@ procjene
 
 završavajući
 
-
+vrata
 hardver
 intelektualan
 uključenost
@@ -29842,7 +29842,7 @@ haljine
 eliminiran
 iznimni
 
-
+pobjegli
 iskreno rečeno
 
 hakirati
@@ -32588,7 +32588,7 @@ utopljen
 
 
 
-
+osramotiti
 
 
 
@@ -32914,7 +32914,7 @@ noćne more
 
 
 
-
+pazi
 
 
 
@@ -33457,6 +33457,7 @@ vjernik
 
 
 
+lopov
 
 
 
@@ -33480,8 +33481,7 @@ vjernik
 
 
 
-
-
+teži
 
 
 
@@ -33876,6 +33876,7 @@ kritizirati
 
 
 
+elita
 
 
 
@@ -33903,8 +33904,7 @@ kritizirati
 
 
 
-
-
+lotos
 
 
 
@@ -33980,6 +33980,7 @@ pogodnosti
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ pogodnosti
 
 
 
-
-
+šatori
 
 
 
@@ -34679,6 +34679,7 @@ matsi
 
 
 
+pripitomiti
 
 
 
@@ -34715,8 +34716,7 @@ matsi
 
 
 
-
-
+druže
 
 
 
@@ -35751,4 +35751,34 @@ vrijeme
 marš
 neumoljiv
 nuggetsi
+stormwind
+
+dječja
+dječja
+Kalifornija
+Kalifornijci
+mala
+oružje
+demokrati
+bez klase
+jel da?
+jer
+tunika
+originalni
+tate
+parsanje
+republikanci
+kakati
+ogrlice
+krvi
+s
+
+mobovi
+otvaranje brava
+beskućnikov
+
+dražbovatelj
+obijati
+analni
+ooh
 ]==])

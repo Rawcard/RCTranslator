@@ -1,3 +1,7 @@
+# RC-Translator 3.4.67
+
+- **Words from an eighth trade chat log**: *SW* (Stormwind), *darn* (Darnassus), *HP, wep, mobs, LP, stunlock, sec, OG, ikr, coz, huntard, auctioneer, necks, bloods, tunic, parsing* and chat talk like *childrens, dads, california, democrats, republicans*, plus missing translations for *Darnassus, Ironforge, PvP, comrade, beware, tame, goblin, GIF, online, tents, lotus* and more.
+
 # RC-Translator 3.4.66
 
 - **More everyday words translate.** The next tier of common English words (ranked 1,500 to 3,000) had about 6,600 empty spots across the languages, for the same reason as before: another word already used the translation. Words like *shouldn't, larger, entirely, worried, unfortunately, besides, surely* now translate in every language.

@@ -22813,7 +22813,7 @@ incazzato nero
 
 
 posto
-
+posizionamento
 lugares
 sanguisuga pestilenziale
 assalto della pestilenza
@@ -23796,7 +23796,7 @@ peu profond
 sciamano
 sciamano classe
 vergogna
-
+spudorato
 forma
 condividere
 condividere este
@@ -25351,7 +25351,7 @@ brutto
 
 
 
-
+Ucraina
 
 
 
@@ -29347,7 +29347,7 @@ soffiò
 Caraibi
 arrampicata
 
-
+lamentarsi
 biscotti
 
 
@@ -31342,7 +31342,7 @@ moralità
 
 oli
 
-
+doveva
 toppe
 
 ritratti
@@ -32914,7 +32914,7 @@ colesterolo
 
 
 
-
+attenzione
 
 
 
@@ -33457,6 +33457,7 @@ credente
 
 
 
+ladro
 
 
 
@@ -33480,8 +33481,7 @@ credente
 
 
 
-
-
+più difficile
 
 
 
@@ -33876,6 +33876,7 @@ trasformante
 
 
 
+élite
 
 
 
@@ -33903,8 +33904,7 @@ trasformante
 
 
 
-
-
+loto
 
 
 
@@ -33980,6 +33980,7 @@ vantaggi
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ vantaggi
 
 
 
-
-
+tende
 
 
 
@@ -34679,6 +34679,7 @@ materiali
 
 
 
+addomesticare
 
 
 
@@ -34715,8 +34716,7 @@ materiali
 
 
 
-
-
+compagno
 
 
 
@@ -35751,4 +35751,34 @@ il tempo
 marcia
 inesorabile
 nuggets
+tempestavento
+PV
+per bambini
+per bambini
+
+californiani
+piccolo
+arma
+democratici
+senza classe
+vero?
+perché
+tunica
+originale
+papà
+
+repubblicani
+cacca
+collane
+sangui
+
+
+mob
+scassinare
+del barbone
+
+banditore
+scassinare
+anale
+ooh
 ]==])

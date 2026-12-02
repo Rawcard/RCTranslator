@@ -22813,7 +22813,7 @@ angepisst
 
 
 Ort
-
+Platzierung
 Orte
 Seuche Blutegel
 Seuche Schlag
@@ -23796,7 +23796,7 @@ Wollen wir
 Schamane
 Schamane Klasse
 Schande
-
+schamlos
 Form
 teilen
 teilen dies
@@ -28199,7 +28199,7 @@ verfassungsmäßig
 Dichte
 
 Beute
-
+Grundschule
 ethnisch
 Ausgaben
 Flotte
@@ -31335,7 +31335,7 @@ besetzend
 Ahorn
 Denkweise
 Herrin
-
+Mütter
 Affen
 Moral
 sterblich
@@ -32914,7 +32914,7 @@ Ankündigungen
 ernennen
 Grundlinie
 Bestien
-
+Vorsicht
 
 bisexuell
 
@@ -33457,6 +33457,7 @@ Gläubiger
 
 
 
+Schurke
 
 
 
@@ -33480,8 +33481,7 @@ Gläubiger
 
 
 
-
-
+härter
 
 
 
@@ -33876,7 +33876,7 @@ verwandelnd
 
 
 
-
+Elite
 
 
 
@@ -33980,6 +33980,7 @@ Vorteile
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ Vorteile
 
 
 
-
-
+Zelte
 
 
 
@@ -34679,6 +34679,7 @@ Materialien
 
 
 
+zähmen
 
 
 
@@ -34715,8 +34716,7 @@ Materialien
 
 
 
-
-
+Genosse
 
 
 
@@ -35751,4 +35751,34 @@ die Zeit
 Marsch
 unaufhaltsam
 Nuggets
+Sturmwind
+LP
+Kinder-
+Kinder-
+Kalifornien
+Kalifornier
+kleiner
+Waffe
+Demokraten
+stillos
+ich weiß, oder?
+weil
+Tunika
+Original
+Väter
+Parsen
+Republikaner
+kacken
+Halsketten
+Blute
+Sek
+
+
+Schlösser knacken
+des Penners
+
+Auktionator
+knacken
+
+ooh
 ]==])

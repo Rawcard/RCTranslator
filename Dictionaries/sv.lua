@@ -755,7 +755,7 @@ airy pale öl
 airy själ
 aiyu visuell aura
 ak test
-
+alias
 akalis immunitet
 akalis ritual av förintelse
 akalis bedöva
@@ -25351,7 +25351,7 @@ ful
 
 
 
-
+Ukraina
 
 ultra inställningar
 
@@ -28199,7 +28199,7 @@ konstitutionell
 densitet
 tappar
 droppar
-
+lågstadiet
 etnisk
 utgifter
 
@@ -31342,7 +31342,7 @@ jordisk
 
 oljor
 
-
+var skyldig
 lappar
 upphämtning
 
@@ -32588,7 +32588,7 @@ förbund
 förnekar
 
 upptäckter
-
+vanära
 anställande
 anställer
 flyende
@@ -33457,6 +33457,7 @@ troende
 
 
 
+skurk
 
 
 
@@ -33480,8 +33481,7 @@ troende
 
 
 
-
-
+tuffare
 
 
 
@@ -33876,7 +33876,7 @@ förvandlande
 
 
 
-
+eliten
 
 
 
@@ -33980,6 +33980,7 @@ förmåner
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ förmåner
 
 
 
-
-
+tält
 
 
 
@@ -34679,6 +34679,7 @@ material
 
 
 
+tämja
 
 
 
@@ -34715,8 +34716,7 @@ material
 
 
 
-
-
+kamrat
 
 
 
@@ -35751,4 +35751,34 @@ tiden
 marsch
 obeveklig
 nuggets
+stormwind
+
+barn-
+barns
+Kalifornien
+kalifornier
+lilla
+vapen
+demokrater
+klasslös
+eller hur?
+för
+tunika
+original
+pappor
+parsning
+republikaner
+bajsa
+halsband
+blod
+sek
+
+
+dyrka upp
+luffarens
+
+auktionsförrättare
+dyrka
+
+ooh
 ]==])

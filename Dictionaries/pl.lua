@@ -755,7 +755,7 @@ airy pale piwo
 airy dusza
 aiyu wizualny aura
 ak test
-
+alias
 akali's odporność
 akali's ritual z anihilacja
 akali's ogłuszenie
@@ -29842,7 +29842,7 @@ skuteczność
 wyeliminowany
 
 składanie
-
+uciekli
 szczerze mówiąc
 
 zhakować
@@ -32588,7 +32588,7 @@ utopiony
 
 
 
-
+zhańbić
 
 
 
@@ -32914,7 +32914,7 @@ koszmary
 
 
 
-
+uwaga
 
 
 
@@ -33457,6 +33457,7 @@ wierzący
 
 
 
+łotrzyk
 
 
 
@@ -33480,8 +33481,7 @@ wierzący
 
 
 
-
-
+trudniejszy
 
 
 
@@ -33876,6 +33876,7 @@ przemieniający
 
 
 
+elita
 
 
 
@@ -33903,8 +33904,7 @@ przemieniający
 
 
 
-
-
+lotos
 
 
 
@@ -33980,6 +33980,7 @@ perki
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ perki
 
 
 
-
-
+namioty
 
 
 
@@ -34679,6 +34679,7 @@ matsy
 
 
 
+oswoić
 
 
 
@@ -34715,8 +34716,7 @@ matsy
 
 
 
-
-
+towarzyszu
 
 
 
@@ -35751,4 +35751,34 @@ czas
 marsz
 nieubłagany
 nuggetsy
+burzawiatr
+
+dziecięca
+dla dzieci
+Kalifornia
+Kalifornijczycy
+mała
+broń
+demokraci
+bez klasy
+nie?
+bo
+tunika
+oryginalny
+ojcowie
+parsowanie
+republikanie
+kupa
+naszyjniki
+krwie
+s
+
+moby
+otwieranie zamków
+włóczęgi
+
+licytator
+otwierać
+analny
+ooh
 ]==])

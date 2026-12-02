@@ -23796,7 +23796,7 @@ peu profond
 chaman
 chaman classe
 honte
-
+sans vergogne
 forme
 partager
 partager ce
@@ -28199,7 +28199,7 @@ traversée
 densité
 
 gouttes
-
+primaire
 ethnique
 dépenses
 flotte
@@ -29347,7 +29347,7 @@ souffla
 Caraïbes
 
 colonie
-
+se plaignent
 biscuits
 programme scolaire
 
@@ -31342,7 +31342,7 @@ moralité
 
 huiles
 
-
+devait
 correctifs
 ramassage
 
@@ -33457,6 +33457,7 @@ croyant
 
 
 
+voleur
 
 
 
@@ -33480,8 +33481,7 @@ croyant
 
 
 
-
-
+plus dur
 
 
 
@@ -33876,7 +33876,7 @@ critiquer
 
 
 
-
+élites
 
 
 
@@ -33980,6 +33980,7 @@ avantages
 
 
 
+Darnassus
 
 
 
@@ -34192,8 +34193,7 @@ avantages
 
 
 
-
-
+tentes
 
 
 
@@ -34679,6 +34679,7 @@ compos
 
 
 
+apprivoiser
 
 
 
@@ -34715,8 +34716,7 @@ compos
 
 
 
-
-
+camarade
 
 
 
@@ -35751,4 +35751,34 @@ le temps
 marche
 
 nuggets
+Hurlevent
+PV
+pour enfants
+pour enfants
+Californie
+Californiens
+petit
+arme
+démocrates
+sans classe
+grave
+parce que
+tunique
+ancien
+papas
+
+républicains
+caca
+colliers
+sangs
+s
+
+
+crochetage
+du clochard
+
+commissaire-priseur
+crocheter
+
+ooh
 ]==])

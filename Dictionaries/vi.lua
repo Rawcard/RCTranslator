@@ -19613,7 +19613,7 @@ gob đội bậc thầy nhịp tim
 gob đội bậc thầy triệu hồi
 gob đội tân binh
 gob đội phép thuật ghi đè
-
+yêu tinh
 goblin tất cả-trong-1-der belt shocker
 goblin bóng bay cưỡi
 
@@ -22813,7 +22813,7 @@ piss tắt
 
 
 nơi
-
+vị trí đặt
 những nơi
 bệnh dịch đỉa
 bệnh dịch đòn đánh
@@ -23796,7 +23796,7 @@ Bắt đầu chứ
 pháp sư
 pháp sư lớp
 xấu hổ
-
+vô liêm sỉ
 hình dạng
 chia sẻ
 share này
@@ -26150,7 +26150,7 @@ sẽ bạn thích
 sẽ bạn mind
 sẽ không làm
 vết thương
-
+ồ
 wow vật phẩm
 chơi hay
 Gói quà
@@ -26405,7 +26405,7 @@ yup
 tiếng gọi
 hoa hồng
 
-
+ảnh động
 sẽ
 muốn
 đưa đây
@@ -27837,7 +27837,7 @@ bị đẩy
 tiết lộ
 lãng mạn
 
-
+chị em
 
 
 phúc lợi
@@ -27912,7 +27912,7 @@ tiêu đề
 thăng trầm
 diễn viên
 được chôn
-
+quan tâm
 kết luận
 
 bị thuyết phục
@@ -28199,7 +28199,7 @@ băng qua
 mật độ
 làm rơi
 giọt
-
+tiểu học
 
 
 hạm đội
@@ -28341,7 +28341,7 @@ vốn chủ sở hữu
 đang thất bại
 đang hoàn thành
 vận may
-
+cổng
 phần cứng
 trí thức
 
@@ -29347,7 +29347,7 @@ Bắc Kinh
 vùng Caribe
 leo núi
 
-
+phàn nàn
 
 chương trình giảng dạy
 đồng bằng
@@ -31335,14 +31335,14 @@ bố trí nhân sự
 cây phong
 tư duy
 tình nhân
-
+các mẹ
 
 
 phàm nhân
 gia tăng
 dầu
 tác chiến
-
+nợ
 miếng vá
 đón
 
@@ -32914,7 +32914,7 @@ thông báo chung
 bổ nhiệm
 đường cơ sở
 
-
+coi chừng
 
 song tính
 
@@ -33980,7 +33980,7 @@ trích dẫn ra
 an ủi
 
 tay quay
-
+Darnassus
 boong tàu
 
 
@@ -34679,7 +34679,7 @@ các bên liên quan
 khoản trợ cấp
 hời hợt
 may đo
-
+thuần hóa
 vòi nước
 mỏng hơn
 côn đồ
@@ -35751,4 +35751,34 @@ thời gian
 cuộc diễu hành
 không thể cưỡng
 gà viên
+bãogió
+máu
+cho trẻ em
+của trẻ em
+
+người California
+nhỏ
+vũ khí
+đảng Dân chủ
+vô duyên
+đúng không?
+vì
+áo chẽn
+lão làng
+các ông bố
+phân tích log
+đảng Cộng hòa
+đi ị
+vòng cổ
+máu
+giây
+khống chế liên tục
+quái
+mở khóa
+của kẻ vô gia cư
+hunter gà
+người đấu giá
+mở khóa
+hậu môn
+ồ ồ
 ]==])
