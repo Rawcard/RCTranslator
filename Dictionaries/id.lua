@@ -45,7 +45,7 @@ RCT_PACK("id", "Indonesian (Bahasa Indonesia)", [==[
 7th legiun rantai senjata
 80 yd tali
 
-
+∅
 dingin berlari naik kamu tulang belakang
 tutup panggil
 umum batu
@@ -656,7 +656,7 @@ agro drones
 agro pelindung
 agro pelindung aura
 agro pelindung skrip
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ jimat dari mengalir hidup
 jimat dari bulan
 jimat dari truesight
 jimat ritual
-sebuah
+∅
 sebuah kehormatan
 sebuah windfur kucing prompt
 sebuah windfur pendamping aura
@@ -2705,7 +2705,7 @@ Aysa macet kapal penjaga aura
 aysa penjaga aura
 Aysa angin ruang penjaga aura
 
-
+=
 azeroth terbakar
 azil visual
 azjentus bm bilang 000
@@ -3210,7 +3210,7 @@ battlescar dominasi
 battleworn cambuk bilah
 battling melalui waktu
 battok ubah
-
+karena
 adalah
 jadi kembali di
 jadi hati-hati
@@ -3494,7 +3494,7 @@ bestowal dari moltenfist
 bestowal dari shadowforge
 bestowal dari thaurissan
 taruhan
-
+=
 beta jantan
 bethekk's berkat
 bethod's pedang tantangan
@@ -10249,7 +10249,7 @@ cub's cravings penyelesaian
 cube sinar
 cube meledak
 cube tanah keadaan
-
+=
 cudgel dari saronite keadilan
 isyarat Anduin interogasi
 cue dragonmaw minions ke hilang
@@ -10831,7 +10831,7 @@ darmuk bunuh kredit denyut
 darmuk bunuh kredit ke tuan
 darmuk's kewaspadaan
 
-
+=
 darnassus aspirant's panji
 darnassus panji
 darnassus juara
@@ -12704,7 +12704,7 @@ dowse abadi nyala
 
 
 dozing aura tunda
-
+=
 dps pelempar krit kerusakan bonus
 dps periksa
 
@@ -18567,14 +18567,14 @@ sarung tangan dari unbound pengabdian
 memberi
 gavis greyshield kredit
 
-
+=
 gazban air bentuk
 tatapan
 tatapan dari occu'thar
 tatapan dari banshee
 tatapan dari betrayer
 tatapan dari hitam pangeran
-
+=
 gdkp lari
 
 perlengkapan
@@ -19613,7 +19613,7 @@ gob regu tuan detak jantung
 gob regu tuan panggil
 gob regu rekrut
 gob regu mantra timpa
-
+=
 goblin semua-di-1-der sabuk shocker
 goblin balon tunggang
 
@@ -19857,7 +19857,7 @@ serikat website
 serikat2
 
 Rekan guild
-
+guild
 Rasa bersalah
 bersalah
 senjata
@@ -20198,7 +20198,7 @@ pukul2
 pukul tutup ke rumah
 pukul berbeda
 
-
+=
 
 
 
@@ -21119,7 +21119,7 @@ kunci
 kunci level
 kunci titik
 
-
+papan ketik
 
 tendang
 tendang bahan peledak
@@ -21870,7 +21870,7 @@ momentum adalah ours
 Senin
 uang
 uang2
-
+=
 biksu
 biksu kelas
 
@@ -22393,7 +22393,7 @@ luring untuk a sementara
 sering
 sering2
 og pemain
-
+=
 Ah yang benar
 Aduh
 oh pria
@@ -22662,7 +22662,7 @@ panik serang
 celana
 kertas
 kelumpuhan
-
+parasosial
 Maaf, apa tadi
 
 taman
@@ -23102,7 +23102,7 @@ letak
 letak hal di context
 letak hal di perspektif
 
-
+=
 pvp permainan
 pvp kekuatan
 ledakan api
@@ -23313,7 +23313,7 @@ releasing roh
 Relevan
 Bisa diandalkan
 lega
-
+=
 login ulang lagi
 
 
@@ -24815,7 +24815,7 @@ itu salah
 itu a klip
 itu semua bos
 itu pergi di milikku kompilasi
-
+∅
 
 area adalah secure
 sebagai
@@ -25322,7 +25322,7 @@ dua kali
 Dua kali lebih cepat
 kembar consorts
 kembar puncak
-
+=
 kembarraja
 putar dan giliran
 
@@ -26205,7 +26205,7 @@ ya3
 kemarin
 belum
 
-
+=
 yo teman-teman
 
 
@@ -26405,14 +26405,14 @@ yoi
 memanggil
 mawar
 
-
+=
 bakal
 mau
 kasih aku
 entah
 agak
 semacam
-
+karena
 lagi
 setiaptubuh
 
@@ -26441,7 +26441,7 @@ pria
 pekerjaan
 layanan
 menggunakan
-
+=
 kursus
 paling sedikit
 berarti
@@ -26482,7 +26482,7 @@ tanggal
 situs
 menyertakan
 orang tua
-
+=
 terjadi
 pribadi
 keamanan
@@ -26531,7 +26531,7 @@ asing
 ras
 tampak
 hanya
-
+=
 mulai
 sosok
 yang itu
@@ -26812,7 +26812,7 @@ rasa
 keputusan
 masuk
 seluruhnya
-
+aku akan
 awal
 tautan
 penting
@@ -26976,7 +26976,7 @@ dengan sempurna
 merekomendasikan
 dirujuk
 mencari
-
+=
 tidak mampu
 kesal
 sayap
@@ -26987,7 +26987,7 @@ hiburan
 ladang
 barang
 menggantung
-
+=
 terutama
 maksimum
 menawarkan
@@ -27704,7 +27704,7 @@ berhak
 ayo
 pinjaman
 plastik
-
+=
 berumur
 konvensi
 dokumen
@@ -27751,7 +27751,7 @@ keanggotaan
 provinsi
 dibeli
 
-
+=
 
 ekstensi
 pinggul
@@ -27823,7 +27823,7 @@ meja
 episode
 
 lahan
-
+membantu
 horor
 
 terkunci
@@ -28366,7 +28366,7 @@ KTT
 tenggorokan
 tersentuh
 kunjungan
-
+para prajurit
 akuntansi
 
 binatang buas
@@ -28556,7 +28556,7 @@ teror
 
 usang
 ditemani
-
+=
 membidik
 pendekatan
 
@@ -28839,7 +28839,7 @@ patah
 
 
 transformasi
-
+=
 kaya raya
 
 bertiup
@@ -29170,7 +29170,7 @@ ruang kelas
 
 lansia
 menghilangkan
-
+terbaik
 
 
 memberi tahu
@@ -29566,7 +29566,7 @@ lebih aman
 dijatuhi hukuman
 pelayan
 tengkorak
-
+=
 patung
 penyerahan
 
@@ -29836,7 +29836,7 @@ didiagnosis
 dimensi
 mencelupkan
 meresahkan
-
+=
 
 efektivitas
 tersingkir
@@ -30672,7 +30672,7 @@ lompatan
 menemukan lokasi
 kunci pintu
 
-
+massa
 pemodelan
 motif
 lingkungan sekitar
@@ -30910,7 +30910,7 @@ julukan
 pengamat
 lepas pantai
 opsional
-
+=
 diparkir
 tempel
 pelopor
@@ -31348,7 +31348,7 @@ penjemputan
 
 
 bergengsi
-
+perintah
 
 
 estafet
@@ -32169,7 +32169,7 @@ terpenuhi
 
 
 nyali
-
+rambut
 
 suami-suami
 ideologis
@@ -35308,7 +35308,7 @@ peran orang tua
 abadi tahunan
 kegigihan
 dermaga kayu
-
+tolong
 ongkos kirim
 puja-puji
 prasekolah
@@ -35675,7 +35675,7 @@ torium
 mitril
 pelindung pergelangan
 enchant-enchant
-
+=
 leveling
 para penyihir
 statistik
@@ -35692,14 +35692,14 @@ murni
 tentara salib
 Penjara
 arkanit
-
+=
 murloc-murloc
 membobol kunci
 kalian semua
 kayaknya
 prasyarat
 syarat
-
+=
 pelukan
 peluk-pelukan
 dipeluk
@@ -35715,7 +35715,7 @@ main solo
 nyepam
 penyihir gelap
 pemain sosial
-
+=
 Sel
 Kam
 neraka
@@ -35752,10 +35752,10 @@ pawai
 tak terelakkan
 nugget
 badaiangin
-
+=
 anak-anak
 anak-anak
-
+=
 orang California
 kecil
 senjata
@@ -35766,19 +35766,141 @@ soalnya
 tunik
 original
 para ayah
-
+=
 Republik
 eek
 kalung
 darah
 dtk
-
+=
 mob
 buka kunci
 gelandangan
-
+=
 juru lelang
 membuka
-
-
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+terjadi
+ingat
+tidak pantas
+=
+murloc-murloc
+untuk
+ahli hukum
+mencari
+kecuali jika
+menguliti
+rotasi
+wahyu
+paket
+warisan
+poin
+penghargaan
+pemulihan
+cowok-cowok
+sialan
+dagang
+berhenti main
+wkwk
+∅
+banyak
+pasti
+pasti
+aneh
+terima
+terpisah
+sampai
+mereka
+karena
+karena
+karena
+teman
+yang mana
+apa
+tahu
+besok
+besok
+tidak ada siapa
+pergi
+sungguh
+mungkin
+hanya
+dengan
+dengan
+tolong
+pemesona
+pemesona
 ]==])

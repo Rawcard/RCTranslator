@@ -461,7 +461,7 @@ thêm đến participating percentage
 addicted đến này trò chơi
 bổ sung
 addle nhân hình
-
+=
 addon từ
 tiện ích bổ sung
 địa chỉ
@@ -1368,7 +1368,7 @@ anuniaq's lưới
 anveena năng lượng rút cạn
 anveena's nhà tù
 đe nhấp dummy
-
+lo âu
 lo lắng bồn chồn
 anxious lao tới
 bất kỳ
@@ -2705,7 +2705,7 @@ aysa đã sập tàu người bảo vệ hào quang
 aysa người bảo vệ hào quang
 aysa gió chamber người bảo vệ hào quang
 ây
-
+=
 azeroth cháy
 azil hình ảnh
 azjentus bm nói 000
@@ -3210,7 +3210,7 @@ battlescar thống trị
 battleworn quật lưỡi kiếm
 
 battok biến đổi
-
+vì
 là
 là back trong
 là cẩn thận
@@ -6479,7 +6479,7 @@ không thể dừng cười
 không thể loại nhanh
 không thể làm việc
 có thể2
-
+=
 hủy 85149
 hủy kích hoạt
 hủy agatha
@@ -10249,7 +10249,7 @@ cub's cravings hoàn thành
 cube tia
 cube nổ
 cube mặt đất trạng thái
-
+kẻ bị cắm sừng
 cudgel của saronite công lý
 tín hiệu anduin interrogation
 tín hiệu dragonmaw minions đến despawn
@@ -10831,7 +10831,7 @@ darmuk giết tín dụng nhịp
 darmuk giết tín dụng đến bậc thầy
 
 
-
+=
 darnassus của người khao khát cờ đuôi nheo
 darnassus cờ
 darnassus nhà vô địch
@@ -11177,7 +11177,7 @@ debilitating nọc độc
 sự suy nhược
 debit thẻ
 mảnh vụn
-
+=
 debuff tất cả resist
 
 
@@ -12704,7 +12704,7 @@ dowse vĩnh cửu ngọn lửa
 
 
 dozing hào quang trì hoãn
-
+=
 dps pháp sư chí mạng sát thương bonus
 
 
@@ -15233,7 +15233,7 @@ hành quyết range
 hành quyết sedai
 hành quyết plan
 
-
+hành quyết
 
 
 
@@ -18574,7 +18574,7 @@ gazban nước hình dạng
 ánh nhìn của banshee
 ánh nhìn của betrayer
 ánh nhìn của đen hoàng tử
-
+=
 gdkp chạy
 
 trang bị
@@ -19857,7 +19857,7 @@ hội website
 hội2
 
 Đồng đội guild
-
+các hội
 Cảm giác tội lỗi
 có tội
 súng
@@ -20896,7 +20896,7 @@ interesting thứ
 
 
 internally la hét
-
+=
 internet là back
 internet đã đi xuống
 
@@ -21119,7 +21119,7 @@ chìa khóa
 chìa khóa cấp độ
 chìa khóa điểm
 
-
+bàn phím
 
 đá
 đá chất nổ
@@ -22662,7 +22662,7 @@ hoảng loạn tấn công
 quần
 giấy
 tê liệt
-
+cận xã hội
 Xin lỗi, sao cơ
 
 công viên
@@ -23102,7 +23102,7 @@ Cố vượt qua
 puts đồ vật trong context
 puts đồ vật trong góc nhìn
 
-
+=
 pvp chơi game
 pvp sức mạnh
 
@@ -23427,7 +23427,7 @@ giàu
 
 
 
-
+cưỡi
 Có gian lận
 phải
 phải phía sau bạn
@@ -24815,7 +24815,7 @@ that'll làm
 thats một clip
 thats tất cả bosses
 thats going trong của tôi compilation
-
+∅
 một
 area là secure
 như
@@ -25322,7 +25322,7 @@ hai lần
 Nhanh gấp đôi
 
 
-
+=
 
 twist và quay
 
@@ -25351,7 +25351,7 @@ u-quay
 
 
 
-
+=
 
 
 
@@ -25538,7 +25538,7 @@ Lựa chọn khả thi
 
 chiến thắng
 chiến thắng lao tới
-
+=
 video trò chơi
 
 làng
@@ -26412,7 +26412,7 @@ muốn
 chả biết
 hơi hơi
 kiểu như
-
+vì
 nữa
 mỗicơ thể
 
@@ -26812,7 +26812,7 @@ vị
 quyết định
 đã vào
 hoàn toàn luôn
-
+tôi sẽ
 ban đầu
 liên kết
 quan trọng chứ
@@ -26976,7 +26976,7 @@ hoàn hảo
 giới thiệu
 được nhắc đến
 tìm kiếm
-
+=
 không thể
 buồn bực
 cánh
@@ -28366,7 +28366,7 @@ hội nghị thượng đỉnh
 cổ họng
 cảm động
 chuyến thăm
-
+các chiến binh
 kế toán
 người ngoài hành tinh
 quái thú
@@ -29170,7 +29170,7 @@ thuận tiện
 cây trồng
 người cao tuổi
 
-
+tốt nhất
 
 
 
@@ -30909,7 +30909,7 @@ sự cần thiết
 biệt danh
 người quan sát
 ngoài khơi
-
+tùy chọn
 bố
 đã đỗ
 dán
@@ -31348,7 +31348,7 @@ miếng vá
 
 
 danh giá
-
+lời nhắc
 
 bán kính
 chạy tiếp sức
@@ -31701,7 +31701,7 @@ khớp
 ki-lô-mét
 
 ren
-
+kẻ thua cuộc
 
 thiếu nữ
 diễu hành
@@ -35672,7 +35672,7 @@ bắt bẻ
 bản thiết kế
 thuốc tiên
 thori
-
+=
 giáp tay
 phù phép các loại
 lên cấp
@@ -35691,15 +35691,15 @@ chủ nghĩa tinh hoa
 nguyên sơ
 thập tự quân
 Nhà tù
-
-
+=
+=
 các murloc
 bẻ khóa
 mấy bạn
 chắc là vậy
 điều kiện tiên quyết
 yêu cầu
-
+=
 ôm ấp
 những cái ôm
 được ôm
@@ -35755,7 +35755,7 @@ bãogió
 máu
 cho trẻ em
 của trẻ em
-
+=
 người California
 nhỏ
 vũ khí
@@ -35781,4 +35781,126 @@ người đấu giá
 mở khóa
 hậu môn
 ồ ồ
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+đã xảy ra
+nhớ
+không phù hợp
+=
+các murloc
+cho
+luật gia
+tìm kiếm
+trừ khi
+lột da
+xoay vòng
+sự mặc khải
+gói hàng
+di sản
+điểm
+giải thưởng
+phục hồi
+các chàng trai
+đéo
+giao dịch
+bỏ cuộc
+haha
+∅
+nhiều
+chắc chắn luôn
+chắc chắn luôn
+kỳ lạ
+nhận
+riêng biệt
+cho đến khi
+của họ
+vì
+vì
+vì
+bạn bè
+cái nào
+gì
+biết
+ngày mai
+ngày mai
+không ai
+đang đi
+thật sự
+có lẽ
+chỉ
+với
+với
+xin
+nhà phù phép
+nhà phù phép
 ]==])

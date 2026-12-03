@@ -656,7 +656,7 @@ Zánganos campestres
 Protectores campestres
 Aura de protectores campestres
 Script de protectores campestres
-
+=
 Ah-ah
 
 
@@ -1402,7 +1402,7 @@ ovunque
 ADM
 Área de efecto especial
 ADM speciale - vegard
-
+=
 aoe limite
 danno ad area
 cura ad area
@@ -3084,7 +3084,7 @@ Actitud de barrera
 Barrrage Of fuoco
 Regateo
 Defunción de Bartholomew
-
+=
 Base Camp marchio
 Base furtività
 Visual de base
@@ -3210,7 +3210,7 @@ Dominio de Marca de Guerra
 Battleworn Thrash lama
 Batalla a través del tiempo
 Battok trasforma
-
+perché
 essere
 essere indietro in
 fais attention
@@ -6479,7 +6479,7 @@ non posso ferma ridendo
 non posso tipo veloce
 non posso lavoro
 potere2
-
+=
 Annuler 85149
 Cancelar activación
 Cancelar Agatha
@@ -10831,7 +10831,7 @@ darmuk uccidere credito pulse
 darmuk uccidere credito a Maestro
 Vigilancia de Darmuk
 Sable de la noche darnassiano
-
+=
 Grímpola de Aspirante de Darnassus
 Estandarte de Darnassus
 Darnassus campione
@@ -12193,7 +12193,7 @@ Disconnessione
 disconnesso
 disconnesso di nuovo
 disconnected da servidor
-
+=
 Discordant ondata Visual
 
 Scoprire
@@ -18495,7 +18495,7 @@ Autógrafo de Garrosh
 Zeppelin ardiente de Garrosh
 garrota
 Garrote - Silencio
-
+=
 Vejiga de gas
 Bomba de gas
 gas Bomba enabler
@@ -18567,14 +18567,14 @@ Guanteletes de devoción desatada
 donné
 gavis grigioscudo credito
 Romperrunas de Gavrock
-
+=
 Forma acuática de Gazban
 Mirada
 Mirada de Occu'thar
 Mirada del alma en pena
 Mirada del traidor
 Mirada del Príncipe Negro
-
+=
 gdkp correre
 
 equipaggiamento
@@ -19613,7 +19613,7 @@ gob squadra Maestro heartbeat
 gob squadra maestro evoca
 gob squadra recluta
 gob squadra incantesimo override
-
+=
 goblin tout-in-1-der cintura shocker
 goblin palloncino cavalca
 Barbecue dei Goblin
@@ -20198,7 +20198,7 @@ colpire2
 colpisce chiudi a casa
 colpisce diverso
 
-
+=
 hockey
 zoccola
 
@@ -20738,7 +20738,7 @@ vene di ghiaccio
 
 Preferirei di no
 non me ne frega
-
+=
 identify el problema
 
 idiota
@@ -20789,7 +20789,7 @@ improving mio Competenze
 Improvvisare
 improvvisa a piano
 Improvvisare adapt au-dessusvenire
-
+=
 Tra poco
 in a diverso lega
 in un Spedizione
@@ -20896,7 +20896,7 @@ interessante cosa
 Interfaccia
 
 internamente urlando
-
+=
 internet è indietro
 internet andò giù
 Interruzione
@@ -21400,7 +21400,7 @@ limite
 
 linea
 linea di vista
-
+=
 link esso
 link esso in chat
 
@@ -22393,7 +22393,7 @@ offline per a mentre
 spesso
 spesso2
 og giocatore
-
+=
 Ma dai
 Oddio
 oh uomo
@@ -22662,7 +22662,7 @@ panico attacco
 Pantaloni
 carta
 paralisi
-
+parasociale
 Prego
 Parigi
 parco
@@ -22676,7 +22676,7 @@ parse caccia
 parte
 parte e pacco
 parte tempo
-
+=
 gruppo
 Chat di gruppo
 passo
@@ -23545,7 +23545,7 @@ corre
 rottura
 vento di giada impetuoso
 correndo a massimo livello
-
+=
 Russo
 arrugginito oggi
 s livello
@@ -24815,7 +24815,7 @@ that's meraviglioso
 è a clip
 è tutto il boss
 è andando in mio raccolta
-el
+il
 il a
 el area è secure
 il come
@@ -25322,7 +25322,7 @@ due volte
 Il doppio più veloce
 
 
-
+=
 
 torsione e turno
 
@@ -26050,7 +26050,7 @@ vincente
 gana
 inverno
 Conquista Invernale
-
+=
 disfatta
 wipe esso
 límpialo
@@ -26150,7 +26150,7 @@ vorrei tu come
 vorrei tu mente
 non vorrebbe
 
-
+=
 Gettone WoW
 ben giocato
 Incartare un regalo
@@ -26378,7 +26378,7 @@ meditazione zen
 sfera zen
 Zerg
 Zerg lui
-
+=
 zero fucks donné
 Zero percento
 
@@ -26405,14 +26405,14 @@ sì sì
 chiamata
 rosa
 
-
+=
 sto per
 voglio
 dammi
 boh
 tipo
 più o meno
-
+perché
 più ormai
 cadacorpo
 
@@ -26441,7 +26441,7 @@ uomini
 lavoro
 servizio
 usando
-
+=
 corso
 meno
 significa
@@ -26488,13 +26488,13 @@ personale
 sicurezza
 coppia
 succedere
-
+=
 privato
 problemi
 diritti
 senso
 vista
-
+=
 immagino
 interesse
 più a lungo
@@ -26531,7 +26531,7 @@ straniero
 razza
 sembrare
 semplicemente
-
+=
 iniziato
 figura
 quelli
@@ -26559,7 +26559,7 @@ crescita
 incluso
 risposta
 specifico
-
+=
 limitato
 richiesto
 speso
@@ -26587,7 +26587,7 @@ numeri
 significativo
 preferito
 livelli
-
+=
 foto
 pubblicato
 sicurezza
@@ -26633,7 +26633,7 @@ mi chiedo
 confrontato
 sforzo
 finito
-
+=
 immaginare
 impatto
 mancanza
@@ -26679,7 +26679,7 @@ commenti
 significato
 missione
 attività
-
+=
 afferma
 condizione
 calore
@@ -26807,12 +26807,12 @@ menzionare
 ordini
 lati
 passi
-
+=
 gusto
 decisioni
 entrato
 interamente
-
+farò
 iniziale
 link
 conta
@@ -26893,7 +26893,7 @@ interessi
 interno
 lettere
 ascoltando
-
+=
 branco
 registrato
 relativamente
@@ -27332,8 +27332,8 @@ università
 internazionale
 sviluppo
 servizi
-
-
+=
+=
 politico
 istruzione
 università
@@ -27377,13 +27377,13 @@ secolo
 rete
 fornito
 vendite
-
+=
 associazione
 capitale
 comitato
 conferenza
 popolazione
-
+=
 stazione
 trattamento
 occidentale
@@ -27432,7 +27432,7 @@ sala
 massa
 ufficiali
 operazioni
-
+=
 prodotto
 candidatura
 intervista
@@ -27470,7 +27470,7 @@ televisione
 dollari
 orientale
 funzione
-
+=
 materiali
 standard
 concetto
@@ -27478,8 +27478,8 @@ droghe
 alloggi
 rivista
 lavoro
-
-
+=
+=
 veicolo
 cellule
 criminale
@@ -27496,9 +27496,9 @@ religione
 siti
 dichiarato
 insegnanti
-
+=
 baia
-
+=
 cifre
 moduli
 emesso
@@ -27525,7 +27525,7 @@ piante
 politiche
 proposto
 acquisto
-
+=
 arti
 appuntamenti
 garantire
@@ -27559,7 +27559,7 @@ affari
 appello
 artisti
 dispositivo
-
+=
 sovvenzione
 cresciuto
 giurista
@@ -27576,8 +27576,8 @@ strutture
 liberale
 settore
 strade
-
-
+=
+=
 finanza
 immobili
 tasse
@@ -27660,7 +27660,7 @@ occupazione
 esclusivo
 manifattura
 personale
-
+=
 rivoluzione
 carbonio
 dichiarò
@@ -27696,7 +27696,7 @@ vapore
 sofferto
 teatro
 adottato
-
+=
 clinico
 club
 difesa
@@ -27704,7 +27704,7 @@ intitolato
 andiamo
 prestiti
 plastica
-
+=
 invecchiato
 convenzione
 documento
@@ -27823,7 +27823,7 @@ elettricità
 episodi
 agricoltori
 terreni
-
+utile
 orrore
 etichetta
 
@@ -28020,7 +28020,7 @@ sagomato
 
 stili
 materie
-
+fa schifo
 adatto
 valido
 agricoltura
@@ -28771,7 +28771,7 @@ toccante
 transazioni
 colpo di scena
 disoccupazione
-
+unità
 spettatori
 
 svegliato
@@ -29170,7 +29170,7 @@ criminali
 
 anziani
 
-
+migliore
 sovvenzioni
 
 informare
@@ -29756,7 +29756,7 @@ completando
 consulenza
 raffreddamento
 angoli
-
+=
 
 dimostrazione
 rilevato
@@ -29836,7 +29836,7 @@ diagnosticato
 dimensioni
 immergere
 inquietante
-
+=
 vestiti
 efficacia
 
@@ -30178,7 +30178,7 @@ vitamina
 
 frusta
 lupi
-
+polso
 maltrattato
 acuto
 ammiraglio
@@ -31348,7 +31348,7 @@ toppe
 ritratti
 versando
 prestigioso
-
+richiesta
 
 
 staffetta
@@ -31638,7 +31638,7 @@ utilizzato
 
 vittorie
 
-
+=
 accidentale
 contabilizzato
 
@@ -32363,7 +32363,7 @@ bollente
 prendendo in prestito
 barbone
 macellaio
-
+più economico
 comunisti
 confronta
 concepimento
@@ -32862,7 +32862,7 @@ colesterolo
 
 
 
-
+preferibilmente
 
 
 
@@ -32980,7 +32980,7 @@ attenzione
 
 
 
-
+sbirciare
 
 
 
@@ -35308,7 +35308,7 @@ cavalcature
 
 
 
-
+per favore
 
 
 
@@ -35672,7 +35672,7 @@ cavillare
 schema
 elisir
 torio
-
+=
 bracciale
 incantamenti
 livellare
@@ -35691,8 +35691,8 @@ elitarismo
 immacolato
 crociato
 Segrete
-
-
+=
+=
 murloc vari
 scasso
 voi tutti
@@ -35715,7 +35715,7 @@ in solo
 spammato
 stregoni
 giocatori sociali
-
+=
 mar
 gio
 infernale
@@ -35755,7 +35755,7 @@ tempestavento
 PV
 per bambini
 per bambini
-
+=
 californiani
 piccolo
 arma
@@ -35766,19 +35766,141 @@ perché
 tunica
 originale
 papà
-
+=
 repubblicani
 cacca
 collane
 sangui
-
-
+=
+=
 mob
 scassinare
 del barbone
-
+=
 banditore
 scassinare
 anale
 ooh
+Segrete
+Stoffa lunare
+Tessuto magico
+Stoffa runica
+Stoffa vile
+=
+=
+=
+Scorpide
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Roccianera
+Zannascura
+Rovotorto
+Pinargento
+Crestarossa
+Savane
+Terre Infette
+Cantoguerra
+Dentiera
+Verargento
+=
+Lamaspina
+Abissi Neri
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+successo
+ricordare
+inappropriato
+=
+murloc vari
+per
+giurista
+Ricerca
+à moins que
+Scuoiatura
+rotazione
+rivelazione
+pacco
+eredità
+punti
+premi
+recupero
+chicos
+fottuto
+commercio
+mollare
+lol
+il
+molto
+Assolutamente
+Assolutamente
+strano
+ricevere
+separato
+fino a
+su
+perché
+perché
+perché
+amico
+cuál
+cosa
+sapere
+domani
+domani
+nessuno
+andando
+davvero
+probabilmente
+appena
+con
+con
+per favore
+incantatore
+incantatore
 ]==])

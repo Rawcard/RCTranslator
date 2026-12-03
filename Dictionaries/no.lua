@@ -656,7 +656,7 @@ agro drones
 agro beskyttere
 agro beskyttere aura
 agro beskyttere script
-
+=
 
 
 
@@ -1402,7 +1402,7 @@ hvor som helst
 
 aod spesiell
 aod spesiell - vegard
-
+=
 aoe grense
 aoe skade
 aoe helbred
@@ -2705,7 +2705,7 @@ aysa krasjet skip vokter aura
 aysa vokter aura
 aysa vind chamber vokter aura
 
-
+=
 azeroth brennende
 azil visuell
 azjentus bm si 000
@@ -3210,7 +3210,7 @@ battlescar dominans
 battleworn pryl blad
 battling gjennom tid
 battok forvandle
-
+fordi
 være
 være tilbake i
 være forsiktig
@@ -6479,7 +6479,7 @@ kan ikke stopp ler
 kan ikke type rask
 kan ikke arbeid
 kan2
-
+=
 avbryt 85149
 avbryt aktivering
 avbryt agatha
@@ -10249,7 +10249,7 @@ cub's cravings fullføring
 cube stråle
 cube eksploder
 cube bakke tilstand
-
+=
 cudgel av saronite rettferdighet
 signal anduin interrogation
 signal dragonmaw minions til forsvinn
@@ -10831,7 +10831,7 @@ darmuk drep kreditt puls
 darmuk drep kreditt til mester
 darmuk's årvåkenhet
 
-
+=
 darnassus aspirantens vimpel
 darnassus banner
 darnassus mester
@@ -12193,7 +12193,7 @@ Kobler fra
 frakoblet
 disconnected igjen
 disconnected fra server
-
+=
 discordant bølge visuell
 rabatt
 Oppdage
@@ -12704,7 +12704,7 @@ dowse evig flamme
 
 døsing
 dozing aura forsinkelse
-
+=
 dps trollmann crit skade bonus
 dps sjekk
 dps raskere
@@ -18574,7 +18574,7 @@ blikk av occu'thar
 blikk av banshee
 blikk av betrayer
 blikk av svart prins
-
+=
 gdkp løp
 
 utstyr
@@ -19613,7 +19613,7 @@ gob tropp mester hjerteslag
 gob tropp mester tilkall
 gob tropp rekrutt
 gob tropp trolldom overstyr
-
+=
 goblin alle-i-1-der belte shocker
 goblin ballong ri
 goblin grill
@@ -19877,7 +19877,7 @@ hadde en følelse
 hadde en bra drøm
 hadde en mareritt
 hadde ikke
-
+=
 
 
 hagl
@@ -20198,7 +20198,7 @@ treff2
 hits lukk til hjem
 hits ulik
 
-
+=
 hockey
 
 
@@ -22662,7 +22662,7 @@ panikk angrep
 bukser
 papir
 lammelse
-
+parasosial
 Unnskyld
 paris
 park
@@ -23102,7 +23102,7 @@ legger
 puts ting i context
 puts ting i perspektiv
 
-
+=
 pvp spilling
 pvp kraft
 
@@ -23310,7 +23310,7 @@ slipp
 slipp og løp
 slipp og løp tilbake
 releasing ånd
-
+=
 Pålitelig
 
 logge inn igjen
@@ -23386,7 +23386,7 @@ ansvarlig
 hvile
 starte på nytt
 
-
+=
 
 resto druide
 resto sjaman
@@ -23569,7 +23569,7 @@ sa
 
 lønn
 salg
-
+=
 salt
 salt spiller
 salt skrubb
@@ -24197,7 +24197,7 @@ Spoilervarsel
 snakket med
 Sponset
 
-
+=
 sport
 sport lag
 flekk på
@@ -24263,7 +24263,7 @@ stat
 stat prioritet
 stat weights
 statistically bedre
-
+=
 stanna
 bli tilbake
 bli rolig
@@ -24815,7 +24815,7 @@ det er feil
 thats en clip
 thats alle bosses
 thats går i min compilation
-
+∅
 en
 område er secure
 som
@@ -25322,7 +25322,7 @@ to ganger
 Dobbelt så raskt
 tvilling consorts
 tvilling peaks
-
+=
 tvillingkonge
 twist og snu
 
@@ -26150,7 +26150,7 @@ ville du lik
 ville du sinn
 ville ikke ha
 sår
-
+=
 wow symbol
 bra spilt
 Pakke inn en gave
@@ -26403,16 +26403,16 @@ herr
 næh
 jepp
 kaller
+=
 
-
-
+=
 skal
 vil
 gi meg
 vet ikke
 litt
 liksom
-
+fordi
 lenger
 hverkropp
 
@@ -26441,7 +26441,7 @@ menn
 jobb
 tjeneste
 bruker
-
+=
 kurs
 minst
 betyr
@@ -26482,7 +26482,7 @@ dato
 side
 inkludere
 foreldre
-
+=
 skjedde
 personlig
 sikkerhet
@@ -26494,7 +26494,7 @@ problemer
 rettigheter
 mening
 utsikt
-
+=
 tipper
 interesse
 lenger
@@ -26508,7 +26508,7 @@ forhold
 kilde
 verdi
 offisiell
-
+=
 modell
 bilde
 grupper
@@ -26531,7 +26531,7 @@ utenlandsk
 rase
 virke
 rett og slett
-
+=
 begynte
 figur
 de
@@ -26545,7 +26545,7 @@ fulgte
 profesjonell
 sluppet
 risiko
-
+=
 kort
 saker
 notat
@@ -26554,16 +26554,16 @@ nylig
 rett
 besøke
 tillatt
-
+=
 vekst
 inkludert
 svar
 spesifikk
-
+=
 begrenset
 påkrevd
 brukte
-
+=
 ser på
 tillegg
 forskjell
@@ -26575,9 +26575,9 @@ individuell
 ledende
 mil
 spesiell
-
+=
 seksjon
-
+=
 overalt
 turné
 utover
@@ -26633,7 +26633,7 @@ lurer på
 sammenlignet
 innsats
 sluttet
-
+=
 forestille
 påvirkning
 mangel
@@ -26679,7 +26679,7 @@ kommentarer
 betydning
 oppdrag
 aktivitet
-
+=
 hevder
 tilstand
 varme
@@ -26711,7 +26711,7 @@ sanger
 dukket opp
 blir
 dekket
-
+=
 nevnte
 for det meste
 eier
@@ -26731,7 +26731,7 @@ returnerte
 sete
 virket
 forståelse
-
+=
 autoritet
 blir
 minne
@@ -26807,12 +26807,12 @@ nevne
 ordrer
 sider
 trinn
-
+=
 smak
 beslutninger
 gikk inn
 helt og holdent
-
+jeg skal
 innledende
 lenker
 betyr noe
@@ -26851,7 +26851,7 @@ brødre
 lage
 vokste
 oppført
-
+=
 opprinnelig
 planlagt
 sett
@@ -26976,7 +26976,7 @@ perfekt
 anbefale
 henvist
 søke
-
+=
 ute av stand
 opprørt
 vinge
@@ -26987,11 +26987,11 @@ underholdning
 felt
 varer
 henge
-
+=
 hovedsakelig
 maksimum
 tilbyr
-
+=
 returer
 rad
 aksjer
@@ -27032,7 +27032,7 @@ anmeldelser
 scener
 søkende
 setning
-
+=
 trent
 haug
 favoritt
@@ -27040,7 +27040,7 @@ rot
 normalt
 skjedde det
 forelder
-
+=
 glede
 skift
 lagring
@@ -27143,7 +27143,7 @@ tiåret
 forskjeller
 eksperter
 uttrykte
-
+=
 umiddelbar
 introduksjon
 gjenkjenne
@@ -27174,8 +27174,8 @@ mistenkt
 sverge
 teknikker
 slips
-
-
+=
+=
 godkjenning
 forsøk
 mestere
@@ -27337,9 +27337,9 @@ ikke
 politisk
 utdanning
 høyskole
-
+=
 avdeling
-
+=
 militær
 fylke
 industri
@@ -27364,26 +27364,26 @@ teknologi
 nettside
 råd
 finansiell
-
+=
 karriere
 publisert
 systemer
 skoler
 distrikt
-
+=
 produkter
 kultur
 århundre
 nettverk
 levert
 salg
-
+=
 forening
 hovedstad
 komité
 konferanse
 befolkning
-
+=
 stasjon
 behandling
 vestlig
@@ -27428,11 +27428,11 @@ celle
 kyst
 narkotika
 leder
-
+=
 masse
 offiserer
 operasjoner
-
+=
 produsert
 søknad
 intervju
@@ -27448,8 +27448,8 @@ motor
 kilder
 sørlig
 merke
-
-
+=
+=
 gods
 mote
 fond
@@ -27492,7 +27492,7 @@ ungdom
 midler
 magasin
 modeller
-
+=
 nettsteder
 oppgitt
 lærere
@@ -27511,7 +27511,7 @@ elektrisk
 hus
 innført
 leverer
-
+=
 undervisning
 vinduer
 artikler
@@ -27527,7 +27527,7 @@ foreslått
 kjøp
 vise
 kunst
-
+=
 sikre
 miljømessig
 intelligens
@@ -27554,7 +27554,7 @@ dannet
 tjenestemenn
 utført
 relasjoner
-
+=
 anliggender
 anke
 kunstnere
@@ -27573,10 +27573,10 @@ misbruk
 bedrifter
 valg
 fasiliteter
-
+=
 sektor
 gater
-
+=
 under
 finans
 eiendommer
@@ -27615,7 +27615,7 @@ alkohol
 forsamling
 konservativ
 markeder
-
+=
 muligheter
 papirer
 
@@ -27633,7 +27633,7 @@ bevæpnet
 omstendigheter
 kommunikasjoner
 bekymringer
-
+=
 kjønn
 landlig
 gjennomførte
@@ -27670,7 +27670,7 @@ elektronisk
 fabrikk
 interiør
 lovgivning
-
+=
 personlighet
 detaljhandel
 skip
@@ -27681,11 +27681,11 @@ kabel
 politikere
 verdensomspennende
 marin
-
+=
 pund
-
+=
 sol
-
+=
 ekstern
 lisens
 presidentiell
@@ -27696,7 +27696,7 @@ damp
 led
 teater
 adoptert
-
+=
 klinisk
 klubber
 forsvar
@@ -27704,7 +27704,7 @@ berettiget
 la oss
 lån
 plast
-
+=
 i alderen
 konvensjon
 dokument
@@ -28020,7 +28020,7 @@ formet
 spinn
 stiler
 fag
-
+suger
 egnet
 gyldig
 landbruk
@@ -28771,7 +28771,7 @@ rørende
 transaksjoner
 vri
 arbeidsledighet
-
+enhet
 seere
 vinder
 våknet
@@ -28839,7 +28839,7 @@ sjeler
 stjal
 transaksjon
 forvandling
-
+=
 velstående
 i tillegg
 blåser
@@ -30202,7 +30202,7 @@ offentliggjøring
 avhending
 særegen
 dokumentert
-
+donasjon
 slept
 
 
@@ -30357,7 +30357,7 @@ doktrine
 spillejobb
 
 
-
+=
 
 intakt
 inntak
@@ -32169,7 +32169,7 @@ oppfylt
 fundamentalt
 grabbende
 innvoller
-
+hår
 overrekkende
 ektemenn
 ideologisk
@@ -33904,7 +33904,7 @@ eliten
 
 
 
-
+=
 
 
 
@@ -35308,7 +35308,7 @@ ridedyr
 
 
 
-
+vær så snill
 
 
 
@@ -35624,7 +35624,7 @@ nivå
 invitasjon
 yrker
 yrke
-
+=
 likevel
 selvfølgelig
 gratulerer
@@ -35654,7 +35654,7 @@ nedkjøling
 stjålet loot
 underby
 dyr
-
+=
 
 gruppedannelse
 byttet lag
@@ -35671,14 +35671,14 @@ uformelle spillere
 pirke
 skjema
 eliksirer
-
-
+=
+=
 armbeskytter
 fortryllelser
 levle
 levle
 magikere
-
+=
 utholdenhet
 smidighet
 styrke
@@ -35692,8 +35692,8 @@ uberørt
 korsfarer
 Fengselet
 arkanitt
-
-
+=
+=
 dirke lås
 dere alle
 sikkert
@@ -35715,7 +35715,7 @@ soloer
 spammet
 heksemestere
 sosiale spillere
-
+=
 tirs
 tors
 helvetes
@@ -35730,10 +35730,10 @@ helere
 fjerne magi
 la meg
 karakter
-
+=
 nok sagt
 Kristus
-
+=
 fis
 vedta
 latterliggjøring
@@ -35741,7 +35741,7 @@ vevstol
 kones
 tigger
 fortryllere
-
+=
 jeg skal
 kom igjen
 eller beste bud
@@ -35752,10 +35752,10 @@ marsj
 ubønnhørlig
 nuggets
 stormwind
-
+=
 barne-
 barns
-
+=
 californiere
 lille
 våpen
@@ -35766,19 +35766,141 @@ fordi
 tunika
 original
 fedre
-
+=
 republikanere
 bæsje
 halskjeder
 blod
 sek
-
-
+=
+=
 dirke opp
 landstrykerens
-
+=
 auksjonarius
 dirke
-
+=
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+skjedde
+komma ihåg
+upassende
+=
+=
+for
+jurist
+ser
+med mindre
+flåning
+rotasjon
+åpenbaring
+pakke
+arv
+poeng
+priser
+gjenoppretting
+gutter
+jævla
+handla
+slutte
+haha
+∅
+mye
+definitivt
+definitivt
+rar
+ta emot
+separat
+til
+deras
+fordi
+fordi
+fordi
+venn
+vilken
+hva
+vite
+i morgen
+i morgen
+ingen
+går
+virkelig
+sannsynligvis
+bare
+med
+med
+vær så snill
+fortryller
+fortryller
 ]==])

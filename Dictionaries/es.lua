@@ -656,7 +656,7 @@ Zánganos campestres
 Protectores campestres
 Aura de protectores campestres
 Script de protectores campestres
-
+=
 Ajá
 
 
@@ -1402,7 +1402,7 @@ donde sea
 ADM
 Área de efecto especial
 ADM Especial - vegard
-
+=
 aoe límite
 daño en área
 curación en área
@@ -2705,7 +2705,7 @@ Aysa colgado barco guardián aura
 Aysa guardián aura
 Aysa viento cámara guardián aura
 
-
+=
 Azeroth en llamas
 Visual de Azil
 azjentus bm decir 000
@@ -3210,7 +3210,7 @@ Dominio de Marca de Guerra
 Hoja de vapulear desgastada por la batalla
 Batalla a través del tiempo
 Transformación de Battok
-
+porque
 ser
 ser atrás en
 ten cuidado
@@ -10831,7 +10831,7 @@ darmuk matar crédito pulse
 darmuk matar crédito a Maestro
 Vigilancia de Darmuk
 Sable de la noche darnassiano
-
+=
 Grímpola de Aspirante de Darnassus
 Estandarte de Darnassus
 Campeón de Darnassus
@@ -12193,7 +12193,7 @@ Desconexión
 desconectado
 me desconecté otra vez
 disconnected de servidor
-
+=
 Oleada discordante visual
 descuento
 Descubrir
@@ -18567,14 +18567,14 @@ Guanteletes de devoción desatada
 dio
 gavis greyshield crédito
 Romperrunas de Gavrock
-
+=
 Forma acuática de Gazban
 Mirada
 Mirada de Occu'thar
 Mirada del alma en pena
 Mirada del traidor
 Mirada del Príncipe Negro
-
+=
 gdkp correr
 
 equipo
@@ -19613,7 +19613,7 @@ gob escuadrón Maestro corazónvencer
 gob escuadrón maestro invocar
 gob escuadrón recluta
 gob escuadrón hechizo anular
-
+=
 goblin Todos-en-1-der belt shocker
 goblin globo montar
 Barbacoa goblin
@@ -20198,7 +20198,7 @@ alcanzó2
 golpea cerrar a casa
 golpea diferente
 
-
+=
 hockey
 golfa
 
@@ -22393,7 +22393,7 @@ desconectado para a mientras
 a menudo
 
 og jugador
-
+=
 Venga ya
 Ay madre
 oh hombre
@@ -22662,7 +22662,7 @@ pánico ataque
 
 papel
 
-
+=
 Perdón, cómo
 París
 parque
@@ -22903,7 +22903,7 @@ usar música
 usó
 popping en atraer
 
-
+=
 población es muerto
 población es alto
 población es bajo
@@ -23234,7 +23234,7 @@ Comprobación de estado
 Listo para salir
 listo a banda
 Listo cuando quieras
-
+=
 Cosas de la vida real
 real hablar
 realidad revisar
@@ -24467,7 +24467,7 @@ soleado
 qué pasa
 super fácil
 
-
+=
 Supermercado
 
 supply y demand
@@ -25322,7 +25322,7 @@ dos veces
 El doble de rápido
 
 gemelo picos
-
+=
 
 giro y turno
 
@@ -26405,14 +26405,14 @@ sip
 llamada
 rosa
 
-
+=
 voy a
 quiero
 dame
 ni idea
 como que
 más o menos
-
+porque
 ya no
 cadacuerpo
 
@@ -26482,7 +26482,7 @@ fecha
 sitio
 incluir
 padres
-
+=
 pasó
 
 seguridad
@@ -26812,7 +26812,7 @@ sabor
 decisiones
 entró
 completamente
-
+voy a
 inicial
 enlaces
 importa
@@ -26976,7 +26976,7 @@ perfectamente
 recomendar
 referido
 buscar
-
+=
 incapaz
 molesto
 ala
@@ -27704,7 +27704,7 @@ titulado
 vamos
 préstamos
 plástico
-
+=
 envejecido
 convención
 documento
@@ -27797,7 +27797,7 @@ procedimiento
 empujando
 reemplazo
 jubilado
-
+=
 ahorros
 resuelto
 
@@ -27823,7 +27823,7 @@ electricidad
 episodios
 agricultores
 terrenos
-
+útil
 
 
 
@@ -28771,7 +28771,7 @@ conmovedor
 transacciones
 giro
 desempleo
-
+unidad
 espectadores
 vientos
 despertó
@@ -29170,7 +29170,7 @@ criminales
 cosecha
 ancianos
 eliminar
-
+mejor
 subvenciones
 incidentes
 informar
@@ -29836,7 +29836,7 @@ diésel
 dimensiones
 sumergir
 perturbador
-
+=
 vestidos
 
 
@@ -30017,7 +30017,7 @@ sobreviviendo
 de ese modo
 umbral
 neumáticos
-
+=
 tribus
 maletero
 incertidumbre
@@ -31348,7 +31348,7 @@ recogida
 retratos
 vertiendo
 prestigioso
-
+aviso
 
 radio
 relevo
@@ -32363,7 +32363,7 @@ hirviendo
 pidiendo prestado
 vagabundo
 carnicero
-
+más barato
 comunistas
 compara
 concepción
@@ -32593,7 +32593,7 @@ empleando
 emplea
 escapando
 etnia
-
+=
 sobresalir
 ejercitando
 en primer lugar
@@ -32862,7 +32862,7 @@ colesterol
 
 
 
-
+preferiblemente
 
 
 
@@ -32980,7 +32980,7 @@ cuidado
 
 
 
-
+echar un vistazo
 
 
 
@@ -35308,7 +35308,7 @@ monturas
 
 
 
-
+por favor
 
 
 
@@ -35718,7 +35718,7 @@ jugadores sociales
 MP
 mar
 jue
-
+=
 tonterías
 firme
 reconectado
@@ -35749,13 +35749,13 @@ transmutación
 dónde está
 el tiempo
 marcha
-
+=
 nuggets
 Ventormenta
 PV
 infantil
 de niños
-
+=
 californianos
 pequeño
 arma
@@ -35772,13 +35772,135 @@ caca
 collares
 sangres
 seg
-
+=
 bichos
 forzar cerraduras
 del vagabundo
-
+=
 subastador
 forzar
-
+=
 ooh
+Mazmorras
+Tela lunar
+Tejido de mago
+Paño rúnico
+Tela vil
+=
+Fauces de Madera
+Demosaurio
+Escórpido
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Roca Negra
+Colmillo Oscuro
+Tuercespina
+Argénteos
+Crestagrana
+Baldíos
+Tierras de la Peste
+Grito de Guerra
+Trinquete
+Veraplata
+=
+Rajacieno
+Brazanegra
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+pasó
+recordar
+inapropiado
+múrloc
+múrlocs
+para
+jurista
+Mirando
+a menos que
+Desuello
+rotación
+revelación
+paquete
+legado
+puntos
+premios
+recuperación
+chicos
+puto
+comercio
+renunciar
+jaja
+el
+mucho
+Definitivamente
+Definitivamente
+raro
+recibir
+separado
+hasta
+su
+porque
+porque
+porque
+amigo
+cuál
+qué
+saber
+mañana
+mañana
+nadie
+yendo
+realmente
+probablemente
+solo
+con
+con
+por favor
+encantador
+encantador
 ]==])

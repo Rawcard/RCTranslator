@@ -656,7 +656,7 @@ Agro de Zangões
 Protetores de Agro
 Aura dos Protetores de Agro
 Script de Protetores de Agro
-
+=
 Ah-ha
 
 
@@ -1402,7 +1402,7 @@ qualquer lugar
 ADM
 FdA Especial
 FdA Especial - Vegard
-
+=
 aoe limite
 aoe dano
 aoe cura
@@ -3210,7 +3210,7 @@ Dominância de Chaga de Guerra
 Lâmina Cruel Desgastada em Batalha
 Batalhando Pelo Tempo
 Transformação de Battok
-
+porque
 ser
 ser volta em
 tem cuidado
@@ -10831,7 +10831,7 @@ Pulso de Crédito pela Morte de Darmuk
 Pulso de Crédito pela Morte de Darmuk
 Vigilância de Darmuk
 Sabre-da-noite Darnassiano
-
+=
 Galhardete do Aspirante de Darnassus
 Estandarte de Darnassus
 Campeão de Darnassus
@@ -12193,7 +12193,7 @@ Desconectar
 desconectado
 caí de novo
 disconnected de servidor
-
+=
 Visual de Elemental Dissonante
 
 Descobrir
@@ -18567,14 +18567,14 @@ Guanteletes de devoción desatada
 deu
 gavis greyshield crédito
 Romperrunas de Gavrock
-
+=
 Forma acuática de Gazban
 Mirada
 Mirada de Occu'thar
 Mirada del alma en pena
 Mirada del traidor
 Mirada del Príncipe Negro
-
+=
 gdkp correr
 
 equipamento
@@ -19613,7 +19613,7 @@ gob esquadrão Mestre coraçãobater
 goblin esquadrão mestre invocar
 goblin esquadrão recrutar
 goblin esquadrão feitiço substituir
-
+=
 goblin Todas-em-1-der belt shocker
 goblin balão montaria
 Churrasco Goblin
@@ -20198,7 +20198,7 @@ bater2
 acerta perto para casa
 acerta diferente
 
-
+=
 hóquei
 piranha
 
@@ -22659,10 +22659,10 @@ paladino classe
 Pandária
 pânico
 pânico ataque
-
+calças
 papel
 
-
+parassocial
 Como disse
 
 parque
@@ -22903,7 +22903,7 @@ usar música
 usou
 popping em puxar
 
-
+=
 população é morto
 população é alto
 população é baixo
@@ -23234,7 +23234,7 @@ Verificação
 Pronto pra ir
 pronto para raide
 Pronto quando quiser
-
+=
 Coisas da vida real
 real falar
 realidade verificação
@@ -23442,7 +23442,7 @@ direita vez
 bien2
 
 anel
-
+=
 rip desligado
 rip el bandaid off
 
@@ -24467,7 +24467,7 @@ ensolarado
 e aí
 super fácil
 
-
+=
 Supermercado
 
 supply e demand
@@ -24815,7 +24815,7 @@ isso é errado
 isso a clipe
 isso todos o chefes
 isso indo em meu compilação
-el
+o
 a
 el área é secure
 as
@@ -25322,7 +25322,7 @@ duas vezes
 Duas vezes mais rápido
 
 gêmeo picos
-
+=
 
 torção e vez
 
@@ -26378,7 +26378,7 @@ zen meditação
 zen esfera
 Zerg
 Zerg ele
-
+=
 zero fucks dado
 Zero por cento
 
@@ -26405,14 +26405,14 @@ aham
 chamado
 rosa
 
-
+=
 vou
 quero
 me dá
 sei lá
 meio que
 mais ou menos
-
+porque
 mais agora
 cadacorpo
 
@@ -26482,13 +26482,13 @@ data
 
 incluir
 pais
-
+=
 aconteceu
 pessoal
 segurança
 casal
 acontecer
-
+=
 privado
 problemas
 direitos
@@ -26531,7 +26531,7 @@ estrangeiro
 raça
 parecer
 simplesmente
-
+=
 começou
 figura
 aqueles
@@ -26812,7 +26812,7 @@ sabor
 decisões
 entrou
 inteiramente
-
+vou
 inicial
 
 importa
@@ -26976,7 +26976,7 @@ perfeitamente
 recomendar
 referido
 buscar
-
+=
 incapaz
 chateado
 asa
@@ -27704,7 +27704,7 @@ intitulado
 bora
 empréstimos
 plástico
-
+=
 envelhecido
 convenção
 documento
@@ -27751,7 +27751,7 @@ adesão
 província
 
 
-
+=
 tribunais
 
 anca
@@ -27823,7 +27823,7 @@ eletricidade
 episódios
 agricultores
 terrenos
-
+útil
 
 
 trancado
@@ -28236,7 +28236,7 @@ uniforme
 de madeira
 anúncios
 aparente
-
+=
 ossos
 
 séculos
@@ -28771,7 +28771,7 @@ comovente
 transações
 reviravolta
 desemprego
-
+unidade
 espectadores
 ventos
 acordou
@@ -29170,7 +29170,7 @@ criminosos
 colheita
 idosos
 
-
+melhor
 subsídios
 incidentes
 informar
@@ -29836,7 +29836,7 @@ gasóleo
 dimensões
 mergulhar
 perturbador
-
+=
 vestidos
 eficácia
 eliminado
@@ -30017,7 +30017,7 @@ a sobreviver
 desse modo
 limiar
 pneus
-
+=
 tribos
 bagageira
 incerteza
@@ -30178,7 +30178,7 @@ vitamina
 trigo
 chicote
 lobos
-
+pulso
 abusado
 agudo
 almirante
@@ -31348,7 +31348,7 @@ recolha
 retratos
 derramando
 prestigiado
-
+aviso
 quantidades
 raio
 estafeta
@@ -32363,7 +32363,7 @@ fervendo
 pedindo emprestado
 vagabundo
 talhante
-
+mais barato
 comunistas
 compara
 conceção
@@ -32593,7 +32593,7 @@ empregando
 emprega
 escapando
 etnia
-
+=
 destacar-se
 exercitando
 em primeiro lugar
@@ -32862,7 +32862,7 @@ colesterol
 
 
 
-
+de preferência
 
 
 
@@ -32980,7 +32980,7 @@ cuidado
 
 
 
-
+espiar
 
 
 
@@ -33876,7 +33876,7 @@ transformador
 
 
 
-
+=
 
 
 
@@ -35308,7 +35308,7 @@ montarias
 
 
 
-
+por favor
 
 
 
@@ -35624,7 +35624,7 @@ nível
 convite
 profissões
 profissão
-
+=
 mas
 claro
 parabéns
@@ -35672,7 +35672,7 @@ implicar
 esquema
 elixires
 tório
-
+=
 braçadeira
 encantamentos
 upar
@@ -35692,8 +35692,8 @@ imaculado
 cruzado
 Cárcere
 arcanita
-
-
+=
+=
 arrombar
 vocês
 provavelmente
@@ -35715,25 +35715,25 @@ solando
 spammado
 bruxos
 jogadores sociais
-
+=
 ter
 qui
-
+=
 papo furado
 resoluto
 relogou
 palas
-
+=
 energia
 fender armadura
 curandeiros
 dissipar
 deixa eu
 personagem
-
+=
 já disse tudo
 Cristo
-
+=
 peido
 promulgar
 ridículo
@@ -35772,13 +35772,135 @@ cocô
 colares
 sangues
 seg
-
-
+=
+=
 arrombar
 do mendigo
-
+=
 leiloeiro
 arrombar
-
+=
 ooh
+Cárcere
+Tecido lunar
+Magitrama
+Tecido rúnico
+Tecido vil
+=
+=
+Diabossauro
+Escorpídeo
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Rocha Negra
+Presa Negra
+Espinhaço
+Pinhaprata
+Cristarrubra
+Sertões
+Terras Pestilentas
+Brado Guerreiro
+Vila Catraca
+Veraprata
+=
+Urdo Navalhada
+Profundezas Negras
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+aconteceu
+lembrar
+inapropriado
+=
+=
+para
+jurista
+Procurando
+a menos que
+Esfolamento
+rotação
+revelação
+pacote
+legado
+pontos
+prémios
+recuperação
+chicos
+porra
+comércio
+desistir
+kkkk
+o
+muito
+Com certeza
+Com certeza
+estranho
+receber
+separado
+até
+deles
+porque
+porque
+porque
+amigo
+cuál
+o que
+saber
+amanhã
+amanhã
+ninguém
+indo
+mesmo
+provavelmente
+só
+com
+com
+por favor
+encantador
+encantador
 ]==])

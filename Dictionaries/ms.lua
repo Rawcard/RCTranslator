@@ -45,7 +45,7 @@ RCT_PACK("ms", "Malay (Bahasa Melayu)", [==[
 7th legiun rantai senjata
 80 yd tali
 
-
+∅
 dingin berlari naik kamu tulang belakang
 tutup panggil
 umum batu
@@ -656,7 +656,7 @@ agro drones
 agro pelindung
 agro pelindung aura
 agro pelindung skrip
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ jimat dari mengalir hidup
 jimat dari bulan
 jimat dari truesight
 jimat ritual
-sebuah
+∅
 sebuah kehormatan
 sebuah windfur kucing prompt
 sebuah windfur pendamping aura
@@ -2705,7 +2705,7 @@ Aysa macet kapal penjaga aura
 aysa penjaga aura
 Aysa angin ruang penjaga aura
 
-
+=
 azeroth terbakar
 azil visual
 azjentus bm bilang 000
@@ -3210,7 +3210,7 @@ battlescar dominasi
 battleworn cambuk bilah
 battling melalui waktu
 battok ubah
-
+karena
 adalah
 jadi kembali di
 jadi hati-hati
@@ -3494,7 +3494,7 @@ bestowal dari moltenfist
 bestowal dari shadowforge
 bestowal dari thaurissan
 taruhan
-
+=
 beta jantan
 bethekk's berkat
 bethod's pedang tantangan
@@ -6075,7 +6075,7 @@ kubur bilah
 kubur liontin
 kubur samuel's sisa
 kubur kapak
-
+=
 bus berhenti
 semak
 bisnis
@@ -10249,7 +10249,7 @@ cub's cravings penyelesaian
 cube sinar
 cube meledak
 cube tanah keadaan
-
+=
 cudgel dari saronite keadilan
 isyarat Anduin interogasi
 cue dragonmaw minions ke hilang
@@ -10831,7 +10831,7 @@ darmuk bunuh kredit denyut
 darmuk bunuh kredit ke tuan
 darmuk's kewaspadaan
 
-
+=
 darnassus aspirant's panji
 darnassus panji
 darnassus juara
@@ -12009,7 +12009,7 @@ mati
 mati afraid
 diemetradon lolong
 
-
+=
 
 selisih
 berbeda
@@ -12704,7 +12704,7 @@ dowse abadi nyala
 
 
 dozing aura tunda
-
+=
 dps pelempar krit kerusakan bonus
 dps periksa
 
@@ -13961,7 +13961,7 @@ peri manacles
 elwynn hutan
 elwynn hutan serigala
 
-
+=
 
 embalming awan
 embarrass dia
@@ -14917,7 +14917,7 @@ epikmasuk
 
 epicus menyusut
 
-
+=
 sama
 Sumbangan sama rata
 
@@ -18567,14 +18567,14 @@ sarung tangan dari unbound pengabdian
 memberi
 gavis greyshield kredit
 
-
+=
 gazban air bentuk
 tatapan
 tatapan dari occu'thar
 tatapan dari banshee
 tatapan dari betrayer
 tatapan dari hitam pangeran
-
+=
 gdkp lari
 
 perlengkapan
@@ -19613,7 +19613,7 @@ gob regu tuan detak jantung
 gob regu tuan panggil
 gob regu rekrut
 gob regu mantra timpa
-
+=
 goblin semua-di-1-der sabuk shocker
 goblin balon tunggang
 
@@ -19688,7 +19688,7 @@ emas medali
 emas2
 emas
 emas kesempatan
-
+=
 
 pergi
 bagus
@@ -19857,7 +19857,7 @@ serikat website
 serikat2
 
 Rakan guild
-
+guild
 Rasa bersalah
 bersalah
 senjata
@@ -19877,7 +19877,7 @@ punya a perasaan
 punya a bagus mimpi
 punya mimpi buruk
 punya tidak
-
+=
 
 
 salam
@@ -20198,7 +20198,7 @@ pukul2
 pukul tutup ke rumah
 pukul berbeda
 
-
+=
 
 
 
@@ -20272,7 +20272,7 @@ Asrama
 panas
 panas merah muda
 panas2
-
+=
 hotel ruang
 Pembaikan segera
 perbaikan datang
@@ -20896,7 +20896,7 @@ menarik hal
 
 
 internal berteriak
-
+=
 internet adalah kembali
 internet pergi bawah
 sela
@@ -21119,7 +21119,7 @@ kunci
 kunci level
 kunci titik
 
-
+papan ketik
 
 tendang
 tendang bahan peledak
@@ -21297,7 +21297,7 @@ Keluar dari guild
 kiri giliran
 kaki
 kaki sapu
-
+=
 legenda
 legendaris
 legendaris jubah
@@ -21854,7 +21854,7 @@ ponsel perbaiki
 
 
 
-
+=
 modern dekati
 
 
@@ -21870,7 +21870,7 @@ momentum adalah ours
 Senin
 duit
 duit2
-
+=
 biksu
 biksu kelas
 
@@ -21958,7 +21958,7 @@ multi-tembakan
 
 otot
 Ingatan otot
-
+=
 musik
 harus
 harus tidak
@@ -22239,7 +22239,7 @@ pemula2
 Tengah hari
 nggak
 maupun
-
+=
 normal penjara bawah tanah
 normal mode
 normal serbuan
@@ -22334,7 +22334,7 @@ tidak ada ke lakukan
 tidak ada2
 
 
-
+=
 sekarang
 Sekarang atau tidak sama sekali
 sekarang itu kamu sebut itu
@@ -22393,7 +22393,7 @@ luring untuk a sementara
 sering
 sering2
 og pemain
-
+=
 Alah biar betul
 Alamak
 oh pria
@@ -22662,9 +22662,9 @@ panik serang
 celana
 kertas
 kelumpuhan
-
+parasosial
 Maaf, apa tadi
-
+=
 taman
 
 parlemen
@@ -23046,7 +23046,7 @@ Protagonis
 lindungi
 perlindungan paladin
 perlindungan pejuang
-
+=
 bangga
 Bangga dengan awak
 Buktikan
@@ -23102,7 +23102,7 @@ letak
 letak hal di context
 letak hal di perspektif
 
-
+=
 pvp permainan
 pvp kekuatan
 ledakan api
@@ -23313,7 +23313,7 @@ releasing roh
 Relevan
 Boleh diharap
 lega
-
+=
 login ulang lagi
 
 
@@ -23735,7 +23735,7 @@ mengirim
 mengirim itu
 mengirim suasana
 
-
+=
 
 sensitive topik
 dikirim
@@ -24263,7 +24263,7 @@ statistik
 stat prioritas
 statistik weights
 statistically lebih baik
-
+=
 tinggal
 tinggal kembali
 tinggal tenang
@@ -24815,7 +24815,7 @@ itu salah
 itu a klip
 itu semua bos
 itu pergi di milikku kompilasi
-
+∅
 
 area adalah secure
 sebagai
@@ -25221,7 +25221,7 @@ Latihan
 
 ketenangan
 penenang tembakan
-
+=
 
 terjemahkan
 
@@ -25322,7 +25322,7 @@ dua kali
 Dua kali lebih laju
 kembar consorts
 kembar puncak
-
+=
 kembarraja
 putar dan giliran
 
@@ -25565,7 +25565,7 @@ kehampaan giliran
 
 
 Bola tampar
-
+=
 volume bawah
 volume atas
 
@@ -26205,7 +26205,7 @@ ya3
 kemarin
 belum
 
-
+=
 yo teman-teman
 
 
@@ -26405,14 +26405,14 @@ yoi
 memanggil
 mawar
 
-
+=
 bakal
 mau
 kasih aku
 entah
 agak
 semacam
-
+karena
 lagi
 setiaptubuh
 
@@ -26441,7 +26441,7 @@ lelaki
 
 perkhidmatan
 menggunakan
-
+=
 kursus
 paling sedikit
 bermaksud
@@ -26482,7 +26482,7 @@ tarikh
 laman
 menyertakan
 ibu bapa
-
+=
 terjadi
 pribadi
 keselamatan
@@ -26509,7 +26509,7 @@ sumber
 nilai
 rasmi
 tingkat
-
+=
 gambar
 kelompok
 atas
@@ -26531,7 +26531,7 @@ asing
 ras
 tampak
 hanya
-
+=
 mula
 sosok
 yang itu
@@ -26612,10 +26612,10 @@ hakim
 garisan
 bahan
 bernama
-
+=
 produk
 biasa
-
+=
 pekerja
 ciri
 tumbuh
@@ -26711,7 +26711,7 @@ lagu-lagu
 tampil
 menjadi
 tertutup
-
+=
 disebutkan
 kebanyakan
 pemilik
@@ -26812,7 +26812,7 @@ rasa
 keputusan
 masuk
 seluruhnya
-
+aku akan
 awal
 pautan
 penting
@@ -26851,7 +26851,7 @@ adik-beradik
 menciptakan
 tumbuh
 terdaftar
-
+=
 awalnya
 direncanakan
 set
@@ -26890,7 +26890,7 @@ berkembang
 senapang
 lubang
 minat
-
+=
 surat-surat
 mendengarkan
 maks
@@ -26934,7 +26934,7 @@ contoh
 dipecat
 diidentifikasi
 dilancarkan
-
+=
 perasan
 melewati
 posisi
@@ -26976,7 +26976,7 @@ dengan sempurna
 merekomendasikan
 dirujuk
 mencari
-
+=
 tidak mampu
 marah
 sayap
@@ -26987,7 +26987,7 @@ hiburan
 ladang
 barang
 menggantung
-
+=
 terutamanya
 maksimum
 menawarkan
@@ -27332,12 +27332,12 @@ universitas
 internasional
 pengembangan
 perkhidmatan
-
-
+=
+=
 politik
 pendidikan
 perguruan tinggi
-
+=
 departemen
 seks
 militer
@@ -27353,7 +27353,7 @@ medis
 tagihan
 produksi
 negara-negara
-
+=
 manajemen
 pusat
 
@@ -27377,13 +27377,13 @@ abad
 jaringan
 disediakan
 penjualan
-
+=
 asosiasi
 ibu kota
 komite
 konferensi
 populasi
-
+=
 stasiun
 pengobatan
 barat
@@ -27432,7 +27432,7 @@ aula
 massa
 petugas
 operasional
-
+=
 diproduksi
 lamaran
 wawancara
@@ -27449,7 +27449,7 @@ sumber
 selatan
 merek
 sen
-
+=
 perkebunan
 mode
 dana
@@ -27496,9 +27496,9 @@ agama
 laman
 dinyatakan
 guru
-
+=
 teluk
-
+=
 angka-angka
 formulir
 
@@ -27511,7 +27511,7 @@ listrik
 rumah-rumah
 diperkenalkan
 menyediakan itu
-
+=
 mengajar
 jendela
 artikel
@@ -27559,7 +27559,7 @@ urusan
 banding
 seniman
 peranti
-
+=
 hibah
 dewasa
 ahli hukum
@@ -27573,11 +27573,11 @@ pelecehan
 bisnis
 pemilu
 fasilitas
-
+=
 sektor
 jalan-jalan
-
-
+=
+=
 keuangan
 sifat
 pajak
@@ -27604,7 +27604,7 @@ pendanaan
 kementerian
 stadion
 toko-toko
-
+=
 penjara
 bunuh diri
 kendaraan
@@ -27668,9 +27668,9 @@ wakil
 dokter
 elektronik
 pabrik
-
+=
 legislasi
-
+=
 kepribadian
 ritel
 kapal
@@ -27681,11 +27681,11 @@ kabel
 politisi
 seluruh dunia
 kelautan
-
+=
 pon
 reformasi
 surya
-
+=
 eksternal
 lisensi
 kepresidenan
@@ -27704,7 +27704,7 @@ berhak
 ayo
 pinjaman
 plastik
-
+=
 berumur
 konvensi
 dokumen
@@ -27751,7 +27751,7 @@ keanggotaan
 provinsi
 dibeli
 
-
+=
 
 ekstensi
 pinggul
@@ -27823,7 +27823,7 @@ meja
 episode
 
 lahan
-
+membantu
 horor
 
 terkunci
@@ -28366,7 +28366,7 @@ KTT
 tenggorokan
 tersentuh
 kunjungan
-
+para prajurit
 akuntansi
 
 binatang buas
@@ -28556,7 +28556,7 @@ teror
 
 usang
 ditemani
-
+=
 membidik
 pendekatan
 
@@ -28839,7 +28839,7 @@ patah
 
 
 transformasi
-
+=
 kaya raya
 
 bertiup
@@ -29170,7 +29170,7 @@ ruang kelas
 
 lansia
 menghilangkan
-
+terbaik
 
 
 memberi tahu
@@ -29566,7 +29566,7 @@ lebih aman
 dijatuhi hukuman
 
 tengkorak
-
+=
 patung
 penyerahan
 
@@ -29836,7 +29836,7 @@ didiagnosis
 dimensi
 mencelupkan
 meresahkan
-
+=
 
 efektivitas
 tersingkir
@@ -30672,7 +30672,7 @@ lompatan
 menemukan lokasi
 kunci pintu
 
-
+massa
 pemodelan
 motif
 lingkungan sekitar
@@ -30910,7 +30910,7 @@ julukan
 pengamat
 lepas pantai
 opsional
-
+=
 diparkir
 tempel
 pelopor
@@ -31348,7 +31348,7 @@ penjemputan
 
 
 bergengsi
-
+arahan
 
 
 estafet
@@ -32169,7 +32169,7 @@ terpenuhi
 pada dasarnya
 
 nyali
-
+rambut
 
 suami-suami
 ideologis
@@ -35308,7 +35308,7 @@ peran orang tua
 abadi tahunan
 kegigihan
 dermaga kayu
-
+tolong
 ongkos kirim
 puja-puji
 prasekolah
@@ -35675,7 +35675,7 @@ torium
 mitril
 pelindung pergelangan
 enchant-enchant
-
+=
 leveling
 para penyihir
 statistik
@@ -35692,14 +35692,14 @@ murni
 tentara salib
 Penjara
 arkanit
-
+=
 murloc-murloc
 membobol kunci
 kalian semua
 rasanya
 prasyarat
 syarat
-
+=
 pelukan
 peluk-pelukan
 dipeluk
@@ -35715,7 +35715,7 @@ main solo
 nyepam
 penyihir gelap
 pemain sosial
-
+=
 Sel
 Kam
 neraka
@@ -35752,10 +35752,10 @@ pawai
 tak terelakkan
 nugget
 badaiangin
-
+=
 anak-anak
 anak-anak
-
+=
 orang California
 kecil
 senjata
@@ -35766,19 +35766,141 @@ soalnya
 tunik
 original
 para ayah
-
+=
 Republik
 eek
 kalung
 darah
 dtk
-
+=
 mob
 buka kunci
 gelandangan
-
+=
 juru lelang
 membuka
-
-
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+terjadi
+ingat
+tidak pantas
+=
+murloc-murloc
+untuk
+ahli hukum
+mencari
+kecuali jika
+menguliti
+rotasi
+wahyu
+pakej
+warisan
+poin
+penghargaan
+pemulihan
+cowok-cowok
+sialan
+dagang
+berhenti main
+wkwk
+∅
+banyak
+pasti
+pasti
+aneh
+terima
+terpisah
+sehingga
+mereka
+karena
+karena
+karena
+teman
+yang mana
+apa
+tahu
+besok
+besok
+tidak ada siapa
+pergi
+sungguh
+mungkin
+hanya
+dengan
+dengan
+tolong
+pemesona
+pemesona
 ]==])

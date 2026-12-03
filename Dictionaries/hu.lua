@@ -656,7 +656,7 @@ agro drones
 agro védelmezők
 agro védelmezők aura
 agro védelmezők script
-
+=
 Aha
 
 
@@ -1402,7 +1402,7 @@ bárhol
 
 aod különleges
 aod különleges - vegard
-
+=
 aoe határ
 aoe sebzés
 aoe gyógyít
@@ -2705,7 +2705,7 @@ aysa lezuhant hajó őrző aura
 aysa őrző aura
 aysa szél chamber őrző aura
 
-
+=
 azeroth égő
 azil vizuális
 azjentus bm mondd 000
@@ -3210,7 +3210,7 @@ battlescar uralom
 battleworn csépel penge
 battling át idő
 battok átalakít
-
+mert
 lenni
 lenni hát -ban
 lenni óvatos
@@ -10249,7 +10249,7 @@ cub's cravings befejezés
 cube sugár
 cube felrobban
 cube föld állapot
-
+felszarvazott
 cudgel saronite igazság
 jelzés anduin interrogation
 jelzés dragonmaw minions eltűnés
@@ -10831,7 +10831,7 @@ darmuk ölj kredit lüktetés
 darmuk ölj kredit mester
 darmuk's éberség
 
-
+=
 darnassus jelölt zászló
 darnassus zászló
 darnassus bajnok
@@ -12704,7 +12704,7 @@ dowse örök láng
 
 szundikálás
 dozing aura késés
-
+=
 dps varázsló krit sebzés bonus
 dps ellenőriz
 dps gyorsabb
@@ -18574,7 +18574,7 @@ pillantás occu'thar
 pillantás a banshee
 pillantás a betrayer
 pillantás a fekete herceg
-
+=
 gdkp fuss
 GDP
 felszerelés
@@ -19877,7 +19877,7 @@ volt egy érzés
 volt egy jó álom
 volt egy rémálom
 volt nem
-
+=
 
 
 jégeső
@@ -20198,7 +20198,7 @@ találat2
 hits zárd otthon
 hits különböző
 
-
+=
 hoki
 
 
@@ -22662,7 +22662,7 @@ pánik támadás
 nadrág
 papír
 bénulás
-
+paraszociális
 Tessék
 Párizs
 park
@@ -23102,7 +23102,7 @@ tesz
 puts dolgok -ban context
 puts dolgok -ban perspektíva
 
-
+=
 pvp játék
 pvp erő
 
@@ -26405,14 +26405,14 @@ aha igen
 hívás
 rózsa
 kapott
-
+=
 fog
 akarok
 add ide
 nemtom
 amolyan
 amolyan
-
+mert
 már
 mindentest
 temetkezési vállalkozó
@@ -26441,7 +26441,7 @@ férfiak
 munka
 szolgáltatás
 használva
-
+=
 tanfolyam
 legkevésbé
 jelenti
@@ -26488,7 +26488,7 @@ személyes
 biztonság
 pár
 történik
-
+=
 privát
 problémák
 jogok
@@ -26679,7 +26679,7 @@ kommentek
 jelentés
 küldetés
 tevékenység
-
+=
 állítja
 állapot
 hőség
@@ -26812,7 +26812,7 @@ stressz
 döntések
 belépett
 teljes mértékben
-
+majd
 kezdeti
 linkek
 számít
@@ -26843,7 +26843,7 @@ elemek
 megtöltött
 szánt
 hatalmak
-
+=
 öltöny
 viselkedés
 testek
@@ -26851,7 +26851,7 @@ testvérek
 létrehozok
 nőtt
 felsorolt
-
+=
 eredetileg
 tervezett
 szettek
@@ -26893,7 +26893,7 @@ lyuk
 belső
 levelek
 hallgatom
-
+=
 falka
 felvett
 viszonylag
@@ -26989,7 +26989,7 @@ mezők
 lógni
 infó
 főleg
-
+=
 kínálva
 tartalék
 visszaküldések
@@ -27174,7 +27174,7 @@ gyanúsított
 esküdni
 technikák
 nyakkendő
-
+=
 yard
 jóváhagyás
 kísérletek
@@ -27337,7 +27337,7 @@ nem
 politikai
 oktatás
 főiskola
-
+=
 osztály
 szex
 katonai
@@ -27377,7 +27377,7 @@ kultúra
 hálózat
 biztosított
 eladások
-
+=
 egyesület
 főváros
 bizottság
@@ -27432,7 +27432,7 @@ csarnok
 tömeg
 tisztek
 műveletek
-
+=
 gyártott
 jelentkezés
 interjú
@@ -27496,9 +27496,9 @@ vallás
 oldalak
 kijelentett
 tanárok
-
+=
 öböl
-
+=
 számadatok
 űrlapok
 kiadott
@@ -27544,7 +27544,7 @@ indítás
 bennszülött
 legfelsőbb
 felmérés
-
+=
 fák
 író
 vádak
@@ -27643,7 +27643,7 @@ intézmények
 akadémiai
 akadémia
 kémiai
-
+=
 ellenzék
 műsorszerkezet
 képviselő
@@ -27670,7 +27670,7 @@ elektronikus
 gyár
 belső tér
 jogszabályok
-
+=
 személyiség
 kiskereskedelem
 hajók
@@ -27683,7 +27683,7 @@ világszerte
 tengeri
 motoros
 font
-
+=
 napelemes
 debütálás
 külső
@@ -28020,7 +28020,7 @@ formázott
 pörgés
 stílusok
 tantárgyak
-
+szar
 alkalmas
 érvényes
 mezőgazdaság
@@ -28527,7 +28527,7 @@ meggyőz
 eltűnt
 
 
-
+szövetség
 költségvetési
 gyám
 hajléktalan
@@ -28771,7 +28771,7 @@ megható
 tranzakciók
 fordulat
 munkanélküliség
-
+egység
 nézők
 szelek
 felébredt
@@ -29836,7 +29836,7 @@ dízel
 
 mártani
 zavaró
-
+=
 
 
 kiejtett
@@ -32363,7 +32363,7 @@ felszerelni
 
 
 
-
+legolcsóbb
 
 
 
@@ -32862,7 +32862,7 @@ rémálmok
 
 
 
-
+lehetőleg
 
 
 
@@ -32980,7 +32980,7 @@ vigyázat
 
 
 
-
+bekukkant
 
 
 
@@ -35308,7 +35308,7 @@ hátasok
 
 
 
-
+kérlek
 
 
 
@@ -35672,7 +35672,7 @@ szőrszálhasogatás
 tervrajz
 elixírek
 tórium
-
+=
 karvédő
 bűvölések
 szintlépés
@@ -35692,7 +35692,7 @@ elitizmus
 keresztes
 Börtön
 arkanit
-
+=
 murlocok
 zárat feltörni
 ti mind
@@ -35752,7 +35752,7 @@ menetelés
 könyörtelen
 nuggetek
 stormwind
-
+=
 gyerek
 gyerekeknek való
 Kalifornia
@@ -35772,13 +35772,135 @@ kakilni
 nyakláncok
 vérek
 mp
-
+=
 mobok
 zárnyitás
 csavargóé
-
+=
 árverező
 feltörni
 anál
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+történt
+emlékezz
+helytelen
+=
+murlocok
+-ért
+jogász
+néz
+hacsak nem
+nyúzás
+rotáció
+kinyilatkoztatás
+csomag
+örökség
+pontok
+díjak
+gyógyulás
+fiúk
+kurva
+kereskedés
+abbahagyni
+haha
+a
+sok
+határozottan
+határozottan
+fura
+kap
+külön
+amíg
+övék
+mert
+mert
+mert
+barát
+melyik
+mi
+tudni
+holnap
+holnap
+senki
+megy
+tényleg
+valószínűleg
+csak
+-val
+-val
+kérlek
+varázsló
+varázsló
 ]==])

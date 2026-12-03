@@ -45,7 +45,7 @@ RCT_PACK("tr", "Turkish (Türkçe)", [==[
 7th lejyon zincir silah
 80 yarda tasma
 
-
+∅
 soğuk koşar yukarı senin omurga
 kapat call
 yaygın kaya
@@ -656,7 +656,7 @@ agresyon drones
 agresyon koruyucular
 agresyon koruyucular aura
 agresyon koruyucular script
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ amulet akan hayat
 amulet ay
 amulet truesight
 muska ritüel
-bir
+∅
 bir onur
 bir windfur kedi prompt
 bir windfur yoldaş aura
@@ -1402,7 +1402,7 @@ herhangi bir yer
 
 aod özel
 aod özel - vegard
-
+=
 aoe sınır
 aoe hasar
 aoe iyileştir
@@ -2705,7 +2705,7 @@ aysa çöktü gemi koruyucu aura
 aysa koruyucu aura
 aysa rüzgar chamber koruyucu aura
 
-
+=
 azeroth yanan
 azil görsel
 azjentus bm söyle 000
@@ -3210,7 +3210,7 @@ battlescar hakimiyet
 battleworn pataklama kılıç
 savaşma boyunca zaman
 battok dönüştür
-
+çünkü
 olmak
 ol back içinde
 ol dikkatli
@@ -10249,7 +10249,7 @@ cub's cravings tamamlama
 cube ışın
 cube patla
 cube zemin durum
-
+boynuzlu
 cudgel saronite adalet
 işaret anduin interrogation
 işaret dragonmaw minions despawn
@@ -10831,7 +10831,7 @@ darmuk öldürmek kredi nabız
 darmuk öldürmek kredi usta
 darmuk's uyanıklık
 
-
+=
 darnassus adayın flama
 darnassus sancak
 darnassus şampiyon
@@ -11177,7 +11177,7 @@ debilitating zehir
 
 debit kart
 enkaz
-
+=
 debuff hepsi resist
 debuff süresi dolmuş
 debuff süresi dolan
@@ -12704,7 +12704,7 @@ dowse ebedi alev
 
 uyuklama
 dozing aura gecikme
-
+=
 dps büyücü kritik hasar bonus
 dps kontrol etmek
 dps daha hızlı
@@ -18574,7 +18574,7 @@ bakış occu'thar
 bakış banshee
 bakış betrayer
 bakış siyah prens
-
+=
 gdkp koş
 GSYİH
 teçhizat
@@ -19877,7 +19877,7 @@ vardı his
 vardı iyi rüya
 vardı kabus
 vardı değil
-
+=
 
 
 dolu
@@ -20198,7 +20198,7 @@ vurmak2
 hits kapat ev
 hits farklı
 
-
+=
 hokey
 
 
@@ -22662,7 +22662,7 @@ panik saldırı
 pantolon
 kağıt
 felç
-
+parasosyal
 Efendim
 Paris
 park
@@ -24815,7 +24815,7 @@ o yanlış
 thats clip
 thats hepsi bosses
 thats going içinde benim compilation
-
+∅
 
 area secure
 olarak
@@ -26405,14 +26405,14 @@ hı hı evet
 çağrı
 gül
 alınmış
-
+=
 yapacak
 istemek
 ver bana
 bilmem
 biraz
 gibi
-
+çünkü
 artık
 hervücut
 cenaze levazımatçısı
@@ -26479,7 +26479,7 @@ puanlar
 sonuçlar
 terim
 tarih
-
+=
 dahil etmek
 ebeveynler
 toplam
@@ -26509,7 +26509,7 @@ kaynak
 değer
 resmi
 oran
-
+=
 resim
 gruplar
 üzerine
@@ -26519,7 +26519,7 @@ daha düşük
 kalite
 ilgili
 dil
-
+=
 bağlantılı
 şartlar
 doğmuş
@@ -26544,7 +26544,7 @@ oluşturuldu
 takip etti
 profesyonel
 yayınlandı
-
+=
 top
 kart
 vakalar
@@ -26812,7 +26812,7 @@ tat
 kararlar
 girdi
 tamamen
-
+yapacağım
 ilk
 bağlantılar
 önemli
@@ -26851,7 +26851,7 @@ kardeşler
 oluşturuyorum
 büyüdü
 listelenmiş
-
+=
 aslen
 planlanmış
 setler
@@ -26976,7 +26976,7 @@ mükemmel şekilde
 tavsiye etmek
 atıfta bulunulan
 aramak
-
+=
 yapamayan
 üzgün
 kanat
@@ -27174,7 +27174,7 @@ açıklamalar
 yemin etmek
 teknikler
 kravat
-
+=
 yarda
 onay
 denemeler
@@ -27337,7 +27337,7 @@ olmayan
 siyasi
 eğitim
 kolej
-
+=
 bölüm
 seks
 askeri
@@ -27353,7 +27353,7 @@ tıbbi
 fatura
 üretim
 ülkeler
-
+=
 yönetim
 merkezi
 
@@ -27377,7 +27377,7 @@ yüzyıl
 ağ
 sağlandı
 satışlar
-
+=
 dernek
 başkent
 komite
@@ -27432,7 +27432,7 @@ salon
 kütle
 memurlar
 operasyonlar
-
+=
 üretildi
 başvuru
 röportaj
@@ -27496,9 +27496,9 @@ din
 siteler
 belirtildi
 öğretmenler
-
+=
 körfez
-
+=
 rakamlar
 formlar
 düzenlendi
@@ -27573,7 +27573,7 @@ istismar
 işletmeler
 seçimler
 tesisler
-
+=
 sektör
 sokaklar
 stüdyo
@@ -27670,7 +27670,7 @@ elektronik
 fabrika
 iç mekan
 mevzuat
-
+=
 kişilik
 perakende
 gemiler
@@ -27683,7 +27683,7 @@ dünya çapında
 deniz
 motorlu
 sterlin
-
+=
 güneş enerjili
 ilk çıkış
 harici
@@ -27751,7 +27751,7 @@ yöneticiler
 il
 satın alındı
 
-
+=
 mahkemeler
 uzantı
 kalça
@@ -28020,7 +28020,7 @@ kayalar
 döndürmek
 stiller
 
-
+berbat
 
 geçerli
 tarım
@@ -28771,7 +28771,7 @@ dokunaklı
 işlemler
 dönemeç
 işsizlik
-
+birlik
 izleyiciler
 rüzgarlar
 uyandı
@@ -29170,7 +29170,7 @@ suçlular
 mahsul
 yaşlılar
 ortadan kaldırmak
-
+en iyi
 hibeler
 olaylar
 bilgilendirmek
@@ -31348,7 +31348,7 @@ teslim alma
 portreler
 dökerek
 prestijli
-
+istem
 
 yarıçap
 bayrak yarışı
@@ -32363,7 +32363,7 @@ takmak
 
 
 
-
+en ucuz
 
 
 
@@ -32862,7 +32862,7 @@ kabuslar
 
 
 
-
+tercihen
 
 
 
@@ -32980,7 +32980,7 @@ dikkat
 
 
 
-
+göz atmak
 
 
 
@@ -33904,7 +33904,7 @@ seçkinler
 
 
 
-
+=
 
 
 
@@ -35308,7 +35308,7 @@ binekler
 
 
 
-
+lütfen
 
 
 
@@ -35672,7 +35672,7 @@ kılı kırk yarmak
 şema
 iksirler
 toryum
-
+=
 bileklik
 efsunlar
 seviye atlama
@@ -35692,7 +35692,7 @@ bozulmamış
 haçlı
 Zindan
 arkanit
-
+=
 murloclar
 kilit açmak
 hepiniz
@@ -35772,13 +35772,135 @@ kaka
 kolyeler
 kanlar
 sn
-
+=
 moblar
 kilit açma
 serserinin
-
+=
 müzayedeci
 açma
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
 
-
+oldu
+hatırla
+uygunsuz
+=
+murloclar
+için
+hukukçu
+bakma
+-medikçe
+deri yüzme
+rotasyon
+vahiy
+paket
+miras
+puanlar
+ödüller
+kurtarma
+oğlanlar
+lanet olsun
+ticaret
+bırakmak
+haha
+∅
+çok
+kesinlikle
+kesinlikle
+tuhaf
+al
+ayrı
+-e kadar
+onların
+çünkü
+çünkü
+çünkü
+arkadaş
+hangi
+ne
+bilmek
+yarın
+yarın
+kimse
+gidiyor
+gerçekten
+muhtemelen
+sadece
+ile
+ile
+lütfen
+büyücü
+büyücü
 ]==])

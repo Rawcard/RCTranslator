@@ -656,7 +656,7 @@ Zánganos campestres
 Protectores campestres
 Aura de protectores campestres
 Script de protectores campestres
-
+=
 Ajá
 
 
@@ -1402,7 +1402,7 @@ donde sea
 ADM
 Área de efecto especial
 ADM especial - vegard
-
+=
 aoe límite
 daño en área
 curación en área
@@ -3210,7 +3210,7 @@ Dominio de Marca de Guerra
 Hoja de vapulear desgastada por la batalla
 Batalla a través del tiempo
 Transformación de Battok
-
+porque
 ser
 ser atrás en
 ten cuidado
@@ -8716,7 +8716,7 @@ contexto
 Continente
 Continuar
 contribuyendo nada
-
+=
 Controlar Akil'darah
 Controlar a Superpapá
 Controlar propagador de añublo
@@ -10831,7 +10831,7 @@ darmuk matar crédito pulse
 darmuk matar crédito a maestro
 Vigilancia de Darmuk
 Sable de la noche darnassiano
-
+=
 Grímpola de Aspirante de Darnassus
 Estandarte de Darnassus
 Campeón de Darnassus
@@ -12193,7 +12193,7 @@ Desconexión
 desconectado
 disconnected otra vez
 disconnected de servidor
-
+=
 Oleada discordante visual
 descuento
 Descubrir
@@ -18495,7 +18495,7 @@ Autógrafo de Garrosh
 Zeppelin ardiente de Garrosh
 
 Garrote - Silencio
-
+=
 Vejiga de gas
 Bomba de gas
 gas bomba facilitador
@@ -18567,14 +18567,14 @@ Guanteletes de devoción desatada
 dio
 gavis greyshield crédito
 Romperrunas de Gavrock
-
+=
 Forma acuática de Gazban
 Mirada
 Mirada de Occu'thar
 Mirada del alma en pena
 Mirada del traidor
 Mirada del Príncipe Negro
-
+=
 gdkp correr
 
 equipo
@@ -19613,7 +19613,7 @@ gob escuadrón maestro corazónvencer
 gob escuadrón maestro invocar
 gob escuadrón recluta
 gob escuadrón hechizo anular
-
+=
 goblin Todos-en-1-der cinturón shocker
 goblin globo montar
 Barbacoa goblin
@@ -20198,7 +20198,7 @@ alcanzó2
 golpea cerrar a casa
 golpea diferente
 
-
+=
 hockey
 golfa
 
@@ -20266,7 +20266,7 @@ caliente
 Película de terror
 caballo
 caballo2
-
+=
 Hostal
 Hostil
 caliente
@@ -20738,7 +20738,7 @@ helado venas
 
 Prefiero que no
 me vale
-
+=
 identify el problema
 
 idiota
@@ -20896,7 +20896,7 @@ interesante cosa
 Interfaz
 
 internamente gritando
-
+=
 internet es atrás
 internet fue abajo
 interrumpir
@@ -21297,7 +21297,7 @@ Dejó la hermandad
 izquierda turno
 pierna
 pierna sweep
-
+=
 leyenda
 legendario
 legendario capa
@@ -21757,7 +21757,7 @@ conoció
 meta
 meta cambió
 Elección meta
-
+=
 metal música
 
 metaverso
@@ -22393,7 +22393,7 @@ desconectado para a mientras
 a menudo
 
 og jugador
-
+=
 Ay ya
 Ay Dios
 oh hombre
@@ -22662,7 +22662,7 @@ pánico ataque
 pantalones
 papel
 
-
+=
 Perdón, cómo
 París
 parque
@@ -22903,7 +22903,7 @@ usar música
 usó
 popping en jalar
 
-
+=
 población es muerto
 población es alto
 población es bajo
@@ -23234,7 +23234,7 @@ Listos
 Listo para irnos
 listo a banda
 Listo cuando quieras
-
+=
 Cosas de la vida real
 real hablar
 realidad revisar
@@ -23908,11 +23908,11 @@ sim resultado
 sim tú mismo
 
 
-
+=
 simón
 
 
-
+=
 
 desde
 desde World of Warcraft: Clásico
@@ -24467,7 +24467,7 @@ soleado
 qué pasa
 super fácil
 
-
+=
 Supermercado
 
 supply y demand
@@ -25322,7 +25322,7 @@ dos veces
 El doble de rápido
 
 gemelo picos
-
+=
 
 giro y turno
 
@@ -26400,19 +26400,19 @@ no va a
 señor
 
 
-
+=
 sip
 llamada
 rosa
 
-
+=
 voy a
 quiero
 dame
 ni idea
 como que
 más o menos
-
+porque
 ya no
 cadacuerpo
 
@@ -26448,7 +26448,7 @@ significa
 noticias
 capaz
 otros
-
+=
 hecho
 soltero
 más
@@ -26482,9 +26482,9 @@ fecha
 sitio
 incluir
 padres
-
+=
 pasó
-
+=
 seguridad
 pareja
 pasar
@@ -26554,7 +26554,7 @@ reciente
 recto
 visitar
 permitido
-
+=
 crecimiento
 incluido
 respuesta
@@ -26571,10 +26571,10 @@ planes
 presión
 texto
 femenino
-
+=
 líder
 millas
-
+=
 región
 sección
 tipo
@@ -26610,7 +26610,7 @@ tengo que
 interesado
 juez
 líneas
-
+=
 llamado
 más aún
 producto
@@ -26633,7 +26633,7 @@ me pregunto
 comparado
 esfuerzo
 terminó
-
+=
 imaginar
 impacto
 falta
@@ -26702,7 +26702,7 @@ tipos
 llevando
 animales
 aparece
-
+=
 guardando
 notas
 levantado
@@ -26711,7 +26711,7 @@ canciones
 apareció
 se vuelve
 cubierto
-
+=
 mencionado
 mayormente
 dueño
@@ -26754,7 +26754,7 @@ prevenir
 eliminado
 hasta
 problema
-
+=
 clientes
 influencia
 producir
@@ -26812,7 +26812,7 @@ sabor
 decisiones
 entró
 completamente
-
+voy a
 inicial
 enlaces
 importa
@@ -26946,7 +26946,7 @@ cuando sea
 preocupado
 permitiendo
 comienza
-
+=
 entregado
 
 menor
@@ -26976,7 +26976,7 @@ perfectamente
 recomendar
 referido
 buscar
-
+=
 incapaz
 molesto
 ala
@@ -27021,7 +27021,7 @@ advertencia
 guerras
 décadas
 dibujo
-
+=
 invitado
 cielo
 trama
@@ -27162,7 +27162,7 @@ detallado
 tarifa
 herido
 tipos
-
+=
 objetos
 opuesto
 organizado
@@ -27353,9 +27353,9 @@ médico
 factura
 producción
 países
-
+=
 gestión
-
+=
 
 propiedad
 económico
@@ -27377,13 +27377,13 @@ siglo
 red
 proporcionado
 ventas
-
+=
 asociación
-
+=
 comité
 conferencia
 población
-
+=
 estación
 tratamiento
 occidental
@@ -27403,7 +27403,7 @@ contrato
 familias
 administración
 cáncer
-
+=
 existencias
 comercial
 operación
@@ -27432,7 +27432,7 @@ salón
 masa
 oficiales
 operaciones
-
+=
 producido
 solicitud
 entrevista
@@ -27449,11 +27449,11 @@ fuentes
 del sur
 marca
 centavo
-
+=
 finca
 moda
 fondo
-
+=
 base
 empleados
 fundación
@@ -27470,7 +27470,7 @@ televisión
 dólares
 oriental
 función
-
+=
 materiales
 normas
 concepto
@@ -27479,11 +27479,11 @@ vivienda
 revista
 trabajo
 liderazgo
-
+=
 vehículo
 células
-
-
+=
+=
 investigación
 operando
 presentado
@@ -27496,14 +27496,14 @@ religión
 sitios
 declarado
 profesores
-
+=
 bahía
-
+=
 cifras
 formularios
 emitido
 medicina
-
+=
 portal
 presencia
 ciudadanos
@@ -27511,7 +27511,7 @@ eléctrico
 casas
 introducido
 proporcionando
-
+=
 enseñanza
 ventanas
 artículos
@@ -27519,13 +27519,13 @@ premios
 clima
 comunidades
 gobernador
-
+=
 conjunto
 plantas
 políticas
 propuesto
 compra
-
+=
 artes
 citas
 asegurar
@@ -27559,7 +27559,7 @@ asuntos
 apelación
 artistas
 dispositivo
-
+=
 subvención
 crecido
 jurista
@@ -27573,11 +27573,11 @@ abuso
 negocios
 elecciones
 instalaciones
-
-
+=
+=
 calles
 estudio
-
+=
 finanzas
 propiedades
 impuestos
@@ -27587,7 +27587,7 @@ aplicaciones
 arrestado
 conflicto
 corporativo
-
+=
 distribución
 documentos
 películas
@@ -27604,14 +27604,14 @@ financiación
 ministerio
 estadio
 tiendas
-
+=
 cárcel
 suicidio
 vehículos
 votó
 votación
 paredes
-
+=
 asamblea
 conservador
 mercados
@@ -27635,7 +27635,7 @@ comunicaciones
 preocupaciones
 dólar
 género
-
+=
 realizó
 definición
 independencia
@@ -27668,24 +27668,24 @@ diputado
 médicos
 electrónico
 fábrica
-
+=
 legislación
-
+=
 personalidad
 minorista
 barcos
 escritores
 publicidad
 agencias
-
+=
 políticos
 mundial
 marino
 motores
 libras
 reforma
-
-
+=
+=
 externo
 licencia
 presidencial
@@ -27696,7 +27696,7 @@ vapor
 sufrió
 teatro
 adoptado
-
+=
 clínico
 clubes
 defensa
@@ -27704,7 +27704,7 @@ titulado
 vamos
 préstamos
 plástico
-
+=
 envejecido
 convención
 documento
@@ -27797,7 +27797,7 @@ procedimiento
 empujando
 reemplazo
 jubilado
-
+=
 ahorros
 resuelto
 
@@ -27823,7 +27823,7 @@ electricidad
 episodios
 agricultores
 terrenos
-
+útil
 
 
 
@@ -28771,7 +28771,7 @@ conmovedor
 transacciones
 giro
 desempleo
-
+unidad
 espectadores
 vientos
 despertó
@@ -29170,7 +29170,7 @@ criminales
 cosecha
 ancianos
 eliminar
-
+mejor
 subvenciones
 incidentes
 informar
@@ -29836,7 +29836,7 @@ diésel
 dimensiones
 sumergir
 perturbador
-
+=
 vestidos
 
 
@@ -30017,7 +30017,7 @@ sobreviviendo
 de ese modo
 umbral
 neumáticos
-
+=
 tribus
 maletero
 incertidumbre
@@ -30178,7 +30178,7 @@ vitamina
 trigo
 látigo
 lobos
-
+muñeca
 maltratado
 agudo
 almirante
@@ -31348,7 +31348,7 @@ recogida
 retratos
 vertiendo
 prestigioso
-
+aviso
 
 radio
 relevo
@@ -32363,7 +32363,7 @@ hirviendo
 pidiendo prestado
 vagabundo
 carnicero
-
+más barato
 comunistas
 compara
 concepción
@@ -32593,7 +32593,7 @@ empleando
 emplea
 escapando
 etnia
-
+=
 sobresalir
 ejercitando
 en primer lugar
@@ -32862,7 +32862,7 @@ colesterol
 
 
 
-
+preferiblemente
 
 
 
@@ -32980,7 +32980,7 @@ cuidado
 
 
 
-
+echar un vistazo
 
 
 
@@ -35308,7 +35308,7 @@ monturas
 
 
 
-
+por favor
 
 
 
@@ -35718,7 +35718,7 @@ jugadores sociales
 MP
 mar
 jue
-
+=
 tonterías
 firme
 reconectado
@@ -35749,13 +35749,13 @@ transmutación
 dónde está
 el tiempo
 marcha
-
+=
 nuggets
 Ventormenta
 PV
 infantil
 de niños
-
+=
 californianos
 pequeño
 arma
@@ -35772,13 +35772,135 @@ caca
 collares
 sangres
 seg
-
+=
 bichos
 forzar cerraduras
 del vagabundo
-
+=
 subastador
 forzar
-
+=
 ooh
+Mazmorras
+Tela lunar
+Tejido de mago
+Paño rúnico
+Tela vil
+=
+Fauces de Madera
+Demosaurio
+Escórpido
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Roca Negra
+Colmillo Oscuro
+Tuercespina
+Argénteos
+Crestagrana
+Baldíos
+Tierras de la Peste
+Grito de Guerra
+Trinquete
+Veraplata
+=
+Rajacieno
+Brazanegra
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+pasó
+recordar
+inapropiado
+múrloc
+múrlocs
+para
+jurista
+Mirando
+a menos que
+Desuello
+rotación
+revelación
+paquete
+legado
+puntos
+premios
+recuperación
+chicos
+puto
+comercio
+renunciar
+jaja
+el
+mucho
+Definitivamente
+Definitivamente
+raro
+recibir
+separado
+hasta
+su
+porque
+porque
+porque
+amigo
+cuál
+qué
+saber
+mañana
+mañana
+nadie
+yendo
+realmente
+probablemente
+solo
+con
+con
+por favor
+encantador
+encantador
 ]==])

@@ -656,7 +656,7 @@ Agro bourdons
 agro protecteurs
 agro protecteurs aura
 agro protecteurs script
-
+=
 Ah-ha
 hahaha
 ahaha
@@ -705,7 +705,7 @@ Visée des nains de fer
 Tirer pour blesser
 
 Visée
-
+=
 Jet d'air
 Bulles d'air
 Jaillissement d'air
@@ -1127,7 +1127,7 @@ Amulette de la vie fluide
 Amulette de la lune
 Amulette de vérivision
 Rituel de l'amulette
-
+un
 un honneur
 an windfur chat prompt
 an windfur compagnon aura
@@ -1402,7 +1402,7 @@ partout
 
 aod spécial
 aod spécial - vegard
-
+=
 cap AoE
 dégâts de zone
 soin de zone
@@ -3210,7 +3210,7 @@ Domination de la Balafre
 Rossée du mâtin détériorée
 Bataille dans le Temps
 Transformation de Battok
-
+parce que
 être
 être retour dans
 fais attention
@@ -6479,7 +6479,7 @@ peux pas arrêter riant
 peux pas type rapide
 peux pas travail
 pouvoir2
-
+=
 Annuler 85149
 Annuler l’activation
 Annuler Agatha
@@ -6977,7 +6977,7 @@ Purification du chaudron
 Corde du chaudron
 Sélectionneur de chaudron
 Touiller le chaudron
-
+=
 cause et effet
 Rendre fou
 causé
@@ -8878,7 +8878,7 @@ cadavre araignée apparaître
 cadavre araignée toile apparaître
 Téléportation du cadavre
 Appât ver de cadavre
-
+=
 Boisson correcte
 Période correcte
 correct traces
@@ -10831,7 +10831,7 @@ darmuk tuer crédit pulse
 darmuk tuer crédit à Maître
 Vigilance de Darmuk
 Sabre-de-nuit darnassien
-
+=
 Pennon d'aspirant de Darnassus
 Bannière de Darnassus
 Champion de Darnassus
@@ -12101,7 +12101,7 @@ Visuel de loup redoutable
 Charge de Navrebière
 Désarmement de Navrebière
 direct dégâts
-
+=
 directions
 Réalisateur
 Charge de navrecorne
@@ -12193,7 +12193,7 @@ Déconnexion
 déconnecté
 encore déconnecté
 disconnected de serveur
-
+=
 Visuel de la vague discordante
 réduction
 Découvrir
@@ -12344,7 +12344,7 @@ Dissiper
 Dissoudre l'armure
 Dissoudre du minerai
 Champ de dissonance
-
+=
 Traqueur de distance
 Flamme distante
 Distillation terminée
@@ -17640,7 +17640,7 @@ Pas de la forêt
 forêt ça va
 Talisman de prévoyance
 pour toujours
-
+=
 Crédit de la forge
 Braise de forge
 Feu de forge
@@ -18567,14 +18567,14 @@ Gantelets de dévotion déliée
 donné
 gavis greyshield crédit
 Briserune de Gavrock
-
+=
 gazban eau forme
 regard
 regard de occu'thar
 regard de le banshee
 regard de le betrayer
 regard de le noir prince
-
+=
 gdkp courir
 
 équipement
@@ -20198,7 +20198,7 @@ frapper2
 frappe fermer à maison
 frappe différent
 
-
+=
 hockey
 pute
 
@@ -20781,7 +20781,7 @@ impending victoire
 Important
 Important point
 Important2
-
+=
 impressionnant
 S'améliorer
 amélioré impie présence
@@ -20896,7 +20896,7 @@ intéressant chose
 Interface
 
 intérieurement criant
-
+=
 internet est retour
 internet allé bas
 Interruption
@@ -21091,7 +21091,7 @@ juste aile ça
 juste réveillé haut
 juste2
 juste3
-
+=
 points de justice
 
 justifier que
@@ -21609,7 +21609,7 @@ Spé principale
 tank principal
 principal-main
 maintenir
-
+=
 
 
 La majorité l'emporte
@@ -21678,7 +21678,7 @@ Maître de ghouls
 
 maîtrise
 maîtrise stat
-
+=
 pote
 
 mathematically mieux
@@ -21787,7 +21787,7 @@ miles mieux
 miles pire
 lait
 
-
+=
 
 esprit
 Attaque mentale
@@ -21809,8 +21809,8 @@ Niveau d’objet minimum
 
 minage
 
-
-
+=
+=
 
 miroir
 miroir image
@@ -21862,7 +21862,7 @@ mogu rune
 
 Cœur du Magma
 maman
-
+=
 Une minute de silence
 moment de le année
 élan
@@ -22088,7 +22088,7 @@ nerf ça
 nerves de acier
 nerveux
 
-
+=
 
 néant tempête
 Tempête du Néant
@@ -22393,7 +22393,7 @@ hors ligne pour a pendant
 souvent
 souvent2
 og joueur
-
+=
 Oh allez
 Oh là là
 oh homme
@@ -22547,7 +22547,7 @@ optimal rotation
 
 
 optimize ton temps
-
+=
 optionnel boss
 ou
 ou autre
@@ -22641,7 +22641,7 @@ pack de wolves
 packet Défaites
 padding journaux
 
-
+=
 payé
 payé service
 douleur
@@ -22662,9 +22662,9 @@ panique attaque
 pantalon
 papier
 
-
+=
 Pardon
-
+=
 parc
 
 parlement
@@ -22699,7 +22699,7 @@ chemin de givre
 pathétique
 patience est un virtue
 La patience paie
-
+=
 patrouille
 patrouille ici
 
@@ -22813,7 +22813,7 @@ furieux
 
 
 endroit
-
+=
 endroits
 peste sangsue
 peste frappe
@@ -22884,7 +22884,7 @@ point de non retour
 poison
 Empoisonné
 arme d'hast
-
+=
 Poli
 political Groupe
 politique
@@ -22916,9 +22916,9 @@ portail à
 portals sont en haut
 
 
-
+=
 positif
-
+=
 peut-être
 poteau
 poteau que
@@ -22999,9 +22999,9 @@ Principal
 
 
 
-
+=
 princesse
-
+=
 prio sur soigneur
 prio sur tank
 prior à
@@ -23011,7 +23011,7 @@ priorité
 priorité cible
 prison
 prix
-
+=
 pro joueur
 
 probablement
@@ -23118,7 +23118,7 @@ Quête terminée
 quête échoué
 quête giver
 Quêtes
-
+=
 questionable choix
 quêtes
 file
@@ -23386,7 +23386,7 @@ responsable
 reste
 redémarrer
 
-
+=
 Au repos
 resto druide
 resto chaman
@@ -23442,7 +23442,7 @@ droite tour
 droit2
 
 anneau
-
+=
 rip éteint
 rip le bandaid off
 
@@ -23689,7 +23689,7 @@ seconde temps
 Second souffle
 deuxième2
 Secondaires
-
+=
 Arme secrète
 Les secrets de l'empire
 voir
@@ -23884,7 +23884,7 @@ soupirer
 signe
 S’inscrire
 sign en haut pour Raid
-
+=
 Inscrit(e)
 considérablement mieux
 considérablement pire
@@ -23912,7 +23912,7 @@ similaire
 
 
 
-
+=
 
 depuis
 depuis World of Warcraft
@@ -23933,7 +23933,7 @@ assis-toi
 
 assis
 sitting dehors
-
+=
 Abdos
 Six
 seize
@@ -24394,7 +24394,7 @@ plus fort
 plus fort ensemble
 
 
-
+=
 Têtu
 coincé dans trafic
 étudiant
@@ -24409,7 +24409,7 @@ Requin en colère étourdi
 stupide
 stupide fucker
 stupide2
-
+=
 
 sub temps
 sujet
@@ -24478,10 +24478,10 @@ soutien2
 
 sûr
 Pas de souci
-
+=
 
 chirurgie
-
+=
 Fête surprise
 surpris
 
@@ -24530,7 +24530,7 @@ changeant stratégie
 Système
 
 Tabard
-
+=
 
 
 tailleur
@@ -25351,7 +25351,7 @@ laid
 
 
 
-
+=
 
 
 
@@ -25541,7 +25541,7 @@ victoire ruée
 Vidéo
 vidéo jeu
 
-
+=
 
 Violent
 violet
@@ -26401,18 +26401,18 @@ monsieur
 
 
 nan
-
+=
 appelant
+=
 
-
-
+=
 vais
 veux
 donne-moi
 sais pas
 un peu
 genre
-
+parce que
 plus maintenant
 chaquecorps
 
@@ -26433,13 +26433,13 @@ utilisé
 jamais
 loin
 beaucoup
-
+=
 femmes
 cas
 y compris
 hommes
 boulot
-
+=
 utilise
 par
 cours
@@ -26448,7 +26448,7 @@ signifie
 nouvelles
 capable
 autres
-
+=
 fait
 célibataire
 autre
@@ -26460,7 +26460,7 @@ futur
 si
 plus loin
 majeur
-
+=
 disponible
 ancien
 gamins
@@ -26475,18 +26475,18 @@ tableau
 coût
 semble
 problème
-
+=
 résultats
 terme
-
-
+=
+=
 inclure
-
-
+=
+=
 arrivé
 personnel
 sécurité
-
+=
 arriver
 en ligne
 privé
@@ -26494,7 +26494,7 @@ problèmes
 droits
 sens
 vue
-
+=
 je suppose
 intérêt
 plus longtemps
@@ -26503,9 +26503,9 @@ zones
 est devenu
 livres
 fournir
-
+=
 relation
-
+=
 valeur
 officiel
 taux
@@ -26531,7 +26531,7 @@ actuellement
 course à pied
 sembler
 simplement
-
+=
 a commencé
 silhouette
 ceux-là
@@ -26548,22 +26548,22 @@ risque
 balle
 carte
 cas
-
+=
 pour cent
 récent
 droit
 visiter
 autorisé
-
+=
 croissance
 inclus
 réponse
 spécifique
-
+=
 limité
 requis
 dépensé
-
+=
 regardant
 ajout
 différence
@@ -26573,29 +26573,29 @@ texte
 féminin
 individuel
 principal
-
+=
 particulier
 région
-
+=
 sorte
 tout au long
 tournée
 au-delà
-
-
+=
+=
 nombres
 important
 préféré
 niveaux
 gérant
-
+=
 posté
 sécurité
 ça a l'air
 équipes
 annoncé
 demandant
-
+=
 continué
 coûte
 conçu
@@ -26612,14 +26612,14 @@ juge
 lignes
 matériau
 nommé
-
+=
 produit
 normal
 unité
 ouvriers
 fonctionnalités
 croissant
-
+=
 majorité
 voulu dire
 ouverture
@@ -26631,21 +26631,21 @@ raisons
 week-end
 me demande
 comparé
-
+=
 terminé
-
+=
 imaginer
-
+=
 manque
 dernier
-
+=
 plus vieux
 passé
 photos
 activités
 compétition
-
-
+=
+=
 augmenté
 chance
 noms
@@ -26656,7 +26656,7 @@ directement
 conduite
 plus grand
 le plus grand
-
+=
 remarquer
 planification
 montré
@@ -26677,11 +26677,11 @@ montrant
 utilise
 commentaires
 sens
-
+=
 activité
 appli
 prétend
-
+=
 chaleur
 plus haut
 situé
@@ -26693,29 +26693,29 @@ marchant
 échange
 découverte
 placé
-
+=
 atteint
 balade
-
+=
 signé
-
+=
 portant
 animaux
 apparaît
 idées
 gardant
-
+=
 levé
-
+=
 chansons
 est apparu
 devient
 couvert
-
+=
 mentionné
 surtout
 propriétaire
-
+=
 auparavant
 réaliser
 rester
@@ -26723,7 +26723,7 @@ rester
 séparé
 vues
 jouer la comédie
-
+=
 génération
 plus grand
 profil
@@ -26731,7 +26731,7 @@ revenu
 siège
 semblait
 compréhension
-
+=
 autorité
 devenant
 mémoire
@@ -26756,7 +26756,7 @@ jusqu'à
 ennui
 vidéos
 clients
-
+=
 produire
 fusillade
 fermer
@@ -26766,7 +26766,7 @@ terminé
 copie
 cher
 chiens
-
+=
 hôte
 prouver
 milliers
@@ -26779,10 +26779,10 @@ réussi
 demande officielle
 bâton
 beauté
-
+=
 finit
 existant
-
+=
 paie
 augmenter
 responsabilité
@@ -26807,31 +26807,31 @@ mentionner
 ordres
 côtés
 étapes
-
+=
 goût
 décisions
 entré
 entièrement
-
-
+je vais
+=
 liens
 compte
 paire
 morceaux
-
+=
 supérieur
 regardé
 disposé
-
-
+=
+=
 apportant
 capacité
-
+=
 devoir
 sentiments
 volant
 mélanger
-
+=
 enlever
 signes
 dépenses
@@ -26843,7 +26843,7 @@ foule
 rempli
 destiné
 pouvoirs
-
+=
 costume
 comportement
 corps
@@ -26851,7 +26851,7 @@ frères
 créant
 a grandi
 listé
-
+=
 à l'origine
 prévu
 ensembles
@@ -26893,7 +26893,7 @@ intérêts
 interne
 lettres
 écoutant
-
+=
 meute
 enregistré
 relativement
@@ -26919,7 +26919,7 @@ facteurs
 faute
 poser
 lumières
-
+=
 mélangé
 correctement
 réduit
@@ -26934,14 +26934,14 @@ exemples
 viré
 identifié
 lancé
-
+=
 remarqué
 passant
-
+=
 restant
 marqué
 tirs
-
+=
 chaque fois que
 inquiet
 permettant
@@ -26950,9 +26950,9 @@ crise
 livré
 estimé
 mineur
-
+=
 opposé
-
+=
 resté
 sélection
 servir
@@ -26976,7 +26976,7 @@ parfaitement
 recommander
 référé
 chercher
-
+=
 incapable
 vexé
 aile
@@ -26989,7 +26989,7 @@ marchandises
 pendre
 infos
 principalement
-
+=
 offre
 réserve
 retours
@@ -27010,7 +27010,7 @@ apprécié
 expliqué
 visages
 matchs
-
+=
 mouvement
 réalisé
 s'inscrire
@@ -27039,8 +27039,8 @@ favori
 bazar
 normalement
 survenu
-
-
+=
+=
 plaisir
 poste
 stockage
@@ -27049,36 +27049,36 @@ serré
 finalement
 contrairement à
 bouton
-
+=
 pleurant
 selon
-
-
+=
+=
 fréquemment
 grâce
 j'espère
 identifier
-
+=
 posé
 ce dernier
 objet
 partenaires
 performant
-
+=
 promouvoir
 chambres
 sévère
 supposer
 victime
 victimes
-
+=
 assister
 choisit
 profondeur
 gagné
-
+=
 expériences
-
+=
 en route
 manière
 origine
@@ -27093,16 +27093,16 @@ sûrement
 astuce
 mis à jour
 vérifié
-
-
+=
+=
 portes
 motivé
-
+=
 excitant
 fortement
-
+=
 lié
-
+=
 imprimer
 quitter
 refusé
@@ -27124,7 +27124,7 @@ frais
 hauteur
 laissant
 officiellement
-
+=
 cru
 régions
 représenté
@@ -27141,11 +27141,11 @@ bref
 conduite
 décennie
 différences
-
+=
 exprimé
 fantaisie
 immédiat
-
+=
 reconnaître
 reconnu
 inscrit
@@ -27154,7 +27154,7 @@ montant
 saisons
 survivre
 témoin
-
+=
 enfance
 comparaison
 couvre
@@ -27162,7 +27162,7 @@ détaillé
 tarif
 blessé
 genres
-
+=
 objets
 opposé
 organisé
@@ -27170,15 +27170,15 @@ protégé
 buts
 citation
 déclarations
-
+=
 jurer
-
+=
 cravate
 tendance
-
+=
 approbation
 tentatives
-
+=
 contenir
 œufs
 équivalent
@@ -27325,15 +27325,15 @@ souffrir
 
 état
 états
-
+=
 uni
 tribunal
 université
-
+=
 développement
-
+=
 médias
-
+=
 politique
 éducation
 fac
@@ -27351,67 +27351,67 @@ société
 ajouté
 médical
 facture
-
+=
 pays
 fédéral
 gestion
-
+=
 
 propriété
 économique
-
+=
 technologie
 site web
 conseil
 financier
-
+=
 carrière
 publié
 systèmes
 écoles
-
+=
 ministre
 produits
-
+=
 siècle
 réseau
 fourni
 ventes
-
-
+=
+=
 capitale
 comité
 conférence
-
-
-
+=
+=
+=
 traitement
 occidental
 campagne
 décrit
 emplois
 études
-
+=
 revenu
 déclaration
-
+=
 développé
 secrétaire
 histoires
 annuel
 contrat
 familles
-
-
-
-
-
+=
+=
+=
+=
+=
 opération
 organisation
 analyse
 pourboire
 mariage
-
+=
 établi
 programmes
 archives
@@ -27421,7 +27421,7 @@ lois
 partis
 plante
 accord
-
+=
 tarifs
 agence
 cellule
@@ -27432,7 +27432,7 @@ salle
 masse
 officiers
 opérations
-
+=
 produit
 candidature
 entretien
@@ -27445,7 +27445,7 @@ discours
 villes
 demande
 moteur
-
+=
 du sud
 marque
 centime
@@ -27464,19 +27464,19 @@ projets
 président
 édition
 institut
-
+=
 firme
 télévision
-
+=
 oriental
 fonction
-
+=
 matériaux
 normes
-
+=
 drogues
 logement
-
+=
 travail
 direction
 logiciel
@@ -27487,18 +27487,18 @@ culturel
 enquête
 fonctionnant
 présenté
-
+=
 jeunesse
 fonds
-
+=
 modèles
-
-
+=
+=
 déclaré
 enseignants
-
+=
 baie
-
+=
 chiffres
 formulaires
 émis
@@ -27514,7 +27514,7 @@ fournissant
 régional
 enseignement
 fenêtres
-
+=
 récompenses
 climat
 communautés
@@ -27525,12 +27525,12 @@ plantes
 politiques
 proposé
 achat
-
-
+=
+=
 rencontres
 garantir
 environnemental
-
+=
 main-d'œuvre
 soldats
 avocat
@@ -27544,17 +27544,17 @@ lancement
 natif
 suprême
 sondage
-
+=
 arbres
 écrivain
 accusations
-
+=
 exprimer
 formé
 fonctionnaires
 effectué
 relations
-
+=
 affaires
 appel
 artistes
@@ -27565,10 +27565,10 @@ adulte
 juriste
 mesures
 organisations
-
+=
 nécessite
 scientifique
-
+=
 abus
 commerces
 élections
@@ -27576,27 +27576,27 @@ installations
 libéral
 secteur
 rues
-
+=
 sous
-
+=
 propriétés
 impôts
 actes
 avion
-
+=
 arrêté
 conflit
 corporatif
 débat
-
-
-
+=
+=
+=
 mesdames
 résidents
 recettes
 troupes
 camion
-
+=
 autorités
 couverture
 élu
@@ -27606,7 +27606,7 @@ stade
 magasins
 éditeur
 prison
-
+=
 véhicules
 voté
 vote
@@ -27631,20 +27631,20 @@ affecter
 nommé
 armé
 circonstances
-
+=
 préoccupations
-
+=
 genre
-
+=
 mené
 définition
 indépendance
-
+=
 académique
 académie
 chimique
-
-
+=
+=
 émission
 représentant
 plan
@@ -27659,7 +27659,7 @@ conducteurs
 emploi
 exclusif
 fabrication
-
+=
 premier ministre
 révolution
 carbone
@@ -27696,18 +27696,18 @@ vapeur
 subi
 théâtre
 adopté
-
+=
 clinique
-
+=
 défense
 intitulé
 allons-y
 prêts
 plastique
-
+=
 âgé
-
-
+=
+=
 employé
 
 mensuel
@@ -27790,7 +27790,7 @@ idéal
 blessures
 
 
-
+=
 cueillir
 ravi
 procédure
@@ -27823,7 +27823,7 @@ bureau
 épisodes
 agriculteurs
 terrain
-
+utile
 horreur
 étiquette
 verrouillé
@@ -27886,7 +27886,7 @@ montants
 confort
 contrôles
 fissure
-
+=
 
 ingénieurs
 aliments
@@ -28020,13 +28020,13 @@ façonné
 
 
 matières
-
+c'est nul
 
 valide
 
 présumé
 
-
+=
 flic
 ruisseau
 émotions
@@ -28771,7 +28771,7 @@ touchant
 
 rebondissement
 chômage
-
+unité
 téléspectateurs
 vents
 réveillé
@@ -29170,7 +29170,7 @@ criminels
 récolte
 personnes âgées
 éliminer
-
+meilleur
 subventions
 
 informer
@@ -29836,7 +29836,7 @@ diagnostiqué
 
 tremper
 troublant
-
+=
 robes
 
 éliminé
@@ -30017,7 +30017,7 @@ survivant
 ainsi
 seuil
 pneus
-
+=
 tribus
 coffre
 incertitude
@@ -30136,7 +30136,7 @@ harcèlement
 chapeaux
 insérer
 alcool fort
-
+=
 appareillé
 foiré
 musicien
@@ -30279,7 +30279,7 @@ fossile
 
 fret
 générant
-
+=
 honnêteté
 inapproprié
 nourrisson
@@ -30672,7 +30672,7 @@ bond
 localiser
 serrures
 gère
-
+=
 modélisation
 
 
@@ -30910,7 +30910,7 @@ surnom
 observateur
 au large
 facultatif
-
+=
 garé
 pâte
 pionnier
@@ -31107,7 +31107,7 @@ positivement
 empêche
 profils
 poursuivi
-
+=
 
 assis
 
@@ -32980,7 +32980,7 @@ délinquant
 
 chevauchement
 
-
+jeter un œil
 pentagone
 poterie
 
@@ -33904,7 +33904,7 @@ critiquer
 
 
 
-
+=
 
 
 
@@ -35308,7 +35308,7 @@ montures
 
 
 
-
+s'il vous plaît
 
 
 
@@ -35671,16 +35671,16 @@ joueurs occasionnels
 pinailler
 schéma
 élixirs
-
-
+=
+=
 brassard
 enchantements
 montée de niveau
 montée de niveau
-
-
+=
+=
 endu
-
+=
 force
 puissance des sorts
 paladin sacré
@@ -35691,9 +35691,9 @@ canadien
 immaculé
 croisé
 Prison
-
-
-
+=
+=
+=
 crochetage de serrure
 vous tous
 sûrement
@@ -35718,7 +35718,7 @@ joueurs sociaux
 MP
 mar
 jeu
-
+=
 conneries
 inébranlable
 reconnecté
@@ -35730,13 +35730,13 @@ soigneurs
 dissipation
 laisse-moi
 perso
-
+=
 bref
-
+=
 Jésus
 pet
 promulguer
-
+=
 métier à tisser
 de sa femme
 mendiant
@@ -35749,7 +35749,7 @@ transmu
 où est
 le temps
 marche
-
+=
 nuggets
 Hurlevent
 PV
@@ -35766,19 +35766,141 @@ parce que
 tunique
 ancien
 papas
-
+=
 républicains
 caca
 colliers
 sangs
 s
-
-
+=
+=
 crochetage
 du clochard
-
+=
 commissaire-priseur
 crocheter
-
+=
 ooh
+Prison
+Étoffe lunaire
+Tisse-mage
+Étoffe runique
+Gangrétoffe
+=
+Grumegueules
+Diablosaure
+Scorpide
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Rochenoire
+Ombrecroc
+Strangleronce
+Pins-Argentés
+Carmines
+Tarides
+Maleterres
+Chanteguerre
+Cabestan
+Vrai-argent
+=
+Tranchebauge
+Brassenoire
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+arrivé
+se rappeler
+inapproprié
+=
+=
+pour
+juriste
+Regarde
+à moins que
+Dépeçage
+rotation
+révélation
+colis
+héritage
+=
+récompenses
+récupération
+les gars
+putain de
+échange
+quitter
+mdr
+le
+beaucoup
+Carrément
+Carrément
+bizarre
+recevoir
+séparé
+jusqu'à
+leur
+parce que
+parce que
+parce que
+ami
+quel
+quoi
+savoir
+demain
+demain
+personne
+allant
+vraiment
+probablement
+juste
+avec
+avec
+s'il vous plaît
+enchanteur
+enchanteur
 ]==])

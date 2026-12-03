@@ -45,7 +45,7 @@ RCT_PACK("fi", "Finnish (Suomi)", [==[
 7th legioona ketju ase
 80 jaardi talutin
 
-
+∅
 vilu juoksee ylös sinun selkäranka
 sulje kutsu
 yleinen kivi
@@ -656,7 +656,7 @@ agro drones
 agro suojelijat
 agro suojelijat aura
 agro suojelijat script
-
+=
 Ahaa
 
 
@@ -1127,7 +1127,7 @@ amuletti virtaava elämä
 amuletti kuu
 amuletti truesight
 amuletti ritual
-
+∅
 kunnia
 windfur kissa prompt
 windfur kumppani aura
@@ -1402,7 +1402,7 @@ missä tahansa
 
 aod erityinen
 aod erityinen - vegard
-
+=
 aoe raja
 aoe vahinko
 aoe paranna
@@ -2705,7 +2705,7 @@ aysa kaatui laiva vartija aura
 aysa vartija aura
 aysa tuuli chamber vartija aura
 
-
+=
 azeroth palava
 azil visuaalinen
 azjentus bm sano 000
@@ -3210,7 +3210,7 @@ battlescar herruus
 battleworn piiskaa terä
 battling läpi aika
 battok muuta
-
+koska
 olla
 olla takaisin
 olla varovainen
@@ -10831,7 +10831,7 @@ darmuk tapa krediitti pulssi
 darmuk tapa krediitti mestari
 darmuk's valppaus
 
-
+=
 darnassus pyrkijän viiri
 darnassus lippu
 darnassus mestari
@@ -12704,7 +12704,7 @@ dowse ikuinen liekki
 
 torkkuminen
 dozing aura viive
-
+=
 dps loitsija kriitti vahinko bonus
 dps tarkista
 dps nopeampi
@@ -18574,7 +18574,7 @@ katse occu'thar
 katse banshee
 katse betrayer
 katse musta prinssi
-
+=
 gdkp juokse
 BKT
 varuste
@@ -19877,7 +19877,7 @@ oli tunne
 oli hyvä unelma
 oli painajainen
 oli ei
-
+=
 
 
 rakeet
@@ -20198,7 +20198,7 @@ osuma2
 hits sulje koti
 hits erilainen
 
-
+=
 jääkiekko
 
 
@@ -22662,7 +22662,7 @@ paniikki hyökkäys
 housut
 paperi
 halvaus
-
+parasosiaalinen
 Anteeksi kuinka
 Pariisi
 puisto
@@ -23102,7 +23102,7 @@ laittaa
 puts asiat context
 puts asiat näkökulma
 
-
+=
 pvp pelaaminen
 pvp voima
 
@@ -24815,7 +24815,7 @@ se on väärä
 thats clip
 thats kaikki bosses
 thats menossa minun compilation
-
+∅
 
 alue on secure
 kuten
@@ -26405,14 +26405,14 @@ jep
 kutsu
 ruusu
 saatu
-
+=
 aio
 haluta
 anna mulle
 en tiiä
 vähän
 vähän
-
+koska
 enää
 jokainenkeho
 hautausurakoitsija
@@ -26441,7 +26441,7 @@ miehet
 työ
 palvelu
 käyttäen
-
+=
 kurssi
 vähiten
 tarkoittaa
@@ -26531,7 +26531,7 @@ ulkomainen
 rotu
 vaikuttaa
 yksinkertaisesti
-
+=
 alkoi
 hahmo
 ne
@@ -26612,7 +26612,7 @@ tuomari
 linjat
 materiaali
 nimetty
-
+=
 tuote
 tavallinen
 yksikkö
@@ -26812,7 +26812,7 @@ maku
 päätökset
 astui sisään
 kokonaan
-
+aion
 alustava
 linkit
 merkitsee
@@ -27332,7 +27332,7 @@ yliopisto
 kansainvälinen
 kehitys
 palvelut
-
+=
 ei
 poliittinen
 koulutus
@@ -27377,13 +27377,13 @@ vuosisata
 verkosto
 tarjottu
 myynti
-
+=
 yhdistys
 pääkaupunki
 komitea
 konferenssi
 väestö
-
+=
 asema
 hoito
 läntinen
@@ -27432,7 +27432,7 @@ halli
 massa
 upseerit
 toiminnot
-
+=
 tuotettu
 hakemus
 haastattelu
@@ -27576,7 +27576,7 @@ tilat
 liberaali
 sektori
 kadut
-
+=
 ali
 rahoitus
 ominaisuudet
@@ -29836,7 +29836,7 @@ diagnosoitu
 mitat
 kastaa
 häiritsevä
-
+=
 mekot
 
 eliminoitu
@@ -32363,7 +32363,7 @@ kiinnittää
 
 
 
-
+halvin
 
 
 
@@ -32862,7 +32862,7 @@ painajaiset
 
 
 
-
+mieluiten
 
 
 
@@ -32980,7 +32980,7 @@ varo
 
 
 
-
+kurkistaa
 
 
 
@@ -35308,7 +35308,7 @@ ratsut
 
 
 
-
+ole hyvä
 
 
 
@@ -35672,7 +35672,7 @@ saivarrella
 piirustus
 eliksiirit
 torium
-
+=
 rannesuoja
 lumoukset
 tasojen nosto
@@ -35692,7 +35692,7 @@ koskematon
 ristiretkeläinen
 Vankila
 arkaniitti
-
+=
 murlocit
 tiirikoida
 te kaikki
@@ -35752,7 +35752,7 @@ marssi
 väistämätön
 nugetit
 stormwind
-
+=
 lasten
 lasten
 Kalifornia
@@ -35772,13 +35772,135 @@ kakkia
 kaulakorut
 veret
 s
-
+=
 mobit
 tiirikointi
 kulkurin
-
+=
 huutokaupanpitäjä
 tiirikoida
 anaali
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+tapahtui
+muista
+sopimaton
+=
+murlocit
+varten
+lakimies
+katsoo
+ellei
+nylkeminen
+kierto
+ilmestys
+paketti
+perintö
+pisteet
+palkinnot
+toipuminen
+pojat
+vitun
+kauppa
+lopettaa
+haha
+∅
+paljon
+ehdottomasti
+ehdottomasti
+outo
+vastaanota
+erillinen
+kunnes
+heidän
+koska
+koska
+koska
+ystävä
+mikä
+mitä
+tietää
+huomenna
+huomenna
+ei kukaan
+menossa
+todella
+luultavasti
+vain
+kanssa
+kanssa
+ole hyvä
+lumooja
+lumooja
 ]==])

@@ -45,7 +45,7 @@ RCT_PACK("hr", "Croatian (Hrvatski)", [==[
 7th legija lanac puška
 80 jarda povodac
 
-
+∅
 hladnoća trči gore tvoj kralježnica
 zatvori poziv
 običan kamen
@@ -656,7 +656,7 @@ agro drones
 agro zaštitnici
 agro zaštitnici aura
 agro zaštitnici script
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ amulet od tekući život
 amulet od mjesec
 amulet od truesight
 amulet ritual
-jedan
+∅
 jedan čast
 jedan windfur mačka prompt
 jedan windfur pratitelj aura
@@ -1402,7 +1402,7 @@ bilo gdje
 
 aod poseban
 aod poseban - vegard
-
+=
 aoe granica
 aoe šteta
 aoe liječi
@@ -2705,7 +2705,7 @@ aysa srušio brod čuvar aura
 aysa čuvar aura
 aysa vjetar chamber čuvar aura
 
-
+=
 azeroth gorući
 azil vizualni
 azjentus bm reci 000
@@ -3210,7 +3210,7 @@ battlescar dominacija
 battleworn mlati oštrica
 battling kroz vrijeme
 battok preobrazi
-
+jer
 biti
 biti nazad u
 biti oprezan
@@ -10249,7 +10249,7 @@ cub's cravings dovršenje
 cube zraka
 cube eksplodiraj
 cube tlo stanje
-
+rogonja
 cudgel od saronite pravda
 znak anduin interrogation
 znak dragonmaw minions do nestanak
@@ -10831,7 +10831,7 @@ darmuk ubij kredit puls
 darmuk ubij kredit do gospodar
 darmuk's budnost
 
-
+=
 darnassus aspiranta zastavica
 darnassus barjak
 darnassus prvak
@@ -12193,7 +12193,7 @@ Prekid veze
 isključen
 disconnected opet
 disconnected od server
-
+=
 discordant nalet vizualni
 popust
 Otkriti
@@ -12704,7 +12704,7 @@ dowse vječan plamen
 
 drijemanje
 dozing aura odgoda
-
+=
 dps čarobnjak krit šteta bonus
 dps provjeri
 dps brži
@@ -18574,7 +18574,7 @@ pogled od occu'thar
 pogled od banshee
 pogled od betrayer
 pogled od crn princ
-
+=
 gdkp trči
 
 oprema
@@ -19613,7 +19613,7 @@ gob odred gospodar otkucaj srca
 gob odred gospodar prizovi
 gob odred novak
 gob odred čarolija nadjačaj
-
+=
 goblin sve-u-1-der pojas shocker
 goblin balon jaši
 
@@ -20198,7 +20198,7 @@ pogodak2
 hits zatvori do dom
 hits različit
 
-
+=
 hokej
 
 
@@ -22662,7 +22662,7 @@ panika napad
 hlače
 papir
 paraliza
-
+parasocijalan
 Molim
 Pariz
 park
@@ -23102,7 +23102,7 @@ stavlja
 puts stvari u context
 puts stvari u perspektiva
 
-
+=
 pvp igranje
 pvp moć
 
@@ -24815,7 +24815,7 @@ to je pogrešan
 thats clip
 thats sve bosses
 thats ide u moj compilation
-
+∅
 
 područje je secure
 kao
@@ -26405,14 +26405,14 @@ aha da
 zov
 ruža
 dobiven
-
+=
 ću
 želim
 daj mi
 nemam pojma
 nekako
 otprilike
-
+jer
 više ne
 svakitijelo
 pogrebnik
@@ -26488,7 +26488,7 @@ osobni
 sigurnost
 par
 dogoditi se
-
+=
 privatni
 problemi
 prava
@@ -26509,7 +26509,7 @@ izvor
 vrijednost
 službeni
 stopa
-
+=
 slika
 grupe
 na
@@ -26531,7 +26531,7 @@ strani
 rasa
 činiti se
 jednostavno
-
+=
 počeo
 figura
 oni
@@ -26612,7 +26612,7 @@ sudac
 linije
 materijal
 nazvan
-
+=
 proizvod
 redovan
 jedinica
@@ -26812,7 +26812,7 @@ okus
 odluke
 ušao
 potpuno
-
+ja ću
 početni
 linkovi
 bitno je
@@ -26976,7 +26976,7 @@ savršeno
 preporučiti
 upućen
 tražiti
-
+=
 nesposoban
 uzrujan
 krilo
@@ -26987,7 +26987,7 @@ zabava
 polja
 roba
 visjeti
-
+=
 uglavnom pretežno
 maksimum
 nudeći
@@ -27337,7 +27337,7 @@ ne
 politički
 obrazovanje
 koledž
-
+=
 odjel
 seks
 vojni
@@ -27377,13 +27377,13 @@ stoljeće
 mreža
 pruženo
 prodaja
-
+=
 udruga
 glavni grad
 odbor
 konferencija
 stanovništvo
-
+=
 postaja
 liječenje bolesti
 zapadni
@@ -27432,7 +27432,7 @@ dvorana
 masa
 časnici
 operacije
-
+=
 proizveden
 aplikacija
 intervju
@@ -27823,7 +27823,7 @@ struja
 epizode
 poljoprivrednici
 tereni
-
+koristan
 horor
 
 zaključan
@@ -28839,7 +28839,7 @@ duše
 ukrao
 transakcija
 
-
+=
 
 
 puhanje
@@ -31348,7 +31348,7 @@ preuzimanje
 portreti
 točeći
 prestižan
-
+upit
 količine
 polumjer
 štafeta
@@ -32363,7 +32363,7 @@ pričvrstiti
 
 
 
-
+najjeftiniji
 
 
 
@@ -32862,7 +32862,7 @@ noćne more
 
 
 
-
+po mogućnosti
 
 
 
@@ -32980,7 +32980,7 @@ pazi
 
 
 
-
+zaviriti
 
 
 
@@ -35308,7 +35308,7 @@ jahaće životinje
 
 
 
-
+molim
 
 
 
@@ -35692,7 +35692,7 @@ netaknut
 križar
 Tamnica
 arkanit
-
+=
 murloci
 obijati brave
 vi svi
@@ -35752,7 +35752,7 @@ marš
 neumoljiv
 nuggetsi
 stormwind
-
+=
 dječja
 dječja
 Kalifornija
@@ -35772,13 +35772,135 @@ kakati
 ogrlice
 krvi
 s
-
+=
 mobovi
 otvaranje brava
 beskućnikov
-
+=
 dražbovatelj
 obijati
 analni
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+dogodilo se
+zapamti
+neprikladan
+=
+murloci
+za
+pravnik
+gleda
+osim ako
+deranje kože
+rotacija
+otkrivenje
+paket
+nasljeđe
+bodovi
+nagrade
+oporavak
+dečki
+jebeni
+trgovina
+odustati
+haha
+∅
+puno
+definitivno
+definitivno
+čudan
+primi
+odvojen
+dok
+njihov
+jer
+jer
+jer
+prijatelj
+koji
+što
+znati
+sutra
+sutra
+nitko
+ide
+stvarno
+vjerojatno
+samo
+s
+s
+molim
+čarobnjak
+čarobnjak
 ]==])

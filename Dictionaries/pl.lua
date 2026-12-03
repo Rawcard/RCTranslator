@@ -45,7 +45,7 @@ RCT_PACK("pl", "Polish (Polski)", [==[
 7th legion łańcuch broń
 80 jd smycz
 
-
+∅
 chłód biegnie w górę twój kręgosłup
 zamknij wezwanie
 pospolity skała
@@ -656,7 +656,7 @@ agresja drones
 agresja opiekunowie
 agresja opiekunowie aura
 agresja opiekunowie script
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ amulet z płynący życie
 amulet z księżyc
 amulet z truesight
 amulet ritual
-jeden
+∅
 jeden honor
 jeden windfur kot prompt
 jeden windfur towarzysz aura
@@ -1402,7 +1402,7 @@ gdziekolwiek
 
 aod specjalny
 aod specjalny - vegard
-
+=
 aoe limit
 aoe obrażenia
 aoe lecz
@@ -2705,7 +2705,7 @@ aysa rozbił statek strażnik aura
 aysa strażnik aura
 aysa wiatr chamber strażnik aura
 
-
+=
 azeroth płonący
 azil wizualny
 azjentus bm powiedz 000
@@ -3210,7 +3210,7 @@ battlescar dominacja
 battleworn okładaj ostrze
 battling przez czas
 battok przemiana
-
+ponieważ
 być
 być z powrotem w
 być ostrożny
@@ -10249,7 +10249,7 @@ cub's cravings ukończenie
 cube promień
 cube wybuchnij
 cube ziemia stan
-
+rogacz
 cudgel z saronite sprawiedliwość
 sygnał anduin interrogation
 sygnał dragonmaw minions do zniknięcie
@@ -10831,7 +10831,7 @@ darmuk zabij zaliczenie puls
 darmuk zabij zaliczenie do mistrz
 darmuk's czujność
 
-
+=
 darnassus aspiranta proporzec
 darnassus sztandar
 darnassus mistrz
@@ -12704,7 +12704,7 @@ dowse wieczny płomień
 
 drzemanie
 dozing aura opóźnienie
-
+=
 dps rzucający trafienie krytyczne obrażenia bonus
 dps sprawdź
 dps szybciej
@@ -18574,7 +18574,7 @@ spojrzenie z occu'thar
 spojrzenie z banshee
 spojrzenie z betrayer
 spojrzenie z czarny książę
-
+=
 gdkp biegnij
 PKB
 ekwipunek
@@ -19877,7 +19877,7 @@ miał uczucie
 miał dobry sen
 miał koszmar
 miał nie
-
+=
 
 
 grad
@@ -20198,7 +20198,7 @@ trafienie2
 hits zamknij do dom
 hits inny
 
-
+=
 hokej
 
 
@@ -22662,7 +22662,7 @@ panika atak
 spodnie
 papier
 paraliż
-
+paraspołeczny
 Słucham
 Paryż
 park
@@ -23102,7 +23102,7 @@ kładzie
 puts rzeczy w context
 puts rzeczy w perspektywa
 
-
+=
 pvp granie
 pvp moc
 ognisty wybuch
@@ -24815,7 +24815,7 @@ to jest zły
 thats clip
 thats wszystko bosses
 thats idąc w mój compilation
-
+∅
 
 obszar jest secure
 jako
@@ -26405,14 +26405,14 @@ jup
 wołanie
 róża
 otrzymany
-
+=
 zamierzam
 chcę
 daj mi
 nie wiem
 trochę
 trochę
-
+ponieważ
 już
 wszyscy
 grabarz
@@ -26488,7 +26488,7 @@ osobisty
 bezpieczeństwo
 para
 zdarzyć się
-
+=
 prywatny
 problemy
 prawa
@@ -26509,7 +26509,7 @@ związek
 wartość
 oficjalny
 stawka
-
+=
 obrazek
 grupy
 na
@@ -26531,7 +26531,7 @@ obcy
 rasa
 wydawać się
 po prostu
-
+=
 zaczął
 postać
 te
@@ -26575,7 +26575,7 @@ indywidualny
 wiodący
 mile
 szczególny
-
+=
 sekcja
 rodzaj
 wszędzie
@@ -26612,7 +26612,7 @@ sędzia
 linie
 materiał
 nazwany
-
+=
 produkt
 zwykły
 jednostka
@@ -26628,12 +26628,12 @@ fizyczny
 osiągnąć
 największy
 powody
-
+=
 zastanawiam się
 w porównaniu
 wysiłek
 skończył
-
+=
 wyobrazić
 wpływ
 brak
@@ -26731,7 +26731,7 @@ wrócił
 siedzenie
 wydawało się
 zrozumienie
-
+=
 władza
 stając się
 pamięć
@@ -26812,7 +26812,7 @@ smak
 decyzje
 wszedł
 całkowicie
-
+będę
 początkowy
 linki
 ma znaczenie
@@ -26851,7 +26851,7 @@ bracia
 tworzę
 urósł
 wymieniony
-
+=
 pierwotnie
 zaplanowany
 zestawy
@@ -26893,7 +26893,7 @@ zainteresowania
 wewnętrzny
 listy
 słuchając
-
+=
 paczka
 nagrany
 stosunkowo
@@ -26976,7 +26976,7 @@ idealnie
 polecić
 skierowany
 szukać
-
+=
 niezdolny
 zdenerwowany
 skrzydło
@@ -26987,7 +26987,7 @@ rozrywka
 pola
 towary
 wisieć
-
+=
 głównie
 maksimum
 oferując
@@ -27174,7 +27174,7 @@ podejrzany
 przysięgać
 techniki
 remis
-
+=
 jardy
 aprobata
 próby
@@ -27332,12 +27332,12 @@ uniwersytet
 międzynarodowy
 rozwój
 usługi
-
+=
 nie
 polityczny
 edukacja
 uczelnia
-
+=
 dział
 seks
 wojskowy
@@ -27370,7 +27370,7 @@ opublikowany
 systemy
 szkoły
 dzielnica
-
+=
 produkty
 kultura
 wiek
@@ -27383,7 +27383,7 @@ stolica
 komitet
 konferencja
 ludność
-
+=
 stacja
 leczenie
 zachodni
@@ -27432,7 +27432,7 @@ hala
 masa
 oficerowie
 operacje
-
+=
 wyprodukowany
 aplikacja
 wywiad
@@ -27470,7 +27470,7 @@ telewizja
 dolary
 wschodni
 funkcja
-
+=
 materiały
 standardy
 koncepcja
@@ -27498,7 +27498,7 @@ stwierdzony
 nauczyciele
 sieć
 zatoka
-
+=
 liczby
 formularze
 wydany
@@ -27554,12 +27554,12 @@ utworzony
 urzędnicy
 wykonany
 relacje
-
+=
 sprawy
 apelacja
 artyści
 urządzenie
-
+=
 dotacja
 dorosły
 adwokat
@@ -27576,7 +27576,7 @@ obiekty
 liberalny
 sektor
 ulice
-
+=
 pod
 finanse
 nieruchomości
@@ -27660,7 +27660,7 @@ zatrudnienie
 ekskluzywny
 produkcja
 personel
-
+=
 rewolucja
 węgiel
 ogłosił
@@ -27670,7 +27670,7 @@ elektroniczny
 fabryka
 wnętrze
 ustawodawstwo
-
+=
 osobowość
 handel detaliczny
 statki
@@ -29170,7 +29170,7 @@ przestępcy
 zbiory
 starsi
 wyeliminować
-
+najlepszy
 granty
 incydenty
 poinformować
@@ -29566,7 +29566,7 @@ sprzedaje
 
 
 czaszka
-
+=
 posąg
 kapitulacja
 
@@ -32169,7 +32169,7 @@ spełniony
 
 chwytając
 wnętrzności
-
+włosy
 wręczając
 mężowie
 ideologiczny
@@ -32363,7 +32363,7 @@ przymocować
 
 
 
-
+najtańszy
 
 
 
@@ -32862,7 +32862,7 @@ koszmary
 
 
 
-
+najlepiej
 
 
 
@@ -32980,7 +32980,7 @@ uwaga
 
 
 
-
+zerknąć
 
 
 
@@ -35308,7 +35308,7 @@ wierzchowce
 
 
 
-
+proszę
 
 
 
@@ -35672,7 +35672,7 @@ czepiać się
 schemat
 eliksiry
 tor
-
+=
 naramiennik
 zaklęcia
 levelowanie
@@ -35723,7 +35723,7 @@ bzdury
 niezłomny
 przelogował
 palki
-
+=
 kop
 rozłupanie zbroi
 healerzy
@@ -35752,7 +35752,7 @@ marsz
 nieubłagany
 nuggetsy
 burzawiatr
-
+=
 dziecięca
 dla dzieci
 Kalifornia
@@ -35772,13 +35772,135 @@ kupa
 naszyjniki
 krwie
 s
-
+=
 moby
 otwieranie zamków
 włóczęgi
-
+=
 licytator
 otwierać
 analny
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+stało się
+pamiętaj
+niestosowny
+murlok
+murloki
+dla
+adwokat
+szukanie
+chyba że
+skórowanie
+rotacja
+objawienie
+paczka
+dziedzictwo
+punkty
+nagrody
+odzyskiwanie
+chłopcy
+kurwa
+handel
+rzucić
+haha
+∅
+dużo
+Na pewno
+Na pewno
+dziwny
+otrzymaj
+oddzielny
+aż
+ich
+ponieważ
+ponieważ
+ponieważ
+przyjaciel
+który
+co
+wiedzieć
+jutro
+jutro
+nikt
+idąc
+naprawdę
+prawdopodobnie
+tylko
+z
+z
+proszę
+zaklinacz
+zaklinacz
 ]==])

@@ -656,7 +656,7 @@ agro drones
 agro protectori
 agro protectori aură
 agro protectori script
-
+=
 Aha
 
 
@@ -1402,7 +1402,7 @@ oriunde
 
 aod special
 aod special - vegard
-
+=
 aoe limită
 aoe daună
 aoe vindecă
@@ -2705,7 +2705,7 @@ aysa s-a prăbușit navă gardian aură
 aysa gardian aură
 aysa vânt chamber gardian aură
 
-
+=
 azeroth arzând
 azil vizual
 azjentus bm spune 000
@@ -3210,7 +3210,7 @@ battlescar dominare
 battleworn biciuiește lamă
 battling prin timp
 battok transformă
-
+pentru că
 a fi
 fii spate în
 fii atent
@@ -10249,7 +10249,7 @@ cub's cravings finalizare
 cube rază
 cube explodează
 cube sol stare
-
+încornorat
 cudgel de saronite dreptate
 semnal anduin interrogation
 semnal dragonmaw minions la dispariție
@@ -10831,7 +10831,7 @@ darmuk ucide credit puls
 darmuk ucide credit la maestru
 darmuk's vigilență
 
-
+=
 darnassus al aspirantului fanion
 darnassus stindard
 darnassus campion
@@ -12193,7 +12193,7 @@ Deconectare
 deconectat
 disconnected din nou
 disconnected din server
-
+=
 discordant val vizual
 reducere
 Descoperă
@@ -12704,7 +12704,7 @@ dowse etern flacără
 
 moțăire
 dozing aură întârziere
-
+=
 dps vrăjitor crit daună bonus
 dps verifică
 dps mai rapid
@@ -18567,14 +18567,14 @@ mănuși de unbound devotament
 a dat
 gavis greyshield credit
 
-
+=
 gazban apă formă
 privire
 privire de occu'thar
 privire de banshee
 privire de betrayer
 privire de negru prinț
-
+=
 gdkp fugi
 PIB
 echipament
@@ -19877,7 +19877,7 @@ a avut un sentiment
 a avut un bun vis
 a avut un coșmar
 avea nu
-
+=
 
 
 grindină
@@ -20198,7 +20198,7 @@ lovitură2
 hits închide la casă
 hits diferit
 
-
+=
 hochei
 
 
@@ -22393,7 +22393,7 @@ offline pentru un în timp ce
 adesea
 adesea2
 og jucător
-
+=
 Hai zău
 Vai de mine
 oh bărbat
@@ -22662,7 +22662,7 @@ panică atac
 pantaloni
 hârtie
 paralizie
-
+=
 Poftim
 Paris
 parc
@@ -23102,7 +23102,7 @@ pune
 puts lucruri în context
 puts lucruri în perspectivă
 
-
+=
 pvp joc
 pvp putere
 explozie de foc
@@ -24815,7 +24815,7 @@ asta e greșit
 thats un clip
 thats tot bosses
 thats merge în meu compilation
-
+∅
 un
 zonă este secure
 ca
@@ -26412,7 +26412,7 @@ dă-mi
 habar n-am
 cam
 oarecum
-
+pentru că
 mai
 fiecarecorp
 antreprenor de pompe funebre
@@ -26482,13 +26482,13 @@ dată
 
 
 părinți
-
+=
 s-a întâmplat
 
 securitate
 cuplu
 se întâmpla
-
+=
 privat
 probleme
 drepturi
@@ -26531,7 +26531,7 @@ străin
 rasă
 părea
 pur și simplu
-
+=
 a început
 figură
 cele
@@ -26628,7 +26628,7 @@ fizic
 atinge
 cel mai mare
 motive
-
+=
 mă întreb
 comparat
 efort
@@ -26711,7 +26711,7 @@ cântece
 a apărut
 devine
 acoperit
-
+=
 menționat
 în mare parte
 proprietar
@@ -26731,7 +26731,7 @@ s-a întors
 loc
 părea
 înțelegere
-
+=
 autoritate
 devenind
 memorie
@@ -26812,7 +26812,7 @@ gust
 decizii
 a intrat
 complet
-
+o să
 inițial
 linkuri
 contează
@@ -26822,7 +26822,7 @@ sesiune
 superior
 m-am uitat
 dispus
-
+=
 alternativă
 aduc
 capacitate
@@ -26843,7 +26843,7 @@ elemente
 umplut
 intenționat
 puteri
-
+=
 costum
 comportament
 corpuri
@@ -26893,7 +26893,7 @@ interese
 intern
 scrisori
 ascult
-
+=
 haită
 înregistrat
 relativ
@@ -26949,7 +26949,7 @@ permițând
 criză
 livrat
 estimat
-
+=
 momente
 opus
 pagini
@@ -26976,7 +26976,7 @@ perfect
 recomanda
 menționat
 căuta
-
+=
 incapabil
 supărat
 aripă
@@ -26987,7 +26987,7 @@ divertisment
 câmpuri
 bunuri
 atârna
-
+=
 în principal
 maxim
 oferind
@@ -27040,7 +27040,7 @@ mizerie
 în mod normal
 a avut loc
 părinte
-
+=
 plăcere
 tură
 depozitare
@@ -27053,7 +27053,7 @@ luptă
 plâng
 în funcție de
 scuză
-
+=
 frecvent
 grație
 sper că
@@ -27093,14 +27093,14 @@ cu siguranță
 bacșiș
 actualizat
 verificat
-
+=
 date
 uși
 condus
 imperiu
 captivant
 puternic
-
+=
 legat
 mesaje
 imprima
@@ -27170,7 +27170,7 @@ protejat
 scopuri
 citat
 declarații
-
+=
 jura
 tehnici
 cravată
@@ -27449,11 +27449,11 @@ surse
 sudic
 marcă
 
-
+=
 moșie
 modă
 fond
-
+=
 bază
 angajați
 fundație
@@ -27470,20 +27470,20 @@ televiziune
 dolari
 estic
 funcție
-
+=
 materiale
 standarde
-
+=
 droguri
 locuințe
 jurnal
 muncă
 conducere
-
+=
 vehicul
 celule
-
-
+=
+=
 anchetă
 operând
 prezentat
@@ -27496,22 +27496,22 @@ religie
 site-uri
 declarat
 profesori
-
+=
 golf
-
+=
 cifre
 formulare
 emis
 medicină
-
+=
 portal
 prezență
 cetățeni
-
+=
 case
 introdus
 furnizând
-
+=
 predare
 ferestre
 articole
@@ -27519,13 +27519,13 @@ premii
 climă
 comunități
 guvernator
-
+=
 comun
 plante
 politici
 propus
 achiziție
-
+=
 arte
 întâlniri
 a asigura
@@ -27554,13 +27554,13 @@ format
 oficiali
 efectuat
 relații
-
+=
 afaceri
 apel
 artiști
 dispozitiv
 eră
-
+=
 crescut
 jurist
 măsuri
@@ -27573,11 +27573,11 @@ abuz
 firme
 alegeri
 facilități
-
-
+=
+=
 străzi
-
-
+=
+=
 finanțe
 proprietăți
 taxe
@@ -27585,7 +27585,7 @@ acte
 avion
 aplicații
 arestat
-
+=
 corporativ
 dezbatere
 distribuție
@@ -27604,7 +27604,7 @@ finanțare
 minister
 stadion
 magazine
-
+=
 închisoare
 sinucidere
 vehicule
@@ -27635,15 +27635,15 @@ comunicații
 îngrijorări
 dolar
 gen
-
+=
 a efectuat
 definiție
 independență
 instituții
-
+=
 academie
 chimic
-
+=
 opoziție
 program
 reprezentant
@@ -27660,19 +27660,19 @@ angajare
 exclusiv
 fabricare
 personal
-
+=
 revoluție
-
+=
 a declarat
 adjunct
 medici
-
+=
 fabrică
-
+=
 legislație
 panou
 personalitate
-
+=
 nave
 scriitori
 publicitate
@@ -27684,8 +27684,8 @@ marin
 motorizat
 lire
 reformă
-
-
+=
+=
 extern
 licență
 prezidențial
@@ -27696,18 +27696,18 @@ abur
 a suferit
 teatru
 adoptat
-
+=
 clinic
 cluburi
 apărare
 intitulat
 hai să
 împrumuturi
-
-
+=
+=
 în vârstă de
 convenție
-
+=
 angajat
 
 lunar
@@ -27823,7 +27823,7 @@ electricitate
 episoade
 fermieri
 terenuri
-
+util
 
 
 încuiat
@@ -28771,7 +28771,7 @@ emoționant
 tranzacții
 întorsătură
 șomaj
-
+unitate
 telespectatori
 vânturi
 s-a trezit
@@ -28839,7 +28839,7 @@ suflete
 a furat
 tranzacție
 transformare
-
+=
 
 
 suflând
@@ -29182,7 +29182,7 @@ cu mentalitate
 
 portofoliu
 productivitate
-
+=
 în liniște
 înlocuind
 responsabilități
@@ -29566,7 +29566,7 @@ mai sigur
 
 servitor
 craniu
-
+=
 statuie
 capitulare
 
@@ -29756,7 +29756,7 @@ finalizând
 consultanță
 răcire
 colțuri
-
+=
 
 demonstrație
 detectat
@@ -29836,7 +29836,7 @@ motorină
 dimensiuni
 a înmuia
 tulburător
-
+=
 rochii
 eficacitate
 
@@ -30017,7 +30017,7 @@ supraviețuind
 
 prag
 anvelope
-
+=
 triburi
 portbagaj
 incertitudine
@@ -32593,7 +32593,7 @@ angajând
 angajează
 evadând
 etnie
-
+=
 excela
 
 
@@ -32862,7 +32862,7 @@ colesterol
 
 
 
-
+de preferință
 
 
 
@@ -32980,7 +32980,7 @@ atenție
 
 
 
-
+a trage cu ochiul
 
 
 
@@ -33904,7 +33904,7 @@ elite
 
 
 
-
+=
 
 
 
@@ -35308,7 +35308,7 @@ călării
 
 
 
-
+te rog
 
 
 
@@ -35672,7 +35672,7 @@ a cârcoti
 schemă
 elixire
 toriu
-
+=
 brățară
 vrăji
 nivelare
@@ -35686,13 +35686,13 @@ putere magică
 paladin sfânt
 mesaj
 pinteni
-
-
+=
+=
 imaculat
 cruciat
 Temnița
 arcanit
-
+=
 murloci
 a descuia
 voi toți
@@ -35715,10 +35715,10 @@ jucând solo
 a spamat
 vrăjitori
 jucători sociali
-
+=
 mar
 joi
-
+=
 prostii
 neclintit
 relogat
@@ -35752,10 +35752,10 @@ marș
 inexorabil
 nuggets
 stormwind
-
+=
 pentru copii
 pentru copii
-
+=
 californienii
 mic
 armă
@@ -35772,13 +35772,135 @@ caca
 coliere
 sângiuri
 s
-
+=
 mobi
 descuiat
 vagabondului
-
+=
 licitator
 descuia
-
+=
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+s-a întâmplat
+amintește
+nepotrivit
+=
+murloci
+pentru
+jurist
+privind
+cu excepția
+jupuire
+rotație
+revelație
+pachet
+moștenire
+puncte
+premii
+recuperare
+băieți
+dracu
+comerț
+a renunța
+haha
+∅
+mult
+categoric
+categoric
+ciudat
+primește
+separat
+până
+al lor
+pentru că
+pentru că
+pentru că
+prieten
+care
+ce
+a ști
+mâine
+mâine
+nimeni
+merge
+chiar
+probabil
+doar
+cu
+cu
+te rog
+vrăjitor
+vrăjitor
 ]==])

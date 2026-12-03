@@ -45,7 +45,7 @@ RCT_PACK("sl", "Slovenian (Slovenščina)", [==[
 7th legija veriga pištola
 80 yd vrvica
 
-
+∅
 a mraz teče gor tvoj hrbtenica
 a zapri klic
 a pogost skala
@@ -656,7 +656,7 @@ agro drones
 agro zaščitniki
 agro zaščitniki aura
 agro zaščitniki script
-
+=
 
 
 
@@ -1127,7 +1127,7 @@ amulet of tekoč življenje
 amulet of the luna
 amulet of truesight
 amulet ritual
-
+∅
 an čast
 an windfur mačka prompt
 an windfur spremljevalec aura
@@ -1402,7 +1402,7 @@ kjerkoli
 
 aod poseben
 aod poseben - vegard
-
+=
 aoe meja
 aoe škoda
 aoe zdravi
@@ -2705,7 +2705,7 @@ aysa strmoglavil ladja varuh aura
 aysa varuh aura
 aysa veter chamber varuh aura
 
-
+=
 azeroth goreč
 azil vizual
 azjentus bm reci 000
@@ -3210,7 +3210,7 @@ battlescar prevlada
 battleworn mlatiti rezilo
 battling skozi čas
 battok preobrazi
-
+ker
 biti
 biti hrbet v
 Bodi previden
@@ -10249,7 +10249,7 @@ cub's cravings dokončanje
 cube žarek
 cube eksplodiraj
 cube tla stanje
-
+rogonosec
 cudgel of saronite pravica
 znak anduin interrogation
 znak dragonmaw minions na izgini
@@ -10831,7 +10831,7 @@ darmuk ubij kredit utrip
 darmuk ubij kredit na mojster
 darmuk's budnost
 
-
+=
 darnassus aspirant's zastavica
 darnassus prapor
 darnassus prvak
@@ -12704,7 +12704,7 @@ dowse večen plamen
 
 dremanje
 dozing aura zamuda
-
+=
 dps urokovalec kritičen škoda bonus
 dps preveri
 dps hitreje
@@ -18574,7 +18574,7 @@ pogled of occu'thar
 pogled of the banshee
 pogled of the betrayer
 pogled of the črn princ
-
+=
 gdkp teci
 BDP
 oprema
@@ -19877,7 +19877,7 @@ imel a občutek
 imel a dober sanje
 imel a mora
 imel ne
-
+=
 
 
 toča
@@ -20198,7 +20198,7 @@ zadetek2
 hits zapri na dom
 hits drugačen
 
-
+=
 hokej
 
 
@@ -21467,7 +21467,7 @@ logičen
 prijava
 
 dnevniki
-
+=
 
 
 
@@ -22393,7 +22393,7 @@ prepovedan položaj
 pogosto
 pogosto2
 og igralec
-
+=
 oh pridi na
 oh dragi
 oh moški
@@ -22662,7 +22662,7 @@ panika napad
 hlače
 papir
 ohromelost
-
+parasocialen
 oprostite
 Pariz
 park
@@ -23102,7 +23102,7 @@ položi
 puts stvari v context
 puts stvari v perspektiva
 
-
+=
 pvp igranje
 pvp moč
 
@@ -24815,7 +24815,7 @@ that's napačen
 thats a posnetek
 thats vse the bosses
 thats gre v moj compilation
-
+∅
 
 the območje je secure
 the kot
@@ -26405,14 +26405,14 @@ jap
 klic
 vrtnica
 dobljen
-
+=
 bom
 hočem
 daj mi
 ne vem
 nekako
 nekako
-
+ker
 več
 vsaktelo
 pogrebnik
@@ -26509,7 +26509,7 @@ vir
 vrednost
 uraden
 stopnja
-
+=
 slika
 skupine
 na
@@ -26531,7 +26531,7 @@ tuj
 rasa
 zdeti se
 preprosto
-
+=
 začel
 figura
 tisti
@@ -26610,9 +26610,9 @@ moram
 zainteresiran
 sodnik
 črte
-
+=
 imenovan
-
+=
 izdelek
 običajen
 enota
@@ -26731,7 +26731,7 @@ vrnil se
 sedež
 zdelo se je
 razumevanje
-
+=
 oblast
 postajati
 spomin
@@ -26812,7 +26812,7 @@ okus
 odločitve
 vstopil
 povsem
-
+bom
 začeten
 povezave
 šteje
@@ -26851,7 +26851,7 @@ bratje
 ustvarjam
 zrasel
 naveden
-
+=
 prvotno
 načrtovan
 kompleti
@@ -26976,7 +26976,7 @@ popolno
 priporočiti
 napoten
 iskati
-
+=
 nezmožen
 razburjen
 krilo
@@ -26987,7 +26987,7 @@ zabava
 polja
 blago
 viseti
-
+=
 predvsem
 maksimum
 ponujanje
@@ -27100,7 +27100,7 @@ gnan
 imperij
 razburljiv
 močno
-
+=
 povezan
 sporočila
 tiskati
@@ -27174,7 +27174,7 @@ osumljenec
 priseči
 tehnike
 kravata
-
+=
 jardi
 odobritev
 poskusi
@@ -27337,7 +27337,7 @@ ne
 političen
 izobraževanje
 kolidž
-
+=
 oddelek
 seks
 vojaški
@@ -27370,20 +27370,20 @@ objavljeno
 sistemi
 šole
 okraj
-
+=
 izdelki
 kultura
 stoletje
 omrežje
 zagotovljeno
 prodaja
-
+=
 združenje
 prestolnica
 odbor
 konferenca
 prebivalstvo
-
+=
 postaja
 zdravljenje
 zahodni
@@ -27432,7 +27432,7 @@ dvorana
 masa
 častniki
 operacije
-
+=
 proizveden
 aplikacija
 intervju
@@ -27498,7 +27498,7 @@ navedeno
 učitelji
 splet
 zaliv
-
+=
 številke
 obrazci
 izdan
@@ -27576,9 +27576,9 @@ objekti
 liberalen
 sektor
 ulice
-
+=
 pod
-
+=
 lastnosti
 davki
 dejanja
@@ -27660,7 +27660,7 @@ zaposlitev
 ekskluziven
 proizvodnja
 osebje
-
+=
 revolucija
 ogljik
 razglasil
@@ -28839,7 +28839,7 @@ duše
 ukradel
 transakcija
 preobrazba
-
+=
 premožen
 
 pihanje
@@ -29170,7 +29170,7 @@ kriminalci
 pridelek
 
 odpraviti
-
+najboljši
 
 incidenti
 obvestiti
@@ -32363,7 +32363,7 @@ pritrditi
 
 
 
-
+najcenejši
 
 
 
@@ -32862,7 +32862,7 @@ nočne more
 
 
 
-
+po možnosti
 
 
 
@@ -32980,7 +32980,7 @@ pazi
 
 
 
-
+pokukati
 
 
 
@@ -35308,7 +35308,7 @@ jezdne živali
 
 
 
-
+Prosim
 
 
 
@@ -35692,7 +35692,7 @@ neokrnjen
 križar
 Ječa
 arkanit
-
+=
 murloci
 odpirati ključavnice
 vi vsi
@@ -35752,7 +35752,7 @@ pohod
 neizprosen
 nuggetsi
 nevihtaveter
-
+=
 otroška
 otroška
 Kalifornija
@@ -35772,13 +35772,135 @@ kakati
 ogrlice
 krvi
 s
-
+=
 mobi
 odpiranje ključavnic
 potepuhov
-
+=
 dražitelj
 odpirati
 analni
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+se je zgodilo
+zapomni
+neprimeren
+=
+murloci
+za
+pravnik
+iščem
+razen če
+odiranje
+rotacija
+razodetje
+paket
+zapuščina
+točke
+nagrade
+okrevanje
+fantje
+jeben
+trgovina
+nehati
+=
+∅
+veliko
+Vsekakor
+Vsekakor
+čuden
+prejmi
+ločen
+dokler
+njihov
+ker
+ker
+ker
+prijatelj
+kateri
+kaj
+vedeti
+Jutri
+Jutri
+nihče
+gre
+Res
+verjetno
+samo
+z
+z
+Prosim
+čarodej
+čarodej
 ]==])

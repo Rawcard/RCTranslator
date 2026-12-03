@@ -45,7 +45,7 @@ Zweihandschwertspezialisierung
 Maschinenkanone der 7. Legion
 80 Meter Entfesselung
 
-a
+ein
 Ein kalter Schauer
 Heikle Angelegenheit
 Ein gewöhnlicher Stein
@@ -656,7 +656,7 @@ Drohnen der Agro
 Aggro Beschützer
 Aggro Beschützer Aura
 Aggro Beschützer Skript
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ Amulett des fließenden Lebens
 Amulett des Mondes
 Amulett des klaren Blicks
 Amulettritual
-
+ein
 eine Ehre
 an windfur Katze prompt
 an windfur Begleiter aura
@@ -1402,7 +1402,7 @@ sowieso
 
 aod speziell
 aod besonders - vegard
-
+=
 aoe Grenze
 Flächenschaden
 Flächenheilung
@@ -3210,7 +3210,7 @@ Kriegsnarbendominanz
 Kampferprobte Hauklinge
 Kampf durch die Zeit
 Battoks Transformation
-
+weil
 sein
 sein zurück in
 pass auf
@@ -10249,7 +10249,7 @@ cub's cravings Abschluss
 Würfelstrahl
 Würfelexplosion
 Würfelzustand
-
+=
 Saronitknüppel der Gerechtigkeit
 Signal Anduin Verhör
 cue Drachenmal minions zu verschwinden
@@ -10831,7 +10831,7 @@ darmuk töten Gutschrift pulse
 darmuk töten Gutschrift zu Meister
 Darmuks Wachsamkeit
 Darnassischer Nachtsäbler
-
+=
 Standarte des Streiters von Darnassus
 Banner von Darnassus
 Champion von Darnassus
@@ -12193,7 +12193,7 @@ Verbindungsabbruch
 getrennt
 schon wieder disconnected
 disconnected von server
-
+=
 Disharmonische Woge - Bild
 Rabatt
 Entdecken
@@ -18495,7 +18495,7 @@ Garroshs Autogramm
 garrosh's zeppelin auf Feuer
 Erdrosseln
 Erdrosseln - Stille
-
+=
 Gasblase
 Gasbombe
 Gasbombenaktivierer
@@ -18574,7 +18574,7 @@ Blick von Occu'thar
 Blick der Banshee
 Starren des Verräters
 Blick des Schwarzen Prinzen
-
+=
 gdkp laufen
 
 Ausrüstung
@@ -19613,7 +19613,7 @@ Gob Trupp Meister Herzschlag
 Gob Trupp Meister beschwören
 Gob Trupp rekrutieren
 Gob Trupp Zauber überschreiben
-
+=
 goblin Alle-in-1-der belt shocker
 Goblin Ballon reiten
 Goblinbarbecue
@@ -20198,7 +20198,7 @@ schlagen2
 trifft schließen zu Zuhause
 trifft anders
 
-
+=
 hockey
 nutte
 
@@ -20789,7 +20789,7 @@ improving mein Fertigkeiten
 Improvisieren
 improvisieren a Plan
 Improvisieren adapt vorbeikommen
-
+=
 Gleich
 in a anders Liga
 in a Dungeon
@@ -20896,7 +20896,7 @@ interessant Ding
 Interface
 
 intern schreiend
-
+=
 Internet ist zurück
 Internet ging runter
 Unterbrechen
@@ -21297,7 +21297,7 @@ Hat die Gilde verlassen
 links Runde
 Bein
 Bein sweep
-
+=
 legende
 Legendär
 legendär Umhang
@@ -21400,7 +21400,7 @@ Grenze
 
 Linie
 Sichtlinie
-
+=
 Link es
 Link es in Chat
 
@@ -21787,7 +21787,7 @@ Meilen besser
 Meilen schlimmer
 Milch
 
-
+=
 
 Geist
 Gedankenschlag
@@ -21809,7 +21809,7 @@ Minimalgegenstandsstufe
 
 Bergbau
 
-
+=
 Minuten
 
 Spiegel
@@ -21854,7 +21854,7 @@ mobil reparieren
 
 Moderieren
 
-
+=
 modern nähern
 
 
@@ -21862,7 +21862,7 @@ mogu rune
 
 Geschmolzener Kern
 Mama
-
+=
 Schweigeminute
 Moment von der Jahr
 Schwung
@@ -21958,7 +21958,7 @@ multiSpieler
 
 
 Muskelgedächtnis
-
+=
 Musik
 müssen
 muss nicht
@@ -22393,7 +22393,7 @@ offline für a während
 oft
 oft2
 og Spieler
-
+=
 Ach komm schon
 Ach du meine Güte
 oh Mann
@@ -22547,7 +22547,7 @@ optimal rotation
 
 
 optimize dein Zeit
-
+=
 optional Boss
 oder
 oder sonst
@@ -22662,9 +22662,9 @@ Panik Angriff
 Hose
 Papier
 
-
+parasozial
 Wie bitte
-
+=
 park
 
 Parlament
@@ -22676,7 +22676,7 @@ Parse jagend
 Teil
 Teil und parcel
 Teil Zeit
-
+=
 Gruppe
 Gruppenchat
 Passen
@@ -22751,7 +22751,7 @@ Zeitraum
 
 
 ewig Fähigkeit Problem
-
+=
 Persönliche Bestleistung
 persönlich Abklingzeit
 persönliche Beute
@@ -22916,7 +22916,7 @@ Portal zu
 portals sind oben
 
 
-
+=
 positiv
 möglich
 möglicherweise
@@ -23016,7 +23016,7 @@ Pro Spieler
 
 wahrscheinlich
 wahrscheinlich2
-
+=
 auslösung
 proceed mit caution
 Prozess
@@ -23025,7 +23025,7 @@ Aufschieber
 
 Produktive Sitzung
 Beruf
-
+=
 Fortschritt
 Fortschritt nicht perfection
 Fortschritt
@@ -23046,7 +23046,7 @@ Protagonist
 schützen
 Schutz Paladin
 Schutz Krieger
-
+=
 stolz
 Ich bin stolz auf dich
 Beweis es
@@ -23383,10 +23383,10 @@ Respekt
 antworten
 verantwortlich
 
-
+=
 Neustart
 
-
+=
 Ruhen
 Resto Druide
 Resto Schamane
@@ -23442,7 +23442,7 @@ rechts Runde
 richtig2
 
 Ring
-
+=
 rip aus
 rip der bandaid off
 
@@ -23884,7 +23884,7 @@ seufzen
 Zeichen
 Anmelden
 sign oben für Schlachtzug
-
+=
 Angemeldet
 erheblich besser
 erheblich schlimmer
@@ -23933,7 +23933,7 @@ setz dich
 
 sitzen
 sitting Nicht dabei
-
+=
 Sit-ups
 sechs
 
@@ -24397,7 +24397,7 @@ stärker zusammen
 Struktur
 Stur
 feststeckend in Verkehr
-
+=
 study Gruppe
 
 studying Alle Nacht
@@ -25322,7 +25322,7 @@ zweimal
 Doppelt so schnell
 
 Zwilling Gipfel
-
+=
 
 Drehung und Runde
 
@@ -25351,7 +25351,7 @@ hässlich
 
 
 
-
+=
 
 
 
@@ -25619,7 +25619,7 @@ warforged Siegel
 Hexenmeister
 Hexenmeister Klasse
 Hexenmeister beschwören
-
+=
 warm hoch
 warmed oben jetzt
 Wärme mich auf
@@ -26150,7 +26150,7 @@ würde du wie
 würde du Geist
 würde nicht
 Wunde
-
+=
 WoW-Marke
 gp
 Ein Geschenk einpacken
@@ -26403,16 +26403,16 @@ Herr
 nö
 jep
 ruf
+=
 
-
-
+=
 werde
 will
 gib mir
 keine Ahnung
 irgendwie
 irgendwie so
-
+weil
 nicht mehr
 jedeKörper
 
@@ -26438,7 +26438,7 @@ Frauen
 Fall
 einschließlich
 Männer
-
+=
 Dienst
 benutze
 pro
@@ -26488,13 +26488,13 @@ persönlich
 Sicherheit
 Paar
 passieren
-
+=
 privat
 Probleme
 Rechte
 Sinn
 Ansicht
-
+=
 schätze
 Interesse
 länger
@@ -26508,7 +26508,7 @@ Beziehung
 Quelle
 Wert
 offiziell
-
+=
 Modell
 Bild
 Gruppen
@@ -26531,7 +26531,7 @@ fremd
 Volk
 scheinen
 einfach
-
+=
 begann
 Figur
 die
@@ -26545,7 +26545,7 @@ gefolgt
 professionell
 veröffentlicht
 Risiko
-
+=
 Karte
 Fälle
 Notiz
@@ -26554,12 +26554,12 @@ neu
 gerade
 besuchen
 erlaubt
-
+=
 Wachstum
 enthalten
 Antwort
 spezifisch
-
+=
 begrenzt
 erforderlich
 ausgegeben
@@ -26569,17 +26569,17 @@ Ergänzung
 Unterschied
 Pläne
 Druck
-
+=
 weiblich
 einzeln
 führend
 Meilen
 bestimmt
-
+=
 Abschnitt
 Art
 überall
-
+=
 jenseits
 Bedingungen
 Kräfte
@@ -26587,12 +26587,12 @@ Zahlen
 bedeutend
 Lieblings
 Level
-
+=
 Foto
 gepostet
 Sicherheit
 klingt
-
+=
 angekündigt
 fragt
 Sammlung
@@ -26603,16 +26603,16 @@ erwartet
 passiert
 enthält
 besonders
-
+=
 allgemein
 Ziele
 muss
 interessiert
 Richter
 Linien
-
+=
 genannt
-
+=
 Produkt
 normal
 Einheit
@@ -26633,7 +26633,7 @@ frage mich
 verglichen
 Mühe
 beendet
-
+=
 vorstellen
 Auswirkung
 Mangel
@@ -26677,9 +26677,9 @@ zeige
 benutzt
 Kommentare
 Bedeutung
-
+=
 Aktivität
-
+=
 behauptet
 Zustand
 Hitze
@@ -26724,14 +26724,14 @@ getrennt
 Ansichten
 handeln
 Aktionen
-
+=
 größer
 Profil
 zurückgekehrt
 Sitz
 schien
 Verständnis
-
+=
 Autorität
 werdend
 Erinnerung
@@ -26744,7 +26744,7 @@ Methode
 bietet
 bleibt
 Benutzer
-
+=
 angekommen
 geht weiter
 größte
@@ -26754,7 +26754,7 @@ verhindern
 entfernt
 bis
 Ärger
-
+=
 Kunden
 Einfluss
 produzieren
@@ -26807,14 +26807,14 @@ erwähnen
 Befehle
 Seiten
 Schritte
-
+=
 Geschmack
 Entscheidungen
 betreten
 völlig
-
+ich werde
 anfänglich
-
+=
 zählt
 Paar
 Stücke
@@ -26823,7 +26823,7 @@ oberer
 geschaut
 bereit
 Unfall
-
+=
 bringe
 Kapazität
 Diskussion
@@ -26851,10 +26851,10 @@ Brüder
 erstellen
 wuchs
 aufgelistet
-
+=
 ursprünglich
 geplant
-
+=
 Benutzer
 jünger
 Angriffe
@@ -26877,9 +26877,9 @@ Eintrag
 Köpfe
 hoffe
 lügen
-
+=
 gepullt
-
+=
 gespeichert
 testen
 Werte
@@ -26941,7 +26941,7 @@ Positionen
 verbleibend
 erzielt
 Schüsse
-
+=
 wann immer
 besorgt
 erlauben
@@ -26976,7 +26976,7 @@ perfekt
 empfehlen
 verwiesen
 suchen
-
+=
 unfähig
 verärgert
 Flügel
@@ -26989,13 +26989,13 @@ Waren
 hängen
 Infos
 hauptsächlich
-
+=
 Angebot
-
+=
 Rückgaben
 Reihe
 Anteile
-
+=
 beiseite
 Hilfe
 Schlag
@@ -27124,7 +27124,7 @@ Gebühren
 Höhe
 lassen
 offiziell
-
+=
 roh
 Regionen
 vertreten
@@ -27174,11 +27174,11 @@ Verdächtiger
 schwören
 Techniken
 Unentschieden
-
-
+=
+=
 Zustimmung
 Versuche
-
+=
 enthalten
 Eier
 gleichwertig
@@ -27325,11 +27325,11 @@ erfolgreich
 
 Staat
 Staaten
-
+=
 vereinigt
 Gericht
 Universität
-
+=
 Entwicklung
 Dienstleistungen
 Medien
@@ -27339,7 +27339,7 @@ Bildung
 Hochschule
 Programm
 Abteilung
-
+=
 Militär
 Landkreis
 Industrie
@@ -27364,32 +27364,32 @@ Technologie
 Webseite
 Rat
 finanziell
-
+=
 Karriere
 veröffentlicht
 Systeme
 Schulen
 Bezirk
-
+=
 Produkte
 Kultur
 Jahrhundert
 Netzwerk
 bereitgestellt
 Verkäufe
-
+=
 Verband
 Hauptstadt
 Ausschuss
 Konferenz
 Bevölkerung
-
-
+=
+=
 Behandlung
 westlich
 Kampagne
 beschrieben
-
+=
 Studien
 Bau
 Einkommen
@@ -27406,7 +27406,7 @@ Krebs
 zivil
 Bestand
 kommerziell
-
+=
 Organisation
 Analyse
 Kommission
@@ -27421,7 +27421,7 @@ Gesetze
 Parteien
 Pflanze
 Vereinbarung
-
+=
 Raten
 Agentur
 Zelle
@@ -27432,10 +27432,10 @@ Halle
 Masse
 Offiziere
 Betrieb
-
+=
 produziert
 Bewerbung
-
+=
 Mord
 nördlich
 vorherig
@@ -27448,8 +27448,8 @@ Motor
 Quellen
 südlich
 Marke
-
-
+=
+=
 Anwesen
 Mode
 Fonds
@@ -27470,16 +27470,16 @@ Fernsehen
 Dollar
 östlich
 Funktion
-
+=
 Materialien
-
+=
 Konzept
 Drogen
 Wohnungen
 Zeitschrift
 Arbeit
 Führung
-
+=
 Fahrzeug
 Zellen
 kriminell
@@ -27492,13 +27492,13 @@ Jugend
 Gelder
 Magazin
 Modelle
-
+=
 Seiten
 angegeben
 Lehrer
-
+=
 Bucht
-
+=
 Zahlen
 Formen
 ausgestellt
@@ -27511,7 +27511,7 @@ elektrisch
 Häuser
 eingeführt
 bereitstellend
-
+=
 Unterricht
 Fenster
 Artikel
@@ -27527,7 +27527,7 @@ vorgeschlagen
 Kauf
 Vize
 Künste
-
+=
 sicherstellen
 ökologisch
 Intelligenz
@@ -27554,7 +27554,7 @@ gebildet
 Beamte
 durchgeführt
 Beziehungen
-
+=
 Angelegenheiten
 Berufung
 Künstler
@@ -27568,15 +27568,15 @@ Organisationen
 Verhältnisse
 erfordert
 wissenschaftlich
-
+=
 Missbrauch
 Geschäfte
 Wahlen
 Einrichtungen
-
+=
 Sektor
 Straßen
-
+=
 Unter
 Finanzen
 Eigenschaften
@@ -27637,14 +27637,14 @@ Dollarschein
 Geschlecht
 ländlich
 geleitet
-
+=
 Unabhängigkeit
 Institutionen
 akademisch
 Akademie
 chemisch
-
-
+=
+=
 Programmplan
 Vertreter
 Schema
@@ -27660,8 +27660,8 @@ Beschäftigung
 exklusiv
 Herstellung
 Personal
-
-
+=
+=
 Kohlenstoff
 erklärte
 Stellvertreter
@@ -27680,11 +27680,11 @@ Agenturen
 Kabel
 Politiker
 weltweit
-
-
+=
+=
 Pfund
-
-
+=
+=
 Debüt
 extern
 Lizenz
@@ -27696,7 +27696,7 @@ Dampf
 erlitten
 Theater
 adoptiert
-
+=
 klinisch
 Vereine
 Verteidigung
@@ -27886,7 +27886,7 @@ Oberst
 Komfort
 
 Riss
-
+=
 Forderungen
 Ingenieure
 Lebensmittel
@@ -28366,7 +28366,7 @@ Stiel
 Kehle
 berührt
 Besuche
-
+Krieger
 Buchhaltung
 Außerirdischer
 Bestie
@@ -28771,7 +28771,7 @@ berührend
 Transaktionen
 Wendung
 Arbeitslosigkeit
-
+Einheit
 Zuschauer
 Winde
 aufgewacht
@@ -28839,7 +28839,7 @@ Seelen
 
 Transaktion
 
-
+=
 wohlhabend
 
 blasend
@@ -29836,7 +29836,7 @@ diagnostiziert
 Abmessungen
 eintauchen
 verstörend
-
+=
 Kleider
 Wirksamkeit
 eliminiert
@@ -30136,7 +30136,7 @@ Belästigung
 Hüte
 einfügen
 Schnaps
-
+=
 abgeglichen
 vermasselt
 
@@ -30780,7 +30780,7 @@ Muscheln
 Belagerung
 Ärmel
 Schall
-
+=
 
 Wirbelsäule
 Lenkung
@@ -30909,8 +30909,8 @@ Notwendigkeit
 Spitzname
 Beobachter
 vor der Küste
-
-
+=
+=
 geparkt
 
 Pionier
@@ -33904,7 +33904,7 @@ Elite
 
 
 
-
+=
 
 
 
@@ -35308,7 +35308,7 @@ Reittiere
 
 
 
-
+bitte
 
 
 
@@ -35671,8 +35671,8 @@ Gelegenheitsspieler
 Haarspalterei
 Bauplan
 Elixiere
-
-
+=
+=
 Armschiene
 Verzauberungen
 Leveln
@@ -35692,8 +35692,8 @@ makellos
 Kreuzfahrer
 Verlies
 Arkanit
-
-
+=
+=
 Schlossknacken
 ihr alle
 wahrscheinlich
@@ -35733,7 +35733,7 @@ Charakter
 Vergelter
 genug gesagt
 Christus
-
+=
 Furz
 erlassen
 Spott
@@ -35772,13 +35772,135 @@ kacken
 Halsketten
 Blute
 Sek
-
-
+=
+=
 Schlösser knacken
 des Penners
-
+=
 Auktionator
 knacken
-
+=
 ooh
+Verlies
+Mondstoff
+Magiestoff
+Runenstoff
+Teufelsstoff
+=
+Holzschlund
+Teufelssaurier
+Skorpid
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Schwarzfels
+Schattenfang
+Schlingendorn
+Silberwald
+Rotkamm
+Brachland
+Pestländer
+Kriegshymnen
+Ratschet
+Echtsilber
+=
+Klingenhauer
+Tiefschwarze Grotte
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+passiert
+erinnern
+unangemessen
+=
+=
+für
+Jurist
+Sehen
+es sei denn
+Kürschnerei
+rotation
+Offenbarung
+Paket
+Vermächtnis
+Punkte
+Auszeichnungen
+Erholung
+jungs
+verdammt
+Handel
+aufhören
+lol
+der
+viel
+Auf jeden Fall
+Auf jeden Fall
+seltsam
+erhalten
+getrennt
+bis
+ihr
+weil
+weil
+weil
+Freund
+welche
+was
+wissen
+morgen
+morgen
+niemand
+gehend
+wirklich
+wahrscheinlich
+gerade
+mit
+mit
+bitte
+Verzauberer
+Verzauberer
 ]==])
