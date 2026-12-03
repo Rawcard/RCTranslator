@@ -2,3 +2,4 @@
 - 2026-12-02: eighth log (l8) — 30 new keys + ~33 fills; coverage 78–87% → 86–95%.
 - 2026-12-03: big batch — ∅ (no such word) and = (same as English) dictionary markers; articles; loanwords; l9 grid. All langs 93–94% on all logs.
 - 2026-12-03: best-we-can pass — prices converted per language (T.MoneyUnits), WoW names (l10), typos, '=' recovered from all kv dirs where value==key, l11 cleanup. All langs 97% on all logs; cov.py now tokenizes like the addon (digits = numbers/prices).
+- 2026-12-04: ninth log (General, Dun Morogh, l12) — 26 new keys + 54 fills; log 85–90% → 98%; all logs 97%. fillkv now writes '=' for same-as-English values.

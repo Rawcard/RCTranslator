@@ -20235,7 +20235,7 @@ dom
 dombolestan
 domraditi
 
-
+frendovi
 Nenamjerna greška
 Iskreno
 Iskreno govori
@@ -23101,7 +23101,7 @@ stavi3
 stavlja
 puts stvari u context
 puts stvari u perspektiva
-
+=
 =
 pvp igranje
 pvp moć
@@ -24592,7 +24592,7 @@ talks sranje
 visok
 tame zvijer
 preplanulost
-
+=
 tangenta
 tenk
 tenk buster
@@ -26427,7 +26427,7 @@ idem
 
 
 gospođa
-
+svi vi
 isključeno
 korišten
 ikad
@@ -32064,7 +32064,7 @@ izuzet
 izlažući
 plodnost
 novčane kazne
-
+poplave
 pjena
 presavijen
 najistaknutiji
@@ -32274,7 +32274,7 @@ gostoljubiv
 
 
 
-
+frakcije
 
 
 
@@ -32639,6 +32639,7 @@ noćne more
 
 
 
+pečen
 
 
 
@@ -32786,8 +32787,7 @@ noćne more
 
 
 
-
-
+nestabilan
 
 
 
@@ -33970,7 +33970,7 @@ pogodnosti
 
 
 
-
+dabar
 
 
 
@@ -34315,7 +34315,7 @@ pregledavati
 
 
 
-
+vampiri
 
 
 
@@ -34596,6 +34596,7 @@ matsi
 
 
 
+dokovi
 
 
 
@@ -34665,8 +34666,7 @@ matsi
 
 
 
-
-
+subote
 
 
 
@@ -35903,4 +35903,30 @@ s
 molim
 čarobnjak
 čarobnjak
+mećave
+mame
+srednja škola
+druženje
+troggovi
+zdepast
+homo sapiens
+neandertalci
+orci
+snježna oluja
+pješčana oluja
+izračunati
+kovan
+zalasci sunca
+ljubitelj
+svečanosti
+=
+=
+=
+=
+=
+=
+snježna oluja
+vrijeme
+svečanosti
+kod
 ]==])

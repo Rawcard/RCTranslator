@@ -20235,7 +20235,7 @@ rumah
 rumahsakit
 rumahkerja
 
-
+bro-bro
 Kesilapan tak sengaja
 Jujur cakap
 jujur berbicara
@@ -20887,7 +20887,7 @@ Terus jadi klasik
 sebagai gantinya
 asuransi
 kecerdasan
-
+intens
 intentional pemberi makan
 Interaksi
 interest kecepatan
@@ -23101,7 +23101,7 @@ taruh3
 letak
 letak hal di context
 letak hal di perspektif
-
+=
 =
 pvp permainan
 pvp kekuatan
@@ -23303,7 +23303,7 @@ Sangat relate meme
 
 
 relax dan main
-
+santai
 relaxed permainan
 
 lepas
@@ -24592,7 +24592,7 @@ talks taik
 tinggi
 jinakkan buas
 
-
+=
 
 tank
 tank buster
@@ -26427,7 +26427,7 @@ setiaptubuh
 
 
 nyonya
-
+kalian semua
 tutup
 bekas
 pernah
@@ -26573,7 +26573,7 @@ teks
 
 individu
 terkemuka
-
+batu
 khas
 wilayah
 bagian dari
@@ -28499,7 +28499,7 @@ psikologis
 radiasi
 berukuran
 
-
+tank
 
 
 bepergian
@@ -28952,7 +28952,7 @@ menerima
 
 
 
-
+terlihat
 menyebar
 
 
@@ -29220,7 +29220,7 @@ kaum konservatif
 
 
 kurva
-
+layak
 bersantap
 
 durasi
@@ -32064,7 +32064,7 @@ bebas dari
 mengekspos
 kesuburan
 denda
-
+banjir
 busa
 dilipat
 terdepan
@@ -32274,7 +32274,7 @@ para tetua
 melampaui
 
 kepunahan
-
+faksi
 kertas timah
 format
 geologi
@@ -32639,7 +32639,7 @@ menyerupai
 
 pemberontakan rakyat
 sepantasnya
-
+panggang
 
 desas-desus
 
@@ -34315,7 +34315,7 @@ tidak nyata
 
 vaksinasi
 
-
+vampir
 getaran
 masa perang
 terlemah
@@ -34596,7 +34596,7 @@ diskret
 menyamar
 perbedaan pendapat
 mengusik
-
+dermaga
 menghasilkan uang
 keadaan darurat
 
@@ -35903,4 +35903,30 @@ dengan
 tolong
 pemesona
 pemesona
+badai salju
+ibu-ibu
+SMA
+bersosialisasi
+trogg
+kekar
+homo sapiens
+neanderthal
+orc
+badai salju
+badai pasir
+menghitung
+ditempa
+matahari terbenam
+penikmat
+perayaan
+=
+=
+=
+=
+=
+=
+badai salju
+cuaca
+perayaan
+di
 ]==])

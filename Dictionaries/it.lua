@@ -20235,7 +20235,7 @@ casa
 casamalato
 casalavoro
 amico
-
+amici
 Errore in buona fede
 Onestamente
 onestamente parlando
@@ -20887,7 +20887,7 @@ Un classico istantaneo
 au lieu de
 assicurazione
 intelletto
-
+intenso
 intentional alimentatore
 Interazione
 
@@ -23303,7 +23303,7 @@ Mi ci ritrovo meme
 
 
 relax e giocare
-
+rilassato
 relaxed gioco
 
 Libera
@@ -24592,7 +24592,7 @@ parle merda
 alto
 addomestica bestia
 
-
+=
 
 Tank
 Tank buster
@@ -26400,7 +26400,7 @@ non vuole
 signore
 
 
-
+=
 sì sì
 chiamata
 rosa
@@ -26427,7 +26427,7 @@ algunosottile
 
 
 signora
-
+voi tutti
 spento
 usato
 mai
@@ -27876,7 +27876,7 @@ mappe
 principi
 razzista
 riferimenti
-
+=
 risolvere
 
 supporta
@@ -30269,7 +30269,7 @@ negazione
 molo
 evidente
 aspettativa
-
+spedizione
 esprimendo
 si estende
 facilitare
@@ -32787,7 +32787,7 @@ colesterolo
 
 
 
-
+volubile
 
 
 
@@ -33970,7 +33970,7 @@ vantaggi
 
 
 
-
+castoro
 
 
 
@@ -34315,7 +34315,7 @@ sfogliare
 
 
 
-
+vampiri
 
 
 
@@ -34596,6 +34596,7 @@ materiali
 
 
 
+moli
 
 
 
@@ -34665,8 +34666,7 @@ materiali
 
 
 
-
-
+sabati
 
 
 
@@ -35903,4 +35903,30 @@ con
 per favore
 incantatore
 incantatore
+bufere
+mamme
+liceo
+socializzare
+trogg
+robusto
+homo sapiens
+neandertaliani
+orki
+tempesta di neve
+tempesta di sabbia
+calcolare
+martellato
+tramonti
+appassionato
+festività
+=
+=
+=
+=
+=
+=
+tempesta di neve
+Ambiente
+festività
+a
 ]==])

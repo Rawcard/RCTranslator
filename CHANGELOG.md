@@ -1,3 +1,7 @@
+# RC-Translator 3.4.69
+
+- **Words from a General chat log** (Dun Morogh): *blizzards, snowstorm, sandstorm, sunsets, troggs, orks, burly, mums, high school, socializing, festivities, enjoyer, hammered, neanderthals*, plus missing translations for *sexy, beaver, vampires, homies, roasted, Saturdays, relaxed, PvE, factions, floods, docks, y'all, Tanaris* and more. *bazinga, UwU, Warhammer, mm* stay as they are. This log went from 85–90% to 98% in every language.
+
 # RC-Translator 3.4.68
 
 - **Every language now translates 97% of real trade chat** (across all the chat logs so far; it was 87–93%). What's left is player and real-world names, keyboard mashing and one-off typos.

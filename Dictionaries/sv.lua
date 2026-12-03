@@ -20235,7 +20235,7 @@ hem
 hemsjukt
 hemarbeta
 
-
+polare
 Ärligt misstag
 Ärligt talat
 Ärligt talat talar
@@ -23101,7 +23101,7 @@ lägg3
 lägger
 puts saker i context
 puts saker i perspektiv
-
+=
 =
 pvp spelande
 pvp kraft
@@ -23303,7 +23303,7 @@ Lätt att relatera till meme
 
 
 relax och spela
-
+avslappnad
 relaxed spel
 
 släpp
@@ -24592,7 +24592,7 @@ talks skit
 lång
 tame best
 
-
+=
 
 tank
 tank buster
@@ -26427,7 +26427,7 @@ någratunn
 
 
 dam
-
+ni alla
 av
 använt
 någonsin
@@ -27808,7 +27808,7 @@ på besök
 vingar
 aveny
 väskor
-
+slå
 block
 kontrollerar
 kommissionär
@@ -28952,7 +28952,7 @@ varierar
 rutter
 
 slavar
-
+syntes
 
 hållbar
 teman
@@ -30269,7 +30269,7 @@ förnekelse
 
 
 
-
+=
 uttryckande
 sträcker sig
 underlätta
@@ -33970,7 +33970,7 @@ förmåner
 
 
 
-
+bäver
 
 
 
@@ -34315,7 +34315,7 @@ bläddra
 
 
 
-
+vampyrer
 
 
 
@@ -34596,6 +34596,7 @@ material
 
 
 
+hamnar
 
 
 
@@ -34665,8 +34666,7 @@ material
 
 
 
-
-
+lördagar
 
 
 
@@ -35903,4 +35903,30 @@ med
 snälla
 förtrollare
 förtrollare
+snöstormar
+mammor
+gymnasiet
+umgås
+=
+kraftig
+homo sapiens
+neandertalare
+orker
+snöstorm
+=
+beräkna
+hamrad
+solnedgångar
+älskare
+festligheter
+=
+=
+=
+=
+=
+=
+snöstorm
+väder
+festligheter
+vid
 ]==])

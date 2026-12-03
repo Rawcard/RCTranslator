@@ -20235,7 +20235,7 @@ tahanan
 tahananmay sakit
 tahanantrabaho
 
-
+mga tropa
 Hindi sinasadyang pagkakamali
 Sa totoo lang
 Sa totoo lang nagsasalita
@@ -20887,7 +20887,7 @@ Instant classic
 sa halip na
 
 talino
-
+matindi
 intentional pakainan
 Interaksyon
 
@@ -23101,7 +23101,7 @@ ilagay3
 naglalagay
 puts bagay sa context
 puts bagay sa pananaw
-
+=
 =
 pvp paglalaro
 pvp kapangyarihan
@@ -23303,7 +23303,7 @@ Relatable meme
 
 
 relax at maglaro
-
+relaks
 relaxed laro
 
 pakawalan
@@ -24592,7 +24592,7 @@ talks tae
 matangkad
 tame hayop
 
-
+=
 
 tank
 tank buster
@@ -26427,7 +26427,7 @@ bawatkatawan
 
 
 ginang
-
+kayong lahat
 patay
 ginamit
 kailanman
@@ -27195,7 +27195,7 @@ mga bundok
 patakbuhin
 karera
 inirerekomenda
-
+alisin
 
 mga solusyon
 mga anak na lalaki
@@ -28952,7 +28952,7 @@ pinaghihigpitan
 mga ruta
 nakalagay
 mga alipin
-
+nakita
 kumakalat
 napapanatili
 mga tema
@@ -29220,7 +29220,7 @@ mga konserbatibo
 mga contact
 
 kurba
-
+nararapat
 kainan
 mga karamdaman
 tagal
@@ -29866,7 +29866,7 @@ mga planeta
 mga nalikom
 
 mga saklaw
-
+mga daga
 magretiro
 ritmo
 
@@ -29879,7 +29879,7 @@ sopistikado
 
 mga bilis
 tindig
-
+=
 
 pang-opera
 mga simbolo
@@ -32639,7 +32639,7 @@ kahawig
 
 pag-aalsa ng bayan
 nang tama
-
+inihaw
 
 
 sinibak
@@ -33970,7 +33970,7 @@ nagmumula
 artritis
 
 bigkis
-
+=
 ipinagmamalaki
 tumatawag
 nasawi
@@ -34596,7 +34596,7 @@ paalis
 nakabalatkayo
 pagtutol
 guluhin
-
+mga pantalan
 
 mga emerhensiya
 
@@ -34666,7 +34666,7 @@ mga sikologo
 
 
 
-
+mga Sabado
 
 
 
@@ -35903,4 +35903,30 @@ kasama
 pakiusap
 salamangkero
 salamangkero
+mga bagyong niyebe
+mga nanay
+hayskul
+pakikisalamuha
+mga trogg
+matipuno
+homo sapiens
+mga neanderthal
+mga orc
+bagyong niyebe
+bagyong buhangin
+kalkulahin
+pinanday
+paglubog ng araw
+mahilig
+pagdiriwang
+=
+=
+=
+=
+=
+=
+bagyong niyebe
+panahon
+pagdiriwang
+sa
 ]==])

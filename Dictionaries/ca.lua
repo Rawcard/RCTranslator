@@ -22523,7 +22523,7 @@ només un mort
 només temps voluntat dir
 només tu mateix a blame
 només2
-
+uf
 
 
 
@@ -23101,7 +23101,7 @@ posar3
 posa
 puts coses en context
 puts coses en perspectiva
-
+JcE
 JcJ
 pvp joc
 pvp poder
@@ -24592,7 +24592,7 @@ parla shit
 alt
 tame bèstia
 bronzejat
-
+=
 tangent
 Tanc
 Tanc buster
@@ -26427,7 +26427,7 @@ algunsprim
 
 
 dama
-
+tots vosaltres
 apagat
 usat
 mai
@@ -26448,7 +26448,7 @@ vol dir
 notícies
 capaç
 altres
-
+=
 fet
 sol
 més
@@ -28952,7 +28952,7 @@ restringit
 rutes
 
 esclaus
-
+vist
 estenent
 sostenible
 
@@ -31038,7 +31038,7 @@ rígid
 davanter
 demandat
 sumes
-
+jurat
 tomàquets
 tràfic
 transparència
@@ -32064,7 +32064,7 @@ excloure
 exposant
 fertilitat
 multes
-
+inundacions
 escuma
 plegat
 
@@ -32639,7 +32639,7 @@ assemblar-se
 
 revolta
 amb raó
-
+rostit
 arruïnant
 
 acomiadat de la feina
@@ -32787,7 +32787,7 @@ colesterol
 
 
 
-
+volàtil
 
 
 
@@ -33970,7 +33970,7 @@ avantatges
 
 
 
-
+castor
 
 
 
@@ -34315,7 +34315,7 @@ navegar
 
 
 
-
+vampirs
 
 
 
@@ -34596,6 +34596,7 @@ materials
 
 
 
+molls
 
 
 
@@ -34665,8 +34666,7 @@ materials
 
 
 
-
-
+dissabtes
 
 
 
@@ -35903,4 +35903,30 @@ amb
 Si us plau
 encantador
 encantador
+tempestes de neu
+mares
+institut
+socialitzar
+=
+corpulent
+homo sapiens
+neandertals
+=
+tempesta de neu
+tempesta de sorra
+calcular
+martellejat
+postes de sol
+fan
+festivitats
+=
+=
+=
+=
+=
+=
+tempesta de neu
+temps
+festivitats
+a
 ]==])

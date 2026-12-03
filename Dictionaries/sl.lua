@@ -22523,7 +22523,7 @@ samo ena smrt
 samo čas volja povej
 samo sam na blame
 samo2
-
+uf
 
 
 
@@ -23101,7 +23101,7 @@ postavi3
 položi
 puts stvari v context
 puts stvari v perspektiva
-
+=
 =
 pvp igranje
 pvp moč
@@ -24592,7 +24592,7 @@ govori drek
 visok
 tame zver
 zagorelost
-
+=
 tangenta
 Tank
 Tank buster
@@ -26427,7 +26427,7 @@ nekajtanek
 
 
 gospa
-
+vsi vi
 izklopljeno
 uporabljen
 kdaj
@@ -32064,7 +32064,7 @@ oproščen
 
 plodnost
 globe
-
+poplave
 pena
 zložen
 najpomembnejši
@@ -32274,7 +32274,7 @@ gostoljuben
 
 
 
-
+frakcije
 
 
 
@@ -32639,6 +32639,7 @@ nočne more
 
 
 
+pečen
 
 
 
@@ -32786,8 +32787,7 @@ nočne more
 
 
 
-
-
+nestanoviten
 
 
 
@@ -33970,7 +33970,7 @@ ugodnosti
 
 
 
-
+bober
 
 
 
@@ -34315,7 +34315,7 @@ brskati
 
 
 
-
+vampirji
 
 
 
@@ -34596,6 +34596,7 @@ matsi
 
 
 
+doki
 
 
 
@@ -34665,8 +34666,7 @@ matsi
 
 
 
-
-
+sobote
 
 
 
@@ -35903,4 +35903,30 @@ z
 Prosim
 čarodej
 čarodej
+snežni viharji
+mame
+srednja šola
+druženje
+troggi
+čokat
+homo sapiens
+neandertalci
+orki
+snežni vihar
+peščeni vihar
+izračunati
+kovan
+sončni zahodi
+ljubitelj
+praznovanja
+=
+=
+=
+=
+=
+=
+snežni vihar
+vreme
+praznovanja
+pri
 ]==])

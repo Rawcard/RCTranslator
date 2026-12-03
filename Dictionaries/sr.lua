@@ -20235,7 +20235,7 @@ dom
 dombolestan
 domrad
 
-
+frendovi
 honest greška
 iskreno
 honestly govori
@@ -22523,7 +22523,7 @@ samo jedan smrt
 samo vreme volja reci
 samo sam na blame
 samo2
-
+uf
 
 
 
@@ -23101,7 +23101,7 @@ stavi3
 stavlja
 puts stvari u context
 puts stvari u perspektiva
-
+=
 =
 pvp igranje
 pvp moć
@@ -24592,7 +24592,7 @@ razgovara shit
 visok
 tame zver
 preplanulost
-
+=
 tangenta
 Tenk
 Tenk buster
@@ -26394,7 +26394,7 @@ to je
 to je
 ti si
 mi smo
-
+nije
 ne mogu
 
 gospodine
@@ -26427,7 +26427,7 @@ idem
 
 
 dama
-
+svi vi
 isključeno
 korišćen
 ikad
@@ -26577,7 +26577,7 @@ milje
 određen
 
 odeljak
-
+vrsta
 svuda
 turneja
 izvan
@@ -32064,7 +32064,7 @@ izuzet
 izlažući
 plodnost
 novčane kazne
-
+poplave
 pjena
 presavijen
 najistaknutiji
@@ -32274,7 +32274,7 @@ gostoljubiv
 
 
 
-
+frakcije
 
 
 
@@ -32639,6 +32639,7 @@ noćne more
 
 
 
+pečen
 
 
 
@@ -32786,8 +32787,7 @@ noćne more
 
 
 
-
-
+nestabilan
 
 
 
@@ -33970,7 +33970,7 @@ pogodnosti
 
 
 
-
+dabar
 
 
 
@@ -34315,7 +34315,7 @@ pregledavati
 
 
 
-
+vampiri
 
 
 
@@ -34596,6 +34596,7 @@ matsi
 
 
 
+dokovi
 
 
 
@@ -34665,8 +34666,7 @@ matsi
 
 
 
-
-
+subote
 
 
 
@@ -35903,4 +35903,30 @@ s
 molim
 čarobnjak
 čarobnjak
+mećave
+mame
+srednja škola
+druženje
+troggovi
+zdepast
+homo sapiens
+neandertalci
+orci
+snježna oluja
+pješčana oluja
+izračunati
+kovan
+zalasci sunca
+ljubitelj
+svečanosti
+=
+=
+=
+=
+=
+=
+snježna oluja
+vreme
+svečanosti
+na
 ]==])

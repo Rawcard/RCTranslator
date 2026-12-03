@@ -23101,7 +23101,7 @@ połóż3
 kładzie
 puts rzeczy w context
 puts rzeczy w perspektywa
-
+=
 =
 pvp granie
 pvp moc
@@ -24592,7 +24592,7 @@ talks gówno
 wysoki
 tame bestia
 opalenizna
-
+=
 styczna
 Tank
 tank buster
@@ -26427,7 +26427,7 @@ nadchodzi
 
 
 pani
-
+wy wszyscy
 wyłączony
 używany
 kiedykolwiek
@@ -32274,7 +32274,7 @@ gościnny
 
 
 
-
+frakcje
 
 
 
@@ -32639,6 +32639,7 @@ koszmary
 
 
 
+pieczony
 
 
 
@@ -32786,8 +32787,7 @@ koszmary
 
 
 
-
-
+niestabilny
 
 
 
@@ -33970,7 +33970,7 @@ perki
 
 
 
-
+bóbr
 
 
 
@@ -34315,7 +34315,7 @@ przeglądać
 
 
 
-
+wampiry
 
 
 
@@ -34596,6 +34596,7 @@ matsy
 
 
 
+doki
 
 
 
@@ -34665,8 +34666,7 @@ matsy
 
 
 
-
-
+soboty
 
 
 
@@ -35903,4 +35903,30 @@ z
 proszę
 zaklinacz
 zaklinacz
+zamiecie
+mamy
+liceum
+udzielanie się
+troggi
+krępy
+homo sapiens
+neandertalczycy
+orkowie
+burza śnieżna
+burza piaskowa
+obliczyć
+kuty
+zachody słońca
+fan
+uroczystości
+=
+=
+=
+=
+=
+=
+burza śnieżna
+pogoda
+uroczystości
+przy
 ]==])

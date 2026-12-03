@@ -20235,7 +20235,7 @@ domov
 domovnemocný
 domovpracovat
 
-
+kámoši
 Nechtěná chyba
 Upřímně
 Upřímně mluví
@@ -23101,7 +23101,7 @@ položit3
 klade
 puts věci v context
 puts věci v perspektiva
-
+=
 =
 pvp hraní
 pvp moc
@@ -23303,7 +23303,7 @@ Znám to meme
 
 
 relax a hrát
-
+uvolněný
 relaxed hra
 
 uvolni
@@ -24592,7 +24592,7 @@ talks hovno
 vysoký
 tame zvíře
 
-
+=
 
 tank
 tank buster
@@ -26427,7 +26427,7 @@ každýtělo
 
 
 paní
-
+vy všichni
 vypnuto
 použitý
 někdy
@@ -27876,7 +27876,7 @@ zúčastnit se
 principy
 rasistický
 reference
-
+=
 vyřešit
 udeřil
 podporuje
@@ -32064,7 +32064,7 @@ vyloučit
 
 plodnost
 
-
+povodně
 pěna
 
 
@@ -32274,7 +32274,7 @@ ekonomové
 překročený
 
 vyhynutí
-
+frakce
 fólie
 formáty
 geologie
@@ -32787,7 +32787,7 @@ dusit se
 
 
 
-
+nestálý
 
 
 
@@ -33970,7 +33970,7 @@ výhody
 
 
 
-
+bobr
 
 
 
@@ -34315,7 +34315,7 @@ procházet
 
 
 
-
+upíři
 
 
 
@@ -34596,6 +34596,7 @@ matsy
 
 
 
+doky
 
 
 
@@ -34665,8 +34666,7 @@ matsy
 
 
 
-
-
+soboty
 
 
 
@@ -35903,4 +35903,30 @@ s
 prosím
 zaklínač
 zaklínač
+vánice
+mámy
+střední škola
+socializace
+troggové
+zavalitý
+homo sapiens
+neandrtálci
+orkové
+sněhová bouře
+písečná bouře
+spočítat
+kovaný
+západy slunce
+nadšenec
+slavnosti
+=
+=
+=
+=
+=
+=
+sněhová bouře
+počasí
+slavnosti
+u
 ]==])

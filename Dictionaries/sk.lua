@@ -22523,7 +22523,7 @@ len jeden smrť
 len čas vôľa povedať
 len sám na blame
 len2
-
+uf
 
 
 
@@ -23101,7 +23101,7 @@ položiť3
 kladie
 puts veci v context
 puts veci v perspektíva
-
+=
 =
 pvp hranie
 pvp sila
@@ -24592,7 +24592,7 @@ hovorí hovno
 vysoký
 tame zviera
 opálenie
-
+=
 dotyčnica
 Tank
 Tank buster
@@ -26427,7 +26427,7 @@ nejakýtenký
 
 
 dáma
-
+vy všetci
 vypnuté
 použitý
 niekedy
@@ -32064,7 +32064,7 @@ vylúčiť
 
 plodnosť
 
-
+povodne
 pena
 
 
@@ -32274,7 +32274,7 @@ priateľský
 
 
 
-
+frakcie
 
 
 
@@ -32639,6 +32639,7 @@ nočné mory
 
 
 
+pečený
 
 
 
@@ -32786,8 +32787,7 @@ nočné mory
 
 
 
-
-
+nestály
 
 
 
@@ -33970,7 +33970,7 @@ výhody
 
 
 
-
+bobor
 
 
 
@@ -34315,7 +34315,7 @@ prehliadať
 
 
 
-
+upíri
 
 
 
@@ -34596,6 +34596,7 @@ matsy
 
 
 
+doky
 
 
 
@@ -34665,8 +34666,7 @@ matsy
 
 
 
-
-
+soboty
 
 
 
@@ -35903,4 +35903,30 @@ s
 Prosím
 čarodej
 čarodej
+fujavice
+mamy
+stredná škola
+socializácia
+troggovia
+zavalitý
+homo sapiens
+neandertálci
+orkovia
+snehová búrka
+piesočná búrka
+vypočítať
+kovaný
+západy slnka
+nadšenec
+slávnosti
+=
+=
+=
+=
+=
+=
+snehová búrka
+počasie
+slávnosti
+na
 ]==])

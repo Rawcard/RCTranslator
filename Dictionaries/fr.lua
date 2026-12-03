@@ -12740,7 +12740,7 @@ Tire un naga mort
 Corde pour tirer un naga mort
 dragging le équipe
 Tirer le corps d'Yngwie
-
+=
 Souffle draconique
 Canon-dragon
 dragon Canon aicast
@@ -20235,7 +20235,7 @@ chez soi
 chez soimalade
 chez soitravail
 pote
-
+potes
 Erreur de bonne foi
 Franchement
 honnêtement parlant
@@ -20887,7 +20887,7 @@ Un classique instantané
 au lieu de
 assurance
 intelligence
-
+=
 intentional mangeoire
 Interaction
 
@@ -23303,7 +23303,7 @@ Je m'y retrouve mème
 
 
 relax et jouer
-
+détendu
 relaxed jeu
 
 Relâcher
@@ -24592,7 +24592,7 @@ parle merde
 Haut
 apprivoiser bête
 
-
+=
 
 Tank
 Tank buster
@@ -26427,7 +26427,7 @@ quelquesmince
 
 
 dame
-
+vous tous
 éteint
 utilisé
 jamais
@@ -27808,7 +27808,7 @@ en visite
 ailes
 
 sacs
-
+battre
 blocs
 
 commissaire
@@ -27876,7 +27876,7 @@ participer
 principes
 raciste
 références
-
+=
 résoudre
 frappé
 soutient
@@ -29866,7 +29866,7 @@ planètes
 
 
 gammes
-
+=
 prendre sa retraite
 
 
@@ -30269,7 +30269,7 @@ déni
 quai
 
 attente
-
+expédition
 exprimant
 s'étend
 faciliter
@@ -32274,7 +32274,7 @@ duchesse
 
 explications
 
-
+=
 feuille d'aluminium
 
 géologie
@@ -32639,7 +32639,7 @@ ressembler
 rétro
 révolte
 à juste titre
-
+rôti
 ruinant
 rumeur
 
@@ -33970,7 +33970,7 @@ avantages
 
 
 
-
+castor
 
 
 
@@ -34315,7 +34315,7 @@ parcourir
 
 
 
-
+=
 
 
 
@@ -34596,6 +34596,7 @@ compos
 
 
 
+quais
 
 
 
@@ -34665,8 +34666,7 @@ compos
 
 
 
-
-
+samedis
 
 
 
@@ -35903,4 +35903,30 @@ avec
 s'il vous plaît
 enchanteur
 enchanteur
+=
+mamans
+lycée
+socialiser
+=
+costaud
+homo sapiens
+néandertaliens
+=
+tempête de neige
+tempête de sable
+calculer
+martelé
+couchers de soleil
+amateur
+festivités
+=
+=
+=
+=
+=
+=
+tempête de neige
+Météo
+festivités
+à
 ]==])

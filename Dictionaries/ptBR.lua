@@ -20235,7 +20235,7 @@ Início
 Iníciodoente
 Iníciotrabalho
 parceiro
-
+manos
 Erro sincero
 Sinceramente
 honestamente falando
@@ -20887,7 +20887,7 @@ Clássico instantâneo
 em vez disso
 seguro
 Intelecto
-
+intenso
 intentional alimentador
 Interação
 
@@ -23303,7 +23303,7 @@ Me identifico meme
 
 
 relax e jogar
-
+relaxado
 relaxed jogo
 
 Libertar
@@ -24592,7 +24592,7 @@ talks merda
 alto
 domar besta
 
-
+=
 
 tanque
 tanque buster
@@ -26427,7 +26427,7 @@ cadacorpo
 
 
 senhora
-
+vocês todos
 desligado
 usado
 alguma vez
@@ -27808,7 +27808,7 @@ visitando
 asas
 avenida
 sacolas
-
+vencer
 blocos
 verificando
 comissário
@@ -27876,7 +27876,7 @@ participar
 princípios
 racista
 referências
-
+=
 resolver
 atingido
 apoia
@@ -32787,7 +32787,7 @@ colesterol
 
 
 
-
+volátil
 
 
 
@@ -33970,7 +33970,7 @@ vantagens
 
 
 
-
+castor
 
 
 
@@ -34315,7 +34315,7 @@ navegar
 
 
 
-
+vampiros
 
 
 
@@ -34596,6 +34596,7 @@ materiais
 
 
 
+docas
 
 
 
@@ -34665,8 +34666,7 @@ materiais
 
 
 
-
-
+sábados
 
 
 
@@ -35903,4 +35903,30 @@ com
 por favor
 encantador
 encantador
+nevascas
+mães
+ensino médio
+socializar
+=
+robusto
+homo sapiens
+neandertais
+=
+tempestade de neve
+tempestade de areia
+calcular
+martelado
+pores do sol
+fã
+festividades
+=
+=
+=
+=
+=
+=
+tempestade de neve
+Clima
+festividades
+em
 ]==])

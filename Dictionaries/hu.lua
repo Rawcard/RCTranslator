@@ -23101,7 +23101,7 @@ tesz3
 tesz
 puts dolgok -ban context
 puts dolgok -ban perspektíva
-
+=
 =
 pvp játék
 pvp erő
@@ -24592,7 +24592,7 @@ talks szar
 magas
 tame vadállat
 barnaság
-
+=
 érintő
 tank
 tank buster
@@ -26427,7 +26427,7 @@ jön
 
 
 úrnő
-
+ti mind
 kikapcsolva
 használt
 valaha
@@ -32274,7 +32274,7 @@ barátságos
 
 
 
-
+frakciók
 
 
 
@@ -32639,6 +32639,7 @@ rémálmok
 
 
 
+sült
 
 
 
@@ -32786,8 +32787,7 @@ rémálmok
 
 
 
-
-
+ingatag
 
 
 
@@ -33970,7 +33970,7 @@ előnyök
 
 
 
-
+hód
 
 
 
@@ -34315,7 +34315,7 @@ böngészni
 
 
 
-
+vámpírok
 
 
 
@@ -34596,6 +34596,7 @@ matsok
 
 
 
+dokkok
 
 
 
@@ -34665,8 +34666,7 @@ matsok
 
 
 
-
-
+szombatok
 
 
 
@@ -35903,4 +35903,30 @@ csak
 kérlek
 varázsló
 varázsló
+hóviharok
+anyukák
+gimi
+társasági élet
+troggok
+tagbaszakadt
+homo sapiens
+neandervölgyiek
+orkok
+hóvihar
+homokvihar
+kiszámítani
+kalapált
+naplementék
+rajongó
+ünnepségek
+=
+=
+=
+=
+=
+=
+hóvihar
+időjárás
+ünnepségek
+-nál
 ]==])

@@ -23101,7 +23101,7 @@ koy3
 koyar
 puts şeyler içinde context
 puts şeyler içinde bakış açısı
-
+=
 oyuncu karşı oyuncu
 pvp oyun
 pvp güç
@@ -24592,7 +24592,7 @@ talks bok
 uzun
 tame canavar
 bronzluk
-
+=
 teğet
 tank
 tank buster
@@ -26427,7 +26427,7 @@ geliyor
 
 
 leydi
-
+hepiniz
 kapalı
 kullanılmış
 hiç
@@ -28952,7 +28952,7 @@ kısıtlı
 rotalar
 konumlanmış
 köleler
-
+görüldü
 yayılan
 sürdürülebilir
 temalar
@@ -32274,7 +32274,7 @@ misafirperver
 
 
 
-
+gruplar
 
 
 
@@ -32639,6 +32639,7 @@ kabuslar
 
 
 
+kızarmış
 
 
 
@@ -32786,8 +32787,7 @@ kabuslar
 
 
 
-
-
+değişken
 
 
 
@@ -33970,7 +33970,7 @@ avantajlar
 
 
 
-
+kunduz
 
 
 
@@ -34315,7 +34315,7 @@ göz atmak
 
 
 
-
+vampirler
 
 
 
@@ -34596,6 +34596,7 @@ malzemeler
 
 
 
+rıhtımlar
 
 
 
@@ -34665,8 +34666,7 @@ malzemeler
 
 
 
-
-
+cumartesiler
 
 
 
@@ -35903,4 +35903,30 @@ ile
 lütfen
 büyücü
 büyücü
+tipiler
+anneler
+lise
+sosyalleşme
+trogglar
+iriyarı
+homo sapiens
+neandertaller
+orklar
+kar fırtınası
+kum fırtınası
+hesaplamak
+dövülmüş
+gün batımları
+hayranı
+şenlikler
+=
+=
+=
+=
+=
+=
+kar fırtınası
+hava
+şenlikler
+-de
 ]==])

@@ -23101,7 +23101,7 @@ laita3
 laittaa
 puts asiat context
 puts asiat näkökulma
-
+=
 =
 pvp pelaaminen
 pvp voima
@@ -24592,7 +24592,7 @@ talks paska
 pitkä
 tame peto
 rusketus
-
+=
 tangentti
 tankki
 tankki buster
@@ -26427,7 +26427,7 @@ tekee
 
 
 rouva
-
+te kaikki
 pois päältä
 käytetty
 koskaan
@@ -32274,7 +32274,7 @@ vieraanvarainen
 
 
 
-
+ryhmittymät
 
 
 
@@ -32639,6 +32639,7 @@ painajaiset
 
 
 
+paahdettu
 
 
 
@@ -32786,8 +32787,7 @@ painajaiset
 
 
 
-
-
+epävakaa
 
 
 
@@ -33970,7 +33970,7 @@ edut
 
 
 
-
+majava
 
 
 
@@ -34315,7 +34315,7 @@ selata
 
 
 
-
+vampyyrit
 
 
 
@@ -34596,6 +34596,7 @@ matskut
 
 
 
+laiturit
 
 
 
@@ -34665,8 +34666,7 @@ matskut
 
 
 
-
-
+lauantait
 
 
 
@@ -35903,4 +35903,30 @@ kanssa
 ole hyvä
 lumooja
 lumooja
+lumimyrskyt
+äidit
+lukio
+seurustelu
+troggit
+tanakka
+homo sapiens
+neandertalilaiset
+örkit
+lumimyrsky
+hiekkamyrsky
+laskea
+vasaroitu
+auringonlaskut
+ystävä
+juhlallisuudet
+=
+=
+=
+=
+=
+=
+lumimyrsky
+sää
+juhlallisuudet
+luona
 ]==])

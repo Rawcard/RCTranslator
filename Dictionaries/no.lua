@@ -20235,7 +20235,7 @@ hjem
 hjemsjukt
 hjemjobbe
 
-
+kompiser
 Ærlig feil
 Ærlig talt
 Ærlig talt snakker
@@ -23101,7 +23101,7 @@ legg3
 legger
 puts ting i context
 puts ting i perspektiv
-
+=
 =
 pvp spilling
 pvp kraft
@@ -23303,7 +23303,7 @@ Til å kjenne seg igjen i meme
 
 
 relax og spill
-
+avslappet
 relaxed spill
 
 slipp
@@ -24592,7 +24592,7 @@ talks dritt
 høy
 tame beist
 
-
+=
 
 tank
 tank buster
@@ -26427,7 +26427,7 @@ noentunn
 
 
 dame
-
+dere alle
 av
 brukt
 noensinne
@@ -27309,7 +27309,7 @@ formel
 hester
 informert
 uskyldig
-
+tap
 
 feiltakelser
 pasninger
@@ -27876,7 +27876,7 @@ dommere
 prinsipper
 rasistisk
 referanser
-
+=
 løse
 truffet
 
@@ -28952,7 +28952,7 @@ respektive
 ruter
 beliggende
 slaver
-
+oppdaget
 
 bærekraftig
 temaer
@@ -32639,7 +32639,7 @@ ligne
 
 
 med rette
-
+stekt
 
 
 
@@ -33970,7 +33970,7 @@ fordeler
 
 
 
-
+bever
 
 
 
@@ -34315,7 +34315,7 @@ bla gjennom
 
 
 
-
+vampyrer
 
 
 
@@ -34596,6 +34596,7 @@ materialer
 
 
 
+havner
 
 
 
@@ -34665,8 +34666,7 @@ materialer
 
 
 
-
-
+lørdager
 
 
 
@@ -35903,4 +35903,30 @@ med
 vær så snill
 fortryller
 fortryller
+snøstormer
+mødre
+videregående
+sosialisere
+=
+kraftig
+homo sapiens
+neandertalere
+orker
+snøstorm
+=
+beregne
+hamret
+solnedganger
+elsker
+festligheter
+=
+=
+=
+=
+=
+=
+snøstorm
+väder
+festligheter
+ved
 ]==])
