@@ -3210,7 +3210,7 @@ battlescar hakimiyet
 battleworn pataklama kılıç
 savaşma boyunca zaman
 battok dönüştür
-
+çünkü
 olmak
 ol back içinde
 ol dikkatli
@@ -19877,7 +19877,7 @@ vardı his
 vardı iyi rüya
 vardı kabus
 vardı değil
-
+=
 
 
 dolu
@@ -26412,7 +26412,7 @@ ver bana
 bilmem
 biraz
 gibi
-
+çünkü
 artık
 hervücut
 cenaze levazımatçısı
@@ -26479,7 +26479,7 @@ puanlar
 sonuçlar
 terim
 tarih
-
+=
 dahil etmek
 ebeveynler
 toplam
@@ -26509,7 +26509,7 @@ kaynak
 değer
 resmi
 oran
-
+=
 resim
 gruplar
 üzerine
@@ -26519,7 +26519,7 @@ daha düşük
 kalite
 ilgili
 dil
-
+=
 bağlantılı
 şartlar
 doğmuş
@@ -26544,7 +26544,7 @@ oluşturuldu
 takip etti
 profesyonel
 yayınlandı
-
+=
 top
 kart
 vakalar
@@ -26851,7 +26851,7 @@ kardeşler
 oluşturuyorum
 büyüdü
 listelenmiş
-
+=
 aslen
 planlanmış
 setler
@@ -27174,7 +27174,7 @@ açıklamalar
 yemin etmek
 teknikler
 kravat
-
+=
 yarda
 onay
 denemeler
@@ -27337,7 +27337,7 @@ olmayan
 siyasi
 eğitim
 kolej
-
+=
 bölüm
 seks
 askeri
@@ -27353,7 +27353,7 @@ tıbbi
 fatura
 üretim
 ülkeler
-
+=
 yönetim
 merkezi
 
@@ -27377,7 +27377,7 @@ yüzyıl
 ağ
 sağlandı
 satışlar
-
+=
 dernek
 başkent
 komite
@@ -27432,7 +27432,7 @@ salon
 kütle
 memurlar
 operasyonlar
-
+=
 üretildi
 başvuru
 röportaj
@@ -27496,9 +27496,9 @@ din
 siteler
 belirtildi
 öğretmenler
-
+=
 körfez
-
+=
 rakamlar
 formlar
 düzenlendi
@@ -27573,7 +27573,7 @@ istismar
 işletmeler
 seçimler
 tesisler
-
+=
 sektör
 sokaklar
 stüdyo
@@ -27670,7 +27670,7 @@ elektronik
 fabrika
 iç mekan
 mevzuat
-
+=
 kişilik
 perakende
 gemiler
@@ -27683,7 +27683,7 @@ dünya çapında
 deniz
 motorlu
 sterlin
-
+=
 güneş enerjili
 ilk çıkış
 harici
@@ -35308,7 +35308,7 @@ binekler
 
 
 
-
+lütfen
 
 
 
@@ -35672,7 +35672,7 @@ kılı kırk yarmak
 şema
 iksirler
 toryum
-
+=
 bileklik
 efsunlar
 seviye atlama
@@ -35779,6 +35779,128 @@ serserinin
 =
 müzayedeci
 açma
-
 =
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+oldu
+hatırla
+uygunsuz
+=
+murloclar
+için
+hukukçu
+bakma
+-medikçe
+deri yüzme
+rotasyon
+vahiy
+paket
+miras
+puanlar
+ödüller
+kurtarma
+oğlanlar
+lanet olsun
+ticaret
+bırakmak
+haha
+∅
+çok
+kesinlikle
+kesinlikle
+tuhaf
+al
+ayrı
+-e kadar
+onların
+çünkü
+çünkü
+çünkü
+arkadaş
+hangi
+ne
+bilmek
+yarın
+yarın
+kimse
+gidiyor
+gerçekten
+muhtemelen
+sadece
+ile
+ile
+lütfen
+büyücü
+büyücü
 ]==])

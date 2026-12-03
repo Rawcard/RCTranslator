@@ -3210,7 +3210,7 @@ battlescar dominantie
 battleworn ransel kling
 strijden door time
 battok transformeer
-
+omdat
 zijn
 zijn back in
 zijn voorzichtig
@@ -10249,7 +10249,7 @@ cub's cravings voltooiing
 cube straal
 cube ontplof
 cube grond staat
-
+=
 cudgel van saronite gerechtigheid
 teken anduin interrogation
 teken dragonmaw minions naar despawn
@@ -19877,7 +19877,7 @@ had een gevoel
 had een goed droom
 had een nachtmerrie
 had niet
-
+=
 
 
 hagel
@@ -26412,7 +26412,7 @@ geef me
 geen idee
 soort van
 soort van
-
+omdat
 meer
 elkelichaam
 begrafenisondernemer
@@ -26441,7 +26441,7 @@ mannen
 baan
 dienst
 gebruikend
-
+=
 cursus
 minst
 betekent
@@ -26479,7 +26479,7 @@ punten
 resultaten
 termijn
 datum
-
+=
 bevatten
 ouders
 totaal
@@ -26509,7 +26509,7 @@ bron
 waarde
 officieel
 tarief
-
+=
 plaatje
 groepen
 op
@@ -26550,11 +26550,11 @@ kaart
 gevallen
 notitie
 procent
-
+=
 recht
 bezoeken
 toegestaan
-
+=
 groei
 inbegrepen
 antwoord
@@ -26563,7 +26563,7 @@ standaard
 beperkt
 vereist
 uitgegeven
-
+=
 kijkend
 toevoeging
 verschil
@@ -26579,7 +26579,7 @@ regio
 sectie
 soort
 door heel
-
+=
 voorbij
 omstandigheden
 krachten
@@ -26587,12 +26587,12 @@ nummers
 belangrijk
 favoriet
 niveaus
-
+=
 foto
 gepost
 veiligheid
 klinkt
-
+=
 aangekondigd
 vragend
 collectie
@@ -26612,8 +26612,8 @@ rechter
 lijnen
 materiaal
 genoemd
-
-
+=
+=
 gewoon soort
 eenheid
 arbeiders
@@ -26622,20 +26622,20 @@ groeiend
 afbeelding
 meerderheid
 bedoelde
-
+=
 mening
 fysiek
 bereiken
 grootste
 redenen
-
+=
 vraag me af
 vergeleken
 moeite
 beëindigd
-
+=
 voorstellen
-
+=
 gebrek
 nieuwste
 meerdere
@@ -26644,7 +26644,7 @@ geslaagd
 foto's
 activiteiten
 competitie
-
+=
 groots
 verhoogd
 geluk
@@ -26656,9 +26656,9 @@ rechtstreeks
 rijden
 groter
 grootste
-
+=
 merken
-
+=
 getoond
 basis
 auto's
@@ -26679,7 +26679,7 @@ reacties
 betekenis
 missie
 activiteit
-
+=
 beweert
 toestand
 hitte
@@ -26698,7 +26698,7 @@ bereikt
 rit
 koninklijk
 getekend
-
+=
 draag
 dieren
 verschijnt
@@ -26731,7 +26731,7 @@ teruggekeerd
 zitplaats
 leek
 begrip
-
+=
 gezag
 worden
 geheugen
@@ -26744,7 +26744,7 @@ methode
 biedt
 blijft
 gebruikers
-
+=
 aangekomen
 gaat door
 grootste
@@ -26797,7 +26797,7 @@ aanbiedingen
 besteld
 voorbereid
 referentie
-
+=
 publiek
 dichterbij
 kern
@@ -26807,14 +26807,14 @@ noemen
 bevelen
 kanten
 stappen
-
+=
 smaak
 beslissingen
 binnengegaan
 helemaal
 ik ga
 eerste
-
+=
 doet ertoe
 paar
 stukken
@@ -26851,10 +26851,10 @@ broers
 creëren
 groeide
 vermeld
-
+=
 oorspronkelijk
 gepland
-
+=
 gebruiker
 jonger
 aanvallen
@@ -26879,7 +26879,7 @@ hopend
 liegen
 zwembad
 gepulled
-
+=
 opgeslagen
 testen
 waarden
@@ -26946,7 +26946,7 @@ wanneer ook
 bezorgd
 toestaan
 begint
-
+=
 geleverd
 geschat
 klein
@@ -26989,9 +26989,9 @@ goederen
 hangen
 =
 voornamelijk
-
+=
 aanbieden
-
+=
 retouren
 rij
 aandelen
@@ -27001,7 +27001,7 @@ hulp
 klap
 band
 gecontroleerd
-
+=
 levering
 verdienen
 apparaten
@@ -27024,7 +27024,7 @@ tekening
 gunst
 gast
 hemel
-
+=
 mogelijkheid
 willekeurig
 vertegenwoordigen
@@ -27040,7 +27040,7 @@ rommel
 normaal
 gebeurde
 ouder
-
+=
 plezier
 dienst
 opslag
@@ -27053,7 +27053,7 @@ gevecht
 huilen
 afhankelijk van
 excuus
-
+=
 vaak
 genade
 hopelijk
@@ -27062,7 +27062,7 @@ belang
 gelegd
 laatstgenoemde
 voorwerp
-
+=
 optreden
 perspectief
 promoten
@@ -27093,14 +27093,14 @@ zeker
 fooi
 bijgewerkt
 gecontroleerd
-
+=
 data
 deuren
 gedreven
 rijk
 spannend
 zwaar
-
+=
 gekoppeld
 berichtjes
 afdrukken
@@ -27141,7 +27141,7 @@ kort
 gedrag
 decennium
 verschillen
-
+=
 uitgedrukt
 fantasie
 onmiddellijk
@@ -27174,14 +27174,14 @@ verdachte
 zweren
 technieken
 stropdas
-
-
+=
+=
 goedkeuring
 pogingen
 kampioenen
 bevatten
 eieren
-
+=
 redelijk
 opgericht
 functies
@@ -27332,7 +27332,7 @@ universiteit
 internationaal
 ontwikkeling
 diensten
-
+=
 niet
 politiek
 onderwijs
@@ -27361,7 +27361,7 @@ eigendom
 economisch
 artikel
 technologie
-
+=
 raad
 financieel
 unie
@@ -27369,28 +27369,28 @@ carrière
 gepubliceerd
 systemen
 scholen
-
-
+=
+=
 producten
 cultuur
 eeuw
 netwerk
 verstrekt
 verkoop
-
+=
 vereniging
 hoofdstad
 commissie
 conferentie
 bevolking
-
-
+=
+=
 behandeling
 westers
 campagne
 beschreven
 banen
-
+=
 bouw
 inkomen
 verklaring
@@ -27399,7 +27399,7 @@ ontwikkeld
 secretaris
 verhalen
 jaarlijks
-
+=
 gezinnen
 administratie
 kanker
@@ -27419,23 +27419,23 @@ rapporten
 geassocieerd
 wetten
 partijen
-
+=
 overeenkomst
 natie
 tarieven
 agentschap
 cel
 kust
-
+=
 leidinggevende
 hal
 massa
 officieren
 operaties
-
+=
 geproduceerd
 aanvraag
-
+=
 moord
 noordelijk
 voorafgaand
@@ -27448,13 +27448,13 @@ motor
 bronnen
 zuidelijk
 merk
-
+=
 digitaal
 landgoed
 mode
 fonds
 seksueel
-
+=
 werknemers
 stichting
 individuen
@@ -27467,19 +27467,19 @@ instituut
 naties
 firma
 televisie
-
+=
 oostelijk
 functie
-
+=
 materialen
 normen
-
-
+=
+=
 huisvesting
 tijdschrift
 arbeid
 leiderschap
-
+=
 voertuig
 cellen
 crimineel
@@ -27493,12 +27493,12 @@ fondsen
 tijdschrift
 modellen
 religie
-
+=
 verklaard
 leraren
-
+=
 baai
-
+=
 cijfers
 formulieren
 uitgegeven
@@ -27525,7 +27525,7 @@ planten
 beleidslijnen
 voorgesteld
 aankoop
-
+=
 kunsten
 daten
 zorgen voor
@@ -27544,7 +27544,7 @@ lancering
 inheems
 opperste
 enquête
-
+=
 bomen
 schrijver
 aanklachten
@@ -27568,16 +27568,16 @@ organisaties
 betrekkingen
 vereist
 wetenschappelijk
-
+=
 misbruik
 bedrijfjes
 verkiezingen
 faciliteiten
 liberaal
-
+=
 straten
-
-
+=
+=
 financiën
 eigenschappen
 belastingen
@@ -27585,12 +27585,12 @@ handelingen
 vliegtuig
 toepassingen
 gearresteerd
-
+=
 zakelijk
 debat
 distributie
 documenten
-
+=
 dames
 bewoners
 inkomsten
@@ -27611,11 +27611,11 @@ voertuigen
 gestemd
 stemmen
 muren
-
+=
 vergadering
 conservatief
 markten
-
+=
 kansen
 papieren
 
@@ -27633,7 +27633,7 @@ gewapend
 omstandigheden
 communicaties
 zorgen
-
+=
 geslacht
 landelijk
 uitgevoerd
@@ -27643,7 +27643,7 @@ instellingen
 academisch
 academie
 chemisch
-
+=
 oppositie
 programmering
 vertegenwoordiger
@@ -27660,7 +27660,7 @@ werkgelegenheid
 exclusief
 productie
 personeel
-
+=
 revolutie
 koolstof
 verklaarde
@@ -27680,8 +27680,8 @@ bureaus
 kabel
 politici
 wereldwijd
-
-
+=
+=
 ponden
 hervorming
 zonne
@@ -27696,18 +27696,18 @@ stoom
 leed
 theater
 geadopteerd
-
+=
 klinisch
-
+=
 defensie
 getiteld
 laten we
 leningen
-
-
+=
+=
 gerijpt
 conventie
-
+=
 werknemer
 
 maandelijks
@@ -28818,7 +28818,7 @@ loog
 luisterde
 mannetjes
 fabrikant
-
+=
 spijker
 onderhandelingen
 
@@ -29182,7 +29182,7 @@ ingesteld
 
 
 productiviteit
-
+=
 stilletjes
 vervangend
 verantwoordelijkheden
@@ -30136,7 +30136,7 @@ evalueren
 hoeden
 invoegen
 sterke drank
-
+=
 gematcht
 verknoeid
 muzikant
@@ -30780,7 +30780,7 @@ schelpen
 belegering
 mouw
 sonisch
-
+=
 toespraken
 ruggengraat
 besturing
@@ -33876,7 +33876,7 @@ transformerend
 
 
 
-
+=
 
 
 
@@ -35308,7 +35308,7 @@ rijdieren
 
 
 
-
+alsjeblieft
 
 
 
@@ -35671,8 +35671,8 @@ casual spelers
 muggenziften
 schema
 elixers
-
-
+=
+=
 armschutter
 betoveringen
 levelen
@@ -35713,7 +35713,7 @@ pala
 min
 solo spelen
 gespamd
-
+=
 sociale spelers
 PB
 di
@@ -35726,7 +35726,7 @@ pala's
 rollenspel
 pit
 wapenrusting splijten
-
+=
 dispellen
 laat me
 personage
@@ -35741,7 +35741,7 @@ weefgetouw
 van zijn vrouw
 bedelaar
 betoveraars
-
+=
 ik ga
 kom op
 of beste bod
@@ -35771,7 +35771,7 @@ republikeinen
 poepen
 kettingen
 bloeds
-
+=
 =
 =
 slot openen
@@ -35781,4 +35781,126 @@ veilingmeester
 openen
 anaal
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+gebeurd
+herinner
+ongepast
+=
+=
+voor
+jurist
+kijken
+tenzij
+villen
+rotatie
+openbaring
+pakket
+nalatenschap
+punten
+prijzen
+herstel
+jongens
+verdomde
+handel
+stoppen
+haha
+de
+veel
+zeker
+zeker
+vreemd
+ontvang
+apart
+tot
+hun
+omdat
+omdat
+omdat
+vriend
+welke
+wat
+weten
+morgen
+morgen
+niemand
+gaan
+echt
+waarschijnlijk
+gewoon
+met
+met
+alsjeblieft
+betoveraar
+betoveraar
 ]==])

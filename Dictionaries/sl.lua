@@ -3210,7 +3210,7 @@ battlescar prevlada
 battleworn mlatiti rezilo
 battling skozi čas
 battok preobrazi
-
+ker
 biti
 biti hrbet v
 Bodi previden
@@ -19877,7 +19877,7 @@ imel a občutek
 imel a dober sanje
 imel a mora
 imel ne
-
+=
 
 
 toča
@@ -26412,7 +26412,7 @@ daj mi
 ne vem
 nekako
 nekako
-
+ker
 več
 vsaktelo
 pogrebnik
@@ -26509,7 +26509,7 @@ vir
 vrednost
 uraden
 stopnja
-
+=
 slika
 skupine
 na
@@ -26610,9 +26610,9 @@ moram
 zainteresiran
 sodnik
 črte
-
+=
 imenovan
-
+=
 izdelek
 običajen
 enota
@@ -26731,7 +26731,7 @@ vrnil se
 sedež
 zdelo se je
 razumevanje
-
+=
 oblast
 postajati
 spomin
@@ -26851,7 +26851,7 @@ bratje
 ustvarjam
 zrasel
 naveden
-
+=
 prvotno
 načrtovan
 kompleti
@@ -27100,7 +27100,7 @@ gnan
 imperij
 razburljiv
 močno
-
+=
 povezan
 sporočila
 tiskati
@@ -27174,7 +27174,7 @@ osumljenec
 priseči
 tehnike
 kravata
-
+=
 jardi
 odobritev
 poskusi
@@ -27337,7 +27337,7 @@ ne
 političen
 izobraževanje
 kolidž
-
+=
 oddelek
 seks
 vojaški
@@ -27370,20 +27370,20 @@ objavljeno
 sistemi
 šole
 okraj
-
+=
 izdelki
 kultura
 stoletje
 omrežje
 zagotovljeno
 prodaja
-
+=
 združenje
 prestolnica
 odbor
 konferenca
 prebivalstvo
-
+=
 postaja
 zdravljenje
 zahodni
@@ -27432,7 +27432,7 @@ dvorana
 masa
 častniki
 operacije
-
+=
 proizveden
 aplikacija
 intervju
@@ -27498,7 +27498,7 @@ navedeno
 učitelji
 splet
 zaliv
-
+=
 številke
 obrazci
 izdan
@@ -27576,9 +27576,9 @@ objekti
 liberalen
 sektor
 ulice
-
+=
 pod
-
+=
 lastnosti
 davki
 dejanja
@@ -27660,7 +27660,7 @@ zaposlitev
 ekskluziven
 proizvodnja
 osebje
-
+=
 revolucija
 ogljik
 razglasil
@@ -28839,7 +28839,7 @@ duše
 ukradel
 transakcija
 preobrazba
-
+=
 premožen
 
 pihanje
@@ -35308,7 +35308,7 @@ jezdne živali
 
 
 
-
+Prosim
 
 
 
@@ -35781,4 +35781,126 @@ dražitelj
 odpirati
 analni
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+se je zgodilo
+zapomni
+neprimeren
+=
+murloci
+za
+pravnik
+iščem
+razen če
+odiranje
+rotacija
+razodetje
+paket
+zapuščina
+točke
+nagrade
+okrevanje
+fantje
+jeben
+trgovina
+nehati
+=
+∅
+veliko
+Vsekakor
+Vsekakor
+čuden
+prejmi
+ločen
+dokler
+njihov
+ker
+ker
+ker
+prijatelj
+kateri
+kaj
+vedeti
+Jutri
+Jutri
+nihče
+gre
+Res
+verjetno
+samo
+z
+z
+Prosim
+čarodej
+čarodej
 ]==])

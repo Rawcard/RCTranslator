@@ -3210,7 +3210,7 @@ battlescar dominare
 battleworn biciuiește lamă
 battling prin timp
 battok transformă
-
+pentru că
 a fi
 fii spate în
 fii atent
@@ -19877,7 +19877,7 @@ a avut un sentiment
 a avut un bun vis
 a avut un coșmar
 avea nu
-
+=
 
 
 grindină
@@ -22662,7 +22662,7 @@ panică atac
 pantaloni
 hârtie
 paralizie
-
+=
 Poftim
 Paris
 parc
@@ -26412,7 +26412,7 @@ dă-mi
 habar n-am
 cam
 oarecum
-
+pentru că
 mai
 fiecarecorp
 antreprenor de pompe funebre
@@ -26628,7 +26628,7 @@ fizic
 atinge
 cel mai mare
 motive
-
+=
 mă întreb
 comparat
 efort
@@ -26711,7 +26711,7 @@ cântece
 a apărut
 devine
 acoperit
-
+=
 menționat
 în mare parte
 proprietar
@@ -26731,7 +26731,7 @@ s-a întors
 loc
 părea
 înțelegere
-
+=
 autoritate
 devenind
 memorie
@@ -26822,7 +26822,7 @@ sesiune
 superior
 m-am uitat
 dispus
-
+=
 alternativă
 aduc
 capacitate
@@ -26843,7 +26843,7 @@ elemente
 umplut
 intenționat
 puteri
-
+=
 costum
 comportament
 corpuri
@@ -26949,7 +26949,7 @@ permițând
 criză
 livrat
 estimat
-
+=
 momente
 opus
 pagini
@@ -27040,7 +27040,7 @@ mizerie
 în mod normal
 a avut loc
 părinte
-
+=
 plăcere
 tură
 depozitare
@@ -27053,7 +27053,7 @@ luptă
 plâng
 în funcție de
 scuză
-
+=
 frecvent
 grație
 sper că
@@ -27093,14 +27093,14 @@ cu siguranță
 bacșiș
 actualizat
 verificat
-
+=
 date
 uși
 condus
 imperiu
 captivant
 puternic
-
+=
 legat
 mesaje
 imprima
@@ -27170,7 +27170,7 @@ protejat
 scopuri
 citat
 declarații
-
+=
 jura
 tehnici
 cravată
@@ -27449,11 +27449,11 @@ surse
 sudic
 marcă
 
-
+=
 moșie
 modă
 fond
-
+=
 bază
 angajați
 fundație
@@ -27470,20 +27470,20 @@ televiziune
 dolari
 estic
 funcție
-
+=
 materiale
 standarde
-
+=
 droguri
 locuințe
 jurnal
 muncă
 conducere
-
+=
 vehicul
 celule
-
-
+=
+=
 anchetă
 operând
 prezentat
@@ -27496,22 +27496,22 @@ religie
 site-uri
 declarat
 profesori
-
+=
 golf
-
+=
 cifre
 formulare
 emis
 medicină
-
+=
 portal
 prezență
 cetățeni
-
+=
 case
 introdus
 furnizând
-
+=
 predare
 ferestre
 articole
@@ -27519,13 +27519,13 @@ premii
 climă
 comunități
 guvernator
-
+=
 comun
 plante
 politici
 propus
 achiziție
-
+=
 arte
 întâlniri
 a asigura
@@ -27554,13 +27554,13 @@ format
 oficiali
 efectuat
 relații
-
+=
 afaceri
 apel
 artiști
 dispozitiv
 eră
-
+=
 crescut
 jurist
 măsuri
@@ -27573,11 +27573,11 @@ abuz
 firme
 alegeri
 facilități
-
-
+=
+=
 străzi
-
-
+=
+=
 finanțe
 proprietăți
 taxe
@@ -27585,7 +27585,7 @@ acte
 avion
 aplicații
 arestat
-
+=
 corporativ
 dezbatere
 distribuție
@@ -27604,7 +27604,7 @@ finanțare
 minister
 stadion
 magazine
-
+=
 închisoare
 sinucidere
 vehicule
@@ -27635,15 +27635,15 @@ comunicații
 îngrijorări
 dolar
 gen
-
+=
 a efectuat
 definiție
 independență
 instituții
-
+=
 academie
 chimic
-
+=
 opoziție
 program
 reprezentant
@@ -27660,19 +27660,19 @@ angajare
 exclusiv
 fabricare
 personal
-
+=
 revoluție
-
+=
 a declarat
 adjunct
 medici
-
+=
 fabrică
-
+=
 legislație
 panou
 personalitate
-
+=
 nave
 scriitori
 publicitate
@@ -27684,8 +27684,8 @@ marin
 motorizat
 lire
 reformă
-
-
+=
+=
 extern
 licență
 prezidențial
@@ -27696,18 +27696,18 @@ abur
 a suferit
 teatru
 adoptat
-
+=
 clinic
 cluburi
 apărare
 intitulat
 hai să
 împrumuturi
-
-
+=
+=
 în vârstă de
 convenție
-
+=
 angajat
 
 lunar
@@ -28839,7 +28839,7 @@ suflete
 a furat
 tranzacție
 transformare
-
+=
 
 
 suflând
@@ -29182,7 +29182,7 @@ cu mentalitate
 
 portofoliu
 productivitate
-
+=
 în liniște
 înlocuind
 responsabilități
@@ -29566,7 +29566,7 @@ mai sigur
 
 servitor
 craniu
-
+=
 statuie
 capitulare
 
@@ -29756,7 +29756,7 @@ finalizând
 consultanță
 răcire
 colțuri
-
+=
 
 demonstrație
 detectat
@@ -30017,7 +30017,7 @@ supraviețuind
 
 prag
 anvelope
-
+=
 triburi
 portbagaj
 incertitudine
@@ -32593,7 +32593,7 @@ angajând
 angajează
 evadând
 etnie
-
+=
 excela
 
 
@@ -35308,7 +35308,7 @@ călării
 
 
 
-
+te rog
 
 
 
@@ -35672,7 +35672,7 @@ a cârcoti
 schemă
 elixire
 toriu
-
+=
 brățară
 vrăji
 nivelare
@@ -35686,8 +35686,8 @@ putere magică
 paladin sfânt
 mesaj
 pinteni
-
-
+=
+=
 imaculat
 cruciat
 Temnița
@@ -35718,7 +35718,7 @@ jucători sociali
 =
 mar
 joi
-
+=
 prostii
 neclintit
 relogat
@@ -35755,7 +35755,7 @@ stormwind
 =
 pentru copii
 pentru copii
-
+=
 californienii
 mic
 armă
@@ -35779,6 +35779,128 @@ vagabondului
 =
 licitator
 descuia
-
+=
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+s-a întâmplat
+amintește
+nepotrivit
+=
+murloci
+pentru
+jurist
+privind
+cu excepția
+jupuire
+rotație
+revelație
+pachet
+moștenire
+puncte
+premii
+recuperare
+băieți
+dracu
+comerț
+a renunța
+haha
+∅
+mult
+categoric
+categoric
+ciudat
+primește
+separat
+până
+al lor
+pentru că
+pentru că
+pentru că
+prieten
+care
+ce
+a ști
+mâine
+mâine
+nimeni
+merge
+chiar
+probabil
+doar
+cu
+cu
+te rog
+vrăjitor
+vrăjitor
 ]==])

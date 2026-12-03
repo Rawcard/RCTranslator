@@ -3210,7 +3210,7 @@ Dominio de Marca de Guerra
 Hoja de vapulear desgastada por la batalla
 Batalla a través del tiempo
 Transformación de Battok
-
+porque
 ser
 ser atrás en
 ten cuidado
@@ -22662,7 +22662,7 @@ pánico ataque
 
 papel
 
-
+=
 Perdón, cómo
 París
 parque
@@ -22903,7 +22903,7 @@ usar música
 usó
 popping en atraer
 
-
+=
 población es muerto
 población es alto
 población es bajo
@@ -23234,7 +23234,7 @@ Comprobación de estado
 Listo para salir
 listo a banda
 Listo cuando quieras
-
+=
 Cosas de la vida real
 real hablar
 realidad revisar
@@ -24467,7 +24467,7 @@ soleado
 qué pasa
 super fácil
 
-
+=
 Supermercado
 
 supply y demand
@@ -26412,7 +26412,7 @@ dame
 ni idea
 como que
 más o menos
-
+porque
 ya no
 cadacuerpo
 
@@ -27704,7 +27704,7 @@ titulado
 vamos
 préstamos
 plástico
-
+=
 envejecido
 convención
 documento
@@ -27797,7 +27797,7 @@ procedimiento
 empujando
 reemplazo
 jubilado
-
+=
 ahorros
 resuelto
 
@@ -30017,7 +30017,7 @@ sobreviviendo
 de ese modo
 umbral
 neumáticos
-
+=
 tribus
 maletero
 incertidumbre
@@ -32593,7 +32593,7 @@ empleando
 emplea
 escapando
 etnia
-
+=
 sobresalir
 ejercitando
 en primer lugar
@@ -35308,7 +35308,7 @@ monturas
 
 
 
-
+por favor
 
 
 
@@ -35718,7 +35718,7 @@ jugadores sociales
 MP
 mar
 jue
-
+=
 tonterías
 firme
 reconectado
@@ -35749,13 +35749,13 @@ transmutación
 dónde está
 el tiempo
 marcha
-
+=
 nuggets
 Ventormenta
 PV
 infantil
 de niños
-
+=
 californianos
 pequeño
 arma
@@ -35781,4 +35781,126 @@ subastador
 forzar
 =
 ooh
+Mazmorras
+Tela lunar
+Tejido de mago
+Paño rúnico
+Tela vil
+=
+Fauces de Madera
+Demosaurio
+Escórpido
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Roca Negra
+Colmillo Oscuro
+Tuercespina
+Argénteos
+Crestagrana
+Baldíos
+Tierras de la Peste
+Grito de Guerra
+Trinquete
+Veraplata
+=
+Rajacieno
+Brazanegra
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+pasó
+recordar
+inapropiado
+múrloc
+múrlocs
+para
+jurista
+Mirando
+a menos que
+Desuello
+rotación
+revelación
+paquete
+legado
+puntos
+premios
+recuperación
+chicos
+puto
+comercio
+renunciar
+jaja
+el
+mucho
+Definitivamente
+Definitivamente
+raro
+recibir
+separado
+hasta
+su
+porque
+porque
+porque
+amigo
+cuál
+qué
+saber
+mañana
+mañana
+nadie
+yendo
+realmente
+probablemente
+solo
+con
+con
+por favor
+encantador
+encantador
 ]==])

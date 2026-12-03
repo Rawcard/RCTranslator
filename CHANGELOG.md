@@ -1,6 +1,9 @@
 # RC-Translator 3.4.68
 
-- **Every language now translates over 90% of real trade chat** (93–94% across all the chat logs so far; it was 87–93%).
+- **Every language now translates 97% of real trade chat** (across all the chat logs so far; it was 87–93%). What's left is player and real-world names, keyboard mashing and one-off typos.
+- **Prices in your own language's units:** "15g" reads "15po" in French, "15з" in Russian, "15金" in Chinese, "15o" in Spanish and Portuguese, and back again ("15po" → "15g"). Languages without their own WoW client keep g/s/c.
+- **WoW names:** dungeons, zones, cloth and materials (Stockades, Blackrock, Stranglethorn, Mooncloth, Mageweave, Runecloth, Truesilver, Devilsaur, Timbermaw...) use their official names in the German, French, Spanish, Italian, Portuguese, Russian, Korean and Chinese clients; dungeon short forms (BRD, UBRS, ZG, AQ, Strat, SM, WC, SFK...) are kept as they are.
+- **Common typos** are understood: teh, alot, definately, wierd, becuase, happend, recieve, untill, thier, cuz, bc, prolly, ppl, sry and more.
 - **Articles:** languages that have no "the" or "a" (Czech, Polish, Russian, Finnish, Turkish, Indonesian and more) now drop them instead of leaving the English word in the sentence, and no double spaces are left behind. *the* also fixed for Italian (il) and Portuguese (o), *a/an* for German (ein).
 - **Words that are the same as in English** (murloc, PvP, DPS, HP, GIF, Discord, Darnassus, solo, info, twink, lol...) now count as translated in the Latin-script languages, without making English chat look like that language to the detector.
 - **40 more chat words** filled in where they were missing: *I'll, finest, cheapest, helpful, peek, preferably, keyboard, mouse, wrist, weekend, soundtrack, guilds, warriors, rogues, veteran, goblin, swap, cleanse* and more.

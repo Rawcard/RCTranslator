@@ -164,6 +164,27 @@ end
     print("%s cs  'the sword, the end' -> %r (no article, no gap)" % ("ok  " if ok else "FAIL", out))
     if not ok:
         lua_fail += 1
+    # prices in each language's own units
+    for code, text, want in (("fr", "WTS arcanite 15g", "15po"), ("ru", "WTS arcanite 15g", "15з"),
+                             ("zh", "WTS arcanite 15g", "15金"), ("de", "5s each", "5s"), ("pl", "15g", "15g")):
+        try:
+            out = T.Translate(T, text, "en", code)
+            out = out[0] if isinstance(out, tuple) else out
+        except Exception as e:  # noqa: BLE001
+            out = "ERROR " + str(e)[:200]
+        ok = isinstance(out, str) and want in out
+        print("%s %-4s %r -> %r" % ("ok  " if ok else "FAIL", code, text, out))
+        if not ok:
+            lua_fail += 1
+    try:
+        out = T.Translate(T, "15po", "fr", "en")
+        out = out[0] if isinstance(out, tuple) else out
+    except Exception as e:  # noqa: BLE001
+        out = "ERROR " + str(e)[:200]
+    ok = isinstance(out, str) and "15g" in out
+    print("%s fr   '15po' -> %r" % ("ok  " if ok else "FAIL", out))
+    if not ok:
+        lua_fail += 1
     bad = len(errors) + lua_fail
     print("ALL PASS" if not bad else "%d FAILED" % bad)
     sys.exit(1 if bad else 0)

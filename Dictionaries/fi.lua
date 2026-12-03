@@ -3210,7 +3210,7 @@ battlescar herruus
 battleworn piiskaa terä
 battling läpi aika
 battok muuta
-
+koska
 olla
 olla takaisin
 olla varovainen
@@ -19877,7 +19877,7 @@ oli tunne
 oli hyvä unelma
 oli painajainen
 oli ei
-
+=
 
 
 rakeet
@@ -26412,7 +26412,7 @@ anna mulle
 en tiiä
 vähän
 vähän
-
+koska
 enää
 jokainenkeho
 hautausurakoitsija
@@ -26441,7 +26441,7 @@ miehet
 työ
 palvelu
 käyttäen
-
+=
 kurssi
 vähiten
 tarkoittaa
@@ -26612,7 +26612,7 @@ tuomari
 linjat
 materiaali
 nimetty
-
+=
 tuote
 tavallinen
 yksikkö
@@ -27332,7 +27332,7 @@ yliopisto
 kansainvälinen
 kehitys
 palvelut
-
+=
 ei
 poliittinen
 koulutus
@@ -27377,13 +27377,13 @@ vuosisata
 verkosto
 tarjottu
 myynti
-
+=
 yhdistys
 pääkaupunki
 komitea
 konferenssi
 väestö
-
+=
 asema
 hoito
 läntinen
@@ -27432,7 +27432,7 @@ halli
 massa
 upseerit
 toiminnot
-
+=
 tuotettu
 hakemus
 haastattelu
@@ -27576,7 +27576,7 @@ tilat
 liberaali
 sektori
 kadut
-
+=
 ali
 rahoitus
 ominaisuudet
@@ -35308,7 +35308,7 @@ ratsut
 
 
 
-
+ole hyvä
 
 
 
@@ -35672,7 +35672,7 @@ saivarrella
 piirustus
 eliksiirit
 torium
-
+=
 rannesuoja
 lumoukset
 tasojen nosto
@@ -35781,4 +35781,126 @@ huutokaupanpitäjä
 tiirikoida
 anaali
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+tapahtui
+muista
+sopimaton
+=
+murlocit
+varten
+lakimies
+katsoo
+ellei
+nylkeminen
+kierto
+ilmestys
+paketti
+perintö
+pisteet
+palkinnot
+toipuminen
+pojat
+vitun
+kauppa
+lopettaa
+haha
+∅
+paljon
+ehdottomasti
+ehdottomasti
+outo
+vastaanota
+erillinen
+kunnes
+heidän
+koska
+koska
+koska
+ystävä
+mikä
+mitä
+tietää
+huomenna
+huomenna
+ei kukaan
+menossa
+todella
+luultavasti
+vain
+kanssa
+kanssa
+ole hyvä
+lumooja
+lumooja
 ]==])

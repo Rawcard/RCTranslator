@@ -3210,7 +3210,7 @@ battlescar dominacija
 battleworn mlati oštrica
 battling kroz vrijeme
 battok preobrazi
-
+jer
 biti
 biti nazad u
 biti oprezan
@@ -19613,7 +19613,7 @@ gob odred gospodar otkucaj srca
 gob odred gospodar prizovi
 gob odred novak
 gob odred čarolija nadjačaj
-
+=
 goblin sve-u-1-der pojas shocker
 goblin balon jaši
 
@@ -26412,7 +26412,7 @@ daj mi
 nemam pojma
 nekako
 otprilike
-
+jer
 više ne
 svakitijelo
 pogrebnik
@@ -26509,7 +26509,7 @@ izvor
 vrijednost
 službeni
 stopa
-
+=
 slika
 grupe
 na
@@ -26612,7 +26612,7 @@ sudac
 linije
 materijal
 nazvan
-
+=
 proizvod
 redovan
 jedinica
@@ -27337,7 +27337,7 @@ ne
 politički
 obrazovanje
 koledž
-
+=
 odjel
 seks
 vojni
@@ -27377,13 +27377,13 @@ stoljeće
 mreža
 pruženo
 prodaja
-
+=
 udruga
 glavni grad
 odbor
 konferencija
 stanovništvo
-
+=
 postaja
 liječenje bolesti
 zapadni
@@ -27432,7 +27432,7 @@ dvorana
 masa
 časnici
 operacije
-
+=
 proizveden
 aplikacija
 intervju
@@ -28839,7 +28839,7 @@ duše
 ukrao
 transakcija
 
-
+=
 
 
 puhanje
@@ -35308,7 +35308,7 @@ jahaće životinje
 
 
 
-
+molim
 
 
 
@@ -35781,4 +35781,126 @@ dražbovatelj
 obijati
 analni
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+dogodilo se
+zapamti
+neprikladan
+=
+murloci
+za
+pravnik
+gleda
+osim ako
+deranje kože
+rotacija
+otkrivenje
+paket
+nasljeđe
+bodovi
+nagrade
+oporavak
+dečki
+jebeni
+trgovina
+odustati
+haha
+∅
+puno
+definitivno
+definitivno
+čudan
+primi
+odvojen
+dok
+njihov
+jer
+jer
+jer
+prijatelj
+koji
+što
+znati
+sutra
+sutra
+nitko
+ide
+stvarno
+vjerojatno
+samo
+s
+s
+molim
+čarobnjak
+čarobnjak
 ]==])

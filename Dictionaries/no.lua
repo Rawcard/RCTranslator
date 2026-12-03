@@ -3210,7 +3210,7 @@ battlescar dominans
 battleworn pryl blad
 battling gjennom tid
 battok forvandle
-
+fordi
 være
 være tilbake i
 være forsiktig
@@ -6479,7 +6479,7 @@ kan ikke stopp ler
 kan ikke type rask
 kan ikke arbeid
 kan2
-
+=
 avbryt 85149
 avbryt aktivering
 avbryt agatha
@@ -19877,7 +19877,7 @@ hadde en følelse
 hadde en bra drøm
 hadde en mareritt
 hadde ikke
-
+=
 
 
 hagl
@@ -23310,7 +23310,7 @@ slipp
 slipp og løp
 slipp og løp tilbake
 releasing ånd
-
+=
 Pålitelig
 
 logge inn igjen
@@ -23386,7 +23386,7 @@ ansvarlig
 hvile
 starte på nytt
 
-
+=
 
 resto druide
 resto sjaman
@@ -24197,7 +24197,7 @@ Spoilervarsel
 snakket med
 Sponset
 
-
+=
 sport
 sport lag
 flekk på
@@ -24263,7 +24263,7 @@ stat
 stat prioritet
 stat weights
 statistically bedre
-
+=
 stanna
 bli tilbake
 bli rolig
@@ -26403,7 +26403,7 @@ herr
 næh
 jepp
 kaller
-
+=
 
 =
 skal
@@ -26412,7 +26412,7 @@ gi meg
 vet ikke
 litt
 liksom
-
+fordi
 lenger
 hverkropp
 
@@ -26494,7 +26494,7 @@ problemer
 rettigheter
 mening
 utsikt
-
+=
 tipper
 interesse
 lenger
@@ -26508,7 +26508,7 @@ forhold
 kilde
 verdi
 offisiell
-
+=
 modell
 bilde
 grupper
@@ -26545,7 +26545,7 @@ fulgte
 profesjonell
 sluppet
 risiko
-
+=
 kort
 saker
 notat
@@ -26554,16 +26554,16 @@ nylig
 rett
 besøke
 tillatt
-
+=
 vekst
 inkludert
 svar
 spesifikk
-
+=
 begrenset
 påkrevd
 brukte
-
+=
 ser på
 tillegg
 forskjell
@@ -26575,9 +26575,9 @@ individuell
 ledende
 mil
 spesiell
-
+=
 seksjon
-
+=
 overalt
 turné
 utover
@@ -26633,7 +26633,7 @@ lurer på
 sammenlignet
 innsats
 sluttet
-
+=
 forestille
 påvirkning
 mangel
@@ -26679,7 +26679,7 @@ kommentarer
 betydning
 oppdrag
 aktivitet
-
+=
 hevder
 tilstand
 varme
@@ -26711,7 +26711,7 @@ sanger
 dukket opp
 blir
 dekket
-
+=
 nevnte
 for det meste
 eier
@@ -26731,7 +26731,7 @@ returnerte
 sete
 virket
 forståelse
-
+=
 autoritet
 blir
 minne
@@ -26807,7 +26807,7 @@ nevne
 ordrer
 sider
 trinn
-
+=
 smak
 beslutninger
 gikk inn
@@ -26851,7 +26851,7 @@ brødre
 lage
 vokste
 oppført
-
+=
 opprinnelig
 planlagt
 sett
@@ -26991,7 +26991,7 @@ henge
 hovedsakelig
 maksimum
 tilbyr
-
+=
 returer
 rad
 aksjer
@@ -27040,7 +27040,7 @@ rot
 normalt
 skjedde det
 forelder
-
+=
 glede
 skift
 lagring
@@ -27143,7 +27143,7 @@ tiåret
 forskjeller
 eksperter
 uttrykte
-
+=
 umiddelbar
 introduksjon
 gjenkjenne
@@ -27174,8 +27174,8 @@ mistenkt
 sverge
 teknikker
 slips
-
-
+=
+=
 godkjenning
 forsøk
 mestere
@@ -27337,9 +27337,9 @@ ikke
 politisk
 utdanning
 høyskole
-
+=
 avdeling
-
+=
 militær
 fylke
 industri
@@ -27364,26 +27364,26 @@ teknologi
 nettside
 råd
 finansiell
-
+=
 karriere
 publisert
 systemer
 skoler
 distrikt
-
+=
 produkter
 kultur
 århundre
 nettverk
 levert
 salg
-
+=
 forening
 hovedstad
 komité
 konferanse
 befolkning
-
+=
 stasjon
 behandling
 vestlig
@@ -27432,7 +27432,7 @@ leder
 masse
 offiserer
 operasjoner
-
+=
 produsert
 søknad
 intervju
@@ -27448,8 +27448,8 @@ motor
 kilder
 sørlig
 merke
-
-
+=
+=
 gods
 mote
 fond
@@ -27492,7 +27492,7 @@ ungdom
 midler
 magasin
 modeller
-
+=
 nettsteder
 oppgitt
 lærere
@@ -27511,7 +27511,7 @@ elektrisk
 hus
 innført
 leverer
-
+=
 undervisning
 vinduer
 artikler
@@ -27527,7 +27527,7 @@ foreslått
 kjøp
 vise
 kunst
-
+=
 sikre
 miljømessig
 intelligens
@@ -27554,7 +27554,7 @@ dannet
 tjenestemenn
 utført
 relasjoner
-
+=
 anliggender
 anke
 kunstnere
@@ -27573,10 +27573,10 @@ misbruk
 bedrifter
 valg
 fasiliteter
-
+=
 sektor
 gater
-
+=
 under
 finans
 eiendommer
@@ -27615,7 +27615,7 @@ alkohol
 forsamling
 konservativ
 markeder
-
+=
 muligheter
 papirer
 
@@ -27633,7 +27633,7 @@ bevæpnet
 omstendigheter
 kommunikasjoner
 bekymringer
-
+=
 kjønn
 landlig
 gjennomførte
@@ -27670,7 +27670,7 @@ elektronisk
 fabrikk
 interiør
 lovgivning
-
+=
 personlighet
 detaljhandel
 skip
@@ -27681,11 +27681,11 @@ kabel
 politikere
 verdensomspennende
 marin
-
+=
 pund
-
+=
 sol
-
+=
 ekstern
 lisens
 presidentiell
@@ -27696,7 +27696,7 @@ damp
 led
 teater
 adoptert
-
+=
 klinisk
 klubber
 forsvar
@@ -35308,7 +35308,7 @@ ridedyr
 
 
 
-
+vær så snill
 
 
 
@@ -35671,8 +35671,8 @@ uformelle spillere
 pirke
 skjema
 eliksirer
-
-
+=
+=
 armbeskytter
 fortryllelser
 levle
@@ -35741,7 +35741,7 @@ vevstol
 kones
 tigger
 fortryllere
-
+=
 jeg skal
 kom igjen
 eller beste bud
@@ -35781,4 +35781,126 @@ auksjonarius
 dirke
 =
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+skjedde
+komma ihåg
+upassende
+=
+=
+for
+jurist
+ser
+med mindre
+flåning
+rotasjon
+åpenbaring
+pakke
+arv
+poeng
+priser
+gjenoppretting
+gutter
+jævla
+handla
+slutte
+haha
+∅
+mye
+definitivt
+definitivt
+rar
+ta emot
+separat
+til
+deras
+fordi
+fordi
+fordi
+venn
+vilken
+hva
+vite
+i morgen
+i morgen
+ingen
+går
+virkelig
+sannsynligvis
+bare
+med
+med
+vær så snill
+fortryller
+fortryller
 ]==])

@@ -3210,7 +3210,7 @@ Dominância de Chaga de Guerra
 Lâmina Cruel Desgastada em Batalha
 Batalhando Pelo Tempo
 Transformação de Battok
-
+porque
 ser
 ser volta em
 tem cuidado
@@ -19613,7 +19613,7 @@ gob esquadrão Mestre coraçãobater
 goblin esquadrão mestre invocar
 goblin esquadrão recrutar
 goblin esquadrão feitiço substituir
-
+=
 goblin Todas-em-1-der belt shocker
 goblin balão montaria
 Churrasco Goblin
@@ -20266,7 +20266,7 @@ horrível
 Filme de terror
 cavalo
 cavalo2
-
+=
 Albergue
 Hostil
 quente
@@ -20896,7 +20896,7 @@ interessante coisa
 Interface
 
 internamente gritando
-
+=
 internet é volta
 internet foi baixo
 Interromper
@@ -21297,7 +21297,7 @@ Saiu da guilda
 esquerda vez
 perna
 perna sweep
-
+=
 lenda
 Lendário
 lendário capa
@@ -21400,7 +21400,7 @@ limite
 
 linha
 linha de visão
-
+=
 link isto
 link isto em chat
 
@@ -21757,7 +21757,7 @@ conheceu
 Meta
 meta mudou
 escolha meta
-
+=
 metal música
 
 
@@ -22659,12 +22659,12 @@ paladino classe
 Pandária
 pânico
 pânico ataque
-
+calças
 papel
 
 parassocial
 Como disse
-
+=
 parque
 
 parlamento
@@ -22903,7 +22903,7 @@ usar música
 usou
 popping em puxar
 
-
+=
 população é morto
 população é alto
 população é baixo
@@ -23025,7 +23025,7 @@ Procrastinador
 
 Sessão produtiva
 Profissão
-
+=
 progresso
 progresso não perfection
 progressão
@@ -23234,7 +23234,7 @@ Verificação
 Pronto pra ir
 pronto para raide
 Pronto quando quiser
-
+=
 Coisas da vida real
 real falar
 realidade verificação
@@ -24467,7 +24467,7 @@ ensolarado
 e aí
 super fácil
 
-
+=
 Supermercado
 
 supply e demand
@@ -26378,7 +26378,7 @@ zen meditação
 zen esfera
 Zerg
 Zerg ele
-
+=
 zero fucks dado
 Zero por cento
 
@@ -26412,7 +26412,7 @@ me dá
 sei lá
 meio que
 mais ou menos
-
+porque
 mais agora
 cadacorpo
 
@@ -26448,7 +26448,7 @@ significa
 notícias
 capaz
 outros
-
+=
 fato
 solteiro
 mais
@@ -26479,7 +26479,7 @@ pontos
 resultados
 termo
 data
-
+=
 incluir
 pais
 =
@@ -26494,7 +26494,7 @@ problemas
 direitos
 sentido
 vista
-
+=
 acho
 interesse
 mais tempo
@@ -26563,7 +26563,7 @@ padrão
 limitado
 necessário
 gasto
-
+=
 assistindo
 adição
 diferença
@@ -26571,7 +26571,7 @@ planos
 pressão
 texto
 feminino
-
+=
 líder
 milhas
 específico
@@ -26610,7 +26610,7 @@ tenho que
 interessado
 juiz
 linhas
-
+=
 chamado
 mais
 produto
@@ -26679,7 +26679,7 @@ comentários
 significado
 missão
 atividade
-
+=
 afirma
 condição
 calor
@@ -26711,7 +26711,7 @@ músicas
 apareceu
 se torna
 coberto
-
+=
 mencionado
 principalmente
 dono
@@ -26814,7 +26814,7 @@ entrou
 inteiramente
 vou
 inicial
-
+=
 importa
 par
 peças
@@ -27021,7 +27021,7 @@ aviso
 guerras
 décadas
 desenho
-
+=
 convidado
 céu
 enredo
@@ -27162,7 +27162,7 @@ detalhado
 tarifa
 ferido
 tipos
-
+=
 objetos
 contrário
 organizado
@@ -27353,9 +27353,9 @@ médico
 conta
 produção
 países
-
+=
 gestão
-
+=
 
 propriedade
 econômico
@@ -27377,9 +27377,9 @@ século
 rede
 fornecido
 vendas
-
+=
 associação
-
+=
 comitê
 conferência
 população
@@ -27403,7 +27403,7 @@ contrato
 famílias
 administração
 câncer
-
+=
 estoque
 comercial
 operação
@@ -27432,7 +27432,7 @@ salão
 massa
 oficiais
 operações
-
+=
 produzido
 candidatura
 entrevista
@@ -27449,11 +27449,11 @@ fontes
 do sul
 marca
 centavo
-
+=
 propriedade
 moda
 fundo
-
+=
 base
 funcionários
 fundação
@@ -27470,7 +27470,7 @@ televisão
 dólares
 oriental
 função
-
+=
 materiais
 normas
 conceito
@@ -27479,11 +27479,11 @@ habitação
 jornal
 trabalho
 liderança
-
+=
 veículo
 células
 criminoso
-
+=
 investigação
 operando
 apresentado
@@ -27493,17 +27493,17 @@ fundos
 revista
 modelos
 religião
-
+=
 declarado
 professores
-
+=
 baía
-
+=
 números
 formulários
 emitido
 medicina
-
+=
 portal
 presença
 cidadãos
@@ -27511,7 +27511,7 @@ elétrico
 casas
 introduzido
 fornecendo
-
+=
 ensino
 janelas
 artigos
@@ -27519,13 +27519,13 @@ prêmios
 clima
 comunidades
 governador
-
+=
 conjunto
 plantas
 políticas
 proposto
 compra
-
+=
 artes
 namoro
 garantir
@@ -27559,7 +27559,7 @@ assuntos
 apelo
 artistas
 dispositivo
-
+=
 subsídio
 crescido
 jurista
@@ -27573,11 +27573,11 @@ abuso
 empresas
 eleições
 instalações
-
+=
 setor
 ruas
 estúdio
-
+=
 finanças
 propriedades
 impostos
@@ -27587,7 +27587,7 @@ aplicações
 preso pela polícia
 conflito
 corporativo
-
+=
 distribuição
 documentos
 filmes
@@ -27604,7 +27604,7 @@ financiamento
 ministério
 estádio
 lojas
-
+=
 cadeia
 suicídio
 veículos
@@ -27635,7 +27635,7 @@ comunicações
 preocupações
 dólar
 
-
+=
 conduziu
 definição
 independência
@@ -27668,7 +27668,7 @@ deputado
 médicos
 eletrônico
 fábrica
-
+=
 legislação
 painel
 personalidade
@@ -27684,7 +27684,7 @@ marinho
 motores
 libras
 reforma
-
+=
 estreia
 externo
 licença
@@ -27696,7 +27696,7 @@ vapor
 sofreu
 teatro
 adotado
-
+=
 clínico
 clubes
 defesa
@@ -27704,7 +27704,7 @@ intitulado
 bora
 empréstimos
 plástico
-
+=
 envelhecido
 convenção
 documento
@@ -30017,7 +30017,7 @@ sobrevivendo
 desse modo
 limiar
 pneus
-
+=
 tribos
 bagageira
 incerteza
@@ -32593,7 +32593,7 @@ empregando
 emprega
 escapando
 etnia
-
+=
 destacar-se
 exercitando
 em primeiro lugar
@@ -33876,7 +33876,7 @@ transformador
 
 
 
-
+=
 
 
 
@@ -35308,7 +35308,7 @@ montarias
 
 
 
-
+por favor
 
 
 
@@ -35672,7 +35672,7 @@ implicar
 esquema
 elixires
 tório
-
+=
 braçadeira
 encantamentos
 upar
@@ -35718,7 +35718,7 @@ jogadores sociais
 =
 ter
 qui
-
+=
 papo furado
 resoluto
 relogou
@@ -35733,7 +35733,7 @@ personagem
 =
 já disse tudo
 Cristo
-
+=
 peido
 promulgar
 ridículo
@@ -35779,6 +35779,128 @@ do mendigo
 =
 leiloeiro
 arrombar
-
+=
 ooh
+Cárcere
+Tecido lunar
+Magitrama
+Tecido rúnico
+Tecido vil
+=
+=
+Diabossauro
+Escorpídeo
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Rocha Negra
+Presa Negra
+Espinhaço
+Pinhaprata
+Cristarrubra
+Sertões
+Terras Pestilentas
+Brado Guerreiro
+Vila Catraca
+Veraprata
+=
+Urdo Navalhada
+Profundezas Negras
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+aconteceu
+lembrar
+inapropriado
+=
+=
+para
+jurista
+Procurando
+a menos que
+Esfolamento
+rotação
+revelação
+pacote
+legado
+pontos
+prêmios
+recuperação
+chicos
+porra
+comércio
+desistir
+kkkk
+o
+muito
+Com certeza
+Com certeza
+estranho
+receber
+separado
+até
+deles
+porque
+porque
+porque
+amigo
+cuál
+o que
+saber
+amanhã
+amanhã
+ninguém
+indo
+mesmo
+provavelmente
+só
+com
+com
+por favor
+encantador
+encantador
 ]==])

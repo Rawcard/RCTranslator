@@ -3210,7 +3210,7 @@ battlescar nadvláda
 battleworn mlátiť čepeľ
 battling cez čas
 battok premeniť
-
+pretože
 byť
 byť chrbát v
 Buď opatrný
@@ -18695,7 +18695,7 @@ získavajúci stomped
 získavajúci horší somehow
 gejzír
 gezzarak spustiť
-
+=
 
 
 ghastly tátoš
@@ -19877,7 +19877,7 @@ mal a pocit
 mal a dobrý sen
 mal a nočná mora
 mal nie
-
+=
 
 
 krupobitie
@@ -26412,7 +26412,7 @@ daj mi
 neviem
 tak nejako
 tak nejako
-
+pretože
 už
 každýtelo
 pohrebník
@@ -26509,7 +26509,7 @@ zdroj
 hodnota
 oficiálny
 sadzba
-
+=
 obrázok
 skupiny
 na
@@ -26569,7 +26569,7 @@ pridanie
 rozdiel
 plány
 tlak
-
+=
 ženský
 individuálny
 popredný
@@ -26612,7 +26612,7 @@ sudca
 čiary
 materiál
 pomenovaný
-
+=
 produkt
 bežný
 jednotka
@@ -26731,7 +26731,7 @@ vrátil sa
 sedadlo
 zdalo sa
 porozumenie
-
+=
 autorita
 stávajúci sa
 pamäť
@@ -26851,7 +26851,7 @@ bratia
 vytváram
 vyrástol
 uvedený
-
+=
 pôvodne
 plánovaný
 sety
@@ -26989,7 +26989,7 @@ tovar
 visieť
 =
 hlavne
-
+=
 ponúkajúci
 rezerva
 vrátenia
@@ -27053,7 +27053,7 @@ boj zbraňou
 plačem
 v závislosti
 výhovorka
-
+=
 často
 milosť
 snáď
@@ -27100,7 +27100,7 @@ poháňaný
 ríša
 vzrušujúci
 silno
-
+=
 prepojený
 správy
 tlač
@@ -27174,7 +27174,7 @@ podozrivý
 prisahať
 techniky
 kravata
-
+=
 yardy
 schválenie
 pokusy
@@ -27337,9 +27337,9 @@ ne
 politický
 vzdelanie
 vysoká škola
-
+=
 oddelenie
-
+=
 vojenský
 okres
 priemysel
@@ -27377,7 +27377,7 @@ storočie
 sieť
 poskytnuté
 predaj
-
+=
 združenie
 hlavné mesto
 výbor
@@ -27432,7 +27432,7 @@ hala
 hmota
 dôstojníci
 prevádzka
-
+=
 vyrobený
 prihláška
 rozhovor
@@ -27470,7 +27470,7 @@ televízia
 doláre
 východný
 funkcia
-
+=
 materiály
 normy
 koncept
@@ -27496,9 +27496,9 @@ náboženstvo
 stránky
 uvedený
 učitelia
-
+=
 záliv
-
+=
 čísla
 formuláre
 vydaný
@@ -27525,7 +27525,7 @@ rastliny
 zásady
 navrhovaný
 nákup
-
+=
 umenie
 zoznamovanie
 zabezpečiť
@@ -27560,7 +27560,7 @@ odvolanie
 umelci
 zariadenie
 éra
-
+=
 dospelý
 právnik
 opatrenia
@@ -27643,7 +27643,7 @@ inštitúcie
 akademický
 akadémia
 chemický
-
+=
 opozícia
 program
 zástupca
@@ -27670,7 +27670,7 @@ elektronický
 továreň
 interiér
 legislatíva
-
+=
 osobnosť
 maloobchod
 lode
@@ -27685,7 +27685,7 @@ motorový
 libry
 reforma
 solárny
-
+=
 externý
 licencia
 prezidentský
@@ -29566,7 +29566,7 @@ predáva
 
 sluha
 lebka
-
+=
 socha
 kapitulácia
 
@@ -29756,7 +29756,7 @@ kompaktný
 poradenstvo
 chladenie
 rohy
-
+=
 
 ukážka
 zistený
@@ -30780,7 +30780,7 @@ mušle
 obliehanie
 rukáv
 zvukový
-
+=
 prejavy
 chrbtica
 riadenie
@@ -35308,7 +35308,7 @@ jazdecké zvieratá
 
 
 
-
+Prosím
 
 
 
@@ -35672,7 +35672,7 @@ puntičkárstvo
 schéma
 elixíry
 tórium
-
+=
 náramok
 začarovania
 levelovanie
@@ -35781,4 +35781,126 @@ dražiteľ
 páčiť
 análny
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+stalo sa
+pamätať
+nevhodný
+=
+murloci
+pre
+právnik
+hľadajúci
+pokiaľ nie
+sťahovanie kože
+rotácia
+zjavenie
+balík
+odkaz
+body
+ocenenia
+zotavenie
+chlapci
+kurevsky
+obchod
+skončiť
+=
+∅
+veľa
+Určite
+Určite
+čudný
+prijať
+oddelený
+kým
+ich
+pretože
+pretože
+pretože
+priateľ
+ktorý
+čo
+vedieť
+Zajtra
+Zajtra
+nikto
+idúci
+Naozaj
+pravdepodobne
+len
+s
+s
+Prosím
+čarodej
+čarodej
 ]==])

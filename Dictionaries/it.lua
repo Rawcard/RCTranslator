@@ -3084,7 +3084,7 @@ Actitud de barrera
 Barrrage Of fuoco
 Regateo
 Defunción de Bartholomew
-
+=
 Base Camp marchio
 Base furtività
 Visual de base
@@ -3210,7 +3210,7 @@ Dominio de Marca de Guerra
 Battleworn Thrash lama
 Batalla a través del tiempo
 Battok trasforma
-
+perché
 essere
 essere indietro in
 fais attention
@@ -6479,7 +6479,7 @@ non posso ferma ridendo
 non posso tipo veloce
 non posso lavoro
 potere2
-
+=
 Annuler 85149
 Cancelar activación
 Cancelar Agatha
@@ -18495,7 +18495,7 @@ Autógrafo de Garrosh
 Zeppelin ardiente de Garrosh
 garrota
 Garrote - Silencio
-
+=
 Vejiga de gas
 Bomba de gas
 gas Bomba enabler
@@ -20738,7 +20738,7 @@ vene di ghiaccio
 
 Preferirei di no
 non me ne frega
-
+=
 identify el problema
 
 idiota
@@ -20896,7 +20896,7 @@ interessante cosa
 Interfaccia
 
 internamente urlando
-
+=
 internet è indietro
 internet andò giù
 Interruzione
@@ -21400,7 +21400,7 @@ limite
 
 linea
 linea di vista
-
+=
 link esso
 link esso in chat
 
@@ -22676,7 +22676,7 @@ parse caccia
 parte
 parte e pacco
 parte tempo
-
+=
 gruppo
 Chat di gruppo
 passo
@@ -23545,7 +23545,7 @@ corre
 rottura
 vento di giada impetuoso
 correndo a massimo livello
-
+=
 Russo
 arrugginito oggi
 s livello
@@ -26412,7 +26412,7 @@ dammi
 boh
 tipo
 più o meno
-
+perché
 più ormai
 cadacorpo
 
@@ -26494,7 +26494,7 @@ problemi
 diritti
 senso
 vista
-
+=
 immagino
 interesse
 più a lungo
@@ -26559,7 +26559,7 @@ crescita
 incluso
 risposta
 specifico
-
+=
 limitato
 richiesto
 speso
@@ -26587,7 +26587,7 @@ numeri
 significativo
 preferito
 livelli
-
+=
 foto
 pubblicato
 sicurezza
@@ -26633,7 +26633,7 @@ mi chiedo
 confrontato
 sforzo
 finito
-
+=
 immaginare
 impatto
 mancanza
@@ -26679,7 +26679,7 @@ commenti
 significato
 missione
 attività
-
+=
 afferma
 condizione
 calore
@@ -26807,7 +26807,7 @@ menzionare
 ordini
 lati
 passi
-
+=
 gusto
 decisioni
 entrato
@@ -27332,8 +27332,8 @@ università
 internazionale
 sviluppo
 servizi
-
-
+=
+=
 politico
 istruzione
 università
@@ -27377,13 +27377,13 @@ secolo
 rete
 fornito
 vendite
-
+=
 associazione
 capitale
 comitato
 conferenza
 popolazione
-
+=
 stazione
 trattamento
 occidentale
@@ -27432,7 +27432,7 @@ sala
 massa
 ufficiali
 operazioni
-
+=
 prodotto
 candidatura
 intervista
@@ -27470,7 +27470,7 @@ televisione
 dollari
 orientale
 funzione
-
+=
 materiali
 standard
 concetto
@@ -27478,8 +27478,8 @@ droghe
 alloggi
 rivista
 lavoro
-
-
+=
+=
 veicolo
 cellule
 criminale
@@ -27496,9 +27496,9 @@ religione
 siti
 dichiarato
 insegnanti
-
+=
 baia
-
+=
 cifre
 moduli
 emesso
@@ -27525,7 +27525,7 @@ piante
 politiche
 proposto
 acquisto
-
+=
 arti
 appuntamenti
 garantire
@@ -27559,7 +27559,7 @@ affari
 appello
 artisti
 dispositivo
-
+=
 sovvenzione
 cresciuto
 giurista
@@ -27576,8 +27576,8 @@ strutture
 liberale
 settore
 strade
-
-
+=
+=
 finanza
 immobili
 tasse
@@ -27660,7 +27660,7 @@ occupazione
 esclusivo
 manifattura
 personale
-
+=
 rivoluzione
 carbonio
 dichiarò
@@ -27696,7 +27696,7 @@ vapore
 sofferto
 teatro
 adottato
-
+=
 clinico
 club
 difesa
@@ -35308,7 +35308,7 @@ cavalcature
 
 
 
-
+per favore
 
 
 
@@ -35672,7 +35672,7 @@ cavillare
 schema
 elisir
 torio
-
+=
 bracciale
 incantamenti
 livellare
@@ -35771,7 +35771,7 @@ repubblicani
 cacca
 collane
 sangui
-
+=
 =
 mob
 scassinare
@@ -35781,4 +35781,126 @@ banditore
 scassinare
 anale
 ooh
+Segrete
+Stoffa lunare
+Tessuto magico
+Stoffa runica
+Stoffa vile
+=
+=
+=
+Scorpide
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+Roccianera
+Zannascura
+Rovotorto
+Pinargento
+Crestarossa
+Savane
+Terre Infette
+Cantoguerra
+Dentiera
+Verargento
+=
+Lamaspina
+Abissi Neri
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+successo
+ricordare
+inappropriato
+=
+murloc vari
+per
+giurista
+Ricerca
+à moins que
+Scuoiatura
+rotazione
+rivelazione
+pacco
+eredità
+punti
+premi
+recupero
+chicos
+fottuto
+commercio
+mollare
+lol
+il
+molto
+Assolutamente
+Assolutamente
+strano
+ricevere
+separato
+fino a
+su
+perché
+perché
+perché
+amico
+cuál
+cosa
+sapere
+domani
+domani
+nessuno
+andando
+davvero
+probabilmente
+appena
+con
+con
+per favore
+incantatore
+incantatore
 ]==])

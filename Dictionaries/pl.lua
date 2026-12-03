@@ -3210,7 +3210,7 @@ battlescar dominacja
 battleworn okładaj ostrze
 battling przez czas
 battok przemiana
-
+ponieważ
 być
 być z powrotem w
 być ostrożny
@@ -19877,7 +19877,7 @@ miał uczucie
 miał dobry sen
 miał koszmar
 miał nie
-
+=
 
 
 grad
@@ -26412,7 +26412,7 @@ daj mi
 nie wiem
 trochę
 trochę
-
+ponieważ
 już
 wszyscy
 grabarz
@@ -26509,7 +26509,7 @@ związek
 wartość
 oficjalny
 stawka
-
+=
 obrazek
 grupy
 na
@@ -26575,7 +26575,7 @@ indywidualny
 wiodący
 mile
 szczególny
-
+=
 sekcja
 rodzaj
 wszędzie
@@ -26612,7 +26612,7 @@ sędzia
 linie
 materiał
 nazwany
-
+=
 produkt
 zwykły
 jednostka
@@ -26628,12 +26628,12 @@ fizyczny
 osiągnąć
 największy
 powody
-
+=
 zastanawiam się
 w porównaniu
 wysiłek
 skończył
-
+=
 wyobrazić
 wpływ
 brak
@@ -26731,7 +26731,7 @@ wrócił
 siedzenie
 wydawało się
 zrozumienie
-
+=
 władza
 stając się
 pamięć
@@ -26851,7 +26851,7 @@ bracia
 tworzę
 urósł
 wymieniony
-
+=
 pierwotnie
 zaplanowany
 zestawy
@@ -27174,7 +27174,7 @@ podejrzany
 przysięgać
 techniki
 remis
-
+=
 jardy
 aprobata
 próby
@@ -27332,12 +27332,12 @@ uniwersytet
 międzynarodowy
 rozwój
 usługi
-
+=
 nie
 polityczny
 edukacja
 uczelnia
-
+=
 dział
 seks
 wojskowy
@@ -27370,7 +27370,7 @@ opublikowany
 systemy
 szkoły
 dzielnica
-
+=
 produkty
 kultura
 wiek
@@ -27383,7 +27383,7 @@ stolica
 komitet
 konferencja
 ludność
-
+=
 stacja
 leczenie
 zachodni
@@ -27432,7 +27432,7 @@ hala
 masa
 oficerowie
 operacje
-
+=
 wyprodukowany
 aplikacja
 wywiad
@@ -27470,7 +27470,7 @@ telewizja
 dolary
 wschodni
 funkcja
-
+=
 materiały
 standardy
 koncepcja
@@ -27498,7 +27498,7 @@ stwierdzony
 nauczyciele
 sieć
 zatoka
-
+=
 liczby
 formularze
 wydany
@@ -27554,12 +27554,12 @@ utworzony
 urzędnicy
 wykonany
 relacje
-
+=
 sprawy
 apelacja
 artyści
 urządzenie
-
+=
 dotacja
 dorosły
 adwokat
@@ -27576,7 +27576,7 @@ obiekty
 liberalny
 sektor
 ulice
-
+=
 pod
 finanse
 nieruchomości
@@ -27660,7 +27660,7 @@ zatrudnienie
 ekskluzywny
 produkcja
 personel
-
+=
 rewolucja
 węgiel
 ogłosił
@@ -27670,7 +27670,7 @@ elektroniczny
 fabryka
 wnętrze
 ustawodawstwo
-
+=
 osobowość
 handel detaliczny
 statki
@@ -29566,7 +29566,7 @@ sprzedaje
 
 
 czaszka
-
+=
 posąg
 kapitulacja
 
@@ -35308,7 +35308,7 @@ wierzchowce
 
 
 
-
+proszę
 
 
 
@@ -35672,7 +35672,7 @@ czepiać się
 schemat
 eliksiry
 tor
-
+=
 naramiennik
 zaklęcia
 levelowanie
@@ -35781,4 +35781,126 @@ licytator
 otwierać
 analny
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+stało się
+pamiętaj
+niestosowny
+murlok
+murloki
+dla
+adwokat
+szukanie
+chyba że
+skórowanie
+rotacja
+objawienie
+paczka
+dziedzictwo
+punkty
+nagrody
+odzyskiwanie
+chłopcy
+kurwa
+handel
+rzucić
+haha
+∅
+dużo
+Na pewno
+Na pewno
+dziwny
+otrzymaj
+oddzielny
+aż
+ich
+ponieważ
+ponieważ
+ponieważ
+przyjaciel
+który
+co
+wiedzieć
+jutro
+jutro
+nikt
+idąc
+naprawdę
+prawdopodobnie
+tylko
+z
+z
+proszę
+zaklinacz
+zaklinacz
 ]==])

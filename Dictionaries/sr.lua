@@ -3210,7 +3210,7 @@ battlescar dominacija
 battleworn mlati sečivo
 battling kroz vreme
 battok preobrazi
-
+jer
 biti
 biti leđa u
 Budi oprezan
@@ -19877,7 +19877,7 @@ imao a osećaj
 imao a dobar san
 imao a noćna mora
 imao ne
-
+=
 
 
 tuča
@@ -26412,7 +26412,7 @@ daj mi
 nemam pojma
 nekako
 nekako
-
+jer
 više ne
 svakitelo
 pogrebnik
@@ -26509,7 +26509,7 @@ izvor
 vrednost
 zvanični
 stopa
-
+=
 slika
 grupe
 na
@@ -26612,7 +26612,7 @@ sudac
 linije
 materijal
 nazvan
-
+=
 proizvod
 redovan
 jedinica
@@ -26731,7 +26731,7 @@ vratio se
 sedište
 činilo se
 razumevanje
-
+=
 autoritet
 postajući
 memorija
@@ -26843,7 +26843,7 @@ elementi
 ispunjen
 namenjen
 moći
-
+=
 odelo
 ponašanje
 tela
@@ -26851,7 +26851,7 @@ braća
 stvaram
 porastao
 naveden
-
+=
 prvobitno
 planiran
 setovi
@@ -27100,7 +27100,7 @@ vođen
 
 uzbudljiv
 jako
-
+=
 povezan
 poruke
 odštampati
@@ -27174,7 +27174,7 @@ osumnjičeni
 kleti se
 tehnike
 kravata
-
+=
 jardi
 odobrenje
 pokušaji
@@ -27305,7 +27305,7 @@ poticati
 s
 finala
 formalan
-
+=
 konji
 obavešten
 nevin
@@ -27337,7 +27337,7 @@ ne
 politički
 obrazovanje
 koledž
-
+=
 odeljenje
 seks
 vojni
@@ -27377,13 +27377,13 @@ vek
 mreža
 pruženo
 prodaja
-
+=
 udruženje
 prestonica
 odbor
 konferencija
 stanovništvo
-
+=
 stanica
 lečenje
 zapadni
@@ -27432,7 +27432,7 @@ dvorana
 masa
 oficiri
 operacije
-
+=
 proizveden
 aplikacija
 intervju
@@ -27448,7 +27448,7 @@ motor
 izvori
 južni
 marka
-
+=
 digitalni
 imanje
 moda
@@ -27470,7 +27470,7 @@ televizija
 dolari
 istočni
 funkcija
-
+=
 materijali
 standardi
 koncept
@@ -27496,9 +27496,9 @@ religija
 sajtovi
 navedeno
 nastavnici
-
+=
 zaliv
-
+=
 brojke
 obrasci
 izdan
@@ -27559,7 +27559,7 @@ poslovi
 žalba
 umetnici
 uređaj
-
+=
 
 odrastao
 pravnik
@@ -27576,7 +27576,7 @@ objekti
 liberalan
 sektor
 ulice
-
+=
 pod
 finansije
 svojstva
@@ -35308,7 +35308,7 @@ jahaće životinje
 
 
 
-
+molim
 
 
 
@@ -35781,4 +35781,126 @@ dražbovatelj
 obijati
 analni
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+dogodilo se
+zapamti
+neprikladan
+=
+murloci
+za
+pravnik
+gleda
+osim ako
+deranje kože
+rotacija
+otkrivenje
+paket
+nasljeđe
+bodovi
+nagrade
+oporavak
+dečki
+jebeni
+trgovina
+odustati
+haha
+∅
+puno
+definitivno
+definitivno
+čudan
+primi
+odvojen
+dok
+njihov
+jer
+jer
+jer
+prijatelj
+koji
+što
+znati
+sutra
+sutra
+nitko
+ide
+stvarno
+vjerojatno
+samo
+s
+s
+molim
+čarobnjak
+čarobnjak
 ]==])

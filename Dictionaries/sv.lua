@@ -3210,7 +3210,7 @@ battlescar dominans
 battleworn prygla blad
 battling genom tid
 battok förvandla
-
+för att
 vara
 vara tillbaka i
 vara försiktig
@@ -10249,7 +10249,7 @@ cub's cravings fullbordan
 cube stråle
 cube explodera
 cube mark tillstånd
-
+=
 cudgel av saronite rättvisa
 signal anduin interrogation
 signal dragonmaw minions till försvinn
@@ -18495,7 +18495,7 @@ garrosh's autograf
 garrosh's zeppelin på eld
 
 garrote - tystnad
-
+=
 gas blåsa
 gas bomb
 gas bomb enabler
@@ -19613,7 +19613,7 @@ gob grupp mästare hjärtslag
 gob grupp mästare åkalla
 gob grupp rekryt
 gob grupp besvärjelse åsidosätt
-
+=
 goblin alla-i-1-der bälte shocker
 goblin ballong rid
 goblin grill
@@ -19877,7 +19877,7 @@ hade en känsla
 hade en bra dröm
 hade en mardröm
 hade inte
-
+=
 
 
 hagel
@@ -22662,7 +22662,7 @@ panik attack
 byxor
 papper
 förlamning
-
+=
 Ursäkta
 paris
 park
@@ -23310,7 +23310,7 @@ släpp
 släpp och spring
 släpp och spring tillbaka
 releasing ande
-
+=
 Pålitlig
 
 logga in igen
@@ -23569,7 +23569,7 @@ sa
 
 lön
 rea
-
+=
 salt
 salt spelare
 salt skrubba
@@ -23933,7 +23933,7 @@ sätt dig
 
 sitter
 sitting ut
-
+=
 Situps
 sex
 
@@ -24263,7 +24263,7 @@ stat
 stat prioritet
 stat weights
 statistically bättre
-
+=
 stanna
 stanna tillbaka
 stanna lugn
@@ -25519,7 +25519,7 @@ handlare2
 
 
 
-
+=
 mycket
 mycket rewarding
 mycket snart
@@ -26412,7 +26412,7 @@ ge mig
 vet inte
 lite
 typ
-
+för att
 längre
 varjekropp
 
@@ -26441,14 +26441,14 @@ män
 jobb
 tjänst
 använder
-
+=
 kurs
 minst
 betyder
 nyheter
 kapabel
 andra
-
+=
 faktum
 enkel
 annars
@@ -26494,7 +26494,7 @@ problemen
 rättigheter
 mening
 utsikt
-
+=
 gissar
 intresse
 längre
@@ -26544,7 +26544,7 @@ skapad
 följde
 professionell
 släppt
-
+=
 boll
 kort
 fall
@@ -26554,30 +26554,30 @@ nyligen
 rakt
 besöka
 tillåtet
-
+=
 tillväxt
 inkluderat
 svar
 specifik
-
+=
 begränsad
 krävs
 spenderat
-
+=
 tittar
 tillägg
 skillnad
 planer
 tryck
-
+=
 kvinnlig
 individuell
 ledande
 mil
 särskild
-
+=
 avsnitt
-
+=
 överallt
 turné
 bortom
@@ -26610,9 +26610,9 @@ måste
 intresserad
 domare
 linjer
-
+=
 namngiven
-
+=
 produkt
 vanlig
 enhet
@@ -26633,7 +26633,7 @@ undrar
 jämfört
 ansträngning
 slutade
-
+=
 föreställa
 påverkan
 brist
@@ -26679,7 +26679,7 @@ kommentarer
 betydelse
 uppdrag
 aktivitet
-
+=
 påstår
 tillstånd
 värme
@@ -26711,7 +26711,7 @@ låtar
 dök upp
 blir
 täckt
-
+=
 nämnde
 mestadels
 ägare
@@ -26724,14 +26724,14 @@ separat
 åsikter
 agerar
 handlingar
-
+=
 större
 profil
 återvände
 säte
 verkade
 förståelse
-
+=
 auktoritet
 blir
 minne
@@ -26807,7 +26807,7 @@ nämna
 beställningar
 sidor
 steg
-
+=
 smak
 beslut
 gick in
@@ -26818,7 +26818,7 @@ länkar
 spelar roll
 par
 bitar
-
+=
 övre
 tittade
 villig
@@ -26851,7 +26851,7 @@ bröder
 skapar
 växte
 listad
-
+=
 ursprungligen
 planerad
 set
@@ -26877,7 +26877,7 @@ inträde
 huvuden
 hoppas
 ljuger
-
+=
 pullade
 rutt
 sparad
@@ -26941,7 +26941,7 @@ positioner
 återstående
 gjorde mål
 skott
-
+=
 närhelst
 orolig
 tillåter
@@ -26989,7 +26989,7 @@ varor
 hänga
 =
 huvudsakligen
-
+=
 erbjuder
 reserv
 returer
@@ -27040,7 +27040,7 @@ röra
 normalt
 inträffade
 förälder
-
+=
 nöje
 skift
 lagring
@@ -27053,7 +27053,7 @@ strid
 gråter
 beroende på
 ursäkt
-
+=
 ofta
 nåd
 förhoppningsvis
@@ -27062,7 +27062,7 @@ betydelse
 lade
 den senare
 objekt
-
+=
 uppträder
 perspektiv
 främja
@@ -27096,11 +27096,11 @@ kontrollerad
 konstant
 datum
 dörrar
-
+=
 imperium
 spännande
 kraftigt
-
+=
 länkad
 meddelanden
 skriva ut
@@ -27124,7 +27124,7 @@ avgifter
 höjd
 låter
 officiellt
-
+=
 rå
 regioner
 representerad
@@ -27143,7 +27143,7 @@ decennium
 skillnader
 experter
 uttryckte
-
+=
 omedelbar
 introduktion
 känna igen
@@ -27174,8 +27174,8 @@ misstänkt
 svära
 tekniker
 slips
-
-
+=
+=
 godkännande
 försök
 mästare
@@ -27332,30 +27332,30 @@ universitet
 internationell
 utveckling
 tjänster
-
+=
 icke
 politisk
 utbildning
 högskola
-
+=
 avdelning
-
+=
 militär
 län
 industri
 problem flera
 företag
 högre
-
+=
 samhälle
 tillagd
 medicinsk
 räkning
 produktion
 länder
-
+=
 ledning
-
+=
 
 egendom
 ekonomisk
@@ -27364,27 +27364,27 @@ teknik
 webbplats
 råd
 finansiell
-
+=
 karriär
 publicerad
 system
 skolor
 distrikt
-
+=
 produkter
 kultur
 århundrade
 nätverk
 tillhandahållen
 försäljning
-
+=
 förening
 huvudstad
 kommitté
 konferens
 befolkning
-
-
+=
+=
 behandling
 västerländsk
 kampanj
@@ -27401,12 +27401,12 @@ berättelser
 årlig
 kontrakt
 familjer
-
-
-
+=
+=
+=
 lager
 kommersiell
-
+=
 organisation
 analys
 kommission
@@ -27421,18 +27421,18 @@ lagar
 partier
 växt
 avtal
-
+=
 priser
 byrå
-
+=
 kust
 drog
 chef
-
+=
 massa
 officerare
 verksamhet
-
+=
 producerad
 ansökan
 intervju
@@ -27448,8 +27448,8 @@ motor
 källor
 sydlig
 varumärke
-
-
+=
+=
 gods
 mode
 fond
@@ -27492,7 +27492,7 @@ ungdom
 medel
 magasin
 modeller
-
+=
 sajter
 angiven
 lärare
@@ -27511,7 +27511,7 @@ elektrisk
 hus
 införd
 tillhandahåller
-
+=
 undervisning
 fönster
 artiklar
@@ -27525,7 +27525,7 @@ växter
 riktlinjer
 föreslagen
 köp
-
+=
 konst
 dejting
 säkerställa
@@ -27554,12 +27554,12 @@ bildad
 tjänstemän
 utförd
 relationer
-
+=
 angelägenheter
 överklagande
 konstnärer
 enhet
-
+=
 bidrag
 vuxen
 jurist
@@ -27573,10 +27573,10 @@ missbruk
 småföretag
 val
 anläggningar
-
+=
 sektor
 gator
-
+=
 under
 finans
 fastigheter
@@ -27588,7 +27588,7 @@ arresterad
 konflikt
 företags
 debatt
-
+=
 dokument
 filmer
 damer
@@ -27615,7 +27615,7 @@ alkohol
 församling
 konservativ
 marknader
-
+=
 möjligheter
 papper
 
@@ -27633,18 +27633,18 @@ beväpnad
 omständigheter
 kommunikationer
 farhågor
-
+=
 kön
 landsbygd
 genomförde
-
+=
 självständighet
 institutioner
 akademisk
 akademi
 kemisk
-
-
+=
+=
 programutbud
 representant
 plan
@@ -27661,7 +27661,7 @@ exklusiv
 tillverkning
 personal
 premiärminister
-
+=
 kol
 förklarade
 ställföreträdare
@@ -27670,7 +27670,7 @@ elektronisk
 fabrik
 interiör
 lagstiftning
-
+=
 personlighet
 detaljhandel
 fartyg
@@ -27681,11 +27681,11 @@ kabel
 politiker
 världsomspännande
 marin
-
+=
 pund
-
+=
 sol
-
+=
 extern
 licens
 presidentiell
@@ -27696,7 +27696,7 @@ rökning
 led
 teater
 adopterad
-
+=
 klinisk
 klubbar
 försvar
@@ -27790,7 +27790,7 @@ hjärtan
 skador
 löjtnant
 
-
+=
 plockar
 
 procedur
@@ -28527,7 +28527,7 @@ kontrovers
 försvann
 
 misslyckas med
-
+=
 finanspolitisk
 väktare
 hemlös
@@ -28839,7 +28839,7 @@ själar
 stal
 transaktion
 förvandling
-
+=
 förmögen
 
 blåser
@@ -30136,7 +30136,7 @@ trakasserier
 hattar
 infoga
 sprit
-
+=
 matchad
 
 
@@ -30202,7 +30202,7 @@ avslöjande
 bortskaffande
 särpräglad
 dokumenterad
-
+=
 släpad
 drönare
 
@@ -30780,7 +30780,7 @@ snäckskal
 belägring
 ärm
 
-
+=
 
 ryggrad
 
@@ -35308,7 +35308,7 @@ riddjur
 
 
 
-
+snälla
 
 
 
@@ -35672,7 +35672,7 @@ hårklyveri
 schema
 elixir
 torium
-
+=
 armskydd
 förtrollningar
 levla
@@ -35687,7 +35687,7 @@ holy paladin
 meddelande
 sporrar
 kanadensisk
-
+=
 orörd
 korsfarare
 Fängelset
@@ -35733,7 +35733,7 @@ karaktär
 =
 nog sagt
 Kristus
-
+=
 fis
 stifta
 förlöjligande
@@ -35741,7 +35741,7 @@ vävstol
 frus
 tiggare
 förtrollare
-
+=
 jag ska
 kom igen
 eller bästa bud
@@ -35779,6 +35779,128 @@ luffarens
 =
 auktionsförrättare
 dyrka
-
+=
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+hände
+komma ihåg
+olämplig
+=
+=
+för
+jurist
+tittar
+om inte
+flåning
+rotation
+uppenbarelse
+paket
+arv
+poäng
+utmärkelser
+återhämtning
+pojkar
+jävla
+handla
+sluta
+haha
+∅
+mycket
+definitivt
+definitivt
+konstig
+ta emot
+separat
+tills
+deras
+för att
+för att
+för att
+vän
+vilken
+vad
+veta
+imorgon
+imorgon
+ingen
+går
+verkligen
+troligen
+bara
+med
+med
+snälla
+förtrollare
+förtrollare
 ]==])

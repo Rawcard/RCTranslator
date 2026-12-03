@@ -3210,7 +3210,7 @@ battlescar uralom
 battleworn csépel penge
 battling át idő
 battok átalakít
-
+mert
 lenni
 lenni hát -ban
 lenni óvatos
@@ -19877,7 +19877,7 @@ volt egy érzés
 volt egy jó álom
 volt egy rémálom
 volt nem
-
+=
 
 
 jégeső
@@ -26412,7 +26412,7 @@ add ide
 nemtom
 amolyan
 amolyan
-
+mert
 már
 mindentest
 temetkezési vállalkozó
@@ -26441,7 +26441,7 @@ férfiak
 munka
 szolgáltatás
 használva
-
+=
 tanfolyam
 legkevésbé
 jelenti
@@ -26679,7 +26679,7 @@ kommentek
 jelentés
 küldetés
 tevékenység
-
+=
 állítja
 állapot
 hőség
@@ -26843,7 +26843,7 @@ elemek
 megtöltött
 szánt
 hatalmak
-
+=
 öltöny
 viselkedés
 testek
@@ -26851,7 +26851,7 @@ testvérek
 létrehozok
 nőtt
 felsorolt
-
+=
 eredetileg
 tervezett
 szettek
@@ -26989,7 +26989,7 @@ mezők
 lógni
 infó
 főleg
-
+=
 kínálva
 tartalék
 visszaküldések
@@ -27174,7 +27174,7 @@ gyanúsított
 esküdni
 technikák
 nyakkendő
-
+=
 yard
 jóváhagyás
 kísérletek
@@ -27337,7 +27337,7 @@ nem
 politikai
 oktatás
 főiskola
-
+=
 osztály
 szex
 katonai
@@ -27377,7 +27377,7 @@ kultúra
 hálózat
 biztosított
 eladások
-
+=
 egyesület
 főváros
 bizottság
@@ -27432,7 +27432,7 @@ csarnok
 tömeg
 tisztek
 műveletek
-
+=
 gyártott
 jelentkezés
 interjú
@@ -27496,9 +27496,9 @@ vallás
 oldalak
 kijelentett
 tanárok
-
+=
 öböl
-
+=
 számadatok
 űrlapok
 kiadott
@@ -27544,7 +27544,7 @@ indítás
 bennszülött
 legfelsőbb
 felmérés
-
+=
 fák
 író
 vádak
@@ -27643,7 +27643,7 @@ intézmények
 akadémiai
 akadémia
 kémiai
-
+=
 ellenzék
 műsorszerkezet
 képviselő
@@ -27670,7 +27670,7 @@ elektronikus
 gyár
 belső tér
 jogszabályok
-
+=
 személyiség
 kiskereskedelem
 hajók
@@ -27683,7 +27683,7 @@ világszerte
 tengeri
 motoros
 font
-
+=
 napelemes
 debütálás
 külső
@@ -35308,7 +35308,7 @@ hátasok
 
 
 
-
+kérlek
 
 
 
@@ -35672,7 +35672,7 @@ szőrszálhasogatás
 tervrajz
 elixírek
 tórium
-
+=
 karvédő
 bűvölések
 szintlépés
@@ -35781,4 +35781,126 @@ csavargóé
 feltörni
 anál
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+történt
+emlékezz
+helytelen
+=
+murlocok
+-ért
+jogász
+néz
+hacsak nem
+nyúzás
+rotáció
+kinyilatkoztatás
+csomag
+örökség
+pontok
+díjak
+gyógyulás
+fiúk
+kurva
+kereskedés
+abbahagyni
+haha
+a
+sok
+határozottan
+határozottan
+fura
+kap
+külön
+amíg
+övék
+mert
+mert
+mert
+barát
+melyik
+mi
+tudni
+holnap
+holnap
+senki
+megy
+tényleg
+valószínűleg
+csak
+-val
+-val
+kérlek
+varázsló
+varázsló
 ]==])

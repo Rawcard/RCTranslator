@@ -1368,7 +1368,7 @@ anuniaq's lưới
 anveena năng lượng rút cạn
 anveena's nhà tù
 đe nhấp dummy
-
+lo âu
 lo lắng bồn chồn
 anxious lao tới
 bất kỳ
@@ -3210,7 +3210,7 @@ battlescar thống trị
 battleworn quật lưỡi kiếm
 
 battok biến đổi
-
+vì
 là
 là back trong
 là cẩn thận
@@ -6479,7 +6479,7 @@ không thể dừng cười
 không thể loại nhanh
 không thể làm việc
 có thể2
-
+=
 hủy 85149
 hủy kích hoạt
 hủy agatha
@@ -15233,7 +15233,7 @@ hành quyết range
 hành quyết sedai
 hành quyết plan
 
-
+hành quyết
 
 
 
@@ -20896,7 +20896,7 @@ interesting thứ
 
 
 internally la hét
-
+=
 internet là back
 internet đã đi xuống
 
@@ -23427,7 +23427,7 @@ giàu
 
 
 
-
+cưỡi
 Có gian lận
 phải
 phải phía sau bạn
@@ -25351,7 +25351,7 @@ u-quay
 
 
 
-
+=
 
 
 
@@ -25538,7 +25538,7 @@ Lựa chọn khả thi
 
 chiến thắng
 chiến thắng lao tới
-
+=
 video trò chơi
 
 làng
@@ -26412,7 +26412,7 @@ muốn
 chả biết
 hơi hơi
 kiểu như
-
+vì
 nữa
 mỗicơ thể
 
@@ -30909,7 +30909,7 @@ sự cần thiết
 biệt danh
 người quan sát
 ngoài khơi
-
+tùy chọn
 bố
 đã đỗ
 dán
@@ -31701,7 +31701,7 @@ khớp
 ki-lô-mét
 
 ren
-
+kẻ thua cuộc
 
 thiếu nữ
 diễu hành
@@ -35672,7 +35672,7 @@ bắt bẻ
 bản thiết kế
 thuốc tiên
 thori
-
+=
 giáp tay
 phù phép các loại
 lên cấp
@@ -35755,7 +35755,7 @@ bãogió
 máu
 cho trẻ em
 của trẻ em
-
+=
 người California
 nhỏ
 vũ khí
@@ -35781,4 +35781,126 @@ người đấu giá
 mở khóa
 hậu môn
 ồ ồ
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+đã xảy ra
+nhớ
+không phù hợp
+=
+các murloc
+cho
+luật gia
+tìm kiếm
+trừ khi
+lột da
+xoay vòng
+sự mặc khải
+gói hàng
+di sản
+điểm
+giải thưởng
+phục hồi
+các chàng trai
+đéo
+giao dịch
+bỏ cuộc
+haha
+∅
+nhiều
+chắc chắn luôn
+chắc chắn luôn
+kỳ lạ
+nhận
+riêng biệt
+cho đến khi
+của họ
+vì
+vì
+vì
+bạn bè
+cái nào
+gì
+biết
+ngày mai
+ngày mai
+không ai
+đang đi
+thật sự
+có lẽ
+chỉ
+với
+với
+xin
+nhà phù phép
+nhà phù phép
 ]==])

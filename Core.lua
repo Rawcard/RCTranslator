@@ -708,6 +708,46 @@ function T:CollapseCJKSpaces(text, toLang)
     return text
 end
 
+-- Gold, silver and copper as each language's own WoW client writes them
+-- ("15g" reads "15po" in French, "15з" in Russian, "15金" in Chinese).
+-- Languages without a client of their own keep g/s/c.
+T.MoneyUnits = {
+    en = { g = "g", s = "s", c = "c" },
+    de = { g = "g", s = "s", c = "k" },
+    fr = { g = "po", s = "pa", c = "pc" },
+    es = { g = "o", s = "p", c = "c" },
+    esMX = { g = "o", s = "p", c = "c" },
+    it = { g = "o", s = "a", c = "r" },
+    pt = { g = "o", s = "p", c = "c" },
+    ptBR = { g = "o", s = "p", c = "c" },
+    ru = { g = "з", s = "с", c = "м" },
+    ko = { g = "골", s = "실", c = "코" },
+    zh = { g = "金", s = "银", c = "铜" },
+    zhTW = { g = "金", s = "銀", c = "銅" },
+}
+--- "15g" / "2.5k g" style amounts: the same amount in toLang's units, or nil.
+function T:TranslateMoney(word, fromLang, toLang)
+    local num, unit = word:match("^(%d[%d%.,]*)(%D+)$")
+    if not num then
+        return nil
+    end
+    local from = self.MoneyUnits[fromLang] or self.MoneyUnits.en
+    local kind
+    for k, u in pairs(from) do
+        if T.Lower(unit) == T.Lower(u) then
+            kind = k
+        end
+    end
+    if not kind and (fromLang == "en" or not self.MoneyUnits[fromLang]) then
+        kind = ({ g = "g", s = "s", c = "c" })[unit:lower()]
+    end
+    if not kind then
+        return nil
+    end
+    local to = self.MoneyUnits[toLang] or self.MoneyUnits.en
+    return num .. to[kind]
+end
+
 function T:Translate(text, fromLang, toLang)
     if not text or text == "" then return text, 0, 0 end
     if fromLang == toLang then return text, 0, 0 end
@@ -833,6 +873,9 @@ function T:Translate(text, fromLang, toLang)
             if not matched then
                 -- Single word fallback
                 local result = lookupPhrase(tok.word)
+                if not result then
+                    result = self:TranslateMoney(tok.word, fromLang, toLang)
+                end
                 if result then
                     result = T:MatchCase(tok.word, result)
                     wordsTranslated = wordsTranslated + 1

@@ -3210,7 +3210,7 @@ battlescar dominasi
 battleworn cambuk bilah
 battling melalui waktu
 battok ubah
-
+karena
 adalah
 jadi kembali di
 jadi hati-hati
@@ -10249,7 +10249,7 @@ cub's cravings penyelesaian
 cube sinar
 cube meledak
 cube tanah keadaan
-
+=
 cudgel dari saronite keadilan
 isyarat Anduin interogasi
 cue dragonmaw minions ke hilang
@@ -19613,7 +19613,7 @@ gob regu tuan detak jantung
 gob regu tuan panggil
 gob regu rekrut
 gob regu mantra timpa
-
+=
 goblin semua-di-1-der sabuk shocker
 goblin balon tunggang
 
@@ -21870,7 +21870,7 @@ momentum adalah ours
 Senin
 uang
 uang2
-
+=
 biksu
 biksu kelas
 
@@ -23313,7 +23313,7 @@ releasing roh
 Relevan
 Bisa diandalkan
 lega
-
+=
 login ulang lagi
 
 
@@ -26412,7 +26412,7 @@ kasih aku
 entah
 agak
 semacam
-
+karena
 lagi
 setiaptubuh
 
@@ -26441,7 +26441,7 @@ pria
 pekerjaan
 layanan
 menggunakan
-
+=
 kursus
 paling sedikit
 berarti
@@ -27704,7 +27704,7 @@ berhak
 ayo
 pinjaman
 plastik
-
+=
 berumur
 konvensi
 dokumen
@@ -28556,7 +28556,7 @@ teror
 
 usang
 ditemani
-
+=
 membidik
 pendekatan
 
@@ -28839,7 +28839,7 @@ patah
 
 
 transformasi
-
+=
 kaya raya
 
 bertiup
@@ -29566,7 +29566,7 @@ lebih aman
 dijatuhi hukuman
 pelayan
 tengkorak
-
+=
 patung
 penyerahan
 
@@ -35308,7 +35308,7 @@ peran orang tua
 abadi tahunan
 kegigihan
 dermaga kayu
-
+tolong
 ongkos kirim
 puja-puji
 prasekolah
@@ -35675,7 +35675,7 @@ torium
 mitril
 pelindung pergelangan
 enchant-enchant
-
+=
 leveling
 para penyihir
 statistik
@@ -35755,7 +35755,7 @@ badaiangin
 =
 anak-anak
 anak-anak
-
+=
 orang California
 kecil
 senjata
@@ -35766,7 +35766,7 @@ soalnya
 tunik
 original
 para ayah
-
+=
 Republik
 eek
 kalung
@@ -35779,6 +35779,128 @@ gelandangan
 =
 juru lelang
 membuka
-
 =
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+terjadi
+ingat
+tidak pantas
+=
+murloc-murloc
+untuk
+ahli hukum
+mencari
+kecuali jika
+menguliti
+rotasi
+wahyu
+paket
+warisan
+poin
+penghargaan
+pemulihan
+cowok-cowok
+sialan
+dagang
+berhenti main
+wkwk
+∅
+banyak
+pasti
+pasti
+aneh
+terima
+terpisah
+sampai
+mereka
+karena
+karena
+karena
+teman
+yang mana
+apa
+tahu
+besok
+besok
+tidak ada siapa
+pergi
+sungguh
+mungkin
+hanya
+dengan
+dengan
+tolong
+pemesona
+pemesona
 ]==])

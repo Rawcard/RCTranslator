@@ -1416,7 +1416,7 @@ aoe tawagin manlalaro kamera horde
 aoe pagsubok
 aoe ang adds
 hiwalay
-
+=
 kawalang-interes
 apexis kristal pagbuhos
 apexis emanations
@@ -3088,7 +3088,7 @@ pakikipagpalitan
 base kampo marka
 base pagtatago
 base biswal
-
+=
 batay
 batay at redpilled
 batay sa
@@ -3107,7 +3107,7 @@ basilisk balat
 basilisk bakas
 basket pagsabog
 basket ng crocs
-
+=
 bassgut paghinga
 
 hayop ka
@@ -3210,7 +3210,7 @@ battlescar kapangyarihan
 battleworn hagupitin talim
 battling sa pamamagitan oras
 battok baguhin
-
+dahil
 maging
 maging likod sa
 maging mag-ingat
@@ -6075,7 +6075,7 @@ ilibing talim
 ilibing palawit
 ilibing samuel's labi
 ilibing ang hatchet
-
+=
 bus tigil
 palumpong
 negosyo
@@ -10432,7 +10432,7 @@ putulin ang paggaling
 putulin sa itim
 putulin sa ang habulin
 bawas oras
-
+=
 cutter laser
 cutter laser target
 cutting gilid
@@ -12731,7 +12731,7 @@ draenei espiritu biswal 2
 draenei survivor natulala
 draenei libingan tagapag-alaga orasyon
 
-
+=
 drag katawan
 drag minahin kariton
 drag minahin kariton suriin
@@ -13961,7 +13961,7 @@ elven manacles
 elwynn gubat
 elwynn gubat lobo
 
-
+=
 
 embalming ulap
 embarrass siya
@@ -14743,7 +14743,7 @@ enforced pagpapasakop
 enforcers handa
 
 engage sa kalooban
-
+=
 
 engaging sa tatlo
 makina kahusayan
@@ -15220,7 +15220,7 @@ pambihira mana langis
 pambihira stats
 exchange item
 
-
+=
 excruciating paghihirap
 excuse ako
 excuse ako pakiusap
@@ -16441,7 +16441,7 @@ estatwa - talasite kuwago
 estatwa - truesilver baboy-ramo
 estatwa - truesilver alimango
 estatwa - takipsilim ahas
-
+=
 
 filet ng redgill
 punuin
@@ -19688,7 +19688,7 @@ ginto medalya
 ginto2
 ginto
 ginto pagkakataon
-
+=
 
 wala na
 mabuti
@@ -19877,7 +19877,7 @@ nagkaroon isang pakiramdam
 nagkaroon isang mabuti panaginip
 nagkaroon isang bangungot
 nagkaroon hindi
-
+=
 
 
 aba
@@ -21762,7 +21762,7 @@ metal musika
 
 
 
-
+=
 Mic check
 
 katamtaman
@@ -22662,9 +22662,9 @@ pagkataranta atake
 pantalon
 papel
 paralisis
-
+=
 Paumanhin
-
+=
 parke
 
 parlamento
@@ -23263,7 +23263,7 @@ Resipe
 
 Nagre-reconnect
 itala
-
+=
 
 
 paggaling
@@ -24882,7 +24882,7 @@ Teorya crafting
 Teoryaginawa
 
 
-
+=
 doon
 doon ay
 doon ay hindi shortcuts
@@ -26412,7 +26412,7 @@ bigay mo
 ewan
 medyo
 parang
-
+dahil
 na
 bawatkatawan
 
@@ -26726,7 +26726,7 @@ umaarte
 mga aksyon
 henerasyon
 mas malaking
-
+=
 bumalik
 upuan
 tila naman
@@ -26767,7 +26767,7 @@ kopya
 mahal
 mga aso
 mga pagsisikap
-
+=
 patunayan
 libu-libo
 mga unit
@@ -26807,7 +26807,7 @@ banggitin
 mga utos
 mga panig
 mga hakbang
-
+=
 lasa
 mga desisyon
 pumasok
@@ -26851,11 +26851,11 @@ mga kapatid
 lumilikha
 lumaki
 nakalista
-
+=
 orihinal
 nakaplano
 mga set
-
+=
 mas bata
 mga atake
 pinagsama
@@ -26877,7 +26877,7 @@ pasukan
 mga ulo
 umaasa
 nagsisinungaling
-
+=
 na-pull
 ruta
 na-save
@@ -26929,12 +26929,12 @@ bukod dito
 sisihin
 nakolekta
 tukuyin
-
+=
 mga halimbawa
 tinanggal sa trabaho
 natukoy
 inilunsad
-
+=
 napansin
 dumadaan
 mga posisyon
@@ -26989,7 +26989,7 @@ mga kalakal
 isabit
 impormasyon
 pangunahin
-
+=
 nag-aalok
 reserba
 mga pagbabalik
@@ -27026,7 +27026,7 @@ bisita
 langit
 banghay
 posibilidad
-
+=
 kumatawan
 mga review
 mga eksena
@@ -27042,7 +27042,7 @@ naganap
 magulang
 permanente
 kasiyahan
-
+=
 imbakan
 may hilig
 masikip
@@ -27128,7 +27128,7 @@ bahagi
 hilaw
 mga rehiyon
 kinakatawan
-
+=
 mga upuan
 pagdurusa
 pinakahuli
@@ -27449,7 +27449,7 @@ mga mapagkukunan
 timog
 tatak
 sentimo
-
+=
 lupain
 moda
 pondo
@@ -27470,7 +27470,7 @@ telebisyon
 dolyar
 silangan
 gamit
-
+=
 mga materyales
 mga pamantayan
 konsepto
@@ -27479,7 +27479,7 @@ pabahay
 talaarawan
 paggawa
 pamumuno
-
+=
 sasakyan
 mga selula
 kriminal
@@ -27496,9 +27496,9 @@ relihiyon
 mga site
 sinabi
 mga guro
-
+=
 look
-
+=
 mga numero
 mga form
 inilabas
@@ -27543,8 +27543,8 @@ mga tahanan
 paglulunsad
 katutubo
 kataas-taasan
-
-
+=
+=
 mga puno
 manunulat
 mga paratang
@@ -27558,9 +27558,9 @@ transportasyon
 mga gawain
 apela
 mga artista
-
+=
 panahon
-
+=
 lumaki na
 abugado
 mga hakbang
@@ -27573,11 +27573,11 @@ pang-aabuso
 mga negosyo
 halalan
 mga pasilidad
-
+=
 sektor
 mga kalye
-
-
+=
+=
 pananalapi
 mga katangian
 mga buwis
@@ -27587,7 +27587,7 @@ mga application
 inaresto
 tunggalian
 korporasyon
-
+=
 pamamahagi
 mga dokumento
 mga pelikula
@@ -27604,7 +27604,7 @@ pagpopondo
 ministeryo
 istadyum
 mga tindahan
-
+=
 kulungan
 pagpapakamatay
 mga sasakyan
@@ -27662,7 +27662,7 @@ pagmamanupaktura
 tauhan
 punong ministro
 rebolusyon
-
+=
 idineklara
 kinatawan ng pinuno
 mga doktor
@@ -27670,7 +27670,7 @@ elektroniko
 pabrika
 loob
 batas pambatasan
-
+=
 personalidad
 tingi
 mga barko
@@ -27684,8 +27684,8 @@ pandagat
 de-motor
 libra
 reporma
-
-
+=
+=
 panlabas
 lisensya
 pampanguluhan
@@ -35308,7 +35308,7 @@ mga sasakyan
 
 
 
-
+pakiusap
 
 
 
@@ -35671,8 +35671,8 @@ mga kaswal na manlalaro
 pamimintas
 eskematiko
 mga eliksir
-
-
+=
+=
 pulsera
 mga enchant
 pag-level
@@ -35781,4 +35781,126 @@ subastador
 pagbukas
 =
 =
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+nangyari
+alalahanin
+hindi naaangkop
+=
+mga murloc
+para sa
+abugado
+tumitingin
+maliban kung
+pagbabalat
+pag-ikot
+paghahayag
+pakete
+pamana
+mga puntos
+mga parangal
+paggaling
+mga lalaki
+putang ina
+kalakalan
+tumigil
+hahaha
+ang
+marami
+tiyak na tiyak
+tiyak na tiyak
+kakaiba
+tanggapin
+hiwalay
+hanggang
+kanila
+dahil
+dahil
+dahil
+kaibigan
+alin
+ano
+alam
+bukas
+bukas
+walang tao
+pupunta
+talaga
+malamang
+lang
+kasama
+kasama
+pakiusap
+salamangkero
+salamangkero
 ]==])

@@ -3210,7 +3210,7 @@ battlescar domini
 battleworn fuetejar fulla
 battling a través temps
 battok transformar
-
+perquè
 ser
 ser esquena en
 Vés amb compte
@@ -14936,7 +14936,7 @@ eric's butxaca poció
 
 eroding pluja
 
-
+=
 error - no mentre mounted
 erunak èxit ping
 erunak visió aura 01
@@ -19877,7 +19877,7 @@ tenia a sentiment
 tenia a bo somni
 tenia a malson
 tenia no
-
+=
 
 
 calamarsa
@@ -22662,7 +22662,7 @@ pànic atac
 pantalons
 paper
 paràlisi
-
+=
 perdó
 París
 parc
@@ -26412,7 +26412,7 @@ dona'm
 ni idea
 una mica
 una mica
-
+perquè
 més
 cadacos
 enterramorts
@@ -26441,7 +26441,7 @@ homes
 feina
 servei
 utilitzant
-
+=
 curs
 menys
 vol dir
@@ -26700,18 +26700,18 @@ reial
 signat
 tipus
 portant
-
+=
 apareix
 idees
 guardant
-
+=
 aixecat
 solució
 cançons
 va aparèixer
 esdevé
 cobert
-
+=
 esmentat
 majoritàriament
 propietari
@@ -26731,7 +26731,7 @@ ha tornat
 seient
 semblava
 comprensió
-
+=
 autoritat
 esdevenint
 memòria
@@ -26761,7 +26761,7 @@ produir
 tiroteig
 tancar
 fons
-
+=
 completat
 còpia
 estimat
@@ -26801,7 +26801,7 @@ comptes
 públic
 més a prop
 nucli
-
+=
 mentides
 esmentar
 ordres
@@ -26809,7 +26809,7 @@ costats
 passos
 estrès
 gust
-
+=
 ha entrat
 del tot
 faré
@@ -26822,7 +26822,7 @@ sessió
 superior
 he vist
 disposat
-
+=
 alternativa
 portant cap
 capacitat
@@ -26839,7 +26839,7 @@ donant suport
 tractat
 girant
 multitud
-
+=
 ple
 previst
 poders
@@ -26915,7 +26915,7 @@ aprovat
 reclamat
 tenint en compte
 allargat
-
+=
 culpa
 estirar-se
 llums
@@ -26934,7 +26934,7 @@ exemples
 acomiadat
 identificat
 llançat
-
+=
 m'he adonat
 passant
 posicions
@@ -26950,7 +26950,7 @@ crisi
 lliurat
 estimat aprox
 menor
-
+=
 oposat
 pàgines
 va romandre
@@ -26967,7 +26967,7 @@ client
 tallant
 desig
 concedit
-
+=
 centenars
 millorat
 en gran part
@@ -27021,7 +27021,7 @@ avís
 guerres
 dècades
 dibuix
-
+=
 convidat
 cel
 trama
@@ -27040,7 +27040,7 @@ desordre
 normalment
 va passar
 progenitor
-
+=
 plaer
 torn
 emmagatzematge
@@ -27049,11 +27049,11 @@ ajustat
 en última instància
 a diferència de
 botó
-
+=
 plorant
 depenent de
 excusa
-
+=
 sovint
 gràcia
 tant de bo
@@ -27071,7 +27071,7 @@ greu
 suposar
 víctima
 víctimes
-
+=
 assistir
 va escollir
 profunditat
@@ -27093,14 +27093,14 @@ segurament
 propina
 actualitzat
 comprovat
-
-
+=
+=
 portes
 impulsat
 imperi
 emocionant
 molt
-
+=
 enllaçat
 missatges
 imprimir
@@ -27126,7 +27126,7 @@ deixant
 oficialment
 porció
 cru
-
+=
 representat
 mostra
 seients
@@ -27141,7 +27141,7 @@ breu
 conducta
 dècada
 diferències
-
+=
 expressat
 fantasia
 immediat
@@ -27162,7 +27162,7 @@ detallat
 tarifa
 ferit
 tipus de coses
-
+=
 objectes
 oposat
 organitzat
@@ -27181,7 +27181,7 @@ intents
 campions
 contenir
 ous
-
+=
 bastant
 fundat
 funcions
@@ -27449,11 +27449,11 @@ fonts
 del sud
 marca
 cèntim
-
+=
 finca
 moda
 fons
-
+=
 base
 empleats
 fundació
@@ -27471,7 +27471,7 @@ dòlars
 oriental
 funció
 màrqueting
-
+=
 normes
 concepte
 drogues
@@ -27480,10 +27480,10 @@ revista
 treball
 lideratge
 programari
-
+=
 cèl·lules
-
-
+=
+=
 investigació
 operant
 presentat
@@ -27491,19 +27491,19 @@ violència
 joventut
 fons diners
 magazín
-
+=
 religió
 llocs
 declarat
 professors
-
+=
 badia
-
+=
 xifres
 formularis
 emès
 medicina
-
+=
 portal
 presència
 ciutadans
@@ -27511,22 +27511,22 @@ elèctric
 cases
 introduït
 proporcionant
-
+=
 ensenyament
 finestres
-
+=
 premis
 clima
 comunitats
 governador
-
+=
 conjunt
 plantes
 polítiques
 proposat
 compra
-
-
+=
+=
 cites
 assegurar
 ambiental
@@ -27554,12 +27554,12 @@ format
 funcionaris
 realitzat
 relacions
-
+=
 afers
 apel·lació
 artistes
 dispositiu
-
+=
 subvenció
 crescut
 jurista
@@ -27573,11 +27573,11 @@ abús
 negocis
 eleccions
 instal·lacions
-
-
+=
+=
 carrers
 estudi
-
+=
 finances
 propietats
 impostos
@@ -27589,10 +27589,10 @@ conflicte
 corporatiu
 debat
 distribució
-
+=
 pel·lícules
 senyores
-
+=
 recaptació
 tropes
 camió
@@ -27604,20 +27604,20 @@ finançament
 ministeri
 estadi
 botigues
-
+=
 presó
 suïcidi
-
+=
 va votar
 votació
 parets
-
+=
 assemblea
 conservador
 mercats
 mitjà
 oportunitats
-
+=
 
 educatiu
 instal·lació
@@ -27626,7 +27626,7 @@ pintura
 república
 estadístiques
 territori
-
+=
 afectar
 nomenat
 armat
@@ -27635,7 +27635,7 @@ comunicacions
 preocupacions
 dòlar
 gènere
-
+=
 va dur a terme
 definició
 independència
@@ -27668,7 +27668,7 @@ diputat
 metges
 electrònic
 fàbrica
-
+=
 legislació
 panell
 personalitat
@@ -27677,15 +27677,15 @@ vaixells
 escriptors
 publicitat
 agències
-
+=
 polítics
 mundial
 marí
 motoritzat
 lliures
 reforma
-
-
+=
+=
 extern
 llicència
 presidencial
@@ -27696,18 +27696,18 @@ vapor
 va patir
 teatre
 adoptat
-
+=
 clínic
-
+=
 defensa
 titulat
 anem
 préstecs
 plàstic
-
+=
 envellit
 convenció
-
+=
 empleat
 
 mensual
@@ -29182,7 +29182,7 @@ de mentalitat
 pòdcast
 cartera
 productivitat
-
+=
 en silenci
 substituint
 responsabilitats
@@ -30017,7 +30017,7 @@ sobrevivint
 
 llindar
 pneumàtics
-
+=
 tribus
 maleter
 incertesa
@@ -30672,7 +30672,7 @@ salt
 localitzar
 panys
 gestiona
-
+=
 modelatge
 motiu
 veïnat
@@ -32593,7 +32593,7 @@ emprant
 empra
 escapant
 etnicitat
-
+=
 excel·lir
 exercitant
 en primer lloc
@@ -35308,7 +35308,7 @@ muntures
 
 
 
-
+Si us plau
 
 
 
@@ -35670,7 +35670,7 @@ ploraner
 jugadors ocasionals
 ser primmirat
 esquema
-
+=
 tori
 mitril
 braçal
@@ -35705,7 +35705,7 @@ abraçades
 abraçat
 el bro és
 alqui
-
+=
 transmutació
 sentinella
 orbe
@@ -35718,7 +35718,7 @@ jugadors socials
 MP
 dt
 dj
-
+=
 bajanades
 ferm
 reconnectat
@@ -35749,14 +35749,14 @@ transmutació
 on és
 el temps
 marxa
-
+=
 nuggets
 tempestavent
 PV
 infantil
 dels nens
 Califòrnia
-
+=
 petit
 arma
 demòcrates
@@ -35767,7 +35767,7 @@ túnica
 original
 pares
 parseig
-
+=
 caca
 collarets
 sangs
@@ -35779,6 +35779,128 @@ del rodamón
 =
 subhastador
 forçar
-
+=
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+mitril
+ha passat
+recordar
+inapropiat
+=
+=
+per
+jurista
+buscant
+tret que
+escorxant
+rotació
+revelació
+paquet
+llegat
+punts
+premis
+recuperació
+nois
+puto
+comerç
+deixar-ho
+jaja
+el
+molt
+Sens dubte
+Sens dubte
+estrany
+rebre
+separat
+fins
+seu
+perquè
+perquè
+perquè
+amic
+quin
+què
+saber
+Demà
+Demà
+ningú
+anant
+De veritat
+probablement
+només
+amb
+amb
+Si us plau
+encantador
+encantador
 ]==])

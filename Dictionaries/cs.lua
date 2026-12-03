@@ -3210,7 +3210,7 @@ battlescar nadvláda
 battleworn mlať čepel
 battling skrz čas
 battok přeměň
-
+protože
 být
 být zpět v
 být opatrný
@@ -19613,7 +19613,7 @@ gob jednotka mistr tep
 gob jednotka mistr přivolej
 gob jednotka rekrut
 gob jednotka kouzlo přepiš
-
+=
 goblin vše-v-1-der pásek shocker
 goblin balón jeď
 goblin gril
@@ -24397,7 +24397,7 @@ stronger spolu
 struktura
 Tvrdohlavý
 stuck v traffic
-
+=
 study skupina
 
 studying vše noc
@@ -26412,7 +26412,7 @@ dej mi
 nevím vůbec
 trochu
 tak nějak
-
+protože
 už ne
 každýtělo
 
@@ -26494,7 +26494,7 @@ problémy
 práva
 smysl
 pohled
-
+=
 asi
 zájem
 déle
@@ -26509,7 +26509,7 @@ zdroj
 hodnota
 oficiální
 sazba
-
+=
 obrázek
 skupiny
 na
@@ -26569,13 +26569,13 @@ přídavek
 rozdíl
 plány
 tlak
-
+=
 ženský
 individuální
 přední
 míle
 zvláštní
-
+=
 sekce
 druh
 všude
@@ -26612,7 +26612,7 @@ soudce
 čáry
 materiál
 pojmenovaný
-
+=
 produkt
 běžný
 jednotka
@@ -27337,9 +27337,9 @@ ne
 politický
 vzdělání
 vysoká škola
-
+=
 oddělení
-
+=
 vojenský
 okres
 průmysl
@@ -27377,7 +27377,7 @@ století
 síť
 poskytnuto
 prodej
-
+=
 sdružení
 hlavní město
 výbor
@@ -27432,7 +27432,7 @@ hala
 hmota
 důstojníci
 operace
-
+=
 vyrobený
 přihláška
 rozhovor
@@ -29566,7 +29566,7 @@ prodává
 
 
 lebka
-
+=
 socha
 kapitulace
 
@@ -29756,7 +29756,7 @@ kompaktní
 poradenství
 chlazení
 rohy
-
+=
 
 ukázka
 zjištěný
@@ -30780,7 +30780,7 @@ mušle
 obléhání
 rukáv
 zvukový
-
+=
 projevy
 páteř
 
@@ -35308,7 +35308,7 @@ jezdecká zvířata
 
 
 
-
+prosím
 
 
 
@@ -35671,8 +35671,8 @@ příležitostní hráči
 puntičkářství
 schéma
 elixíry
-
-
+=
+=
 náramek
 očarování
 levelování
@@ -35781,4 +35781,126 @@ dražitel
 páčit
 anální
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+stalo se
+pamatuj
+nevhodný
+=
+murloci
+pro
+právník
+hledá
+pokud ne
+stahování kůží
+rotace
+zjevení
+balík
+odkaz
+body
+ocenění
+zotavení
+kluci
+zkurvený
+obchod
+skončit
+haha
+∅
+hodně
+rozhodně
+rozhodně
+divný
+přijmi
+oddělený
+dokud
+jejich
+protože
+protože
+protože
+přítel
+který
+co
+vědět
+zítra
+zítra
+nikdo
+jde
+opravdu
+pravděpodobně
+jen
+s
+s
+prosím
+zaklínač
+zaklínač
 ]==])

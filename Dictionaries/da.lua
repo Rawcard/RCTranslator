@@ -3210,7 +3210,7 @@ battlescar dominans
 battleworn pryl klinge
 battling gennem tid
 battok forvandl
-
+fordi
 være
 være tilbage i
 være forsigtig
@@ -6479,7 +6479,7 @@ kan ikke stop griner
 kan ikke type hurtig
 kan ikke arbejd
 kan2
-
+=
 annuller 85149
 annuller aktivering
 annuller agatha
@@ -10249,7 +10249,7 @@ cub's cravings fuldførelse
 cube stråle
 cube eksplodér
 cube jord tilstand
-
+=
 cudgel af saronite retfærdighed
 signal anduin interrogation
 signal dragonmaw minions til forsvind
@@ -18495,7 +18495,7 @@ garrosh's autograf
 garrosh's zeppelin på ild
 
 garrote - stilhed
-
+=
 gas blære
 gas bombe
 gas bombe enabler
@@ -19613,7 +19613,7 @@ gob deling mester hjerteslag
 gob deling mester tilkald
 gob deling rekrut
 gob deling trolddom tilsidesæt
-
+=
 goblin alle-i-1-der bælte shocker
 goblin ballon rid
 goblin grill
@@ -19877,7 +19877,7 @@ havde en følelse
 havde en god drøm
 havde en mareridt
 havde ikke
-
+=
 
 
 hagl
@@ -22662,7 +22662,7 @@ panik angreb
 bukser
 papir
 lammelse
-
+=
 Undskyld
 paris
 park
@@ -23310,7 +23310,7 @@ slip
 slip og løb
 slip og løb tilbage
 releasing ånd
-
+=
 Pålidelig
 
 logge ind igen
@@ -23386,7 +23386,7 @@ ansvarlig
 hvile
 genstarte
 
-
+=
 
 resto druide
 resto shaman
@@ -23569,7 +23569,7 @@ sagde
 
 løn
 salg
-
+=
 salt
 salt spiller
 salt skrub
@@ -23933,7 +23933,7 @@ sätt dig
 
 sidder
 sitting ud
-
+=
 Mavebøjninger
 seks
 
@@ -24263,7 +24263,7 @@ stat
 stat prioritet
 stat weights
 statistically bedre
-
+=
 stanna
 bliv tilbage
 bliv rolig
@@ -25351,7 +25351,7 @@ ful
 
 
 
-
+=
 
 ultra indstillinger
 
@@ -25519,7 +25519,7 @@ sælger2
 
 
 
-
+=
 meget
 meget rewarding
 meget snart
@@ -26403,7 +26403,7 @@ hr.
 næ
 jep
 kalder
-
+=
 
 =
 skal
@@ -26412,7 +26412,7 @@ giv mig
 ved ikke
 lidt
 agtigt
-
+fordi
 længere
 hverkropp
 
@@ -26438,7 +26438,7 @@ kvinder
 tilfælde
 inklusive
 mænd
-
+=
 tjeneste
 bruger
 pr.
@@ -26448,7 +26448,7 @@ betyder
 nyheder
 i stand til
 andre
-
+=
 faktum
 enkelt
 ellers
@@ -26494,7 +26494,7 @@ problemer
 rettigheder
 mening
 udsigt
-
+=
 gætter
 interesse
 længere
@@ -26509,7 +26509,7 @@ kilde
 værdi
 officiel
 sats
-
+=
 billede
 grupper
 på
@@ -26548,22 +26548,22 @@ risiko
 bold
 kort
 sager
-
+=
 procent
 nylig
 lige
 besøge
 tilladt
-
+=
 vækst
 inkluderet
 svar
 specifik
-
+=
 begrænset
 påkrævet
 brugte
-
+=
 ser
 tilføjelse
 forskel
@@ -26575,7 +26575,7 @@ individuel
 førende
 mil
 særlig
-
+=
 sektion
 slags
 overalt
@@ -26587,7 +26587,7 @@ numre
 betydelig
 favorit
 niveauer
-
+=
 foto
 postede
 sikkerhed
@@ -26612,7 +26612,7 @@ dommer
 linjer
 materiale
 navngivet
-
+=
 produkt
 almindelig
 enhed
@@ -26628,12 +26628,12 @@ fysisk
 nå
 største
 grunde
-
+=
 undrer mig
 sammenlignet
 indsats
 sluttede
-
+=
 forestille
 indvirkning
 mangel
@@ -26677,9 +26677,9 @@ viser
 bruger
 kommentarer
 betydning
-
+=
 aktivitet
-
+=
 påstår
 tilstand
 varme
@@ -26711,7 +26711,7 @@ sange
 dukkede op
 bliver
 dækket
-
+=
 nævnte
 for det meste
 ejer
@@ -26724,14 +26724,14 @@ separat
 synspunkter
 handler
 handlinger
-
+=
 større
 profil
 vendte tilbage
 sæde
 syntes
 forståelse
-
+=
 autoritet
 bliver
 hukommelse
@@ -26771,7 +26771,7 @@ vært
 bevise
 tusinder
 enheder
-
+=
 kort
 ændrer
 kammerat
@@ -26796,7 +26796,7 @@ skade
 tilbud
 bestilte
 forberedt
-
+=
 konti
 publikum
 tættere
@@ -26807,18 +26807,18 @@ nævne
 ordrer
 sider
 trin
-
+=
 smag
 beslutninger
 gik ind
 helt og aldeles
 jeg vil
 indledende
-
+=
 betyder noget
 par
 stykker
-
+=
 øvre
 så
 villig
@@ -26851,7 +26851,7 @@ brødre
 skabe
 voksede
 opført
-
+=
 oprindeligt
 planlagt
 sæt
@@ -26877,7 +26877,7 @@ indgang
 hoveder
 håber
 lyver
-
+=
 pullede
 rute
 gemt
@@ -26900,7 +26900,7 @@ relativt
 deler
 engageret
 selvtillid
-
+=
 identitet
 fører
 måle
@@ -26941,7 +26941,7 @@ positioner
 resterende
 scorede
 skud
-
+=
 når som helst
 bekymret
 tillade
@@ -26991,7 +26991,7 @@ hænge
 hovedsageligt
 maksimum
 tilbyder
-
+=
 returneringer
 række
 aktier
@@ -27024,7 +27024,7 @@ tegning
 tjeneste
 gæst
 himmel
-
+=
 mulighed
 tilfældig
 repræsentere
@@ -27040,7 +27040,7 @@ rod
 normalt
 skete der
 forælder
-
+=
 fornøjelse
 vagt
 opbevaring
@@ -27124,7 +27124,7 @@ gebyrer
 højde
 lader
 officielt
-
+=
 rå
 regioner
 repræsenteret
@@ -27143,7 +27143,7 @@ adfærd
 forskelle
 eksperter
 udtrykte
-
+=
 øjeblikkelig
 introduktion
 genkende
@@ -27174,8 +27174,8 @@ mistænkt
 sværge
 teknikker
 slips
-
-
+=
+=
 godkendelse
 forsøg
 mestre
@@ -27325,21 +27325,21 @@ lide
 
 stat
 stater
-
+=
 forenet
 domstol
 universitet
-
+=
 udvikling
 tjenester
 medier
 ikke
 politisk
 uddannelse
-
-
+=
+=
 afdeling
-
+=
 militær
 amt
 industri
@@ -27355,7 +27355,7 @@ produktion
 lande
 føderal
 ledelse
-
+=
 
 ejendom
 økonomisk
@@ -27364,32 +27364,32 @@ teknologi
 hjemmeside
 råd
 finansiel
-
+=
 karriere
 udgivet
 systemer
 skoler
 distrikt
-
+=
 produkter
 kultur
 århundrede
 netværk
 leveret
 salg
-
+=
 forening
 hovedstad
 udvalg
 konference
 befolkning
-
-
+=
+=
 behandling
 vestlig
 kampagne
 beskrevet
-
+=
 studier
 byggeri
 indkomst
@@ -27401,12 +27401,12 @@ historier
 årlig
 kontrakt
 familier
-
+=
 kræft
-
+=
 lager
 kommerciel
-
+=
 organisation
 analyse
 kommission
@@ -27421,7 +27421,7 @@ love
 partier
 plante
 aftale
-
+=
 satser
 agentur
 celle
@@ -27432,10 +27432,10 @@ hal
 masse
 officerer
 operationer
-
+=
 produceret
 ansøgning
-
+=
 mord
 nordlig
 forudgående
@@ -27448,8 +27448,8 @@ motor
 kilder
 sydlig
 mærke
-
-
+=
+=
 gods
 mode
 fond
@@ -27467,7 +27467,7 @@ institut
 nationer
 firma
 tv
-
+=
 østlig
 funktion
 markedsføring
@@ -27479,7 +27479,7 @@ boliger
 tidsskrift
 arbejde
 lederskab
-
+=
 køretøj
 celler
 kriminel
@@ -27492,13 +27492,13 @@ ungdom
 midler
 magasin
 modeller
-
+=
 sider
 angivet
 lærere
 net
 bugt
-
+=
 tal
 formularer
 udstedt
@@ -27511,7 +27511,7 @@ elektrisk
 huse
 indført
 leverende
-
+=
 undervisning
 vinduer
 artikler
@@ -27525,9 +27525,9 @@ planter
 politikker
 foreslået
 køb
-
+=
 kunst
-
+=
 sikre
 miljømæssig
 intelligens
@@ -27554,7 +27554,7 @@ dannet
 embedsmænd
 udført
 forhold
-
+=
 anliggender
 appel
 kunstnere
@@ -27568,12 +27568,12 @@ organisationer
 relationer
 kræver
 videnskabelig
-
+=
 misbrug
 forretninger
 valg
 faciliteter
-
+=
 sektor
 gader
 studie
@@ -27588,7 +27588,7 @@ anholdt
 konflikt
 virksomheds
 debat
-
+=
 dokumenter
 film
 damer
@@ -27615,7 +27615,7 @@ alkohol
 forsamling
 konservativ
 markeder
-
+=
 muligheder
 papirer
 
@@ -27633,18 +27633,18 @@ bevæbnet
 omstændigheder
 kommunikationer
 bekymringer
-
+=
 køn
 landlig
 gennemførte
-
+=
 uafhængighed
 institutioner
 akademisk
 akademi
 kemisk
 indeks
-
+=
 programlægning
 repræsentant
 ordning
@@ -27661,7 +27661,7 @@ eksklusiv
 fremstilling
 personale
 premierminister
-
+=
 kulstof
 erklærede
 stedfortræder
@@ -27670,7 +27670,7 @@ elektronisk
 fabrik
 interiør
 lovgivning
-
+=
 personlighed
 detailhandel
 skibe
@@ -27680,12 +27680,12 @@ bureauer
 kabel
 politikere
 verdensomspændende
-
-
+=
+=
 pund
-
+=
 sol
-
+=
 ekstern
 licens
 præsidentiel
@@ -27696,7 +27696,7 @@ damp
 led
 teater
 adopteret
-
+=
 klinisk
 klubber
 forsvar
@@ -27704,7 +27704,7 @@ berettiget
 lad os
 lån
 plastik
-
+=
 lagret
 konvention
 dokument
@@ -28839,7 +28839,7 @@ sjæle
 stjal
 transaktion
 
-
+=
 velhavende
 derudover
 blæser
@@ -30136,7 +30136,7 @@ chikane
 hatte
 indsætte
 spiritus
-
+=
 matchet
 
 musiker
@@ -30202,7 +30202,7 @@ offentliggørelse
 bortskaffelse
 karakteristisk
 dokumenteret
-
+=
 slæbt
 
 
@@ -30780,7 +30780,7 @@ muslingeskaller
 belejring
 ærme
 
-
+=
 
 rygrad
 
@@ -35308,7 +35308,7 @@ ridedyr
 
 
 
-
+venligst
 
 
 
@@ -35671,8 +35671,8 @@ afslappede spillere
 pindehuggeri
 skema
 eliksirer
-
-
+=
+=
 armskinne
 fortryllelser
 levle
@@ -35733,7 +35733,7 @@ karakter
 =
 nok sagt
 Kristus
-
+=
 prut
 vedtage
 latterliggørelse
@@ -35741,14 +35741,14 @@ væv
 kones
 tigger
 fortryllere
-
+=
 jeg skal
 kom nu
 eller bedste bud
 transmutation
 hvor er
 tiden
-
+=
 ubønhørlig
 nuggets
 stormwind
@@ -35766,7 +35766,7 @@ fordi
 tunika
 original
 fædre
-
+=
 republikanere
 lorte
 halskæder
@@ -35779,6 +35779,128 @@ vagabondens
 =
 auktionarius
 dirke
-
+=
 ooh
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+
+skete
+komma ihåg
+upassende
+=
+=
+for
+jurist
+kigger
+medmindre
+flåning
+rotation
+åbenbaring
+pakke
+arv
+point
+priser
+genoprettelse
+drenge
+forbandede
+handla
+holde op
+haha
+∅
+meget
+bestemt
+bestemt
+underlig
+ta emot
+separat
+indtil
+deras
+fordi
+fordi
+fordi
+ven
+vilken
+hvad
+vide
+i morgen
+i morgen
+ingen
+går
+virkelig
+sandsynligvis
+bare
+med
+med
+venligst
+fortryller
+fortryller
 ]==])
