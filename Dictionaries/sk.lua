@@ -45,7 +45,7 @@ RCT_PACK("sk", "Slovak (Slovenčina)", [==[
 7th légia reťaz pištoľ
 80 yd vôdzka
 
-
+∅
 a chlad beží hore tvoj chrbtica
 a zavrieť volanie
 a bežný skala
@@ -656,7 +656,7 @@ agro drones
 agro ochrancovia
 agro ochrancovia aura
 agro ochrancovia script
-
+=
 
 
 
@@ -1127,7 +1127,7 @@ amulet of tečúci život
 amulet of the mesiac
 amulet of truesight
 amulet ritual
-
+∅
 an česť
 an windfur mačka prompt
 an windfur spoločník aura
@@ -1402,7 +1402,7 @@ kdekoľvek
 
 aod špeciálny
 aod špeciálny - vegard
-
+=
 aoe strop
 aoe poškodenie
 aoe liečiť
@@ -2705,7 +2705,7 @@ aysa zrútený loď strážca aura
 aysa strážca aura
 aysa vietor chamber strážca aura
 
-
+=
 azeroth horiaci
 azil vizuál
 azjentus bm povedať 000
@@ -10249,7 +10249,7 @@ cub's cravings dokončenie
 cube lúč
 cube vybuchnúť
 cube zem stav
-
+paroháč
 cudgel of saronite spravodlivosť
 signál anduin interrogation
 signál dragonmaw minions na zmiznúť
@@ -10831,7 +10831,7 @@ darmuk zabiť kredit pulz
 darmuk zabiť kredit na majster
 darmuk's ostražitosť
 
-
+=
 darnassus aspirant's zástavka
 darnassus zástava
 darnassus šampión
@@ -12704,7 +12704,7 @@ dowse večný plameň
 
 driemanie
 dozing aura oneskorenie
-
+=
 dps zoslávateľ kritický poškodenie bonus
 dps skontrolovať
 dps rýchlejšie
@@ -18574,7 +18574,7 @@ pohľad of occu'thar
 pohľad of the banshee
 pohľad of the betrayer
 pohľad of the čierny princ
-
+=
 gdkp bežať
 HDP
 výstroj
@@ -20198,7 +20198,7 @@ zásah2
 hits zavrieť na domov
 hits iný
 
-
+=
 hokej
 
 
@@ -21467,7 +21467,7 @@ logický
 prihlásenie
 
 záznamy
-
+=
 
 
 
@@ -22662,7 +22662,7 @@ panika útok
 nohavice
 papier
 ochrnutie
-
+parasociálny
 prepáčte
 Paríž
 park
@@ -23102,7 +23102,7 @@ kladie
 puts veci v context
 puts veci v perspektíva
 
-
+=
 pvp hranie
 pvp sila
 
@@ -24815,7 +24815,7 @@ that's zlý
 thats a klip
 thats všetko the bosses
 thats idúci v môj compilation
-
+∅
 
 the oblasť je secure
 the ako
@@ -26405,7 +26405,7 @@ jop
 volanie
 ruža
 získaný
-
+=
 idem
 chcem
 daj mi
@@ -26488,7 +26488,7 @@ osobný
 bezpečnosť
 pár
 stať sa
-
+=
 súkromný
 problémy
 práva
@@ -26531,7 +26531,7 @@ cudzí
 rasa
 zdať sa
 jednoducho
-
+=
 začal
 postava
 tie
@@ -26812,7 +26812,7 @@ chuť
 rozhodnutia
 vstúpil
 úplne
-
+budem
 počiatočný
 odkazy
 záleží
@@ -26893,7 +26893,7 @@ záujmy
 vnútorný
 listy
 počúvam
-
+=
 svorka
 nahraný
 relatívne
@@ -26987,7 +26987,7 @@ zábava
 polia
 tovar
 visieť
-
+=
 hlavne
 
 ponúkajúci
@@ -27823,7 +27823,7 @@ elektrina
 epizódy
 poľnohospodári
 pozemky
-
+užitočný
 horor
 
 zamknutý
@@ -29170,7 +29170,7 @@ zločinci
 plodina
 starší ľudia
 
-
+najlepší
 granty
 incidenty
 informovať
@@ -30202,7 +30202,7 @@ zverejnenie
 likvidácia
 osobitý
 zdokumentovaný
-
+dar
 ťahaný
 dron
 
@@ -31348,7 +31348,7 @@ vyzdvihnutie
 portréty
 nalievajúci
 prestížny
-
+výzva
 množstvá
 polomer
 štafeta
@@ -32363,7 +32363,7 @@ pripevniť
 
 
 
-
+najlacnejší
 
 
 
@@ -32862,7 +32862,7 @@ nočné mory
 
 
 
-
+najlepšie
 
 
 
@@ -32980,7 +32980,7 @@ pozor
 
 
 
-
+nakuknúť
 
 
 
@@ -35692,7 +35692,7 @@ nedotknutý
 križiak
 Žalár
 arkanit
-
+=
 murloci
 páčiť zámok
 vy všetci
@@ -35723,7 +35723,7 @@ kecy
 neochvejný
 prihlásil sa znova
 paladinovia
-
+=
 šťava
 rozštiepiť zbroj
 liečitelia
@@ -35752,7 +35752,7 @@ pochod
 neúprosný
 nugetky
 búrkavietor
-
+=
 detská
 detská
 Kalifornia
@@ -35772,11 +35772,11 @@ kakať
 náhrdelníky
 krvi
 s
-
+=
 moby
 páčenie zámkov
 bezdomovcov
-
+=
 dražiteľ
 páčiť
 análny

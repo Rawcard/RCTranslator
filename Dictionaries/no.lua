@@ -656,7 +656,7 @@ agro drones
 agro beskyttere
 agro beskyttere aura
 agro beskyttere script
-
+=
 
 
 
@@ -1402,7 +1402,7 @@ hvor som helst
 
 aod spesiell
 aod spesiell - vegard
-
+=
 aoe grense
 aoe skade
 aoe helbred
@@ -2705,7 +2705,7 @@ aysa krasjet skip vokter aura
 aysa vokter aura
 aysa vind chamber vokter aura
 
-
+=
 azeroth brennende
 azil visuell
 azjentus bm si 000
@@ -10249,7 +10249,7 @@ cub's cravings fullføring
 cube stråle
 cube eksploder
 cube bakke tilstand
-
+=
 cudgel av saronite rettferdighet
 signal anduin interrogation
 signal dragonmaw minions til forsvinn
@@ -10831,7 +10831,7 @@ darmuk drep kreditt puls
 darmuk drep kreditt til mester
 darmuk's årvåkenhet
 
-
+=
 darnassus aspirantens vimpel
 darnassus banner
 darnassus mester
@@ -12193,7 +12193,7 @@ Kobler fra
 frakoblet
 disconnected igjen
 disconnected fra server
-
+=
 discordant bølge visuell
 rabatt
 Oppdage
@@ -12704,7 +12704,7 @@ dowse evig flamme
 
 døsing
 dozing aura forsinkelse
-
+=
 dps trollmann crit skade bonus
 dps sjekk
 dps raskere
@@ -18574,7 +18574,7 @@ blikk av occu'thar
 blikk av banshee
 blikk av betrayer
 blikk av svart prins
-
+=
 gdkp løp
 
 utstyr
@@ -19613,7 +19613,7 @@ gob tropp mester hjerteslag
 gob tropp mester tilkall
 gob tropp rekrutt
 gob tropp trolldom overstyr
-
+=
 goblin alle-i-1-der belte shocker
 goblin ballong ri
 goblin grill
@@ -20198,7 +20198,7 @@ treff2
 hits lukk til hjem
 hits ulik
 
-
+=
 hockey
 
 
@@ -22662,7 +22662,7 @@ panikk angrep
 bukser
 papir
 lammelse
-
+parasosial
 Unnskyld
 paris
 park
@@ -23102,7 +23102,7 @@ legger
 puts ting i context
 puts ting i perspektiv
 
-
+=
 pvp spilling
 pvp kraft
 
@@ -23569,7 +23569,7 @@ sa
 
 lønn
 salg
-
+=
 salt
 salt spiller
 salt skrubb
@@ -24815,7 +24815,7 @@ det er feil
 thats en clip
 thats alle bosses
 thats går i min compilation
-
+∅
 en
 område er secure
 som
@@ -25322,7 +25322,7 @@ to ganger
 Dobbelt så raskt
 tvilling consorts
 tvilling peaks
-
+=
 tvillingkonge
 twist og snu
 
@@ -26150,7 +26150,7 @@ ville du lik
 ville du sinn
 ville ikke ha
 sår
-
+=
 wow symbol
 bra spilt
 Pakke inn en gave
@@ -26405,7 +26405,7 @@ jepp
 kaller
 
 
-
+=
 skal
 vil
 gi meg
@@ -26441,7 +26441,7 @@ menn
 jobb
 tjeneste
 bruker
-
+=
 kurs
 minst
 betyr
@@ -26482,7 +26482,7 @@ dato
 side
 inkludere
 foreldre
-
+=
 skjedde
 personlig
 sikkerhet
@@ -26531,7 +26531,7 @@ utenlandsk
 rase
 virke
 rett og slett
-
+=
 begynte
 figur
 de
@@ -26812,7 +26812,7 @@ smak
 beslutninger
 gikk inn
 helt og holdent
-
+jeg skal
 innledende
 lenker
 betyr noe
@@ -26976,7 +26976,7 @@ perfekt
 anbefale
 henvist
 søke
-
+=
 ute av stand
 opprørt
 vinge
@@ -26987,7 +26987,7 @@ underholdning
 felt
 varer
 henge
-
+=
 hovedsakelig
 maksimum
 tilbyr
@@ -27032,7 +27032,7 @@ anmeldelser
 scener
 søkende
 setning
-
+=
 trent
 haug
 favoritt
@@ -27428,7 +27428,7 @@ celle
 kyst
 narkotika
 leder
-
+=
 masse
 offiserer
 operasjoner
@@ -27704,7 +27704,7 @@ berettiget
 la oss
 lån
 plast
-
+=
 i alderen
 konvensjon
 dokument
@@ -28020,7 +28020,7 @@ formet
 spinn
 stiler
 fag
-
+suger
 egnet
 gyldig
 landbruk
@@ -28771,7 +28771,7 @@ rørende
 transaksjoner
 vri
 arbeidsledighet
-
+enhet
 seere
 vinder
 våknet
@@ -28839,7 +28839,7 @@ sjeler
 stjal
 transaksjon
 forvandling
-
+=
 velstående
 i tillegg
 blåser
@@ -30202,7 +30202,7 @@ offentliggjøring
 avhending
 særegen
 dokumentert
-
+donasjon
 slept
 
 
@@ -30357,7 +30357,7 @@ doktrine
 spillejobb
 
 
-
+=
 
 intakt
 inntak
@@ -32169,7 +32169,7 @@ oppfylt
 fundamentalt
 grabbende
 innvoller
-
+hår
 overrekkende
 ektemenn
 ideologisk
@@ -33904,7 +33904,7 @@ eliten
 
 
 
-
+=
 
 
 
@@ -35624,7 +35624,7 @@ nivå
 invitasjon
 yrker
 yrke
-
+=
 likevel
 selvfølgelig
 gratulerer
@@ -35654,7 +35654,7 @@ nedkjøling
 stjålet loot
 underby
 dyr
-
+=
 
 gruppedannelse
 byttet lag
@@ -35678,7 +35678,7 @@ fortryllelser
 levle
 levle
 magikere
-
+=
 utholdenhet
 smidighet
 styrke
@@ -35692,8 +35692,8 @@ uberørt
 korsfarer
 Fengselet
 arkanitt
-
-
+=
+=
 dirke lås
 dere alle
 sikkert
@@ -35715,7 +35715,7 @@ soloer
 spammet
 heksemestere
 sosiale spillere
-
+=
 tirs
 tors
 helvetes
@@ -35730,10 +35730,10 @@ helere
 fjerne magi
 la meg
 karakter
-
+=
 nok sagt
 Kristus
-
+=
 fis
 vedta
 latterliggjøring
@@ -35752,10 +35752,10 @@ marsj
 ubønnhørlig
 nuggets
 stormwind
-
+=
 barne-
 barns
-
+=
 californiere
 lille
 våpen
@@ -35766,19 +35766,19 @@ fordi
 tunika
 original
 fedre
-
+=
 republikanere
 bæsje
 halskjeder
 blod
 sek
-
-
+=
+=
 dirke opp
 landstrykerens
-
+=
 auksjonarius
 dirke
-
+=
 ooh
 ]==])

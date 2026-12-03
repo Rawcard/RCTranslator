@@ -102,7 +102,8 @@ end
             print("FAIL %s: load error %s" % (code, str(e)[:300]))
             continue
         vals = body(os.path.join(D, code + ".lua"))
-        sample = [i for i, v in enumerate(vals) if v and " " not in keys[i] and " " not in v]
+        # "∅" (no such word in this language) and "=" (same as English) are markers, not words
+        sample = [i for i, v in enumerate(vals) if v and v not in ("\u2205", "=") and " " not in keys[i] and " " not in v]
         sample = rng.sample(sample, min(300, len(sample)))
         back = 0
         for i in sample:
@@ -150,6 +151,19 @@ end
         print("%s %-4s %r -> %r" % ("ok  " if ok else "FAIL", code, text, out))
         if not ok:
             lua_fail += 1
+    # markers: "∅" drops the word (no article in Czech) without leaving a gap,
+    # and it never makes an English word look Czech
+    try:
+        out = T.Translate(T, "the sword, the end", "en", "cs")
+        out = out[0] if isinstance(out, tuple) else out
+    except Exception as e:  # noqa: BLE001
+        out = "ERROR " + str(e)[:200]
+    ok = isinstance(out, str) and "the" not in out.lower().split() and "  " not in out and not out.startswith(" ") and out.count(",") == 1
+    rev = T.Languages["cs"].reverse
+    ok = ok and rev["\u2205"] is None and rev[""] is None
+    print("%s cs  'the sword, the end' -> %r (no article, no gap)" % ("ok  " if ok else "FAIL", out))
+    if not ok:
+        lua_fail += 1
     bad = len(errors) + lua_fail
     print("ALL PASS" if not bad else "%d FAILED" % bad)
     sys.exit(1 if bad else 0)

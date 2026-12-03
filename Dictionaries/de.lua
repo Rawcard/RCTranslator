@@ -45,7 +45,7 @@ Zweihandschwertspezialisierung
 Maschinenkanone der 7. Legion
 80 Meter Entfesselung
 
-a
+ein
 Ein kalter Schauer
 Heikle Angelegenheit
 Ein gewöhnlicher Stein
@@ -656,7 +656,7 @@ Drohnen der Agro
 Aggro Beschützer
 Aggro Beschützer Aura
 Aggro Beschützer Skript
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ Amulett des fließenden Lebens
 Amulett des Mondes
 Amulett des klaren Blicks
 Amulettritual
-
+ein
 eine Ehre
 an windfur Katze prompt
 an windfur Begleiter aura
@@ -1402,7 +1402,7 @@ sowieso
 
 aod speziell
 aod besonders - vegard
-
+=
 aoe Grenze
 Flächenschaden
 Flächenheilung
@@ -10249,7 +10249,7 @@ cub's cravings Abschluss
 Würfelstrahl
 Würfelexplosion
 Würfelzustand
-
+=
 Saronitknüppel der Gerechtigkeit
 Signal Anduin Verhör
 cue Drachenmal minions zu verschwinden
@@ -10831,7 +10831,7 @@ darmuk töten Gutschrift pulse
 darmuk töten Gutschrift zu Meister
 Darmuks Wachsamkeit
 Darnassischer Nachtsäbler
-
+=
 Standarte des Streiters von Darnassus
 Banner von Darnassus
 Champion von Darnassus
@@ -12193,7 +12193,7 @@ Verbindungsabbruch
 getrennt
 schon wieder disconnected
 disconnected von server
-
+=
 Disharmonische Woge - Bild
 Rabatt
 Entdecken
@@ -18574,7 +18574,7 @@ Blick von Occu'thar
 Blick der Banshee
 Starren des Verräters
 Blick des Schwarzen Prinzen
-
+=
 gdkp laufen
 
 Ausrüstung
@@ -19613,7 +19613,7 @@ Gob Trupp Meister Herzschlag
 Gob Trupp Meister beschwören
 Gob Trupp rekrutieren
 Gob Trupp Zauber überschreiben
-
+=
 goblin Alle-in-1-der belt shocker
 Goblin Ballon reiten
 Goblinbarbecue
@@ -20198,7 +20198,7 @@ schlagen2
 trifft schließen zu Zuhause
 trifft anders
 
-
+=
 hockey
 nutte
 
@@ -20789,7 +20789,7 @@ improving mein Fertigkeiten
 Improvisieren
 improvisieren a Plan
 Improvisieren adapt vorbeikommen
-
+=
 Gleich
 in a anders Liga
 in a Dungeon
@@ -22393,7 +22393,7 @@ offline für a während
 oft
 oft2
 og Spieler
-
+=
 Ach komm schon
 Ach du meine Güte
 oh Mann
@@ -22662,7 +22662,7 @@ Panik Angriff
 Hose
 Papier
 
-
+parasozial
 Wie bitte
 
 park
@@ -23016,7 +23016,7 @@ Pro Spieler
 
 wahrscheinlich
 wahrscheinlich2
-
+=
 auslösung
 proceed mit caution
 Prozess
@@ -23442,7 +23442,7 @@ rechts Runde
 richtig2
 
 Ring
-
+=
 rip aus
 rip der bandaid off
 
@@ -25322,7 +25322,7 @@ zweimal
 Doppelt so schnell
 
 Zwilling Gipfel
-
+=
 
 Drehung und Runde
 
@@ -26150,7 +26150,7 @@ würde du wie
 würde du Geist
 würde nicht
 Wunde
-
+=
 WoW-Marke
 gp
 Ein Geschenk einpacken
@@ -26405,7 +26405,7 @@ jep
 ruf
 
 
-
+=
 werde
 will
 gib mir
@@ -26438,7 +26438,7 @@ Frauen
 Fall
 einschließlich
 Männer
-
+=
 Dienst
 benutze
 pro
@@ -26488,7 +26488,7 @@ persönlich
 Sicherheit
 Paar
 passieren
-
+=
 privat
 Probleme
 Rechte
@@ -26531,7 +26531,7 @@ fremd
 Volk
 scheinen
 einfach
-
+=
 begann
 Figur
 die
@@ -26592,7 +26592,7 @@ Foto
 gepostet
 Sicherheit
 klingt
-
+=
 angekündigt
 fragt
 Sammlung
@@ -26812,7 +26812,7 @@ Geschmack
 Entscheidungen
 betreten
 völlig
-
+ich werde
 anfänglich
 
 zählt
@@ -26976,7 +26976,7 @@ perfekt
 empfehlen
 verwiesen
 suchen
-
+=
 unfähig
 verärgert
 Flügel
@@ -27886,7 +27886,7 @@ Oberst
 Komfort
 
 Riss
-
+=
 Forderungen
 Ingenieure
 Lebensmittel
@@ -28366,7 +28366,7 @@ Stiel
 Kehle
 berührt
 Besuche
-
+Krieger
 Buchhaltung
 Außerirdischer
 Bestie
@@ -28771,7 +28771,7 @@ berührend
 Transaktionen
 Wendung
 Arbeitslosigkeit
-
+Einheit
 Zuschauer
 Winde
 aufgewacht
@@ -28839,7 +28839,7 @@ Seelen
 
 Transaktion
 
-
+=
 wohlhabend
 
 blasend
@@ -29836,7 +29836,7 @@ diagnostiziert
 Abmessungen
 eintauchen
 verstörend
-
+=
 Kleider
 Wirksamkeit
 eliminiert
@@ -30136,7 +30136,7 @@ Belästigung
 Hüte
 einfügen
 Schnaps
-
+=
 abgeglichen
 vermasselt
 
@@ -30780,7 +30780,7 @@ Muscheln
 Belagerung
 Ärmel
 Schall
-
+=
 
 Wirbelsäule
 Lenkung
@@ -30909,8 +30909,8 @@ Notwendigkeit
 Spitzname
 Beobachter
 vor der Küste
-
-
+=
+=
 geparkt
 
 Pionier
@@ -33904,7 +33904,7 @@ Elite
 
 
 
-
+=
 
 
 
@@ -35692,8 +35692,8 @@ makellos
 Kreuzfahrer
 Verlies
 Arkanit
-
-
+=
+=
 Schlossknacken
 ihr alle
 wahrscheinlich
@@ -35733,7 +35733,7 @@ Charakter
 Vergelter
 genug gesagt
 Christus
-
+=
 Furz
 erlassen
 Spott
@@ -35772,13 +35772,13 @@ kacken
 Halsketten
 Blute
 Sek
-
-
+=
+=
 Schlösser knacken
 des Penners
-
+=
 Auktionator
 knacken
-
+=
 ooh
 ]==])

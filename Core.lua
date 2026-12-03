@@ -489,9 +489,20 @@ function T:EnsureLanguageLoaded(code)
         if value ~= "" then
             local key = keys[i]
             if key then
-                fwd[key] = value
-                local l = T.Lower(value)
-                if not rev[l] then rev[l] = key end
+                -- two markers, with no reverse entry (so they never make English
+                -- text look like this language):
+                --   "∅"  the language has no such word (articles in Czech,
+                --        Polish, Russian...): it is dropped from the translation
+                --   "="  the word is the same as in English (murloc, PvP, info)
+                if value == "\226\136\133" then
+                    fwd[key] = ""
+                elseif value == "=" then
+                    fwd[key] = key
+                else
+                    fwd[key] = value
+                    local l = T.Lower(value)
+                    if not rev[l] then rev[l] = key end
+                end
             end
         end
     end
@@ -769,6 +780,12 @@ function T:Translate(text, fromLang, toLang)
         return nil
     end
 
+    -- a word the language doesn't have ("the" in Czech) leaves no gap: its
+    -- spaces go, any punctuation after it stays
+    local function dropTrailing(trailing)
+        return ((trailing or ""):gsub("^ +", ""))
+    end
+
     -- Phrase-aware pass: try longest match (up to 6 words) before falling back to 1 word
     local i = 1
     while i <= #tokens do
@@ -803,6 +820,9 @@ function T:Translate(text, fromLang, toLang)
                     result = T:MatchCase(tok.word, result)
                     -- Trailing punctuation comes from the last token in the phrase
                     local lastTrailing = tokens[i + phraseLen - 1].trailing
+                    if result == "" then
+                        lastTrailing = dropTrailing(lastTrailing)
+                    end
                     table.insert(translated, result .. lastTrailing)
                     wordsTranslated = wordsTranslated + phraseLen
                     i = i + phraseLen
@@ -816,7 +836,11 @@ function T:Translate(text, fromLang, toLang)
                 if result then
                     result = T:MatchCase(tok.word, result)
                     wordsTranslated = wordsTranslated + 1
-                    table.insert(translated, result .. tok.trailing)
+                    if result == "" then
+                        table.insert(translated, dropTrailing(tok.trailing))
+                    else
+                        table.insert(translated, result .. tok.trailing)
+                    end
                 else
                     table.insert(translated, tok.word .. tok.trailing)
                 end

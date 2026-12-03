@@ -656,7 +656,7 @@ Zánganos campestres
 Protectores campestres
 Aura de protectores campestres
 Script de protectores campestres
-
+=
 Ah-ah
 
 
@@ -1402,7 +1402,7 @@ ovunque
 ADM
 Área de efecto especial
 ADM speciale - vegard
-
+=
 aoe limite
 danno ad area
 cura ad area
@@ -10831,7 +10831,7 @@ darmuk uccidere credito pulse
 darmuk uccidere credito a Maestro
 Vigilancia de Darmuk
 Sable de la noche darnassiano
-
+=
 Grímpola de Aspirante de Darnassus
 Estandarte de Darnassus
 Darnassus campione
@@ -12193,7 +12193,7 @@ Disconnessione
 disconnesso
 disconnesso di nuovo
 disconnected da servidor
-
+=
 Discordant ondata Visual
 
 Scoprire
@@ -18567,14 +18567,14 @@ Guanteletes de devoción desatada
 donné
 gavis grigioscudo credito
 Romperrunas de Gavrock
-
+=
 Forma acuática de Gazban
 Mirada
 Mirada de Occu'thar
 Mirada del alma en pena
 Mirada del traidor
 Mirada del Príncipe Negro
-
+=
 gdkp correre
 
 equipaggiamento
@@ -19613,7 +19613,7 @@ gob squadra Maestro heartbeat
 gob squadra maestro evoca
 gob squadra recluta
 gob squadra incantesimo override
-
+=
 goblin tout-in-1-der cintura shocker
 goblin palloncino cavalca
 Barbecue dei Goblin
@@ -20198,7 +20198,7 @@ colpire2
 colpisce chiudi a casa
 colpisce diverso
 
-
+=
 hockey
 zoccola
 
@@ -20789,7 +20789,7 @@ improving mio Competenze
 Improvvisare
 improvvisa a piano
 Improvvisare adapt au-dessusvenire
-
+=
 Tra poco
 in a diverso lega
 in un Spedizione
@@ -22393,7 +22393,7 @@ offline per a mentre
 spesso
 spesso2
 og giocatore
-
+=
 Ma dai
 Oddio
 oh uomo
@@ -22662,7 +22662,7 @@ panico attacco
 Pantaloni
 carta
 paralisi
-
+parasociale
 Prego
 Parigi
 parco
@@ -24815,7 +24815,7 @@ that's meraviglioso
 è a clip
 è tutto il boss
 è andando in mio raccolta
-el
+il
 il a
 el area è secure
 il come
@@ -25322,7 +25322,7 @@ due volte
 Il doppio più veloce
 
 
-
+=
 
 torsione e turno
 
@@ -26050,7 +26050,7 @@ vincente
 gana
 inverno
 Conquista Invernale
-
+=
 disfatta
 wipe esso
 límpialo
@@ -26150,7 +26150,7 @@ vorrei tu come
 vorrei tu mente
 non vorrebbe
 
-
+=
 Gettone WoW
 ben giocato
 Incartare un regalo
@@ -26378,7 +26378,7 @@ meditazione zen
 sfera zen
 Zerg
 Zerg lui
-
+=
 zero fucks donné
 Zero percento
 
@@ -26405,7 +26405,7 @@ sì sì
 chiamata
 rosa
 
-
+=
 sto per
 voglio
 dammi
@@ -26441,7 +26441,7 @@ uomini
 lavoro
 servizio
 usando
-
+=
 corso
 meno
 significa
@@ -26488,7 +26488,7 @@ personale
 sicurezza
 coppia
 succedere
-
+=
 privato
 problemi
 diritti
@@ -26531,7 +26531,7 @@ straniero
 razza
 sembrare
 semplicemente
-
+=
 iniziato
 figura
 quelli
@@ -26812,7 +26812,7 @@ gusto
 decisioni
 entrato
 interamente
-
+farò
 iniziale
 link
 conta
@@ -26893,7 +26893,7 @@ interessi
 interno
 lettere
 ascoltando
-
+=
 branco
 registrato
 relativamente
@@ -27704,7 +27704,7 @@ intitolato
 andiamo
 prestiti
 plastica
-
+=
 invecchiato
 convenzione
 documento
@@ -27823,7 +27823,7 @@ elettricità
 episodi
 agricoltori
 terreni
-
+utile
 orrore
 etichetta
 
@@ -28020,7 +28020,7 @@ sagomato
 
 stili
 materie
-
+fa schifo
 adatto
 valido
 agricoltura
@@ -28771,7 +28771,7 @@ toccante
 transazioni
 colpo di scena
 disoccupazione
-
+unità
 spettatori
 
 svegliato
@@ -29170,7 +29170,7 @@ criminali
 
 anziani
 
-
+migliore
 sovvenzioni
 
 informare
@@ -29756,7 +29756,7 @@ completando
 consulenza
 raffreddamento
 angoli
-
+=
 
 dimostrazione
 rilevato
@@ -29836,7 +29836,7 @@ diagnosticato
 dimensioni
 immergere
 inquietante
-
+=
 vestiti
 efficacia
 
@@ -30178,7 +30178,7 @@ vitamina
 
 frusta
 lupi
-
+polso
 maltrattato
 acuto
 ammiraglio
@@ -31348,7 +31348,7 @@ toppe
 ritratti
 versando
 prestigioso
-
+richiesta
 
 
 staffetta
@@ -31638,7 +31638,7 @@ utilizzato
 
 vittorie
 
-
+=
 accidentale
 contabilizzato
 
@@ -32363,7 +32363,7 @@ bollente
 prendendo in prestito
 barbone
 macellaio
-
+più economico
 comunisti
 confronta
 concepimento
@@ -32862,7 +32862,7 @@ colesterolo
 
 
 
-
+preferibilmente
 
 
 
@@ -32980,7 +32980,7 @@ attenzione
 
 
 
-
+sbirciare
 
 
 
@@ -35691,8 +35691,8 @@ elitarismo
 immacolato
 crociato
 Segrete
-
-
+=
+=
 murloc vari
 scasso
 voi tutti
@@ -35715,7 +35715,7 @@ in solo
 spammato
 stregoni
 giocatori sociali
-
+=
 mar
 gio
 infernale
@@ -35755,7 +35755,7 @@ tempestavento
 PV
 per bambini
 per bambini
-
+=
 californiani
 piccolo
 arma
@@ -35766,17 +35766,17 @@ perché
 tunica
 originale
 papà
-
+=
 repubblicani
 cacca
 collane
 sangui
 
-
+=
 mob
 scassinare
 del barbone
-
+=
 banditore
 scassinare
 anale

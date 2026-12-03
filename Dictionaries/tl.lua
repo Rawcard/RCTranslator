@@ -461,7 +461,7 @@ idagdag sa participating percentage
 addicted sa ito laro
 karagdagan
 addle humanoid
-
+=
 addon salita
 mga addon
 
@@ -509,7 +509,7 @@ advanced target manika pasibo
 advanced target manika lumitaw epekto
 bentahe
 mga kalamangan
-
+pakikipagsapalaran
 adventurer's pagdating
 adventurer's dagsa
 mapangahas
@@ -656,7 +656,7 @@ agro drones
 agro tagapagtanggol
 agro tagapagtanggol aura
 agro tagapagtanggol script
-
+=
 Aha
 
 
@@ -1307,7 +1307,7 @@ ihayag lagim lumitaw
 ihayag zul'farrak zombie
 announcer kontrol aura
 inis
-
+inis
 nakakainis
 nakakainis buzz
 nakakainis imp
@@ -1402,7 +1402,7 @@ kahit saan
 
 aod espesyal
 aod espesyal - vegard
-
+=
 aoe limitasyon
 aoe pinsala
 aoe pagalingin
@@ -2705,7 +2705,7 @@ aysa bumagsak barko tagapag-alaga aura
 aysa tagapag-alaga aura
 aysa hangin chamber tagapag-alaga aura
 
-
+=
 azeroth nasusunog
 azil biswal
 azjentus bm sabihin 000
@@ -3494,7 +3494,7 @@ pagkakaloob ng moltenfist
 pagkakaloob ng shadowforge
 pagkakaloob ng thaurissan
 pusta
-
+=
 beta lalaki
 bethekk's basbas
 bethod's espada hamon
@@ -8156,7 +8156,7 @@ titi
 
 supot
 nakabalot sa cocoon
-
+=
 kape
 Coffee break
 kaban pagpapagana biswal
@@ -10249,7 +10249,7 @@ cub's cravings pagkumpleto
 cube sinag
 cube sumabog
 cube lupa kalagayan
-
+=
 cudgel ng saronite katarungan
 hudyat anduin interrogation
 hudyat dragonmaw minions sa mawala
@@ -10831,7 +10831,7 @@ darmuk patayin kredito pintig
 darmuk patayin kredito sa amo
 
 
-
+=
 darnassus ng aspirante bandila
 darnassus bandila
 darnassus kampeon
@@ -12154,7 +12154,7 @@ Kahinaan
 hindi sang-ayon
 disallow demonyo bilog tawagin
 maglaho na
-
+bigo
 nakakadismaya
 agawan ng armas
 agawan ng armas bomba bot
@@ -12193,7 +12193,7 @@ Disconnect
 nadiskonekta
 disconnected muli
 disconnected mula server
-
+=
 discordant pagsulpot biswal
 diskwento
 Tuklasin
@@ -12704,7 +12704,7 @@ dowse walang hanggan liyab
 
 
 dozing aura pagkaantala
-
+=
 dps mangkukulam crit pinsala bonus
 dps suriin
 
@@ -13849,7 +13849,7 @@ elendilad tawagin script
 elevator tulak
 
 elf
-
+=
 elite quivering dumi
 eliksir
 eliksir panginoon
@@ -14936,7 +14936,7 @@ eric's bulsa inumin
 
 eroding ulan
 
-
+=
 error - hindi habang mounted
 
 erunak pangitain aura 01
@@ -15233,7 +15233,7 @@ patayin saklaw
 patayin sedai
 patayin ang plan
 
-
+pagpapatupad
 
 
 
@@ -18458,7 +18458,7 @@ gamon kadena 2
 
 
 gan'jo's muling pagkabuhay
-
+=
 
 gank pangkat
 Na-gank
@@ -18574,7 +18574,7 @@ tingin ng occu'thar
 tingin ng ang banshee
 tingin ng ang betrayer
 tingin ng ang itim prinsipe
-
+=
 gdkp takbo
 
 kagamitan
@@ -19613,7 +19613,7 @@ gob pangkat amo tibok ng puso
 gob pangkat amo tawagin
 gob pangkat reklutahin
 gob pangkat orasyon palitan
-
+=
 goblin lahat-sa-1-der sinturon shocker
 goblin lobo sakay
 
@@ -19857,7 +19857,7 @@ guild website
 guild2
 
 Kaguild
-
+mga guild
 Pagkakonsensya
 nagkasala
 baril
@@ -20198,7 +20198,7 @@ tama2
 hits isara sa tahanan
 hits iba
 
-
+=
 
 
 
@@ -21119,7 +21119,7 @@ susi
 susi antas
 susi puntos
 
-
+=
 
 sipain
 sipain pampasabog
@@ -21870,7 +21870,7 @@ lakas ay ours
 Lunes
 pera
 pera2
-
+=
 monghe
 monghe klase
 
@@ -22393,7 +22393,7 @@ offline para isang habang
 madalas
 
 og manlalaro
-
+=
 Ay naku naman
 Naku
 oh lalaki
@@ -23102,7 +23102,7 @@ naglalagay
 puts bagay sa context
 puts bagay sa pananaw
 
-
+=
 pvp paglalaro
 pvp kapangyarihan
 
@@ -23377,7 +23377,7 @@ resolusyon
 paninindigan ang conflict
 muling magsilang
 
-
+=
 
 paggalang
 tumugon
@@ -25322,7 +25322,7 @@ dalawang beses
 Dobleng bilis
 
 
-
+=
 
 twist at lumingon
 
@@ -25351,7 +25351,7 @@ pangit
 
 
 
-
+=
 
 
 
@@ -26150,7 +26150,7 @@ gusto ikaw gusto
 gusto ikaw isip
 hindi gagawin
 sugat
-
+=
 wow token
 magandang laro
 Balutin ang regalo
@@ -26405,7 +26405,7 @@ yup
 tawag
 rosas
 
-
+=
 gagawin
 gusto
 bigay mo
@@ -26461,7 +26461,7 @@ kung
 higit pa
 pangunahin
 sining
-
+magagamit
 dating
 mga bata
 listahan
@@ -26488,7 +26488,7 @@ nangyari
 seguridad
 mag-asawa
 mangyari
-
+=
 pribado
 mga problema
 karapatan
@@ -26531,7 +26531,7 @@ banyaga
 lahi
 tila
 simple lang
-
+=
 nagsimula
 pigura
 mga iyon
@@ -26628,7 +26628,7 @@ pisikal
 maabot
 pinakamalaki
 mga dahilan
-
+katapusan ng linggo
 nagtataka
 kumpara
 pagsisikap
@@ -26812,7 +26812,7 @@ lasa
 mga desisyon
 pumasok
 ganap
-
+gagawin ko
 panimula
 mga link
 mahalaga
@@ -26893,7 +26893,7 @@ mga interes
 panloob
 mga sulat
 nakikinig
-
+=
 kawan
 naitala
 medyo
@@ -26976,7 +26976,7 @@ perpekto
 irekomenda
 tinukoy
 hanapin
-
+=
 hindi kaya
 nainis
 pakpak
@@ -27090,7 +27090,7 @@ mga kalsada
 medyo naman
 nananatili
 tiyak
-
+=
 na-update
 nasuri
 palagian
@@ -27751,7 +27751,7 @@ pagiging miyembro
 probinsya
 binili
 pagtatasa
-
+=
 mga korte
 
 balakang
@@ -28020,7 +28020,7 @@ hinubog
 
 mga istilo
 mga asignatura
-
+pangit
 angkop
 balido
 agrikultura
@@ -28236,7 +28236,7 @@ uniporme
 
 mga ad
 
-
+=
 mga buto
 mga tatak
 mga siglo
@@ -29170,7 +29170,7 @@ mga kriminal
 pananim
 matatanda
 
-
+pinakamahusay
 mga gawad
 mga insidente
 ipaalam
@@ -29364,7 +29364,7 @@ alahas
 pamamahayag
 
 
-
+nakatuon
 mga piloto
 mga dasal
 hinulaan
@@ -30357,7 +30357,7 @@ sa pananalapi
 raket
 
 
-
+haydrodyen
 nagpapahiwatig na
 
 
@@ -30672,7 +30672,7 @@ lundag
 
 mga kandado
 
-
+masa
 pagmomodelo
 motibo
 
@@ -30780,7 +30780,7 @@ mga kabibe
 pagkubkob
 manggas
 sonik
-
+=
 mga talumpati
 gulugod
 pagmamaneho
@@ -30885,7 +30885,7 @@ eksotiko
 
 pambabae
 
-
+fuwente
 henosidyo
 sulyap
 
@@ -30910,7 +30910,7 @@ palayaw
 tagamasid
 malayo sa pampang
 opsyonal
-
+=
 nakaparada
 i-paste
 tagapanguna
@@ -31348,7 +31348,7 @@ mga tagpi
 mga portrait
 nagbubuhos
 prestihiyoso
-
+=
 mga dami
 
 
@@ -31467,7 +31467,7 @@ mga kawad
 mga analista
 atmosperiko
 pagpalo
-
+braket
 may tatak
 pampuso
 mga Katoliko
@@ -31638,7 +31638,7 @@ paslit
 
 mga tagumpay
 
-
+=
 di-sinasadya
 
 lulong
@@ -32862,7 +32862,7 @@ mga bukana
 tagalakad
 
 nagpo-pose
-
+mas mabuti
 naka-program
 mga projection
 propesiya
@@ -32980,7 +32980,7 @@ nagkasala
 orakulo
 pagsasapawan
 mga parokyano
-
+sumilip
 
 palayok na gawa
 
@@ -33904,7 +33904,7 @@ naaayon sa batas
 mga gumagawa ng batas
 inupahan na
 maluwag na
-
+=
 
 
 maskot
@@ -34824,7 +34824,7 @@ kasama
 
 
 
-
+=
 
 
 
@@ -35678,7 +35678,7 @@ mga enchant
 pag-level
 pag-level
 mga salamangkero
-
+=
 tibay
 liksi
 lakas
@@ -35686,20 +35686,20 @@ kapangyarihan ng spell
 banal na paladin
 mensahe
 espuwela
-
+=
 elitismo
 malinis
 krusada
 Kulungan
-
-
+=
+=
 mga murloc
 magbukas ng kandado
 kayong lahat
 siguro
 kinakailangan muna
 kailangan
-
+=
 yakap
 mga yakap
 niyakap
@@ -35715,7 +35715,7 @@ pag-solo
 nag-spam
 mga warlock
 mga sosyal na manlalaro
-
+=
 Mar
 Huw
 impyerno
@@ -35725,7 +35725,7 @@ nag-relog
 mga paladin
 roleplay
 lakas
-
+=
 mga manggagamot
 pag-alis ng sumpa
 hayaan mo ako
@@ -35752,10 +35752,10 @@ martsa
 hindi mapigilan
 nuggets
 stormwind
-
+=
 pambata
 ng mga bata
-
+=
 mga taga-California
 maliit
 armas
@@ -35766,19 +35766,19 @@ kasi
 tunika
 orihinal
 mga tatay
-
+=
 mga Republikano
 tae
 mga kuwintas
 dugo
 seg
-
+=
 mga mob
 pagbukas ng kandado
 ng palaboy
-
+=
 subastador
 pagbukas
-
-
+=
+=
 ]==])

@@ -656,7 +656,7 @@ Zánganos campestres
 Protectores campestres
 Aura de protectores campestres
 Script de protectores campestres
-
+=
 Ajá
 
 
@@ -1402,7 +1402,7 @@ donde sea
 ADM
 Área de efecto especial
 ADM especial - vegard
-
+=
 aoe límite
 daño en área
 curación en área
@@ -10831,7 +10831,7 @@ darmuk matar crédito pulse
 darmuk matar crédito a maestro
 Vigilancia de Darmuk
 Sable de la noche darnassiano
-
+=
 Grímpola de Aspirante de Darnassus
 Estandarte de Darnassus
 Campeón de Darnassus
@@ -12193,7 +12193,7 @@ Desconexión
 desconectado
 disconnected otra vez
 disconnected de servidor
-
+=
 Oleada discordante visual
 descuento
 Descubrir
@@ -18567,14 +18567,14 @@ Guanteletes de devoción desatada
 dio
 gavis greyshield crédito
 Romperrunas de Gavrock
-
+=
 Forma acuática de Gazban
 Mirada
 Mirada de Occu'thar
 Mirada del alma en pena
 Mirada del traidor
 Mirada del Príncipe Negro
-
+=
 gdkp correr
 
 equipo
@@ -19613,7 +19613,7 @@ gob escuadrón maestro corazónvencer
 gob escuadrón maestro invocar
 gob escuadrón recluta
 gob escuadrón hechizo anular
-
+=
 goblin Todos-en-1-der cinturón shocker
 goblin globo montar
 Barbacoa goblin
@@ -20198,7 +20198,7 @@ alcanzó2
 golpea cerrar a casa
 golpea diferente
 
-
+=
 hockey
 golfa
 
@@ -22393,7 +22393,7 @@ desconectado para a mientras
 a menudo
 
 og jugador
-
+=
 Ay ya
 Ay Dios
 oh hombre
@@ -25322,7 +25322,7 @@ dos veces
 El doble de rápido
 
 gemelo picos
-
+=
 
 giro y turno
 
@@ -26405,7 +26405,7 @@ sip
 llamada
 rosa
 
-
+=
 voy a
 quiero
 dame
@@ -26482,7 +26482,7 @@ fecha
 sitio
 incluir
 padres
-
+=
 pasó
 
 seguridad
@@ -26812,7 +26812,7 @@ sabor
 decisiones
 entró
 completamente
-
+voy a
 inicial
 enlaces
 importa
@@ -26976,7 +26976,7 @@ perfectamente
 recomendar
 referido
 buscar
-
+=
 incapaz
 molesto
 ala
@@ -27823,7 +27823,7 @@ electricidad
 episodios
 agricultores
 terrenos
-
+útil
 
 
 
@@ -28771,7 +28771,7 @@ conmovedor
 transacciones
 giro
 desempleo
-
+unidad
 espectadores
 vientos
 despertó
@@ -29170,7 +29170,7 @@ criminales
 cosecha
 ancianos
 eliminar
-
+mejor
 subvenciones
 incidentes
 informar
@@ -29836,7 +29836,7 @@ diésel
 dimensiones
 sumergir
 perturbador
-
+=
 vestidos
 
 
@@ -30178,7 +30178,7 @@ vitamina
 trigo
 látigo
 lobos
-
+muñeca
 maltratado
 agudo
 almirante
@@ -31348,7 +31348,7 @@ recogida
 retratos
 vertiendo
 prestigioso
-
+aviso
 
 radio
 relevo
@@ -32363,7 +32363,7 @@ hirviendo
 pidiendo prestado
 vagabundo
 carnicero
-
+más barato
 comunistas
 compara
 concepción
@@ -32862,7 +32862,7 @@ colesterol
 
 
 
-
+preferiblemente
 
 
 
@@ -32980,7 +32980,7 @@ cuidado
 
 
 
-
+echar un vistazo
 
 
 
@@ -35772,13 +35772,13 @@ caca
 collares
 sangres
 seg
-
+=
 bichos
 forzar cerraduras
 del vagabundo
-
+=
 subastador
 forzar
-
+=
 ooh
 ]==])

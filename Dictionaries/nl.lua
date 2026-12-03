@@ -656,7 +656,7 @@ agro drones
 agro beschermers
 agro beschermers aura
 agro beschermers script
-
+=
 Aha
 
 
@@ -1402,7 +1402,7 @@ overal
 
 aod speciaal
 aod speciaal - vegard
-
+=
 aoe limiet
 aoe schade
 aoe genees
@@ -2705,7 +2705,7 @@ aysa gecrasht schip bewaker aura
 aysa bewaker aura
 aysa wind chamber bewaker aura
 
-
+=
 azeroth brandend
 azil visueel
 azjentus bm zeg 000
@@ -10831,7 +10831,7 @@ darmuk doden krediet puls
 darmuk doden krediet naar meester
 darmuk's waakzaamheid
 
-
+=
 darnassus aspirant wimpel
 darnassus banier
 darnassus kampioen
@@ -11177,7 +11177,7 @@ debilitating gif
 
 debit kaart
 puin
-
+=
 debuff alles resist
 debuff verlopen
 debuff verlopend
@@ -12704,7 +12704,7 @@ dowse eeuwig vlam
 
 dommelen
 dozing aura vertraging
-
+=
 dps tovenaar crit schade bonus
 dps controleren
 dps sneller
@@ -18574,7 +18574,7 @@ blik van occu'thar
 blik van de banshee
 blik van de betrayer
 blik van de zwart prins
-
+=
 gdkp ren
 bbp
 uitrusting
@@ -20198,7 +20198,7 @@ slaan2
 hits sluit naar thuis
 hits anders
 
-
+=
 hockey
 
 
@@ -22662,7 +22662,7 @@ paniek aanval
 broek
 papier
 verlamming
-
+parasociaal
 Pardon
 Parijs
 park
@@ -23102,7 +23102,7 @@ zet
 puts dingen in context
 puts dingen in perspectief
 
-
+=
 pvp gamen
 pvp kracht
 
@@ -26205,7 +26205,7 @@ ja3
 gisteren
 nog
 
-
+=
 yo jongens
 
 yoga
@@ -26405,7 +26405,7 @@ jep
 roep
 roos
 gekregen
-
+=
 ga
 wil
 geef me
@@ -26488,7 +26488,7 @@ persoonlijk
 beveiliging
 stel
 gebeuren
-
+=
 privé
 problemen
 rechten
@@ -26531,7 +26531,7 @@ buitenlands
 ras
 lijken
 gewoon
-
+=
 begon
 figuur
 die
@@ -26812,7 +26812,7 @@ smaak
 beslissingen
 binnengegaan
 helemaal
-
+ik ga
 eerste
 
 doet ertoe
@@ -26893,7 +26893,7 @@ belangen
 intern
 brieven
 luisteren
-
+=
 roedel
 opgenomen
 relatief
@@ -26976,7 +26976,7 @@ perfect
 aanbevelen
 verwezen
 zoeken
-
+=
 niet in staat
 overstuur
 vleugel
@@ -26987,7 +26987,7 @@ vermaak
 velden
 goederen
 hangen
-
+=
 voornamelijk
 
 aanbieden
@@ -28771,7 +28771,7 @@ ontroerend
 transacties
 wending
 werkloosheid
-
+eenheid
 kijkers
 winden
 wakker geworden
@@ -29170,7 +29170,7 @@ criminelen
 gewas
 ouderen
 elimineren
-
+beste
 subsidies
 incidenten
 informeren
@@ -30910,7 +30910,7 @@ bijnaam
 waarnemer
 
 optioneel
-
+=
 geparkeerd
 plakken
 pionier
@@ -32862,7 +32862,7 @@ stijlvol
 
 
 
-
+bij voorkeur
 
 
 
@@ -32980,7 +32980,7 @@ pas op
 
 
 
-
+gluren
 
 
 
@@ -33904,7 +33904,7 @@ transformerend
 
 
 
-
+=
 
 
 
@@ -34824,7 +34824,7 @@ kameraad
 
 
 
-
+=
 
 
 
@@ -35624,7 +35624,7 @@ niveau
 uitnodiging
 beroepen
 beroep
-
+=
 toch
 natuurlijk
 gefeliciteerd
@@ -35678,7 +35678,7 @@ betoveringen
 levelen
 levelen
 magiërs
-
+=
 uithoudingsvermogen
 behendigheid
 kracht
@@ -35692,8 +35692,8 @@ ongerept
 kruisvaarder
 Kerker
 arcaniet
-
-
+=
+=
 slotopenen
 jullie
 waarschijnlijk
@@ -35730,7 +35730,7 @@ wapenrusting splijten
 dispellen
 laat me
 personage
-
+=
 genoeg gezegd
 Christus
 Jezus
@@ -35752,7 +35752,7 @@ mars
 onverbiddelijk
 nuggets
 stormwind
-
+=
 kinder-
 kinder-
 Californië
@@ -35772,11 +35772,11 @@ poepen
 kettingen
 bloeds
 
-
-
+=
+=
 slot openen
 van de zwerver
-
+=
 veilingmeester
 openen
 anaal

@@ -45,7 +45,7 @@ RCT_PACK("hr", "Croatian (Hrvatski)", [==[
 7th legija lanac puška
 80 jarda povodac
 
-
+∅
 hladnoća trči gore tvoj kralježnica
 zatvori poziv
 običan kamen
@@ -656,7 +656,7 @@ agro drones
 agro zaštitnici
 agro zaštitnici aura
 agro zaštitnici script
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ amulet od tekući život
 amulet od mjesec
 amulet od truesight
 amulet ritual
-jedan
+∅
 jedan čast
 jedan windfur mačka prompt
 jedan windfur pratitelj aura
@@ -1402,7 +1402,7 @@ bilo gdje
 
 aod poseban
 aod poseban - vegard
-
+=
 aoe granica
 aoe šteta
 aoe liječi
@@ -2705,7 +2705,7 @@ aysa srušio brod čuvar aura
 aysa čuvar aura
 aysa vjetar chamber čuvar aura
 
-
+=
 azeroth gorući
 azil vizualni
 azjentus bm reci 000
@@ -10249,7 +10249,7 @@ cub's cravings dovršenje
 cube zraka
 cube eksplodiraj
 cube tlo stanje
-
+rogonja
 cudgel od saronite pravda
 znak anduin interrogation
 znak dragonmaw minions do nestanak
@@ -10831,7 +10831,7 @@ darmuk ubij kredit puls
 darmuk ubij kredit do gospodar
 darmuk's budnost
 
-
+=
 darnassus aspiranta zastavica
 darnassus barjak
 darnassus prvak
@@ -12193,7 +12193,7 @@ Prekid veze
 isključen
 disconnected opet
 disconnected od server
-
+=
 discordant nalet vizualni
 popust
 Otkriti
@@ -12704,7 +12704,7 @@ dowse vječan plamen
 
 drijemanje
 dozing aura odgoda
-
+=
 dps čarobnjak krit šteta bonus
 dps provjeri
 dps brži
@@ -18574,7 +18574,7 @@ pogled od occu'thar
 pogled od banshee
 pogled od betrayer
 pogled od crn princ
-
+=
 gdkp trči
 
 oprema
@@ -20198,7 +20198,7 @@ pogodak2
 hits zatvori do dom
 hits različit
 
-
+=
 hokej
 
 
@@ -22662,7 +22662,7 @@ panika napad
 hlače
 papir
 paraliza
-
+parasocijalan
 Molim
 Pariz
 park
@@ -23102,7 +23102,7 @@ stavlja
 puts stvari u context
 puts stvari u perspektiva
 
-
+=
 pvp igranje
 pvp moć
 
@@ -24815,7 +24815,7 @@ to je pogrešan
 thats clip
 thats sve bosses
 thats ide u moj compilation
-
+∅
 
 područje je secure
 kao
@@ -26405,7 +26405,7 @@ aha da
 zov
 ruža
 dobiven
-
+=
 ću
 želim
 daj mi
@@ -26488,7 +26488,7 @@ osobni
 sigurnost
 par
 dogoditi se
-
+=
 privatni
 problemi
 prava
@@ -26531,7 +26531,7 @@ strani
 rasa
 činiti se
 jednostavno
-
+=
 počeo
 figura
 oni
@@ -26812,7 +26812,7 @@ okus
 odluke
 ušao
 potpuno
-
+ja ću
 početni
 linkovi
 bitno je
@@ -26976,7 +26976,7 @@ savršeno
 preporučiti
 upućen
 tražiti
-
+=
 nesposoban
 uzrujan
 krilo
@@ -26987,7 +26987,7 @@ zabava
 polja
 roba
 visjeti
-
+=
 uglavnom pretežno
 maksimum
 nudeći
@@ -27823,7 +27823,7 @@ struja
 epizode
 poljoprivrednici
 tereni
-
+koristan
 horor
 
 zaključan
@@ -31348,7 +31348,7 @@ preuzimanje
 portreti
 točeći
 prestižan
-
+upit
 količine
 polumjer
 štafeta
@@ -32363,7 +32363,7 @@ pričvrstiti
 
 
 
-
+najjeftiniji
 
 
 
@@ -32862,7 +32862,7 @@ noćne more
 
 
 
-
+po mogućnosti
 
 
 
@@ -32980,7 +32980,7 @@ pazi
 
 
 
-
+zaviriti
 
 
 
@@ -35692,7 +35692,7 @@ netaknut
 križar
 Tamnica
 arkanit
-
+=
 murloci
 obijati brave
 vi svi
@@ -35752,7 +35752,7 @@ marš
 neumoljiv
 nuggetsi
 stormwind
-
+=
 dječja
 dječja
 Kalifornija
@@ -35772,11 +35772,11 @@ kakati
 ogrlice
 krvi
 s
-
+=
 mobovi
 otvaranje brava
 beskućnikov
-
+=
 dražbovatelj
 obijati
 analni

@@ -45,7 +45,7 @@ RCT_PACK("ca", "Catalan (Català)", [==[
 7th legió cadena pistola
 80 yd corretja
 
-
+un
 a fred corre amunt teu espinada
 a tancar crida
 a comú roca
@@ -656,7 +656,7 @@ agro drones
 agro protectors
 agro protectors aura
 agro protectors script
-
+=
 
 
 
@@ -1127,7 +1127,7 @@ amulet de fluint vida
 amulet de el lluna
 amulet de truesight
 amulet ritual
-
+un
 an honor
 an windfur gat prompt
 an windfur company aura
@@ -1402,7 +1402,7 @@ a qualsevol lloc
 
 aod especial
 aod especial - vegard
-
+=
 aoe límit
 aoe dany
 aoe curar
@@ -2705,7 +2705,7 @@ aysa estavellat nau guardià aura
 aysa guardià aura
 aysa vent chamber guardià aura
 
-
+=
 azeroth cremant
 azil visual
 azjentus bm dir 000
@@ -10249,7 +10249,7 @@ cub's cravings finalització
 cube raig
 cube explotar
 cube terra estat
-
+banyut
 cudgel de saronite justícia
 senyal anduin interrogation
 senyal dragonmaw minions a desaparèixer
@@ -10831,7 +10831,7 @@ darmuk matar crèdit pols
 darmuk matar crèdit a mestre
 darmuk's vigilància
 
-
+=
 darnassus aspirant's banderí
 darnassus estendard
 darnassus campió
@@ -12193,7 +12193,7 @@ desconnectar
 desconnectat
 disconnected de nou
 disconnected de servidor
-
+=
 discordant onada visual
 descompte
 descobrir
@@ -12704,7 +12704,7 @@ dowse etern flama
 
 dormisquejant
 dozing aura retard
-
+=
 dps llançador crític dany bonus
 dps comprovar
 dps més ràpid
@@ -18574,7 +18574,7 @@ mirada de occu'thar
 mirada de el banshee
 mirada de el betrayer
 mirada de el negre príncep
-
+=
 gdkp córrer
 
 equip
@@ -20198,7 +20198,7 @@ impacte2
 hits tancar a casa
 hits diferent
 
-
+=
 hoquei
 
 
@@ -22393,7 +22393,7 @@ offline per a mentre
 sovint
 sovint2
 og jugador
-
+=
 oh venir a
 
 oh home
@@ -26405,7 +26405,7 @@ sip
 crida
 rosa
 obtingut
-
+=
 vaig a
 vull
 dona'm
@@ -26482,7 +26482,7 @@ data
 lloc web
 incloure
 pares
-
+=
 ha passat
 
 seguretat
@@ -26812,7 +26812,7 @@ gust
 
 ha entrat
 del tot
-
+faré
 inicial
 enllaços
 importa
@@ -27823,7 +27823,7 @@ electricitat
 episodis
 agricultors
 terrenys
-
+útil
 terror
 
 
@@ -28771,7 +28771,7 @@ commovedor
 transaccions
 gir
 atur
-
+unitat
 espectadors
 vents
 es va despertar
@@ -29170,7 +29170,7 @@ colors
 collita
 gent gran
 eliminar
-
+millor
 subvencions
 
 informar
@@ -29836,7 +29836,7 @@ gasoil
 
 sucar
 inquietant
-
+=
 
 eficàcia
 
@@ -30910,7 +30910,7 @@ sobrenom
 observador
 en alta mar
 opcional
-
+=
 aparcat
 enganxa
 pioner
@@ -31348,7 +31348,7 @@ recollida
 retrats
 abocant
 prestigiós
-
+avís
 
 radi
 relleu
@@ -32363,7 +32363,7 @@ bullint
 manllevant
 
 carnisser
-
+més barat
 comunistes
 compara
 concepció
@@ -32862,7 +32862,7 @@ colesterol
 
 
 
-
+preferiblement
 
 
 
@@ -32980,7 +32980,7 @@ compte
 
 
 
-
+fer una ullada
 
 
 
@@ -33904,7 +33904,7 @@ elits
 
 
 
-
+=
 
 
 
@@ -35624,7 +35624,7 @@ nivell
 invitació
 oficis
 ofici
-
+=
 però
 és clar
 felicitats
@@ -35692,8 +35692,8 @@ immaculat
 croat
 Masmorra
 arcanita
-
-
+=
+=
 forçar pany
 vosaltres
 segurament
@@ -35730,7 +35730,7 @@ sanadors
 dissipar
 deixa'm
 personatge
-
+=
 prou dit
 Crist
 Jesús
@@ -35772,11 +35772,11 @@ caca
 collarets
 sangs
 s
-
+=
 bitxos
 forçar panys
 del rodamón
-
+=
 subhastador
 forçar
 

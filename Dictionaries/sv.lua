@@ -656,7 +656,7 @@ agro drones
 agro beskyddare
 agro beskyddare aura
 agro beskyddare script
-
+=
 
 
 
@@ -1402,7 +1402,7 @@ var som helst
 
 aod speciell
 aod speciell - vegard
-
+=
 aoe gräns
 aoe skada
 aoe läka
@@ -2705,7 +2705,7 @@ aysa kraschade skepp väktare aura
 aysa väktare aura
 aysa vind chamber väktare aura
 
-
+=
 azeroth brinnande
 azil visuell
 azjentus bm säg 000
@@ -10831,7 +10831,7 @@ darmuk döda kredit puls
 darmuk döda kredit till mästare
 darmuk's vaksamhet
 
-
+=
 darnassus aspirantens vimpel
 darnassus baner
 darnassus mästare
@@ -12193,7 +12193,7 @@ Koppla från
 frånkopplad
 disconnected igen
 disconnected från server
-
+=
 discordant svall visuell
 rabatt
 Upptäcka
@@ -12704,7 +12704,7 @@ dowse evig låga
 
 tupplur
 dozing aura fördröjning
-
+=
 dps besvärjare crit skada bonus
 dps kolla
 dps snabbare
@@ -18567,14 +18567,14 @@ kraghandskar av unbound hängivenhet
 gav
 gavis greyshield kredit
 
-
+=
 gazban vatten form
 blick
 blick av occu'thar
 blick av banshee
 blick av betrayer
 blick av svart prins
-
+=
 gdkp spring
 
 utrustning
@@ -20198,7 +20198,7 @@ träff2
 hits stäng till hem
 hits olik
 
-
+=
 hockey
 
 
@@ -23102,7 +23102,7 @@ lägger
 puts saker i context
 puts saker i perspektiv
 
-
+=
 pvp spelande
 pvp kraft
 eldexplosion
@@ -24815,7 +24815,7 @@ det är fel
 thats en clip
 thats alla bosses
 thats går i min compilation
-
+∅
 en
 område är secure
 som
@@ -25322,7 +25322,7 @@ två gånger
 Dubbelt så snabbt
 tvilling consorts
 tvilling peaks
-
+=
 tvillingkung
 twist och vänd
 
@@ -26150,7 +26150,7 @@ skulle du gilla
 skulle du sinne
 skulle inte vilja
 sår
-
+=
 wow pollett
 bra spelat
 Slå in en present
@@ -26405,7 +26405,7 @@ japp
 kallar
 ros
 
-
+=
 ska
 vill
 ge mig
@@ -26482,13 +26482,13 @@ datum
 sajt
 inkludera
 föräldrar
-
+=
 hände
 personlig
 säkerhet
 par
 hända
-
+=
 privat
 problemen
 rättigheter
@@ -26531,7 +26531,7 @@ utländsk
 ras
 verka
 helt enkelt
-
+=
 började
 figur
 dem
@@ -26812,7 +26812,7 @@ smak
 beslut
 gick in
 helt och hållet
-
+jag ska
 inledande
 länkar
 spelar roll
@@ -26893,7 +26893,7 @@ intressen
 intern
 brev
 lyssnar
-
+=
 paket
 inspelad
 relativt
@@ -26976,7 +26976,7 @@ perfekt
 rekommendera
 hänvisad
 söka
-
+=
 oförmögen
 upprörd
 vinge
@@ -26987,7 +26987,7 @@ underhållning
 fält
 varor
 hänga
-
+=
 huvudsakligen
 
 erbjuder
@@ -28020,7 +28020,7 @@ formad
 snurra
 stilar
 ämnen
-
+suger
 
 giltig
 jordbruk
@@ -28366,7 +28366,7 @@ toppmöte
 hals
 rörd
 besök
-
+krigare
 bokföring
 utomjording
 best
@@ -28771,7 +28771,7 @@ rörande
 transaktioner
 
 arbetslöshet
-
+enighet
 tittare
 vindar
 vaknade
@@ -30672,7 +30672,7 @@ språng
 lokalisera
 
 förvaltar
-
+massorna
 modellering
 motiv
 
@@ -32862,7 +32862,7 @@ observatorium
 fotgängare
 kapsel
 poserande
-
+helst
 programmerad
 prognoser
 profetia
@@ -33904,7 +33904,7 @@ eliten
 
 
 
-
+=
 
 
 
@@ -35624,7 +35624,7 @@ nivå
 inbjudan
 yrken
 yrke
-
+=
 ändå
 såklart
 grattis
@@ -35678,7 +35678,7 @@ förtrollningar
 levla
 levla
 magiker
-
+=
 uthållighet
 smidighet
 styrka
@@ -35692,8 +35692,8 @@ orörd
 korsfarare
 Fängelset
 arkanit
-
-
+=
+=
 dyrka lås
 ni alla
 antagligen
@@ -35715,7 +35715,7 @@ solar
 spammade
 häxmästare
 sociala spelare
-
+=
 tis
 tors
 helvetisk
@@ -35730,7 +35730,7 @@ helare
 skingra
 låt mig
 karaktär
-
+=
 nog sagt
 Kristus
 
@@ -35752,7 +35752,7 @@ marsch
 obeveklig
 nuggets
 stormwind
-
+=
 barn-
 barns
 Kalifornien
@@ -35772,11 +35772,11 @@ bajsa
 halsband
 blod
 sek
-
-
+=
+=
 dyrka upp
 luffarens
-
+=
 auktionsförrättare
 dyrka
 

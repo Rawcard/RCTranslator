@@ -45,7 +45,7 @@ RCT_PACK("pl", "Polish (Polski)", [==[
 7th legion łańcuch broń
 80 jd smycz
 
-
+∅
 chłód biegnie w górę twój kręgosłup
 zamknij wezwanie
 pospolity skała
@@ -656,7 +656,7 @@ agresja drones
 agresja opiekunowie
 agresja opiekunowie aura
 agresja opiekunowie script
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ amulet z płynący życie
 amulet z księżyc
 amulet z truesight
 amulet ritual
-jeden
+∅
 jeden honor
 jeden windfur kot prompt
 jeden windfur towarzysz aura
@@ -1402,7 +1402,7 @@ gdziekolwiek
 
 aod specjalny
 aod specjalny - vegard
-
+=
 aoe limit
 aoe obrażenia
 aoe lecz
@@ -2705,7 +2705,7 @@ aysa rozbił statek strażnik aura
 aysa strażnik aura
 aysa wiatr chamber strażnik aura
 
-
+=
 azeroth płonący
 azil wizualny
 azjentus bm powiedz 000
@@ -10249,7 +10249,7 @@ cub's cravings ukończenie
 cube promień
 cube wybuchnij
 cube ziemia stan
-
+rogacz
 cudgel z saronite sprawiedliwość
 sygnał anduin interrogation
 sygnał dragonmaw minions do zniknięcie
@@ -10831,7 +10831,7 @@ darmuk zabij zaliczenie puls
 darmuk zabij zaliczenie do mistrz
 darmuk's czujność
 
-
+=
 darnassus aspiranta proporzec
 darnassus sztandar
 darnassus mistrz
@@ -12704,7 +12704,7 @@ dowse wieczny płomień
 
 drzemanie
 dozing aura opóźnienie
-
+=
 dps rzucający trafienie krytyczne obrażenia bonus
 dps sprawdź
 dps szybciej
@@ -18574,7 +18574,7 @@ spojrzenie z occu'thar
 spojrzenie z banshee
 spojrzenie z betrayer
 spojrzenie z czarny książę
-
+=
 gdkp biegnij
 PKB
 ekwipunek
@@ -20198,7 +20198,7 @@ trafienie2
 hits zamknij do dom
 hits inny
 
-
+=
 hokej
 
 
@@ -22662,7 +22662,7 @@ panika atak
 spodnie
 papier
 paraliż
-
+paraspołeczny
 Słucham
 Paryż
 park
@@ -23102,7 +23102,7 @@ kładzie
 puts rzeczy w context
 puts rzeczy w perspektywa
 
-
+=
 pvp granie
 pvp moc
 ognisty wybuch
@@ -24815,7 +24815,7 @@ to jest zły
 thats clip
 thats wszystko bosses
 thats idąc w mój compilation
-
+∅
 
 obszar jest secure
 jako
@@ -26405,7 +26405,7 @@ jup
 wołanie
 róża
 otrzymany
-
+=
 zamierzam
 chcę
 daj mi
@@ -26488,7 +26488,7 @@ osobisty
 bezpieczeństwo
 para
 zdarzyć się
-
+=
 prywatny
 problemy
 prawa
@@ -26531,7 +26531,7 @@ obcy
 rasa
 wydawać się
 po prostu
-
+=
 zaczął
 postać
 te
@@ -26812,7 +26812,7 @@ smak
 decyzje
 wszedł
 całkowicie
-
+będę
 początkowy
 linki
 ma znaczenie
@@ -26893,7 +26893,7 @@ zainteresowania
 wewnętrzny
 listy
 słuchając
-
+=
 paczka
 nagrany
 stosunkowo
@@ -26976,7 +26976,7 @@ idealnie
 polecić
 skierowany
 szukać
-
+=
 niezdolny
 zdenerwowany
 skrzydło
@@ -26987,7 +26987,7 @@ rozrywka
 pola
 towary
 wisieć
-
+=
 głównie
 maksimum
 oferując
@@ -29170,7 +29170,7 @@ przestępcy
 zbiory
 starsi
 wyeliminować
-
+najlepszy
 granty
 incydenty
 poinformować
@@ -32169,7 +32169,7 @@ spełniony
 
 chwytając
 wnętrzności
-
+włosy
 wręczając
 mężowie
 ideologiczny
@@ -32363,7 +32363,7 @@ przymocować
 
 
 
-
+najtańszy
 
 
 
@@ -32862,7 +32862,7 @@ koszmary
 
 
 
-
+najlepiej
 
 
 
@@ -32980,7 +32980,7 @@ uwaga
 
 
 
-
+zerknąć
 
 
 
@@ -35723,7 +35723,7 @@ bzdury
 niezłomny
 przelogował
 palki
-
+=
 kop
 rozłupanie zbroi
 healerzy
@@ -35752,7 +35752,7 @@ marsz
 nieubłagany
 nuggetsy
 burzawiatr
-
+=
 dziecięca
 dla dzieci
 Kalifornia
@@ -35772,11 +35772,11 @@ kupa
 naszyjniki
 krwie
 s
-
+=
 moby
 otwieranie zamków
 włóczęgi
-
+=
 licytator
 otwierać
 analny

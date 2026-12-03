@@ -45,7 +45,7 @@ RCT_PACK("sr", "Serbian (Srpski)", [==[
 7th legija lanac pištolj
 80 yd povodac
 
-
+∅
 a hladnoća trči gore tvoj kičma
 a zatvori poziv
 a običan stena
@@ -656,7 +656,7 @@ agro drones
 agro zaštitnici
 agro zaštitnici aura
 agro zaštitnici script
-
+=
 
 
 
@@ -1019,7 +1019,7 @@ alysrazor kozmetički jaje xplosion
 alysrazor energija pun
 alysrazor trči petlja
 alysrazor počni čarolija
-
+sam
 am ja mrtav
 amakkar's kidney hitac
 amakkar's džep napitak
@@ -1127,7 +1127,7 @@ amajlija of tekući život
 amajlija of the mesec
 amajlija of truesight
 amajlija ritual
-
+∅
 an čast
 an windfur mačka prompt
 an windfur saputnik aura
@@ -1402,7 +1402,7 @@ bilo gde
 
 aod poseban
 aod poseban - vegard
-
+=
 aoe granica
 aoe šteta
 aoe isceli
@@ -2176,7 +2176,7 @@ aspekt faza čarolija
 aspekti
 uguši
 gušenje
-
+dupe
 ass klovn
 napadač bowshot
 napadač periodičan bowshot
@@ -2705,7 +2705,7 @@ aysa srušio brod čuvar aura
 aysa čuvar aura
 aysa vetar chamber čuvar aura
 
-
+=
 azeroth goruć
 azil vizuelni
 azjentus bm reci 000
@@ -3315,7 +3315,7 @@ lep preserved paprat
 lep2
 beaver šamar
 dabar yearling
-
+jer
 because od
 beckon od anachronos
 beckon ćurka
@@ -3837,7 +3837,7 @@ blackrock prerušavanje
 blackrock ork prerušavanje
 kovač
 kovač nakovanj
-
+kovaštvo
 
 blackstorm pantalone
 blackstrike narukvice
@@ -9405,7 +9405,7 @@ cranberry server
 crane's blagoslov
 crane's pesma
 
-
+sranje
 sudar
 sudar of bes
 sudar of talasi
@@ -10249,7 +10249,7 @@ cub's cravings završetak
 cube zrak
 cube eksplodiraj
 cube tlo stanje
-
+rogonja
 cudgel of saronite pravda
 znak anduin interrogation
 znak dragonmaw minions na nestani
@@ -10527,7 +10527,7 @@ oštećen ronjenje šlem
 oštećen pretnja kopija
 oštećen tonk
 damaging tunnel dosadi kost pasivan
-
+prokletstvo
 damn to
 dampen naškoditi
 dampen naškoditi kozmetički
@@ -10831,7 +10831,7 @@ darmuk ubij kredit puls
 darmuk ubij kredit na majstor
 darmuk's budnost
 
-
+=
 darnassus aspirant's zastavica
 darnassus barjak
 darnassus šampion
@@ -11364,7 +11364,7 @@ vešt lava koral
 vešt monarh topaz
 vešt tigar opal
 vešt vermilion onyx
-
+degenerik
 degeneracija
 degenerative ujed
 
@@ -12193,7 +12193,7 @@ prekinuti vezu
 isključen
 disconnected ponovo
 disconnected od server
-
+=
 discordant nalet vizuelni
 popust
 otkriti
@@ -12704,7 +12704,7 @@ dowse večan plamen
 
 dremanje
 dozing aura kašnjenje
-
+=
 dps bacač kritičan šteta bonus
 dps proveri
 dps brži
@@ -15555,7 +15555,7 @@ oči of the grom kralj
 oči of sumrak
 oči videti ti
 eyesore blaster
-
+=
 ez aplauz
 ez-thro dinamit
 ez-thro dinamit opali unazad
@@ -18232,14 +18232,14 @@ frustratingly tvrd
 frustracija
 pržiti
 frying pan udar
-
+jebote
 fuck isključeno
 fuck da
 fuck ovo
 fuck ti
 sjeban
 fucked gore
-
+jebeni
 fucking smeće
 fucking pakao
 fucking idiot
@@ -18574,7 +18574,7 @@ pogled of occu'thar
 pogled of the banshee
 pogled of the betrayer
 pogled of the crn princ
-
+=
 gdkp trči
 BDP
 oprema
@@ -19613,7 +19613,7 @@ gob vod majstor otkucaj srca
 gob vod majstor prizovi
 gob vod regrut
 gob vod čarolija prepiši
-
+=
 goblin sve-u-1-der pojas shocker
 goblin balon jaši
 
@@ -20198,7 +20198,7 @@ pogodak2
 hits zatvori na dom
 hits drugačiji
 
-
+=
 hokej
 
 
@@ -20761,7 +20761,7 @@ ill raditi to sutra
 ilegalan
 nelogičan
 
-
+ja sam
 im umirući
 im dobro sa da
 im ne umoran
@@ -21467,7 +21467,7 @@ logičan
 prijava
 
 dnevnici
-
+=
 
 
 
@@ -22350,7 +22350,7 @@ broj
 broj crunching
 broj jedan
 broj dva
-
+=
 prigovor
 cilj
 cilj achieved
@@ -22662,7 +22662,7 @@ panika napad
 pantalone
 papir
 paraliza
-
+parasocijalan
 oprostite
 Pariz
 park
@@ -23102,7 +23102,7 @@ stavlja
 puts stvari u context
 puts stvari u perspektiva
 
-
+=
 pvp igranje
 pvp moć
 
@@ -23822,7 +23822,7 @@ ovca to
 sjajan
 brod
 košulja
-
+sranje
 shit dešava se
 sranje
 šok
@@ -24815,7 +24815,7 @@ that's pogrešan
 
 thats sve the bosses
 thats ide u moj compilation
-
+∅
 
 the oblast je secure
 the kao
@@ -25337,7 +25337,7 @@ dva komad bonus
 dva secs
 dva thirds
 dva-handed
-
+=
 tip
 tip u chat
 
@@ -26388,10 +26388,10 @@ zoned napolje
 
 
 nemoj
-
+nemoj
 ja sam
 to je
-
+to je
 ti si
 mi smo
 
@@ -26405,7 +26405,7 @@ aha da
 poziv
 ruža
 dobiven
-
+=
 ću
 želim
 daj mi
@@ -26531,7 +26531,7 @@ strani
 rasa
 činiti se
 jednostavno
-
+=
 počeo
 figura
 oni
@@ -26812,7 +26812,7 @@ ukus
 odluke
 ušao
 potpuno
-
+ja ću
 početni
 linkovi
 bitno je
@@ -26840,7 +26840,7 @@ lečen
 okrećem
 gužva
 elementi
-
+ispunjen
 namenjen
 moći
 
@@ -26976,7 +26976,7 @@ savršeno
 preporučiti
 upućen
 tražiti
-
+=
 nesposoban
 uzrujan
 krilo
@@ -26987,7 +26987,7 @@ zabava
 polja
 roba
 visiti
-
+=
 uglavnom pretežno
 maksimum
 nudeći
@@ -27823,7 +27823,7 @@ običaj
 epizode
 poljoprivrednici
 tereni
-
+koristan
 horor
 
 zaključan
@@ -28839,7 +28839,7 @@ duše
 ukrao
 transakcija
 
-
+=
 
 
 puhanje
@@ -31348,7 +31348,7 @@ preuzimanje
 portreti
 točeći
 prestižan
-
+upit
 količine
 polumjer
 štafeta
@@ -32363,7 +32363,7 @@ pričvrstiti
 
 
 
-
+najjeftiniji
 
 
 
@@ -32862,7 +32862,7 @@ noćne more
 
 
 
-
+po mogućnosti
 
 
 
@@ -32980,7 +32980,7 @@ pazi
 
 
 
-
+zaviriti
 
 
 
@@ -35692,7 +35692,7 @@ netaknut
 križar
 Tamnica
 arkanit
-
+=
 murloci
 obijati brave
 vi svi
@@ -35752,7 +35752,7 @@ marš
 neumoljiv
 nuggetsi
 stormwind
-
+=
 dječja
 dječja
 Kalifornija
@@ -35772,11 +35772,11 @@ kakati
 ogrlice
 krvi
 s
-
+=
 mobovi
 otvaranje brava
 beskućnikov
-
+=
 dražbovatelj
 obijati
 analni

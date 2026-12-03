@@ -656,7 +656,7 @@ agro drones
 agro beskyttere
 agro beskyttere aura
 agro beskyttere script
-
+=
 
 
 
@@ -1402,7 +1402,7 @@ hvor som helst
 
 aod speciel
 aod speciel - vegard
-
+=
 aoe grænse
 aoe skade
 aoe hel
@@ -2705,7 +2705,7 @@ aysa styrtede skib vogter aura
 aysa vogter aura
 aysa vind chamber vogter aura
 
-
+=
 azeroth brændende
 azil visuel
 azjentus bm sig 000
@@ -10831,7 +10831,7 @@ darmuk dræb kredit puls
 darmuk dræb kredit til mester
 darmuk's årvågenhed
 
-
+=
 darnassus aspirantens vimpel
 darnassus banner
 darnassus mester
@@ -12193,7 +12193,7 @@ Afbrydelse
 afbrudt
 disconnected igen
 disconnected fra server
-
+=
 discordant bølge visuel
 rabat
 Opdage
@@ -12704,7 +12704,7 @@ dowse evig flamme
 
 døser
 dozing aura forsinkelse
-
+=
 dps troldmand crit skade bonus
 dps tjek
 dps hurtigere
@@ -18574,7 +18574,7 @@ blik af occu'thar
 blik af banshee
 blik af betrayer
 blik af sort prins
-
+=
 gdkp løb
 
 udstyr
@@ -20198,7 +20198,7 @@ ramt2
 hits luk til hjem
 hits forskellig
 
-
+=
 hockey
 
 
@@ -23102,7 +23102,7 @@ lægger
 puts ting i context
 puts ting i perspektiv
 
-
+=
 pvp spil
 pvp kraft
 ildeksplosion
@@ -24815,7 +24815,7 @@ det er forkert
 thats en clip
 thats alle bosses
 thats går i min compilation
-
+∅
 en
 område er secure
 som
@@ -25322,7 +25322,7 @@ to gange
 Dobbelt så hurtigt
 tvilling consorts
 tvilling peaks
-
+=
 tvillingkonge
 twist og drej
 
@@ -26150,7 +26150,7 @@ ville du kunne lide
 ville du sind
 ville ikke have
 sår
-
+=
 wow symbol
 godt spillet
 Pakke en gave ind
@@ -26405,7 +26405,7 @@ jep
 kalder
 
 
-
+=
 skal
 vil
 giv mig
@@ -26482,13 +26482,13 @@ dato
 side
 inkludere
 forældre
-
+=
 skete
 personlig
 sikkerhed
 par
 ske
-
+=
 privat
 problemer
 rettigheder
@@ -26531,7 +26531,7 @@ udenlandsk
 løb
 synes
 simpelthen
-
+=
 begyndte
 figur
 dem
@@ -26812,7 +26812,7 @@ smag
 beslutninger
 gik ind
 helt og aldeles
-
+jeg vil
 indledende
 
 betyder noget
@@ -26976,7 +26976,7 @@ perfekt
 anbefale
 henvist
 søge
-
+=
 ude af stand
 ked af det
 vinge
@@ -26987,7 +26987,7 @@ underholdning
 marker
 varer
 hænge
-
+=
 hovedsageligt
 maksimum
 tilbyder
@@ -28236,7 +28236,7 @@ temperaturer
 
 annoncer
 
-
+=
 knogler
 mærker
 århundreder
@@ -28771,7 +28771,7 @@ rørende
 transaktioner
 drejning
 arbejdsløshed
-
+enhed
 seere
 
 vågnede
@@ -30672,7 +30672,7 @@ spring
 lokalisere
 låse
 administrerer
-
+masserne
 modellering
 motiv
 nabolag
@@ -32169,7 +32169,7 @@ opfyldt
 fundamentalt
 grabbende
 indvolde
-
+hår
 overrækkende
 ægtemænd
 ideologisk
@@ -33904,7 +33904,7 @@ eliten
 
 
 
-
+=
 
 
 
@@ -34824,7 +34824,7 @@ kammerat
 
 
 
-
+=
 
 
 
@@ -35624,7 +35624,7 @@ niveau
 invitation
 fag
 fag ét
-
+=
 alligevel
 selvfølgelig
 tillykke
@@ -35678,7 +35678,7 @@ fortryllelser
 levle
 levle
 magikere
-
+=
 udholdenhed
 smidighed
 styrke
@@ -35692,8 +35692,8 @@ uberørt
 korsfarer
 Fængslet
 arkanit
-
-
+=
+=
 dirke lås
 jer alle
 sikkert
@@ -35730,7 +35730,7 @@ healere
 fjerne magi
 lad mig
 karakter
-
+=
 nok sagt
 Kristus
 
@@ -35752,7 +35752,7 @@ tiden
 ubønhørlig
 nuggets
 stormwind
-
+=
 børne-
 børns
 Californien
@@ -35772,11 +35772,11 @@ lorte
 halskæder
 blod
 sek
-
-
+=
+=
 dirke op
 vagabondens
-
+=
 auktionarius
 dirke
 

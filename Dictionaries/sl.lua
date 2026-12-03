@@ -45,7 +45,7 @@ RCT_PACK("sl", "Slovenian (Slovenščina)", [==[
 7th legija veriga pištola
 80 yd vrvica
 
-
+∅
 a mraz teče gor tvoj hrbtenica
 a zapri klic
 a pogost skala
@@ -656,7 +656,7 @@ agro drones
 agro zaščitniki
 agro zaščitniki aura
 agro zaščitniki script
-
+=
 
 
 
@@ -1127,7 +1127,7 @@ amulet of tekoč življenje
 amulet of the luna
 amulet of truesight
 amulet ritual
-
+∅
 an čast
 an windfur mačka prompt
 an windfur spremljevalec aura
@@ -1402,7 +1402,7 @@ kjerkoli
 
 aod poseben
 aod poseben - vegard
-
+=
 aoe meja
 aoe škoda
 aoe zdravi
@@ -2705,7 +2705,7 @@ aysa strmoglavil ladja varuh aura
 aysa varuh aura
 aysa veter chamber varuh aura
 
-
+=
 azeroth goreč
 azil vizual
 azjentus bm reci 000
@@ -10249,7 +10249,7 @@ cub's cravings dokončanje
 cube žarek
 cube eksplodiraj
 cube tla stanje
-
+rogonosec
 cudgel of saronite pravica
 znak anduin interrogation
 znak dragonmaw minions na izgini
@@ -10831,7 +10831,7 @@ darmuk ubij kredit utrip
 darmuk ubij kredit na mojster
 darmuk's budnost
 
-
+=
 darnassus aspirant's zastavica
 darnassus prapor
 darnassus prvak
@@ -12704,7 +12704,7 @@ dowse večen plamen
 
 dremanje
 dozing aura zamuda
-
+=
 dps urokovalec kritičen škoda bonus
 dps preveri
 dps hitreje
@@ -18574,7 +18574,7 @@ pogled of occu'thar
 pogled of the banshee
 pogled of the betrayer
 pogled of the črn princ
-
+=
 gdkp teci
 BDP
 oprema
@@ -20198,7 +20198,7 @@ zadetek2
 hits zapri na dom
 hits drugačen
 
-
+=
 hokej
 
 
@@ -21467,7 +21467,7 @@ logičen
 prijava
 
 dnevniki
-
+=
 
 
 
@@ -22393,7 +22393,7 @@ prepovedan položaj
 pogosto
 pogosto2
 og igralec
-
+=
 oh pridi na
 oh dragi
 oh moški
@@ -22662,7 +22662,7 @@ panika napad
 hlače
 papir
 ohromelost
-
+parasocialen
 oprostite
 Pariz
 park
@@ -23102,7 +23102,7 @@ položi
 puts stvari v context
 puts stvari v perspektiva
 
-
+=
 pvp igranje
 pvp moč
 
@@ -24815,7 +24815,7 @@ that's napačen
 thats a posnetek
 thats vse the bosses
 thats gre v moj compilation
-
+∅
 
 the območje je secure
 the kot
@@ -26405,7 +26405,7 @@ jap
 klic
 vrtnica
 dobljen
-
+=
 bom
 hočem
 daj mi
@@ -26531,7 +26531,7 @@ tuj
 rasa
 zdeti se
 preprosto
-
+=
 začel
 figura
 tisti
@@ -26812,7 +26812,7 @@ okus
 odločitve
 vstopil
 povsem
-
+bom
 začeten
 povezave
 šteje
@@ -26976,7 +26976,7 @@ popolno
 priporočiti
 napoten
 iskati
-
+=
 nezmožen
 razburjen
 krilo
@@ -26987,7 +26987,7 @@ zabava
 polja
 blago
 viseti
-
+=
 predvsem
 maksimum
 ponujanje
@@ -29170,7 +29170,7 @@ kriminalci
 pridelek
 
 odpraviti
-
+najboljši
 
 incidenti
 obvestiti
@@ -32363,7 +32363,7 @@ pritrditi
 
 
 
-
+najcenejši
 
 
 
@@ -32862,7 +32862,7 @@ nočne more
 
 
 
-
+po možnosti
 
 
 
@@ -32980,7 +32980,7 @@ pazi
 
 
 
-
+pokukati
 
 
 
@@ -35692,7 +35692,7 @@ neokrnjen
 križar
 Ječa
 arkanit
-
+=
 murloci
 odpirati ključavnice
 vi vsi
@@ -35752,7 +35752,7 @@ pohod
 neizprosen
 nuggetsi
 nevihtaveter
-
+=
 otroška
 otroška
 Kalifornija
@@ -35772,11 +35772,11 @@ kakati
 ogrlice
 krvi
 s
-
+=
 mobi
 odpiranje ključavnic
 potepuhov
-
+=
 dražitelj
 odpirati
 analni

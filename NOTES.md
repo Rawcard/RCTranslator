@@ -1,2 +1,3 @@
 - 2026-11-30: seventh log (l7) pass — 12 new keys + 8 blank fills; coverage 80–87% → 83–90%.
 - 2026-12-02: eighth log (l8) — 30 new keys + ~33 fills; coverage 78–87% → 86–95%.
+- 2026-12-03: big batch — ∅ (no such word) and = (same as English) dictionary markers; articles; loanwords; l9 grid. All langs 93–94% on all logs.

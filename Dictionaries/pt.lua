@@ -656,7 +656,7 @@ Agro de Zangões
 Protetores de Agro
 Aura dos Protetores de Agro
 Script de Protetores de Agro
-
+=
 Ah-ha
 
 
@@ -1402,7 +1402,7 @@ qualquer lugar
 ADM
 FdA Especial
 FdA Especial - Vegard
-
+=
 aoe limite
 aoe dano
 aoe cura
@@ -10831,7 +10831,7 @@ Pulso de Crédito pela Morte de Darmuk
 Pulso de Crédito pela Morte de Darmuk
 Vigilância de Darmuk
 Sabre-da-noite Darnassiano
-
+=
 Galhardete do Aspirante de Darnassus
 Estandarte de Darnassus
 Campeão de Darnassus
@@ -12193,7 +12193,7 @@ Desconectar
 desconectado
 caí de novo
 disconnected de servidor
-
+=
 Visual de Elemental Dissonante
 
 Descobrir
@@ -18567,14 +18567,14 @@ Guanteletes de devoción desatada
 deu
 gavis greyshield crédito
 Romperrunas de Gavrock
-
+=
 Forma acuática de Gazban
 Mirada
 Mirada de Occu'thar
 Mirada del alma en pena
 Mirada del traidor
 Mirada del Príncipe Negro
-
+=
 gdkp correr
 
 equipamento
@@ -20198,7 +20198,7 @@ bater2
 acerta perto para casa
 acerta diferente
 
-
+=
 hóquei
 piranha
 
@@ -22662,7 +22662,7 @@ pânico ataque
 
 papel
 
-
+parassocial
 Como disse
 
 parque
@@ -23442,7 +23442,7 @@ direita vez
 bien2
 
 anel
-
+=
 rip desligado
 rip el bandaid off
 
@@ -24815,7 +24815,7 @@ isso é errado
 isso a clipe
 isso todos o chefes
 isso indo em meu compilação
-el
+o
 a
 el área é secure
 as
@@ -25322,7 +25322,7 @@ duas vezes
 Duas vezes mais rápido
 
 gêmeo picos
-
+=
 
 torção e vez
 
@@ -26405,7 +26405,7 @@ aham
 chamado
 rosa
 
-
+=
 vou
 quero
 me dá
@@ -26482,13 +26482,13 @@ data
 
 incluir
 pais
-
+=
 aconteceu
 pessoal
 segurança
 casal
 acontecer
-
+=
 privado
 problemas
 direitos
@@ -26531,7 +26531,7 @@ estrangeiro
 raça
 parecer
 simplesmente
-
+=
 começou
 figura
 aqueles
@@ -26812,7 +26812,7 @@ sabor
 decisões
 entrou
 inteiramente
-
+vou
 inicial
 
 importa
@@ -26976,7 +26976,7 @@ perfeitamente
 recomendar
 referido
 buscar
-
+=
 incapaz
 chateado
 asa
@@ -27751,7 +27751,7 @@ adesão
 província
 
 
-
+=
 tribunais
 
 anca
@@ -27823,7 +27823,7 @@ eletricidade
 episódios
 agricultores
 terrenos
-
+útil
 
 
 trancado
@@ -28236,7 +28236,7 @@ uniforme
 de madeira
 anúncios
 aparente
-
+=
 ossos
 
 séculos
@@ -28771,7 +28771,7 @@ comovente
 transações
 reviravolta
 desemprego
-
+unidade
 espectadores
 ventos
 acordou
@@ -29170,7 +29170,7 @@ criminosos
 colheita
 idosos
 
-
+melhor
 subsídios
 incidentes
 informar
@@ -29836,7 +29836,7 @@ gasóleo
 dimensões
 mergulhar
 perturbador
-
+=
 vestidos
 eficácia
 eliminado
@@ -30178,7 +30178,7 @@ vitamina
 trigo
 chicote
 lobos
-
+pulso
 abusado
 agudo
 almirante
@@ -31348,7 +31348,7 @@ recolha
 retratos
 derramando
 prestigiado
-
+aviso
 quantidades
 raio
 estafeta
@@ -32363,7 +32363,7 @@ fervendo
 pedindo emprestado
 vagabundo
 talhante
-
+mais barato
 comunistas
 compara
 conceção
@@ -32862,7 +32862,7 @@ colesterol
 
 
 
-
+de preferência
 
 
 
@@ -32980,7 +32980,7 @@ cuidado
 
 
 
-
+espiar
 
 
 
@@ -35624,7 +35624,7 @@ nível
 convite
 profissões
 profissão
-
+=
 mas
 claro
 parabéns
@@ -35692,8 +35692,8 @@ imaculado
 cruzado
 Cárcere
 arcanita
-
-
+=
+=
 arrombar
 vocês
 provavelmente
@@ -35715,7 +35715,7 @@ solando
 spammado
 bruxos
 jogadores sociais
-
+=
 ter
 qui
 
@@ -35723,14 +35723,14 @@ papo furado
 resoluto
 relogou
 palas
-
+=
 energia
 fender armadura
 curandeiros
 dissipar
 deixa eu
 personagem
-
+=
 já disse tudo
 Cristo
 
@@ -35772,11 +35772,11 @@ cocô
 colares
 sangues
 seg
-
-
+=
+=
 arrombar
 do mendigo
-
+=
 leiloeiro
 arrombar
 

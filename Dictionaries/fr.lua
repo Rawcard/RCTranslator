@@ -656,7 +656,7 @@ Agro bourdons
 agro protecteurs
 agro protecteurs aura
 agro protecteurs script
-
+=
 Ah-ha
 hahaha
 ahaha
@@ -1127,7 +1127,7 @@ Amulette de la vie fluide
 Amulette de la lune
 Amulette de vérivision
 Rituel de l'amulette
-
+un
 un honneur
 an windfur chat prompt
 an windfur compagnon aura
@@ -1402,7 +1402,7 @@ partout
 
 aod spécial
 aod spécial - vegard
-
+=
 cap AoE
 dégâts de zone
 soin de zone
@@ -6977,7 +6977,7 @@ Purification du chaudron
 Corde du chaudron
 Sélectionneur de chaudron
 Touiller le chaudron
-
+=
 cause et effet
 Rendre fou
 causé
@@ -10831,7 +10831,7 @@ darmuk tuer crédit pulse
 darmuk tuer crédit à Maître
 Vigilance de Darmuk
 Sabre-de-nuit darnassien
-
+=
 Pennon d'aspirant de Darnassus
 Bannière de Darnassus
 Champion de Darnassus
@@ -12193,7 +12193,7 @@ Déconnexion
 déconnecté
 encore déconnecté
 disconnected de serveur
-
+=
 Visuel de la vague discordante
 réduction
 Découvrir
@@ -17640,7 +17640,7 @@ Pas de la forêt
 forêt ça va
 Talisman de prévoyance
 pour toujours
-
+=
 Crédit de la forge
 Braise de forge
 Feu de forge
@@ -18567,14 +18567,14 @@ Gantelets de dévotion déliée
 donné
 gavis greyshield crédit
 Briserune de Gavrock
-
+=
 gazban eau forme
 regard
 regard de occu'thar
 regard de le banshee
 regard de le betrayer
 regard de le noir prince
-
+=
 gdkp courir
 
 équipement
@@ -20198,7 +20198,7 @@ frapper2
 frappe fermer à maison
 frappe différent
 
-
+=
 hockey
 pute
 
@@ -21810,7 +21810,7 @@ Niveau d’objet minimum
 minage
 
 
-
+=
 
 miroir
 miroir image
@@ -22393,7 +22393,7 @@ hors ligne pour a pendant
 souvent
 souvent2
 og joueur
-
+=
 Oh allez
 Oh là là
 oh homme
@@ -22662,7 +22662,7 @@ panique attaque
 pantalon
 papier
 
-
+=
 Pardon
 
 parc
@@ -22813,7 +22813,7 @@ furieux
 
 
 endroit
-
+=
 endroits
 peste sangsue
 peste frappe
@@ -23118,7 +23118,7 @@ Quête terminée
 quête échoué
 quête giver
 Quêtes
-
+=
 questionable choix
 quêtes
 file
@@ -23442,7 +23442,7 @@ droite tour
 droit2
 
 anneau
-
+=
 rip éteint
 rip le bandaid off
 
@@ -23689,7 +23689,7 @@ seconde temps
 Second souffle
 deuxième2
 Secondaires
-
+=
 Arme secrète
 Les secrets de l'empire
 voir
@@ -26401,11 +26401,11 @@ monsieur
 
 
 nan
-
+=
 appelant
 
 
-
+=
 vais
 veux
 donne-moi
@@ -26439,7 +26439,7 @@ cas
 y compris
 hommes
 boulot
-
+=
 utilise
 par
 cours
@@ -26475,14 +26475,14 @@ tableau
 coût
 semble
 problème
-
+=
 résultats
 terme
 
 
 inclure
 
-
+=
 arrivé
 personnel
 sécurité
@@ -26531,7 +26531,7 @@ actuellement
 course à pied
 sembler
 simplement
-
+=
 a commencé
 silhouette
 ceux-là
@@ -26595,7 +26595,7 @@ sécurité
 équipes
 annoncé
 demandant
-
+=
 continué
 coûte
 conçu
@@ -26656,7 +26656,7 @@ directement
 conduite
 plus grand
 le plus grand
-
+=
 remarquer
 planification
 montré
@@ -26812,7 +26812,7 @@ goût
 décisions
 entré
 entièrement
-
+je vais
 
 liens
 compte
@@ -26893,7 +26893,7 @@ intérêts
 interne
 lettres
 écoutant
-
+=
 meute
 enregistré
 relativement
@@ -26919,7 +26919,7 @@ facteurs
 faute
 poser
 lumières
-
+=
 mélangé
 correctement
 réduit
@@ -26976,7 +26976,7 @@ parfaitement
 recommander
 référé
 chercher
-
+=
 incapable
 vexé
 aile
@@ -27076,7 +27076,7 @@ assister
 choisit
 profondeur
 gagné
-
+=
 expériences
 
 en route
@@ -27331,7 +27331,7 @@ tribunal
 université
 
 développement
-
+=
 médias
 
 politique
@@ -27704,7 +27704,7 @@ intitulé
 allons-y
 prêts
 plastique
-
+=
 âgé
 
 
@@ -27790,7 +27790,7 @@ idéal
 blessures
 
 
-
+=
 cueillir
 ravi
 procédure
@@ -27823,7 +27823,7 @@ bureau
 épisodes
 agriculteurs
 terrain
-
+utile
 horreur
 étiquette
 verrouillé
@@ -27886,7 +27886,7 @@ montants
 confort
 contrôles
 fissure
-
+=
 
 ingénieurs
 aliments
@@ -28020,13 +28020,13 @@ façonné
 
 
 matières
-
+c'est nul
 
 valide
 
 présumé
 
-
+=
 flic
 ruisseau
 émotions
@@ -28771,7 +28771,7 @@ touchant
 
 rebondissement
 chômage
-
+unité
 téléspectateurs
 vents
 réveillé
@@ -29170,7 +29170,7 @@ criminels
 récolte
 personnes âgées
 éliminer
-
+meilleur
 subventions
 
 informer
@@ -29836,7 +29836,7 @@ diagnostiqué
 
 tremper
 troublant
-
+=
 robes
 
 éliminé
@@ -30017,7 +30017,7 @@ survivant
 ainsi
 seuil
 pneus
-
+=
 tribus
 coffre
 incertitude
@@ -30136,7 +30136,7 @@ harcèlement
 chapeaux
 insérer
 alcool fort
-
+=
 appareillé
 foiré
 musicien
@@ -30279,7 +30279,7 @@ fossile
 
 fret
 générant
-
+=
 honnêteté
 inapproprié
 nourrisson
@@ -30672,7 +30672,7 @@ bond
 localiser
 serrures
 gère
-
+=
 modélisation
 
 
@@ -30910,7 +30910,7 @@ surnom
 observateur
 au large
 facultatif
-
+=
 garé
 pâte
 pionnier
@@ -31107,7 +31107,7 @@ positivement
 empêche
 profils
 poursuivi
-
+=
 
 assis
 
@@ -32980,7 +32980,7 @@ délinquant
 
 chevauchement
 
-
+jeter un œil
 pentagone
 poterie
 
@@ -33904,7 +33904,7 @@ critiquer
 
 
 
-
+=
 
 
 
@@ -35677,10 +35677,10 @@ brassard
 enchantements
 montée de niveau
 montée de niveau
-
-
+=
+=
 endu
-
+=
 force
 puissance des sorts
 paladin sacré
@@ -35691,9 +35691,9 @@ canadien
 immaculé
 croisé
 Prison
-
-
-
+=
+=
+=
 crochetage de serrure
 vous tous
 sûrement
@@ -35730,13 +35730,13 @@ soigneurs
 dissipation
 laisse-moi
 perso
-
+=
 bref
-
+=
 Jésus
 pet
 promulguer
-
+=
 métier à tisser
 de sa femme
 mendiant
@@ -35749,7 +35749,7 @@ transmu
 où est
 le temps
 marche
-
+=
 nuggets
 Hurlevent
 PV
@@ -35766,19 +35766,19 @@ parce que
 tunique
 ancien
 papas
-
+=
 républicains
 caca
 colliers
 sangs
 s
-
-
+=
+=
 crochetage
 du clochard
-
+=
 commissaire-priseur
 crocheter
-
+=
 ooh
 ]==])

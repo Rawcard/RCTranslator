@@ -1,3 +1,10 @@
+# RC-Translator 3.4.68
+
+- **Every language now translates over 90% of real trade chat** (93–94% across all the chat logs so far; it was 87–93%).
+- **Articles:** languages that have no "the" or "a" (Czech, Polish, Russian, Finnish, Turkish, Indonesian and more) now drop them instead of leaving the English word in the sentence, and no double spaces are left behind. *the* also fixed for Italian (il) and Portuguese (o), *a/an* for German (ein).
+- **Words that are the same as in English** (murloc, PvP, DPS, HP, GIF, Discord, Darnassus, solo, info, twink, lol...) now count as translated in the Latin-script languages, without making English chat look like that language to the detector.
+- **40 more chat words** filled in where they were missing: *I'll, finest, cheapest, helpful, peek, preferably, keyboard, mouse, wrist, weekend, soundtrack, guilds, warriors, rogues, veteran, goblin, swap, cleanse* and more.
+
 # RC-Translator 3.4.67
 
 - **Words from an eighth trade chat log**: *SW* (Stormwind), *darn* (Darnassus), *HP, wep, mobs, LP, stunlock, sec, OG, ikr, coz, huntard, auctioneer, necks, bloods, tunic, parsing* and chat talk like *childrens, dads, california, democrats, republicans*, plus missing translations for *Darnassus, Ironforge, PvP, comrade, beware, tame, goblin, GIF, online, tents, lotus* and more.

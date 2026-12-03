@@ -656,7 +656,7 @@ agro drones
 agro védelmezők
 agro védelmezők aura
 agro védelmezők script
-
+=
 Aha
 
 
@@ -1402,7 +1402,7 @@ bárhol
 
 aod különleges
 aod különleges - vegard
-
+=
 aoe határ
 aoe sebzés
 aoe gyógyít
@@ -2705,7 +2705,7 @@ aysa lezuhant hajó őrző aura
 aysa őrző aura
 aysa szél chamber őrző aura
 
-
+=
 azeroth égő
 azil vizuális
 azjentus bm mondd 000
@@ -10249,7 +10249,7 @@ cub's cravings befejezés
 cube sugár
 cube felrobban
 cube föld állapot
-
+felszarvazott
 cudgel saronite igazság
 jelzés anduin interrogation
 jelzés dragonmaw minions eltűnés
@@ -10831,7 +10831,7 @@ darmuk ölj kredit lüktetés
 darmuk ölj kredit mester
 darmuk's éberség
 
-
+=
 darnassus jelölt zászló
 darnassus zászló
 darnassus bajnok
@@ -12704,7 +12704,7 @@ dowse örök láng
 
 szundikálás
 dozing aura késés
-
+=
 dps varázsló krit sebzés bonus
 dps ellenőriz
 dps gyorsabb
@@ -18574,7 +18574,7 @@ pillantás occu'thar
 pillantás a banshee
 pillantás a betrayer
 pillantás a fekete herceg
-
+=
 gdkp fuss
 GDP
 felszerelés
@@ -20198,7 +20198,7 @@ találat2
 hits zárd otthon
 hits különböző
 
-
+=
 hoki
 
 
@@ -22662,7 +22662,7 @@ pánik támadás
 nadrág
 papír
 bénulás
-
+paraszociális
 Tessék
 Párizs
 park
@@ -23102,7 +23102,7 @@ tesz
 puts dolgok -ban context
 puts dolgok -ban perspektíva
 
-
+=
 pvp játék
 pvp erő
 
@@ -26405,7 +26405,7 @@ aha igen
 hívás
 rózsa
 kapott
-
+=
 fog
 akarok
 add ide
@@ -26488,7 +26488,7 @@ személyes
 biztonság
 pár
 történik
-
+=
 privát
 problémák
 jogok
@@ -26812,7 +26812,7 @@ stressz
 döntések
 belépett
 teljes mértékben
-
+majd
 kezdeti
 linkek
 számít
@@ -26893,7 +26893,7 @@ lyuk
 belső
 levelek
 hallgatom
-
+=
 falka
 felvett
 viszonylag
@@ -28020,7 +28020,7 @@ formázott
 pörgés
 stílusok
 tantárgyak
-
+szar
 alkalmas
 érvényes
 mezőgazdaság
@@ -28527,7 +28527,7 @@ meggyőz
 eltűnt
 
 
-
+szövetség
 költségvetési
 gyám
 hajléktalan
@@ -28771,7 +28771,7 @@ megható
 tranzakciók
 fordulat
 munkanélküliség
-
+egység
 nézők
 szelek
 felébredt
@@ -29836,7 +29836,7 @@ dízel
 
 mártani
 zavaró
-
+=
 
 
 kiejtett
@@ -32363,7 +32363,7 @@ felszerelni
 
 
 
-
+legolcsóbb
 
 
 
@@ -32862,7 +32862,7 @@ rémálmok
 
 
 
-
+lehetőleg
 
 
 
@@ -32980,7 +32980,7 @@ vigyázat
 
 
 
-
+bekukkant
 
 
 
@@ -35692,7 +35692,7 @@ elitizmus
 keresztes
 Börtön
 arkanit
-
+=
 murlocok
 zárat feltörni
 ti mind
@@ -35752,7 +35752,7 @@ menetelés
 könyörtelen
 nuggetek
 stormwind
-
+=
 gyerek
 gyerekeknek való
 Kalifornia
@@ -35772,11 +35772,11 @@ kakilni
 nyakláncok
 vérek
 mp
-
+=
 mobok
 zárnyitás
 csavargóé
-
+=
 árverező
 feltörni
 anál

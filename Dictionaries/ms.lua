@@ -45,7 +45,7 @@ RCT_PACK("ms", "Malay (Bahasa Melayu)", [==[
 7th legiun rantai senjata
 80 yd tali
 
-
+∅
 dingin berlari naik kamu tulang belakang
 tutup panggil
 umum batu
@@ -656,7 +656,7 @@ agro drones
 agro pelindung
 agro pelindung aura
 agro pelindung skrip
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ jimat dari mengalir hidup
 jimat dari bulan
 jimat dari truesight
 jimat ritual
-sebuah
+∅
 sebuah kehormatan
 sebuah windfur kucing prompt
 sebuah windfur pendamping aura
@@ -2705,7 +2705,7 @@ Aysa macet kapal penjaga aura
 aysa penjaga aura
 Aysa angin ruang penjaga aura
 
-
+=
 azeroth terbakar
 azil visual
 azjentus bm bilang 000
@@ -3494,7 +3494,7 @@ bestowal dari moltenfist
 bestowal dari shadowforge
 bestowal dari thaurissan
 taruhan
-
+=
 beta jantan
 bethekk's berkat
 bethod's pedang tantangan
@@ -10831,7 +10831,7 @@ darmuk bunuh kredit denyut
 darmuk bunuh kredit ke tuan
 darmuk's kewaspadaan
 
-
+=
 darnassus aspirant's panji
 darnassus panji
 darnassus juara
@@ -12704,7 +12704,7 @@ dowse abadi nyala
 
 
 dozing aura tunda
-
+=
 dps pelempar krit kerusakan bonus
 dps periksa
 
@@ -18567,14 +18567,14 @@ sarung tangan dari unbound pengabdian
 memberi
 gavis greyshield kredit
 
-
+=
 gazban air bentuk
 tatapan
 tatapan dari occu'thar
 tatapan dari banshee
 tatapan dari betrayer
 tatapan dari hitam pangeran
-
+=
 gdkp lari
 
 perlengkapan
@@ -19857,7 +19857,7 @@ serikat website
 serikat2
 
 Rakan guild
-
+guild
 Rasa bersalah
 bersalah
 senjata
@@ -20198,7 +20198,7 @@ pukul2
 pukul tutup ke rumah
 pukul berbeda
 
-
+=
 
 
 
@@ -21119,7 +21119,7 @@ kunci
 kunci level
 kunci titik
 
-
+papan ketik
 
 tendang
 tendang bahan peledak
@@ -22393,7 +22393,7 @@ luring untuk a sementara
 sering
 sering2
 og pemain
-
+=
 Alah biar betul
 Alamak
 oh pria
@@ -22662,7 +22662,7 @@ panik serang
 celana
 kertas
 kelumpuhan
-
+parasosial
 Maaf, apa tadi
 
 taman
@@ -23102,7 +23102,7 @@ letak
 letak hal di context
 letak hal di perspektif
 
-
+=
 pvp permainan
 pvp kekuatan
 ledakan api
@@ -24815,7 +24815,7 @@ itu salah
 itu a klip
 itu semua bos
 itu pergi di milikku kompilasi
-
+∅
 
 area adalah secure
 sebagai
@@ -25322,7 +25322,7 @@ dua kali
 Dua kali lebih laju
 kembar consorts
 kembar puncak
-
+=
 kembarraja
 putar dan giliran
 
@@ -26205,7 +26205,7 @@ ya3
 kemarin
 belum
 
-
+=
 yo teman-teman
 
 
@@ -26405,7 +26405,7 @@ yoi
 memanggil
 mawar
 
-
+=
 bakal
 mau
 kasih aku
@@ -26482,7 +26482,7 @@ tarikh
 laman
 menyertakan
 ibu bapa
-
+=
 terjadi
 pribadi
 keselamatan
@@ -26531,7 +26531,7 @@ asing
 ras
 tampak
 hanya
-
+=
 mula
 sosok
 yang itu
@@ -26812,7 +26812,7 @@ rasa
 keputusan
 masuk
 seluruhnya
-
+aku akan
 awal
 pautan
 penting
@@ -26976,7 +26976,7 @@ dengan sempurna
 merekomendasikan
 dirujuk
 mencari
-
+=
 tidak mampu
 marah
 sayap
@@ -26987,7 +26987,7 @@ hiburan
 ladang
 barang
 menggantung
-
+=
 terutamanya
 maksimum
 menawarkan
@@ -27751,7 +27751,7 @@ keanggotaan
 provinsi
 dibeli
 
-
+=
 
 ekstensi
 pinggul
@@ -27823,7 +27823,7 @@ meja
 episode
 
 lahan
-
+membantu
 horor
 
 terkunci
@@ -28366,7 +28366,7 @@ KTT
 tenggorokan
 tersentuh
 kunjungan
-
+para prajurit
 akuntansi
 
 binatang buas
@@ -29170,7 +29170,7 @@ ruang kelas
 
 lansia
 menghilangkan
-
+terbaik
 
 
 memberi tahu
@@ -29836,7 +29836,7 @@ didiagnosis
 dimensi
 mencelupkan
 meresahkan
-
+=
 
 efektivitas
 tersingkir
@@ -30672,7 +30672,7 @@ lompatan
 menemukan lokasi
 kunci pintu
 
-
+massa
 pemodelan
 motif
 lingkungan sekitar
@@ -30910,7 +30910,7 @@ julukan
 pengamat
 lepas pantai
 opsional
-
+=
 diparkir
 tempel
 pelopor
@@ -31348,7 +31348,7 @@ penjemputan
 
 
 bergengsi
-
+arahan
 
 
 estafet
@@ -32169,7 +32169,7 @@ terpenuhi
 pada dasarnya
 
 nyali
-
+rambut
 
 suami-suami
 ideologis
@@ -35692,14 +35692,14 @@ murni
 tentara salib
 Penjara
 arkanit
-
+=
 murloc-murloc
 membobol kunci
 kalian semua
 rasanya
 prasyarat
 syarat
-
+=
 pelukan
 peluk-pelukan
 dipeluk
@@ -35715,7 +35715,7 @@ main solo
 nyepam
 penyihir gelap
 pemain sosial
-
+=
 Sel
 Kam
 neraka
@@ -35752,7 +35752,7 @@ pawai
 tak terelakkan
 nugget
 badaiangin
-
+=
 anak-anak
 anak-anak
 
@@ -35772,13 +35772,13 @@ eek
 kalung
 darah
 dtk
-
+=
 mob
 buka kunci
 gelandangan
-
+=
 juru lelang
 membuka
 
-
+=
 ]==])

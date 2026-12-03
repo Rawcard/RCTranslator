@@ -45,7 +45,7 @@ RCT_PACK("cs", "Czech (Čeština)", [==[
 7th legie řetěz puška
 80 yard vodítko
 
-
+∅
 chlad běží nahoru tvůj páteř
 zavři volání
 běžný kámen
@@ -656,7 +656,7 @@ agro drones
 agro ochránci
 agro ochránci aura
 agro ochránci script
-
+=
 Aha
 
 
@@ -1127,7 +1127,7 @@ amulet z tekoucí život
 amulet z měsíc
 amulet z truesight
 amulet ritual
-jeden
+∅
 jeden čest
 jeden windfur kočka prompt
 jeden windfur společník aura
@@ -1402,7 +1402,7 @@ kdekoli
 
 aod speciální
 aod speciální - vegard
-
+=
 aoe limit
 aoe poškození
 aoe lécit
@@ -2705,7 +2705,7 @@ aysa zřítil loď strážce aura
 aysa strážce aura
 aysa vítr chamber strážce aura
 
-
+=
 azeroth hořící
 azil vizuální
 azjentus bm řekni 000
@@ -10249,7 +10249,7 @@ cub's cravings dokončení
 cube paprsek
 cube vybuchni
 cube zem stav
-
+paroháč
 cudgel z saronite spravedlnost
 signál anduin interrogation
 signál dragonmaw minions k zmizení
@@ -10831,7 +10831,7 @@ darmuk zabij kredit puls
 darmuk zabij kredit k mistr
 darmuk's bdělost
 
-
+=
 darnassus aspiranta praporek
 darnassus prapor
 darnassus šampion
@@ -12193,7 +12193,7 @@ Odpojení
 odpojený
 disconnected znovu
 disconnected od server
-
+=
 discordant vlna vizuální
 sleva
 Objevit
@@ -12704,7 +12704,7 @@ dowse věčný plamen
 
 dřímání
 dozing aura zpoždění
-
+=
 dps sesilatel krit poškození bonus
 dps zkontroluj
 dps rychlejší
@@ -18567,14 +18567,14 @@ rukavice z unbound oddanost
 dal
 gavis greyshield kredit
 
-
+=
 gazban voda forma
 pohled
 pohled z occu'thar
 pohled z banshee
 pohled z betrayer
 pohled z černý princ
-
+=
 gdkp běž
 
 výbava
@@ -20198,7 +20198,7 @@ zásah2
 hits zavři k domov
 hits jiný
 
-
+=
 hokej
 
 
@@ -22662,7 +22662,7 @@ panika útok
 kalhoty
 papír
 paralýza
-
+parasociální
 Prosím
 paříž
 park
@@ -23102,7 +23102,7 @@ klade
 puts věci v context
 puts věci v perspektiva
 
-
+=
 pvp hraní
 pvp moc
 ohnivý výbuch
@@ -24815,7 +24815,7 @@ to je špatný
 thats clip
 thats vše bosses
 thats jde v můj compilation
-
+∅
 
 oblast je secure
 jako
@@ -25322,7 +25322,7 @@ dvakrát
 Dvakrát rychlejší
 dvojče consorts
 dvojče peaks
-
+=
 dvojčekrál
 twist a otoč
 
@@ -26405,7 +26405,7 @@ jop
 volání
 růže
 
-
+=
 budu
 chci
 dej mi
@@ -26488,7 +26488,7 @@ osobní
 bezpečnost
 pár
 stát se
-
+=
 soukromý
 problémy
 práva
@@ -26531,7 +26531,7 @@ cizí
 rasa
 zdát se
 prostě
-
+=
 začal
 postava
 ty
@@ -26812,7 +26812,7 @@ chuť
 rozhodnutí
 vstoupil
 zcela
-
+budu
 počáteční
 odkazy
 záleží
@@ -26893,7 +26893,7 @@ zájmy
 vnitřní
 dopisy
 poslouchám
-
+=
 smečka
 nahraný
 relativně
@@ -26987,7 +26987,7 @@ zábava
 pole
 zboží
 viset
-
+=
 hlavně
 
 nabízející
@@ -29170,7 +29170,7 @@ zločinci
 plodina
 starší lidé
 
-
+nejlepší
 granty
 incidenty
 informovat
@@ -30202,7 +30202,7 @@ zveřejnění
 likvidace
 osobitý
 zdokumentovaný
-
+dar
 tažený
 dron
 
@@ -31348,7 +31348,7 @@ vyzvednutí
 portréty
 nalévající
 prestižní
-
+výzva
 
 poloměr
 štafeta
@@ -32862,7 +32862,7 @@ dusit se
 
 
 
-
+nejlépe
 
 
 
@@ -32980,7 +32980,7 @@ pozor
 
 
 
-
+nakouknout
 
 
 
@@ -35692,7 +35692,7 @@ nedotčený
 křižák
 Žalář
 arkanit
-
+=
 murloci
 páčit zámek
 vy všichni
@@ -35723,7 +35723,7 @@ kecy
 neochvějný
 přihlásil se znovu
 paladinové
-
+=
 šťáva
 rozštípnout zbroj
 léčitelé
@@ -35752,7 +35752,7 @@ pochod
 neúprosný
 nugetky
 stormwind
-
+=
 dětská
 dětská
 Kalifornie
@@ -35772,11 +35772,11 @@ kakat
 náhrdelníky
 krve
 s
-
+=
 moby
 páčení zámků
 bezdomovcův
-
+=
 dražitel
 páčit
 anální
