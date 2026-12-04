@@ -20831,7 +20831,7 @@ en teu malla
 en teu posició
 en2
 en3
-
+ve
 incanter's protecció
 
 encarnació
@@ -21271,7 +21271,7 @@ aprenent experiència
 aprenent córrer
 aprèn
 cuir
-
+pelleter
 cuirtreballant
 marxar
 marxar grup
@@ -23117,7 +23117,7 @@ missió
 missió completar
 missió fallat
 missió giver
-
+missions
 pregunta
 questionable elecció
 missions
@@ -25574,7 +25574,7 @@ votar puntada
 vulnerabilitat
 vulnerable
 
-
+amb
 w proporció
 carro
 Espera
@@ -30226,7 +30226,7 @@ filtrat
 gent del lloc
 loteria
 magnitud
-
+menys
 
 òrgans
 
@@ -32155,7 +32155,7 @@ creïble
 determina
 dígit
 dinosaure
-
+condemnat
 drenatge
 equacions
 evolucionant
@@ -32828,7 +32828,7 @@ volàtil
 
 
 
-
+grandesa
 
 
 
@@ -35929,4 +35929,22 @@ tempesta de neu
 temps
 festivitats
 a
+=
+enganxar
+=
+disponible
+mats
+=
+=
+=
+nanos
+sobre
+=
+irrompible
+=
+monedes
+avisa'm
+=
+caram
+=
 ]==])

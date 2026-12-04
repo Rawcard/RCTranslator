@@ -23117,7 +23117,7 @@ görev
 görev complete
 görev başarısız
 görev giver
-
+görev yapma
 soru
 questionable seçim
 görevler
@@ -25574,7 +25574,7 @@ oy at
 savunmasızlık
 savunmasız
 
-
+ile
 w oran
 vagon
 beklemek
@@ -32155,7 +32155,7 @@ arızalar
 belirler
 rakam
 dinozor
-
+lanetli
 drenaj
 denklemler
 
@@ -32828,7 +32828,7 @@ değişken
 
 
 
-
+büyüklük
 
 
 
@@ -35929,4 +35929,22 @@ kar fırtınası
 hava
 şenlikler
 -de
+=
+takmak
+=
+mevcut
+malzeme
+=
+=
+=
+kankalar
+hakkında
+=
+kırılmaz
+=
+bozukluk
+haber ver
+=
+hay aksi
+=
 ]==])

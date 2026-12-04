@@ -20831,7 +20831,7 @@ i din post
 i din position
 i2
 i3
-
+kommer
 incanter's værn
 
 inkarnation
@@ -23117,7 +23117,7 @@ opgave
 opgave fuldfør
 opgave mislykkedes
 opgave giver
-
+=
 spørgsmål
 questionable valg
 opgaver
@@ -25574,7 +25574,7 @@ stemme spark
 sårbarhed
 sårbar
 
-
+med
 w forhold
 vogn
 vente
@@ -30226,7 +30226,7 @@ lækket
 lokale
 lotteri
 
-
+=
 bemærkende
 organer
 stikkontakt
@@ -32155,7 +32155,7 @@ afbildet
 bestemmer
 ciffer
 
-
+dømt
 dræning
 ligninger
 
@@ -35662,7 +35662,7 @@ låsedirkning
 låseboks
 låsebokse
 stakke
-
+=
 nerfet
 wow
 narret
@@ -35929,4 +35929,22 @@ snestorm
 väder
 festligheder
 ved
+=
+vedhæfte
+=
+tilgængelig
+mats
+=
+=
+=
+drenge
+om
+=
+ubrydelig
+=
+mønter
+sig til
+=
+pokkers
+=
 ]==])

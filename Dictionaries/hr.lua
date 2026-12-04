@@ -11354,7 +11354,7 @@ definitivno
 definitely posljednji igra
 definitely radi
 deflecting vjetrovi
-
+odbijanje
 deforestation kredit
 vješt ametrine
 vješt žar topaz
@@ -20831,7 +20831,7 @@ u tvoj pošta
 u tvoj pozicija
 u2
 u3
-
+dolazi
 incanter's zaštita
 
 utjelovljenje
@@ -23117,7 +23117,7 @@ zadatak
 zadatak dovrši
 zadatak neuspješan
 zadatak giver
-
+questanje
 pitanje
 questionable izbor
 zadaci
@@ -25574,7 +25574,7 @@ glas udari
 ranjivost
 ranjiv
 
-
+s
 w omjer
 kola
 čekati
@@ -29932,7 +29932,7 @@ postava
 matematički
 
 nokti
-
+najnoviji
 
 orah
 
@@ -30226,7 +30226,7 @@ procurio
 mještani
 lutrija
 
-
+=
 primjećujući
 organi
 utičnica
@@ -32828,7 +32828,7 @@ nestabilan
 
 
 
-
+veličina
 
 
 
@@ -35929,4 +35929,22 @@ snježna oluja
 vrijeme
 svečanosti
 kod
+=
+pričvrstiti
+=
+dostupno
+mati
+=
+=
+=
+frendovi
+o
+=
+neslomljiv
+=
+novčići
+javi
+=
+kvragu
+=
 ]==])

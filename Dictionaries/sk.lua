@@ -20831,7 +20831,7 @@ v tvoj krúžkové brnenie
 v tvoj pozícia
 v2
 v3
-
+ide
 incanter's ochrana
 
 vtelenie
@@ -21271,7 +21271,7 @@ učenie skúsenosť
 učenie bežať
 učí sa
 koža
-
+koželuh
 kožapracujúci
 odísť
 odísť skupina
@@ -23117,7 +23117,7 @@ kráľovná
 úloha dokončiť
 úloha zlyhal
 úloha giver
-
+questovanie
 otázka
 questionable voľba
 úlohy
@@ -25574,7 +25574,7 @@ hlasovať kopnúť
 zraniteľnosť
 zraniteľný
 
-
+s
 w pomer
 voz
 Počkaj
@@ -29932,7 +29932,7 @@ vynález
 matematický
 medzitým
 nechty
-
+najnovší
 
 orech
 protiľahlý
@@ -32828,7 +32828,7 @@ nestály
 
 
 
-
+veľkosť
 
 
 
@@ -35929,4 +35929,22 @@ snehová búrka
 počasie
 slávnosti
 na
+=
+pripojiť
+=
+dostupné
+maty
+=
+=
+=
+kamoši
+o
+=
+nezničiteľný
+=
+drobné
+daj vedieť
+=
+sakra
+=
 ]==])

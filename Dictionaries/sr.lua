@@ -11354,7 +11354,7 @@ Definitivno
 Definitivno poslednji igra
 Definitivno radi
 deflecting vetrovi
-
+odbijanje
 deforestation kredit
 vešt ametrine
 vešt žar topaz
@@ -20831,7 +20831,7 @@ u tvoj oklop
 u tvoj pozicija
 u2
 u3
-
+dolazi
 incanter's zaštita
 
 utjelovljenje
@@ -22867,7 +22867,7 @@ pleased na sretni ti
 obilje
 plenty of vreme
 zavjera twist
-
+=
 plus petnaest ključ
 plus deset ključ
 plus dvadeset ključ
@@ -23117,7 +23117,7 @@ zadatak
 zadatak završi
 zadatak neuspeo
 zadatak giver
-
+questanje
 pitanje
 questionable izbor
 zadaci
@@ -25574,7 +25574,7 @@ glasaj šut
 ranjivost
 ranjiv
 
-
+s
 w odnos
 kola
 Čekaj
@@ -29932,7 +29932,7 @@ postava
 matematički
 u međuvremenu
 nokti
-
+najnoviji
 
 orah
 
@@ -30226,7 +30226,7 @@ procurio
 mještani
 lutrija
 
-
+=
 primjećujući
 organi
 utičnica
@@ -32828,7 +32828,7 @@ nestabilan
 
 
 
-
+veličina
 
 
 
@@ -35929,4 +35929,22 @@ snježna oluja
 vreme
 svečanosti
 na
+=
+pričvrstiti
+=
+dostupno
+mati
+=
+=
+=
+frendovi
+o
+=
+neslomljiv
+=
+novčići
+javi
+=
+kvragu
+=
 ]==])

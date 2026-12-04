@@ -20831,7 +20831,7 @@ sinun posti
 sinun sijainti
 2
 3
-
+tulossa
 incanter's suoja
 
 ruumiillistuma
@@ -23117,7 +23117,7 @@ tehtävä
 tehtävä suorita
 tehtävä epäonnistui
 tehtävä giver
-
+questaus
 kysymys
 questionable valinta
 tehtävät
@@ -25574,7 +25574,7 @@ oksentelu
 haavoittuvuus
 haavoittuva
 
-
+kanssa
 w suhde
 vaunu
 odottaa
@@ -29932,7 +29932,7 @@ keksintö
 matemaattinen
 
 kynnet
-
+uusin
 siitä huolimatta
 pähkinä
 vastakkainen
@@ -32155,7 +32155,7 @@ viat
 ratkaisee
 
 dinosaurus
-
+tuhoon tuomittu
 kuivatus
 yhtälöt
 
@@ -32828,7 +32828,7 @@ epävakaa
 
 
 
-
+suuruus
 
 
 
@@ -35929,4 +35929,22 @@ lumimyrsky
 sää
 juhlallisuudet
 luona
+=
+kiinnittää
+=
+saatavilla
+matsku
+=
+=
+=
+jätkät
+noin
+=
+särkymätön
+=
+kolikot
+kerro
+=
+hitsi
+=
 ]==])

@@ -21271,7 +21271,7 @@ aprendendo experiência
 aprendendo correr
 
 couro
-
+coureiro
 Couraria
 sair
 sair grupo
@@ -23077,7 +23077,7 @@ Espancar
 Empolgado
 socando acima peso
 socando abaixo peso
-
+punição
 puro
 
 
@@ -25574,7 +25574,7 @@ votar chute
 
 
 
-
+com
 w proporção
 
 esperar
@@ -30226,7 +30226,7 @@ divulgado
 habitantes locais
 lotaria
 
-
+menos
 notando
 órgãos
 tomada
@@ -32155,7 +32155,7 @@ defeitos
 determina
 dígito
 dinossauro
-
+condenado
 drenagem
 equações
 evoluindo
@@ -32828,7 +32828,7 @@ volátil
 
 
 
-
+grandeza
 
 
 
@@ -35929,4 +35929,22 @@ tempestade de neve
 Clima
 festividades
 em
+=
+anexar
+=
+disponível
+mats
+=
+=
+=
+manos
+sobre
+=
+inquebrável
+=
+moedas
+me avisa
+=
+caramba
+=
 ]==])

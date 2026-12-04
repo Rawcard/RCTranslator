@@ -21271,7 +21271,7 @@ lernend Erfahrung
 lernend laufen
 
 leder
-
+Lederer
 Lederverarbeitung
 verlassen
 verlassen Gruppe
@@ -23077,7 +23077,7 @@ Zuschlagen
 Voll motiviert
 schlagend oben Gewicht
 schlagend unten Gewicht
-
+Strafe
 rein
 
 reinigen
@@ -25574,7 +25574,7 @@ abstimmen Tritt
 
 verwundbar
 
-
+mit
 w Verhältnis
 Wagen
 warten
@@ -29932,7 +29932,7 @@ Aufstellung
 mathematisch
 inzwischen
 Nägel
-
+neueste
 nichtsdestotrotz
 
 gegnerisch
@@ -30226,7 +30226,7 @@ durchgesickert
 Einheimische
 Lotterie
 Größenordnung
-
+=
 feststellend
 Organe
 Steckdose
@@ -30662,7 +30662,7 @@ altmodisch
 ratend
 Kaugummi
 
-
+Jäger
 
 
 
@@ -31714,7 +31714,7 @@ Methodik
 Monitore
 
 Nickerchen
-
+=
 Nominierungen
 nummeriert
 Opfergaben
@@ -32828,7 +32828,7 @@ füllt
 Reibung
 erfüllend
 
-
+Größe
 gegrillt
 
 
@@ -35662,7 +35662,7 @@ Schlossknacken
 Schließkassette
 Schließkassetten
 Stapel
-
+=
 generft
 wow
 ausgetrickst
@@ -35929,4 +35929,22 @@ Schneesturm
 Wetter
 Festlichkeiten
 an
+=
+anbringen
+=
+verfügbar
+Mats
+=
+=
+=
+Jungs
+über
+=
+unzerbrechlich
+=
+Nickel
+sag Bescheid
+=
+verdammt
+=
 ]==])

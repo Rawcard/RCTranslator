@@ -20831,7 +20831,7 @@ w twój poczta
 w twój pozycja
 w2
 w3
-
+nadchodzi
 incanter's osłona
 
 wcielenie
@@ -23117,7 +23117,7 @@ zadanie
 zadanie ukończ
 zadanie nieudany
 zadanie giver
-
+questowanie
 pytanie
 questionable wybór
 zadania
@@ -25574,7 +25574,7 @@ głos wyrzuć
 podatność
 bezbronny
 
-
+z
 w stosunek
 wóz
 czekać
@@ -29932,7 +29932,7 @@ wynalazek
 matematyczny
 tymczasem
 paznokcie
-
+najnowszy
 
 orzech
 
@@ -30226,7 +30226,7 @@ wyciekły
 miejscowi
 loteria
 wielkość
-
+=
 zauważając
 narządy
 
@@ -32828,7 +32828,7 @@ niestabilny
 
 
 
-
+wielkość
 
 
 
@@ -35929,4 +35929,22 @@ burza śnieżna
 pogoda
 uroczystości
 przy
+=
+dołączać
+=
+dostępne
+maty
+=
+=
+=
+ziomki
+o
+=
+niezniszczalny
+=
+grosze
+daj znać
+=
+kurczę
+=
 ]==])

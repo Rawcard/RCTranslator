@@ -20831,7 +20831,7 @@ v tvůj pošta
 v tvůj pozice
 v2
 v3
-
+jde
 incanter's ochrana
 
 inkarnace
@@ -23117,7 +23117,7 @@ královna
 úkol dokonči
 úkol neúspěšný
 úkol giver
-
+questování
 otázka
 questionable volba
 úkoly
@@ -25574,7 +25574,7 @@ hlas kopni
 zranitelnost
 zranitelný
 
-
+s
 w poměr
 vůz
 čekat
@@ -29932,7 +29932,7 @@ sestava
 matematický
 
 nehty
-
+nejnovější
 
 ořech
 protilehlý
@@ -32828,7 +32828,7 @@ nestálý
 
 
 
-
+velikost
 
 
 
@@ -35929,4 +35929,22 @@ sněhová bouře
 počasí
 slavnosti
 u
+=
+připojit
+=
+dostupné
+maty
+=
+=
+=
+kámoši
+o
+=
+nezničitelný
+=
+drobáky
+dej vědět
+=
+sakra
+=
 ]==])

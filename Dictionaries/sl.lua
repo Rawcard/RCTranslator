@@ -20831,7 +20831,7 @@ v tvoj verižnina
 v tvoj položaj
 v2
 v3
-
+prihaja
 incanter's varovanje
 
 utelešenje
@@ -21271,7 +21271,7 @@ učenje izkušnje
 učenje teci
 se uči
 usnje
-
+usnjar
 usnjedela
 zapusti
 zapusti skupina
@@ -23117,7 +23117,7 @@ naloga
 naloga dokončaj
 naloga spodletel
 naloga giver
-
+questanje
 vprašanje
 questionable izbira
 naloge
@@ -25574,7 +25574,7 @@ glasuj brca
 ranljivost
 ranljiv
 
-
+z
 w razmerje
 voz
 Počakaj
@@ -29932,7 +29932,7 @@ postava
 matematičen
 
 nohti
-
+najnovejši
 
 oreh
 
@@ -30226,7 +30226,7 @@ prijaznost
 domačini
 loterija
 
-
+=
 ugotavljajoč
 organi
 
@@ -32828,7 +32828,7 @@ nestanoviten
 
 
 
-
+veličina
 
 
 
@@ -35929,4 +35929,22 @@ snežni vihar
 vreme
 praznovanja
 pri
+=
+pritrditi
+=
+na voljo
+mati
+=
+=
+=
+frendi
+o
+=
+nezlomljiv
+=
+kovanci
+javi
+=
+presneto
+=
 ]==])

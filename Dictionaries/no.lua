@@ -20831,7 +20831,7 @@ i din post
 i din posisjon
 i2
 i3
-
+kommer
 incanter's vern
 
 inkarnasjon
@@ -23117,7 +23117,7 @@ oppdrag
 oppdrag fullfør
 oppdrag mislyktes
 oppdrag giver
-
+=
 spørsmål
 questionable valg
 oppdrag
@@ -25574,7 +25574,7 @@ stemme spark
 sårbarhet
 sårbar
 
-
+med
 w forhold
 vogn
 vente
@@ -29932,7 +29932,7 @@ laguttak
 matematisk
 
 negler
-
+nyeste
 
 nøtt
 
@@ -30226,7 +30226,7 @@ lekket
 
 lotteri
 størrelsesorden
-
+=
 bemerkende
 organer
 stikkontakt
@@ -32155,7 +32155,7 @@ skildret
 
 siffer
 
-
+dømt
 drenering
 ligninger
 
@@ -35662,7 +35662,7 @@ låsdirking
 låseskrin
 låseskrin flere
 stabler
-
+=
 nerfet
 oi
 lurt
@@ -35929,4 +35929,22 @@ snøstorm
 väder
 festligheter
 ved
+=
+feste
+=
+tilgjengelig
+mats
+=
+=
+=
+gutta
+om
+=
+uknuselig
+=
+mynter
+si ifra
+=
+pokker
+=
 ]==])

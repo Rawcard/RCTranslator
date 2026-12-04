@@ -5144,7 +5144,7 @@ bos bisik ke ketuk daftar
 bos2
 bos3
 bos
-
+=
 keduanya
 keduanya dan
 keduanya sisi
@@ -20831,7 +20831,7 @@ di milikmu surat
 di milikmu posisi
 di2
 di3
-
+datang
 incanter's tangkal
 
 
@@ -21271,7 +21271,7 @@ belajar pengalaman
 belajar lari
 
 kulit
-
+penyamak
 kulitbekerja
 tinggalkan
 pergi grup
@@ -25574,7 +25574,7 @@ pilih tendang
 kerentanan
 rentan
 
-
+dengan
 w rasio
 gerobak
 tunggu
@@ -29932,7 +29932,7 @@ susunan pemain
 matematis
 
 kuku
-
+terbaru
 
 
 berlawanan
@@ -30226,7 +30226,7 @@ bocor
 penduduk setempat
 lotre
 besaran
-
+=
 mencatat
 organ
 stopkontak
@@ -30662,7 +30662,7 @@ bermimpi
 menebak
 permen karet
 hobi
-
+pemburu
 idola
 ilusi
 
@@ -35929,4 +35929,22 @@ badai salju
 cuaca
 perayaan
 di
+=
+memasang
+=
+tersedia
+bahan
+=
+=
+=
+bro
+tentang
+=
+tak terpecahkan
+=
+receh
+kabari
+=
+sial
+=
 ]==])

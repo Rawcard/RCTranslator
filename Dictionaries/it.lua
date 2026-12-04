@@ -21271,7 +21271,7 @@ imparando esperienza
 imparando corri
 
 cuoio
-
+conciatore
 Conciatura
 partire
 lascia gruppo
@@ -23077,7 +23077,7 @@ Pugno
 Carico
 colpendo sopra peso
 colpendo sotto peso
-
+punizione
 puro
 purgatorio
 epurazione
@@ -25574,7 +25574,7 @@ voto calcio
 
 
 
-
+con
 w rapporto
 
 aspettare
@@ -30226,7 +30226,7 @@ trapelato
 gente del posto
 lotteria
 
-
+meno
 notando
 organi
 
@@ -32155,7 +32155,7 @@ raffigurato
 determina
 cifra
 dinosauro
-
+condannato
 drenaggio
 equazioni
 evolvendo
@@ -32828,7 +32828,7 @@ volubile
 
 
 
-
+grandezza
 
 
 
@@ -35929,4 +35929,22 @@ tempesta di neve
 Ambiente
 festività
 a
+=
+attaccare
+=
+disponibile
+mats
+=
+=
+=
+ragazzi
+riguardo
+=
+indistruttibile
+=
+monetine
+fammi sapere
+=
+accidenti
+=
 ]==])

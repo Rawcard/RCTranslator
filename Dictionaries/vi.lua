@@ -5144,7 +5144,7 @@ trùm thì thầm đến chạm danh sách
 trùm2
 trùm3
 trùm
-
+=
 cả hai
 cả hai và
 cả hai sides
@@ -20831,7 +20831,7 @@ trong của bạn thư
 trong của bạn vị trí
 trong2
 trong3
-
+đang tới
 incanter's bùa hộ
 
 
@@ -23077,7 +23077,7 @@ kéo của bạn trọng lượng
 Máu lửa lắm
 punching trên trọng lượng
 punching dưới trọng lượng
-
+hình phạt
 tinh khiết
 
 thanh trừng
@@ -23117,7 +23117,7 @@ nhiệm vụ
 nhiệm vụ complete
 nhiệm vụ thất bại
 nhiệm vụ giver
-
+làm nhiệm vụ
 câu hỏi
 questionable lựa chọn
 nhiệm vụ
@@ -25574,7 +25574,7 @@ bỏ phiếu đá
 điểm yếu
 dễ bị tổn thương
 
-
+với
 w tỷ lệ
 xe ngựa
 đợi
@@ -29932,7 +29932,7 @@ phát minh
 
 trong khi đó
 
-
+mới nhất
 
 
 đối lập
@@ -30550,7 +30550,7 @@ nhồi
 đáng kể về
 ngoại ô
 
-
+ngón chân
 chạm bóng ghi điểm
 
 chuyến đi bộ dài
@@ -30662,7 +30662,7 @@ máy phát điện
 đoán
 kẹo cao su
 
-
+thợ săn
 thần tượng
 ảo ảnh
 không chính xác
@@ -35929,4 +35929,22 @@ bão tuyết
 thời tiết
 lễ hội
 tại
+=
+gắn
+=
+có sẵn
+nguyên liệu
+=
+=
+=
+anh em
+về
+=
+không thể phá vỡ
+=
+tiền xu
+báo mình
+=
+chết tiệt
+=
 ]==])

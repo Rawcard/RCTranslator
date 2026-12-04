@@ -21271,7 +21271,7 @@ aprendiendo experiencia
 aprendiendo correr
 
 cuero
-
+peletero
 Peletería
 salir
 salir grupo
@@ -23077,7 +23077,7 @@ Golpear
 Muy motivado
 golpeando arriba peso
 golpeando abajo peso
-
+castigo
 puro
 
 
@@ -25574,7 +25574,7 @@ votar patada
 
 
 
-
+con
 w proporción
 
 esperar
@@ -30226,7 +30226,7 @@ filtrado
 lugareños
 lotería
 magnitud
-
+menos
 
 órganos
 
@@ -32155,7 +32155,7 @@ creíble
 determina
 dígito
 dinosaurio
-
+condenado
 drenaje
 ecuaciones
 evolucionando
@@ -32828,7 +32828,7 @@ volátil
 
 
 
-
+grandeza
 
 
 
@@ -35929,4 +35929,22 @@ tormenta de nieve
 Clima
 festividades
 en
+=
+poner
+=
+disponible
+mats
+=
+=
+=
+tíos
+sobre
+=
+irrompible
+=
+monedas
+avísame
+=
+vaya
+=
 ]==])

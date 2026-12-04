@@ -5144,7 +5144,7 @@ boss bulong sa tapik listahan
 boss2
 boss3
 mga boss
-
+=
 pareho
 pareho at
 pareho sides
@@ -20831,7 +20831,7 @@ sa iyong koreo
 sa iyong posisyon
 sa2
 sa3
-
+paparating
 incanter's pananggalang
 
 
@@ -23077,7 +23077,7 @@ humihila iyong timbang
 Excited na excited
 punching itaas timbang
 punching ibaba timbang
-
+parusa
 dalisay
 
 linisin
@@ -23117,7 +23117,7 @@ misyon
 misyon kumpleto
 misyon nabigo
 misyon giver
-
+pag-quest
 tanong
 questionable pagpili
 misyon
@@ -25574,7 +25574,7 @@ boto sipain
 kahinaan
 mahina
 
-
+kasama
 w ratio
 kariton
 maghintay
@@ -29932,7 +29932,7 @@ imbensyon
 matematikal
 
 mga kuko
-
+pinakabago
 gayunpaman pa rin
 
 kalaban na
@@ -30226,7 +30226,7 @@ na-leak
 mga lokal
 loterya
 laki
-
+=
 napapansin
 mga organo
 saksakan
@@ -35929,4 +35929,22 @@ bagyong niyebe
 panahon
 pagdiriwang
 sa
+=
+pagkabit
+=
+available
+mats
+=
+=
+=
+mga pre
+tungkol
+=
+di nababasag
+=
+barya
+sabihan mo ako
+=
+naku
+=
 ]==])

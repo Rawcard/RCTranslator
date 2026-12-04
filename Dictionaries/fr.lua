@@ -21271,7 +21271,7 @@ apprenant expérience
 apprenant courir
 
 cuir
-
+travailleur du cuir
 Travail du cuir
 partir
 partir groupe
@@ -23077,7 +23077,7 @@ Volée de coups
 À fond
 frappant au-dessus poids
 frappant en dessous poids
-
+punition
 pur
 
 purger
@@ -25574,7 +25574,7 @@ voter coup de pied
 
 vulnérable
 
-
+avec
 w ratio
 
 attendre
@@ -30226,7 +30226,7 @@ divulgué
 habitants du coin
 loterie
 ampleur
-
+moins
 notant
 organes
 prise électrique
@@ -31714,7 +31714,7 @@ méthodologie
 moniteurs
 meurtrier
 sieste
-
+centime
 
 numéroté
 offrandes
@@ -32155,7 +32155,7 @@ le plus profond
 détermine
 chiffre
 dinosaure
-
+condamné
 
 équations
 évoluant
@@ -35929,4 +35929,22 @@ tempête de neige
 Météo
 festivités
 à
+=
+fixer
+=
+disponible
+compos
+=
+=
+=
+les gars
+à propos
+=
+incassable
+=
+centimes
+dis-moi
+=
+zut
+=
 ]==])

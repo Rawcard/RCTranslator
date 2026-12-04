@@ -20831,7 +20831,7 @@ Csúcsformában
 -ban tiéd pozíció
 -ban2
 -ban3
-
+jön
 incanter's védelem
 
 megtestesülés
@@ -23117,7 +23117,7 @@ küldetés
 küldetés teljesít
 küldetés sikertelen
 küldetés giver
-
+questelés
 kérdés
 questionable választás
 küldetések
@@ -25574,7 +25574,7 @@ szavazat rúgás
 sebezhetőség
 sebezhető
 
-
+-val
 w arány
 szekér
 várni
@@ -29932,7 +29932,7 @@ felállás
 matematikai
 eközben
 körmök
-
+legújabb
 mindazonáltal
 dió
 
@@ -32828,7 +32828,7 @@ ingatag
 
 
 
-
+nagyság
 
 
 
@@ -35929,4 +35929,22 @@ hóvihar
 időjárás
 ünnepségek
 -nál
+=
+csatolni
+=
+elérhető
+matok
+=
+=
+=
+srácok
+kb
+=
+törhetetlen
+=
+aprópénz
+szólj
+=
+a fenébe
+=
 ]==])

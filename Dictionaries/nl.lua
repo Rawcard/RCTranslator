@@ -20831,7 +20831,7 @@ in jouw post
 in jouw positie
 in2
 in3
-
+komt eraan
 incanter's schild
 
 incarnatie
@@ -23117,7 +23117,7 @@ opdracht
 opdracht complete
 opdracht mislukt
 opdracht giver
-
+questen
 vraag
 questionable keuze
 opdrachten
@@ -25574,7 +25574,7 @@ stem schop
 kwetsbaarheid
 kwetsbaar
 
-
+met
 w verhouding
 wagen
 wachten
@@ -29932,7 +29932,7 @@ uitvinding
 wiskundig
 intussen
 nagels
-
+nieuwste
 desalniettemin
 noot
 
@@ -32828,7 +32828,7 @@ wispelturig
 
 
 
-
+grootsheid
 
 
 
@@ -35662,7 +35662,7 @@ slotenkraken
 kistje
 kistjes
 stapels
-
+=
 generfd
 wauw
 beetgenomen
@@ -35929,4 +35929,22 @@ sneeuwstorm
 weer
 festiviteiten
 bij
+=
+bevestigen
+=
+beschikbaar
+mats
+=
+=
+=
+gasten
+over
+=
+onbreekbaar
+=
+stuivers
+laat me weten
+=
+verdorie
+=
 ]==])

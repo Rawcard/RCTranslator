@@ -20831,7 +20831,7 @@ i din post
 i din position
 i2
 i3
-
+kommer
 incanter's skydd
 
 inkarnation
@@ -23117,7 +23117,7 @@ uppdrag
 uppdrag slutför
 uppdrag misslyckad
 uppdrag giver
-
+questa
 fråga
 questionable val
 uppdrag
@@ -25574,7 +25574,7 @@ röst sparka
 sårbarhet
 sårbar
 
-
+med
 w förhållande
 vagn
 vänta
@@ -30226,7 +30226,7 @@ läckt
 lokalbor
 lotteri
 
-
+=
 noterande
 organ
 uttag
@@ -30662,7 +30662,7 @@ gammaldags
 gissande
 tuggummi
 
-
+jägare
 
 
 felaktigt
@@ -31714,7 +31714,7 @@ modifieringar
 bildskärmar
 
 
-
+femöring
 nomineringar
 numrerad
 offergåvor
@@ -32155,7 +32155,7 @@ skildrad
 avgör
 siffra
 dinosaurie
-
+dömd
 dränering
 ekvationer
 
@@ -35929,4 +35929,22 @@ snöstorm
 väder
 festligheter
 vid
+=
+fästa
+=
+tillgänglig
+mats
+=
+=
+=
+grabbar
+om
+=
+okrossbar
+=
+femöringar
+säg till
+=
+fan
+=
 ]==])

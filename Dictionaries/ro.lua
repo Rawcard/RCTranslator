@@ -20831,7 +20831,7 @@ Cu alte cuvinte
 în tău poziție
 în2
 în3
-
+vine
 incanter's protecție
 
 întrupare
@@ -23117,7 +23117,7 @@ misiune
 misiune completează
 misiune eșuat
 misiune giver
-
+questuit
 întrebare
 questionable alegere
 misiuni
@@ -25574,7 +25574,7 @@ vot lovește
 vulnerabilitate
 vulnerabil
 
-
+cu
 w raport
 căruță
 a aștepta
@@ -29932,7 +29932,7 @@ invenție
 matematic
 
 unghii
-
+cel mai nou
 cu toate acestea
 nucă
 
@@ -30226,7 +30226,7 @@ scurs
 localnici
 loterie
 magnitudine
-
+=
 observând
 organe
 
@@ -32155,7 +32155,7 @@ cel mai adânc
 determină
 cifră
 dinozaur
-
+condamnat
 drenaj
 ecuații
 evoluând
@@ -32828,7 +32828,7 @@ volatil
 
 
 
-
+măreție
 
 
 
@@ -35929,4 +35929,22 @@ viscol
 vreme
 festivități
 la
+=
+atașare
+=
+disponibil
+mats
+=
+=
+=
+frați
+despre
+=
+indestructibil
+=
+mărunțiș
+zi-mi
+=
+naiba
+=
 ]==])
