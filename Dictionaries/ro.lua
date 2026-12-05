@@ -20235,7 +20235,7 @@ casă
 casăbolnav
 casăa munci
 
-
+frații
 O greșeală nevinovată
 Sincer
 Sincer vorbind
@@ -20831,7 +20831,7 @@ Cu alte cuvinte
 în tău poziție
 în2
 în3
-
+vine
 incanter's protecție
 
 întrupare
@@ -23101,7 +23101,7 @@ pune3
 pune
 puts lucruri în context
 puts lucruri în perspectivă
-
+=
 =
 pvp joc
 pvp putere
@@ -23117,7 +23117,7 @@ misiune
 misiune completează
 misiune eșuat
 misiune giver
-
+questuit
 întrebare
 questionable alegere
 misiuni
@@ -24592,7 +24592,7 @@ talks rahat
 înalt
 tame bestie
 bronz
-
+=
 tangentă
 tanc
 tanc buster
@@ -25574,7 +25574,7 @@ vot lovește
 vulnerabilitate
 vulnerabil
 
-
+cu
 w raport
 căruță
 a aștepta
@@ -26427,7 +26427,7 @@ uniisubțire
 
 
 doamnă
-
+voi toți
 oprit
 folosit
 vreodată
@@ -26448,7 +26448,7 @@ cel mai puțin
 știri
 capabil
 alții
-
+=
 fapt
 singur
 altceva
@@ -27876,7 +27876,7 @@ hărți
 principii
 rasist
 referințe
-
+=
 rezolva
 
 
@@ -28952,7 +28952,7 @@ restricționat
 rute
 
 sclavi
-
+observat
 răspândind
 durabil
 teme
@@ -29879,7 +29879,7 @@ sofisticat
 
 viteze
 
-
+=
 de sprijin
 chirurgical
 simboluri
@@ -29932,7 +29932,7 @@ invenție
 matematic
 
 unghii
-
+cel mai nou
 cu toate acestea
 nucă
 
@@ -30226,7 +30226,7 @@ scurs
 localnici
 loterie
 magnitudine
-
+=
 observând
 organe
 
@@ -32064,7 +32064,7 @@ scutit
 expunând
 fertilitate
 amenzi
-
+inundații
 spumă
 pliat
 cel mai important
@@ -32155,7 +32155,7 @@ cel mai adânc
 determină
 cifră
 dinozaur
-
+condamnat
 drenaj
 ecuații
 evoluând
@@ -32639,7 +32639,7 @@ semăna
 
 
 pe bună dreptate
-
+prăjit
 ruinând
 zvon
 
@@ -32787,6 +32787,7 @@ colesterol
 
 
 
+volatil
 
 
 
@@ -32827,8 +32828,7 @@ colesterol
 
 
 
-
-
+măreție
 
 
 
@@ -33970,7 +33970,7 @@ avantaje
 
 
 
-
+castor
 
 
 
@@ -34315,7 +34315,7 @@ a răsfoi
 
 
 
-
+vampiri
 
 
 
@@ -34596,6 +34596,7 @@ materiale
 
 
 
+docuri
 
 
 
@@ -34665,8 +34666,7 @@ materiale
 
 
 
-
-
+sâmbete
 
 
 
@@ -35903,4 +35903,48 @@ cu
 te rog
 vrăjitor
 vrăjitor
+viscole
+mame
+liceu
+socializare
+troggi
+voinic
+homo sapiens
+neanderthalieni
+orci
+viscol
+furtună de nisip
+calcula
+ciocănit
+apusuri
+fan
+festivități
+=
+=
+=
+=
+=
+=
+viscol
+vreme
+festivități
+la
+=
+atașare
+=
+disponibil
+mats
+=
+=
+=
+frați
+despre
+=
+indestructibil
+=
+mărunțiș
+zi-mi
+=
+naiba
+=
 ]==])

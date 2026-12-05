@@ -20831,7 +20831,7 @@ Csúcsformában
 -ban tiéd pozíció
 -ban2
 -ban3
-
+jön
 incanter's védelem
 
 megtestesülés
@@ -23101,7 +23101,7 @@ tesz3
 tesz
 puts dolgok -ban context
 puts dolgok -ban perspektíva
-
+=
 =
 pvp játék
 pvp erő
@@ -23117,7 +23117,7 @@ küldetés
 küldetés teljesít
 küldetés sikertelen
 küldetés giver
-
+questelés
 kérdés
 questionable választás
 küldetések
@@ -24592,7 +24592,7 @@ talks szar
 magas
 tame vadállat
 barnaság
-
+=
 érintő
 tank
 tank buster
@@ -25574,7 +25574,7 @@ szavazat rúgás
 sebezhetőség
 sebezhető
 
-
+-val
 w arány
 szekér
 várni
@@ -26427,7 +26427,7 @@ jön
 
 
 úrnő
-
+ti mind
 kikapcsolva
 használt
 valaha
@@ -29932,7 +29932,7 @@ felállás
 matematikai
 eközben
 körmök
-
+legújabb
 mindazonáltal
 dió
 
@@ -32274,7 +32274,7 @@ barátságos
 
 
 
-
+frakciók
 
 
 
@@ -32639,6 +32639,7 @@ rémálmok
 
 
 
+sült
 
 
 
@@ -32786,6 +32787,7 @@ rémálmok
 
 
 
+ingatag
 
 
 
@@ -32826,9 +32828,7 @@ rémálmok
 
 
 
-
-
-
+nagyság
 
 
 
@@ -33970,7 +33970,7 @@ előnyök
 
 
 
-
+hód
 
 
 
@@ -34315,7 +34315,7 @@ böngészni
 
 
 
-
+vámpírok
 
 
 
@@ -34596,6 +34596,7 @@ matsok
 
 
 
+dokkok
 
 
 
@@ -34665,8 +34666,7 @@ matsok
 
 
 
-
-
+szombatok
 
 
 
@@ -35903,4 +35903,48 @@ csak
 kérlek
 varázsló
 varázsló
+hóviharok
+anyukák
+gimi
+társasági élet
+troggok
+tagbaszakadt
+homo sapiens
+neandervölgyiek
+orkok
+hóvihar
+homokvihar
+kiszámítani
+kalapált
+naplementék
+rajongó
+ünnepségek
+=
+=
+=
+=
+=
+=
+hóvihar
+időjárás
+ünnepségek
+-nál
+=
+csatolni
+=
+elérhető
+matok
+=
+=
+=
+srácok
+kb
+=
+törhetetlen
+=
+aprópénz
+szólj
+=
+a fenébe
+=
 ]==])

@@ -11354,7 +11354,7 @@ Definitivno
 Definitivno poslednji igra
 Definitivno radi
 deflecting vetrovi
-
+odbijanje
 deforestation kredit
 vešt ametrine
 vešt žar topaz
@@ -20235,7 +20235,7 @@ dom
 dombolestan
 domrad
 
-
+frendovi
 honest greška
 iskreno
 honestly govori
@@ -20831,7 +20831,7 @@ u tvoj oklop
 u tvoj pozicija
 u2
 u3
-
+dolazi
 incanter's zaštita
 
 utjelovljenje
@@ -22523,7 +22523,7 @@ samo jedan smrt
 samo vreme volja reci
 samo sam na blame
 samo2
-
+uf
 
 
 
@@ -22867,7 +22867,7 @@ pleased na sretni ti
 obilje
 plenty of vreme
 zavjera twist
-
+=
 plus petnaest ključ
 plus deset ključ
 plus dvadeset ključ
@@ -23101,7 +23101,7 @@ stavi3
 stavlja
 puts stvari u context
 puts stvari u perspektiva
-
+=
 =
 pvp igranje
 pvp moć
@@ -23117,7 +23117,7 @@ zadatak
 zadatak završi
 zadatak neuspeo
 zadatak giver
-
+questanje
 pitanje
 questionable izbor
 zadaci
@@ -24592,7 +24592,7 @@ razgovara shit
 visok
 tame zver
 preplanulost
-
+=
 tangenta
 Tenk
 Tenk buster
@@ -25574,7 +25574,7 @@ glasaj šut
 ranjivost
 ranjiv
 
-
+s
 w odnos
 kola
 Čekaj
@@ -26394,7 +26394,7 @@ to je
 to je
 ti si
 mi smo
-
+nije
 ne mogu
 
 gospodine
@@ -26427,7 +26427,7 @@ idem
 
 
 dama
-
+svi vi
 isključeno
 korišćen
 ikad
@@ -26577,7 +26577,7 @@ milje
 određen
 
 odeljak
-
+vrsta
 svuda
 turneja
 izvan
@@ -29932,7 +29932,7 @@ postava
 matematički
 u međuvremenu
 nokti
-
+najnoviji
 
 orah
 
@@ -30226,7 +30226,7 @@ procurio
 mještani
 lutrija
 
-
+=
 primjećujući
 organi
 utičnica
@@ -32064,7 +32064,7 @@ izuzet
 izlažući
 plodnost
 novčane kazne
-
+poplave
 pjena
 presavijen
 najistaknutiji
@@ -32274,7 +32274,7 @@ gostoljubiv
 
 
 
-
+frakcije
 
 
 
@@ -32639,6 +32639,7 @@ noćne more
 
 
 
+pečen
 
 
 
@@ -32786,6 +32787,7 @@ noćne more
 
 
 
+nestabilan
 
 
 
@@ -32826,9 +32828,7 @@ noćne more
 
 
 
-
-
-
+veličina
 
 
 
@@ -33970,7 +33970,7 @@ pogodnosti
 
 
 
-
+dabar
 
 
 
@@ -34315,7 +34315,7 @@ pregledavati
 
 
 
-
+vampiri
 
 
 
@@ -34596,6 +34596,7 @@ matsi
 
 
 
+dokovi
 
 
 
@@ -34665,8 +34666,7 @@ matsi
 
 
 
-
-
+subote
 
 
 
@@ -35903,4 +35903,48 @@ s
 molim
 čarobnjak
 čarobnjak
+mećave
+mame
+srednja škola
+druženje
+troggovi
+zdepast
+homo sapiens
+neandertalci
+orci
+snježna oluja
+pješčana oluja
+izračunati
+kovan
+zalasci sunca
+ljubitelj
+svečanosti
+=
+=
+=
+=
+=
+=
+snježna oluja
+vreme
+svečanosti
+na
+=
+pričvrstiti
+=
+dostupno
+mati
+=
+=
+=
+frendovi
+o
+=
+neslomljiv
+=
+novčići
+javi
+=
+kvragu
+=
 ]==])

@@ -20235,7 +20235,7 @@ Início
 Iníciodoente
 Iníciotrabalho
 parceiro
-
+manos
 Erro sincero
 Sinceramente
 honestamente falando
@@ -20887,7 +20887,7 @@ Clássico instantâneo
 em vez disso
 seguro
 Intelecto
-
+intenso
 intentional alimentador
 Interação
 
@@ -21271,7 +21271,7 @@ aprendendo experiência
 aprendendo correr
 
 couro
-
+coureiro
 Couraria
 sair
 sair grupo
@@ -23077,7 +23077,7 @@ Espancar
 Empolgado
 socando acima peso
 socando abaixo peso
-
+punição
 puro
 
 
@@ -23303,7 +23303,7 @@ Me identifico meme
 
 
 relax e jogar
-
+relaxado
 relaxed jogo
 
 Libertar
@@ -24592,7 +24592,7 @@ talks merda
 alto
 domar besta
 
-
+=
 
 tanque
 tanque buster
@@ -25574,7 +25574,7 @@ votar chute
 
 
 
-
+com
 w proporção
 
 esperar
@@ -26427,7 +26427,7 @@ cadacorpo
 
 
 senhora
-
+vocês todos
 desligado
 usado
 alguma vez
@@ -27808,7 +27808,7 @@ visitando
 asas
 avenida
 sacolas
-
+vencer
 blocos
 verificando
 comissário
@@ -27876,7 +27876,7 @@ participar
 princípios
 racista
 referências
-
+=
 resolver
 atingido
 apoia
@@ -30226,7 +30226,7 @@ divulgado
 habitantes locais
 lotaria
 
-
+menos
 notando
 órgãos
 tomada
@@ -32155,7 +32155,7 @@ defeitos
 determina
 dígito
 dinossauro
-
+condenado
 drenagem
 equações
 evoluindo
@@ -32787,6 +32787,7 @@ colesterol
 
 
 
+volátil
 
 
 
@@ -32827,8 +32828,7 @@ colesterol
 
 
 
-
-
+grandeza
 
 
 
@@ -33970,7 +33970,7 @@ vantagens
 
 
 
-
+castor
 
 
 
@@ -34315,7 +34315,7 @@ navegar
 
 
 
-
+vampiros
 
 
 
@@ -34596,6 +34596,7 @@ materiais
 
 
 
+docas
 
 
 
@@ -34665,8 +34666,7 @@ materiais
 
 
 
-
-
+sábados
 
 
 
@@ -35903,4 +35903,48 @@ com
 por favor
 encantador
 encantador
+nevascas
+mães
+ensino médio
+socializar
+=
+robusto
+homo sapiens
+neandertais
+=
+tempestade de neve
+tempestade de areia
+calcular
+martelado
+pores do sol
+fã
+festividades
+=
+=
+=
+=
+=
+=
+tempestade de neve
+Clima
+festividades
+em
+=
+anexar
+=
+disponível
+mats
+=
+=
+=
+manos
+sobre
+=
+inquebrável
+=
+moedas
+me avisa
+=
+caramba
+=
 ]==])

@@ -20235,7 +20235,7 @@ Zuhause
 Zuhausekrank
 ZuhauseArbeit
 kumpel
-
+Kumpels
 Ehrlicher Fehler
 Ehrlich gesagt
 ehrlich sprechend
@@ -20887,7 +20887,7 @@ Sofort ein Klassiker
 statt
 Versicherung
 Intelligenz
-
+heftig
 intentional Zubringer
 Interaktion
 
@@ -21271,7 +21271,7 @@ lernend Erfahrung
 lernend laufen
 
 leder
-
+Lederer
 Lederverarbeitung
 verlassen
 verlassen Gruppe
@@ -23077,7 +23077,7 @@ Zuschlagen
 Voll motiviert
 schlagend oben Gewicht
 schlagend unten Gewicht
-
+Strafe
 rein
 
 reinigen
@@ -23303,7 +23303,7 @@ Nachvollziehbar meme
 
 
 relax und spielen
-
+entspannt
 relaxed Spiel
 
 Freilassen
@@ -24592,7 +24592,7 @@ talks Scheiße
 Lang
 zähmen Bestie
 
-
+=
 
 Tank
 Tank buster
@@ -25574,7 +25574,7 @@ abstimmen Tritt
 
 verwundbar
 
-
+mit
 w Verhältnis
 Wagen
 warten
@@ -26427,7 +26427,7 @@ einigedünn
 
 
 Dame
-
+ihr alle
 aus
 benutzt
 je
@@ -27808,7 +27808,7 @@ Lohn
 
 Allee
 Taschen
-
+schlagen
 Blöcke
 
 Kommissar
@@ -27876,7 +27876,7 @@ Sprachen
 Prinzipien
 rassistisch
 Referenzen
-
+=
 lösen
 getroffen
 
@@ -28499,7 +28499,7 @@ Publikationen
 Strahlung
 großformatig
 atemberaubend
-
+=
 
 Züge
 reisend
@@ -28952,7 +28952,7 @@ eingeschränkt
 Routen
 
 Sklaven
-
+entdeckt
 verbreitend
 nachhaltig
 
@@ -29220,7 +29220,7 @@ Konservative
 Kontakte
 Überzeugung
 Kurve
-
+verdient
 
 Störungen
 Dauer
@@ -29932,7 +29932,7 @@ Aufstellung
 mathematisch
 inzwischen
 Nägel
-
+neueste
 nichtsdestotrotz
 
 gegnerisch
@@ -30226,7 +30226,7 @@ durchgesickert
 Einheimische
 Lotterie
 Größenordnung
-
+=
 feststellend
 Organe
 Steckdose
@@ -30269,7 +30269,7 @@ Leugnung
 
 
 
-
+=
 ausdrückend
 erstreckt sich
 erleichtern
@@ -30662,7 +30662,7 @@ altmodisch
 ratend
 Kaugummi
 
-
+Jäger
 
 
 
@@ -31714,7 +31714,7 @@ Methodik
 Monitore
 
 Nickerchen
-
+=
 Nominierungen
 nummeriert
 Opfergaben
@@ -32787,7 +32787,7 @@ rechtswidrig
 unbeliebt
 
 
-
+launisch
 
 zog sich zurück
 
@@ -32828,7 +32828,7 @@ füllt
 Reibung
 erfüllend
 
-
+Größe
 gegrillt
 
 
@@ -33970,7 +33970,7 @@ Vorteile
 
 
 
-
+Biber
 
 
 
@@ -34315,7 +34315,7 @@ durchsuchen
 
 
 
-
+Vampire
 
 
 
@@ -34596,6 +34596,7 @@ Materialien
 
 
 
+=
 
 
 
@@ -34665,8 +34666,7 @@ Materialien
 
 
 
-
-
+Samstage
 
 
 
@@ -35662,7 +35662,7 @@ Schlossknacken
 Schließkassette
 Schließkassetten
 Stapel
-
+=
 generft
 wow
 ausgetrickst
@@ -35903,4 +35903,48 @@ mit
 bitte
 Verzauberer
 Verzauberer
+Schneestürme
+Mamas
+=
+Geselligkeit
+=
+stämmig
+Homo sapiens
+Neandertaler
+=
+Schneesturm
+Sandsturm
+berechnen
+gehämmert
+Sonnenuntergänge
+Liebhaber
+Festlichkeiten
+=
+=
+=
+=
+=
+=
+Schneesturm
+Wetter
+Festlichkeiten
+an
+=
+anbringen
+=
+verfügbar
+Mats
+=
+=
+=
+Jungs
+über
+=
+unzerbrechlich
+=
+Nickel
+sag Bescheid
+=
+verdammt
+=
 ]==])

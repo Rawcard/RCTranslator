@@ -20235,7 +20235,7 @@ hjem
 hjemsjukt
 hjemarbejde
 
-
+venner
 Ærlig fejl
 Helt ærligt
 Helt ærligt taler
@@ -20831,7 +20831,7 @@ i din post
 i din position
 i2
 i3
-
+kommer
 incanter's værn
 
 inkarnation
@@ -23101,7 +23101,7 @@ læg3
 lægger
 puts ting i context
 puts ting i perspektiv
-
+=
 =
 pvp spil
 pvp kraft
@@ -23117,7 +23117,7 @@ opgave
 opgave fuldfør
 opgave mislykkedes
 opgave giver
-
+=
 spørgsmål
 questionable valg
 opgaver
@@ -23303,7 +23303,7 @@ Til at spejle sig i meme
 
 
 relax og spil
-
+afslappet
 relaxed spil
 
 slip
@@ -24592,7 +24592,7 @@ talks lort
 høj
 tame bæst
 
-
+=
 
 tank
 tank buster
@@ -25574,7 +25574,7 @@ stemme spark
 sårbarhed
 sårbar
 
-
+med
 w forhold
 vogn
 vente
@@ -26427,7 +26427,7 @@ nogletunn
 
 
 dame
-
+jer alle
 slukket
 brugt
 nogensinde
@@ -27309,7 +27309,7 @@ formel
 heste
 informeret
 uskyldig
-
+nederlag
 
 fejltagelser
 afleveringer
@@ -30226,7 +30226,7 @@ lækket
 lokale
 lotteri
 
-
+=
 bemærkende
 organer
 stikkontakt
@@ -32155,7 +32155,7 @@ afbildet
 bestemmer
 ciffer
 
-
+dømt
 dræning
 ligninger
 
@@ -33970,7 +33970,7 @@ fordele
 
 
 
-
+bæver
 
 
 
@@ -34315,7 +34315,7 @@ gennemse
 
 
 
-
+vampyrer
 
 
 
@@ -34596,6 +34596,7 @@ materialer
 
 
 
+dokker
 
 
 
@@ -34665,8 +34666,7 @@ materialer
 
 
 
-
-
+lørdage
 
 
 
@@ -35662,7 +35662,7 @@ låsedirkning
 låseboks
 låsebokse
 stakke
-
+=
 nerfet
 wow
 narret
@@ -35903,4 +35903,48 @@ med
 venligst
 fortryller
 fortryller
+snestorme
+mødre
+gymnasiet
+socialisere
+=
+kraftig
+homo sapiens
+neandertalere
+orker
+snestorm
+=
+beregne
+hamret
+solnedgange
+elsker
+festligheder
+=
+=
+=
+=
+=
+=
+snestorm
+väder
+festligheder
+ved
+=
+vedhæfte
+=
+tilgængelig
+mats
+=
+=
+=
+drenge
+om
+=
+ubrydelig
+=
+mønter
+sig til
+=
+pokkers
+=
 ]==])

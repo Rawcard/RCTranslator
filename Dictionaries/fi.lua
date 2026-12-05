@@ -20831,7 +20831,7 @@ sinun posti
 sinun sijainti
 2
 3
-
+tulossa
 incanter's suoja
 
 ruumiillistuma
@@ -23101,7 +23101,7 @@ laita3
 laittaa
 puts asiat context
 puts asiat näkökulma
-
+=
 =
 pvp pelaaminen
 pvp voima
@@ -23117,7 +23117,7 @@ tehtävä
 tehtävä suorita
 tehtävä epäonnistui
 tehtävä giver
-
+questaus
 kysymys
 questionable valinta
 tehtävät
@@ -24592,7 +24592,7 @@ talks paska
 pitkä
 tame peto
 rusketus
-
+=
 tangentti
 tankki
 tankki buster
@@ -25574,7 +25574,7 @@ oksentelu
 haavoittuvuus
 haavoittuva
 
-
+kanssa
 w suhde
 vaunu
 odottaa
@@ -26427,7 +26427,7 @@ tekee
 
 
 rouva
-
+te kaikki
 pois päältä
 käytetty
 koskaan
@@ -29932,7 +29932,7 @@ keksintö
 matemaattinen
 
 kynnet
-
+uusin
 siitä huolimatta
 pähkinä
 vastakkainen
@@ -32155,7 +32155,7 @@ viat
 ratkaisee
 
 dinosaurus
-
+tuhoon tuomittu
 kuivatus
 yhtälöt
 
@@ -32274,7 +32274,7 @@ vieraanvarainen
 
 
 
-
+ryhmittymät
 
 
 
@@ -32639,6 +32639,7 @@ painajaiset
 
 
 
+paahdettu
 
 
 
@@ -32786,6 +32787,7 @@ painajaiset
 
 
 
+epävakaa
 
 
 
@@ -32826,9 +32828,7 @@ painajaiset
 
 
 
-
-
-
+suuruus
 
 
 
@@ -33970,7 +33970,7 @@ edut
 
 
 
-
+majava
 
 
 
@@ -34315,7 +34315,7 @@ selata
 
 
 
-
+vampyyrit
 
 
 
@@ -34596,6 +34596,7 @@ matskut
 
 
 
+laiturit
 
 
 
@@ -34665,8 +34666,7 @@ matskut
 
 
 
-
-
+lauantait
 
 
 
@@ -35903,4 +35903,48 @@ kanssa
 ole hyvä
 lumooja
 lumooja
+lumimyrskyt
+äidit
+lukio
+seurustelu
+troggit
+tanakka
+homo sapiens
+neandertalilaiset
+örkit
+lumimyrsky
+hiekkamyrsky
+laskea
+vasaroitu
+auringonlaskut
+ystävä
+juhlallisuudet
+=
+=
+=
+=
+=
+=
+lumimyrsky
+sää
+juhlallisuudet
+luona
+=
+kiinnittää
+=
+saatavilla
+matsku
+=
+=
+=
+jätkät
+noin
+=
+särkymätön
+=
+kolikot
+kerro
+=
+hitsi
+=
 ]==])

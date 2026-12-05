@@ -20831,7 +20831,7 @@ in jouw post
 in jouw positie
 in2
 in3
-
+komt eraan
 incanter's schild
 
 incarnatie
@@ -23101,7 +23101,7 @@ leg3
 zet
 puts dingen in context
 puts dingen in perspectief
-
+=
 =
 pvp gamen
 pvp kracht
@@ -23117,7 +23117,7 @@ opdracht
 opdracht complete
 opdracht mislukt
 opdracht giver
-
+questen
 vraag
 questionable keuze
 opdrachten
@@ -24592,7 +24592,7 @@ talks shit
 lang
 tame beest
 bruin
-
+=
 raaklijn
 tank
 tank buster
@@ -25574,7 +25574,7 @@ stem schop
 kwetsbaarheid
 kwetsbaar
 
-
+met
 w verhouding
 wagen
 wachten
@@ -26427,7 +26427,7 @@ komt
 
 kijkt
 dame
-
+jullie allemaal
 uit
 gebruikt
 ooit
@@ -27309,7 +27309,7 @@ formule
 paarden
 geïnformeerd
 onschuldig
-
+verliezen
 geesten
 fouten
 
@@ -27808,7 +27808,7 @@ loon
 vleugels
 laan
 tassen
-
+verslaan
 blokken
 
 commissaris
@@ -27876,7 +27876,7 @@ deelnemen
 principes
 racistisch
 referenties
-
+=
 oplossen
 geraakt
 ondersteunt
@@ -28499,7 +28499,7 @@ publicaties
 straling
 
 verbluffend
-
+=
 onderwerpen
 treinen
 reizend
@@ -29220,7 +29220,7 @@ conservatieven
 contacten
 
 
-
+verdiend
 dineren
 stoornissen
 
@@ -29932,7 +29932,7 @@ uitvinding
 wiskundig
 intussen
 nagels
-
+nieuwste
 desalniettemin
 noot
 
@@ -32639,7 +32639,7 @@ lijken op
 
 revolte
 terecht
-
+geroosterd
 ruïnerend
 gerucht
 de laan uitgestuurd
@@ -32787,6 +32787,7 @@ stijlvol
 
 
 
+wispelturig
 
 
 
@@ -32827,8 +32828,7 @@ stijlvol
 
 
 
-
-
+grootsheid
 
 
 
@@ -33970,7 +33970,7 @@ voordelen
 
 
 
-
+bever
 
 
 
@@ -34315,7 +34315,7 @@ bladeren
 
 
 
-
+vampiers
 
 
 
@@ -34596,6 +34596,7 @@ materialen
 
 
 
+dokken
 
 
 
@@ -34665,8 +34666,7 @@ materialen
 
 
 
-
-
+zaterdagen
 
 
 
@@ -35662,7 +35662,7 @@ slotenkraken
 kistje
 kistjes
 stapels
-
+=
 generfd
 wauw
 beetgenomen
@@ -35903,4 +35903,48 @@ met
 alsjeblieft
 betoveraar
 betoveraar
+sneeuwstormen
+moeders
+middelbare school
+socializen
+=
+stevig
+homo sapiens
+neanderthalers
+=
+sneeuwstorm
+zandstorm
+berekenen
+gehamerd
+zonsondergangen
+liefhebber
+festiviteiten
+=
+=
+=
+=
+=
+=
+sneeuwstorm
+weer
+festiviteiten
+bij
+=
+bevestigen
+=
+beschikbaar
+mats
+=
+=
+=
+gasten
+over
+=
+onbreekbaar
+=
+stuivers
+laat me weten
+=
+verdorie
+=
 ]==])

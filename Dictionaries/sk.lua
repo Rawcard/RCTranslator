@@ -20831,7 +20831,7 @@ v tvoj krúžkové brnenie
 v tvoj pozícia
 v2
 v3
-
+ide
 incanter's ochrana
 
 vtelenie
@@ -21271,7 +21271,7 @@ učenie skúsenosť
 učenie bežať
 učí sa
 koža
-
+koželuh
 kožapracujúci
 odísť
 odísť skupina
@@ -22523,7 +22523,7 @@ len jeden smrť
 len čas vôľa povedať
 len sám na blame
 len2
-
+uf
 
 
 
@@ -23101,7 +23101,7 @@ položiť3
 kladie
 puts veci v context
 puts veci v perspektíva
-
+=
 =
 pvp hranie
 pvp sila
@@ -23117,7 +23117,7 @@ kráľovná
 úloha dokončiť
 úloha zlyhal
 úloha giver
-
+questovanie
 otázka
 questionable voľba
 úlohy
@@ -24592,7 +24592,7 @@ hovorí hovno
 vysoký
 tame zviera
 opálenie
-
+=
 dotyčnica
 Tank
 Tank buster
@@ -25574,7 +25574,7 @@ hlasovať kopnúť
 zraniteľnosť
 zraniteľný
 
-
+s
 w pomer
 voz
 Počkaj
@@ -26427,7 +26427,7 @@ nejakýtenký
 
 
 dáma
-
+vy všetci
 vypnuté
 použitý
 niekedy
@@ -29932,7 +29932,7 @@ vynález
 matematický
 medzitým
 nechty
-
+najnovší
 
 orech
 protiľahlý
@@ -32064,7 +32064,7 @@ vylúčiť
 
 plodnosť
 
-
+povodne
 pena
 
 
@@ -32274,7 +32274,7 @@ priateľský
 
 
 
-
+frakcie
 
 
 
@@ -32639,6 +32639,7 @@ nočné mory
 
 
 
+pečený
 
 
 
@@ -32786,6 +32787,7 @@ nočné mory
 
 
 
+nestály
 
 
 
@@ -32826,9 +32828,7 @@ nočné mory
 
 
 
-
-
-
+veľkosť
 
 
 
@@ -33970,7 +33970,7 @@ výhody
 
 
 
-
+bobor
 
 
 
@@ -34315,7 +34315,7 @@ prehliadať
 
 
 
-
+upíri
 
 
 
@@ -34596,6 +34596,7 @@ matsy
 
 
 
+doky
 
 
 
@@ -34665,8 +34666,7 @@ matsy
 
 
 
-
-
+soboty
 
 
 
@@ -35903,4 +35903,48 @@ s
 Prosím
 čarodej
 čarodej
+fujavice
+mamy
+stredná škola
+socializácia
+troggovia
+zavalitý
+homo sapiens
+neandertálci
+orkovia
+snehová búrka
+piesočná búrka
+vypočítať
+kovaný
+západy slnka
+nadšenec
+slávnosti
+=
+=
+=
+=
+=
+=
+snehová búrka
+počasie
+slávnosti
+na
+=
+pripojiť
+=
+dostupné
+maty
+=
+=
+=
+kamoši
+o
+=
+nezničiteľný
+=
+drobné
+daj vedieť
+=
+sakra
+=
 ]==])

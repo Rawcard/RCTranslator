@@ -20235,7 +20235,7 @@ hjem
 hjemsjukt
 hjemjobbe
 
-
+kompiser
 Ærlig feil
 Ærlig talt
 Ærlig talt snakker
@@ -20831,7 +20831,7 @@ i din post
 i din posisjon
 i2
 i3
-
+kommer
 incanter's vern
 
 inkarnasjon
@@ -23101,7 +23101,7 @@ legg3
 legger
 puts ting i context
 puts ting i perspektiv
-
+=
 =
 pvp spilling
 pvp kraft
@@ -23117,7 +23117,7 @@ oppdrag
 oppdrag fullfør
 oppdrag mislyktes
 oppdrag giver
-
+=
 spørsmål
 questionable valg
 oppdrag
@@ -23303,7 +23303,7 @@ Til å kjenne seg igjen i meme
 
 
 relax og spill
-
+avslappet
 relaxed spill
 
 slipp
@@ -24592,7 +24592,7 @@ talks dritt
 høy
 tame beist
 
-
+=
 
 tank
 tank buster
@@ -25574,7 +25574,7 @@ stemme spark
 sårbarhet
 sårbar
 
-
+med
 w forhold
 vogn
 vente
@@ -26427,7 +26427,7 @@ noentunn
 
 
 dame
-
+dere alle
 av
 brukt
 noensinne
@@ -27309,7 +27309,7 @@ formel
 hester
 informert
 uskyldig
-
+tap
 
 feiltakelser
 pasninger
@@ -27876,7 +27876,7 @@ dommere
 prinsipper
 rasistisk
 referanser
-
+=
 løse
 truffet
 
@@ -28952,7 +28952,7 @@ respektive
 ruter
 beliggende
 slaver
-
+oppdaget
 
 bærekraftig
 temaer
@@ -29932,7 +29932,7 @@ laguttak
 matematisk
 
 negler
-
+nyeste
 
 nøtt
 
@@ -30226,7 +30226,7 @@ lekket
 
 lotteri
 størrelsesorden
-
+=
 bemerkende
 organer
 stikkontakt
@@ -32155,7 +32155,7 @@ skildret
 
 siffer
 
-
+dømt
 drenering
 ligninger
 
@@ -32639,7 +32639,7 @@ ligne
 
 
 med rette
-
+stekt
 
 
 
@@ -33970,7 +33970,7 @@ fordeler
 
 
 
-
+bever
 
 
 
@@ -34315,7 +34315,7 @@ bla gjennom
 
 
 
-
+vampyrer
 
 
 
@@ -34596,6 +34596,7 @@ materialer
 
 
 
+havner
 
 
 
@@ -34665,8 +34666,7 @@ materialer
 
 
 
-
-
+lørdager
 
 
 
@@ -35662,7 +35662,7 @@ låsdirking
 låseskrin
 låseskrin flere
 stabler
-
+=
 nerfet
 oi
 lurt
@@ -35903,4 +35903,48 @@ med
 vær så snill
 fortryller
 fortryller
+snøstormer
+mødre
+videregående
+sosialisere
+=
+kraftig
+homo sapiens
+neandertalere
+orker
+snøstorm
+=
+beregne
+hamret
+solnedganger
+elsker
+festligheter
+=
+=
+=
+=
+=
+=
+snøstorm
+väder
+festligheter
+ved
+=
+feste
+=
+tilgjengelig
+mats
+=
+=
+=
+gutta
+om
+=
+uknuselig
+=
+mynter
+si ifra
+=
+pokker
+=
 ]==])

@@ -23101,7 +23101,7 @@ koy3
 koyar
 puts şeyler içinde context
 puts şeyler içinde bakış açısı
-
+=
 oyuncu karşı oyuncu
 pvp oyun
 pvp güç
@@ -23117,7 +23117,7 @@ görev
 görev complete
 görev başarısız
 görev giver
-
+görev yapma
 soru
 questionable seçim
 görevler
@@ -24592,7 +24592,7 @@ talks bok
 uzun
 tame canavar
 bronzluk
-
+=
 teğet
 tank
 tank buster
@@ -25574,7 +25574,7 @@ oy at
 savunmasızlık
 savunmasız
 
-
+ile
 w oran
 vagon
 beklemek
@@ -26427,7 +26427,7 @@ geliyor
 
 
 leydi
-
+hepiniz
 kapalı
 kullanılmış
 hiç
@@ -28952,7 +28952,7 @@ kısıtlı
 rotalar
 konumlanmış
 köleler
-
+görüldü
 yayılan
 sürdürülebilir
 temalar
@@ -32155,7 +32155,7 @@ arızalar
 belirler
 rakam
 dinozor
-
+lanetli
 drenaj
 denklemler
 
@@ -32274,7 +32274,7 @@ misafirperver
 
 
 
-
+gruplar
 
 
 
@@ -32639,6 +32639,7 @@ kabuslar
 
 
 
+kızarmış
 
 
 
@@ -32786,6 +32787,7 @@ kabuslar
 
 
 
+değişken
 
 
 
@@ -32826,9 +32828,7 @@ kabuslar
 
 
 
-
-
-
+büyüklük
 
 
 
@@ -33970,7 +33970,7 @@ avantajlar
 
 
 
-
+kunduz
 
 
 
@@ -34315,7 +34315,7 @@ göz atmak
 
 
 
-
+vampirler
 
 
 
@@ -34596,6 +34596,7 @@ malzemeler
 
 
 
+rıhtımlar
 
 
 
@@ -34665,8 +34666,7 @@ malzemeler
 
 
 
-
-
+cumartesiler
 
 
 
@@ -35903,4 +35903,48 @@ ile
 lütfen
 büyücü
 büyücü
+tipiler
+anneler
+lise
+sosyalleşme
+trogglar
+iriyarı
+homo sapiens
+neandertaller
+orklar
+kar fırtınası
+kum fırtınası
+hesaplamak
+dövülmüş
+gün batımları
+hayranı
+şenlikler
+=
+=
+=
+=
+=
+=
+kar fırtınası
+hava
+şenlikler
+-de
+=
+takmak
+=
+mevcut
+malzeme
+=
+=
+=
+kankalar
+hakkında
+=
+kırılmaz
+=
+bozukluk
+haber ver
+=
+hay aksi
+=
 ]==])

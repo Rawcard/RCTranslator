@@ -5144,7 +5144,7 @@ trùm thì thầm đến chạm danh sách
 trùm2
 trùm3
 trùm
-
+=
 cả hai
 cả hai và
 cả hai sides
@@ -20235,7 +20235,7 @@ nhà
 nhàốm
 nhàlàm việc
 
-
+anh em
 Lỗi vô ý
 Thành thật mà nói
 Thành thật mà nói nói
@@ -20831,7 +20831,7 @@ trong của bạn thư
 trong của bạn vị trí
 trong2
 trong3
-
+đang tới
 incanter's bùa hộ
 
 
@@ -20887,7 +20887,7 @@ Kinh điển ngay lập tức
 thay vào đó
 bảo hiểm
 trí tuệ
-
+dữ dội
 intentional máng ăn
 Tương tác
 
@@ -23077,7 +23077,7 @@ kéo của bạn trọng lượng
 Máu lửa lắm
 punching trên trọng lượng
 punching dưới trọng lượng
-
+hình phạt
 tinh khiết
 
 thanh trừng
@@ -23101,7 +23101,7 @@ Cố vượt qua
 đặt
 puts đồ vật trong context
 puts đồ vật trong góc nhìn
-
+=
 =
 pvp chơi game
 pvp sức mạnh
@@ -23117,7 +23117,7 @@ nhiệm vụ
 nhiệm vụ complete
 nhiệm vụ thất bại
 nhiệm vụ giver
-
+làm nhiệm vụ
 câu hỏi
 questionable lựa chọn
 nhiệm vụ
@@ -23303,7 +23303,7 @@ Thấy đồng cảm ghê meme
 
 
 relax và chơi
-
+thoải mái
 relaxed trò chơi
 
 thả
@@ -24592,7 +24592,7 @@ talks cứt
 cao
 tame quái thú
 
-
+=
 
 tank
 tank buster
@@ -25574,7 +25574,7 @@ bỏ phiếu đá
 điểm yếu
 dễ bị tổn thương
 
-
+với
 w tỷ lệ
 xe ngựa
 đợi
@@ -26427,7 +26427,7 @@ mỗicơ thể
 
 
 quý bà
-
+mọi người
 tắt
 đã dùng
 từng
@@ -28952,7 +28952,7 @@ bị hạn chế
 
 
 
-
+phát hiện
 lan rộng
 bền vững
 
@@ -29220,7 +29220,7 @@ người bảo thủ
 danh bạ
 
 đường cong
-
+xứng đáng
 ăn uống
 
 thời lượng
@@ -29932,7 +29932,7 @@ phát minh
 
 trong khi đó
 
-
+mới nhất
 
 
 đối lập
@@ -30550,7 +30550,7 @@ nhồi
 đáng kể về
 ngoại ô
 
-
+ngón chân
 chạm bóng ghi điểm
 
 chuyến đi bộ dài
@@ -30662,7 +30662,7 @@ máy phát điện
 đoán
 kẹo cao su
 
-
+thợ săn
 thần tượng
 ảo ảnh
 không chính xác
@@ -32064,7 +32064,7 @@ sinh thái
 phơi bày
 khả năng sinh sản
 tiền phạt
-
+lũ lụt
 bọt
 gấp lại
 
@@ -34315,7 +34315,7 @@ không có thật
 giữ nguyên
 tiêm chủng
 
-
+ma cà rồng
 rung động
 thời chiến
 yếu nhất
@@ -34596,7 +34596,7 @@ rời rạc
 cải trang
 bất đồng chính kiến
 quấy rầy
-
+bến tàu
 
 trường hợp khẩn cấp
 lỗi lạc
@@ -35903,4 +35903,48 @@ với
 xin
 nhà phù phép
 nhà phù phép
+bão tuyết
+các mẹ
+trung học
+giao lưu
+trogg
+vạm vỡ
+người tinh khôn
+người Neanderthal
+orc
+bão tuyết
+bão cát
+tính toán
+rèn
+hoàng hôn
+người thích
+lễ hội
+=
+=
+=
+=
+=
+=
+bão tuyết
+thời tiết
+lễ hội
+tại
+=
+gắn
+=
+có sẵn
+nguyên liệu
+=
+=
+=
+anh em
+về
+=
+không thể phá vỡ
+=
+tiền xu
+báo mình
+=
+chết tiệt
+=
 ]==])

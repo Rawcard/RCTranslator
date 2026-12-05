@@ -20235,7 +20235,7 @@ Principal
 Principalenfermo
 Principaltrabajo
 colega
-
+colegas
 Un error sin mala intención
 La verdad
 honestamente hablando
@@ -20887,7 +20887,7 @@ Un clásico instantáneo
 en cambio
 seguro
 intelecto
-
+intenso
 intentional alimentador
 Interacción
 
@@ -21271,7 +21271,7 @@ aprendiendo experiencia
 aprendiendo correr
 
 cuero
-
+peletero
 Peletería
 salir
 salir grupo
@@ -21757,7 +21757,7 @@ conoció
 meta
 meta cambió
 elección meta
-
+=
 metal música
 
 metaverso
@@ -23077,7 +23077,7 @@ Golpear
 Muy motivado
 golpeando arriba peso
 golpeando abajo peso
-
+castigo
 puro
 
 
@@ -23303,7 +23303,7 @@ Me siento identificado meme
 
 
 relax y jugar
-
+relajado
 relaxed juego
 
 Liberar
@@ -24592,7 +24592,7 @@ talks mierda
 alto
 domar bestia
 
-
+=
 
 tanque
 tanque buster
@@ -25574,7 +25574,7 @@ votar patada
 
 
 
-
+con
 w proporción
 
 esperar
@@ -26400,7 +26400,7 @@ no va a
 señor
 
 
-
+=
 sip
 llamada
 rosa
@@ -26427,7 +26427,7 @@ cadacuerpo
 
 
 señora
-
+todos ustedes
 apagado
 usado
 alguna vez
@@ -26448,7 +26448,7 @@ significa
 noticias
 capaz
 otros
-
+=
 hecho
 soltero
 más
@@ -27808,7 +27808,7 @@ visitando
 alas
 avenida
 bolsas
-
+ganar
 bloques
 revisando
 comisionado
@@ -27876,7 +27876,7 @@ participar
 principios
 racista
 referencias
-
+=
 resolver
 golpeado
 apoya
@@ -30226,7 +30226,7 @@ filtrado
 lugareños
 lotería
 magnitud
-
+menos
 
 órganos
 
@@ -31038,7 +31038,7 @@ rígido
 delantero
 demandado
 sumas
-
+jurado
 tomates
 
 transparencia
@@ -31389,7 +31389,7 @@ corteza
 
 bloguero
 sujetador
-
+hermandad
 budista
 constructor
 pasteles
@@ -32064,7 +32064,7 @@ exento
 exponiendo
 fertilidad
 multas
-
+inundaciones
 espuma
 plegado
 
@@ -32155,7 +32155,7 @@ creíble
 determina
 dígito
 dinosaurio
-
+condenado
 drenaje
 ecuaciones
 evolucionando
@@ -32639,7 +32639,7 @@ parecerse
 
 revuelta
 
-
+asado
 arruinando
 
 
@@ -32787,6 +32787,7 @@ colesterol
 
 
 
+volátil
 
 
 
@@ -32827,8 +32828,7 @@ colesterol
 
 
 
-
-
+grandeza
 
 
 
@@ -33970,7 +33970,7 @@ ventajas
 
 
 
-
+castor
 
 
 
@@ -34315,7 +34315,7 @@ explorar
 
 
 
-
+vampiros
 
 
 
@@ -34596,6 +34596,7 @@ materiales
 
 
 
+muelles
 
 
 
@@ -34665,8 +34666,7 @@ materiales
 
 
 
-
-
+sábados
 
 
 
@@ -35903,4 +35903,48 @@ con
 por favor
 encantador
 encantador
+ventiscas
+mamás
+instituto
+socializar
+=
+fornido
+homo sapiens
+neandertales
+orkos
+tormenta de nieve
+tormenta de arena
+calcular
+martillado
+atardeceres
+fan
+festividades
+=
+=
+=
+=
+=
+=
+tormenta de nieve
+Clima
+festividades
+en
+=
+poner
+=
+disponible
+mats
+=
+=
+=
+tíos
+sobre
+=
+irrompible
+=
+monedas
+avísame
+=
+vaya
+=
 ]==])

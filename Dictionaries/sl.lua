@@ -20831,7 +20831,7 @@ v tvoj verižnina
 v tvoj položaj
 v2
 v3
-
+prihaja
 incanter's varovanje
 
 utelešenje
@@ -21271,7 +21271,7 @@ učenje izkušnje
 učenje teci
 se uči
 usnje
-
+usnjar
 usnjedela
 zapusti
 zapusti skupina
@@ -22523,7 +22523,7 @@ samo ena smrt
 samo čas volja povej
 samo sam na blame
 samo2
-
+uf
 
 
 
@@ -23101,7 +23101,7 @@ postavi3
 položi
 puts stvari v context
 puts stvari v perspektiva
-
+=
 =
 pvp igranje
 pvp moč
@@ -23117,7 +23117,7 @@ naloga
 naloga dokončaj
 naloga spodletel
 naloga giver
-
+questanje
 vprašanje
 questionable izbira
 naloge
@@ -24592,7 +24592,7 @@ govori drek
 visok
 tame zver
 zagorelost
-
+=
 tangenta
 Tank
 Tank buster
@@ -25574,7 +25574,7 @@ glasuj brca
 ranljivost
 ranljiv
 
-
+z
 w razmerje
 voz
 Počakaj
@@ -26427,7 +26427,7 @@ nekajtanek
 
 
 gospa
-
+vsi vi
 izklopljeno
 uporabljen
 kdaj
@@ -29932,7 +29932,7 @@ postava
 matematičen
 
 nohti
-
+najnovejši
 
 oreh
 
@@ -30226,7 +30226,7 @@ prijaznost
 domačini
 loterija
 
-
+=
 ugotavljajoč
 organi
 
@@ -32064,7 +32064,7 @@ oproščen
 
 plodnost
 globe
-
+poplave
 pena
 zložen
 najpomembnejši
@@ -32274,7 +32274,7 @@ gostoljuben
 
 
 
-
+frakcije
 
 
 
@@ -32639,6 +32639,7 @@ nočne more
 
 
 
+pečen
 
 
 
@@ -32786,6 +32787,7 @@ nočne more
 
 
 
+nestanoviten
 
 
 
@@ -32826,9 +32828,7 @@ nočne more
 
 
 
-
-
-
+veličina
 
 
 
@@ -33970,7 +33970,7 @@ ugodnosti
 
 
 
-
+bober
 
 
 
@@ -34315,7 +34315,7 @@ brskati
 
 
 
-
+vampirji
 
 
 
@@ -34596,6 +34596,7 @@ matsi
 
 
 
+doki
 
 
 
@@ -34665,8 +34666,7 @@ matsi
 
 
 
-
-
+sobote
 
 
 
@@ -35903,4 +35903,48 @@ z
 Prosim
 čarodej
 čarodej
+snežni viharji
+mame
+srednja šola
+druženje
+troggi
+čokat
+homo sapiens
+neandertalci
+orki
+snežni vihar
+peščeni vihar
+izračunati
+kovan
+sončni zahodi
+ljubitelj
+praznovanja
+=
+=
+=
+=
+=
+=
+snežni vihar
+vreme
+praznovanja
+pri
+=
+pritrditi
+=
+na voljo
+mati
+=
+=
+=
+frendi
+o
+=
+nezlomljiv
+=
+kovanci
+javi
+=
+presneto
+=
 ]==])

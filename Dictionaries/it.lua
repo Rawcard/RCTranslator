@@ -20235,7 +20235,7 @@ casa
 casamalato
 casalavoro
 amico
-
+amici
 Errore in buona fede
 Onestamente
 onestamente parlando
@@ -20887,7 +20887,7 @@ Un classico istantaneo
 au lieu de
 assicurazione
 intelletto
-
+intenso
 intentional alimentatore
 Interazione
 
@@ -21271,7 +21271,7 @@ imparando esperienza
 imparando corri
 
 cuoio
-
+conciatore
 Conciatura
 partire
 lascia gruppo
@@ -23077,7 +23077,7 @@ Pugno
 Carico
 colpendo sopra peso
 colpendo sotto peso
-
+punizione
 puro
 purgatorio
 epurazione
@@ -23303,7 +23303,7 @@ Mi ci ritrovo meme
 
 
 relax e giocare
-
+rilassato
 relaxed gioco
 
 Libera
@@ -24592,7 +24592,7 @@ parle merda
 alto
 addomestica bestia
 
-
+=
 
 Tank
 Tank buster
@@ -25574,7 +25574,7 @@ voto calcio
 
 
 
-
+con
 w rapporto
 
 aspettare
@@ -26400,7 +26400,7 @@ non vuole
 signore
 
 
-
+=
 sì sì
 chiamata
 rosa
@@ -26427,7 +26427,7 @@ algunosottile
 
 
 signora
-
+voi tutti
 spento
 usato
 mai
@@ -27876,7 +27876,7 @@ mappe
 principi
 razzista
 riferimenti
-
+=
 risolvere
 
 supporta
@@ -30226,7 +30226,7 @@ trapelato
 gente del posto
 lotteria
 
-
+meno
 notando
 organi
 
@@ -30269,7 +30269,7 @@ negazione
 molo
 evidente
 aspettativa
-
+spedizione
 esprimendo
 si estende
 facilitare
@@ -32155,7 +32155,7 @@ raffigurato
 determina
 cifra
 dinosauro
-
+condannato
 drenaggio
 equazioni
 evolvendo
@@ -32787,6 +32787,7 @@ colesterolo
 
 
 
+volubile
 
 
 
@@ -32827,8 +32828,7 @@ colesterolo
 
 
 
-
-
+grandezza
 
 
 
@@ -33970,7 +33970,7 @@ vantaggi
 
 
 
-
+castoro
 
 
 
@@ -34315,7 +34315,7 @@ sfogliare
 
 
 
-
+vampiri
 
 
 
@@ -34596,6 +34596,7 @@ materiali
 
 
 
+moli
 
 
 
@@ -34665,8 +34666,7 @@ materiali
 
 
 
-
-
+sabati
 
 
 
@@ -35903,4 +35903,48 @@ con
 per favore
 incantatore
 incantatore
+bufere
+mamme
+liceo
+socializzare
+trogg
+robusto
+homo sapiens
+neandertaliani
+orki
+tempesta di neve
+tempesta di sabbia
+calcolare
+martellato
+tramonti
+appassionato
+festività
+=
+=
+=
+=
+=
+=
+tempesta di neve
+Ambiente
+festività
+a
+=
+attaccare
+=
+disponibile
+mats
+=
+=
+=
+ragazzi
+riguardo
+=
+indistruttibile
+=
+monetine
+fammi sapere
+=
+accidenti
+=
 ]==])

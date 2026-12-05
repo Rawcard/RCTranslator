@@ -11354,7 +11354,7 @@ definitivno
 definitely posljednji igra
 definitely radi
 deflecting vjetrovi
-
+odbijanje
 deforestation kredit
 vješt ametrine
 vješt žar topaz
@@ -20235,7 +20235,7 @@ dom
 dombolestan
 domraditi
 
-
+frendovi
 Nenamjerna greška
 Iskreno
 Iskreno govori
@@ -20831,7 +20831,7 @@ u tvoj pošta
 u tvoj pozicija
 u2
 u3
-
+dolazi
 incanter's zaštita
 
 utjelovljenje
@@ -23101,7 +23101,7 @@ stavi3
 stavlja
 puts stvari u context
 puts stvari u perspektiva
-
+=
 =
 pvp igranje
 pvp moć
@@ -23117,7 +23117,7 @@ zadatak
 zadatak dovrši
 zadatak neuspješan
 zadatak giver
-
+questanje
 pitanje
 questionable izbor
 zadaci
@@ -24592,7 +24592,7 @@ talks sranje
 visok
 tame zvijer
 preplanulost
-
+=
 tangenta
 tenk
 tenk buster
@@ -25574,7 +25574,7 @@ glas udari
 ranjivost
 ranjiv
 
-
+s
 w omjer
 kola
 čekati
@@ -26427,7 +26427,7 @@ idem
 
 
 gospođa
-
+svi vi
 isključeno
 korišten
 ikad
@@ -29932,7 +29932,7 @@ postava
 matematički
 
 nokti
-
+najnoviji
 
 orah
 
@@ -30226,7 +30226,7 @@ procurio
 mještani
 lutrija
 
-
+=
 primjećujući
 organi
 utičnica
@@ -32064,7 +32064,7 @@ izuzet
 izlažući
 plodnost
 novčane kazne
-
+poplave
 pjena
 presavijen
 najistaknutiji
@@ -32274,7 +32274,7 @@ gostoljubiv
 
 
 
-
+frakcije
 
 
 
@@ -32639,6 +32639,7 @@ noćne more
 
 
 
+pečen
 
 
 
@@ -32786,6 +32787,7 @@ noćne more
 
 
 
+nestabilan
 
 
 
@@ -32826,9 +32828,7 @@ noćne more
 
 
 
-
-
-
+veličina
 
 
 
@@ -33970,7 +33970,7 @@ pogodnosti
 
 
 
-
+dabar
 
 
 
@@ -34315,7 +34315,7 @@ pregledavati
 
 
 
-
+vampiri
 
 
 
@@ -34596,6 +34596,7 @@ matsi
 
 
 
+dokovi
 
 
 
@@ -34665,8 +34666,7 @@ matsi
 
 
 
-
-
+subote
 
 
 
@@ -35903,4 +35903,48 @@ s
 molim
 čarobnjak
 čarobnjak
+mećave
+mame
+srednja škola
+druženje
+troggovi
+zdepast
+homo sapiens
+neandertalci
+orci
+snježna oluja
+pješčana oluja
+izračunati
+kovan
+zalasci sunca
+ljubitelj
+svečanosti
+=
+=
+=
+=
+=
+=
+snježna oluja
+vrijeme
+svečanosti
+kod
+=
+pričvrstiti
+=
+dostupno
+mati
+=
+=
+=
+frendovi
+o
+=
+neslomljiv
+=
+novčići
+javi
+=
+kvragu
+=
 ]==])

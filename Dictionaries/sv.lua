@@ -20235,7 +20235,7 @@ hem
 hemsjukt
 hemarbeta
 
-
+polare
 Ärligt misstag
 Ärligt talat
 Ärligt talat talar
@@ -20831,7 +20831,7 @@ i din post
 i din position
 i2
 i3
-
+kommer
 incanter's skydd
 
 inkarnation
@@ -23101,7 +23101,7 @@ lägg3
 lägger
 puts saker i context
 puts saker i perspektiv
-
+=
 =
 pvp spelande
 pvp kraft
@@ -23117,7 +23117,7 @@ uppdrag
 uppdrag slutför
 uppdrag misslyckad
 uppdrag giver
-
+questa
 fråga
 questionable val
 uppdrag
@@ -23303,7 +23303,7 @@ Lätt att relatera till meme
 
 
 relax och spela
-
+avslappnad
 relaxed spel
 
 släpp
@@ -24592,7 +24592,7 @@ talks skit
 lång
 tame best
 
-
+=
 
 tank
 tank buster
@@ -25574,7 +25574,7 @@ röst sparka
 sårbarhet
 sårbar
 
-
+med
 w förhållande
 vagn
 vänta
@@ -26427,7 +26427,7 @@ någratunn
 
 
 dam
-
+ni alla
 av
 använt
 någonsin
@@ -27808,7 +27808,7 @@ på besök
 vingar
 aveny
 väskor
-
+slå
 block
 kontrollerar
 kommissionär
@@ -28952,7 +28952,7 @@ varierar
 rutter
 
 slavar
-
+syntes
 
 hållbar
 teman
@@ -30226,7 +30226,7 @@ läckt
 lokalbor
 lotteri
 
-
+=
 noterande
 organ
 uttag
@@ -30269,7 +30269,7 @@ förnekelse
 
 
 
-
+=
 uttryckande
 sträcker sig
 underlätta
@@ -30662,7 +30662,7 @@ gammaldags
 gissande
 tuggummi
 
-
+jägare
 
 
 felaktigt
@@ -31714,7 +31714,7 @@ modifieringar
 bildskärmar
 
 
-
+femöring
 nomineringar
 numrerad
 offergåvor
@@ -32155,7 +32155,7 @@ skildrad
 avgör
 siffra
 dinosaurie
-
+dömd
 dränering
 ekvationer
 
@@ -33970,7 +33970,7 @@ förmåner
 
 
 
-
+bäver
 
 
 
@@ -34315,7 +34315,7 @@ bläddra
 
 
 
-
+vampyrer
 
 
 
@@ -34596,6 +34596,7 @@ material
 
 
 
+hamnar
 
 
 
@@ -34665,8 +34666,7 @@ material
 
 
 
-
-
+lördagar
 
 
 
@@ -35903,4 +35903,48 @@ med
 snälla
 förtrollare
 förtrollare
+snöstormar
+mammor
+gymnasiet
+umgås
+=
+kraftig
+homo sapiens
+neandertalare
+orker
+snöstorm
+=
+beräkna
+hamrad
+solnedgångar
+älskare
+festligheter
+=
+=
+=
+=
+=
+=
+snöstorm
+väder
+festligheter
+vid
+=
+fästa
+=
+tillgänglig
+mats
+=
+=
+=
+grabbar
+om
+=
+okrossbar
+=
+femöringar
+säg till
+=
+fan
+=
 ]==])

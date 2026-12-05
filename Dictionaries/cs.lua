@@ -20235,7 +20235,7 @@ domov
 domovnemocný
 domovpracovat
 
-
+kámoši
 Nechtěná chyba
 Upřímně
 Upřímně mluví
@@ -20831,7 +20831,7 @@ v tvůj pošta
 v tvůj pozice
 v2
 v3
-
+jde
 incanter's ochrana
 
 inkarnace
@@ -23101,7 +23101,7 @@ položit3
 klade
 puts věci v context
 puts věci v perspektiva
-
+=
 =
 pvp hraní
 pvp moc
@@ -23117,7 +23117,7 @@ královna
 úkol dokonči
 úkol neúspěšný
 úkol giver
-
+questování
 otázka
 questionable volba
 úkoly
@@ -23303,7 +23303,7 @@ Znám to meme
 
 
 relax a hrát
-
+uvolněný
 relaxed hra
 
 uvolni
@@ -24592,7 +24592,7 @@ talks hovno
 vysoký
 tame zvíře
 
-
+=
 
 tank
 tank buster
@@ -25574,7 +25574,7 @@ hlas kopni
 zranitelnost
 zranitelný
 
-
+s
 w poměr
 vůz
 čekat
@@ -26427,7 +26427,7 @@ každýtělo
 
 
 paní
-
+vy všichni
 vypnuto
 použitý
 někdy
@@ -27876,7 +27876,7 @@ zúčastnit se
 principy
 rasistický
 reference
-
+=
 vyřešit
 udeřil
 podporuje
@@ -29932,7 +29932,7 @@ sestava
 matematický
 
 nehty
-
+nejnovější
 
 ořech
 protilehlý
@@ -32064,7 +32064,7 @@ vyloučit
 
 plodnost
 
-
+povodně
 pěna
 
 
@@ -32274,7 +32274,7 @@ ekonomové
 překročený
 
 vyhynutí
-
+frakce
 fólie
 formáty
 geologie
@@ -32787,6 +32787,7 @@ dusit se
 
 
 
+nestálý
 
 
 
@@ -32827,8 +32828,7 @@ dusit se
 
 
 
-
-
+velikost
 
 
 
@@ -33970,7 +33970,7 @@ výhody
 
 
 
-
+bobr
 
 
 
@@ -34315,7 +34315,7 @@ procházet
 
 
 
-
+upíři
 
 
 
@@ -34596,6 +34596,7 @@ matsy
 
 
 
+doky
 
 
 
@@ -34665,8 +34666,7 @@ matsy
 
 
 
-
-
+soboty
 
 
 
@@ -35903,4 +35903,48 @@ s
 prosím
 zaklínač
 zaklínač
+vánice
+mámy
+střední škola
+socializace
+troggové
+zavalitý
+homo sapiens
+neandrtálci
+orkové
+sněhová bouře
+písečná bouře
+spočítat
+kovaný
+západy slunce
+nadšenec
+slavnosti
+=
+=
+=
+=
+=
+=
+sněhová bouře
+počasí
+slavnosti
+u
+=
+připojit
+=
+dostupné
+maty
+=
+=
+=
+kámoši
+o
+=
+nezničitelný
+=
+drobáky
+dej vědět
+=
+sakra
+=
 ]==])

@@ -20831,7 +20831,7 @@ w twój poczta
 w twój pozycja
 w2
 w3
-
+nadchodzi
 incanter's osłona
 
 wcielenie
@@ -23101,7 +23101,7 @@ połóż3
 kładzie
 puts rzeczy w context
 puts rzeczy w perspektywa
-
+=
 =
 pvp granie
 pvp moc
@@ -23117,7 +23117,7 @@ zadanie
 zadanie ukończ
 zadanie nieudany
 zadanie giver
-
+questowanie
 pytanie
 questionable wybór
 zadania
@@ -24592,7 +24592,7 @@ talks gówno
 wysoki
 tame bestia
 opalenizna
-
+=
 styczna
 Tank
 tank buster
@@ -25574,7 +25574,7 @@ głos wyrzuć
 podatność
 bezbronny
 
-
+z
 w stosunek
 wóz
 czekać
@@ -26427,7 +26427,7 @@ nadchodzi
 
 
 pani
-
+wy wszyscy
 wyłączony
 używany
 kiedykolwiek
@@ -29932,7 +29932,7 @@ wynalazek
 matematyczny
 tymczasem
 paznokcie
-
+najnowszy
 
 orzech
 
@@ -30226,7 +30226,7 @@ wyciekły
 miejscowi
 loteria
 wielkość
-
+=
 zauważając
 narządy
 
@@ -32274,7 +32274,7 @@ gościnny
 
 
 
-
+frakcje
 
 
 
@@ -32639,6 +32639,7 @@ koszmary
 
 
 
+pieczony
 
 
 
@@ -32786,6 +32787,7 @@ koszmary
 
 
 
+niestabilny
 
 
 
@@ -32826,9 +32828,7 @@ koszmary
 
 
 
-
-
-
+wielkość
 
 
 
@@ -33970,7 +33970,7 @@ perki
 
 
 
-
+bóbr
 
 
 
@@ -34315,7 +34315,7 @@ przeglądać
 
 
 
-
+wampiry
 
 
 
@@ -34596,6 +34596,7 @@ matsy
 
 
 
+doki
 
 
 
@@ -34665,8 +34666,7 @@ matsy
 
 
 
-
-
+soboty
 
 
 
@@ -35903,4 +35903,48 @@ z
 proszę
 zaklinacz
 zaklinacz
+zamiecie
+mamy
+liceum
+udzielanie się
+troggi
+krępy
+homo sapiens
+neandertalczycy
+orkowie
+burza śnieżna
+burza piaskowa
+obliczyć
+kuty
+zachody słońca
+fan
+uroczystości
+=
+=
+=
+=
+=
+=
+burza śnieżna
+pogoda
+uroczystości
+przy
+=
+dołączać
+=
+dostępne
+maty
+=
+=
+=
+ziomki
+o
+=
+niezniszczalny
+=
+grosze
+daj znać
+=
+kurczę
+=
 ]==])
