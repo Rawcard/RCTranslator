@@ -138,6 +138,39 @@ for _, k in ipairs(cmds) do
 end
 step("translate a line", SlashCmdList[cmds[1]] or function() end, "es hola amigo")
 update(0.2)
+
+-- the translator window's [T] puts the translation in your chat box.
+-- Newer game builds only have ChatFrameUtil.OpenChat (no ChatFrame_OpenChat,
+-- no ChatFrame1EditBox global); older ones only the old names.
+local T = RC_Translator
+local box = { text = "", focused = false }
+function box:SetText(t) self.text = t end
+function box:GetText() return self.text end
+function box:SetFocus() self.focused = true end
+function box:Show() end
+local modern = (FLAVOR == "retail" or FLAVOR == "forever")
+rawset(_G, "ChatFrame1EditBox", nil)
+ChatFrame1.editBox = nil
+if modern then
+	rawset(_G, "ChatFrame_OpenChat", nil)
+	rawset(_G, "ChatEdit_GetActiveWindow", nil)
+	ChatFrameUtil = {
+		OpenChat = function(t) box.text = t or ""; box.active = true end,
+		GetActiveWindow = function() return box.active and box or nil end,
+	}
+else
+	rawset(_G, "ChatFrameUtil", nil)
+	ChatFrame_OpenChat = function(t) box.text = t or ""; box.active = true end
+	ChatEdit_GetActiveWindow = function() return box.active and box or nil end
+end
+step("translator window", T.IMAddOutgoing, T, "eat poop", "食べるうんち", "Japanese")
+local id = T.IMFrame.outgoingCounter
+step("click [T]", T.IMFrame.outMsg.scripts.OnHyperlinkClick, T.IMFrame.outMsg, "rctsend:" .. id, "[T]", "LeftButton")
+-- the rest of a left click takes focus out of the chat box and clears it
+box.text, box.focused = "", false
+NOW = NOW + 0.2; update(0.2)
+assert(box.text == "食べるうんち", "[T] puts the translation in the chat box (got '" .. tostring(box.text) .. "')")
+assert(box.focused, "[T] leaves the chat box ready to send")
 """
 
 
