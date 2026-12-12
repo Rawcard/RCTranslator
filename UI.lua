@@ -499,14 +499,13 @@ function T:CreateIMWindow()
             outId = tonumber(outId)
             local stored = f.outgoingTranslations and f.outgoingTranslations[outId]
             if stored then
-                -- Open Blizzard's chat edit box and insert the translated text
-                local editBox = ChatFrame1EditBox or _G["ChatFrame1EditBox"]
-                if editBox then
-                    if not editBox:IsShown() then
-                        ChatFrame_OpenChat("")
-                    end
-                    editBox:SetText(stored)
-                    editBox:SetFocus()
+                -- A left click finishes after this runs and pulls focus out of
+                -- the chat box (which then closes, empty); right click doesn't.
+                -- So put the text in a moment later, once the click is done.
+                if C_Timer and C_Timer.After then
+                    C_Timer.After(0.1, function() T:PutInChat(stored) end)
+                else
+                    T:PutInChat(stored)
                 end
             end
         end
@@ -617,6 +616,41 @@ function T:IMAddIncoming(sender, original, translated, fromLang, toLang, confide
 end
 
 --- Add an outgoing translation (typed by user → target language)
+--- Put text in your chat box, ready to send (you press Enter).
+-- Newer game builds moved ChatFrame_OpenChat into ChatFrameUtil, so the old
+-- call failed there and nothing reached the chat box. Try each way in turn.
+function T:PutInChat(text)
+    if type(text) ~= "string" or text == "" then return false end
+    local function activeBox()
+        local util = type(ChatFrameUtil) == "table" and ChatFrameUtil or nil
+        local get = (util and util.GetActiveWindow) or ChatEdit_GetActiveWindow
+        local eb = get and select(2, pcall(get))
+        if type(eb) == "table" and eb.SetText then return eb end
+        return nil
+    end
+    local util = type(ChatFrameUtil) == "table" and ChatFrameUtil or nil
+    local open = (util and util.OpenChat) or ChatFrame_OpenChat
+    if open and pcall(open, text) then
+        local eb = activeBox()
+        if eb then
+            if eb:GetText() ~= text then eb:SetText(text) end
+            eb:SetFocus()
+            return true
+        end
+    end
+    local eb = activeBox()
+        or (DEFAULT_CHAT_FRAME and DEFAULT_CHAT_FRAME.editBox)
+        or _G.ChatFrame1EditBox
+    if eb and eb.SetText then
+        if eb.Show then eb:Show() end
+        eb:SetText(text)
+        if eb.SetFocus then eb:SetFocus() end
+        return true
+    end
+    print("|cFF00CCFFRC-Translator:|r couldn't open your chat box. Translation: " .. text)
+    return false
+end
+
 --- Displays in ScrollingMessageFrame with clickable [T] to send to Blizzard chat.
 function T:IMAddOutgoing(original, translated, toLang)
     if not self.IMFrame then self:CreateIMWindow() end

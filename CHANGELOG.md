@@ -1,3 +1,7 @@
+# RC-Translator 3.4.70
+
+- **Translator window:** left-clicking **[T]** next to a translation now puts it in your chat box, ready to send (before, only right-click did; a left click closed the chat box again straight away).
+
 # RC-Translator 3.4.69
 
 - **Words from a General chat log** (Dun Morogh): *blizzards, snowstorm, sandstorm, sunsets, troggs, orks, burly, mums, high school, socializing, festivities, enjoyer, hammered, neanderthals*, plus missing translations for *sexy, beaver, vampires, homies, roasted, Saturdays, relaxed, PvE, factions, floods, docks, y'all, Tanaris* and more. *bazinga, UwU, Warhammer, mm* stay as they are. This log went from 85–90% to 98% in every language.
